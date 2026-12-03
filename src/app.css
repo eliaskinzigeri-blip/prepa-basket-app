@@ -263,3 +263,4 @@ a.pb-btn.primary{color:var(--ink)}
 /* App iPhone : caméra native affichée derrière la page (jeux de dribble), la page devient transparente */
 .native-cam, .native-cam body, .native-cam #root, .native-cam .cam-screen, .native-cam .pb-cam { background: transparent !important; }
 .native-cam .cam-screen video { display: none; }
+.vocab-star{color:var(--primary-bright);font-weight:700;font-size:.72em;vertical-align:super;margin-left:1px;text-decoration:none;padding:0 2px}

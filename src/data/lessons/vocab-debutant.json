@@ -1,0 +1,888 @@
+{
+ "d01": [
+  {
+   "mot": "triple menace",
+   "definition": "Posture équilibrée prise dès la réception, avant le premier dribble, pour pouvoir tirer, passer ou dribbler (en anglais : triple threat).",
+   "situation": "Dans un match : le meneur te passe la balle sur l'aile gauche. Tu effectues un arrêt net, genoux fléchis, ballon protégé contre ta hanche. Comme tu n'as pas encore posé de dribble, ton défenseur recule d'un demi-pas par peur du tir : tu profites aussitôt de cette triple menace pour armer un tir ouvert."
+  },
+  {
+   "mot": "poche de tir",
+   "definition": "Zone près de ta hanche ou de ta cuisse côté main forte où le ballon est protégé et prêt à monter au tir (shot pocket).",
+   "situation": "Imagine : tu reçois une passe rapide dans le coin droit alors que ton défenseur arrive lancé sur toi. Tu descends aussitôt le ballon dans ta poche de tir, coudes serrés, loin de ses mains. Depuis cette position basse et stable, tu enchaînes directement une feinte de tir puis un départ en dribble vers la raquette."
+  },
+  {
+   "mot": "jab step",
+   "definition": "Feinte de départ : pas vif du pied libre vers l'avant pour tester la réaction et l'équilibre de ton défenseur.",
+   "situation": "Dans un match : tu attrapes la balle sur l'aile droite en triple menace, face à un défenseur collé très près. Tu lances un jab step sec du pied droit vers son appui avant, sans lever ton pied de pivot. Surpris, il recule d'un mètre pour protéger la pénétration : tu montes immédiatement au tir."
+  },
+  {
+   "mot": "sweep",
+   "definition": "Balayage bas : geste consistant à faire passer le ballon au ras des genoux pour changer de côté en le protégeant des mains adverses.",
+   "situation": "Imagine : tu reçois le ballon sur l'aile gauche et ton vis-à-vis tente de te voler la balle côté main droite. En restant fléchi, tu exécutes un sweep vif devant tes genoux pour amener le ballon à ta hanche gauche. Cette protection basse te libère l'angle pour attaquer la ligne de fond."
+  },
+  {
+   "mot": "côté fort",
+   "definition": "Moitié du terrain dans le sens de la longueur où se trouve le ballon à l'instant présent (en anglais : strong side).",
+   "situation": "Dans un match : le meneur te sert sur l'aile droite, ce qui place toute l'action côté fort. Tu attaques en dribble vers la raquette, mais le défenseur du coin droit vient fermer ton couloir. Comme tu as gardé la tête haute, tu renverses vite la balle vers un coéquipier libre à l'opposé."
+  },
+  {
+   "mot": "catch-and-shoot",
+   "definition": "Tir déclenché directement dès la réception d'une passe, sans poser de dribble ni baisser le ballon (tir en réception).",
+   "situation": "Imagine : ton pivot fixe la défense dans la raquette et te ressort une passe propre dans le coin gauche. Ton défenseur est resté bloqué à deux mètres pour aider. Tes pieds étant déjà orientés vers le panier, tu réceptionnes en gardant le ballon haut et tu déclenches ton catch-and-shoot avant son retour."
+  }
+ ],
+ "d02": [
+  {
+   "mot": "spacing",
+   "definition": "Écartement organisé des cinq attaquants sur le terrain pour ouvrir des couloirs de pénétration et empêcher un défenseur d'en surveiller deux.",
+   "situation": "Dans un match : le meneur attaque l'axe depuis le haut de la raquette pendant que tu restes bien large dans le coin droit. Ton coéquipier à l'aile reste lui aussi derrière l'arc. Grâce à ce spacing propre, les défenseurs extérieurs hésitent à aider et ton meneur file marquer un double-pas seul."
+  },
+  {
+   "mot": "5-out",
+   "definition": "Organisation d'attaque à cinq joueurs placés derrière la ligne à trois points, laissant toute la raquette libre pour couper ou pénétrer.",
+   "situation": "Imagine : ton équipe démarre la possession en 5-out. Le meneur est en haut de la raquette, l'ailier et toi occupez les deux ailes, et les deux intérieurs s'écartent dans les coins. La raquette étant totalement vide, tu passes au meneur puis tu coupes droit au cercle sans croiser aucun partenaire."
+  },
+  {
+   "mot": "fill",
+   "definition": "Déplacement d'un joueur sans ballon qui vient remplacer le poste extérieur laissé libre par un coéquipier après une coupe ou une pénétration.",
+   "situation": "Dans un match : tu te trouves dans le coin droit pendant que ton ailier coupe depuis l'aile droite vers le panier sans recevoir la balle. Tu sprintes aussitôt vers l'aile droite pour effectuer un fill et occuper l'espace vide. Le meneur te retrouve facilement en haut de l'aile pour relancer l'attaque."
+  },
+  {
+   "mot": "drift",
+   "definition": "Glissement d'un attaquant depuis l'aile vers le coin côté ballon pour offrir une ligne de passe dégagée à un coéquipier qui pénètre.",
+   "situation": "Imagine : tu es placé sur l'aile droite quand le meneur bat son défenseur et pénètre fort vers ton côté. Au lieu de rester sur sa trajectoire, tu fais un drift vers le coin droit derrière l'arc. Son aide défensive doit choisir, et le meneur te ressort la balle pour un tir ouvert."
+  },
+  {
+   "mot": "lift",
+   "definition": "Remontée d'un attaquant du coin vers l'aile côté faible pour ouvrir un angle de passe propre à un partenaire qui pénètre à l'opposé.",
+   "situation": "Dans un match : tu patientes dans le coin gauche pendant que ton ailier pénètre fort sur l'aile droite. Son défenseur le bloque près de la ligne de fond et lui coupe la passe directe. Tu déclenches vite un lift du coin vers l'aile gauche pour apparaître dans son champ de vision et recevoir."
+  },
+  {
+   "mot": "côté faible",
+   "definition": "Moitié du terrain opposée à l'endroit où se trouve le ballon (en anglais : weak side).",
+   "situation": "Imagine : le meneur et le pivot jouent une action côté droit, près de l'aile. Tu te places bien large dans le coin gauche, côté faible, derrière la ligne à trois points. Quand la défense se resserre toute à droite pour bloquer le porteur, la passe transversale arrive sur toi pour un tir seul."
+  }
+ ],
+ "d03": [
+  {
+   "mot": "positionless",
+   "definition": "Style de jeu moderne où les joueurs restent polyvalents et occupent différents rôles sur le terrain au lieu d'être figés à un numéro.",
+   "situation": "Dans un match : ton meneur se retrouve coincé sous le panier après une coupe, tandis que tu as récupéré la balle en haut de la raquette. Dans ce basket positionless, tu ne l'attends pas : tu organises directement le jeu depuis le sommet pendant qu'il glisse prendre ta place dans le coin."
+  },
+  {
+   "mot": "point guard",
+   "definition": "Terme anglais désignant le meneur de jeu (n°1), chargé de remonter le ballon, d'organiser l'attaque et de gérer le rythme.",
+   "situation": "Imagine : l'adversaire presse fort après un panier marqué et bloque ton meneur habituel près de la ligne de fond. Tu viens recevoir la remise en jeu et tu joues temporairement le rôle de point guard. Tu remontes la balle au centre du terrain, puis tu lances le système en haut de la raquette."
+  },
+  {
+   "mot": "shooting guard",
+   "definition": "Terme anglais désignant l'arrière (n°2), joueur extérieur menaçant au tir de loin, actif sans ballon et relais du meneur.",
+   "situation": "Dans un match : ton meneur porte la balle en haut de la raquette et observe la défense. En tant que shooting guard, tu fais un appel franc sur l'aile droite pour étirer le bloc adverse. Dès que le défenseur aide sur la pénétration du meneur, tu sanctionnes à trois points depuis le coin."
+  },
+  {
+   "mot": "ailier fort",
+   "definition": "Poste n°4 : joueur souvent grand et physique qui fait le lien entre la raquette, les écrans, le rebond et le tir extérieur.",
+   "situation": "Imagine : tu portes le ballon sur l'aile gauche face à une défense bien en place. Ton ailier fort monte depuis la raquette pour te poser un écran solide, puis s'écarte derrière la ligne à trois points. Tu fixes deux défenseurs en pénétrant et tu lui ressors la balle pour un tir ouvert."
+  },
+  {
+   "mot": "pivot",
+   "definition": "Poste n°5 : joueur généralement le plus grand, ancré près du cercle pour poser des écrans, prendre les rebonds et protéger la raquette.",
+   "situation": "Dans un match : ton pivot prend position près de la raquette, juste sous l'aile droite, en demandant le ballon dos au panier. Tu lui fais une passe propre depuis l'aile, puis tu glisses vers le coin. Dès qu'un deuxième défenseur vient le bloquer, il te ressort la balle pour un tir ouvert."
+  },
+  {
+   "mot": "stretch",
+   "definition": "Qualifie un joueur intérieur capable de s'écarter derrière la ligne à trois points pour étirer la défense et libérer la raquette.",
+   "situation": "Imagine : ton pivot habituel reste souvent près du panier, mais sur cette action il joue stretch en se plaçant dans le coin gauche derrière l'arc. Son grand défenseur est obligé de sortir le surveiller loin du cercle. Tu profites aussitôt de cette raquette grande ouverte pour pénétrer depuis l'aile droite."
+  }
+ ],
+ "d04": [
+  {
+   "mot": "shot selection",
+   "definition": "Qualité des choix de tir d'un joueur selon son équilibre, sa distance habituelle et la présence ou non d'un défenseur.",
+   "situation": "Dans un match : tu reçois la balle à deux mètres derrière l'arc avec un défenseur collé à ton nez, alors qu'il reste quinze secondes d'attaque. Par bonne shot selection, tu refuses ce tir forcé et tu passes au meneur en haut de la raquette. Trois passes plus tard, tu obtiens un tir ouvert dans le coin."
+  },
+  {
+   "mot": "extra pass",
+   "definition": "Passe supplémentaire qui transforme un tir correct en un tir grand ouvert pour un coéquipier mieux placé.",
+   "situation": "Imagine : après une pénétration du meneur, tu reçois le ballon sur l'aile gauche avec un défenseur qui sprinte déjà pour contester ton tir. Au lieu de forcer, tu fais une extra pass immédiate vers l'ailier totalement seul dans le coin gauche. Il tire tranquillement sans aucune main devant son visage."
+  },
+  {
+   "mot": "catch-and-shoot",
+   "definition": "Tir pris directement dans le mouvement de la réception après une passe, sans poser le ballon au sol.",
+   "situation": "Dans un match : le meneur fixe l'aide dans l'axe et t'envoie une passe tendue sur l'aile droite. Le défenseur adverse est resté trop bas dans la raquette pour te gêner. Déjà fléchi avant l'arrivée de la balle, tu enchaînes un catch-and-shoot fluide en équilibre avant qu'il puisse lever le bras."
+  },
+  {
+   "mot": "tir contesté",
+   "definition": "Tir tenté alors qu'un défenseur est proche de toi et lève la main devant ton visage pour gêner ta visée.",
+   "situation": "Imagine : tu reçois le ballon à mi-distance sur l'aile gauche, mais ton vis-à-vis est déjà collé devant toi, bras tendu. Prendre ce tir contesté à deux points serait un mauvais choix à faible réussite. Tu gardes ton dribble intact, tu le débordes sur son appui avant et tu provoques l'aide."
+  },
+  {
+   "mot": "shot quality",
+   "definition": "Niveau de rentabilité d'un tir, évalué selon la distance au cercle, ton équilibre au sol et la pression du défenseur.",
+   "situation": "Dans un match : tu hésites sur l'aile droite alors que ton défenseur est à trois mètres, puis tu finis par tirer quand il te revient dessus. Même si le ballon rentre par chance, la shot quality était mauvaise. Sur l'action suivante, tu tires tout de suite en équilibre dès qu'il est loin."
+  }
+ ],
+ "d05": [
+  {
+   "mot": "pass and cut",
+   "definition": "Principe du passer-et-couper : dès que tu lâches le ballon, tu piques immédiatement vers le panier pour créer un danger (aussi appelé give and go).",
+   "situation": "Dans un match : tu donnes la balle depuis le haut de la raquette vers ton ailier sur l'aile droite. Dès que ton défenseur tourne la tête vers la passe, tu appliques le pass and cut en sprintant tout droit vers le cercle. Ton ailier te glisse une passe à terre pour un double-pas facile."
+  },
+  {
+   "mot": "face cut",
+   "definition": "Coupe offensive où tu passes franchement devant ton défenseur vers le panier dès qu'il tourne la tête ou se relâche après ta passe.",
+   "situation": "Imagine : tu passes du haut de la raquette vers l'aile gauche. Ton défenseur relâche son attention une demi-seconde en regardant le ballon partir. Tu déclenches aussitôt un face cut en passant devant son nez en ligne droite vers l'arceau, et ton partenaire te sert directement dans la course."
+  },
+  {
+   "mot": "backdoor",
+   "definition": "Coupe dans le dos d'un défenseur trop avancé qui cherche à barrer ta ligne de passe vers le périmètre.",
+   "situation": "Dans un match : tu viens de passer à ton ailier en haut de la raquette et tu veux récupérer la balle sur l'aile droite. Ton défenseur anticipe et saute devant toi pour fermer la trajectoire. Tu plantes ton pied et tu coupes en backdoor derrière lui vers le panier pour recevoir une passe lobée."
+  },
+  {
+   "mot": "banana cut",
+   "definition": "Coupe molle et arrondie en forme de banane au lieu d'aller en ligne droite vers le cercle, ce qui laisse le temps au défenseur de revenir.",
+   "situation": "Imagine : tu passes au meneur en haut de la raquette depuis l'aile gauche et tu pars couper au panier. Au lieu d'attaquer droit au cercle, tu fais un banana cut trop large en courant en demi-cercle. Ton défenseur reste facilement entre toi et le ballon, et aucune aide n'a besoin de bouger."
+  },
+  {
+   "mot": "fill",
+   "definition": "Action de remonter ou glisser pour occuper le poste extérieur laissé vide par un partenaire qui vient de couper vers le cercle.",
+   "situation": "Dans un match : tu te tiens dans le coin gauche pendant que ton meneur passe à l'aile droite et coupe fort vers le panier. Comme il n'est pas servi et ressort à l'opposé, le haut de la raquette devient libre. L'ailier gauche monte faire un fill au sommet pendant que tu remontes à l'aile."
+  },
+  {
+   "mot": "renversement",
+   "definition": "Action de faire circuler le ballon d'un côté du terrain vers le côté opposé pour attaquer une défense qui n'a pas fini de se replacer.",
+   "situation": "Imagine : tu passes côté droit, tu coupes au cercle sans recevoir la balle, puis tu ressors vite dans le coin gauche. Ton partenaire sur l'aile droite enchaîne une passe vers le haut de la raquette, qui déclenche aussitôt un renversement jusqu'à toi. La défense étant en retard, tu tires seul."
+  }
+ ],
+ "d06": [
+  {
+   "mot": "off-ball movement",
+   "definition": "Ensemble de tes déplacements sans ballon pour te démarquer, créer des angles de passe ou désorganiser la défense.",
+   "situation": "Dans un match : le meneur remonte la balle en haut de la raquette, mais tous les défenseurs collent les extérieurs sur les ailes. Grâce à ton off-ball movement, tu ne restes pas planté à lever les bras : tu fixes ton joueur vers la raquette puis tu ressors recevoir proprement derrière l'arc."
+  },
+  {
+   "mot": "V-cut",
+   "definition": "Démarquage en forme de V : tu fais d'abord un pas lent vers la raquette pour attirer ton défenseur, puis tu ressors en sprint vers l'aile.",
+   "situation": "Imagine : ton défenseur te colle sur l'aile droite pour t'empêcher de recevoir la passe du meneur. Tu exécutes un V-cut : deux pas contrôlés vers le cœur de la raquette pour l'emmener avec toi, puis un appui sec pour sprinter vers la ligne à trois points et attraper le ballon en triple menace."
+  },
+  {
+   "mot": "deny",
+   "definition": "Attitude défensive où le défenseur place son corps et un bras avancé sur la ligne de passe pour t'interdire de recevoir le ballon.",
+   "situation": "Dans un match : tu essaies de sortir sur l'aile gauche après ton V-cut, mais ton défenseur monte très haut en deny entre le meneur et toi. Plutôt que de lutter vers la touche, tu utilises son agressivité contre lui : tu plantes ton appui haut et tu plonges dans son dos vers le panier."
+  },
+  {
+   "mot": "backdoor cut",
+   "definition": "Coupe brusque dans le dos du défenseur vers le panier quand celui-ci ferme trop haut la ligne de passe sur le périmètre.",
+   "situation": "Imagine : ton meneur tient la balle en haut de la raquette et regarde vers toi sur l'aile droite. Ton défenseur te barre complètement l'accès à l'extérieur en te tournant presque le dos au panier. Tu déclenches un backdoor cut sec vers l'arceau, et le meneur te glisse une passe pour marquer."
+  },
+  {
+   "mot": "clear out",
+   "definition": "Action de dégager rapidement la zone sous le panier vers un espace libre quand ta coupe n'a pas été servie.",
+   "situation": "Dans un match : tu coupes dans le dos de ton défenseur jusqu'au cercle depuis l'aile droite, mais l'aide intérieure ferme la passe. Tu ne restes surtout pas planté sous la planche à gêner tes partenaires. Tu fais un clear out immédiat vers le coin gauche opposé pour rétablir l'écartement de l'équipe."
+  },
+  {
+   "mot": "côté faible",
+   "definition": "Moitié du terrain opposée à celle où se trouve le ballon à un instant donné.",
+   "situation": "Imagine : ton ailier attaque sur l'aile gauche alors que tu te trouves à l'opposé, côté faible. Comme ton défenseur tourne la tête pour surveiller le porteur, tu profites de ce relâchement pour faire un appel vif de la raquette vers l'arc ou couper au cercle selon sa réaction."
+  }
+ ],
+ "d07": [
+  {
+   "mot": "close-out",
+   "definition": "Course d'un défenseur qui revient en urgence depuis une position d'aide pour contester un tireur recevant le ballon derrière l'arc.",
+   "situation": "Dans un match : le meneur fixe la défense dans la raquette et te renverse la balle sur l'aile gauche. Ton défenseur sprinte vers toi en close-out pour empêcher le tir à trois points. Comme il arrive très vite et hors de contrôle, tu fais une feinte de tir rapide puis tu le débordes."
+  },
+  {
+   "mot": "top foot",
+   "definition": "Pied le plus avancé du défenseur face à toi, qui indique la direction qu'il essaie de fermer et le côté où tu dois attaquer.",
+   "situation": "Imagine : tu reçois une passe dans le coin droit alors que ton défenseur revient sur toi avec le pied gauche nettement avancé devant le droit. Ce pied gauche est son top foot. Au lieu de contourner vers sa jambe arrière, tu démarres en ligne droite du côté de ce pied avancé pour le prendre de vitesse."
+  },
+  {
+   "mot": "fly-by",
+   "definition": "Erreur d'un défenseur qui sprinte ou saute trop fort en sortie défensive et passe à côté du tireur sans pouvoir s'arrêter.",
+   "situation": "Dans un match : tu attrapes la balle sur l'aile droite et tu vois ton défenseur arriver lancé à toute allure bras levés. Tu fais une courte feinte de tir sans décoller tes pieds : il mord à la feinte et passe à côté de toi en fly-by. Tu prends tranquillement ton tir ouvert."
+  },
+  {
+   "mot": "overplay",
+   "definition": "Fait pour un défenseur de fermer excessivement un côté du terrain, laissant ainsi l'autre direction grande ouverte.",
+   "situation": "Imagine : tu reçois le ballon sur l'aile droite et ton défenseur place tout son corps pour t'interdire de revenir vers le haut de la raquette. Cet overplay excessif ferme l'axe central, mais laisse un boulevard le long de la ligne de touche. Tu attaques aussitôt vers la ligne de fond pour finir."
+  },
+  {
+   "mot": "catch-and-shoot",
+   "definition": "Tir déclenché immédiatement à la réception d'une passe, sans dribbler, quand le défenseur est trop loin ou en retard.",
+   "situation": "Dans un match : le ballon circule du haut de la raquette vers l'aile gauche puis jusqu'à toi dans le coin gauche. Ton défenseur s'est arrêté trop court dans la peinture pour protéger contre une coupe. Tes appuis étant prêts avant la passe, tu déclenches un catch-and-shoot propre avant son arrivée."
+  },
+  {
+   "mot": "jab step",
+   "definition": "Pas vif du pied libre vers l'avant pour tester la réaction du défenseur sans bouger le pied de pivot.",
+   "situation": "Imagine : tu reçois sur l'aile gauche en triple menace et ton défenseur reste collé à une longueur de bras. Tu lances un jab step rapide vers son pied avancé : il recule aussitôt de peur de se faire déborder en dribble. Cet espace suffit pour armer ton tir en équilibre."
+  }
+ ],
+ "d08": [
+  {
+   "mot": "drive and kick",
+   "definition": "Action offensive qui combine une pénétration vers la raquette pour attirer une aide défensive, suivie d'une passe ressortie vers un tireur libre.",
+   "situation": "Dans un match : tu reçois la balle sur l'aile droite, tu débordes ton vis-à-vis en dribble et tu attaques la raquette. Le défenseur du coin droit vient fermer ta route devant le cercle. Tu appliques le drive and kick en passant vite dans le coin droit à ton ailier démarqué à trois points."
+  },
+  {
+   "mot": "kick-out",
+   "definition": "Passe envoyée depuis l'intérieur de la raquette vers un coéquipier démarqué derrière la ligne à trois points.",
+   "situation": "Imagine : ton meneur pénètre dans l'axe depuis le haut de la raquette et attire deux défenseurs autour des lancers francs. Placé sur l'aile gauche, tu gardes tes mains prêtes derrière l'arc. Il te lance un kick-out précis à hauteur de poitrine et tu déclenches ton tir ouvert sans hésiter."
+  },
+  {
+   "mot": "help defense",
+   "definition": "Deuxième rideau défensif composé des joueurs qui quittent temporairement leur adversaire pour protéger le panier quand un partenaire est battu.",
+   "situation": "Dans un match : tu bats ton défenseur sur l'aile droite et tu fonces vers le cercle. Juste avant ton double-pas, l'ailier fort adverse quitte son joueur dans le coin pour venir te bloquer au milieu de la peinture. Cette help defense te pousse à lever la tête et servir le coin laissé libre."
+  },
+  {
+   "mot": "extra pass",
+   "definition": "Passe supplémentaire immédiate vers un coéquipier totalement seul lorsque la défense fait rotation sur ta réception.",
+   "situation": "Imagine : ton meneur pénètre et te ressort le ballon sur l'aile gauche. Pendant que la balle voyage, le défenseur du coin gauche sprinte déjà vers toi pour contester ton tir. Tu enchaînes une extra pass en une fraction de seconde vers ton ailier seul dans le coin gauche pour un tir facile."
+  },
+  {
+   "mot": "drift",
+   "definition": "Déplacement d'un attaquant qui glisse de l'aile vers le coin côté ballon pour ouvrir un angle de passe propre au porteur qui pénètre.",
+   "situation": "Dans un match : tu es sur l'aile droite pendant que ton meneur bat son joueur en haut de la raquette et pénètre vers ton couloir. Au lieu de rester figé à sa hauteur, tu fais un drift jusqu'au coin droit. Ton défenseur doit choisir entre t'abandonner ou laisser le meneur filer au cercle."
+  },
+  {
+   "mot": "lift",
+   "definition": "Remontée d'un joueur du coin vers l'aile pour apparaître dans le champ de vision du porteur qui pénètre et ouvrir une passe arrière.",
+   "situation": "Imagine : tu es dans le coin droit et ton ailier pénètre le long de la ligne de fond depuis l'aile droite. Comme son chemin vers le cercle se ferme devant lui, il a besoin d'une sortie derrière son dribble. Tu fais un lift vers l'aile droite pour lui offrir une passe sûre."
+  }
+ ],
+ "d09": [
+  {
+   "mot": "pick and roll",
+   "definition": "Action à deux où un coéquipier pose un écran immobile sur ton défenseur avant de plonger vers le panier (pick : écran ; roll : plongée).",
+   "situation": "Dans un match : tu portes la balle sur l'aile droite et ton pivot monte poser un écran sur ton vis-à-vis. Dès qu'il est immobile, tu contournes son épaule vers la raquette pendant qu'il pivote et plonge au cercle. Comme deux défenseurs suivent ton dribble, tu lui glisses la balle pour un panier facile."
+  },
+  {
+   "mot": "pick and pop",
+   "definition": "Variante de l'écran sur porteur où le poseur, au lieu de plonger au panier, s'écarte vers l'extérieur pour prendre un tir ouvert.",
+   "situation": "Imagine : en haut de la raquette, tu poses un écran pour ton meneur qui attaque vers l'aile gauche. Au lieu de couper sous le cercle où la peinture est encombrée, tu fais un pick and pop en reculant derrière la ligne à trois points. Les deux défenseurs ayant suivi le meneur, il te sert seul."
+  },
+  {
+   "mot": "épaule contre hanche",
+   "definition": "Repère de proximité consistant à frôler l'épaule et la hanche du poseur d'écran pour ne laisser aucun passage à ton défenseur.",
+   "situation": "Dans un match : ton pivot vient poser un écran sur l'aile gauche pour libérer ton départ vers le centre. Si tu passes trop loin de lui, ton défenseur se faufile entre vous deux. Tu démarres donc épaule contre hanche en frôlant son corps : ton défenseur reste bloqué et tu as deux mètres d'avance."
+  },
+  {
+   "mot": "over",
+   "definition": "Choix défensif consistant à passer au-dessus de l'écran, entre le poseur et le porteur de balle, pour suivre un bon shooteur.",
+   "situation": "Imagine : tu joues un pick and roll en haut de la raquette face à un défenseur qui craint ton tir à trois points. Il passe over, au-dessus du pivot, pour rester collé à ta hanche et t'empêcher de tirer. Tu gardes alors ce défenseur dans ton dos et tu attaques la raquette."
+  },
+  {
+   "mot": "under",
+   "definition": "Choix défensif consistant à glisser derrière le poseur d'écran, côté panier, en laissant de l'espace derrière la ligne à trois points.",
+   "situation": "Dans un match : ton pivot pose un écran sur ton défenseur sur l'aile droite. Au lieu de lutter pour te suivre, ton défenseur passe under en glissant derrière le dos du pivot vers la raquette. Il te laisse deux mètres d'espace : tu t'arrêtes net derrière l'arc et tu prends le tir ouvert."
+  },
+  {
+   "mot": "drop",
+   "definition": "Couverture défensive où le défenseur du poseur d'écran recule bas près de la raquette pour protéger le cercle contre la pénétration.",
+   "situation": "Imagine : tu contournes l'écran de ton pivot en haut de la raquette. Tu vois que le grand défenseur adverse reste en drop, reculé près de la ligne des lancers francs pour bloquer ton chemin vers le panier. Puisque personne ne sort contester devant toi, tu t'arrêtes dans ta portée pour tirer."
+  },
+  {
+   "mot": "hedge",
+   "definition": "Sortie haute et agressive du défenseur du poseur d'écran devant le porteur pour le ralentir et empêcher le tir ou la pénétration immédiate.",
+   "situation": "Dans un match : dès que tu passes l'écran du pivot sur l'aile gauche, le défenseur du pivot surgit en hedge haut sur ta trajectoire pour te barrer la route. Ne fonce pas tête baissée dans les deux défenseurs : tu recules d'un dribble pour garder l'angle et tu passes au pivot qui plonge."
+  }
+ ],
+ "d10": [
+  {
+   "mot": "safety",
+   "definition": "Joueur extérieur chargé de la sécurité arrière au départ du tir pour empêcher toute contre-attaque adverse en surnombre.",
+   "situation": "Dans un match : tu te trouves en haut de la raquette quand ton ailier tente un tir à trois points depuis le coin droit. En tant que safety, tu ne fonces pas sous le cercle : tu recules aussitôt vers le milieu du terrain pour couper la passe de relance et protéger l'axe central."
+  },
+  {
+   "mot": "box-out",
+   "definition": "Écran de retard : action de placer ton dos entre ton adversaire et le panier au moment du tir pour l'empêcher d'approcher du rebond.",
+   "situation": "Imagine : tu es dans le coin gauche quand le meneur tire depuis le haut de la raquette. Ton défenseur fait un box-out pour te bloquer sur place, mais en reculant tu vois qu'il ne te touche pas vraiment. Tu feintes d'un côté, tu le contournes proprement sans pousser son dos et tu chasses le ballon."
+  },
+  {
+   "mot": "rebonds longs",
+   "definition": "Rebonds qui rebondissent loin du cercle après un tir extérieur ou à trois points, souvent accessibles aux arrières et ailiers.",
+   "situation": "Dans un match : ton ailier prend un tir à trois points depuis l'aile droite et tu es placé sur l'aile opposée. Plutôt que de t'enfoncer sous l'arceau parmi les grands, tu restes en périphérie pour anticiper les rebonds longs. Le ballon rebondit fort vers toi à cinq mètres : tu le captes et tu relances."
+  },
+  {
+   "mot": "seconde chance",
+   "definition": "Nouvelle occasion de marquer obtenue immédiatement après un rebond offensif, avec l'horloge des tirs remise à 14 secondes en règles FIBA.",
+   "situation": "Imagine : un tir manqué de ton meneur rebondit côté faible et ton pivot s'arrache dans la raquette pour capter le rebond offensif. Grâce à cette seconde chance, l'équipe repart pour 14 secondes d'attaque : ton pivot ressort vite la balle vers toi dans le coin droit pour un tir ouvert à trois points."
+  },
+  {
+   "mot": "passe de relance",
+   "definition": "Première passe envoyée par le rebondeur vers un extérieur sur le côté pour déclencher immédiatement la contre-attaque.",
+   "situation": "Dans un match : l'adversaire capte le rebond défensif sous son panier alors que tu es haut sur le terrain en sécurité arrière. Ton réflexe de safety est de reculer aussitôt dans l'axe central pour couper la passe de relance vers leur meneur. Tu casses leur élan et tu les forces à remonter lentement."
+  }
+ ],
+ "d11": [
+  {
+   "mot": "fast break",
+   "definition": "Contre-attaque : attaque rapide déclenchée juste après un rebond, une interception ou un panier encaissé pour marquer avant le repli adverse.",
+   "situation": "Dans un match : ton pivot arrache un rebond défensif et envoie vite la balle au meneur au centre. Tu déclenches aussitôt le fast break en sprintant plein gaz le long de la ligne de touche droite. Avant que la défense soit replacée, tu reçois dans la course à l'aile pour un double-pas seul."
+  },
+  {
+   "mot": "three lanes",
+   "definition": "Répartition de la contre-attaque sur trois couloirs dans la longueur : un couloir central pour le porteur et deux couloirs latéraux près des touches.",
+   "situation": "Imagine : après une interception, le meneur remonte l'axe central pendant que l'ailier court à gauche et toi à droite. En respectant les three lanes près des lignes de touche, vous étirez les deux derniers défenseurs sur toute la largeur. Un seul défenseur ne peut pas vous bloquer tous les deux à la fois."
+  },
+  {
+   "mot": "outlet pass",
+   "definition": "Passe de relance : première passe courte et rapide du rebondeur vers un extérieur disponible sur le côté pour lancer la course.",
+   "situation": "Dans un match : ton pivot capte un rebond défensif au cœur de la raquette et protège le ballon sous son menton. Dès qu'il tourne la tête, tu te démarques vers la ligne de touche droite pour lui offrir une cible nette. Il t'envoie une outlet pass propre et tu relances l'attaque vers l'avant."
+  },
+  {
+   "mot": "pass ahead",
+   "definition": "Passe vers l'avant envoyée devant un coéquipier qui sprinte dans un couloir latéral pour gagner du terrain plus vite qu'en dribble.",
+   "situation": "Imagine : le meneur reçoit la relance en zone arrière et voit que tu as déjà trois mètres d'avance dans ton couloir droit. Au lieu de dribbler tête baissée, il déclenche une pass ahead tendue devant toi vers l'aile. Tu attrapes le ballon en pleine course et tu finis au cercle avant le retour défensif."
+  },
+  {
+   "mot": "trailer",
+   "definition": "Suiveur : joueur qui court en deuxième vague juste derrière les trois premiers coureurs pour prolonger l'action si le panier facile est fermé.",
+   "situation": "Dans un match : vous partez vite en contre-attaque sur l'aile droite, mais la défense ferme la raquette à temps. Au lieu de forcer un tir difficile dans le trafic, tu t'arrêtes à l'aile et tu vois ton pivot arriver lancé en trailer en haut de la raquette. Tu lui passes pour une nouvelle attaque."
+  },
+  {
+   "mot": "surnombre",
+   "definition": "Situation de contre-attaque où les attaquants sont plus nombreux que les défenseurs déjà repliés (deux contre un, trois contre deux).",
+   "situation": "Imagine : après une interception en haut de la raquette, ton meneur, ton ailier et toi partez face à deux défenseurs seulement. Pour profiter de ce surnombre à trois contre deux, tu restes large le long de la ligne de touche gauche. Le défenseur bas sort sur le meneur, qui te libère un tir ouvert."
+  }
+ ],
+ "d12": [
+  {
+   "mot": "surnombre",
+   "definition": "Avantage numérique temporaire en contre-attaque lorsque l'attaque compte plus de joueurs devant le ballon que la défense déjà replacée.",
+   "situation": "Dans un match : le meneur remonte la balle au centre et tu sprintes dans le couloir droit face à un seul défenseur replié. Ce surnombre à deux contre un te donne une règle simple : cours bien large près de la touche et garde tes mains prêtes pour punir dès que le défenseur s'engage."
+  },
+  {
+   "mot": "fixer le défenseur",
+   "definition": "Action du porteur qui attaque droit sur un défenseur en surnombre pour l'obliger à s'engager sur lui avant de passer au partenaire libre.",
+   "situation": "Imagine : tu remontes le couloir central en deux contre un avec ton ailier qui sprinte à ta gauche. Si tu passes dès la ligne médiane, le défenseur glisse facilement sur lui. Tu attaques donc droit vers le panier pour fixer le défenseur, puis dès qu'il sort sur toi, tu glisses la passe."
+  },
+  {
+   "mot": "trailer",
+   "definition": "Suiveur qui arrive en deuxième vague dans l'axe derrière la première ligne de contre-attaque pour offrir un relais ou finir près du cercle.",
+   "situation": "Dans un match : tu reçois la balle sur l'aile droite en trois contre deux, mais les deux défenseurs s'empilent dans la raquette pour fermer le cercle. Ton pivot arrive lancé en trailer juste derrière vous en haut de la raquette. Tu lui remets le ballon pour garder le rythme sans stopper l'attaque."
+  },
+  {
+   "mot": "middle runner",
+   "definition": "Coureur du couloir central, le plus souvent le meneur, qui pousse le ballon droit vers les lancers francs pour dicter le surnombre.",
+   "situation": "Imagine : après un rebond défensif, tu reçois la relance et tu deviens le middle runner de la contre-attaque. Tu pousses la balle droit vers la ligne des lancers francs pendant que tes deux partenaires courent large le long des touches. Dès que le défenseur haut sort sur toi, tu passes à l'aile libre."
+  },
+  {
+   "mot": "renversement",
+   "definition": "Passe rapide qui fait passer le ballon d'une aile à l'aile opposée pour prendre la défense repliée de vitesse.",
+   "situation": "Dans un match : en trois contre deux, le porteur te sert sur l'aile droite, mais le défenseur bas court vite sur toi pour fermer le double-pas. Tu ne forces rien : tu déclenches un renversement immédiat vers l'ailier qui a couru large à gauche. Il reçoit seul face au panier grand ouvert."
+  },
+  {
+   "mot": "écran en transition",
+   "definition": "Écran posé directement dans la continuité de la course rapide, sans attendre que toute l'attaque s'installe en système.",
+   "situation": "Imagine : vous ne trouvez pas de panier facile en contre-attaque et tu gardes le ballon sur l'aile gauche. Au lieu d'arrêter le jeu pour annoncer un système, ton pivot arrivé lancé dans l'axe te pose aussitôt un écran en transition. Tu profites de cet élan pour attaquer une défense encore mal placée."
+  }
+ ],
+ "d13": [
+  {
+   "mot": "transition defense",
+   "definition": "Repli défensif : bascule immédiate de l'attaque vers la défense après un tir ou une perte de balle pour empêcher les paniers faciles.",
+   "situation": "Dans un match : ton équipe manque un tir dans le coin gauche et l'adversaire capte le rebond. Au lieu de soupirer ou de rester figé, tu enclenches ta transition defense dès le rebond pris. Tu sprintes vers ton demi-terrain en parlant fort pour stopper le ballon et forcer l'adversaire à jouer sur demi-terrain."
+  },
+  {
+   "mot": "safety",
+   "definition": "Défenseur le plus haut sur le terrain au moment du tir, chargé de protéger le panier et le couloir central dès la perte du ballon.",
+   "situation": "Imagine : tu es placé en haut de la raquette quand ton ailier attaque le cercle sur l'aile droite. Comme tu es le joueur le plus en arrière, tu assumes le rôle de safety dès que son tir part. Dès que l'adversaire prend le rebond, tu recules protéger l'axe devant ta raquette."
+  },
+  {
+   "mot": "stop the ball",
+   "definition": "Mission prioritaire du défenseur le plus proche du porteur en repli : freiner sa progression et l'orienter vers la touche sans prendre de risque.",
+   "situation": "Dans un match : le meneur adverse remonte le ballon à toute vitesse au milieu du terrain après un rebond. Tu te trouves face à lui autour de ta ligne à trois points : ton objectif est le stop the ball. Sans tenter d'interception risquée, tu recules en le poussant vers la ligne de touche."
+  },
+  {
+   "mot": "couverture arrière",
+   "definition": "Position du ou des extérieurs placés haut pour verrouiller le couloir central et empêcher les passes longues vers le panier en contre-attaque.",
+   "situation": "Imagine : tu partages la couverture arrière avec le meneur lorsque votre pivot tire près du cercle. Le ballon rebondit loin et l'adversaire lance une contre-attaque rapide. Parce que tu as reculé aussitôt dans l'axe central, tu coupes la passe longue vers leur coureur avancé et tu guides tes partenaires à la voix."
+  },
+  {
+   "mot": "faute antisportive",
+   "definition": "Faute grave sanctionnant en FIBA un contact par derrière ou une faute tactique pour stopper une contre-attaque, donnant lancers francs plus possession.",
+   "situation": "Dans un match : un attaquant adverse te dépasse dans le dos en contre-attaque alors qu'aucun coéquipier n'est devant lui pour protéger le cercle. Si tu le retiens par le maillot ou le bras, l'arbitre siffle aussitôt une faute antisportive. Tu sprintes plutôt proprement pour contester son tir sans le retenir."
+  },
+  {
+   "mot": "prises en charge",
+   "definition": "Répartition vocale des attaquants entre défenseurs qui reviennent en repli pour que chacun défende le joueur le plus dangereux sans laisser personne seul.",
+   "situation": "Imagine : l'adversaire arrive vite à trois contre deux et ton ailier revient à toute allure depuis le rebond offensif. Tu cries « Ballon ! » en freinant le porteur vers la touche, puis tu annonces les prises en charge à ton coéquipier : il coupe d'abord le coureur le plus proche du panier."
+  }
+ ],
+ "d14": [
+  {
+   "mot": "remise rapide",
+   "definition": "Remise en jeu effectuée immédiatement derrière la ligne de fond après un panier encaissé pour attaquer une défense encore mal replacée.",
+   "situation": "Dans un match : l'adversaire vient de marquer un panier et commence à célébrer tranquillement. Ton pivot attrape aussitôt la balle qui tombe du filet, passe derrière la ligne de fond et déclenche une remise rapide vers le meneur. Pendant ce temps, tu sprintes déjà dans ton couloir droit pour prendre l'avantage."
+  },
+  {
+   "mot": "pression tout-terrain",
+   "definition": "Défense agressive exercée sur toute la longueur du terrain dès la remise en jeu pour gêner la remontée de balle adverse.",
+   "situation": "Imagine : vous encaissez un panier à trois minutes de la fin et l'adversaire installe une pression tout-terrain pour bloquer votre meneur. Tu viens immédiatement l'aider comme deuxième receveur loin de la ligne de fond. Après un démarquage net vers le ballon, tu reçois proprement pour traverser la ligne médiane sous les 8 secondes."
+  },
+  {
+   "mot": "transition",
+   "definition": "Phase de jeu rapide entre le moment où ton équipe récupère ou remet la balle en jeu et l'installation sur demi-terrain.",
+   "situation": "Dans un match : après un panier encaissé, ton meneur reçoit la remise en jeu côté ballon et remonte en poussant la balle au centre. Tu joues la transition à fond en courant large le long de la touche gauche jusqu'au coin. Tu reçois devant ton défenseur en retard pour un tir en rythme."
+  },
+  {
+   "mot": "démarquage en V",
+   "definition": "Course en deux temps (un pas vers l'intérieur puis sortie explosive vers la balle) pour se libérer d'un défenseur collant sur la remise.",
+   "situation": "Imagine : votre pivot tient le ballon derrière la ligne de fond après un panier encaissé, mais l'adversaire serre de près les extérieurs. Ton meneur étant bloqué, tu exécutes un démarquage en V : un pas appuyé vers la raquette puis un sprint vers la balle loin du coin piège pour recevoir sûrement."
+  },
+  {
+   "mot": "passe vers l'avant",
+   "definition": "Passe envoyée dans la course d'un partenaire parti devant pour gagner du terrain plus vite qu'en dribblant.",
+   "situation": "Dans un match : votre pivot sort la balle en une seconde après un panier encaissé et trouve le meneur côté ballon. Toi, tu as déjà sprinté dans le couloir droit jusqu'à la ligne médiane. Le meneur lève les yeux et t'envoie une passe vers l'avant pour finir avant le repli adverse."
+  },
+  {
+   "mot": "suiveur",
+   "definition": "Joueur qui suit la remontée rapide dans l'axe en deuxième vague après avoir assuré la remise en jeu ou le rebond.",
+   "situation": "Imagine : votre pivot effectue vite la remise en jeu derrière la ligne de fond vers le meneur, puis sprinte à son tour dans l'axe central en suiveur. Comme les défenseurs reculent pour te bloquer sur l'aile droite et bloquer l'ailier à gauche, ton meneur sert le pivot lancé au centre."
+  }
+ ],
+ "d15": [
+  {
+   "mot": "defensive stance",
+   "definition": "Position de base défensive : posture basse, pieds larges, genoux fléchis et dos droit pour glisser vite sans se faire déborder.",
+   "situation": "Dans un match : l'arrière adverse attrape la balle sur l'aile gauche face à toi. Tu adoptes immédiatement ta defensive stance : hanches abaissées, dos droit, une main haute vers le tir et l'autre active près du ballon. Quand il tente un départ explosif, tes jambes fléchies absorbent le premier pas sans faute."
+  },
+  {
+   "mot": "balls of the feet",
+   "definition": "Avant des pieds : zone d'appui sur laquelle repose ton poids en défense, talons légèrement décollés pour réagir instantanément.",
+   "situation": "Imagine : tu défends en haut de la raquette contre un joueur très vif qui enchaîne les feintes de départ. Si tu poses tes talons au sol, tu es battu sur place. En gardant ton poids sur les balls of the feet, tu pousses instantanément sur ton appui opposé dès son démarrage."
+  },
+  {
+   "mot": "defensive slides",
+   "definition": "Pas glissés : déplacements latéraux effectués en posture basse et pieds espacés, sans jamais les croiser ni les coller.",
+   "situation": "Dans un match : l'attaquant part fort en dribble depuis l'aile droite vers l'axe central. Tu enchaînes trois defensive slides rapides en gardant les hanches basses et les pieds larges, sans jamais croiser tes appuis. Tu coupes son chemin vers le cercle et tu le forces à arrêter son dribble près de la touche."
+  },
+  {
+   "mot": "pas glissés",
+   "definition": "Déplacements latéraux rapides en défense où l'on pousse sur le pied opposé sans jamais croiser les jambes ni relever les hanches.",
+   "situation": "Imagine : ton vis-à-vis dribble vers le coin gauche pour se créer un espace de tir. Tu restes fléchi et tu l'accompagnes en pas glissés tout le long de la ligne à trois points. Parce que tu ne te relèves pas pendant ton déplacement, tu gardes toujours ton buste devant ses hanches."
+  },
+  {
+   "mot": "axe central",
+   "definition": "Couloir du milieu du terrain reliant les deux paniers, que le défenseur protège en priorité en orientant le porteur vers les touches.",
+   "situation": "Dans un match : tu défends sur l'arrière adverse sur l'aile droite alors qu'il menace de pénétrer. Tu places ton corps de façon à fermer l'axe central, le couloir le plus dangereux vers le cercle. Obligé de partir côté touche vers la ligne de fond, il se heurte à ton aide intérieure."
+  }
+ ],
+ "d16": [
+  {
+   "mot": "man-to-man defense",
+   "definition": "Défense homme à homme : système où chaque défenseur est responsable d'un attaquant précis tout en restant connecté aux aides collectives.",
+   "situation": "Dans un match : votre équipe défend en man-to-man defense et ton vis-à-vis est l'arrière shooteur adverse. Quand il porte la balle sur l'aile droite, tu fermes l'axe central pour l'orienter vers la touche. Dès qu'il passe en haut de la raquette, tu recules vers le cercle en restant connecté aux aides."
+  },
+  {
+   "mot": "ball-you-man",
+   "definition": "Règle du triangle défensif (ballon-toi-joueur) : se placer en retrait vers le cercle pour voir en même temps le ballon et son attaquant.",
+   "situation": "Imagine : le meneur adverse a la balle en haut de la raquette et ton joueur attend dans le coin droit. Tu appliques le principe ball-you-man en reculant vers la raquette pour former un triangle ouvert. Tu peux ainsi surveiller une pénétration au centre sans jamais perdre ton attaquant de vue."
+  },
+  {
+   "mot": "split-vision",
+   "definition": "Vision périphérique permettant de garder simultanément dans ton champ de vision le porteur de balle et ton propre attaquant sans ballon.",
+   "situation": "Dans un match : tu défends sur l'aile gauche pendant que le ballon est à l'aile opposée. Grâce à ta split-vision, tu gardes une main pointée vers la balle et l'autre vers ton joueur, sans tourner la tête à l'aveugle. Quand ton attaquant amorce une coupe, tu l'interceptes avant la passe."
+  },
+  {
+   "mot": "open stance",
+   "definition": "Posture ouverte face au jeu qui te permet de voir à la fois le ballon et ton adversaire lorsque celui-ci n'a pas la balle.",
+   "situation": "Imagine : ton joueur se trouve dans le coin gauche et le meneur adverse dribble sur l'aile droite. Tu te tiens en open stance, buste orienté vers le terrain, plutôt que dos au ballon. Dès que ton adversaire coupe devant toi vers la raquette, tu coupes sa trajectoire avec ton corps sans te faire surprendre."
+  },
+  {
+   "mot": "jump to the ball",
+   "definition": "Ajustement défensif vif vers le ballon effectué dès que la passe quitte les mains du passeur, avant même sa réception.",
+   "situation": "Dans un match : tu es en haut de la raquette face au meneur adverse qui passe la balle vers ton coéquipier sur l'aile droite. Tu fais immédiatement un jump to the ball pendant le temps de passe en reculant vers la raquette. Quand il tente de couper devant toi, tu lui barres déjà la route."
+  },
+  {
+   "mot": "ball-watching",
+   "definition": "Piège défensif consistant à fixer uniquement le ballon en oubliant son propre joueur, qui en profite pour couper dans ton dos.",
+   "situation": "Imagine : tu défends dans le coin gauche alors que le pivot adverse attaque dos au panier à l'opposé. Tu tombes dans le piège du ball-watching en fixant seulement ses feintes de tir. Pendant ce temps, ton arrière plonge dans ton dos le long de la ligne de fond et reçoit pour marquer seul."
+  }
+ ],
+ "d17": [
+  {
+   "mot": "help line",
+   "definition": "Ligne imaginaire reliant les deux paniers qui coupe le terrain en deux moitiés : le côté du ballon et le côté de l'aide.",
+   "situation": "Dans un match : le meneur adverse remonte côté gauche. Tu visualises la help line qui relie les deux paniers et sépare le terrain en deux. Puisque ton attaquant se trouve dans le coin droit, à l'opposé du ballon, tu quittes la ligne à trois points pour venir poser un pied sur cette ligne centrale."
+  },
+  {
+   "mot": "côté fort",
+   "definition": "Moitié du terrain où se trouve actuellement le ballon, qui demande une défense proche et agressive sur les lignes de passe.",
+   "situation": "Imagine : le meneur adverse passe vers l'ailier à gauche, juste à côté de ton attaquant dans le coin gauche. Vous basculez aussitôt côté fort, à une passe du ballon. Tu montes près de ton joueur sur la ligne à trois points pour contester sa réception ou réduire l'intervalle vers la raquette."
+  },
+  {
+   "mot": "côté faible",
+   "definition": "Moitié du terrain opposée au ballon, où les défenseurs reculent un pied dans la raquette pour protéger le cercle.",
+   "situation": "Dans un match : le ballon est sur l'aile droite et ton vis-à-vis reste dans le coin gauche. Comme tu es côté faible à deux passes du ballon, tu ne restes pas collé à lui. Tu recules un pied dans la raquette, triangle ouvert, prêt à stopper une pénétration ou ressortir vite."
+  },
+  {
+   "mot": "denial",
+   "definition": "Contestation active d'une ligne de passe avec une main et un appui avancés pour empêcher un attaquant à une passe de recevoir facilement.",
+   "situation": "Imagine : le porteur tient la balle en haut de la raquette et ton arrière shooteur essaie de se démarquer à une passe sur l'aile droite. Sur consigne du coach, tu passes en denial : un pied avancé et la main dans la trajectoire de passe. Le porteur hésite et doit renverser de l'autre côté."
+  },
+  {
+   "mot": "skip pass",
+   "definition": "Longue passe transversale qui traverse tout le terrain d'un côté à l'autre en sautant le joueur intermédiaire.",
+   "situation": "Dans un match : tu es côté faible avec un pied dans la raquette pendant que le porteur dribble sur l'aile droite. Soudain, il envoie une longue skip pass par-dessus la défense vers ton attaquant dans le coin gauche. Dès que la balle quitte ses mains, tu sprintes pour sortir contester le tir."
+  },
+  {
+   "mot": "ligne panier-panier",
+   "definition": "Axe central imaginaire reliant les deux cercles, qui sert de repère de placement aux défenseurs côté faible.",
+   "situation": "Imagine : l'attaque fait passer la balle dans le coin droit pendant que ton joueur se tient sur l'aile gauche opposée. Tu quittes complètement ta ligne à trois points pour reculer jusqu'à la ligne panier-panier, un pied dans la peinture. De là, tu coupes facilement toute pénétration venant de la droite."
+  }
+ ],
+ "d18": [
+  {
+   "mot": "help and recover",
+   "definition": "Principe collectif consistant à quitter son joueur pour aider un coéquipier battu en dribble, puis revenir vite sur son attaquant dès la passe.",
+   "situation": "Dans un match : le meneur adverse déborde ton partenaire en haut de la raquette pendant que tu défends sur l'aile droite. Tu appliques le help and recover : tu fais un pas franc pour couper son chemin, tu cries « Aide ! », puis dès qu'il ressort vers ton joueur, tu sprintes en récupération."
+  },
+  {
+   "mot": "aide franche",
+   "definition": "Intervention complète d'un défenseur côté faible qui vient stopper le dribbleur battu devant la raquette au prix d'une rotation collective.",
+   "situation": "Imagine : tu es côté faible avec un pied dans la raquette quand l'ailier adverse bat complètement son défenseur vers le panier. Ce n'est plus le moment d'hésiter : tu déclenches une aide franche devant la raquette en criant « Aide ! ». Tu stoppes son double-pas pendant que ton partenaire couvre derrière toi."
+  },
+  {
+   "mot": "stunt",
+   "definition": "Feinte d'aide : pas vif et agressif vers un porteur qui pénètre pour le faire hésiter, suivi d'un retour immédiat sur un shooteur proche.",
+   "situation": "Dans un match : tu défends un bon tireur sur l'aile droite, à une passe du meneur adverse qui pénètre dans l'axe. Tu évites d'abandonner ton shooteur totalement seul : tu fais un stunt vif vers le couloir de dribble, bras ouverts, puis tu ressors aussitôt sur ton joueur pour interdire le tir."
+  },
+  {
+   "mot": "rotation",
+   "definition": "Mouvement coordonné où les autres défenseurs coulissent ensemble pour couvrir le joueur laissé libre par celui qui vient d'aider.",
+   "situation": "Imagine : votre ailier quitte le côté faible pour une aide franche sous le cercle, laissant un attaquant seul dans le coin gauche. Aussitôt, tu déclenches la rotation depuis l'aile gauche en glissant vers le coin pour contester le tir sur la passe ressortie, pendant qu'un partenaire couvre ton joueur."
+  },
+  {
+   "mot": "extra pass",
+   "definition": "Passe supplémentaire rapide qu'utilise l'attaque pour punir une récupération défensive trop lente entre deux extérieurs.",
+   "situation": "Dans un match : tu viens d'aider dans l'axe puis tu sprintes en récupération vers l'ailier sur l'aile droite. Comme tu arrives un peu tard sur lui, tu l'obliges à refuser le tir, mais il enchaîne aussitôt une extra pass vers le coin droit. L'attaque profite de ce décalage pour marquer ouvert."
+  },
+  {
+   "mot": "côté faible",
+   "definition": "Moitié du terrain opposée au ballon, d'où partent généralement les aides profondes pour protéger la raquette.",
+   "situation": "Imagine : le jeu adverse se déroule côté droit et ton adversaire attend sur l'aile gauche, côté faible. Placé avec un pied dans la raquette et le regard ouvert, tu vois l'attaquant battre son défenseur le long de la ligne de fond. Tu es idéalement placé pour venir fermer l'accès au cercle."
+  }
+ ],
+ "d19": [
+  {
+   "mot": "close-out",
+   "definition": "Sortie défensive contrôlée depuis une position d'aide vers un tireur qui reçoit la balle sur le périmètre (en français : sortie défensive).",
+   "situation": "Dans un match : tu aides dans la raquette pendant que l'attaquant renverse le ballon vers ton shooteur dans le coin gauche. Tu déclenches ton close-out dès que la passe est en l'air : tu sprintes fort d'abord, puis tu freines bas devant lui main haute pour empêcher à la fois tir et dribble."
+  },
+  {
+   "mot": "chop your feet",
+   "definition": "Petits pas très rapides et bruyants sur la fin de la sortie défensive pour casser ton élan et retrouver un équilibre bas.",
+   "situation": "Imagine : tu sprintes depuis le cœur de la raquette vers l'arrière adverse qui reçoit la balle sur l'aile droite. À deux mètres de lui, tu baisses tes hanches et tu fais un chop your feet rapide pour freiner ton élan. Grâce à ces petits appuis, tu restes devant lui s'il démarre en dribble."
+  },
+  {
+   "mot": "high hand",
+   "definition": "Main levée bien haute devant les yeux du tireur en fin de sortie défensive pour gêner sa visée sans sauter dans le vide.",
+   "situation": "Dans un match : tu arrives en close-out sur un fort tireur à trois points dans le coin droit. Après avoir freiné bas, tu tends une high hand devant son visage sans décoller les pieds du sol. Il hésite à tirer, ne peut pas te feinter, et se retrouve obligé de poser un dribble."
+  },
+  {
+   "mot": "landing space",
+   "definition": "Zone d'atterrissage au sol dont le tireur a besoin pour retomber en sécurité après son saut, qu'il est interdit d'envahir.",
+   "situation": "Imagine : tu arrives un peu en retard sur l'arrière adverse qui déclenche déjà son tir à trois points sur l'aile gauche. Tu lèves le bras droit vers le haut, mais tu arrêtes tes pieds avant de toucher son landing space. Il retombe sans contact et tu lui évites trois lancers francs cadeaux."
+  },
+  {
+   "mot": "fly-by",
+   "definition": "Erreur où le défenseur saute ou sprinte trop fort sur une feinte de tir et passe hors de contrôle à côté de l'attaquant.",
+   "situation": "Dans un match : ton shooteur reçoit dans le coin droit et lève à peine le ballon pour feinter le tir. Si tu sautes vers lui, tu pars en fly-by et tu lui offres un boulevard vers le cercle. Tu restes au sol sur tes petits pas d'équilibre et tu le contiens en glissant."
+  },
+  {
+   "mot": "côté faible",
+   "definition": "Moitié du terrain opposée au ballon, point de départ fréquent des sorties défensives longues après un renversement.",
+   "situation": "Imagine : le meneur adverse pénètre à gauche pendant que tu surveilles la peinture depuis le côté faible. Quand il renverse par une longue passe vers ton joueur dans le coin droit, tu as beaucoup de distance à couvrir. Tu exploses en sprint dès que la balle quitte ses mains pour arriver à temps."
+  }
+ ],
+ "d20": [
+  {
+   "mot": "box-out",
+   "definition": "Écran de retard : prise de contact propre suivie d'un pivot pour placer ton dos entre ton attaquant et le cercle au départ du tir.",
+   "situation": "Dans un match : le meneur adverse tire en haut de la raquette alors que tu défends l'arrière sur l'aile droite. Au cri « Tir ! », tu cherches d'abord ton joueur avant la balle, tu établis un contact propre et tu pivotes en box-out dos à lui. Il reste bloqué et tu captes le rebond."
+  },
+  {
+   "mot": "crash the glass",
+   "definition": "Expression anglaise désignant le fait d'aller attaquer fort les rebonds des deux côtés du terrain.",
+   "situation": "Imagine : l'équipe adverse envoie deux grands intérieurs et son ailier côté faible pour faire un crash the glass agressif sur chaque tir. Comme arrière dans le coin gauche, tu ne te laisses pas surprendre : dès que le tir part, tu bloques solidement ton vis-à-vis en périphérie pour lui interdire l'accès au cercle."
+  },
+  {
+   "mot": "outlet pass",
+   "definition": "Passe de relance envoyée par le rebondeur vers un extérieur démarqué sur le côté pour lancer immédiatement la contre-attaque.",
+   "situation": "Dans un match : ton pivot capte le rebond défensif à deux mains et protège la balle sous son menton. Dès que tu vois qu'il contrôle le ballon, tu t'écartes vite vers la ligne de touche droite. Il t'envoie aussitôt une outlet pass nette et tu lances le jeu rapide dans le couloir."
+  },
+  {
+   "mot": "claquette",
+   "definition": "Action d'un attaquant qui saute récupérer un rebond offensif en l'air pour le renvoyer directement dans le panier en une touche.",
+   "situation": "Imagine : tu défends sur l'arrière adverse sur l'aile gauche quand un tir est pris à l'opposé. Si tu regardes voler le ballon sans le bloquer, il va sprinter dans ton dos pour marquer une claquette facile. En le trouvant d'abord pour poser ton écran de retard, tu lui coupes tout élan."
+  },
+  {
+   "mot": "rebonds longs",
+   "definition": "Rebonds issus de tirs lointains ou à trois points qui rebondissent loin de la raquette, dans la zone des extérieurs.",
+   "situation": "Dans un match : l'ailier adverse prend un tir à trois points depuis le coin gauche. Tu es placé sur l'aile droite et tu bloques ton vis-à-vis sans te faire aspirer sous le cercle. Comme souvent sur les tirs extérieurs, la balle produit un de ces rebonds longs : tu le récupères à cinq mètres."
+  },
+  {
+   "mot": "point haut",
+   "definition": "Moment le plus élevé de ton saut où tu vas attraper le rebond à deux mains au lieu d'attendre qu'il retombe.",
+   "situation": "Imagine : tu as bloqué ton attaquant derrière toi sur l'aile gauche après un tir lointain. Le ballon rebondit vers la ligne des lancers francs. Au lieu d'attendre immobile que la balle descende, tu pousses sur tes jambes et tu vas l'arracher à deux mains au point haut avant de la protéger sous le menton."
+  }
+ ],
+ "d21": [
+  {
+   "mot": "pick and roll",
+   "definition": "Action où un attaquant pose un écran sur le défenseur du porteur de balle avant de plonger vers le cercle.",
+   "situation": "Dans un match : l'arrière et le pivot adverses jouent un pick and roll sur l'aile droite. Ton pivot t'annonce tôt « Écran gauche ! » pour te prévenir de l'obstacle derrière toi. Tu baisses tes hanches pour éviter le choc de face et choisir tout de suite de passer dessus ou dessous selon son tir."
+  },
+  {
+   "mot": "go over",
+   "definition": "Choix défensif consistant à contourner l'écran par-dessus, entre le poseur et le porteur, pour interdire un tir ouvert à un bon shooteur.",
+   "situation": "Imagine : tu défends sur un excellent tireur à trois points qui reçoit un écran en haut de la raquette. Tu choisis de faire go over : tu passes ton pied intérieur devant le poseur et tu te colles à la hanche du porteur. Il ne peut pas tirer et doit forcer sa pénétration."
+  },
+  {
+   "mot": "go under",
+   "definition": "Choix défensif consistant à glisser derrière le poseur d'écran, côté panier, face à un porteur maladroit au tir mais rapide en dribble.",
+   "situation": "Dans un match : ton adversaire est un dribbleur très vif mais peu dangereux derrière l'arc. Quand son pivot lui pose un écran sur l'aile gauche, tu décides de faire go under : tu glisses vite derrière le dos du pivot, côté raquette, et tu lui coupes son chemin vers le panier."
+  },
+  {
+   "mot": "skinny up",
+   "definition": "Technique consistant à tourner les épaules de profil pour se faire mince et se faufiler entre le poseur d'écran et le porteur.",
+   "situation": "Imagine : ton pivot crie « Écran droite ! » pendant que tu presses un shooteur en haut de la raquette. Pour passer au-dessus sans heurter le poseur de plein fouet, tu fais un skinny up : tu tournes tes épaules de profil, hanches basses, et tu glisses dans l'espace étroit pour recoller au porteur."
+  },
+  {
+   "mot": "trail",
+   "definition": "Poursuite collée sur la hanche d'un tireur qui contourne un écran sans ballon pour l'empêcher de tirer proprement à la réception.",
+   "situation": "Dans un match : ton arrière court depuis le coin gauche vers l'aile en passant derrière un écran de son ailier fort. Pour lui interdire un tir en réception facile, tu le suis en trail, collé sur sa hanche extérieure à travers l'écran. Ta pression constante l'empêche de trouver son rythme."
+  },
+  {
+   "mot": "écrans croisés",
+   "definition": "Écrans posés en diagonale ou en opposition dans le jeu sans ballon, notamment vers les coins, demandant une communication rapide entre défenseurs.",
+   "situation": "Imagine : l'ailier adverse coupe vers le coin droit en profitant des écrans croisés posés par ses coéquipiers près de la raquette. Comme tu vois l'action arriver depuis l'aile, tu cries tôt pour prévenir ton ailier. Il se fait mince, garde la même lecture dessus ou dessous, et évite le choc."
+  }
+ ],
+ "d22": [
+  {
+   "mot": "screen left/right",
+   "definition": "Annonce « Écran gauche ! » ou « Écran droite ! » criée tôt par le défenseur du poseur pour situer un obstacle invisible.",
+   "situation": "Dans un match : tu presses le meneur adverse en haut de la raquette et son pivot monte dans ton dos pour poser un écran. Tu ne peux pas le voir arriver, mais ton pivot crie très tôt « Écran droite ! » (screen left/right). Prévenu une seconde avant le contact, tu passes proprement au-dessus."
+  },
+  {
+   "mot": "switch",
+   "definition": "Annonce « Changement ! » lorsque deux défenseurs décident d'échanger immédiatement leurs attaquants respectifs sur un écran.",
+   "situation": "Imagine : tu défends un shooteur sur l'aile gauche quand ton ailier crie fort « Changement ! » (switch) à l'arrivée d'un écran entre extérieurs. Au lieu de lutter pour contourner le poseur, tu reprends aussitôt le joueur qui vient de poser l'écran tandis que ton coéquipier sort devant le porteur."
+  },
+  {
+   "mot": "écrans aveugles",
+   "definition": "Écrans posés dans le dos d'un défenseur qui ne peut pas les voir arriver et dépend de la voix de ses coéquipiers.",
+   "situation": "Dans un match : tu es côté faible sur l'aile gauche avec tout le terrain devant toi. Tu vois le pivot adverse remonter dans le dos de votre meneur pour lui poser un de ces écrans aveugles. Tu cries aussitôt le côté de l'écran : ton meneur évite le choc et garde son joueur."
+  },
+  {
+   "mot": "prises en charge",
+   "definition": "Annonces rapides entre coéquipiers pour répartir qui défend quel attaquant pendant le repli ou après une rotation.",
+   "situation": "Imagine : après un tir manqué, l'adversaire part vite en contre-attaque et tu es déjà replié autour de la raquette. Tu prends le porteur en criant « Ballon ! », puis tu cries les prises en charge aux partenaires qui sprintent derrière toi. Personne ne court à deux sur le même joueur."
+  },
+  {
+   "mot": "repli défensif",
+   "definition": "Course immédiate de retour vers votre panier après un tir ou une perte de balle pour stopper la contre-attaque adverse.",
+   "situation": "Dans un match : ton équipe perd la balle sur l'aile droite et l'adversaire relance fort vers le milieu. Dès le début de ton repli défensif, tu parles fort avec le meneur pour signaler qui stoppe le ballon et qui protège la raquette. Grâce à vos cris précoces, aucun adversaire ne file seul."
+  }
+ ],
+ "d23": [
+  {
+   "mot": "trail",
+   "definition": "Action de chasser un tireur en restant collé sur sa hanche extérieure à travers les écrans pour gêner la passe et le tir.",
+   "situation": "Dans un match : l'arrière adverse part du coin droit et contourne un écran de son pivot pour remonter sur l'aile. Tu ne le lâches pas d'une semelle : tu le suis en trail sur sa hanche avec une main haute. Ce marquage serré complique la passe et l'empêche de tirer en rythme."
+  },
+  {
+   "mot": "catch-and-shoot",
+   "definition": "Tir déclenché en une fraction de seconde dès la réception de la passe, arme principale de l'arrière shooteur.",
+   "situation": "Imagine : tu surveilles le meilleur tireur adverse qui adore sortir des écrans sur l'aile gauche pour un catch-and-shoot instantané. Avant même qu'il attrape la balle, tu contestes sa ligne de passe et tu lui colles la hanche. Privé de confort à la réception, il est obligé de poser un dribble."
+  },
+  {
+   "mot": "landing space",
+   "definition": "Espace au sol dont le tireur a besoin pour retomber après son saut ; y mettre les pieds entraîne une faute à trois lancers.",
+   "situation": "Dans un match : l'arrière adverse réussit à armer un tir à trois points dans le coin droit malgré ta poursuite. Tu sautes droit vers le haut, main devant ses yeux, mais tu veilles à rester loin de son landing space. Tu gênes son tir proprement sans lui offrir trois lancers francs faciles."
+  },
+  {
+   "mot": "close-outs",
+   "definition": "Courses de rattrapage contrôlées effectuées vers un tireur qui reçoit la balle loin du panier, en freinant bas avec une main haute.",
+   "situation": "Imagine : le meneur adverse attaque la raquette et tu aides légèrement depuis le côté faible avant qu'il ne renverse vers ton shooteur sur l'aile gauche. Tu enchaînes tes close-outs avec discipline : sprint au départ, petits pas pour freiner et main haute. Il ne peut ni tirer ouvert ni te déborder."
+  },
+  {
+   "mot": "stunt",
+   "definition": "Feinte d'aide rapide vers un dribbleur qui pénètre, suivie d'un retour immédiat sur ton shooteur situé à une passe côté fort.",
+   "situation": "Dans un match : tu défends l'arrière adverse sur l'aile droite alors que leur meneur pénètre depuis le haut de la raquette. Tu n'abandonnes surtout pas ton shooteur tout seul : tu fais un stunt agressif d'un pas vers le porteur pour le ralentir, puis tu reviens aussitôt contester sur l'aile."
+  },
+  {
+   "mot": "écrans croisés",
+   "definition": "Écrans posés en croisant deux déplacements sans ballon vers les ailes ou les coins pour libérer un tireur.",
+   "situation": "Imagine : l'arrière et l'ailier adverses utilisent des écrans croisés sous le panier pour envoyer leur shooteur libre dans le coin gauche. Parce que tu communiques vite avec ton ailier et que tu restes vigilant avant même la passe, tu passes au-dessus de l'obstacle et tu coupes son appel."
+  }
+ ],
+ "d24": [
+  {
+   "mot": "shot clock",
+   "definition": "Horloge des tirs donnant 24 secondes à l'attaque pour tenter un tir touchant l'anneau (14 secondes après un rebond offensif).",
+   "situation": "Dans un match : vous faites bien circuler le ballon autour de l'arc, mais tu jettes un œil rapide à la shot clock au-dessus du panneau. Il ne reste que quatre secondes. Placé sur l'aile droite, tu fixes ton défenseur d'un pas et tu déclenches un tir équilibré avant la sirène."
+  },
+  {
+   "mot": "backcourt",
+   "definition": "Zone arrière : moitié de terrain où se trouve le panier que ton équipe défend, à quitter en moins de 8 secondes.",
+   "situation": "Imagine : tu reçois la remise en jeu dans ton backcourt, près de votre raquette, face à une presse tout-terrain. Tu remontes la balle rapidement en dribble avec ton meneur et tu surveilles le décompte. À six secondes écoulées, tu franchis complètement la ligne médiane avec tes deux pieds et le ballon."
+  },
+  {
+   "mot": "frontcourt",
+   "definition": "Zone avant : moitié offensive du terrain où se trouve le panier adverse que ton équipe attaque.",
+   "situation": "Dans un match : ton meneur lutte contre deux défenseurs près de la ligne médiane alors que l'horloge des 8 secondes file vite. Tu fais un appel net déjà installé avec tes deux pieds dans le frontcourt. Dès que tu attrapes sa passe devant toi, la balle est officiellement entrée en zone avant."
+  },
+  {
+   "mot": "closely guarded",
+   "definition": "Situation où tu tiens le ballon à l'arrêt avec un défenseur actif à moins d'un mètre, déclenchant un décompte de 5 secondes.",
+   "situation": "Imagine : tu reçois la balle sur l'aile gauche et tu arrêtes ton dribble sans voir d'option simple, pendant que ton défenseur te colle à moins d'un mètre. Comme tu es closely guarded, l'arbitre commence le compte des cinq secondes. Tu pivotes bas, tu gardes le ballon protégé et tu passes à quatre secondes."
+  },
+  {
+   "mot": "throw-in",
+   "definition": "Remise en jeu effectuée depuis la touche ou la ligne de fond, pour laquelle le passeur dispose de 5 secondes maximum.",
+   "situation": "Dans un match : ton pivot tient le ballon sur la ligne de touche côté droit pour effectuer le throw-in. Les défenseurs bloquent les lignes de passe et l'arbitre compte déjà trois secondes. Tu réalises vite un démarquage en V depuis l'aile droite pour lui offrir une passe sûre avant les cinq secondes."
+  },
+  {
+   "mot": "pivot foot",
+   "definition": "Pied de pivot : pied ancré au sol après ton arrêt, qui ne doit pas décoller avant que le ballon quitte ta main au dribble.",
+   "situation": "Imagine : tu attrapes une passe sur l'aile droite en arrêt alterné, pied gauche posé le premier comme pivot foot. Tu fais une feinte de départ avec le pied droit, puis tu veux attaquer la raquette. Tu veilles à lâcher d'abord le ballon vers le sol avant de lever ton pied gauche."
+  },
+  {
+   "mot": "traveling",
+   "definition": "Marcher : violation sifflée quand tu décolles ton pied de pivot avant de lâcher le ballon au premier dribble, ou que tu fais trop de pas.",
+   "situation": "Dans un match : tu es dans le coin droit en triple menace et tu vois une ouverture vers la ligne de fond. Dans la précipitation, tu lèves ton pied de pivot une fraction de seconde avant que le ballon quitte tes mains. L'arbitre siffle aussitôt traveling et vous perdez la possession."
+  }
+ ],
+ "d25": [
+  {
+   "mot": "cylinder principle",
+   "definition": "Principe du cylindre : espace vertical imaginaire au-dessus de tes appuis dans lequel tu as le droit de tenir ta place en défense.",
+   "situation": "Dans un match : un attaquant pénètre fort depuis l'aile droite vers toi, déjà arrêté pieds au sol devant la raquette. Tu gardes tes bras et tes mains à l'intérieur de ton cylinder principle sans tendre les coudes en avant. Quand il te percute dans le buste, tu tiens ta place sans faute."
+  },
+  {
+   "mot": "verticality",
+   "definition": "Verticalité : règle qui protège le défenseur sautant droit vers le haut, bras tendus au-dessus de son corps, pour contester un tir.",
+   "situation": "Imagine : l'ailier adverse pénètre dans la peinture et déclenche un tir près du cercle devant toi. Au lieu de rabaisser les bras sur ses mains, tu plantes tes deux pieds et tu sautes en verticality, droit vers le plafond. Il tire gêné au-dessus de tes bras sans que l'arbitre ne siffle faute."
+  },
+  {
+   "mot": "foul trouble",
+   "definition": "Situation dangereuse où tu cumules trop de fautes personnelles tôt dans le match (par exemple deux au premier quart-temps), risquant l'élimination à cinq.",
+   "situation": "Dans un match : tu commets déjà deux fautes dès le premier quart-temps en aidant trop tard sur l'aile gauche. En foul trouble, le coach te demande de défendre avec discipline sans mordre aux feintes ni risquer d'interception loin du cercle. Tu restes vertical sur tes appuis jusqu'à la mi-temps."
+  },
+  {
+   "mot": "team foul penalty",
+   "definition": "Pénalité d'équipe : dès la cinquième faute d'équipe dans un quart-temps, toute faute défensive hors action de tir offre deux lancers francs adverses.",
+   "situation": "Imagine : votre équipe vient de commettre sa quatrième faute du quart-temps et entre donc en team foul penalty. Tu défends loin du panier à huit mètres sur le porteur adverse. Tu évites absolument de poser les mains sur sa hanche : le moindre contact hors tir lui offrirait deux lancers francs gratuits."
+  },
+  {
+   "mot": "unsportsmanlike foul",
+   "definition": "Faute antisportive : sanction sévère (lancers francs plus possession) donnée notamment pour une faute tactique qui coupe une transition ou un contact par derrière.",
+   "situation": "Dans un match : ton équipe perd le ballon en haut de la raquette et l'arrière adverse file seul en contre-attaque. Même si tu arrives de côté, ne le retiens surtout pas pour stopper le jeu, car en règles FIBA c'est une unsportsmanlike foul. Tu sprintes pour contester proprement son double-pas."
+  },
+  {
+   "mot": "zone d'atterrissage",
+   "definition": "Espace au sol nécessaire au tireur pour retomber sans danger après son saut, qu'il est strictement interdit d'envahir en défense.",
+   "situation": "Imagine : tu sors vite sur l'aile droite pour contester un tir à trois points de ton adversaire direct. Si tu laisses avancer ton pied sous ses chaussures pendant qu'il est en l'air, tu envahis sa zone d'atterrissage. Tu freines devant lui et tu protèges ainsi sa cheville et ton compteur de fautes."
+  }
+ ],
+ "d26": [
+  {
+   "mot": "pace",
+   "definition": "Rythme par possession choisi par l'équipe : accélérer le jeu quand on est mené ou allonger les attaques quand on mène.",
+   "situation": "Dans un match : votre équipe mène de cinq points à deux minutes de la fin. Le meneur calme le pace en remontant tranquillement et vous faites circuler la balle d'une aile à l'autre pour user l'horloge des 24 secondes. Tu refuses un tir rapide sur l'aile droite pour garder ce contrôle."
+  },
+  {
+   "mot": "tempo",
+   "definition": "Allure et cadence générale imposées au match par une équipe, entre jeu rapide en transition et attaques posées sur demi-terrain.",
+   "situation": "Imagine : vous êtes menés de six points à quatre minutes de la fin et l'adversaire cherche à ralentir chaque possession. En tant qu'arrière, tu donnes du tempo dès le rebond en sprintant dans ton couloir droit et en poussant la remise rapide. Cette accélération vous offre deux paniers faciles."
+  },
+  {
+   "mot": "2-for-1",
+   "definition": "« Deux pour un » : tactique vers 30–35 secondes de la fin d'un quart-temps consistant à tirer vite pour récupérer la toute dernière possession.",
+   "situation": "Dans un match : il reste trente-trois secondes à la fin du troisième quart-temps quand ton meneur remonte la balle. Pour jouer le 2-for-1, tu te démarques vite sur l'aile gauche et tu prends un bon tir équilibré à vingt-six secondes. Même si l'adversaire attaque ensuite, il vous reste une ultime possession."
+  },
+  {
+   "mot": "frontcourt throw-in",
+   "definition": "Règle FIBA dans les deux dernières minutes : après un temps-mort sur remise en jeu en zone arrière, le coach peut avancer la remise en zone avant.",
+   "situation": "Imagine : vous êtes menés de deux points à huit secondes de la fin et vous captez le rebond défensif. Votre coach prend un temps-mort et choisit la règle du frontcourt throw-in avec 14 secondes à l'horloge des tirs. Tu te démarques sur l'aile droite près du panier adverse pour le tir égalisateur."
+  },
+  {
+   "mot": "faute au sol",
+   "definition": "Faute commise avant que l'attaquant ne commence son geste de tir, utilisée parfois sur consigne du coach à +3 points en fin de match.",
+   "situation": "Dans un match : vous menez de trois points à cinq secondes de la fin et le coach demande au temps-mort de faire une faute au sol si possible. Sur la remise en jeu adverse, tu joues le ballon au moment où le meneur attrape la balle en dribble avant qu'il ne puisse armer un trois points."
+  },
+  {
+   "mot": "faute antisportive",
+   "definition": "Faute sifflée en FIBA si tu commets une faute tactique sans jouer le ballon après une remise en jeu en fin de match.",
+   "situation": "Imagine : vous menez de trois points à la fin du quatrième quart-temps et le coach demande de faire faute avant le tir. Si tu attrapes simplement le bras de l'adversaire sans jouer le ballon dès la remise en jeu, l'arbitre siffle une faute antisportive. Tu joues donc proprement la balle."
+  }
+ ],
+ "d27": [
+  {
+   "mot": "shooting guard",
+   "definition": "Arrière (poste n°2) : joueur extérieur polyvalent qui menace au tir de loin, bouge sans ballon, épaule le meneur et défend les shooteurs.",
+   "situation": "Dans un match : ton équipe a besoin de souffle en attaque face à une défense resserrée dans la raquette. Dans ton rôle complet de shooting guard, tu maintiens ton écartement dans le coin gauche, tu soulages le meneur sur la remontée de balle puis tu verrouilles le meilleur tireur adverse."
+  },
+  {
+   "mot": "safety",
+   "definition": "Rôle de sécurité arrière assumé avec le meneur au départ d'un tir pour protéger le couloir central et empêcher la contre-attaque.",
+   "situation": "Imagine : tu te tiens en haut de la raquette pendant que ton ailier fort tente un tir près du cercle. Fidèle à ton rôle de safety, tu recules aussitôt vers la ligne médiane dès que le ballon quitte ses mains. Quand l'adversaire prend le rebond, tu casses déjà leur contre-attaque."
+  },
+  {
+   "mot": "close-outs",
+   "definition": "Sorties défensives contrôlées répétées tout au long du match pour revenir vite contester les tireurs sans te faire déborder.",
+   "situation": "Dans un match : ton vis-à-vis shooteur se place dans le coin droit pendant que l'attaque adverse pénètre côté opposé. Tu aides un pas vers la peinture puis tu enchaînes tes close-outs sur chaque renversement. En freinant bas avec ta main haute, tu l'empêches de prendre le moindre tir ouvert."
+  },
+  {
+   "mot": "body language",
+   "definition": "Langage corporel : attitude visible (tête haute, énergie, encouragements) qui montre ta concentration et influence le moral de tes quatre coéquipiers.",
+   "situation": "Imagine : tu viens de rater deux tirs ouverts d'affilée sur l'aile gauche et tu sens la frustration monter. Tu soignes ton body language : tu gardes la tête haute, tu tapes dans les mains de ton meneur et tu sprintes aussitôt en repli défensif. Ton énergie garde toute l'équipe confiante."
+  },
+  {
+   "mot": "pied haut",
+   "definition": "Pied le plus avancé du défenseur face à toi, qu'il faut lire à la réception pour attaquer en ligne droite de ce côté.",
+   "situation": "Dans un match : tu reçois une passe sur l'aile droite et ton défenseur sort fort sur toi avec son pied gauche très avancé. Tu identifies aussitôt ce pied haut en une demi-seconde. Comme il lui faudra plus de temps pour pivoter de ce côté, tu le débordes droit vers la raquette."
+  },
+  {
+   "mot": "passe supplémentaire",
+   "definition": "Passe rapide vers un partenaire encore mieux démarqué lorsqu'un défenseur arrive vite pour contester ton propre tir (extra pass).",
+   "situation": "Imagine : le meneur pénètre dans l'axe et te ressort la balle sur l'aile gauche, mais le défenseur du coin court déjà vers toi pour contester. Sans hésiter, tu fais la passe supplémentaire vers ton ailier laissé totalement seul dans le coin gauche. Il tire en équilibre sans pression."
+  }
+ ],
+ "d28": [
+  {
+   "mot": "positionless",
+   "definition": "Basket sans poste figé où chaque extérieur sait adapter sa zone et ses priorités selon les coéquipiers présents sur le terrain.",
+   "situation": "Dans un match : deux arrières et aucun meneur de métier sont sur le terrain avec toi après les remplacements. Dans cet esprit positionless, tu n'attends pas dans un coin : tu prends naturellement la balle en haut de la raquette pour organiser l'attaque pendant que l'autre arrière étire l'aile."
+  },
+  {
+   "mot": "combo guard",
+   "definition": "Arrière-meneur : joueur extérieur capable d'alterner naturellement entre le poste de meneur (n°1) et celui d'arrière (n°2) selon les besoins.",
+   "situation": "Imagine : ton meneur sort pour souffler et ton coach envoie un autre tireur sur le parquet à ta place à l'aile. Tu bascules aussitôt en combo guard : tu remontes le ballon sous les 8 secondes, tu annonces le lancement en haut de la raquette, puis tu te replaces ensuite pour tirer."
+  },
+  {
+   "mot": "3-and-D",
+   "definition": "Profil d'ailier ou d'arrière polyvalent qui combine adresse au tir à trois points (3) et défense solide sur le périmètre (D).",
+   "situation": "Dans un match : tu te retrouves sur le terrain avec deux meneurs rapides qui aiment attaquer la raquette. Tu glisses alors en ailier 3-and-D dans le coin côté faible : tu verrouilles le meilleur extérieur adverse en défense, puis en attaque tu sanctionnes à trois points sur les passes ressorties."
+  },
+  {
+   "mot": "catch-and-shoot",
+   "definition": "Tir déclenché directement dès la réception d'une passe, sans dribbler, qui reste la base de ton danger en tant qu'arrière.",
+   "situation": "Imagine : même quand tu joues aux côtés de deux meneurs sur l'aile ou dans le coin gauche, ton socle reste ton catch-and-shoot. Dès que l'un d'eux attire l'aide dans la raquette et te ressort le ballon derrière l'arc, tu prépares tes pieds avant la passe et tu tires dans le rythme."
+  },
+  {
+   "mot": "côté faible",
+   "definition": "Moitié du terrain opposée au ballon, zone privilégiée de l'ailier pour couper au cercle, écarter le jeu ou attaquer le rebond.",
+   "situation": "Dans un match : en jouant ailier n°3 avec deux autres extérieurs, tu te places sur le coin gauche, côté faible, pendant que le ballon est à droite. Tu profites de ce placement pour couper fort au cercle quand ton défenseur tourne la tête, ou batailler au rebond offensif."
+  },
+  {
+   "mot": "côté aide",
+   "definition": "Côté opposé au ballon en défense, où le joueur recule un pied dans la raquette pour aider le collectif et parler fort.",
+   "situation": "Imagine : tu glisses au poste d'ailier sur cette séquence et le ballon adverse descend sur l'aile droite. Tu te places donc côté aide, un pied dans la raquette, avec tout le terrain devant tes yeux. Tu annonces les écrans à voix haute et tu restes prêt à aider près du cercle."
+  }
+ ]
+}

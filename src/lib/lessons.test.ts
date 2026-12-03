@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { LEVELS, loadLessons, loadPractice } from "./lessons";
+import { findWord, LEVELS, loadLessons, loadPractice, loadVocab } from "./lessons";
 import { resolve } from "./practice";
 
 describe("leçons de stratégie", () => {
@@ -35,6 +35,20 @@ describe("leçons de stratégie", () => {
             for (const r of [e.reponse, ...(e.autres ?? [])]) for (const p of r) expect(resolve(p), at).toBeTruthy();
           }
         }
+      }
+    }
+  });
+
+  it("ont 4 à 7 mots de vocabulaire par leçon, tous présents dans le texte", async () => {
+    const [all, vocab] = [await loadLessons(), await loadVocab()];
+    for (const l of all) {
+      const list = vocab[l.id];
+      expect(list?.length, l.id).toBeGreaterThanOrEqual(4);
+      expect(list.length, l.id).toBeLessThanOrEqual(7);
+      const texts = [...l.sections.map((s) => s.texte), ...Object.values(l.postes), ...l.erreurs, ...l.retenir];
+      for (const v of list) {
+        expect(v.definition && v.situation, `${l.id} ${v.mot}`).toBeTruthy();
+        expect(texts.some((t) => findWord(t, v.mot) >= 0), `${l.id} « ${v.mot} »`).toBe(true);
       }
     }
   });

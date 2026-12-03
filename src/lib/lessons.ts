@@ -63,3 +63,26 @@ export function loadPractice(): Promise<Record<string, Exercise[]>> {
   practiceCache ??= Promise.all(PRACTICE.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
   return practiceCache;
 }
+
+export interface VocabEntry { mot: string; definition: string; situation: string }
+const VOCAB: (() => Promise<{ default: Record<string, VocabEntry[]> }>)[] = [
+  () => import("../data/lessons/vocab-debutant.json") as never,
+  () => import("../data/lessons/vocab-intermediaire.json") as never,
+  () => import("../data/lessons/vocab-pro.json") as never,
+];
+let vocabCache: Promise<Record<string, VocabEntry[]>> | null = null;
+/** Vocabulaire difficile par id de leçon (définition courte + situation explicative), chargé à la demande. */
+export function loadVocab(): Promise<Record<string, VocabEntry[]>> {
+  vocabCache ??= Promise.all(VOCAB.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
+  return vocabCache;
+}
+
+const isLetter = (c: string | undefined) => c !== undefined && /[\p{L}\p{N}]/u.test(c);
+/** Position de la première occurrence de `mot` comme mot entier (sans lookbehind, pour les anciens iOS). */
+export function findWord(text: string, mot: string): number {
+  const t = text.toLowerCase(), m = mot.toLowerCase();
+  for (let i = t.indexOf(m); i >= 0; i = t.indexOf(m, i + 1)) {
+    if (!isLetter(t[i - 1]) && !isLetter(t[i + m.length])) return i;
+  }
+  return -1;
+}
