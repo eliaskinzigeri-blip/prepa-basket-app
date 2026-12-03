@@ -8,6 +8,7 @@ import { EmailConfirmed } from "./screens/EmailConfirmed";
 import { Spinner } from "./components/ui";
 import { ErrorBoundary } from "./components/ErrorBoundary";
 import { ActiveWorkoutBar } from "./components/ActiveWorkoutBar";
+import { isNative } from "./native";
 
 // Écrans secondaires et vues caméra chargés à la demande (MediaPipe ne pèse que là où il sert).
 const Onboarding = lazy(() => import("./screens/onboarding/Onboarding"));
@@ -56,6 +57,8 @@ const Navette = lazy(() => import("./screens/tests/Navette"));
 const Chrono = lazy(() => import("./screens/tests/Chrono"));
 const RestingHeart = lazy(() => import("./screens/tests/RestingHeart"));
 const SleepScreen = lazy(() => import("./screens/Sleep"));
+const Lessons = lazy(() => import("./screens/Lessons"));
+const LessonDetail = lazy(() => import("./screens/LessonDetail"));
 
 // Onglets et écrans courants préchargés dès que l'app est au repos : changer d'onglet est instantané.
 const PRELOAD = [loadCalendar, loadProgress, loadProfile, loadTestsHub, loadEventDetail, loadWorkout, loadGoals, loadExerciseDetail, loadLibrary, loadBody, loadSettings];
@@ -120,6 +123,9 @@ export function App() {
           <Route path="/test/chrono" element={<Chrono />} />
           <Route path="/test/fc-repos" element={<RestingHeart />} />
           <Route path="/sommeil" element={<SleepScreen />} />
+          {/* Leçons de stratégie : réservées à l'app iPhone (Capacitor), absentes du site. */}
+          {isNative() ? <Route path="/lecons" element={<Lessons />} /> : null}
+          {isNative() ? <Route path="/lecons/:id" element={<LessonDetail />} /> : null}
           <Route path="/test/:testId" element={<TestTracker />} />
           <Route path="/objectifs" element={<Goals />} />
           <Route path="/recap/:sessionId" element={<Recap />} />

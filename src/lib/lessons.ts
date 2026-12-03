@@ -1,0 +1,52 @@
+// Leçons stratégiques : types, niveaux et accès aux données (JSON chargés à la demande).
+import type { Position } from "./types";
+
+export type LessonLevel = "debutant" | "intermediaire" | "pro";
+
+export interface Lesson {
+  id: string;
+  level: LessonLevel;
+  /** Thème de regroupement dans la liste (ex. « Écrans », « Défense de zone »). */
+  theme: string;
+  title: string;
+  resume: string;
+  sections: { titre: string; texte: string }[];
+  /** Ce que la leçon change pour chaque poste ; `arriere` est toujours présent. */
+  postes: Partial<Record<Position, string>> & { arriere: string };
+  erreurs: string[];
+  retenir: string[];
+}
+
+export const LEVELS: { id: LessonLevel; label: string; sub: string }[] = [
+  { id: "debutant", label: "Débutant", sub: "Les bases de la stratégie" },
+  { id: "intermediaire", label: "Intermédiaire", sub: "Écrans, coupes, lectures" },
+  { id: "pro", label: "Pro", sub: "Systèmes et manipulation" },
+];
+
+export const POSTE_LABEL: Record<Position, string> = {
+  meneur: "Meneur", arriere: "Arrière", ailier: "Ailier", ailier_fort: "Ailier fort", pivot: "Pivot",
+};
+
+const LOADERS: Record<LessonLevel, () => Promise<{ default: Lesson[] }>> = {
+  debutant: () => import("../data/lessons/debutant.json") as Promise<{ default: Lesson[] }>,
+  intermediaire: () => import("../data/lessons/intermediaire.json") as Promise<{ default: Lesson[] }>,
+  pro: () => import("../data/lessons/pro.json") as Promise<{ default: Lesson[] }>,
+};
+
+let cache: Promise<Lesson[]> | null = null;
+/** Toutes les leçons, dans l'ordre débutant → pro. */
+export function loadLessons(): Promise<Lesson[]> {
+  cache ??= Promise.all(LEVELS.map((l) => LOADERS[l.id]())).then((all) => all.flatMap((m) => m.default));
+  return cache;
+}
+
+const KEY = "pb-lessons-read";
+export function readSet(): Set<string> {
+  try { return new Set(JSON.parse(localStorage.getItem(KEY) ?? "[]") as string[]); } catch { return new Set(); }
+}
+export function markRead(id: string) {
+  const s = readSet();
+  if (s.has(id)) return;
+  s.add(id);
+  try { localStorage.setItem(KEY, JSON.stringify([...s])); } catch { /* stockage plein ou refusé : sans gravité */ }
+}

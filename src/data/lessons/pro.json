@@ -1,0 +1,1075 @@
+[
+ {
+  "id": "p01",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "La motion offense",
+  "resume": "Maîtriser une attaque libre et structurée fondée sur l'espacement, les coupes et les écrans sans schéma figé.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "La motion offense est un jeu libre structuré : au lieu d'exécuter une chorégraphie figée du début à la fin, toute l'équipe suit quelques règles simples d'espacement (spacing) et de mouvement continu. Elle se joue souvent en cinq extérieurs (5-out), en quatre extérieurs et un intérieur (4-out/1-in) ou en trois extérieurs et deux intérieurs (3-out/2-in). Chaque joueur reste à quatre ou cinq mètres de ses partenaires pour étirer la défense. Comme l'attaque s'adapte à chaque réaction adverse, l'adversaire ne peut pas réciter un plan tout fait pour la bloquer."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Après chaque passe, tu refuses de rester planté sur place : tu choisis aussitôt entre couper vers le panier (pass and cut) ou poser un écran loin du ballon (screen away) pour un coéquipier côté faible. Dès qu'un espace se libère en tête de raquette, à l'aile ou dans le coin, le joueur le plus proche glisse pour le remplacer et préserver l'équilibre. Le ballon circule d'une aile à l'autre par des renversements (ball reversal) afin de déplacer la défense jusqu'à ouvrir un couloir de pénétration ou un tir extérieur ouvert."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Tout part de ton défenseur direct. S'il surjoue la ligne de passe entre l'aile et le haut de la raquette, tu coupes aussitôt dans son dos (backdoor) vers le cercle. S'il recule ou passe sous un écran loin du ballon, tu ressors derrière la ligne à 3 points prêt à tirer en réception (catch-and-shoot). S'il te suit de près par-dessus l'écran, tu enroules vers la raquette. Après une pénétration d'un partenaire, observe l'aide : si ton défenseur s'enfonce dans la raquette, reste large au coin ou à l'aile pour punir."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Pour communiquer vite sur le terrain, retiens quatre repères essentiels. L'espacement (spacing) désigne la distance régulière maintenue entre les cinq attaquants pour empêcher un défenseur d'en contrôler deux. Le renversement (ball reversal) consiste à faire basculer le ballon du côté fort au côté faible pour forcer les aides à traverser la raquette. L'écran loin du ballon (screen away) libère un partenaire opposé au porteur. Enfin, la coupe dans le dos (backdoor) sanctionne tout défenseur qui ferme agressivement la ligne de passe."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es le moteur du mouvement sur le périmètre. Placé à l'aile ou dans le coin, tu maintiens un espacement strict pour ne jamais amener ton défenseur dans le couloir du porteur. Dès que tu lâches le ballon, tu coupes fort au panier ou tu poses un écran loin du ballon pour libérer l'ailier ou le meneur. Si ton défenseur coupe ta ligne de passe, plonge dans son dos. S'il aide sur une pénétration côté fort, recule proprement derrière l'arc pour sanctionner en tir en réception. Dès qu'un défenseur sort en urgence sur toi, attaque son pied avancé en dribble pour relancer la fixation et la ressortie.",
+   "meneur": "Quand tu glisses en poste 1, tu donnes le tempo de la motion offense depuis le haut de la raquette. Tu déclenches la première passe vers l'aile, puis tu coupes ou tu poses un écran loin du ballon sans ralentir la circulation. Ton rôle prioritaire est d'orchestrer les renversements rapides et de punir les retards défensifs par une pénétration directe.",
+   "ailier": "En poste 3, tu occupes surtout l'aile ou le coin opposé au ballon pour garder la raquette ouverte. Tu remplaces vite les postes laissés vacants par les coupes du meneur et de l'arrière. Quand le ballon arrive après renversement, tu sanctionnes immédiatement au tir ouvert ou tu attaques la sortie défensive vers le cercle."
+  },
+  "erreurs": [
+   "Rester statique plus de deux ou trois secondes après avoir fait une passe, ce qui tue le rythme collectif.",
+   "Se rapprocher du porteur de balle et briser l'espacement, offrant ainsi une aide facile à la défense.",
+   "Couper ou poser un écran de façon mécanique sans lire la position ni les épaules de son défenseur."
+  ],
+  "retenir": [
+   "Passe puis enchaîne aussitôt par une coupe ou un écran loin du ballon.",
+   "Préserve toujours un bon espacement entre les cinq postes sur le périmètre.",
+   "Utilise les renversements pour déplacer la défense et ouvrir les couloirs.",
+   "Lis ton défenseur : sur-jeu égale coupe dans le dos, recul égale tir."
+  ]
+ },
+ {
+  "id": "p02",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le système Princeton",
+  "resume": "Punir les défenses agressives grâce aux passes précises, aux coupes dans le dos et à la série Chin.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Créé par l'entraîneur Pete Carril, le système Princeton repose sur une idée redoutable : retourner l'agressivité de la défense contre elle-même. Au lieu de dribbler à outrance pour gagner son duel, l'équipe fait circuler le ballon avec justesse et ouvre la raquette pour enchaîner les coupes dans le dos (backdoor). L'alignement de base place quatre extérieurs autour de l'arc : le n°1 et le n°2 dans les couloirs hauts (slots), le n°3 et le n°4 aux ailes ou dans les coins, pendant que le n°5 s'installe au poste haut, au niveau du coude de la raquette (elbow)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dans la célèbre série Chin, tout démarre par une passe d'un couloir haut à l'autre (slot-to-slot) entre le meneur et l'arrière, suivie d'une passe rapide vers l'ailier à l'aile. Aussitôt, le pivot positionné au coude pose un écran dans le dos (back-screen), appelé écran Chin, pour l'un des extérieurs du haut. Si la passe à l'aile est bloquée, l'attaquant concerné coupe immédiatement dans le dos vers le panier pour recevoir une passe à rebond. Sinon, l'action s'enchaîne avec des écrans d'écartement (flare) ou des mains-à-main en dribble (DHO) autour du poste haut."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La lecture dans le Princeton est d'une clarté chirurgicale. Quand ton défenseur monte fort sur la ligne de passe ou anticipe au-dessus de l'écran Chin, tu coupes sèchement dans son dos vers le panier, mains prêtes pour la passe à terre. S'il passe sous l'écran pour éviter la coupe au cercle, tu ressors derrière l'arc (pop/fade) ou tu exploites un écran d'écartement (flare) pour prendre le tir ouvert ; s'il te suit par-dessus, tu enroules (curl) vers la raquette. Si la défense recule globalement pour protéger la raquette, le jeu bascule naturellement vers des mains-à-main en dribble qui ouvrent des tirs à 3 points."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le couloir haut (slot) désigne les deux positions extérieures placées au prolongement des coudes de la raquette. L'écran Chin est un écran dans le dos posé au poste haut par l'intérieur pour libérer un extérieur vers le cercle ou vers l'arc. L'écran d'écartement (flare) envoie un tireur loin du ballon vers l'aile faible. Le main-à-main en dribble (DHO) permet de transmettre la balle de près en créant un écran mobile. Enfin, la passe à rebond reste l'outil numéro un pour servir une coupe dans le dos."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu débutes souvent dans un couloir haut face au cercle. Avant même de recevoir ou de couper, tu fixes ton défenseur par un appui net vers l'extérieur pour lire son intention. S'il ferme la ligne de passe, tu déclenches aussitôt ta coupe dans le dos vers l'anneau. Sur la série Chin, tu utilises l'écran dans le dos posé par le pivot pour sortir au tir à 3 points, enrouler vers le panier ou attaquer la sortie défensive en un dribble. Tu évites les dribbles superflus : dans ce système, une passe propre et un déplacement tranchant créent plus de décalages qu'un un-contre-un prolongé.",
+   "meneur": "En poste 1, tu amorces le renversement de couloir haut à couloir haut puis tu coupes ou tu utilises l'écran Chin sans garder la balle trop longtemps. Tu surveilles en permanence l'ailier et le pivot au coude pour déclencher la passe dans le bon tempo dès qu'un défenseur tourne la tête.",
+   "ailier": "En poste 3 sur l'aile, tu deviens souvent le passeur décisif du système. Dès que tu reçois le ballon, tu gardes ton dribble intact et tu observes le défenseur du coupeur : s'il surjoue, tu délivres immédiatement une passe à rebond tendue vers le cercle, sinon tu renverses vers le poste haut.",
+   "pivot": "En poste 5 au coude de la raquette, tu es le pivot d'orientation de l'attaque. Tu poses un écran Chin solide et immobile, tu distribues vers les coupes dans le dos et tu proposes des mains-à-main dès que la défense recule."
+  },
+  "erreurs": [
+   "Dribbler inutilement à la réception et casser la fluidité des passes qui fait la force du système.",
+   "Couper vers le panier avant d'avoir fixé son défenseur vers l'extérieur, rendant la coupe trop prévisible.",
+   "Télégraphier la passe dans le dos par une passe poitrine haute facilement interceptée au lieu d'une passe à rebond."
+  ],
+  "retenir": [
+   "Moins de dribbles, plus de passes tendues et de coupes tranchantes.",
+   "Fixe toujours ton défenseur avant de couper dans son dos.",
+   "Lis l'écran Chin : sur-jeu égale coupe au cercle, recul égale tir.",
+   "La passe à rebond est l'arme reine sur les coupes dans le dos."
+  ]
+ },
+ {
+  "id": "p03",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le Flex",
+  "resume": "Enchaîner en boucle écrans horizontaux et écrans descendants pour user la défense et libérer des tirs faciles.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Créée par Carroll Williams dans les années 1970, l'attaque Flex est une attaque en continuité (continuity) disposée en quatre extérieurs et un intérieur. Sa grande force réside dans sa boucle infinie : les cinq joueurs tournent sur tous les postes et répètent sans relâche un enchaînement d'écrans horizontaux puis verticaux. Au bout de dix à quinze secondes de mouvement discipliné, la défense finit par communiquer en retard, par se tromper de changement défensif ou par concéder un panier près du cercle ou un tir ouvert en tête de raquette."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Le cycle démarre par une passe du haut de la raquette vers l'aile. Pendant ce temps, le joueur situé au poste bas côté faible pose un écran horizontal (flex screen) pour le partenaire placé dans le coin côté faible, qui coupe franchement à travers la raquette vers le poste bas côté fort (flex cut). Aussitôt après son écran horizontal, ce même poseur reçoit à son tour un écran vertical descendant (down-screen) de la part d'un coéquipier haut pour remonter vers le périmètre et recevoir le ballon. Si aucune occasion nette ne s'ouvre, on renverse le ballon à l'opposé et le cycle repart en miroir."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La qualité du Flex dépend de la patience et du timing. Sur la coupe horizontale, tu lis l'angle de ton défenseur : s'il tente de passer au-dessus de l'écran, tu coupes serré devant le poseur vers le panier ; s'il glisse dessous pour protéger le cercle, tu passes derrière l'écran pour prendre le tir ou t'ancrer au poste bas. Sur la remontée après écran descendant, si ton défenseur anticipe trop haut la ligne de passe, tu coupes dans le dos vers la raquette ; s'il reste coincé derrière l'écran, tu reçois prêt à tirer ou à renverser."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, le Flex exige une vraie polyvalence car tu passes par tous les rôles de la rotation. Depuis le coin côté faible, tu prépares ta coupe horizontale par un pas vers la ligne de fond avant de frotter l'écran vers le cercle : si le défenseur tarde, tu finis en double-pas ou tu verrouilles ton avantage près du panier. Lorsque c'est toi qui poses l'écran horizontal au poste bas, tu t'arrêtes solidement puis tu enchaînes immédiatement sur l'écran descendant pour remonter derrière l'arc. Là, tu deviens menace directe au tir en réception, ou tu renverses vite la balle vers l'autre aile pour relancer la machine.",
+   "meneur": "En poste 1, tu lances le premier renversement vers l'aile et tu donnes le rythme de la continuité sans forcer dans les cinq premières secondes. Après ta passe, tu participes pleinement à la boucle en posant l'écran descendant ou en coupant depuis le coin.",
+   "ailier": "En poste 3, tu occupes souvent l'aile passeuse au déclenchement ou le coin de départ de la coupe horizontale. Sur l'aile, tu protèges le ballon en triple menace pour lire la coupe vers le cercle en priorité, puis la remontée sur l'écran descendant avant de renverser.",
+   "ailier_fort": "En poste 4, tu alternes entre le rôle d'écranneur au poste bas et celui de poseur d'écran descendant. Ta solidité sur les contacts légaux et ta capacité à punir un changement défensif au poste bas créent les meilleurs décalages du Flex."
+  },
+  "erreurs": [
+   "Précipiter un tir contesté dès la première passe au lieu de laisser la continuité user la défense.",
+   "Déclencher la coupe horizontale avant que le poseur soit arrêté, ce qui détruit le timing de l'écran.",
+   "Rester collé à un seul rôle au lieu d'enchaîner vite son écran horizontal par la remontée sur écran descendant."
+  ],
+  "retenir": [
+   "Le Flex repose sur la boucle écran horizontal puis écran descendant.",
+   "Sois patient : l'usure défensive paie après plusieurs renversements.",
+   "Frotte toujours l'épaule du poseur pour piéger ton défenseur.",
+   "Chaque joueur tourne sur tous les postes sans figer le jeu."
+  ]
+ },
+ {
+  "id": "p04",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le Triangle",
+  "resume": "Construire un triangle côté fort et un jeu à deux côté faible pour créer des lectures collectives sans dépendre du dribble.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Développée par Tex Winter, l'attaque en Triangle est un système de lecture et de réaction qui organise les cinq joueurs autour d'une géométrie très précise. Côté fort, trois joueurs forment un triangle latéral (sideline triangle) en occupant le coin, l'aile et le poste bas. Côté faible, les deux autres partenaires animent un jeu à deux entre le haut de la raquette et le coude opposé. L'espacement reste strict, autour de quatre mètres cinquante à cinq mètres cinquante (15 à 18 pieds), pour interdire à un seul défenseur de couvrir deux lignes de passe à la fois."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "L'entrée la plus classique part d'une passe du meneur en tête de raquette vers l'aile. Le meneur coupe alors franchement vers le coin côté fort, pendant que le pivot s'installe au poste bas du même côté : le triangle est en place. L'arrière et l'ailier fort équilibrent le côté faible en tête de raquette et au coude opposé. Dès que le ballon descend au poste bas, les deux extérieurs du triangle déclenchent une coupe croisée (split cut) autour du poste pour créer un main-à-main, une coupe dans le dos ou un tir ouvert."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Dans le Triangle, chaque réponse défensive appelle une contre-mesure automatique. Si la défense ferme la passe à l'aile dès le départ, tu renverses en tête de raquette ou tu punis le sur-jeu par une coupe dans le dos. Une fois le ballon au poste bas, observe les défenseurs des deux extérieurs du triangle : s'ils suivent derrière l'écran de la coupe croisée, un tireur se libère derrière l'arc ; s'ils changent ou anticipent, le poseur glisse (slip) vers le cercle. Si la défense aide depuis le côté faible, la passe transversale punit immédiatement l'arrière ou l'ailier démarqué."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le triangle latéral (sideline triangle) relie trois postes clés côté ballon : le coin, l'aile et le poste bas. La coupe croisée autour du poste (split cut) désigne l'écran posé entre deux extérieurs juste après l'entrée de balle au poste bas ou haut. Le côté faible (weak side) regroupe les deux joueurs à l'opposé du ballon, prêts à punir toute aide intérieure par un tir ouvert ou une coupe dans le dos."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu peux occuper deux rôles majeurs dans le Triangle. Quand tu joues côté faible en tête de raquette ou à l'aile opposée, tu es la soupape de sécurité si l'entrée sur l'aile est bloquée et le tireur prioritaire en réception si ton défenseur aide sur le poste bas. Quand tu intègres le triangle côté fort sur l'aile, tu réceptionnes en triple menace, tu sers le poste bas avec un bon angle de passe, puis tu enchaînes aussitôt la coupe croisée avec le joueur du coin. Selon la réaction défensive, tu ressors derrière l'arc pour tirer, tu coupes au cercle ou tu prends le main-à-main.",
+   "meneur": "En poste 1, tu déclenches l'entrée vers l'aile puis tu files immédiatement dans le coin côté fort pour former la base du triangle. Une fois le ballon servi au poste bas, tu coopères avec l'aile sur la coupe croisée ou tu offres une passe de sortie en sécurité.",
+   "ailier": "En poste 3, tu reçois fréquemment l'entrée de balle à l'aile pour alimenter le poste bas, ou tu animes le jeu à deux côté faible. Ton rôle consiste à maintenir l'espacement exact, sanctionner les aides à 3 points et plonger dans le dos si ton défenseur regarde le ballon.",
+   "pivot": "En poste 5 au poste bas côté fort, tu es le point d'ancrage du triangle. Tu fixes ton défenseur dos au panier, tu lis la coupe croisée des deux extérieurs devant toi et tu ressors le ballon vers le côté faible dès qu'une prise à deux arrive."
+  },
+  "erreurs": [
+   "Casser l'espacement de quatre à cinq mètres en se rapprochant du poste bas, ce qui facilite les prises à deux.",
+   "Forcer une isolation personnelle sur l'aile avant d'avoir lu l'entrée au poste bas et le mouvement collectif.",
+   "Rester immobile après avoir servi le poste bas au lieu d'enchaîner la coupe croisée ou le replacement côté faible."
+  ],
+  "retenir": [
+   "Forme le triangle coin, aile et poste bas côté fort.",
+   "Respecte un espacement strict pour empêcher les aides rapides.",
+   "Après la passe au poste bas, déclenche la coupe croisée.",
+   "Utilise le côté faible pour renverser ou punir les aides."
+  ]
+ },
+ {
+  "id": "p05",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le set Horns",
+  "resume": "Exploiter l'alignement en cornes avec deux intérieurs aux coudes et les coins étirés pour multiplier les options.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "L'alignement Horns, que l'on appelle aussi les Cornes, est une mise en place en 1-4 très utilisée au haut niveau. Le meneur tient le ballon en tête de raquette, l'ailier fort et le pivot occupent les deux coudes de la raquette (elbows), et l'arrière et l'ailier s'écartent tout au fond dans les deux coins. Cette symétrie crée un casse-tête immédiat pour la défense : le porteur dispose d'un écran potentiel à gauche comme à droite, ce qui empêche son défenseur d'orienter le jeu vers un seul côté, tandis que la raquette reste libre dessous."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Depuis cette base unique, ton équipe peut déclencher une grande variété d'actions. La plus directe est un écran porteur (pick and roll) en tête avec le n°4 ou le n°5, pendant que l'autre intérieur s'écarte au tir ou coupe. Tu peux aussi jouer un double écran ou un re-écran (Horns Twist) pour prendre la défense à contre-pied. Une autre option consiste à servir un intérieur au coude pour enchaîner sur une coupe dans le dos, un main-à-main, un écran d'écartement (flare) vers un coin, ou même un écran porteur espagnol (Spain pick and roll)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La clé du Horns se lit autant dans les coins qu'en tête de raquette. Sur l'écran porteur haut, si la défense laisse de l'espace, le porteur attaque l'axe ou tire. Si le défenseur d'un coin entre dans la raquette pour contrôler le rouleur (tag), la passe ressortie vers le coin libère un tir à 3 points ouvert. Si le ballon entre au coude, observe ton défenseur depuis le coin : s'il monte pour couper ta sortie vers l'aile, plonge dans son dos ; s'il reste bas, profite de l'écran d'écartement pour tirer."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu démarres ancré dans un coin pour étirer la défense au maximum. Ta première mission est de ne pas remonter trop tôt : en restant collé au coin, tu obliges ton défenseur à faire un choix impossible entre aider sur le rouleur dans la raquette ou te laisser un tir ouvert à 3 points. Dès que l'aide se déclenche, montre tes mains et prépare tes appuis pour sanctionner en tir en réception. Selon la variante annoncée, tu peux aussi remonter sur un écran d'écartement, enchaîner un main-à-main après écran descendant, ou couper dans le dos si ton défenseur surjoue ta sortie vers l'aile.",
+   "meneur": "En poste 1 en tête de raquette, tu contrôles la symétrie du Horns. Tu choisis le côté d'écran selon le placement défensif ou le duel favorable, puis tu fixes les deux défenseurs hauts avant de lire le rouleur et les aides venant des coins.",
+   "ailier": "En poste 3 dans le coin opposé, tu appliques exactement la même discipline d'espacement que l'arrière. Tu sanctionnes le renversement à 3 points, tu coupes dans le dos sur sur-jeu ou tu remontes vers l'aile dès que la balle pénètre côté opposé.",
+   "ailier_fort": "En poste 4 sur l'un des deux coudes, tu alternes pose d'écran porteur, écartement au tir, re-écran en Horns Twist et relais de passe. Ta qualité de passe depuis le coude démultiplie les options pour les joueurs des coins."
+  },
+  "erreurs": [
+   "Remonter trop tôt depuis le coin et ramener son défenseur dans la raquette au moment de l'écran porteur.",
+   "Négliger la qualité de passe des intérieurs aux coudes, ce qui ralentit les coupes et les mains-à-main.",
+   "Choisir son côté d'écran sans observer l'orientation des appuis du défenseur sur porteur."
+  ],
+  "retenir": [
+   "Horns aligne le 1 en tête, 4 et 5 aux coudes, 2 et 3 aux coins.",
+   "La symétrie empêche la défense d'orienter le porteur d'un seul côté.",
+   "Reste patient dans le coin pour punir l'aide sur le rouleur.",
+   "Une même base ouvre écran porteur, main-à-main, écartement ou coupe arrière."
+  ]
+ },
+ {
+  "id": "p06",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le 5-out et le pace and space",
+  "resume": "Combiner vitesse de transition et raquette ouverte à cinq extérieurs pour punir la défense avant son replacement.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Le 5-out et la philosophie du rythme et de l'espace (pace and space) résument l'attaque moderne. En 5-out, les cinq joueurs occupent le périmètre au-delà de la ligne à 3 points : un en tête de raquette, deux aux ailes et deux dans les coins, laissant la raquette complètement ouverte (open post). Le pace and space y ajoute la vitesse : l'équipe attaque dans les six à dix premières secondes de possession, avant que la défense ait eu le temps de se replacer, de communiquer ou de verrouiller la peinture."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dès le rebond défensif ou le panier encaissé, les extérieurs sprintent large vers les coins et les ailes pendant que le porteur pousse le ballon dans l'axe. Un intérieur suiveur (trailer) pose souvent un écran porteur de transition (drag screen) sans casser la course. Si le panier rapide n'est pas là, le jeu s'enchaîne sans temps mort en 5-out ou en 4-out/1-in : passes suivies de coupes au panier, remplacements immédiats des postes libres (fill), pénétrations dans une raquette vide et passes ressorties (kick-out) vers les tireurs, ou mains-à-main en dribble."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Dans une raquette vide, chaque un-contre-un oblige la défense à choisir son poison. Si aucun défenseur n'aide sur la pénétration, le porteur va jusqu'au cercle. Si une aide ferme le couloir, le ballon ressort aussitôt vers le joueur laissé ouvert à 3 points. À la réception de cette passe ressortie, tu lis la sortie défensive (close-out) en une fraction de seconde : si le défenseur est loin, tu tires en rythme ; s'il arrive lancé hors de contrôle, tu attaques son pied avancé pour relancer une nouvelle pénétration."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le jeu ouvert (open post) désigne une raquette sans intérieur fixe au poste bas. L'écran porteur de transition (drag screen) est posé en pleine course par le suiveur pour créer un décalage avant le replacement défensif. Remplir l'espace (fill) signifie glisser vers un spot libéré après une coupe. La passe ressortie (kick-out) récompense le tireur ouvert lorsque la défense se referme sur une pénétration."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, le 5-out et le pace and space sont faits pour toi, à condition d'être actif dès la récupération du ballon. Tu sprintes large le long de la ligne de touche jusqu'au coin ou à l'aile pour étirer le terrain, sans jamais couper vers le centre au moment de la remontée. En transition, tu sanctionnes immédiatement un tir ouvert à 3 points face à une défense en recul. Sur demi-terrain, tu es interchangeable avec le 1 et le 3 : après chaque passe, tu coupes fort ou tu remplaces un spot libre. Si ton partenaire pénètre, tiens ton espace derrière l'arc pour recevoir la passe ressortie, puis tire ou attaque la sortie défensive sans temps d'arrêt.",
+   "meneur": "En poste 1, tu donnes le rythme dès la relance en poussant la balle haut dans l'axe central. Tu exploites l'écran de transition du suiveur, puis tu déclenches le premier décalage depuis la tête de raquette en gardant toujours un œil sur les coins ouverts.",
+   "ailier": "En poste 3, tu remplis le couloir latéral opposé à l'arrière en transition puis tu occupes le coin ou l'aile derrière l'arc. Tu enchaînes les remplacements après coupes, tu sanctionnes les passes ressorties au tir ouvert et tu assures l'équilibre entre rebond offensif et repli défensif.",
+   "pivot": "En poste 5, tu joues soit en cinquième extérieur capable de tirer et de passer depuis le haut de la raquette, soit en 4-out/1-in entre l'écran de transition, le roulement vers le cercle et la zone sous le panneau (dunker spot)."
+  },
+  "erreurs": [
+   "Courir vers l'axe central en transition et fermer les couloirs de pénétration du porteur.",
+   "Rester spectateur après sa passe en 5-out au lieu de couper ou de remplacer un poste vacant.",
+   "Jouer en 5-out avec trop de joueurs qui ne menacent pas à 3 points, ce qui laisse la défense fermer la raquette."
+  ],
+  "retenir": [
+   "Sprinte large vers les coins et les ailes dès la récupération.",
+   "Une raquette vide force la défense à choisir entre cercle et 3 points.",
+   "Enchaîne écran de transition, pénétration-ressortie et remplacement sans pause.",
+   "En 5-out, équilibre toujours l'agressivité offensive avec le repli défensif."
+  ]
+ },
+ {
+  "id": "p07",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "La Dribble-Drive Motion",
+  "resume": "Percuter en dribble dans les intervalles pour obtenir un panier au cercle ou un tir ouvert à 3 points.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Créée par l'entraîneur Vance Walberg, la Dribble-Drive Motion est une attaque en 4-out/1-in gouvernée par un mot d'ordre clair : la raquette ou le tir à 3 points (key or 3), en évitant les tirs contestés à mi-distance. Le dispositif place le n°1 et le n°2 dans les deux couloirs hauts (slots), le n°3 et le n°4 très écartés dans les coins profonds, et le n°5 côté faible près du bloc ou du coin court (short corner). Cet espacement ouvre de larges intervalles (double-gaps) pour percuter en dribble en ligne droite."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Le principe s'appuie sur la percussion répétée : attaquer, attaquer, puis renverser par une passe transversale (attack, attack, skip). Un extérieur du haut attaque agressivement son duel en ligne droite vers le cercle. Dès que le porteur pénètre, les partenaires sans ballon réagissent de façon coordonnée : côté balle, le joueur du coin glisse (drift) ou remonte selon l'angle pour rester dans le champ de vision ; côté opposé, le partenaire du haut remonte ou s'écarte pour ouvrir une ligne de passe propre, tandis que le pivot reste prêt à recevoir près du cercle."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Tout se décide sur l'origine de l'aide défensive. Si personne ne quitte son joueur, le porteur termine au cercle ou obtient une faute. Si le défenseur du pivot vient protéger l'anneau, le porteur glisse une passe courte de finition (dump-off) à son intérieur démarqué. Si l'aide vient du coin ou de l'aile, la passe ressortie (kick-out) ou la passe transversale (skip pass) offre un tir ouvert à 3 points. Si le défenseur sort en sprint sur le tireur, ce dernier relance aussitôt une nouvelle percussion dans le couloir libéré."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "L'expression raquette ou 3 points (key or 3) définit la hiérarchie absolue des tirs recherchés. Un double intervalle (double-gap) correspond à un espace très large laissé entre deux défenseurs grâce au placement profond dans les coins. Dériver (drift) consiste à glisser le long de l'arc lors d'une pénétration pour élargir l'angle de passe. Enfin, la passe transversale (skip pass) saute un joueur pour punir l'aide côté faible."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es autant un percuteur qu'un finisseur derrière l'arc. Placé dans le couloir haut opposé au meneur, tu attends la passe de renversement ou tu démarres aussitôt en ligne droite pour attaquer ton duel dans l'intervalle. Si tu ne peux pas finir au cercle, tu gardes la tête haute pour trouver le pivot près du panneau ou ressortir vers le coin ouvert. Quand c'est le meneur ou l'ailier qui pénètre, tu refuses de rester figé : tu glisses le long de l'arc pour offrir une cible claire à 3 points. À la réception de la passe ressortie, tu tires sans hésiter ou tu relances immédiatement la pénétration sur la sortie défensive.",
+   "meneur": "En poste 1 dans l'un des deux couloirs hauts, tu lances la première percussion en ligne droite pour faire craquer le premier rideau défensif. Si la raquette se ferme, tu ressors vite ou tu renverses vers l'arrière pour enchaîner sur une deuxième vague d'attaque.",
+   "ailier": "En poste 3 dans le coin profond, tu joues un rôle décisif dans l'espacement. En restant collé à la ligne de fond derrière l'arc, tu obliges ton défenseur à s'éloigner de la raquette. Tu sanctionnes à 3 points sur passe ressortie ou tu glisses le long de l'arc selon la trajectoire du porteur.",
+   "pivot": "En poste 5 côté faible près du bloc ou du coin court, tu restes hors du chemin direct du porteur tout en offrant une cible permanente. Dès que ton défenseur aide sur la pénétration, tu te montres pour recevoir la passe de finition près du cercle."
+  },
+  "erreurs": [
+   "S'arrêter pour prendre un tir contesté à mi-distance au lieu d'aller au cercle ou de ressortir à 3 points.",
+   "Oublier de glisser le long de l'arc lors d'une pénétration côté balle et rester caché derrière un défenseur.",
+   "Couper vers la raquette au moment où un partenaire pénètre, ce qui crée un mur défensif devant lui."
+  ],
+  "retenir": [
+   "Priorité absolue : finir près du cercle ou tirer ouvert à 3 points.",
+   "Attaque les intervalles en ligne droite, tête levée pour lire l'aide.",
+   "Sans ballon, glisse le long de l'arc pour offrir l'angle de ressortie.",
+   "Enchaîne les percussions et punis le côté faible par passe transversale."
+  ]
+ },
+ {
+  "id": "p08",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Read & React",
+  "resume": "Appliquer des réactions automatiques sans ballon à chaque mouvement du porteur grâce à une méthode par couches.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Conçue par Rick Torbett, la méthode Read & React transforme le jeu libre en un langage collectif limpide. Elle s'organise le plus souvent en 5-out et s'apprend progressivement par couches (layers). Le principe fondamental est simple : dès que le ballon bouge — par une passe ou par un dribble — les quatre joueurs sans ballon déclenchent une réaction géométrique obligatoire. Personne ne se demande quoi faire et personne ne reste spectateur, car chaque action du porteur dicte instantanément le déplacement des partenaires."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Les quatre premières couches posent toute la fondation du système. En couche 1 (Pass & Cut), après chaque passe sur le périmètre, le passeur coupe agressivement vers le panier tandis que les partenaires remplissent immédiatement les postes laissés vacants (fill and replace). En couche 2 (Post Pass & Cut), une passe au poste déclenche aussitôt une coupe vers le cercle autour du poste (Laker cut) avec replacement des extérieurs. En couche 3, si le porteur dribble directement vers un coéquipier (dribble-at), ce dernier coupe aussitôt dans le dos vers le cercle. En couche 4, toute pénétration vers la raquette déclenche une rotation collective en cercle (circle movement) des quatre joueurs sans ballon."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Dans Read & React, tu lis autant le porteur de balle que ton propre défenseur. Si un partenaire dribble vers toi à l'aile, n'attends pas : plante un appui et plonge dans le dos de ton défenseur, qui est forcé de surveiller le dribbleur. Lors d'une pénétration, suis le sens de la rotation en cercle pour arriver exactement dans la fenêtre de passe ouverte : si tu montes du coin vers l'aile (lift) ou si tu glisses vers le coin, ton défenseur doit choisir entre aider dans la raquette et t'abandonner à 3 points."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, Read & React met en valeur ta vitesse de décision sans ballon. Que tu sois en tête, à l'aile ou dans le coin, tu appliques les mêmes règles que tes coéquipiers. Dès que tu passes, tu coupes droit au cercle en montrant tes mains avant de ressortir vers l'espace libre. Dès que le meneur ou l'ailier dribble dans ta direction, tu déclenches sans la moindre hésitation ta coupe dans le dos pour recevoir une passe à terre et finir au panier. Sur toute pénétration, tu tournes avec la rotation en cercle pour arriver appuis équilibrés derrière l'arc, prêt à tirer en réception ou à attaquer la sortie défensive.",
+   "meneur": "En poste 1, tu donnes l'impulsion aux couches par la qualité de tes passes et de tes attaques d'intervalles. Lorsque tu vois un défenseur coller ton arrière à l'aile, tu peux déclencher volontairement un dribble vers lui pour provoquer sa coupe dans le dos.",
+   "ailier": "En poste 3, tu suis exactement les mêmes réactions automatiques que l'arrière et le meneur. Ta rigueur sur les remplacements d'espaces et sur la rotation en cercle pendant les pénétrations maintient l'équilibre offensif et t'offre des tirs ouverts aux coins et aux ailes."
+  },
+  "erreurs": [
+   "Hésiter une seconde lorsque le porteur dribble vers soi, ce qui referme la fenêtre de coupe dans le dos.",
+   "Rester immobile et regarder le porteur pendant une pénétration au lieu de lancer la rotation en cercle.",
+   "Remplir un espace vacant trop tôt en amenant son défenseur directement dans la voie de pénétration."
+  ],
+  "retenir": [
+   "Chaque action du ballon déclenche une réaction obligatoire sans ballon.",
+   "Couche 1 : passe, coupe au cercle et remplace les espaces ; couche 2 : coupe autour de la passe au poste.",
+   "Couche 3 : dribble vers toi égale coupe immédiate dans le dos.",
+   "Couche 4 : toute pénétration lance la rotation en cercle des partenaires."
+  ]
+ },
+ {
+  "id": "p09",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le Spain pick and roll",
+  "resume": "Ajouter un écran dans le dos sur le défenseur du rouleur pour piéger la défense entre le cercle et le tir à 3 points.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Le Spain pick and roll, aussi appelé Stack pick and roll, est un écran porteur central à trois joueurs devenu incontournable au plus haut niveau. L'astuce est redoutable : juste après un écran porteur classique au sommet, un troisième joueur — le plus souvent un arrière ou un ailier shooteur — vient poser un écran dans le dos (back screen) sur le défenseur de l'intérieur qui roule vers le panier (roller), avant de s'écarter aussitôt derrière la ligne à 3 points (pop). Pendant ce temps, les deux autres attaquants restent ancrés dans les coins pour verrouiller l'espacement."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Tout repose sur une synchronisation millimétrée. Le n°1 ou le n°2 porte le ballon en tête de raquette pendant que l'intérieur monte poser son écran porteur. Dès que le porteur prend l'angle et que le poseur entame sa plongée vers le cercle, le troisième joueur, placé vers la ligne des lancers francs ou l'aile, glisse dans l'angle mort du défenseur intérieur pour le bloquer. Une fois le contact établi ou la défense figée, ce troisième joueur ressort à pleine vitesse vers l'arc à 3 points en offrant une cible de tir ouverte face au porteur."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Ce système crée un dilemme permanent pour les trois défenseurs impliqués. Si l'intérieur adverse défend en recul (drop), l'écran dans le dos l'empêche de suivre le rouleur : la passe lobée au cercle ou le tir à 3 points du joueur qui s'écarte s'ouvre aussitôt. Si la défense choisit de changer (switch), un duel déséquilibré (mismatch) apparaît sur le rouleur dans la raquette, ou un tir ouvert sanctionne la moindre hésitation vocale. Si la défense sort fort ou piège le porteur (hedge ou blitz), la passe vers le roulement court (short roll) ou le renversement vers les coins punit le surnombre."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu occupes très souvent le rôle clé du troisième joueur, celui qui pose l'écran dans le dos puis s'écarte à 3 points. Ton secret est le timing : si tu arrives trop tôt, la défense communique et change facilement ; si tu arrives trop tard, tu heurtes ton propre partenaire ou tu manques le défenseur intérieur. Tu laisses le porteur déclencher sa sortie d'écran, tu te plantes solidement dans le dos du défenseur du rouleur, puis tu exploses vers l'arc mains prêtes. Selon la réaction, tu tires immédiatement en réception, tu attaques la sortie défensive en dribble ou tu fais la passe supplémentaire vers le coin si une aide sort sur toi.",
+   "meneur": "En poste 1 porteur de balle, tu fais preuve de patience en sortie d'écran pour laisser l'écran dans le dos se mettre en place. Tu fixes la défense en dribblant vers l'axe puis tu lis trois cibles dans l'ordre : la finition directe, le lob vers le rouleur, ou la ressortie à 3 points vers l'arrière qui s'écarte.",
+   "ailier": "En poste 3, tu es soit le poseur de l'écran dans le dos à la place de l'arrière, soit ancré dans l'un des coins. Dans le coin, ta discipline est vitale : ne quitte jamais ta zone, car tu empêches ton défenseur de venir sauver la raquette sur le rouleur.",
+   "pivot": "En poste 5, tu poses un écran porteur solide puis tu plonges franchement dans l'axe du cercle pour attirer le dernier rempart et recevoir le lob. En cas de changement défensif, tu verrouilles le petit défenseur dans la raquette pour demander la balle."
+  },
+  "erreurs": [
+   "Poser l'écran dans le dos trop tôt, laissant le temps à la défense de communiquer et d'échanger proprement.",
+   "Poser l'écran dans le dos trop tard et créer une collision dans la raquette avec son propre rouleur.",
+   "Quitter les coins sans ballon, ce qui permet aux aides défensives de fermer le roulement au cercle."
+  ],
+  "retenir": [
+   "Le Spain combine écran porteur central, écran dans le dos et écartement.",
+   "Le timing du troisième joueur décide de toute l'efficacité de l'action.",
+   "Les deux joueurs des coins restent ancrés pour ouvrir la raquette.",
+   "Lis la couverture : recul égale lob ou tir, changement égale duel favorable."
+  ]
+ },
+ {
+  "id": "p10",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Les sets Elbow, 1-4 high et Chicago/Pistol",
+  "resume": "Maîtriser trois lancements modernes majeurs : jeu par le coude, alignement haut et enchaînements rapides Chicago et Pistol.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Ces trois familles de sets reviennent dans presque tous les cahiers de jeu modernes, en club comme chez les professionnels. Le set Elbow place un intérieur bon passeur au coude de la raquette pour déséquilibrer la défense depuis l'axe haut. L'alignement 1-4 high aligne quatre joueurs sur la ligne des lancers francs prolongée (deux aux coudes, deux hauts aux ailes) pour vider complètement les blocs bas. Enfin, Pistol et Chicago (souvent appelé Zoom) misent sur la vitesse en combinant passe vers l'avant, écran descendant (pin-down) et main-à-main en dribble (DHO)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dans un set Elbow, le meneur sert le 4 ou le 5 au coude puis enchaîne par une coupe UCLA ou par un jeu d'écran à deux (split action) entre extérieurs autour du passeur. En 1-4 high, la raquette vide ouvre un écran porteur haut pendant qu'une aile glisse au coin, ou une coupe vers le cercle sur écran dans le dos au coude. Dans Pistol, le porteur passe devant à l'aile, suit sa passe pour un main-à-main, puis joue un écran porteur avec l'intérieur suiveur. Dans Chicago, un tireur sort d'un écran descendant puis reçoit aussitôt un main-à-main sans ralentir."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Chaque set punit un comportement défensif précis. Sur l'entrée au coude, si ton défenseur surjoue l'action à deux, tu coupes dans le dos ; s'il suit l'écran, tu prends le main-à-main court (get) ou tu t'écartes à 3 points. En 1-4 high, tout sur-marquage des ailes ouvre immédiatement la coupe dans le dos ou la passe lobée dans une raquette déserte, mais ne reste jamais statique en 1-4 high face à une zone 2-3 : fais immédiatement plonger ou flasher des joueurs vers les coudes et les coins courts pour étirer la ligne de fond. Sur Pistol et Chicago, lis le main-à-main : si le défenseur passe dessous, tu tires ; s'il poursuit dessus, tu attaques l'axe ou tu sers le rouleur."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "L'entrée au coude (elbow entry) lance le jeu collectif depuis le coin supérieur de la raquette. La coupe UCLA coupe droit au cercle après une passe à l'aile grâce à un écran dans le dos au coude. La passe vers l'avant (pitch-ahead) accélère le lancement Pistol en transition, tandis que le suiveur (trailer) arrive en deuxième vague pour enchaîner sur l'écran porteur. L'écran descendant (pin-down) suivi d'un main-à-main enchaîné définit l'action Chicago, ou Zoom."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es au cœur de ces trois lancements. En Elbow, tu fais vivre le jeu à deux autour du coude : tu poses un écran ou tu coupes pour sortir au tir, plonger dans le dos ou prendre le main-à-main court. En 1-4 high, placé haut sur l'aile, tu reçois la passe d'entrée pour servir la coupe UCLA vers le panier, ou tu glisses vite au coin pour ouvrir l'écran porteur haut. Dans Pistol et Chicago, tu brilles par ta vitesse d'enchaînement : tu sers de relais main-à-main en Pistol ou tu es le receveur principal de l'enchaînement écran descendant puis main-à-main en Chicago, prêt à sanctionner à 3 points ou à pénétrer vers le cercle.",
+   "meneur": "En poste 1, tu donnes le tempo de l'entrée. En Elbow et en 1-4 high, tu sers le coude ou l'aile avant de couper immédiatement sans regarder ta passe. En Pistol, tu pousses la transition, tu fais la passe vers l'avant et tu enchaînes avec le suiveur.",
+   "ailier": "En poste 3, tu complètes l'équilibre du jeu. En 1-4 high et en Elbow, tu alternes jeu d'écran à deux, réception à l'aile et coupe dans le dos. En Pistol et Chicago, tu étires le coin opposé pour dissuader l'aide et sanctionner les renversements.",
+   "ailier_fort": "En poste 4, tu es souvent le passeur du coude dans le set Elbow, l'écranneur haut en 1-4 high ou le suiveur qui déclenche le main-à-main et l'écran porteur dans Pistol et Chicago."
+  },
+  "erreurs": [
+   "S'arrêter de bouger après avoir servi le coude au lieu d'enchaîner la coupe ou l'écran à deux.",
+   "Ralentir entre l'écran descendant et le main-à-main dans Chicago, laissant le temps au défenseur de revenir.",
+   "Rester statique en alignement 1-4 high face à une zone 2-3 sans menacer les coins courts ni la ligne de fond, ce qui laisse les trois défenseurs bas verrouiller la raquette."
+  ],
+  "retenir": [
+   "En Elbow, oriente le jeu autour du coude par coupes et écrans à deux.",
+   "Le 1-4 high vide les blocs bas pour les coupes UCLA et les lobs.",
+   "Pistol enchaîne passe avant, main-à-main et écran porteur du suiveur.",
+   "Chicago combine écran descendant et main-à-main sans casser ta vitesse."
+  ]
+ },
+ {
+  "id": "p11",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Les sets Zipper et Floppy pour l'arrière",
+  "resume": "Utiliser les coupes verticales Zipper et les sorties doubles Floppy pour libérer l'arrière au tir ou en pénétration.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Zipper et Floppy sont deux grands classiques dessinés sur mesure pour libérer un arrière tireur sans ballon. Leur point de départ est souvent identique : le n°1 en tête de raquette, le n°2 au bloc droit, le n°4 au coude droit, le n°3 à l'aile gauche et le n°5 au bloc gauche. Le set Zipper sert à remonter proprement vers le haut de la raquette malgré la pression. Le set Floppy place ensuite l'arrière sous le cercle avec le choix entre un écran descendant simple d'un côté et un double écran étagé (staggered screen) de l'autre."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dans l'action Zipper, l'ailier fort descend du coude pour poser un écran descendant (down-screen) sur le défenseur de l'arrière. Ce dernier remonte en ligne droite le long de la raquette (zipper cut) pour recevoir la passe du meneur en tête. Pour enchaîner sur Floppy, l'arrière transmet à l'ailier sur l'aile puis plonge sous le panneau. Là, les trois partenaires sans ballon s'installent de part et d'autre de la raquette — un écran simple d'un côté et un double écran étagé de l'autre — afin de lui offrir deux portes de sortie vers l'arc à 3 points (ou un écran simple de chaque côté si seuls les deux intérieurs posent les écrans)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Tout se gagne dans la préparation et la lecture des hanches de ton poursuivant. Sur la coupe Zipper, si le défenseur anticipe la ligne de passe en haut, coupe immédiatement dans son dos vers le panier. Sur la sortie Floppy, ne cours jamais droit dans l'écran : fais un pas franc à l'opposé pour planter ton défenseur, puis rase l'épaule du poseur. S'il te suit dans le dos (trail), enroule serré vers la raquette (curl) ; s'il glisse dessous (under), ressors en recul derrière la ligne à 3 points (fade) ; s'il triche en avance, écarte-toi vers le coin (flare)."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es la cible numéro un de ces deux systèmes. Sur Zipper, tu ne remontes pas en trottinant : tu fixes d'abord ton défenseur vers la ligne de fond, tu attends que le n°4 soit arrêté, puis tu sprintes le long de la raquette, mains en cible, prêt à recevoir en tête ou à couper dans le dos si on ferme ta réception. Sur Floppy, tu lis l'orientation de ton défenseur sous le panneau avant de choisir ton côté de sortie entre l'écran simple et le double écran étagé. Tu frottes chaque écran épaule contre épaule, tu arrives appuis équilibrés pour déclencher vite ton tir en réception, ou tu enroules vers le cercle si le poursuivant reste collé dans ton dos.",
+   "meneur": "En poste 1, tu donnes le signal du Zipper par ton dribble d'ajustement en tête de raquette afin d'élargir l'angle de passe. Dès que tu as servi l'arrière, tu participes au Floppy comme troisième poseur d'écran (pour former l'écran simple face au double écran étagé des intérieurs), ou tu glisses vers le coin si seuls les deux intérieurs posent un écran simple de chaque côté.",
+   "ailier": "En poste 3 sur l'aile, tu deviens le passeur patient du Floppy. Dès que l'arrière t'a donné le ballon et plonge sous le panier, tu gardes ton dribble vivant pour ajuster l'angle et délivrer la passe exactement dans sa poche de tir ou sur son enroulé.",
+   "ailier_fort": "En poste 4, tu poses le premier écran descendant du Zipper puis tu formes avec le pivot l'architecture du Floppy. En cas de changement défensif sur le double écran, tu glisses aussitôt vers le cercle pour sanctionner le duel favorable."
+  },
+  "erreurs": [
+   "Démarrer sa course avant que le poseur d'écran soit parfaitement arrêté, ce qui provoque une faute offensive ou un mauvais blocage.",
+   "Courir trop loin de l'épaule du poseur et laisser un couloir permettant au défenseur de passer entre les deux.",
+   "Exécuter sa sortie Floppy de manière figée sans préparer son défenseur ni lire s'il passe dessus ou dessous."
+  ],
+  "retenir": [
+   "Zipper remonte l'arrière le long de la raquette sur écran descendant.",
+   "Floppy laisse à l'arrière le choix entre écran simple et double écran étagé.",
+   "Prépare toujours ton défenseur puis frotte l'épaule de chaque poseur.",
+   "Lis le poursuivant : derrière égale enrouler, dessous égale tirer à 3 points."
+  ]
+ },
+ {
+  "id": "p12",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "La défense pack-line et no-middle",
+  "resume": "Comprendre les règles de la pack-line et du no-middle pour mieux les appliquer en défense et les briser en attaque.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "La défense pack-line, créée par Dick Bennett dans les années 1990 et popularisée par Tony Bennett lors du titre NCAA 2019, est une homme à homme très regroupée. Un seul défenseur met une forte pression sur le porteur, tandis que les quatre autres se replacent à l'intérieur d'un arc imaginaire autour de la raquette (16 pieds dans la référence américaine) pour fermer tous les intervalles. La règle no-middle poursuit un objectif voisin : interdire toute pénétration dans l'axe central en orientant systématiquement l'attaquant vers la touche ou la ligne de fond."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "En pack-line, les quatre défenseurs sans ballon restent sous la ligne de la balle pour offrir une aide d'intervalle (gap help) immédiate dès qu'un attaquant tente un un-contre-un, puis sprintent en sortie défensive (close-out) dès que le ballon ressort vers un tireur. En no-middle, le défenseur sur porteur verrouille l'épaule côté axe pour fermer le milieu ; sur un écran porteur latéral, cette règle devient la couverture ice, où le défenseur refuse l'écran pour canaliser le porteur vers la touche pendant que l'intérieur recule et que le côté faible contrôle le rouleur."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Pour attaquer la pack-line, oublie l'isolation directe contre un mur de quatre défenseurs. Cherche d'abord la transition rapide avant que le bloc se mette en place. Sur demi-terrain, enchaîne les renversements de balle, les passes sautées (skip passes) vers le côté faible et les mains-à-main en dribble (DHO) pour étirer les reprises défensives. Une feinte de tir suivie d'une attaque du pied avancé casse l'équilibre de la sortie défensive. Face au no-middle et à l'ice, si le défenseur verrouille trop haut son épaule, rejette l'écran vers la ligne de fond pour attaquer l'espace libre (ou demande un re-écran inversé pour revenir vers l'axe), sinon prends le tir en suspension ou renverse à l'opposé."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu affrontes ces deux défenses presque chaque week-end au haut niveau. Contre la pack-line, tu ne restes jamais statique en attendant la balle : tu sors sur des écrans d'écartement (flare screens) côté faible ou des écrans descendants pour sanctionner en tir à 3 points en rythme pendant que ton défenseur est enfoncé dans la raquette. Dès qu'il sprinte vers toi en sortie défensive, une feinte de tir propre ouvre le couloir pour pénétrer et ressortir. Contre no-middle et ice sur l'aile, lis la hanche haute du défenseur pour rejeter l'écran vers la ligne de fond et prendre le tir en suspension ou le floater avant l'intérieur en recul ; sans ballon, tiens le coin opposé prêt à punir la passe sautée.",
+   "meneur": "En poste 1, ta meilleure arme contre la pack-line est la vitesse de transition pour frapper avant le regroupement défensif. Sur demi-terrain, multiplie les renversements et les mains-à-main, ou punis le recul intérieur par un tir après dribble. Contre no-middle, ne t'enferme jamais contre la ligne de touche : fixe l'aide puis renverse.",
+   "ailier": "En poste 3 côté faible, tu es le bourreau des aides profondes. Contre pack-line, tu poses des écrans d'écartement pour l'arrière et tu sanctionnes chaque passe sautée à l'aile ou au coin opposé. Contre no-middle, ton placement large punit immédiatement le défenseur qui aide sur le rouleur."
+  },
+  "erreurs": [
+   "Garder la balle en main et tenter un un-contre-un en ligne droite contre une pack-line déjà compacte.",
+   "Forcer le dribble le long de la ligne de touche face au no-middle au lieu de fixer l'aide et de renverser.",
+   "Négliger les renversements rapides et les feintes de tir qui forcent les sorties défensives longues."
+  ],
+  "retenir": [
+   "La pack-line regroupe quatre défenseurs autour de la raquette pour fermer les intervalles.",
+   "Attaque la pack-line par la transition, les renversements et les écrans d'écartement.",
+   "Le no-middle ferme l'axe central et oriente le porteur vers la touche.",
+   "Punis les aides profondes par des passes sautées et des tirs ouverts."
+  ]
+ },
+ {
+  "id": "p13",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "La zone matchup",
+  "resume": "Décoder une zone hybride qui change comme une individuelle et provoquer ses erreurs de communication.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "La zone matchup (zone combinée ou adaptative) est une défense hybride redoutable conçue pour brouiller la lecture des attaquants. Au départ de la possession, l'équipe défensive adopte une forme qui ressemble à une zone classique, comme une 2-3 ou une 1-2-2. Mais dès que les attaquants bougent ou que le ballon circule, les défenseurs appliquent des règles d'homme à homme : prise en individuel dans le secteur, contestation de ligne de passe (denial), suivi des coupeurs et échanges vocaux (switches). Elle casse ainsi les lancements de systèmes habituels."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Le fonctionnement repose sur le relais permanent entre secteurs. Chaque défenseur prend en charge l'attaquant qui entre dans sa zone de responsabilité. Lorsqu'un attaquant traverse d'une aile à l'autre ou coupe vers la raquette, les défenseurs communiquent à voix haute pour se transmettre les joueurs sans laisser d'espace libre. Ce mélange entre protection de zone et marquage individuel empêche l'attaque de se contenter d'un simple jeu statique en périphérie, car chaque receveur se retrouve vite collé comme en homme à homme."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La faille de toute zone matchup est la surcharge de communication. Dès que tu multiplies les renversements latéraux — au moins trois changements de côté — et les surcharges d'un côté suivies d'une passe sautée, les relais défensifs finissent par arriver en retard. Deux autres armes la fissurent vite : l'entrée au poste haut au niveau des coudes, qui attire deux secteurs à la fois, et les coupes dans le dos vers les coins courts (short corners). Enfin, poser des écrans sur les défenseurs qui suivent les attaquants oblige la zone à révéler si elle change ou si elle reste en individuel."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu ne dois surtout pas jouer la zone matchup comme une zone figée où l'on attend le ballon à l'arrêt. Ta mission est de tester constamment les règles de relais du défenseur qui te garde. Utilise des écrans d'écartement (flare screens), des écrans fantômes (ghost screens) et des écrans descendants pour le coincer dans un dilemme : s'il te suit en individuel, tu l'emmènes dans l'écran ; si la défense tente un changement tardif, une fenêtre de tir s'ouvre aussitôt. À la réception, déclenche vite sans baisser le ballon, ou feinte le tir et attaque en un dribble dès que la reprise défensive arrive en retard.",
+   "meneur": "En poste 1, tu refuses de forcer sur la première passe. Tu fais voyager le ballon d'une aile à l'autre par plusieurs renversements rapides, puis tu fixes le poste haut au coude afin d'obliger les secteurs défensifs à se comprimer avant de ressortir.",
+   "ailier": "En poste 3, tu crées le chaos dans le dos de la zone matchup. En coupant vers le coin court ou le poste haut côté faible, tu forces une rotation défensive qui hésite entre zone et individuel, libérant ainsi l'arrière sur l'arc à 3 points."
+  },
+  "erreurs": [
+   "Jouer une attaque de zone statique à l'arrêt, ce qui permet aux défenseurs de verrouiller chaque attaquant en individuel.",
+   "Attendre trop longtemps à la réception avant de tirer, laissant le temps au défenseur du secteur de refermer la fenêtre.",
+   "Se limiter à un seul côté du terrain au lieu de provoquer des erreurs de communication par plusieurs renversements."
+  ],
+  "retenir": [
+   "La zone matchup combine alignement de zone et règles d'homme à homme.",
+   "Enchaîne au moins trois renversements pour saturer la communication défensive.",
+   "Attaque le poste haut, les coins courts et pose des écrans sur les chasseurs.",
+   "Sur réception, tire vite ou attaque en un dribble sans laisser la zone se replacer."
+  ]
+ },
+ {
+  "id": "p14",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "Box-and-1 et triangle-and-2 : jouer contre",
+  "resume": "Démonter les défenses combinées en transformant le joueur ciblé en écranneur et en punissant la zone réduite.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Les défenses combinées, souvent appelées défenses mixtes (junk defenses), mélangent zone et marquage individuel strict pour neutraliser une équipe trop dépendante d'un ou deux scoreurs extérieurs. En box-and-1, quatre défenseurs forment une zone carrée autour de la raquette pendant qu'un chasseur (chaser) colle le meilleur attaquant sans jamais aider. En triangle-and-2, trois défenseurs gardent un triangle (deux en bas, un en haut) pendant que deux chasseurs verrouillent les deux menaces principales. Leur but est psychologique autant que tactique : frustrer les leaders et forcer les autres joueurs à scorer."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Puisque les chasseurs refusent toute passe en marquage face à l'attaquant (face-guard) et ne quittent jamais leur cible, la zone restante doit couvrir tout le demi-terrain avec seulement quatre ou trois défenseurs. En attaque, il faut donc garder son calme, inverser la balle au moins deux fois et exploiter le quatre contre quatre ou le trois contre trois contre une zone fortement étirée. Surtout, l'arme la plus intelligente consiste à utiliser le joueur ciblé comme poseur d'écran (porteur ou non porteur) : comme son chasseur refuse de changer et s'accroche à lui, l'écran crée des ouvertures énormes pour les coéquipiers."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Identifie d'abord la géométrie de la zone réduite. Contre une box-and-1, le milieu du carré — le poste haut — est le point faible majeur : un flash au niveau des lancers francs oblige les quatre défenseurs de zone à s'effondrer et ouvre les ailes ou les coupes ligne de fond. Contre une triangle-and-2, la défense ne compte que trois joueurs en zone, donc les coins et les ailes s'ouvrent aussitôt après une surcharge et un renversement. Enfin, charge toujours le rebond offensif, car la désorganisation entre chasseurs et zone rend les écrans de retard beaucoup plus difficiles."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es très souvent le joueur visé par le chasseur — et c'est une marque de respect, jamais une raison de paniquer. Si tu es ciblé, ne force surtout pas de tirs contestés ni de réceptions impossibles à neuf mètres. Deviens le meilleur poseur d'écran de l'équipe : pose un écran porteur ou un écran non porteur pour libérer un coéquipier, car ton chasseur ne changera pas et se fera piéger. Pour te démarquer malgré tout, utilise des démarquages en V tranchants, des mains-à-main en dribble quand le chasseur te colle dans le dos, ou même une prise de position dos au panier si tu as un avantage physique. Si c'est un autre partenaire qui est ciblé, deviens aussitôt la soupape offensive majeure aux coins et aux ailes.",
+   "meneur": "En poste 1 libre, tu prends les commandes de la possession avec sang-froid. Tu inverses le ballon deux fois pour étirer la zone réduite, tu utilises les écrans posés par l'arrière ciblé pour attaquer la raquette et tu alimentes le poste haut contre une box-and-1.",
+   "ailier": "En poste 3 libre, tu deviens un scoreur clé. Contre une box-and-1, tu flashes au poste haut pour fixer et distribuer ; contre une triangle-and-2, tu punis sans hésiter les tirs ouverts aux coins et aux ailes tout en attaquant le rebond offensif."
+  },
+  "erreurs": [
+   "Paniquer devant le marquage strict et forcer des tirs contestés avec le joueur ciblé au lieu de faire confiance au collectif.",
+   "Laisser le joueur ciblé immobile dans un coin au lieu de l'utiliser comme poseur d'écran pour piéger son chasseur.",
+   "Négliger le rebond offensif alors que la séparation entre chasseurs et défenseurs de zone complique les écrans de retard."
+  ],
+  "retenir": [
+   "Ne panique pas : la défense combinée affaiblit la zone sur le reste du terrain.",
+   "Transforme le joueur ciblé en poseur d'écran pour piéger le chasseur.",
+   "Attaque le poste haut contre box-and-1 et les coins contre triangle-and-2.",
+   "Inverse la balle deux fois et charge agressivement le rebond offensif."
+  ]
+ },
+ {
+  "id": "p15",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "Les presses (1-2-1-1, 2-2-1, 3/4 terrain) et leurs pièges",
+  "resume": "Identifier chaque presse tout-terrain ou 3/4 terrain, déjouer ses trappes et transformer la sortie de presse en surnombre.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Les presses tout-terrain et trois-quarts terrain cherchent à casser ton rythme, provoquer des pertes de balle ou épuiser le chrono des 8 secondes FIBA. La presse 1-2-1-1, dite en losange (diamond), place un défenseur sur la remise, deux aux ailes, un au milieu et une sécurité au fond pour piéger immédiatement dans le coin après remise en jeu. La 2-2-1 canalise le porteur vers la touche pour déclencher une trappe près de la ligne médiane. La presse trois-quarts terrain recule son premier rideau vers la ligne des lancers francs prolongée afin de compresser le terrain et économiser de l'énergie."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Une bonne sortie de presse (press break), souvent organisée en 1-4 haut ou en losange, repose sur quatre règles simples. D'abord, la règle du calme à la réception (pause for poise) : attrape le ballon, protège-le sous le menton et lis avant de poser un dribble. Ensuite, le porteur doit toujours disposer de trois solutions : le couloir de touche, un partenaire qui flashe dans l'axe central, et une soupape de sécurité en retrait (safety valve) pour renverser. Enfin, interdiction de dribbler dans les coins pièges près de la ligne de fond (coffin corners)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Chaque presse laisse un couloir vulnérable. Contre une 1-2-1-1, évite la première trappe de coin, vise le joueur qui coupe au milieu derrière la première ligne et proscris les passes lobées lentes que le défenseur central adore intercepter. Contre une 2-2-1 ou une presse trois-quarts, ne te laisse pas coincer contre la touche près de la ligne médiane : utilise la soupape arrière pour renverser le côté et attaquer le milieu. Dès que tu casses le premier rideau, passe aussitôt en mode attaque rapide : une presse battue offre presque toujours un trois contre deux ou un quatre contre trois."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es une cible prioritaire de la sortie de presse. Placé sur l'aile ou près du coude, tu ne fuis jamais le ballon : tu fais un démarquage en V tranchant vers le passeur ou tu coupes dans l'intervalle derrière le premier rideau face à une 1-2-1-1. Contre une 2-2-1, tu sers autant de relais sur la touche que de soupape de sécurité en retrait pour offrir un renversement propre si le meneur est piégé. Dès que tu reçois sous pression, garde ton sang-froid, protège le ballon et lis le milieu avant de dribbler. Une fois la ligne médiane franchie, sprinte dans le couloir latéral pour conclure le surnombre au cercle ou sanctionner à 3 points en transition.",
+   "meneur": "En poste 1, tu incarnes le calme de l'équipe face à la presse. Tu offres la cible centrale de sécurité sur la remise en jeu, tu évites de dribbler contre les lignes de touche, tu fixes la prise à deux pour trouver le flash au milieu, puis tu orchestres le surnombre en zone avant.",
+   "ailier": "En poste 3, tu assures souvent la remise en jeu — en profitant de ta mobilité le long de la ligne de fond après panier encaissé — ou tu coupes franchement au milieu et sur l'aile opposée pour offrir la passe qui casse tout le dispositif."
+  },
+  "erreurs": [
+   "Dribbler tête baissée vers la ligne de touche ou dans un coin piège où deux défenseurs peuvent fermer l'espace.",
+   "Attendre la passe à l'arrêt au lieu de venir activement vers le ballon par un démarquage net.",
+   "Tenter une longue passe transversale en cloche qui laisse le temps aux intercepteurs de lire la trajectoire."
+  ],
+  "retenir": [
+   "Attrape, protège le ballon et lis avant de dribbler sous presse.",
+   "Fuis les coins pièges et garde toujours trois cibles autour du porteur.",
+   "Casse la presse par le milieu du terrain ou par un renversement arrière.",
+   "Une presse battue se punit aussitôt en surnombre vers le panier."
+  ]
+ },
+ {
+  "id": "p16",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "Les écrans défendus avancés : ice, show, blitz et switch coordonnés",
+  "resume": "Identifier chaque couverture avancée sur écran porteur pour exécuter la réponse collective la plus efficace.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Au niveau confirmé, défendre un écran porteur (pick and roll) n'est jamais une affaire individuelle : les cinq défenseurs appliquent une couverture coordonnée. Les quatre schémas les plus exigeants sont l'ice (refuser l'écran latéral pour fermer l'axe), le show ou hedge (sortie haute du défenseur du poseur pour freiner le porteur avant de reprendre son joueur), le blitz ou trap (prise à deux agressive sur le porteur pour lui arracher le ballon) et le switch (changement immédiat de joueurs entre les deux défenseurs). À cela s'ajoute le drop (recul de l'intérieur vers la raquette)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "En défense, chaque couverture exige une annonce précoce et une rotation arrière impeccable. Sur ice, le défenseur sur porteur bloque l'épaule haute, l'intérieur recule sous l'écran et le côté faible contrôle le rouleur. Sur show, l'intérieur sort à hauteur de l'écran pour écarter le porteur le temps que son coéquipier repasse, puis il sprinte reprendre le rouleur. Sur blitz, les deux défenseurs piègent violemment le porteur, obligeant les trois autres à défendre à trois contre quatre derrière. Sur switch, les deux défenseurs annoncent tôt l'échange pour couper tout avantage d'écran."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "En attaque, ta première tâche en sortie d'écran est de reconnaître la couverture en une demi-seconde. Contre show ou blitz, ne fonce jamais dans les deux défenseurs : recule d'un dribble pour élargir l'angle de passe, puis sers rapidement le poseur en roulement court (short roll) au cœur de la raquette pour lancer un quatre contre trois. Contre switch, identifie aussitôt le duel déséquilibré (mismatch) au large ou au poste bas, ou profite d'un décrochage anticipé (slip) du poseur. Contre ice, rejette l'écran si la hanche haute est trop avancée, sinon attaque pour un tir en suspension ou renverse côté opposé."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es concerné autant balle en main que sans ballon. Lorsque tu joues l'écran porteur en porteur, tu gardes un dribble de contrôle : contre un show ou un blitz, un dribble de recul t'évite la perte de balle et ouvre la passe vers le roulement court ou le renversement. Contre un switch, tu attaques le pivot lent au périmètre en un-contre-un ou tu sers ton intérieur qui verrouille le petit défenseur dans la raquette. Contre un drop, tu punis l'espace par un tir en suspension ou un tir en cloche (floater). Quand tu es sans ballon côté faible, tu ouvres les angles à l'aile ou dans le coin pour sanctionner le quatre contre trois en tir en réception dès que la défense tourne.",
+   "meneur": "En poste 1, tu donnes la cadence de l'écran porteur : lent à l'approche pour lire les deux défenseurs, puis explosif sur la décision. Face au blitz, tu élargis l'angle avant de trouver la soupape du roulement court ; face au switch, tu isoles le grand ou tu inverses pour alimenter le poste bas.",
+   "ailier": "En poste 3 côté faible, tu es souvent la clé du surnombre arrière. Quand le porteur bat un show ou un blitz par le roulement court, ton placement propre au coin ou à l'aile oblige la défense à choisir entre protéger le cercle et t'offrir un 3 points ouvert.",
+   "pivot": "En poste 5, tu fais payer chaque couverture par ta lecture après l'écran : roulement court vers la ligne des lancers francs face au blitz pour distribuer à quatre contre trois, fixation du petit défenseur au poste bas face au switch, ou décrochage précoce face à un show trop agressif."
+  },
+  "erreurs": [
+   "Foncer tête baissée dans une prise à deux (blitz) au lieu de reculer d'un dribble pour ouvrir l'angle de passe.",
+   "En défense, annoncer la couverture après le contact de l'écran, laissant une brèche directe vers le cercle.",
+   "Oublier de lire le roulement court et le renversement côté faible lorsque les aides défensives se concentrent sur le ballon."
+  ],
+  "retenir": [
+   "Identifie la couverture dès la pose d'écran : ice, show, blitz, drop ou switch.",
+   "Contre show ou blitz, recule d'un dribble et sers vite le roulement court.",
+   "Contre switch, punis le duel déséquilibré au périmètre ou au poste bas.",
+   "En défense, la communication précoce et le contrôle du rouleur font tout."
+  ]
+ },
+ {
+  "id": "p17",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Les feintes de l'arrière : jab, tir, passe",
+  "resume": "Déséquilibrer son défenseur depuis la triple menace grâce aux feintes de départ, de tir et de passe sans gaspiller son dribble.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Avant même de poser un seul dribble, tu possèdes un avantage énorme : le défenseur ne sait pas si tu vas tirer, passer ou pénétrer. Toutes les feintes de l'arrière partent donc d'une posture de triple menace (triple threat) basse et équilibrée, ballon protégé à la hanche. Le but d'une feinte n'est pas de faire joli, mais de déplacer le centre de gravité, les appuis ou le regard du défenseur tout en conservant ton pied de pivot intact et ton dribble disponible."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Maîtrise trois gestes courts et crédibles. Sur la feinte de départ (jab step), projette vivement ton pied libre vers l'avant en engageant les épaules, les hanches et le regard comme pour attaquer en ligne droite ; tu peux l'enchaîner par une bascule arrière en feinte de tir (rocker step). Sur la feinte de tir (shot fake ou pump fake), monte le ballon directement depuis ta poche de tir en levant les yeux vers le cercle, sans jamais baisser le ballon avant. Sur la feinte de passe (pass fake), fixe réellement une cible — le coin, un coupeur ou le poste bas — puis engage le ballon à deux mains et l'épaule vers la ligne de passe avant de revenir prêt à agir."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Une feinte réussie se juge à la réaction du défenseur, jamais à la vitesse du geste. Si le défenseur recule ses appuis sur ton jab step, tu as gagné ton espace de tir : déclenche aussitôt. S'il reste planté ou déplace son pied sur le côté, attaque son pied avant en ligne droite. Si la feinte de tir le fait se redresser ou décoller du sol, balaie bas le ballon et démarre fort au dribble en lâchant la balle avant de lever ton pied de pivot. Sur une feinte de passe, dès que le défenseur saute pour couper la ligne, profite de l'intervalle libéré ou de la nouvelle fenêtre de passe."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2 sur l'aile ou dans le coin, ta menace de tir donne un pouvoir immense à chaque feinte. Dès que tu reçois en triple menace, résiste à l'envie de dribbler machinalement : observe la sortie défensive pendant une demi-seconde. Si le défenseur sprinte vers toi, une feinte de tir courte — lente pour vendre le geste, suivie d'un départ explosif — le fait passer au-dessus de toi et ouvre la raquette. Face à un défenseur installé près de toi, un jab step engagé avec les épaules te montre tout de suite ce qu'il protège : s'il recule, tu tires ; s'il ne bouge pas, tu débordes. Ajoute la feinte de passe vers le poste bas ou le coin pour figer les aides avant de déclencher ton tir ou ta pénétration.",
+   "meneur": "En poste 1 en tête de raquette, tu utilises surtout la feinte de passe pour manipuler les aides défensives et ouvrir un angle vers le poste haut ou un coupeur. Tes feintes de départ en triple menace te permettent aussi de lire si ton défenseur protège la gauche ou la droite avant d'engager le jeu.",
+   "ailier": "En poste 3 à l'aile ou dans le coin, la combinaison feinte de départ et feinte de passe sanctionne les défenseurs en sur-anticipation. Un jab step franc vers la ligne de fond ou une feinte de passe vers le poste bas suffit souvent à libérer un tir propre ou un couloir de pénétration."
+  },
+  "erreurs": [
+   "Ne bouger que le pied sur le jab step sans engager ni les épaules ni les hanches, ce qui ne fait réagir aucun défenseur.",
+   "Baisser le ballon vers les genoux avant de faire une feinte de tir, perdant tout réalisme et risquant l'interception.",
+   "Décoller le pied de pivot avant que le ballon n'ait quitté la main pour démarrer le dribble en sortie de feinte, ce qui entraîne un marcher immédiat (Art. 25.2.1 FIBA)."
+  ],
+  "retenir": [
+   "Pars toujours bas en triple menace sans gaspiller ton premier dribble.",
+   "Engage pied, épaules et regard ensemble pour rendre chaque feinte crédible.",
+   "Monte la feinte de tir depuis la poche sans baisser le ballon.",
+   "Lis la réaction du défenseur : s'il recule tire, s'il saute attaque."
+  ]
+ },
+ {
+  "id": "p18",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Changement de rythme, hésitation et step-back",
+  "resume": "Casser la vitesse défensive en dribble par l'hésitation et le changement d'appuis, puis créer sa séparation en step-back.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Un dribbleur qui court toujours à la même vitesse est facile à contrôler, même s'il est très rapide. La vraie manipulation en dribble repose sur le contraste lent-rapide (slow-to-fast) : décélérer brusquement pour figer les appuis du défenseur grâce à une hésitation (hesitation) ou à un piétinement rapide (stutter step), puis accélérer d'un coup ou rompre vers l'arrière avec un tir en pas arrière (step-back). Cette variation de rythme (change-of-pace) te permet de créer ton propre tir ou de déborder sans dépendre uniquement de ta vitesse de pointe."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Sur une hésitation, tu ralentis d'un coup en relevant légèrement le buste et le regard vers le panier comme si tu allais arrêter ton dribble pour tirer, sans jamais porter le ballon sous la main. Le stutter step ajoute deux petits appuis vifs au sol pour troubler le timing défensif avant l'explosion. Pour le step-back, tu attaques fort vers le cercle — sur l'aile ou en sortie d'écran porteur — tu plantes violemment ton pied avant au sol pour inverser ton élan vers l'arrière, puis tu recules en équilibre derrière la ligne à 3 points (arrêt en deux temps ou simultané) pour déclencher un tir vertical."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "L'hésitation et le step-back forment une paire indissociable. Si le défenseur se fige ou relève le buste sur ton hésitation, tu plonges immédiatement en accélération maximale vers le cercle sur son côté ouvert. Si au contraire il recule en urgence pour protéger la pénétration quand tu attaques fort, tu plantes ton appui avant et tu recules en step-back pour sanctionner derrière l'arc. S'il anticipe ton pas arrière en restant collé haut sur tes hanches, tu poursuis tout droit vers le panier. En fin de possession ou après un changement défensif face à un grand, le step-back offre une séparation propre."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, la maîtrise du rythme et du step-back te fait passer de simple tireur à créateur complet. À l'aile ou en sortie d'écran porteur, évite de foncer à vitesse uniforme : utilise une hésitation pour faire hésiter le défenseur entre contester le tir et couper la pénétration. Dès qu'il recule ses appuis pour t'empêcher d'entrer dans la raquette, plante franchement ton pied intérieur et recule en step-back derrière l'arc, épaules droites et tir bien vertical. Tu peux même glisser une feinte de passe discrète au moment du ramassage du ballon (gather) pour gagner une fraction de seconde supplémentaire. C'est une arme précieuse en fin d'horloge des 24 secondes.",
+   "meneur": "En poste 1, l'hésitation, le piétinement et le changement de rythme sont tes outils permanents dès la montée de balle et en sortie d'écran porteur. En créant la rupture face à un intérieur après un changement défensif, le step-back te permet de sanctionner à 3 points sans forcer la finition près du cercle.",
+   "ailier": "En poste 3, tu emploies le changement de rythme et l'hésitation surtout après une attaque de sortie défensive (close-out) sur l'aile pour déborder vers le cercle. Le step-back intervient plus ponctuellement, notamment sur une poussée latérale lorsque le défenseur recule brutalement pour protéger la ligne de fond."
+  },
+  "erreurs": [
+   "Dribbler à vitesse constante du début à la fin du duel, ce qui permet au défenseur de caler facilement ses pas glissés.",
+   "Sauter vers l'arrière en déséquilibre sur le step-back, ce qui rend la trajectoire du tir plate et imprécise.",
+   "Télégraphier le pas arrière avant le ramassage du ballon ou mal contrôler ses appuis au risque de commettre un marcher."
+  ],
+  "retenir": [
+   "Alterne toujours lent et rapide pour casser les appuis du défenseur.",
+   "Vends le tir avec les yeux et le buste pendant ton hésitation.",
+   "Sur le step-back, plante fort le pied avant et tire en équilibre vertical.",
+   "Lis la réaction : recul défensif égale step-back, défense haute égale pénétration."
+  ]
+ },
+ {
+  "id": "p19",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Le ghost screen et le slip",
+  "resume": "Piéger les défenses qui changent ou sortent haut grâce aux faux écrans fantômes et aux décrochages avant contact.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Le faux écran (ghost screen) et le décrochage anticipé (slip) sont deux armes de manipulation pure destinées à punir les défenses agressives sur écran porteur. Dans un ghost screen, le poseur sprinte vers le porteur exactement comme pour poser un écran classique, puis fuit brutalement vers l'arc à 3 points au dernier instant sans jamais toucher le défenseur. Dans un slip, le poseur pivote tôt avant tout contact pour plonger droit vers le cercle. Dans les deux cas, la simple menace de l'écran provoque la communication défensive — puis laisse les défenseurs dans le vide."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Tout repose sur le réalisme de l'approche. Tu te déplaces vers le porteur de balle avec la même posture, la même vitesse et le même regard que sur un véritable écran porteur, suffisamment près pour obliger les deux défenseurs à annoncer un changement ou une sortie haute. Puis, une fraction de seconde avant le contact, tu changes brutalement de vitesse et de direction : en ghost screen, tu ressors à l'opposé derrière la ligne à 3 points, mains prêtes ; en slip, tu tournes les épaules vers le porteur et tu piques dans l'axe du panier. Le porteur garde son dribble menaçant pour fixer puis délivrer la passe."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Lis le buste et la hauteur du défenseur qui te garde. S'il monte anticiper l'écran par une sortie haute (hedge), une trappe (blitz) ou un pré-changement (pre-switch), c'est le signal parfait : « s'ils changent, tu décroches » (if they switch, slip). L'hésitation entre les deux défenseurs crée soit une brèche de pénétration immédiate pour le porteur, soit un tir grand ouvert pour le joueur fantôme à 3 points, soit une passe directe vers le panier sur le slip. Si le défenseur reste en retrait loin de l'action (drop), le ghost screen offre aussi un tir extérieur en rythme."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, le ghost screen est l'une de tes meilleures armes modernes. Grâce à ta menace à 3 points, ton défenseur ne peut pas t'abandonner sans risque : lorsque tu montes poser un écran arrière-meneur en tête de raquette ou à l'aile, la défense panique souvent sur le changement défensif. Tu vends vraiment l'écran en t'approchant près du porteur, puis tu exploses vers l'arc ou en coupe dans le dos avant le contact. Si les deux défenseurs hésitent ou se suivent sur le porteur, tu reçois seul à 3 points : tu déclenches aussitôt, tu attaques la sortie défensive en retard ou tu enchaînes sur un main-à-main. Quand tu es porteur, profite de l'intervalle soudain pour attaquer l'axe si la défense suit le fantôme.",
+   "meneur": "En poste 1, tu es souvent le porteur qui lit la réaction des deux défenseurs sur le ghost screen de l'arrière ou de l'ailier. Tu maintiens ta menace vers le cercle pour fixer l'aide, puis tu décales ton angle de passe pour servir le fantôme derrière l'arc ou le décrochage vers le panier.",
+   "ailier": "En poste 3 tireur, tu partages exactement le même rôle de poseur de ghost screen que l'arrière, surtout sur l'aile ou en transition. Si la défense pré-change pour éviter le duel, ton décrochage rapide vers l'arc ou vers le cercle crée immédiatement un décalage.",
+   "pivot": "En poste 5, tu utilises surtout le slip dès que tu vois ton défenseur monter haut pour piéger le porteur ou anticiper un changement défensif. En pivotant tôt avant le contact, tu plonges librement dans une raquette ouverte."
+  },
+  "erreurs": [
+   "Trottiner à vitesse uniforme sans variation lent-rapide, rendant le faux écran évident et sans effet sur la défense.",
+   "Déclencher le ghost screen trop loin du porteur, ce qui évite aux défenseurs d'avoir à communiquer ou à changer.",
+   "Chercher le contact au dernier moment en courant, transformant une feinte propre en écran mobile sifflé faute offensive."
+  ],
+  "retenir": [
+   "Vends l'écran avec la même approche qu'un vrai écran porteur.",
+   "Fuis avant contact : vers l'arc en ghost screen, vers le cercle en slip.",
+   "Si la défense change ou sort haut, décroche immédiatement dans l'espace libre.",
+   "Porteur et fantôme lisent l'hésitation défensive entre pénétration et tir ouvert."
+  ]
+ },
+ {
+  "id": "p20",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Créer un mismatch par les écrans (screen the screener)",
+  "resume": "Enchaîner deux écrans sur le poseur d'écran pour piéger un défenseur distrait et créer un duel favorable ou un tir ouvert.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "L'action d'écran sur le poseur d'écran (screen the screener, souvent abrégé STS ou pick the picker) est l'un des concepts les plus redoutables du basket collectif. Elle exploite un réflexe humain universel : lorsqu'un joueur pose un premier écran, son défenseur relâche son attention une fraction de seconde pour aider sur le premier coupeur ou observer le ballon. C'est à cet instant précis qu'un troisième attaquant pose un second écran dans son dos. Résultat : soit le premier poseur sort complètement ouvert au tir, soit la défense est contrainte à un changement défensif qui crée un duel déséquilibré (mismatch)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "L'enchaînement classique réunit trois joueurs autour de la raquette. D'abord, un joueur A — souvent un arrière ou un ailier — pose un premier écran transversal (cross screen) dans la raquette pour libérer un intérieur B vers le poste bas côté fort. Aussitôt après ce contact, le défenseur de A aide sur l'intérieur ou regarde la passe potentielle. Un troisième joueur C descend alors du haut de la raquette pour poser un écran descendant (down-screen) sur ce défenseur distrait, permettant à A de remonter en sprint vers l'arc à 3 points. La même logique existe en pré-écran (ram screen) avant un écran porteur."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Deux opportunités s'ouvrent presque simultanément. Sur le premier écran transversal, si la défense change, l'intérieur verrouille aussitôt un petit défenseur au poste bas : sers-le sans attendre. Si la défense ne change pas, observe la sortie du premier poseur sur le second écran. Si son défenseur s'accroche et tente de passer par-dessus, le poseur peut enrouler ou glisser vers le cercle ; si le défenseur du second écran aide en retard, le tir à 3 points en tête ou à l'aile est grand ouvert. Enfin, si la défense change aussi sur le deuxième écran, le second poseur glisse (slip) vers le panier ou fixe son nouveau duel."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es souvent le héros caché de l'action screen the screener. Tout commence par ton engagement sur le premier écran : ne bâcle jamais ton écran transversal pour l'intérieur, car c'est précisément un écran solide qui force ton défenseur à s'occuper du poste bas et à t'oublier. Une fois l'intérieur passé, tu ne coupes pas trop tôt : tu attends que ton partenaire C soit arrêté sur son écran descendant, tu frottes son épaule et tu exploses vers l'aile ou le haut de la raquette, mains prêtes. Si ton défenseur est bloqué, tu tires immédiatement en réception. Si la défense change pour sauver le tir, tu exploites ta vitesse face à un grand au large ou tu sers le second poseur qui glisse au cercle.",
+   "meneur": "En poste 1, tu es le chef d'orchestre et le passeur patient du STS. Placé à l'aile ou en tête de raquette, tu menaces d'abord la passe au poste bas sur le premier écran pour fixer toute la défense, puis tu renverses dans le tempo exact sur la sortie du second écran.",
+   "ailier": "En poste 3, tu peux aussi bien jouer le premier poseur que le second écranneur. Quand tu poses le second écran descendant, veille à t'arrêter bien immobile avant l'arrivée de l'arrière, puis reste prêt à glisser vers le panier si la défense change.",
+   "pivot": "En poste 5, tu profites du premier écran transversal pour obtenir une position profonde au poste bas. Si la défense change sur ce premier écran, tu verrouilles le petit défenseur dans ton dos pour punir le duel favorable près du cercle."
+  },
+  "erreurs": [
+   "Bâcler le premier écran en pensant déjà à sa propre sortie au tir, ce qui laisse le défenseur libre de lire le piège.",
+   "Couper vers le second écran avant que le poseur soit parfaitement immobile, provoquant une faute offensive ou un mauvais contact.",
+   "Ne lire que la sortie à 3 points et manquer un duel largement favorable au poste bas créé dès le premier écran."
+  ],
+  "retenir": [
+   "Un premier écran solide distrait le défenseur et prépare le second écran.",
+   "Lis d'abord le poste bas, puis la sortie extérieure du premier poseur.",
+   "Attends l'immobilité du second poseur avant d'exploser épaule contre épaule.",
+   "Si la défense change sur un écran, punis le duel favorable ou le décrochage."
+  ]
+ },
+ {
+  "id": "p21",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Chasser le maillon faible",
+  "resume": "Forcer des changements défensifs ciblés pour amener le défenseur le plus vulnérable sur le ballon sans casser la fluidité.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Au basket de haut niveau, toutes les défenses ont au moins un point fragile : un pivot lent latéralement au large, un petit meneur vulnérable physiquement, un joueur fatigué ou gêné par les fautes. Chasser le maillon faible (hunting the weak defender) consiste à utiliser des écrans — souvent des écrans entre arrières ou des écrans porteurs — pour forcer un changement défensif (switch) et amener volontairement ce défenseur précis sur ton meilleur créateur balle en main, ou dans un duel défavorable au poste bas."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "La mécanique est simple mais demande de la discipline collective. Tu repères quel coéquipier est défendu par le joueur ciblé, puis tu l'appelles pour venir poser un écran porteur (ou un écran arrière-à-arrière) en tête de raquette ou à l'aile. Pour empêcher la défense d'esquiver l'échange, le poseur vient vite, sans télégraphier trop longtemps. Dès que le changement défensif se produit, les quatre joueurs sans ballon libèrent immédiatement le côté fort en s'écartant aux coins et à l'aile opposée pour offrir un espace propre au créateur, tout en restant prêts à punir toute aide."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Le piège de la chasse au maillon faible est de devenir lent et prévisible. Si la défense accepte le changement et te laisse face à un grand au périmètre, attaque vite ses appuis par un changement de rythme, une pénétration ou un step-back avant que l'aide se réorganise. Si la défense refuse le changement en reculant ou en piégeant l'écran, punis immédiatement l'espace ouvert par un tir ou un décrochage (slip) du poseur. Surtout, si les adversaires envoient une prise à deux ou une aide précoce sur ton isolation, lâche vite le ballon vers le shooteur libre : la chasse a déjà atteint son but."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es à la fois chasseur et déclencheur d'écrans. Lorsque tu veux cibler un adversaire lent ou gêné par les fautes, tu appelles le partenaire défendu par ce joueur pour un écran porteur haut ou un écran garde-à-garde. Dès que le changement est obtenu, tu ne perds pas cinq secondes à dribbler sur place : tu lances aussitôt ton duel par une hésitation, une pénétration franche ou un step-back si le défenseur recule. Si la défense sur-aide pour sauver son maillon faible, tu fixes l'aide et tu ressors sans égoïsme vers le coin ouvert. À l'inverse, si c'est le meneur qui chasse le duel, tu maintiens un espacement parfait à l'aile ou au coin, ou tu viens poser l'écran si le maillon faible défend sur toi.",
+   "meneur": "En poste 1, tu lances la chasse au maillon faible à partir du rapport de préparation (scouting) ou de la lecture des fautes adverses. Tu déclenches l'écran garde-à-garde rapidement dans la possession afin de conserver assez de temps à l'horloge des 24 secondes si la défense parvient à esquiver l'échange.",
+   "ailier": "En poste 3, ta discipline d'espacement aux coins et aux ailes conditionne tout le succès de la chasse au maillon faible. En restant menaçant derrière l'arc, tu interdis aux aides défensives de venir couvrir l'isolation, tu sanctionnes chaque passe ressortie et tu poses l'écran si le joueur ciblé défend sur toi."
+  },
+  "erreurs": [
+   "Passer dix secondes à chasser un changement défensif, tuant la fluidité collective et laissant l'équipe en urgence de fin d'horloge.",
+   "Tasser les coéquipiers autour de l'isolation au lieu de maintenir un espacement large qui dissuade les aides.",
+   "Forcer son un-contre-un contre deux défenseurs lorsque la défense envoie une aide pour protéger son maillon faible."
+  ],
+  "retenir": [
+   "Appelle à l'écran le coéquipier gardé par le défenseur le plus vulnérable.",
+   "Attaque vite dès le changement obtenu avant que l'aide ne s'organise.",
+   "Préserve un espacement strict aux coins pour isoler le duel favorable.",
+   "Si la défense aide pour sauver son maillon faible, punis vite par la passe."
+  ]
+ },
+ {
+  "id": "p22",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Déjouer l'aide avec un second dribble",
+  "resume": "Garder son dribble vivant face au second rideau défensif pour fixer l'aide, ouvrir un angle de passe ou punir au floater.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Beaucoup de joueurs gagnent leur premier duel sur une attaque de sortie défensive (close-out) ou en sortie d'écran porteur, puis gâchent leur avantage en arrêtant leur dribble dès qu'un défenseur d'aide fait un pas vers eux. Garder son dribble vivant — et utiliser un second dribble intentionnel — te donne le contrôle total face au second rideau défensif. Ce dribble supplémentaire sert soit à traverser devant un poursuivant en serpentant (snake dribble), soit à reculer d'un appui pour ouvrir un angle de passe, soit à forcer une vraie fixation à deux contre un."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dès que tu débordes le premier défenseur, garde la tête haute et protège le ballon avec ton corps. Si un défenseur voisin fait une simple feinte d'aide (stunt) pour te faire peur et revenir sur son tireur, un dribble supplémentaire vers l'axe te permet de passer cet écran de fumée sans lâcher une passe prématurée. Si le défenseur du poseur sort fort sur toi (hedge ou blitz), un dribble de décalage latéral ou en retrait élargit la fenêtre de passe vers le rouleur. Face à un pivot qui recule dans la raquette (drop), ce dribble de contrôle te laisse le temps d'installer ton tir à mi-distance ou ton tir en cloche (floater)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Observe toujours le buste du défenseur d'aide (helper) plutôt que ses mains. S'il feinte seulement vers toi puis recule vers le coin, poursuis ta pénétration jusqu'au cercle ou jusqu'au tir en cloche avant le contreur. S'il engage vraiment ses deux pieds dans la raquette pour fermer ton couloir, ton dribble supplémentaire l'a fixé : délivre aussitôt la passe ressortie (kick-out) vers l'aile ou le coin, où ton partenaire a glissé pour t'offrir une cible nette. Si ton poursuivant est collé dans ton dos après un écran, serpente devant ses hanches pour le garder en otage derrière toi et fixer l'intérieur en deux contre un."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, ton premier dribble sert à battre la sortie défensive ou à prendre l'angle de l'écran ; ton second dribble sert à manipuler le second rideau. Ne ramasse jamais le ballon sous la panique d'une feinte d'aide : garde la balle vive, épaules basses et regard haut. Si l'aide hésite, avance encore d'un dribble vers le coude ou le cœur de la raquette pour déclencher ton tir en cloche (floater) ou un tir en suspension à mi-distance propre si l'intérieur reste bas. Si l'aide s'engage pleinement sur toi, tu as créé un vrai surnombre : décale ton angle d'un pas et lâche une passe tendue vers le tireur ouvert à l'aile ou au coin, ou une passe courte vers ton intérieur. Sans ballon, glisse toujours dans le champ de vision du porteur pour récompenser sa patience.",
+   "meneur": "En poste 1, tu maîtrises ce dribble de contrôle en sortie d'écran porteur. En utilisant le dribble en serpent (snake) pour garder le défenseur dans ton dos, ou un dribble de recul face à une sortie haute, tu évites de te retrouver bloqué sans solution au cœur du trafic.",
+   "ailier": "En poste 3, lorsque tu attaques une sortie défensive sur l'aile et que l'intérieur vient fermer le cercle, ce second dribble maîtrisé te permet d'éviter la faute offensive en déclenchant un floater précoce ou en ouvrant l'angle de ressortie vers le coin opposé."
+  },
+  "erreurs": [
+   "Ramasser son dribble dès la première feinte d'aide et se retrouver bloqué sans angle de passe propre.",
+   "Dribbler tête baissée en pénétrant dans la raquette sans lire si l'aide s'engage franchement ou reste sur son joueur.",
+   "S'approcher trop près du contreur intérieur avant de lâcher le tir en cloche ou la passe ressortie."
+  ],
+  "retenir": [
+   "Ne ramasse jamais ton dribble sur une simple feinte d'aide défensive.",
+   "Utilise un dribble de contrôle ou de décalage pour ouvrir tes angles de passe.",
+   "Lis le buste de l'aide : engagée égale passe ressortie, hésitante égale finition.",
+   "Contre un intérieur en retrait, punis au floater ou au tir à mi-distance."
+  ]
+ },
+ {
+  "id": "p23",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Exploiter les intervalles des zones",
+  "resume": "Fendre les intervalles entre deux défenseurs de zone par la percussion et les renversements pour faire s'effondrer le bloc.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Beaucoup d'équipes attaquent une défense de zone en faisant tourner le ballon lentement autour de l'arc à 3 points sans jamais menacer l'intérieur. Pour faire craquer une 2-3, une 3-2, une 1-2-2 ou une 1-3-1, il faut attaquer les intervalles (gaps ou seams) entre deux défenseurs. Dès qu'un attaquant s'enfonce dans la couture entre deux zones de responsabilité, deux défenseurs sont forcés de converger vers lui (collapse) — ce qui libère instantanément un tireur à l'extérieur ou un partenaire au coin court (short corner)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Tout commence par le placement et le mouvement. Tu appliques d'abord la règle de parité : un meneur seul en tête face à un front pair (zone 2-3), deux extérieurs en tête face à un front impair (3-2, 1-3-1 ou 1-2-2). Ensuite, tu élargis le terrain, tu fais circuler par passes tendues et renversements rapides (deux à trois renversements valent mieux qu'une passe lente en cloche), puis tu entres dans ta réception en mouvement face au panier. Sur la première ou deuxième touche après renversement, tu attaques en ligne droite nord-sud le pied avant ou l'épaule extérieure d'un défenseur pour fendre l'intervalle (split the gap)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Chaque zone possède ses failles géométriques propres. Contre une 2-3, vise le poste haut au niveau des lancers francs et les coins courts pour forcer le pivot à monter. Contre une 3-2, les trois joueurs hauts ne laissent que deux défenseurs en bas : perce un intervalle haut puis punis les coins et la ligne de fond. Contre une 1-3-1, ne garde jamais le ballon sur l'aile où la trappe t'attend : attaque vite l'intervalle central ou renverse vers les coins profonds. Contre une 1-2-2, fends l'espace entre les deux ailiers et sers le poste haut. Dès que deux défenseurs se referment sur toi, ressors le ballon sans sur-dribbler."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu dois bannir l'immobilité face à une zone : ne te cache jamais derrière un défenseur. Glisse constamment dans l'intervalle ouvert entre deux adversaires au rythme des passes, mains prêtes à tirer sans baisser le ballon à la réception. Après un renversement vers l'aile, si la zone coulisse avec un temps de retard, attaque aussitôt en ligne droite l'intervalle sommet-aile pour obliger deux défenseurs à fermer sur toi, puis délivre la passe ressortie vers le coin ou la passe courte vers le poste haut. Contre une 1-3-1, refuse de porter le ballon à l'arrêt sur l'aile : tire vite, perce le milieu ou saute une passe vers le coin profond. Selon le besoin collectif, tu peux aussi flasher au poste haut en créateur pour fixer et distribuer.",
+   "meneur": "En poste 1, tu donnes la vitesse de circulation qui empêche la zone de coulisser à temps. Tu ajustes ton placement selon le front pair ou impair, tu fends l'intervalle haut face à une 3-2 ou une 1-2-2, et tu alimentes vite le poste haut contre une 2-3.",
+   "ailier": "En poste 3, tu étires la zone au coin opposé ou tu plonges dans son dos vers le coin court et le poste haut. Dès que l'arrière ou le meneur fend un intervalle et fait s'effondrer le bloc, tu sanctionnes immédiatement au tir ouvert à 3 points ou en coupe ligne de fond."
+  },
+  "erreurs": [
+   "Recevoir le ballon à l'arrêt et laisser tout le temps à la zone de coulisser pour refermer les intervalles.",
+   "Dériver latéralement le long de l'arc et prendre un tir mi-distance contesté au lieu d'attaquer en ligne droite vers la raquette.",
+   "Porter le ballon dans l'aile ou le coin face à une zone 1-3-1, offrant une prise à deux facile à la défense."
+  ],
+  "retenir": [
+   "Place-toi toujours dans l'intervalle entre deux défenseurs, jamais aligné derrière l'un d'eux.",
+   "Fends l'intervalle en ligne droite après un renversement rapide.",
+   "Dès que deux défenseurs convergent sur toi, ressors vite le ballon.",
+   "Cible poste haut contre 2-3, coins contre 3-2 et 1-3-1."
+  ]
+ },
+ {
+  "id": "p24",
+  "level": "pro",
+  "theme": "Postes et rôles",
+  "title": "L'arrière jouant meneur (combo guard)",
+  "resume": "Assumer la double casquette d'arrière-meneur en reliant menace de tir, gestion du tempo et jeu à deux sur écran porteur.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Dans le basket moderne, la frontière entre le n°1 et le n°2 s'est largement effacée : c'est le rôle de l'arrière-meneur (combo guard). Un combo guard combine l'instinct de scoreur et la menace de tir de l'arrière avec la sécurité de dribble, la lecture de jeu et la gestion du rythme du meneur. Il permet à son équipe de soulager le meneur titulaire contre une presse tout-terrain, de jouer avec deux créateurs simultanément, ou de prendre les commandes de l'attaque quand le meneur sort ou se retrouve pris en individuelle stricte."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Jouer arrière-meneur change ta gestion du temps et de l'espace. Dès la récupération, tu remontes la balle en respectant la règle des 8 secondes et tu annonces les systèmes avec clarté. En tête de raquette, tu t'appuies sur le jeu à deux (2-man game) : main-à-main en dribble (DHO) et écran porteur (pick and roll). En DHO, tu contrôles ta vitesse et tu remets la balle proprement en restant prêt à la conserver si la défense anticipe ; en écran porteur, tu appliques la règle « ralentir pour lire, accélérer pour attaquer » en lisant d'abord le premier défenseur, puis le second, puis l'espace libre."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La grande difficulté du combo guard est de trouver l'équilibre entre scorer et faire jouer les autres. Si la défense passe sous ton écran porteur, punis immédiatement au tir à 3 points. Si elle passe par-dessus, tourne l'angle vers le cercle en utilisant l'hésitation et le changement de rythme. Si elle sort haut ou piège (hedge ou trap), trouve vite le poseur en roulement ou en décrochage. Et quand un second meneur est sur le terrain à tes côtés, évite absolument d'occuper la même zone que lui : dès qu'il a le ballon, redeviens instantanément un arrière dangereux sans ballon."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2 naturel, développer tes qualités de combo guard démultiplie ta valeur pour un entraîneur. Même lorsque tu démarres à l'aile, tu es le relais naturel du meneur sous pression défensive et le deuxième créateur sur renversement. Quand tu prends la balle en tête de raquette pour un jeu à deux, utilise ta crédibilité de tireur pour forcer les défenseurs à monter haut sur les écrans porteurs, ce qui ouvre la pénétration vers l'axe ou la passe vers le rouleur. Garde toujours un œil sur l'horloge des 24 secondes, sur le score et sur le tempo : après deux pertes de balle de l'équipe, c'est toi qui calmes le jeu par une possession posée ; face à une défense désorganisée, c'est toi qui accélères.",
+   "meneur": "Quand tu bascules pleinement en poste 1, ta priorité passe du tir personnel au contrôle collectif. Tu gères la traversée sous 8 secondes, tu annonces les lancements, tu fais toucher la balle aux partenaires chauds et tu utilises hésitation, piétinement et écrans garde-à-garde pour chasser les duels favorables.",
+   "ailier": "En poste 3 à côté d'un arrière-meneur, tu bénéficies de deux créateurs capables d'attaquer les intervalles et de fixer la défense. Ton rôle est d'étirer le côté faible dans les coins pour dissuader l'aide sur le rouleur, couper dans le dos si ton défenseur regarde la balle et sanctionner chaque passe ressortie."
+  },
+  "erreurs": [
+   "Oublier son rôle de créateur collectif en sur-dribblant et en prenant des tirs forcés dès qu'on passe en poste 1.",
+   "Rester collé au meneur dans la même zone du périmètre quand les deux jouent ensemble, ce qui tue l'espacement.",
+   "Sprinter trop vite hors d'un écran porteur avant d'avoir lu la couverture défensive, provoquant des pertes de balle."
+  ],
+  "retenir": [
+   "Le combo guard unit menace de tir, sécurité de dribble et gestion du tempo.",
+   "En écran porteur, ralentis pour lire puis accélère pour punir.",
+   "Alterne création balle en main et jeu sans ballon quand tu joues à deux arrières.",
+   "Parle tôt : annonce les systèmes, calme le rythme ou accélère selon le contexte."
+  ]
+ },
+ {
+  "id": "p25",
+  "level": "pro",
+  "theme": "Postes et rôles",
+  "title": "L'arrière 3-and-D et le jeu sans ballon",
+  "resume": "Exceller dans le rôle 3-and-D en alliant défense d'élite sur le périmètre, gravité de tireur et déplacements sans ballon.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Le profil 3-and-D — tirer à 3 points avec fiabilité et défendre dur sur les meilleurs extérieurs adverses — est l'un des rôles les plus précieux du basket moderne. Contrairement aux idées reçues, tu n'as pas besoin de toucher le ballon vingt secondes par possession pour peser lourd sur un match. Par ta simple menace derrière l'arc, tu crées de la gravité (gravity) : ton défenseur ne peut pas t'abandonner pour aider dans la raquette, ce qui ouvre des autoroutes à tes coéquipiers même lorsque tu restes immobile."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "En attaque, le 3-and-D vit d'efficacité sans ballon et de décisions en une demi-seconde. Tu utilises le replacement le long de l'arc (relocation) après une passe ou pendant une pénétration pour glisser dans l'angle mort de ton défenseur, tu prépares tes sorties d'écrans descendants ou étagés en frottant l'épaule du poseur, et tu réceptionnes mains prêtes pour déclencher vite avant la sortie défensive (close-out). En défense, tu maîtrises la sortie contrôlée (sprint puis petits pas de freinage et main haute), tu passes au-dessus des écrans contre les shooteurs en te mettant de profil, et tu contestes sans jamais entrer dans la zone d'atterrissage du tireur."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "En attaque, ta lecture permanente oppose couper et s'écarter (cut vs space). Si le porteur pénètre vers ton côté, tu glisses vers le coin ou tu remontes à l'aile pour garder l'angle ouvert ; s'il attaque à l'opposé, tu tiens fermement ton espace côté faible ; si ton défenseur tourne la tête vers le ballon ou aide profondément, tu coupes dans son dos vers le panier. À la réception sur sortie défensive, si le défenseur est en retard tu tires ; s'il arrive hors de contrôle tu attaques son pied avant en ligne droite. En défense, tu adaptes toujours ton passage d'écran et ta distance au profil exact du joueur gardé."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, maîtriser l'état d'esprit 3-and-D te garantit un impact immédiat dans n'importe quel collectif. Offensivement, tu n'attends pas qu'on dessine des systèmes pour toi : tu crées ta propre qualité de tir en te replaçant vite derrière l'arc dès que ton défenseur regarde le ballon, en glissant au coin sur les pénétrations et en posant des faux écrans (ghost screens) qui sèment le doute sur les changements défensifs. À la réception, tu décides en une demi-seconde : tir en réception, attaque du pied avant ou passe supplémentaire. Défensivement, tu prends en charge le meilleur tireur extérieur adverse, tu chasses sur sa hanche à travers les écrans sans jamais passer dessous, tu bloques au rebond défensif et tu assures le repli.",
+   "meneur": "Quand tu glisses en poste 1 avec un profil 3-and-D, tu mets une forte pression sur le porteur adverse dès la montée de balle en défendant avec les pieds. En attaque, après avoir déclenché la possession, tu te replaces vite en soupape de sécurité derrière l'arc pour sanctionner les aides.",
+   "ailier": "En poste 3, le rôle 3-and-D est ton terrain naturel. Tu défends souvent du poste 2 au poste 4, tu couvres les aides profondes et les rotations vers le coin, et tu punis sans hésiter chaque passe ressortie à l'aile ou au coin côté faible."
+  },
+  "erreurs": [
+   "Couper aveuglément vers la raquette pendant la pénétration d'un partenaire et détruire sa propre gravité de tireur.",
+   "Passer sous un écran face à un shooteur confirmé ou sauter vers l'avant dans sa zone d'atterrissage en provoquant trois lancers francs.",
+   "Tenir le ballon plus d'une demi-seconde sur une sortie défensive et laisser le défenseur reprendre ses appuis."
+  ],
+  "retenir": [
+   "Ta gravité derrière l'arc crée de l'espace même sans toucher la balle.",
+   "Replace-toi le long de l'arc dès que ton défenseur regarde le ballon.",
+   "Sur sortie défensive, décide vite : tir en rythme, attaque du pied avant ou passe.",
+   "En défense, passe au-dessus face aux shooteurs et conteste toujours verticalement."
+  ]
+ },
+ {
+  "id": "p26",
+  "level": "pro",
+  "theme": "Postes et rôles",
+  "title": "Le basket sans poste (positionless) et l'arrière dans le basket moderne",
+  "resume": "Penser en fonctions plutôt qu'en numéros fixes pour s'adapter aux équipes polyvalentes du basket moderne.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Traditionnellement, le basket répartissait cinq rôles cloisonnés : le n°1 organisait, le n°2 scorait au large, le n°3 jouait le couteau suisse à l'aile, le n°4 travaillait près de la raquette et le n°5 protégeait le cercle. Le basket sans poste fixe (positionless basketball) bouscule ce schéma au profit de la polyvalence technique. Aujourd'hui apparaissent des arrières-meneurs (combo guards), des ailiers créateurs (point forwards) et des intérieurs capables d'écarter le jeu au tir (stretch 4 et stretch 5). Sur le terrain, ton numéro compte moins que la fonction que tu remplis sur l'action."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dans une équipe sans poste fixe, les cinq joueurs maîtrisent les bases communes : dribbler sous pression, passer dans le bon timing, tirer ouvert à 3 points, poser des écrans, couper et défendre plusieurs postes. En attaque — souvent en 5-out ou en rythme et espace — les emplacements s'occupent selon l'ordre d'arrivée en transition plutôt que selon le numéro inscrit sur la feuille. En défense, cette polyvalence autorise des changements défensifs (switches) généralisés sur les écrans, ce qui limite les retards de rotation et casse les systèmes adverses."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "À chaque seconde de la possession, pose-toi une seule question : quelle est ma fonction sur cette action ? Suis-je le créateur balle en main, le tireur qui étire l'espace (spacer), le coupeur qui punit une inattention ou le poseur d'écran qui déclenche le décalage ? Si ton ailier fort remonte la balle en transition, tu ne viens pas la lui arracher : tu sprintes large dans le coin pour étirer le terrain. Si ton pivot s'écarte à 3 points, tu es prêt à couper dans la raquette libre ou à poser un écran inversé. En défense, tu communiques tôt sur les changements et tu assumes le duel physique au poste bas si un changement t'y place."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, le basket moderne ne tolère plus le joueur unidimensionnel qui se contente d'attendre dans un coin en disant « je suis shooteur, je ne pose pas d'écran ». Tu dois savoir enchaîner quatre casquettes dans la même possession : relayer le meneur sous pression, poser un écran solide ou un faux écran pour un coéquipier, couper dans le dos quand on te surjoue, et sanctionner en tir en réception dès que l'espace s'ouvre. Défensivement, ta valeur explose si tu peux défendre proprement du poste 1 au poste 3, résister quelques secondes sur un intérieur après un changement défensif et verrouiller ton écran de retard au rebond. C'est cette polyvalence qui te rend indispensable en fin de match.",
+   "meneur": "En poste 1 dans un système sans poste fixe, tu ne monopolises pas le ballon du début à la fin. Lorsque l'arrière ou l'ailier remonte la balle en transition, tu glisses sans ego vers l'aile ou le coin pour maintenir l'espacement et offrir une menace extérieure.",
+   "ailier": "En poste 3, tu incarnes l'archétype du joueur moderne sans poste : capable d'attaquer les intervalles, de relancer en transition et de poser des écrans en attaque. En défense, tu passes facilement du poste 2 au poste 4 et tu fermes le rebond défensif quand les intérieurs sortent au large.",
+   "ailier_fort": "En poste 4 écarté (stretch 4), ta capacité à menacer à 3 points et à jouer des mains-à-main vide la raquette pour les pénétrations de l'arrière tout en offrant de la polyvalence sur les changements défensifs."
+  },
+  "erreurs": [
+   "S'enfermer dans une étiquette rigide et refuser de poser un écran, de couper ou de remonter la balle quand l'action le demande.",
+   "Perdre l'espacement en venant chercher le ballon alors qu'un ailier ou un intérieur remonte déjà proprement la transition.",
+   "Subir passivement un changement défensif au lieu de communiquer tôt et de résister physiquement sur le duel temporaire."
+  ],
+  "retenir": [
+   "Pense en fonction sur l'action : créateur, tireur, coupeur ou écranneur.",
+   "Occupe les espaces selon l'arrivée en transition plutôt que selon ton numéro.",
+   "Développe toutes les bases : tir, dribble, passe, écran et défense multi-postes.",
+   "En défense, la polyvalence rend les changements fluides et protège la raquette."
+  ]
+ },
+ {
+  "id": "p27",
+  "level": "pro",
+  "theme": "Gestion de match",
+  "title": "Fin de match : les 2 dernières minutes",
+  "resume": "Gérer le score, le chronomètre, les temps-morts FIBA et les fautes tactiques dans les deux dernières minutes.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Les deux dernières minutes du quatrième quart-temps ou d'une prolongation obéissent à des règles propres en FIBA/FFBB et à une gestion froide des possessions. Chaque équipe ne dispose au maximum que de deux temps-morts dans les deux dernières minutes du quatrième quart-temps, et d'un seul temps-mort par prolongation (sans report) ; après un panier encaissé, seule l'équipe qui vient d'encaisser peut en demander un. Si ton équipe obtient un temps-mort (sur arrêt de jeu ou panier encaissé) alors qu'elle a droit à une remise en jeu en zone arrière à deux minutes ou moins de la fin, l'entraîneur choisit de remettre en jeu en zone avant (avec 14 secondes à l'horloge des tirs s'il en restait 14 ou plus, ou le temps restant s'il était inférieur à 14) ou en zone arrière."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "La gestion du chronomètre commence souvent autour de 30 à 35 secondes restantes grâce au deux pour un (2-for-1) : avec une horloge de 24 secondes, déclencher un bon tir assez tôt garantit de récupérer une ultime possession après celle de l'adversaire. Sur les remises en jeu après temps-mort (ATO), que ce soit ligne de fond (BLOB) ou ligne de touche (SLOB), on utilise souvent un leurre (decoy) pour libérer l'option principale ou un décrochage au cercle. Attention : sous trois secondes restantes, proscris les systèmes longs et privilégie un tir en réception direct, tout en surveillant la pénalité dès la 5e faute d'équipe et le risque de faute antisportive en transition."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Connais par cœur la lecture selon l'écart au score. À +3 : défends sans donner de 3 points tant qu'il reste plus de 10 à 15 secondes, ou applique la consigne fixée par le coach avant le temps-mort si l'option est de faire faute au sol avant le geste de tir (foul up 3) sous 6 à 8 secondes. À +1 ou +2 : défends proprement sans aucune faute inutile. À -1 ou -2 : attaque le cercle pour le panier ou la faute, ou joue le 2 pour 1 s'il reste plus de 30 secondes ; à -2 avec peu de temps, arbitre entre le 3 points pour gagner et le 2 points rapide pour égaliser. À -3 : cherche le 3 points ou un 2 points très rapide avant de faire faute."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, tu es au centre des décisions chaudes des deux dernières minutes. En attaque, sur un système après temps-mort, tu es souvent soit le shooteur qui sort d'un écran descendant ou enroulé pour un tir en réception rapide, soit le leurre qui attire deux défenseurs pour libérer le décrochage d'un coéquipier au cercle. Quand ton équipe mène et subit une pression pour récupérer la balle, tu viens activement aider à la remise en jeu sans violer les 5 secondes et tu assumes les lancers francs avec sang-froid. En défense à +3, si le coach a donné la consigne de faire faute, tu ne doutes pas une seconde : tu commets une faute personnelle simple au sol sur le premier ou deuxième dribble en faisant une tentative claire de jouer le ballon (pour éviter une faute antisportive FIBA), jamais avant la remise en jeu ni sur un début d'action de tir.",
+   "meneur": "En poste 1, tu contrôles l'horloge de match et l'horloge des 24 secondes. Tu déclenches le deux pour un au bon moment autour de 30 à 35 secondes, tu protèges le ballon face aux trappes et tu sécurises les remises en jeu sous 5 secondes.",
+   "ailier": "En poste 3, tu assures des tâches décisives dans l'ombre : poser les écrans solides sur les remises en jeu, couper au cercle si la défense verrouille l'arrière, et surtout sécuriser le rebond défensif final par un écran de retard irréprochable."
+  },
+  "erreurs": [
+   "Hésiter à +3 au moment de faire faute et toucher le tireur pendant son geste à 3 points, concédant un panier plus faute.",
+   "Prendre un tir forcé trop tôt en menant au score et offrir une contre-attaque ou une possession gratuite à l'adversaire.",
+   "Commettre une faute de coupure par derrière en transition qui se transforme en faute antisportive avec lancers francs plus possession."
+  ],
+  "retenir": [
+   "En FIBA, maximum deux temps-morts dans les deux dernières minutes du 4e quart-temps (et un seul par prolongation).",
+   "Cherche le deux pour un entre 30 et 35 secondes restantes.",
+   "À +3, suis la consigne coach : jamais de faute sur un geste de tir.",
+   "Sous trois secondes, joue un tir en réception direct sans système long."
+  ]
+ },
+ {
+  "id": "p28",
+  "level": "pro",
+  "theme": "Gestion de match",
+  "title": "Scouting et lecture vidéo : préparer un adversaire",
+  "resume": "Analyser la vidéo et lire un rapport de préparation pour anticiper les tendances adverses et hausser son QI basket.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "À niveau égal physiquement et techniquement, la différence se fait par le QI basket (basketball IQ) : ta capacité à reconnaître des motifs de jeu, anticiper une action avant qu'elle arrive et décider plus vite. Le rapport de préparation (scouting report) rassemble les tendances collectives et individuelles de l'adversaire. La lecture vidéo (film study) — autant pour observer ton prochain adversaire que pour faire ton propre auto-scouting — transforme ces informations en réflexes concrets sur le terrain."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Regarder de la vidéo ne signifie pas regarder un simple résumé de paniers réussis. La bonne méthode consiste à mettre l'image en pause au moment exact de chaque décision (avant un tir, une passe ou une aide) pour évaluer l'espacement, la position des aides et la qualité du choix — indépendamment du fait que le tir rentre ou non. Sur le rapport de préparation de l'adversaire, tu cibles trois priorités concrètes : la main forte de chaque vis-à-vis, son profil dominant (tireur en réception ou dribbleur-pénétrateur), et les couvertures choisies par l'équipe sur écran porteur (drop, switch, hedge ou blitz)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "En match, le scouting te fait gagner une demi-seconde sur chaque possession — à condition de rester capable de t'adapter en temps réel. Si le rapport indique que ton vis-à-vis est un shooteur pur, tu fermes sa sortie défensive avec une main haute et tu refuses de passer sous ses écrans. Si c'est un dribbleur faible au tir, tu freines plus tôt pour contenir sa pénétration. En attaque, tu sais déjà avant l'entre-deux comment punir leur couverture d'écran ou quel maillon faible cibler. Mais si l'entraîneur adverse change de plan en cours de match, tu fais confiance à tes yeux plutôt qu'à la feuille d'avant-match."
+   }
+  ],
+  "postes": {
+   "arriere": "En poste 2, une préparation sérieuse transforme complètement ton match des deux côtés du terrain. En défense, tu mémorises les habitudes des tireurs adverses : de quel côté ils préfèrent sortir d'un écran descendant ou d'un main-à-main, quelle est leur main forte, et s'ils attaquent les sorties défensives ou privilégient le tir en réception. Cela te permet d'annoncer les écrans plus tôt et de couper leurs zones de confort. En attaque, tu étudies leur façon de défendre les écrans et les aides côté faible : tu sais d'avance si le défenseur du coin quitte son joueur sur les pénétrations ou si le pivot recule en drop, ce qui te prépare à punir dès la première possession. En auto-scouting, revois tes propres choix de tirs et ton jeu sans ballon en séparant toujours la qualité de la décision du résultat.",
+   "meneur": "En poste 1, tu t'appuies sur le rapport de préparation pour orienter les lancements collectifs : quel défenseur faible cibler par les écrans, quelle couverture sur écran porteur anticiper, et comment l'adversaire réagit face au jeu rapide ou aux défenses de zone.",
+   "ailier": "En poste 3, la lecture vidéo t'aide surtout à anticiper les rotations d'aide depuis le côté faible et à identifier les coupeurs dangereux dans ton dos. En attaque, le rapport te permet de repérer à l'avance les espaces libres aux coins, aux ailes ou au poste haut."
+  },
+  "erreurs": [
+   "Confondre séance vidéo et simple compilation de paniers marqués sans analyser l'espacement ni les décisions avant le tir.",
+   "Juger un choix uniquement au résultat du tir plutôt qu'à la qualité de la lecture, de l'équilibre et de l'espace créé.",
+   "Rester figé sur le rapport d'avant-match sans s'adapter lorsque la défense adverse ajuste sa couverture en cours de partie."
+  ],
+  "retenir": [
+   "Mets la vidéo en pause avant le choix pour juger la décision, pas le résultat.",
+   "Retiens trois clés au scouting : main forte, profil de tir et couverture d'écran.",
+   "Utilise l'auto-scouting pour corriger ton espacement et ton jeu sans ballon.",
+   "Le scouting donne un temps d'avance, mais reste prêt à t'adapter en direct."
+  ]
+ }
+]

@@ -1,0 +1,1128 @@
+[
+ {
+  "id": "d01",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "La triple menace",
+  "resume": "Adopter une posture équilibrée dès la réception pour pouvoir tirer, passer ou dribbler sans perdre une seconde.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "La triple menace (triple threat) est ta posture de départ à chaque fois que tu reçois le ballon sans avoir encore dribblé. Face au panier, fléchi et équilibré, tu gardes immédiatement trois armes : tirer, passer ou partir en dribble. Si tu poses un dribble réflexe dès la réception, tu te prives déjà d'une option et tu rassures ton défenseur. En restant en triple menace, c'est toi qui imposes le rythme sur l'aile, dans le coin ou en haut de la raquette. Tu forces l'adversaire à réagir à tes intentions plutôt que de subir sa pression."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "À la réception, effectue un arrêt propre, simultané ou alterné, avec les pieds écartés à la largeur des épaules et les pointes tournées vers le cercle. Fléchis les genoux et les hanches pour abaisser ton centre de gravité, garde le dos droit et les talons légèrement décollés du sol. Place le ballon dans ta poche de tir (shot pocket), près de la hanche côté main forte, ou sous le menton avec les coudes écartés pour le protéger. Ta main forte est derrière le ballon, ta main faible sur le côté, et tes yeux restent levés vers le panier et tes coéquipiers."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Une fois en place, regarde ton défenseur en une fraction de seconde avant de bouger. S'il recule et te laisse de l'espace sur l'aile ou dans le coin, tu montes directement au tir sans hésiter. S'il est collé trop près ou déséquilibré, tu attaques en dribble, en départ direct, croisé ou enroulé, éventuellement après une feinte de départ (jab step) pour le faire réagir. Si un deuxième défenseur vient fermer le couloir côté fort, tu gardes la tête haute et tu déclenches la passe vers un partenaire ouvert. Ta lecture reste simple : espace égale tir, pression égale dribble, aide égale passe."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Retiens quatre repères que tu entendras à l'entraînement. La triple menace (triple threat) désigne cette posture face au cercle avant le premier dribble. La poche de tir (shot pocket) est la zone près de ta hanche ou de ta cuisse côté main forte où le ballon est protégé et prêt à monter au tir. La feinte de départ (jab step) est un pas vif du pied libre vers l'avant pour tester l'équilibre du défenseur. Enfin, le balayage bas (sweep) consiste à faire passer le ballon bas près des genoux pour changer de côté en le protégeant des mains adverses."
+   }
+  ],
+  "postes": {
+   "arriere": "En tant qu'arrière (n°2), tu reçois très souvent sur l'aile ou dans le coin, et ta menace de tir doit être immédiate. Dès que la balle arrive dans tes mains, oriente tes pieds vers le cercle et garde ton dribble intact. Si ton défenseur est en retard, déclenche ton tir en réception (catch-and-shoot) sans baisser le ballon. S'il sort trop vite sur toi, une feinte de tir ou une feinte de départ (jab step) te permet d'attaquer son appui avant vers la raquette. Si la défense se referme côté fort, tu utilises ta position équilibrée pour renverser le jeu vers le haut de la raquette ou servir un coéquipier qui coupe. Ne grille jamais ton dribble avant d'avoir lu ton vis-à-vis.",
+   "meneur": "Quand tu joues meneur (n°1) en haut de la raquette, la triple menace te sert d'abord à lire tout le terrain avant d'engager la possession. En gardant ton dribble libre, tu obliges ton défenseur à respecter ton tir tout en ouvrant tes angles de passe vers les deux ailes. Tu lances le jeu plus calmement et sans te faire piéger près de la ligne médiane.",
+   "ailier": "Lorsque tu te places ailier (n°3) sur l'aile ou dans le coin, la triple menace t'aide à jouer avec ton pied de pivot et tes feintes. Tu peux utiliser un balayage bas (sweep) pour protéger le ballon contre un défenseur plus grand, puis attaquer la ligne de fond ou alimenter un intérieur démarqué près de la raquette."
+  },
+  "erreurs": [
+   "Poser un dribble machinal dès la réception sans avoir regardé le panier ni son défenseur.",
+   "Rester jambes tendues et buste droit, ce qui rend le premier pas lent et prévisible.",
+   "Tenir le ballon loin du corps ou regarder ses pieds au lieu de balayer le jeu."
+  ],
+  "retenir": [
+   "Arrête-toi équilibré face au cercle avant de dribbler.",
+   "Protège le ballon dans ta poche de tir, genoux fléchis.",
+   "Espace : tire ; pression : dribble ; aide : passe.",
+   "Garde toujours les yeux levés sur le jeu."
+  ]
+ },
+ {
+  "id": "d02",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Le spacing : s'écarter pour jouer",
+  "resume": "Savoir où te placer sur le terrain pour ouvrir des couloirs de pénétration et offrir des passes simples.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Au basket, bien attaquer commence avant même de toucher le ballon : il faut créer de l'espace. L'écartement (spacing) consiste à répartir les cinq attaquants sur le terrain pour qu'un seul défenseur ne puisse pas surveiller deux joueurs en même temps. Quand tout le monde se regroupe autour du ballon, la raquette devient un embouteillage impossible à traverser. À l'inverse, quand tu tiens ta position loin du porteur derrière la ligne à trois points, tu obliges ton défenseur à faire un choix difficile : rester collé à toi ou abandonner ton tir pour aider son coéquipier."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Le repère le plus simple pour débuter est l'organisation à cinq extérieurs (5-out). Les cinq joueurs occupent cinq positions derrière l'arc à trois points, ce qui laisse la raquette vide : un joueur en haut de la raquette (top), deux aux ailes (wings), à hauteur du prolongement des lancers francs, et deux dans les coins (corners), bien collés près de la jonction entre la ligne de fond et la touche. Maintiens une bonne distance entre chaque partenaire pour étirer la défense. Dès qu'un joueur coupe vers le panier ou pénètre, les voisins bougent pour remplacer les postes libres (fill) et conserver cet équilibre."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Lis le jeu en fonction du déplacement du ballon. Si un coéquipier pénètre côté fort, ne cours surtout pas vers lui : tu lui amènerais ton défenseur dans les bras. Reste bien large dans le coin ou dérive vers le coin (drift) pour lui offrir une ligne de passe propre. Si tu es dans le coin côté faible pendant une pénétration à l'opposé, remonte vers l'aile (lift) pour ouvrir une passe de renversement. Un bon écartement est vivant : tu ne restes pas figé, tu t'ajustes en permanence pour garder un angle de passe dégagé."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Quelques mots reviennent dans tous les gymnases. L'écartement (spacing) désigne les distances entre attaquants. Le dispositif à cinq extérieurs (5-out) place tout le monde derrière l'arc, réparti entre le haut de la raquette (top), les ailes (wings) et les coins (corners). Remplacer un poste libéré par un coupeur se dit « fill ». Remonter du coin vers l'aile pour aider le porteur se dit « lift », et glisser de l'aile vers le coin pour ouvrir une passe ressortie se dit « drift »."
+   }
+  ],
+  "postes": {
+   "arriere": "En arrière (n°2), tu es souvent le garant principal de l'écartement sur l'aile ou dans le coin. Même quand tu ne touches pas le ballon, ta présence derrière l'arc crée de la valeur : ton défenseur doit te surveiller, ce qui libère la raquette pour les pénétrations de tes coéquipiers. Si le porteur attaque vers ton côté fort, résiste à l'envie de te rapprocher pour demander la balle ; glisse plutôt vers le coin (drift) ou tiens ta largeur pour punir toute aide par un tir ouvert. Si un partenaire coupe depuis l'aile ou le haut de la raquette, tu remplaces vite son espace libre pour maintenir l'équilibre des cinq postes.",
+   "meneur": "En meneur (n°1), tu occupes généralement le haut de la raquette pour lancer l'attaque et observer les quatre autres positions. Grâce à l'écartement de tes partenaires aux ailes et dans les coins, tu disposes d'une raquette ouverte pour pénétrer ou déclencher des passes simples sans trafic. Si tu passes et coupes, tu libères ton sommet pour qu'un voisin le remplace.",
+   "ailier": "En ailier (n°3), tu tiens l'aile ou le coin opposé au ballon, souvent côté faible. Ton rôle clé est d'assurer le remplacement (fill) dès qu'un coéquipier coupe, et de remonter du coin vers l'aile (lift) quand le porteur est bloqué, afin d'offrir une sortie propre et prête au tir."
+  },
+  "erreurs": [
+   "Se rapprocher du porteur de balle en croyant l'aider, ce qui ramène un deuxième défenseur sur lui.",
+   "Rester planté au milieu de la raquette et bloquer tous les couloirs de pénétration.",
+   "Se placer trop près d'un coéquipier, permettant à un seul défenseur de contrôler deux attaquants."
+  ],
+  "retenir": [
+   "Occupe les cinq repères : haut, deux ailes, deux coins.",
+   "Ne te rapproche jamais d'un partenaire qui pénètre.",
+   "Remplace toujours un espace laissé libre après une coupe.",
+   "Un bon écartement crée des tirs ouverts sans dribbler."
+  ]
+ },
+ {
+  "id": "d03",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Les cinq postes et leur rôle",
+  "resume": "Comprendre les cinq postes du basket, leurs missions sur le terrain et comment ils collaborent en équipe.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Au basket, les cinq joueurs sur le terrain sont numérotés de 1 à 5 pour clarifier les responsabilités de chacun. On distingue traditionnellement trois postes extérieurs — le meneur (n°1), l'arrière (n°2) et l'ailier (n°3) — et deux postes intérieurs — l'ailier fort (n°4) et le pivot (n°5). Connaître le rôle de chaque poste t'aide à comprendre où tes coéquipiers vont se placer et ce qu'ils attendent de toi. Aujourd'hui, le basket moderne devient plus polyvalent et moins figé (positionless), mais ces cinq repères restent indispensables pour parler le même langage que ton entraîneur."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Le meneur (n°1, point guard) remonte le ballon, organise l'attaque en haut de la raquette et gère le rythme. L'arrière (n°2, shooting guard) joue sur les ailes et les coins : il menace au tir extérieur, bouge sans ballon et épaule le meneur. L'ailier (n°3, small forward) est le couteau suisse qui coupe, pénètre, aide au rebond et défend plusieurs profils. L'ailier fort (n°4, power forward) évolue entre la raquette, le tir extérieur et le rebond. Enfin, le pivot (n°5, center) ancre le jeu près du cercle, pose des écrans solides et protège la raquette en défense."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "En match, ne te contente pas de ton numéro de départ : regarde surtout quelle fonction tu occupes sur l'action en cours. Si ton meneur est pressé sur la remise en jeu, c'est peut-être toi qui remontes le ballon. Si ton pivot s'écarte derrière l'arc pour étirer la défense (stretch), la raquette s'ouvre pour tes coupes et tes pénétrations. Comprendre les cinq rôles te permet d'anticiper : tu sais quand servir ton pivot près du cercle, quand libérer l'aile pour un coéquipier, et quand prendre ta place en sécurité derrière le ballon."
+   }
+  ],
+  "postes": {
+   "arriere": "Ton poste principal d'arrière (n°2) fait de toi une menace constante en périphérie. En attaque, tu te places souvent à l'aile ou dans le coin pour étirer la défense, tu travailles sans ballon pour te démarquer et tu prends les tirs ouverts en rythme. Tu sers aussi de relais au meneur face à la pression défensive, capable de remonter la balle ou d'attaquer un intervalle en dribble si ton défenseur sort trop vite. En défense, tu verrouilles généralement le tireur extérieur adverse et tu aides à sécuriser le repli. Ta force, c'est d'enchaîner tir, pénétration, coupe et passe simple sans jamais monopoliser le ballon.",
+   "meneur": "Quand tu glisses en meneur (n°1), ta priorité passe du tir à l'organisation collective. Tu reçois la balle en haut de la raquette, tu annonces le lancement choisi par le coach, tu gères le chronomètre et tu veilles à mettre tes coéquipiers dans les meilleures positions avant de chercher ton propre tir.",
+   "ailier": "Quand tu évolues en ailier (n°3), on te demande davantage de polyvalence physique des deux côtés du terrain. Tu alternes entre l'aile et le coin côté faible, tu coupes vers le panier, tu vas plus souvent aider au rebond et tu défends des adversaires parfois plus grands ou plus puissants.",
+   "ailier_fort": "L'ailier fort (n°4) fait le lien entre l'extérieur et la raquette. Il pose des écrans, bataille au rebond et peut s'écarter au tir pour ouvrir l'espace aux pénétrations des extérieurs.",
+   "pivot": "Le pivot (n°5) est le point d'ancrage près du panier. Il pose les écrans pour libérer les arrières, sécurise les rebonds et protège le cercle en dernier rempart défensif."
+  },
+  "erreurs": [
+   "Croire qu'un poste limite à une seule tâche et refuser de poser un écran ou d'aller au rebond.",
+   "Occuper la même zone qu'un autre extérieur, ce qui casse l'écartement de toute l'équipe.",
+   "Ignorer les besoins du jeu en cours parce qu'on reste bloqué sur son numéro de départ."
+  ],
+  "retenir": [
+   "Les cinq postes : 1 meneur, 2 arrière, 3 ailier, 4 ailier fort, 5 pivot.",
+   "Chaque poste a une mission claire, mais tout le monde reste polyvalent.",
+   "Lis ta fonction sur l'action plutôt que ton seul numéro.",
+   "L'arrière combine tir extérieur, jeu sans ballon et relais du meneur."
+  ]
+ },
+ {
+  "id": "d04",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Bon tir, mauvais tir",
+  "resume": "Savoir distinguer un tir à forte chance de réussite d'un tir forcé pour faire gagner ton équipe.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Un bon tir n'est pas forcément un tir qui rentre, et un mauvais tir reste mauvais même s'il finit dedans. Ce qui compte, c'est la qualité de ta décision au moment où tu lâches le ballon (shot selection). Un tir pris en équilibre, dans ta zone de portée et sans main dans ton visage donne beaucoup plus de chances de marquer qu'un tir précipité sous pression. Apprendre à refuser un tir moyen pour créer un tir ouvert — souvent grâce à une passe supplémentaire (extra pass) — est l'une des marques les plus sûres d'un joueur intelligent."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Pour évaluer ton tir en une demi-seconde, utilise un repère simple en quatre points. Premièrement, es-tu près du cercle sur un double-pas ouvert, ou démarqué sans main levée devant toi ? Deuxièmement, es-tu en équilibre sur tes deux appuis, sans tomber sur le côté ou en arrière ? Troisièmement, es-tu dans ta vraie distance de tir, celle que tu maîtrises à l'entraînement ? Quatrièmement, le moment est-il bon : tes coéquipiers sont-ils prêts pour le rebond ou le repli, et où en est l'horloge des 24 secondes ? Si tous ces feux sont verts, tire en confiance."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Avant même de recevoir la balle sur l'aile ou dans le coin, regarde où est ton défenseur. S'il est loin ou en retard après une aide, prépare tes appuis pour un tir en réception (catch-and-shoot) fluide. À l'inverse, méfie-toi des mauvais tirs classiques : le tir à deux points lointain avec un défenseur collé (tir contesté), le tir forcé dès les premières secondes de possession, ou le tir pris par orgueil alors qu'un partenaire est seul dans le coin côté faible. Si un tir est contesté, passe ou attaque en dribble."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le choix du tir (shot selection) désigne ta capacité à prendre les tirs les plus rentables pour l'équipe. La qualité du tir (shot quality) dépend de la distance, de l'équilibre et de la contestation adverse. Un tir en réception (catch-and-shoot) se déclenche directement après la passe, sans dribble. Un tir contesté (contested shot) est pris avec un défenseur proche et la main haute. La passe supplémentaire (extra pass) consiste à renoncer à un tir correct pour offrir un tir totalement ouvert à un partenaire mieux placé."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), ton équipe compte sur toi pour sanctionner les tirs ouverts, surtout en réception sur l'aile ou dans le coin. Ta première règle est de ne jamais hésiter quand tu es démarqué, équilibré et dans ta portée : refuser un bon tir ouvert casse souvent le rythme de l'attaque. Ta seconde règle est de rejeter les tirs contestés, en particulier les tirs lointains à deux points pris avec une main devant le visage. Si le défenseur arrive trop vite sur toi, ne force pas : attaque son déséquilibre en dribble ou fais la passe supplémentaire vers le coin ou l'aile voisine. Un bon arrière élève le pourcentage de toute son équipe par ses choix.",
+   "meneur": "En meneur (n°1), ton choix de tir dépend encore plus du contexte du match : score, rythme et horloge des 24 secondes. En haut de la raquette, tu évites les tirs précipités en début de possession pour permettre à l'équipe de s'installer et de faire circuler le ballon.",
+   "ailier": "En ailier (n°3), tes meilleurs tirs viennent des renversements dans le coin ou sur l'aile côté faible, ainsi que des coupes au cercle. Quand un partenaire déclenche, tu lis aussi vite si tu dois aller au rebond offensif ou assurer l'équilibre défensif selon les consignes du coach."
+  },
+  "erreurs": [
+   "Prendre un tir à deux points lointain avec un défenseur collé au lieu de faire circuler la balle.",
+   "Hésiter sur un tir grand ouvert, laisser le défenseur revenir, puis forcer un tir difficile.",
+   "Juger son choix uniquement sur le résultat au lieu d'analyser son équilibre et la contestation."
+  ],
+  "retenir": [
+   "Un bon tir est ouvert, équilibré et dans ta portée.",
+   "Privilégie les tirs près du cercle et les tirs démarqués.",
+   "Fais la passe supplémentaire pour transformer un bon tir en tir parfait.",
+   "Ne confonds jamais bonne décision et tir qui rentre par chance."
+  ]
+ },
+ {
+  "id": "d05",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Passer puis bouger",
+  "resume": "Ne jamais rester spectateur après ta passe en enchaînant immédiatement une coupe vers le cercle et un replacement.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "C'est l'un des principes les plus efficaces du basket collectif : dès que tu lâches le ballon, ton action continue. Passer puis couper (pass and cut, ou passe-et-va / give and go) exploite un réflexe naturel de presque tous les défenseurs : au moment de la passe, ils tournent la tête vers le ballon et relâchent leur vigilance pendant une demi-seconde. Si tu restes immobile à admirer ta passe, tu facilites la vie de la défense. Si tu coupes immédiatement vers le panier avec vitesse et intention, tu crées soit un tir facile au cercle, soit un décalage pour tes coéquipiers."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Fais une passe nette et précise à un partenaire, par exemple du haut de la raquette vers l'aile, ou de l'aile vers le coin. Sans temps mort, pique en ligne droite vers le panier en gardant les yeux sur le porteur et les mains prêtes en cible. Si tu reçois la passe retour, finis proprement en double-pas. Si le ballon ne vient pas, ne reste surtout pas planté sous l'arceau : ressors immédiatement vers le coin ou l'aile côté faible pour libérer la raquette. Pendant ta coupe, tes coéquipiers tournent pour remplacer l'espace que tu viens de libérer (fill)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Regarde comment réagit ton défenseur dès que tu fais la passe. S'il tourne la tête vers le ballon ou reste détendu côté fort, coupe franchement devant son nez (coupe devant, ou face cut) pour recevoir la passe sur le chemin du cercle. S'il anticipe ta course et saute devant toi pour barrer la trajectoire, plante ton appui et coupe dans son dos (backdoor) vers le panier. Que tu sois servi ou non, ta coupe doit être franche : une coupe à moitié vitesse ne fait peur à personne et n'oblige aucune aide à bouger."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu vis le passer-et-couper des deux côtés de l'action. Quand tu reçois une passe du meneur sur l'aile, ton tout premier coup d'œil va vers lui lorsqu'il coupe au panier : s'il a pris de l'avance sur son défenseur, donne-lui une passe à terre ou tendue pour un double-pas facile. À ton tour, dès que tu passes vers le haut de la raquette ou vers le coin côté fort, coupe fort vers l'arceau sans attendre. Si tu n'es pas servi, traverse proprement vers le coin ou l'aile côté faible pour retrouver ton écartement et préparer un tir ouvert sur renversement.",
+   "meneur": "En meneur (n°1), tu es très souvent celui qui déclenche le mouvement depuis le haut de la raquette vers une aile. Dès ta passe donnée, ne reste pas figé au sommet : coupe franchement au cercle pour punir un défenseur distrait, puis libère l'axe pendant que l'aile opposée remonte remplacer ton poste.",
+   "ailier": "En ailier (n°3), quand tu te trouves dans le coin ou à l'aile côté faible au moment où un partenaire coupe, ton réflexe est de remonter en rythme (fill) pour occuper le poste laissé vide. Tu maintiens ainsi les distances de l'équipe et tu offres une nouvelle cible de passe au porteur."
+  },
+  "erreurs": [
+   "Rester immobile à regarder sa passe au lieu de déclencher immédiatement sa coupe.",
+   "Faire une coupe molle ou arrondie (banana cut) au lieu d'aller en ligne droite vers le cercle.",
+   "Rester coincé sous le panier quand la passe n'arrive pas, ce qui encombre la raquette."
+  ],
+  "retenir": [
+   "Dès que tu passes, coupe vite en ligne droite vers le cercle.",
+   "Garde les yeux sur le porteur et les mains prêtes en cible.",
+   "Si tu n'es pas servi, ressors vite vers un espace libre.",
+   "Quand un partenaire coupe, remplace son poste pour garder l'écartement."
+  ]
+ },
+ {
+  "id": "d06",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Se démarquer sur l'aile (V-cut et coupe dans le dos)",
+  "resume": "Utiliser le démarquage en V pour recevoir le ballon sur le périmètre, ou la coupe dans le dos pour plonger vers le panier.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Pour recevoir le ballon sans te faire intercepter, tu ne peux pas attendre tranquillement sur l'aile en levant la main. Le jeu sans ballon (off-ball movement) repose sur un principe simple : emmener d'abord ton défenseur là où tu ne veux pas aller, puis changer brutalement de rythme et de direction. Le démarquage en V (V-cut) est la base absolue pour casser une défense collante. Il crée l'espace nécessaire pour attraper la balle en triple menace, ou pour punir immédiatement un défenseur trop agressif par une coupe dans le dos (backdoor)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Avant de démarrer, regarde ton défenseur et assure-toi que le porteur de balle est disponible pour te passer. Pour un démarquage en V depuis l'aile, engage d'abord un pas appuyé vers l'intérieur, en direction de la raquette ou de la ligne de fond, à allure contrôlée pour attirer le défenseur avec toi. Plante ensuite fermement ton pied intérieur, baisse ton centre de gravité et ressors en sprint explosif vers l'aile, derrière l'arc à trois points. Présente tes deux mains comme cible côté extérieur et attrape le ballon en allant vers la passe."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Tout se joue sur les épaules et la position de ton défenseur. S'il reste un peu à distance ou te suit sans fermer la ligne de passe, termine ton démarquage en V vers l'aile pour recevoir en triple menace et enchaîner tir, passe ou départ en dribble. S'il refuse la passe en plaçant son corps et son bras sur la trajectoire (deny), ne force jamais la réception vers l'extérieur : plante ton appui haut et coupe brusquement dans son dos (backdoor) en ligne droite vers le panier pour recevoir une passe à terre ou lobée."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le jeu sans ballon (off-ball movement) regroupe tous tes déplacements quand un coéquipier a la balle. Le démarquage en V (V-cut) trace la lettre V : lent vers la raquette, puis explosif vers le périmètre. Le refus de passe (deny) désigne un défenseur qui barre la ligne de passe avec un bras et un pied avancés. La coupe dans le dos (backdoor cut) est la réponse immédiate : tu plonges derrière lui vers le cercle. Si la balle ne vient pas, tu libères l'espace (clear out) vers un autre spot."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu es souvent surveillé de très près sur l'aile parce que la défense craint ton tir. Le démarquage en V est donc ton outil quotidien pour toucher le ballon proprement. Commence toujours par fixer ton défenseur vers la raquette — un pas lent, puis une accélération sèche vers l'arc à trois points. Si tu obtiens la séparation, reçois mains prêtes pour tirer ou attaquer. Dès que ton défenseur monte trop haut sur la ligne de passe pour t'empêcher de recevoir, punis-le aussitôt en coupant dans son dos vers le panier. Si ton partenaire ne peut pas te servir, ne campe pas au milieu : libère l'espace vers le coin opposé.",
+   "meneur": "En meneur (n°1), tu utilises le démarquage en V en haut de la raquette pour recevoir la première passe d'entrée face à une pression serrée. Lorsque tu as la balle, tu lis aussi la tête du défenseur de ton arrière : dès qu'il tourne le dos au cercle en refus de passe, tu déclenches la passe dans le dos.",
+   "ailier": "En ailier (n°3), tu appliques exactement le même démarquage en V sur ton aile, ou tu alternes entre appels vers l'extérieur et coupes au cercle depuis le côté faible. Ton changement de rythme crée des ouvertures non seulement pour toi, mais aussi pour le joueur qui remplacera ton espace."
+  },
+  "erreurs": [
+   "Courir à vitesse uniforme sans vrai changement de rythme entre l'aller lent et le retour explosif.",
+   "Réclamer le ballon à l'arrêt en levant les bras sans s'être démarqué ni avoir fixé son défenseur.",
+   "Tenter de recevoir de force vers l'extérieur alors que le défenseur barre complètement la ligne de passe."
+  ],
+  "retenir": [
+   "Fixe d'abord ton défenseur vers l'intérieur avant de ressortir.",
+   "Change de rythme : lent pour attirer, explosif pour te démarquer.",
+   "Défenseur loin : démarquage en V ; ligne fermée : coupe dans le dos.",
+   "Présente tes mains en cible et va toujours vers la passe."
+  ]
+ },
+ {
+  "id": "d07",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Lire son défenseur : proche ou loin",
+  "resume": "Décoder en une demi-seconde la distance et les pieds de ton défenseur pour choisir entre tirer, dribbler ou passer.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Beaucoup de joueurs décident avant de recevoir la balle ce qu'ils vont faire : « je vais dribbler » ou « je vais tirer ». C'est une erreur, car c'est ton défenseur qui te donne la bonne réponse. Lire son défenseur consiste à observer sa distance, sa vitesse et la position de ses pieds au moment où tu attrapes le ballon. Un défenseur ne peut pas protéger à la fois ton tir et ta pénétration en même temps. Ton travail est simple : prends ce qu'il te donne, sans hésiter plus d'une demi-seconde."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Prépare tes appuis avant que la passe n'arrive, puis reçois bas en triple menace sur l'aile, dans le coin ou en haut de la raquette. Regarde aussitôt trois indices chez le défenseur qui revient sur toi en sortie défensive (close-out) : est-il proche ou loin, arrive-t-il en contrôle ou lancé à pleine vitesse, et quel pied avance-t-il devant l'autre ? Ce pied avancé s'appelle le pied haut (top foot). En scannant rapidement ses appuis, tu déclenches aussitôt ta réponse — tir, départ en dribble ou passe — avant qu'il ne puisse se rééquilibrer."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Si ton défenseur est loin, s'arrête trop court ou passe à côté de toi hors de contrôle (fly-by), tu tires immédiatement sans dribbler. S'il est trop proche ou arrive lancé en sprint pour contester ton tir, une feinte de tir rapide suivie d'un départ en dribble te permet de le déborder. Regarde toujours son pied haut : attaque en ligne droite du côté de ce pied avancé, car il lui faudra plus de temps pour pivoter ses hanches de ce côté-là. Enfin, si un deuxième défenseur vient fermer ton couloir côté fort, lève la tête et passe à ton partenaire libre."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "La sortie défensive (close-out) est la course d'un défenseur qui sprinte depuis une position d'aide pour venir contester un tireur. Le pied haut (top foot) est le pied le plus avancé du défenseur, qui révèle quel côté il cherche à te fermer. Une sortie incontrôlée (fly-by) arrive quand le défenseur saute ou sprinte trop fort et se fait éliminer sur place. Enfin, surjouer un côté (overplay) signifie que le défenseur ferme excessivement une direction, te laissant l'autre ouverture."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu es la cible privilégiée des sorties défensives derrière la ligne à trois points. À chaque passe reçue sur l'aile ou dans le coin, ta décision doit être instantanée. Si le défenseur hésite ou reste à distance pour protéger la raquette, punis-le aussitôt par un tir en réception (catch-and-shoot) en équilibre. S'il sprinte vers toi bras tendus pour t'empêcher de tirer, attaque son pied haut en ligne droite vers le panier, ou utilise une feinte de départ (jab step) vers ce pied avant d'exploiter l'espace libéré. Ne laisse jamais passer une seconde d'hésitation, sinon tu redonnes au défenseur le temps de reprendre ses appuis.",
+   "meneur": "En meneur (n°1) en haut de la raquette, tu lis surtout la pression directe sur porteur. Si le défenseur recule sous la ligne à trois points, tu peux sanctionner au tir ou avancer dans l'espace libre ; s'il te colle très haut, tu attaques son pied avant pour casser le premier rideau et créer une passe.",
+   "ailier": "En ailier (n°3), tu profites très souvent des sorties défensives longues après un renversement de balle vers le coin ou l'aile côté faible. Si le défenseur arrive en retard, tu tires en rythme ; s'il court trop fort pour te contester, tu le débordes vers la ligne de fond ou l'axe selon son pied haut."
+  },
+  "erreurs": [
+   "Décider de dribbler avant même d'avoir reçu le ballon et regardé la distance du défenseur.",
+   "Hésiter plus d'une demi-seconde à la réception et laisser le défenseur se replacer en équilibre.",
+   "Ignorer la position des pieds adverses et dribbler dans le buste du défenseur ou du côté où il t'oriente facilement, au lieu de déborder son pied haut."
+  ],
+  "retenir": [
+   "Prends ce que le défenseur te donne, jamais l'inverse.",
+   "Défenseur loin ou court : tire tout de suite.",
+   "Défenseur proche ou lancé : attaque son pied haut en ligne droite.",
+   "Décide en une demi-seconde avant qu'il ne se rééquilibre."
+  ]
+ },
+ {
+  "id": "d08",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Pénétrer puis passer (drive and kick)",
+  "resume": "Attaquer la raquette pour attirer l'aide défensive et ressortir la balle vers un coéquipier démarqué.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Pénétrer vers le panier ne sert pas seulement à marquer un double-pas. L'action de pénétration-ressortie (drive and kick) consiste à battre ton défenseur en dribble pour forcer un deuxième défenseur à quitter son joueur et venir t'arrêter. Dès que cette aide se déplace vers la raquette, un de tes coéquipiers se retrouve seul derrière l'arc à trois points. Une passe simple et rapide transforme alors ta pénétration en un tir grand ouvert, ou en une deuxième attaque sur une défense complètement désorganisée."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Pars fort en ligne droite dans un intervalle depuis le haut de la raquette ou depuis l'aile, en gardant toujours la tête haute et le regard sur le deuxième rideau défensif. Attaque directement le buste de l'aide qui sort devant toi pour créer un vrai deux contre un avant de lâcher le ballon. Pendant que tu pénètres, tes partenaires sans ballon vivent avec ton dribble : le joueur sur l'aile côté fort glisse vers le coin (drift) — ou, s'il est déjà dans le coin, reste large ou remonte vers l'aile (lift) selon l'axe du dribble — pour t'ouvrir une ligne de passe propre, tandis que le côté faible se replace pour offrir une cible claire."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Ton choix dépend uniquement de l'aide défensive. Si aucun défenseur ne quitte son joueur pour fermer ton chemin, continue jusqu'au cercle et termine ton double-pas. Si l'aide sort de l'aile ou du coin pour te bloquer, déclenche aussitôt ta passe ressortie (kick-out) avant de t'enfermer sous l'arceau. Si la défense fait une rotation pour revenir sur le tireur que tu viens de servir, ce partenaire enchaîne immédiatement par une passe supplémentaire (extra pass) vers le joueur resté libre côté faible."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "La pénétration-ressortie (drive and kick) associe une attaque vers la raquette et une passe vers le périmètre. L'aide défensive (help defense) représente le deuxième rideau qui vient protéger le panier quand un défenseur est battu. La passe ressortie (kick-out) est la passe envoyée du cœur de la raquette vers un extérieur démarqué. Enfin, le glissement vers le coin (drift) désigne le déplacement d'un coéquipier de l'aile vers le coin, tandis que la remontée du coin vers l'aile (lift) ouvre une ligne de passe derrière la pénétration."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu profites du drive and kick aussi bien sans ballon que ballon en main. Sans ballon, tu es souvent la cible numéro un de la passe ressortie sur l'aile ou dans le coin : dès qu'un partenaire pénètre vers toi, ne coupe pas dans ses pieds, glisse plutôt derrière l'arc pour garder ton angle de passe ouvert et prépare tes mains pour un tir en réception (catch-and-shoot). Ballon en main, quand tu débordes ton défenseur depuis l'aile, garde la tête levée vers le coin côté fort et l'aile côté faible. Fixe clairement le défenseur en aide puis lâche la balle tôt, avant de sauter sans solution.",
+   "meneur": "En meneur (n°1), tu es le principal déclencheur de la pénétration-ressortie depuis le haut de la raquette. Tu attaques l'intervalle central pour forcer les aides des deux côtés à se refermer, puis tu choisis le meilleur angle de passe vers tes arrières et ailiers écartés aux ailes ou dans les coins.",
+   "ailier": "En ailier (n°3), ton placement dans le coin ou sur l'aile côté faible fait toute la différence. Quand le porteur pénètre vers la raquette, tu tiens ton coin pour sanctionner à trois points, tu glisses de l'aile vers le coin (drift) ou tu remontes du coin vers l'aile (lift) selon l'axe du dribble, afin d'empêcher ton défenseur de venir aider sans être puni."
+  },
+  "erreurs": [
+   "Dribbler la tête baissée sur le ballon sans voir venir l'aide défensive ni les partenaires ouverts.",
+   "Sauter en l'air sous le panier avant de savoir à qui passer, ce qui provoque des pertes de balle.",
+   "Couper vers la raquette au moment où un coéquipier pénètre, ce qui amène un défenseur supplémentaire sur lui."
+  ],
+  "retenir": [
+   "Pénètre tête haute pour lire le deuxième rideau défensif.",
+   "Fixe l'aide avant de passer : pas d'aide égale finition au cercle.",
+   "Sans ballon, écarte-toi le long de l'arc pour ouvrir l'angle.",
+   "Enchaîne par une passe supplémentaire si la défense fait rotation."
+  ]
+ },
+ {
+  "id": "d09",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Le premier écran : pick and roll simple",
+  "resume": "Comprendre l'écran sur porteur de balle pour créer un décalage simple à deux et lire la réaction de la défense.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "L'écran sur porteur de balle (pick and roll) est l'action collective la plus répandue au basket. Un coéquipier, souvent un intérieur, vient s'arrêter contre ton défenseur pour lui barrer la route pendant que tu as le ballon. Dès que tu contournes cet obstacle, le poseur pivote et roule vers le panier (roll) ou s'écarte pour tirer (pop). Ce jeu à deux oblige deux défenseurs à communiquer et à faire un choix immédiat : en créant un retard d'une seconde, tu ouvres soit un tir, soit une pénétration, soit une passe vers le cercle."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "La réussite tient au timing entre les deux joueurs. Avant de partir, attends toujours que le poseur soit complètement arrêté, pieds stables et appuis solides, sinon l'arbitre sifflera un écran en mouvement. Fixe d'abord ton défenseur d'un pas vers le côté opposé, puis démarre en frôlant l'épaule et la hanche du poseur (épaule contre hanche) pour ne laisser aucun espace à ton défenseur. Dès que tu as passé l'écran, le poseur pivote face au ballon et plonge vers le cercle, mains prêtes. Pendant ce temps, les trois autres attaquants gardent leur écartement aux ailes et dans les coins."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "En débutant, concentre-toi sur deux lectures simples. Premièrement, regarde ton propre défenseur : s'il passe derrière le poseur (sous l'écran, ou under) et te laisse de l'espace, arrête-toi et prends ton tir si tu es dans ta portée. S'il passe au-dessus de l'écran (over) pour te poursuivre, garde-le dans ton dos et attaque vers la raquette. Deuxièmement, regarde le défenseur du poseur : s'il sort fort sur toi pour t'empêcher d'avancer, passe la balle au poseur qui plonge vers le panier. Si personne ne vient t'arrêter, continue vers le cercle."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "L'écran porteur (pick and roll) associe l'écran (pick) et la plongée vers le cercle (roll). Si le poseur s'écarte vers l'extérieur au lieu de plonger, on parle de pick and pop. Quand le défenseur suit le porteur par-dessus l'écran, il passe dessus (over) ; s'il glisse derrière le poseur, il passe dessous (under). Si le défenseur du poseur reste bas près de la raquette, c'est un recul (drop) ; s'il sort haut pour freiner le porteur, c'est une sortie haute (hedge)."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu joues le pick and roll dans trois rôles différents. Lorsque tu es porteur sur l'aile ou en haut de la raquette, sois patient : attends l'arrêt du poseur, frôle sa hanche et prends ton tir si ton défenseur passe dessous, sinon attaque l'intervalle pour servir le poseur qui roule ou un coin ouvert. Tu peux aussi poser un écran entre extérieurs pour ton meneur, puis t'écarter à trois points (pop) ou glisser vers le cercle. Enfin, quand deux autres coéquipiers jouent le pick and roll, ton rôle sans ballon est crucial : reste bien large dans ton coin ou sur ton aile côté faible pour empêcher ton défenseur d'aider sur la plongée au panier.",
+   "meneur": "En meneur (n°1), tu es le principal utilisateur du pick and roll en haut de la raquette. Ton calme dicte l'action : tu ralentis pour lire le placement des deux défenseurs, puis tu accélères pour attaquer l'espace, passer au poseur qui roule ou renverser vers le coin opposé.",
+   "ailier": "En ailier (n°3), tu occupes le plus souvent le coin ou l'aile côté faible pendant un pick and roll. Tu étires la défense pour sanctionner toute aide par un tir en réception (catch-and-shoot), ou tu glisses dans la ligne de vision du porteur s'il est piégé.",
+   "pivot": "Le pivot (n°5) — et souvent l'ailier fort (n°4) — est le poseur principal. Il pose un écran immobile et bien orienté, maintient le contact sans bouger, puis ouvre ses hanches vers le ballon pour plonger au cercle ou s'écarter au tir."
+  },
+  "erreurs": [
+   "Partir en dribble avant que le poseur soit arrêté, ce qui provoque une faute offensive d'écran mobile.",
+   "Passer trop loin de l'épaule du poseur, laissant un couloir facile au défenseur pour rester devant soi.",
+   "Foncer tête baissée dans deux défenseurs au lieu de ralentir pour lire la passe au poseur ou vers le coin."
+  ],
+  "retenir": [
+   "Attends toujours que le poseur soit totalement immobile avant de démarrer.",
+   "Passe épaule contre hanche pour bloquer ton défenseur dans l'écran.",
+   "Défenseur dessous : tire ; défenseur dessus : attaque et lis le deuxième défenseur.",
+   "Sans ballon, tiens ton coin pour empêcher les aides défensives."
+  ]
+ },
+ {
+  "id": "d10",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Le rebond offensif : quand y aller",
+  "resume": "Savoir quand foncer au rebond offensif pour offrir une seconde chance et quand assurer le repli défensif.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Récupérer un rebond offensif est un cadeau énorme pour ton équipe : tu obtiens une nouvelle possession près du panier et, selon les règles FIBA, l'horloge des tirs est remise à 14 secondes dès que ton équipe reprend le contrôle du ballon après un tir ayant touché l'anneau. Mais attention, aller au rebond offensif comporte un risque : si les cinq attaquants foncent sous le cercle et perdent le duel, l'adversaire part en contre-attaque facile en surnombre. Toute la clé consiste à savoir qui attaque le rebond et qui assure la sécurité à l'arrière (safety)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dans la plupart des équipes, on répartit les rôles au moment où le tir part : deux ou trois joueurs, en priorité les intérieurs et le joueur côté faible proche de la raquette, chargent le rebond offensif, tandis qu'un ou deux extérieurs assurent l'équilibre défensif (safety) en haut de la raquette. Si tu décides d'y aller, ne cours pas tout droit dans le dos de ton défenseur, car il lui suffira de te bloquer : feinte d'un côté, contourne son écran de retard (box-out), garde les deux mains prêtes et saute au point haut."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Deux repères simples guident ta décision dès que le ballon quitte les mains du tireur. Premier repère : ta position. Si tu es en haut de la raquette ou si tu viens toi-même de tirer loin du cercle, ta priorité est le repli défensif pour stopper la relance adverse. Si tu es dans le coin ou sur l'aile côté faible et que ton défenseur tourne la tête vers le panier sans te bloquer, tu peux plonger dans son dos. Second repère : la distance du tir. Un tir à trois points produit souvent des rebonds longs qui reviennent loin du cercle, là où les extérieurs peuvent les chiper."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu es très souvent chargé, avec le meneur, de l'équilibre défensif (safety) au moment où un tir extérieur part. Ta priorité numéro un est d'empêcher la contre-attaque adverse : si tu es haut sur le terrain ou si le meneur a pénétré profondément dans la raquette, tu recules immédiatement vers le milieu de terrain pour protéger l'axe. En revanche, si tu te trouves sur l'aile ou dans le coin côté faible et que le coach t'y autorise, tu peux surprendre ton défenseur quand il oublie son écran de retard, ou chasser les rebonds longs sur les tirs lointains. Si tu captes le ballon, ressors vite vers un shooteur ou finis proprement si l'espace est ouvert.",
+   "meneur": "En meneur (n°1), tu es presque toujours le premier joueur de sécurité (safety) en haut de la raquette. Au départ du tir, tu recules aussitôt pour couper la passe de relance adverse et protéger le couloir central, sauf situation claire où un rebond long te tombe directement devant.",
+   "ailier": "En ailier (n°3), tu es le joueur charnière entre rebond offensif et repli. Côté faible, tu attaques souvent le rebond en contournant ton défenseur dès que le tir part ; si tu es le joueur le plus haut sur l'action, tu bascules immédiatement en sécurité arrière.",
+   "ailier_fort": "L'ailier fort (n°4) est l'un des principaux chasseurs de rebonds offensifs. Dès le départ du tir, il contourne le blocage adverse pour attaquer la zone côté opposé au tireur.",
+   "pivot": "Le pivot (n°5) bataille au cœur de la raquette pour garder l'accès au cercle. Il sécurise la seconde chance à deux mains et choisit entre finition immédiate ou ressortie vers les extérieurs."
+  },
+  "erreurs": [
+   "Foncer tous les cinq au rebond offensif et laisser l'adversaire marquer un double-pas seul en contre-attaque.",
+   "S'arrêter à regarder la trajectoire du tir au lieu de choisir tout de suite entre rebond et repli.",
+   "Pousser dans le dos du défenseur qui fait un écran de retard, ce qui donne une faute offensive évitable."
+  ],
+  "retenir": [
+   "Un rebond offensif après un tir ayant touché l'anneau remet l'horloge à 14 secondes.",
+   "Équilibre obligatoire : des joueurs au rebond, au moins un en sécurité.",
+   "Contourne le défenseur sans jamais pousser dans son dos.",
+   "En arrière haut sur le terrain, pense d'abord au repli défensif."
+  ]
+ },
+ {
+  "id": "d11",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "La contre-attaque : les 3 couloirs",
+  "resume": "Organiser ta course en contre-attaque sur trois couloirs larges pour punir la défense avant son repli.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Les paniers les plus faciles du basket se marquent avant que la défense ait eu le temps de se replacer. Après un rebond défensif, une interception ou même un panier encaissé, la contre-attaque (fast break) vise à traverser le terrain à pleine vitesse pour créer un surnombre — deux contre un ou trois contre deux. Pour réussir sans se gêner, l'équipe se répartit dans trois couloirs dans le sens de la longueur (three lanes) : un couloir central pour le porteur de balle, et deux couloirs latéraux bien écartés le long des lignes de touche."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dès que ton équipe récupère le ballon, le rebondeur protège la balle et déclenche vite la passe de relance (outlet pass) vers un extérieur. Le porteur remonte l'axe central en gardant la tête haute pour chercher la passe vers l'avant (pass ahead), car une passe va toujours plus vite que n'importe quel dribble. En même temps, les deux coureurs sans ballon sprintent dans les couloirs extérieurs, au ras des lignes de touche, jusqu'aux ailes ou aux coins derrière l'arc. Les deux autres joueurs suivent en deuxième vague (trailers) pour prolonger l'action si le panier facile n'arrive pas."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La règle d'or des trois couloirs est la largeur : si tu cours dans le couloir latéral et que tu te rapproches du centre, un seul défenseur peut défendre à la fois toi et le porteur. Reste large le long de la touche jusqu'à hauteur de la ligne à trois points, puis plonge vers le cercle seulement quand l'angle de passe est net, ou arrête-toi dans le coin si la raquette est fermée. Garde aussi ton rythme : jouer vite ne veut pas dire se précipiter. Cherche le panier simple et équilibré plutôt qu'une passe acrobatique."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "La contre-attaque (fast break) est l'attaque rapide lancée juste après la récupération. Les trois couloirs (three lanes) divisent le terrain en un axe central et deux bandes près des touches. La passe de relance (outlet pass) est la première passe du rebondeur vers un extérieur pour lancer la course. La passe vers l'avant (pass ahead) projette le ballon devant un coéquipier qui sprinte. Enfin, le suiveur (trailer) est le joueur qui arrive juste derrière la première vague."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu es la fusée d'un des deux couloirs latéraux. Dès que tu vois un coéquipier sécuriser le rebond défensif, déclenche ton sprint près de la ligne de touche, sans jamais rentrer vers le milieu du terrain. Garde un œil sur le porteur dans l'axe : reste à sa hauteur ou légèrement devant lui pour lui offrir une passe vers l'avant, sans pour autant dépasser le panier ni t'enfermer sous la planche avant la passe. Si le défenseur recule dans la raquette, tu peux recevoir à l'aile ou dans le coin pour un tir ouvert en rythme. Si le défenseur sort sur le porteur, tu coupes fort vers l'arceau pour conclure en double-pas.",
+   "meneur": "En meneur (n°1), tu reçois la passe de relance et tu pousses la balle dans le couloir central, tête haute. Tu regardes toujours loin devant pour servir un coureur par une passe vers l'avant avant même de dribbler, et tu maintiens l'axe pour garder deux options de passe, à gauche comme à droite.",
+   "ailier": "En ailier (n°3), tu remplis le couloir latéral opposé à l'arrière dès que tu n'es pas au rebond. Tu sprintes large le long de la touche jusqu'au coin ou à l'aile, prêt à finir au cercle ou à attaquer le rebond offensif si le premier tir échoue."
+  },
+  "erreurs": [
+   "Converger vers le milieu du terrain pendant la contre-attaque, ce qui supprime l'écartement des trois couloirs.",
+   "Dribbler la tête baissée dans l'axe alors qu'un partenaire est seul devant sur un couloir latéral.",
+   "S'arrêter net en haut de la raquette pour annoncer un système alors que la défense n'est pas encore replacée."
+  ],
+  "retenir": [
+   "Répartis l'équipe dans trois couloirs : axe central et deux touches.",
+   "La passe vers l'avant va toujours plus vite que le dribble.",
+   "Cours large près de la ligne de touche pour étirer la défense.",
+   "Joue vite mais jamais précipité : cherche le tir simple."
+  ]
+ },
+ {
+  "id": "d12",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "Qui fait quoi en contre-attaque",
+  "resume": "Maîtriser le rôle de chaque joueur en surnombre (2 contre 1, 3 contre 2) pour convertir l'avantage en panier.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Courir vite en contre-attaque ne suffit pas : il faut ensuite transformer le surnombre en points. Beaucoup de deux contre un ou de trois contre deux échouent parce que le porteur passe trop tôt, ou parce que les partenaires ne savent pas où finir leur course. En surnombre, chaque joueur a une mission simple et claire. L'objectif du porteur est de forcer un défenseur à faire un choix (fixer le défenseur), et l'objectif des coureurs est d'offrir une cible évidente et impossible à défendre à deux."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "En deux contre un, le porteur attaque droit sur le défenseur isolé jusqu'à le forcer à s'engager sur le ballon ; dès que ce défenseur sort, il donne une passe simple à son partenaire arrivé large pour un double-pas. En trois contre deux, le porteur remonte l'axe central vers la ligne des lancers francs tandis que les deux ailiers courent large le long des touches pour étirer les deux derniers défenseurs. En quatre contre trois, un joueur file au coin, un autre sur l'aile et le suiveur (trailer) arrive en haut de la raquette pour créer un renversement rapide."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Si tu portes la balle, ne te précipite pas pour passer dès le milieu de terrain : tant que le défenseur ne s'est pas engagé sur toi, avance vers le panier. S'il recule jusqu'au cercle pour couper la passe, termine toi-même. En trois contre deux, si les deux défenseurs s'empilent dans la raquette pour protéger le panier, sers l'ailier démarqué pour un tir ouvert ou un décalage ; si le défenseur haut sort sur toi, passe à l'aile libre, qui attaque le panier ou renverse immédiatement à l'opposé. Et si la défense revient à temps, enchaîne sans stopper le rythme avec le suiveur."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu es souvent le premier receveur sur l'aile en contre-attaque. Ton job est d'aider le porteur à faire un choix facile : cours bien large le long de la touche, garde les yeux sur le ballon et montre tes mains. En deux contre un, ajuste ta vitesse pour ne pas dépasser le panier avant la passe, puis finis fort au cercle. En trois contre deux, si tu reçois la balle à l'aile et que le défenseur bas sort sur toi, ne force pas un tir difficile : fais une passe rapide vers l'autre aile ou vers le suiveur qui plonge. Si tu te retrouves porteur dans l'axe, attaque fort pour fixer avant de lâcher la balle.",
+   "meneur": "En meneur (n°1), tu joues le rôle du coureur central (middle runner) qui dicte le surnombre. Tu pousses le ballon droit vers la ligne des lancers francs pour forcer le premier défenseur à s'engager, puis tu lis la bonne passe simple vers l'aile gauche ou droite sans jamais arrêter ton dribble trop loin du cercle.",
+   "ailier": "En ailier (n°3), tu remplis l'autre couloir latéral et tu lis la réaction de la défense en miroir de l'arrière. Si le ballon part à l'opposé sur un trois contre deux, tu coupes vers le panier ou tu glisses dans le coin pour recevoir la passe décisive sur le renversement.",
+   "pivot": "Le pivot (n°5), comme l'ailier fort (n°4), assure la relance propre après le rebond puis sprinte en suiveur (trailer) dans l'axe. Si la première vague ne marque pas, il arrive lancé pour poser un écran en transition ou finir près du cercle."
+  },
+  "erreurs": [
+   "Passer le ballon trop tôt avant d'avoir fixé le défenseur, ce qui lui laisse le temps de glisser sur le receveur.",
+   "Arrêter son dribble trop loin du panier et se retrouver bloqué face à deux défenseurs.",
+   "Tenter une passe spectaculaire dans le trafic au lieu d'une passe simple poitrine ou à terre."
+  ],
+  "retenir": [
+   "Fixe toujours le défenseur avant de déclencher la passe.",
+   "Si le défenseur recule et te laisse le chemin, finis toi-même.",
+   "En trois contre deux, étire les deux ailes le long des touches.",
+   "Si le panier facile est fermé, enchaîne vite avec le suiveur."
+  ]
+ },
+ {
+  "id": "d13",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "Le repli défensif",
+  "resume": "Basculer immédiatement de l'attaque à la défense pour stopper le ballon et empêcher tout panier facile.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Le repli défensif (transition defense) commence dans ta tête avant même tes jambes. Dès que ton équipe perd le ballon ou manque un tir, tu n'es plus attaquant : tu deviens immédiatement défenseur. L'objectif numéro un n'est pas de retrouver tout de suite ton vis-à-vis habituel, mais d'empêcher l'adversaire de marquer un double-pas facile en contre-attaque. Une équipe qui se replie vite, en sprintant et en parlant, coupe l'élan de l'adversaire et le force à jouer sur demi-terrain, là où il est beaucoup plus difficile de marquer."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Quatre priorités se suivent dans cet ordre précis. D'abord, bascule instantanément sans râler après un tir raté ou une décision arbitrale. Ensuite, le joueur le plus en arrière (safety) protège immédiatement le panier et le couloir central. Le défenseur le plus proche du ballon stoppe ou ralentit le porteur (stop the ball) en l'orientant vers la ligne de touche, sans jamais tenter une interception risquée qui le mettrait hors jeu. Enfin, les autres coéquipiers sprintent d'abord vers la raquette puis ressortent prendre les attaquants dangereux en se parlant fort."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Identifie ton rôle en une seconde selon ta position sur le terrain. Si tu es déjà haut en couverture arrière, tu recules vers l'axe pour empêcher la passe longue vers le cercle tout en guidant tes coéquipiers à la voix. Si tu te trouves face au porteur adverse, tu freines sa progression le plus haut possible, autour de la ligne à trois points, pour donner le temps à ton équipe de revenir. Attention aussi aux règles FIBA : si tu es battu par derrière en contre-attaque sans aucun coéquipier entre l'attaquant et le panier, ne retiens jamais l'adversaire par le maillot ou le bras, sinon c'est une faute antisportive."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu partages très souvent le rôle de couverture arrière (safety) avec le meneur lorsque le tir part. Dès que l'adversaire capte le rebond, ton premier réflexe est de sprinter vers le milieu puis vers ta ligne à trois points pour stopper le ballon le plus tôt possible. Oriente le porteur adverse vers la ligne de touche afin de casser l'axe central, sans te jeter sur une interception qui offrirait un deux contre un. Parle fort pour organiser les prises en charge avec tes coéquipiers qui reviennent de la raquette : prends d'abord le joueur le plus dangereux près du panier ou du ballon, même si ce n'est pas ton adversaire habituel.",
+   "meneur": "En meneur (n°1), tu es la première digue du repli. Situé souvent en haut de la raquette au moment du tir, tu recules le premier pour verrouiller le couloir central et freiner le porteur adverse dès la ligne médiane, tout en annonçant à voix haute qui prend qui.",
+   "ailier": "En ailier (n°3), si tu es allé au rebond offensif ou dans le coin, tu déclenches un sprint plein effort dès la perte de possession pour combler le surnombre en deuxième rideau, protéger le cercle puis sortir contester les coureurs sur les ailes."
+  },
+  "erreurs": [
+   "Rester arrêté à regarder son tir manqué ou protester auprès de l'arbitre pendant que l'adversaire part en contre-attaque.",
+   "Tenter un vol de balle risqué sur le porteur en repli et laisser un surnombre à deux contre un derrière soi.",
+   "Courir chercher son adversaire habituel sur l'aile en abandonnant le couloir central et le panier grands ouverts."
+  ],
+  "retenir": [
+   "Change de statut instantanément dès le tir ou la perte de balle.",
+   "Protège d'abord le panier et le couloir central, puis stoppe le ballon.",
+   "Ne tente jamais d'interception risquée ni de faute par derrière en repli.",
+   "Parle fort depuis la raquette pour répartir les adversaires."
+  ]
+ },
+ {
+  "id": "d14",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "Après un panier encaissé : la remise rapide",
+  "resume": "Sortir le ballon vite après un panier encaissé pour attaquer une défense qui n'est pas encore replacée.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Beaucoup de joueurs pensent que la contre-attaque n'existe qu'après un rebond ou une interception. Pourtant, tu peux aussi attaquer très vite juste après avoir encaissé un panier. Pendant une ou deux secondes, les adversaires célèbrent ou se replient lentement. En sortant le ballon sans attendre derrière la ligne de fond, tu gagnes un temps d'avance précieux, tu empêches la défense d'installer une pression tout-terrain et tu lances ton attaque dans le rythme, face à des défenseurs encore mal placés."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dès que le ballon traverse le filet, le joueur le plus proche — généralement un intérieur — attrape la balle et passe tout de suite derrière la ligne de fond, sans perdre de temps à la faire rebondir ou à la laisser traîner. En règles FIBA, tu as le droit de te déplacer librement le long de la ligne de fond après un panier encaissé, et tu disposes de cinq secondes pour remettre en jeu. Le passeur cherche une passe courte, nette et rapide côté récupération vers le meneur ou l'arrière, pendant que les autres joueurs sprintent déjà vers les couloirs latéraux."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Regarde vite comment réagit l'adversaire dès le panier marqué. Si les défenseurs reculent tranquillement vers leur moitié de terrain, la remise rapide lance immédiatement votre jeu rapide (transition) vers les ailes ou les coins pour prendre un avantage avant le repli. Si au contraire l'adversaire met une pression tout-terrain, le passeur utilise son droit de bouger derrière la ligne de fond pour trouver un angle libre, tandis que les extérieurs font un démarquage en V vers la balle et évitent de recevoir dans un coin piège près de la ligne de fond."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu as deux options clés dès que le ballon tombe dans le filet. Si ton meneur est déjà disponible pour recevoir la remise rapide près de la raquette, tu sprintes aussitôt dans ton couloir latéral vers l'aile ou le coin adverse : tu étires la défense et tu offres une passe vers l'avant qui peut casser tout le repli. En revanche, si ton meneur est serré de près par la défense adverse, tu deviens immédiatement le deuxième receveur de sécurité : décroche vite vers le ballon par un démarquage en V, reçois loin de la ligne de touche et lance la remontée sans jamais dépasser les huit secondes.",
+   "meneur": "En meneur (n°1), tu te rends disponible instantanément dès le panier encaissé pour recevoir la première passe côté ballon, dans la course si possible. Tu pousses aussitôt la balle vers l'avant, tête levée, pour punir les défenseurs qui se replient en marchant.",
+   "ailier": "En ailier (n°3), tu remplis vite le couloir latéral opposé pour menacer en profondeur et étirer le terrain. Si tu es le joueur le plus proche du panier au moment où le tir rentre, c'est toi qui prends la balle sans hésiter pour déclencher la remise rapide.",
+   "pivot": "Le pivot (n°5) — ou l'ailier fort (n°4) selon qui est sous le cercle — est le moteur de la remise rapide. Il sort le ballon immédiatement derrière la ligne de fond, effectue une passe sûre vers un extérieur puis sprinte dans l'axe en suiveur."
+  },
+  "erreurs": [
+   "Laisser le ballon rouler après un panier encaissé au lieu de sortir immédiatement derrière la ligne de fond.",
+   "Recevoir la remise en jeu dos au terrain ou coincé dans le coin près de la ligne de fond face à la pression.",
+   "Se précipiter et faire une passe aveugle dans les mains d'un défenseur au lieu de sécuriser une passe courte."
+  ],
+  "retenir": [
+   "Un panier encaissé est aussi une occasion de lancer une attaque rapide.",
+   "Le joueur le plus proche sort la balle sans attendre derrière la ligne.",
+   "Après un panier marqué, le passeur peut bouger le long de la ligne de fond.",
+   "Respecte les 5 secondes de remise et les 8 secondes de traversée."
+  ]
+ },
+ {
+  "id": "d15",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "La position de défense",
+  "resume": "Construire une posture défensive basse et équilibrée pour glisser vite sans jamais te faire déborder facilement.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Une bonne défense commence avant le premier mouvement de l'attaquant : tout part de ta position de base défensive (defensive stance). Si tu es debout, jambes tendues ou talons collés au sol, tu réagiras toujours avec un temps de retard dès que ton adversaire accélère. Avec une posture basse, stable et active, tu peux enchaîner les déplacements latéraux en pas glissés (defensive slides), changer de direction rapidement et lever une main sur le tir sans perdre ton équilibre ni commettre de faute inutile."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Écarte tes pieds un peu plus largement que tes épaules et place ton poids sur l'avant des pieds (balls of the feet), talons légèrement décollés pour rester prêt à réagir. Fléchis franchement les genoux et assieds tes hanches afin d'abaisser ton centre de gravité, tout en gardant le dos droit et la poitrine haute. Tes bras restent actifs dans ton espace : une main haute pour gêner la ligne de passe ou le tir, et une main basse près du ballon sans tendre le bras hors de ton axe. Pour te déplacer, pousse sur le pied opposé et glisse sans jamais croiser tes pieds."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Où dois-tu regarder quand l'attaquant a le ballon face à toi sur l'aile ou en haut de la raquette ? Fixe son buste ou sa taille, jamais ses yeux ni le ballon. Un attaquant peut feinter de la tête, des épaules ou de la balle dans tous les sens, mais son bassin ne ment pas : là où vont ses hanches, là va le joueur. En gardant le regard sur son tronc et tes genoux fléchis pendant tout le duel, tu absorbes ses feintes de départ sans te relever et tu restes devant lui."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "La position de base défensive (defensive stance) désigne cet équilibre bas, genoux fléchis et dos droit, prêt à réagir dans toutes les directions sur l'aile ou en haut de la raquette. L'avant des pieds (balls of the feet) est la zone d'appui qui te donne de la réactivité, contrairement aux talons collés au sol. Enfin, les pas glissés (defensive slides) sont tes déplacements latéraux effectués en gardant les hanches basses et les pieds espacés, sans jamais les croiser ni les coller."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu défends très souvent sur l'aile ou dans le coin face à des joueurs rapides capables à la fois de tirer et de partir fort en dribble. Ta position de base doit donc rester basse dès avant la réception de ton adversaire. Face à un shooteur qui utilise des feintes de départ ou des feintes de tir, reste fléchi sur l'avant des pieds, une main haute prête à gêner sa vision et l'autre active côté dribble. Ne te redresse jamais pendant tes pas glissés : si tu te relèves d'un coup, tu offres un couloir direct vers la raquette. Contenir le premier pas avec tes jambes plutôt qu'avec tes mains évite aussi les fautes inutiles.",
+   "meneur": "En meneur (n°1), tu adoptes cette posture encore plus haut sur le terrain, souvent dès la ligne médiane ou en haut de la raquette face au porteur adverse. Ton objectif est de rester bas sur plusieurs pas glissés d'affilée pour orienter le dribbleur loin de l'axe central.",
+   "ailier": "En ailier (n°3), tu gardes la même base athlétique tout en étant prêt à résister davantage aux contacts physiques près de la raquette. Tes appuis larges et ton buste droit t'aident à encaisser un duel épaule contre épaule sur l'aile ou près de la ligne de fond."
+  },
+  "erreurs": [
+   "Se relever en faisant ses pas glissés, ce qui ralentit instantanément les changements de direction.",
+   "Croiser les pieds lors d'un déplacement latéral et risquer de trébucher sur un changement de main adverse.",
+   "Regarder le ballon ou la tête de l'attaquant au lieu de fixer sa taille, et tomber dans chaque feinte."
+  ],
+  "retenir": [
+   "Pieds larges, poids sur l'avant des pieds, hanches basses, dos droit.",
+   "Garde une main haute sur le tir et une main basse active.",
+   "Fixe la taille de l'attaquant, jamais ses feintes de balle.",
+   "Glisse latéralement sans jamais croiser tes pieds."
+  ]
+ },
+ {
+  "id": "d16",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Défendre en homme à homme : le triangle ballon-toi-joueur",
+  "resume": "Te placer en défense individuelle en gardant toujours le ballon et ton adversaire dans ton champ de vision.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "En défense homme à homme (man-to-man defense), tu es responsable d'un attaquant précis, mais tu ne défends jamais tout seul dans ton coin. Ton placement dépend à chaque seconde de la position du ballon et du panier. Quand ton adversaire n'a pas la balle, tu appliques la règle du triangle défensif (ballon-toi-joueur, ou ball-you-man) : tu te tiens en retrait vers le cercle pour former un triangle dont tu es le sommet, de manière à voir simultanément le ballon et ton joueur grâce à ta vision périphérique (split-vision)."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Dès la fin du repli, repère ton vis-à-vis. S'il a le ballon, tu restes entre lui et le cercle, en coupant l'axe central pour l'orienter vers la touche ou la ligne de fond. S'il n'a pas le ballon, ouvre ta posture (open stance) face au jeu, entre la balle et ton joueur. À l'entraînement, tu peux utiliser le repère des « pistolets » : une main pointe le ballon, l'autre pointe ton attaquant. Dès que le ballon quitte les mains du passeur, réagis pendant le temps de passe en faisant un saut d'ajustement vers la balle (jump to the ball) plutôt que d'attendre la réception."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Ajuste ton triangle à chaque passe et à chaque coupe. Si tu ne regardes que le ballon en oubliant ton attaquant (ball-watching), il va plonger dans ton dos (backdoor) pour un double-pas facile. À l'inverse, si tu tournes le dos au ballon pour fixer uniquement ton adversaire, tu ne pourras jamais aider un coéquipier battu en dribble. Si ton joueur coupe devant toi vers le panier, coupe sa trajectoire avec ton corps sans tourner la tête à l'aveugle : garde ton champ de vision ouvert pour voir à la fois la passe potentielle et sa course."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "La défense homme à homme (man-to-man defense) attribue un adversaire direct à chaque défenseur. Le principe ballon-toi-joueur (ball-you-man) impose de former un triangle permettant de voir les deux en même temps grâce à la vision dissociée (split-vision). Le saut vers le ballon (jump to the ball) consiste à bouger dès que la passe est en l'air. Enfin, regarder uniquement la balle (ball-watching) est le piège qui ouvre les coupes dans le dos (backdoor cuts)."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu défends souvent sur un joueur très actif sans ballon qui adore utiliser les coupes vers le panier ou les appels sur l'aile. Ta priorité est de garder ton triangle ouvert à chaque instant : un œil sur le porteur en haut de la raquette ou à l'opposé, un œil sur ton vis-à-vis à l'aile ou dans le coin. Dès que le ballon vole d'un côté à l'autre, déplace-toi pendant le temps de passe pour fermer la ligne facile ou te recentrer vers la raquette. Quand ton adversaire reçoit finalement la balle, tu es déjà bien placé entre lui et le cercle, prêt à lui couper l'accès au milieu du terrain.",
+   "meneur": "En meneur (n°1), tu lances le ton de l'homme à homme en mettant une pression constante sur le porteur adverse en haut de la raquette pour gêner ses angles de passe. Dès qu'il passe la balle vers une aile, tu fais ton saut vers le ballon pour couper sa coupe devant toi.",
+   "ailier": "En ailier (n°3), ton triangle défensif est souvent plus profond, près de la raquette quand le ballon est à l'opposé. En gardant le ballon et ton joueur en vue, tu peux à la fois bloquer les coupes venant de l'aile opposée et arriver vite en aide intérieure."
+  },
+  "erreurs": [
+   "Fixer uniquement le ballon (ball-watching) et laisser son attaquant couper librement dans son dos vers le cercle.",
+   "Tourner le dos au ballon pour coller son joueur, devenant totalement incapable de voir les pénétrations adverses.",
+   "Attendre que la passe soit arrivée avant de bouger au lieu de s'ajuster dès que le ballon est en l'air."
+  ],
+  "retenir": [
+   "Vois toujours le ballon et ton adversaire en même temps.",
+   "Garde une posture ouverte en triangle, jamais dos au ballon.",
+   "Déplace-toi pendant le temps de passe, jamais après la réception.",
+   "Sur porteur, coupe l'axe central et oriente vers la touche."
+  ]
+ },
+ {
+  "id": "d17",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Côté ballon, côté aide",
+  "resume": "Couper le terrain en deux pour savoir quand contester la passe côté fort et quand reculer protéger la raquette côté faible.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Imagine une ligne droite qui relie les deux paniers en coupant le terrain exactement en deux moitiés : c'est la ligne d'aide (help line). La moitié où se trouve le ballon s'appelle le côté fort (ou côté ballon, ball side). La moitié opposée s'appelle le côté faible (ou côté aide, help side). Cette séparation toute simple organise toute la défense collective : plus ton adversaire est proche du ballon, plus tu es agressif sur lui ; plus il est loin du ballon, plus tu recules vers la raquette pour protéger le panier avec tes coéquipiers."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Repère d'abord où est le ballon, puis compte le nombre de passes qui séparent le ballon de ton adversaire. Si ton joueur est à une passe (côté fort), tu montes près de lui : selon les consignes de ton entraîneur, tu contestes la ligne de passe (deny) avec un pied et une main sur la trajectoire, ou tu fermes l'intervalle vers la raquette. Si ton joueur est à deux passes ou plus (côté faible), tu quittes la ligne à trois points et tu recules jusqu'à l'axe central, avec au moins un pied dans la raquette, en gardant ton triangle de vision ouvert sur le ballon et ton joueur."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La défense respire au rythme du ballon : à chaque passe, les rôles basculent. Si le porteur envoie une longue passe transversale d'un côté à l'autre du terrain (skip pass), tu passes instantanément du côté aide au côté ballon. Déclenche ton sprint dès que la balle quitte ses mains pour sortir contester ton joueur avant qu'il ne tire. À l'inverse, dès que le ballon s'éloigne de ton aile vers l'opposé, replonge aussitôt vers la raquette pour refermer l'accès au cercle et empêcher toute pénétration facile."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le côté fort ou côté ballon (strong side / ball side) est la moitié du terrain où se trouve la balle. Le côté faible ou côté aide (weak side / help side) est la moitié opposée. La contestation de ligne de passe (denial) consiste à placer une main et un appui sur la trajectoire pour empêcher un adversaire à une passe de recevoir facilement. La passe transversale (skip pass) traverse le terrain en sautant un joueur."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu passes ton match à faire l'essuie-glace entre côté fort et côté faible. Quand le ballon est sur ton côté, ton joueur est à une passe sur l'aile ou dans le coin : tu contestes sa réception pour lui compliquer la vie, ou tu réduis l'intervalle pour dissuader la pénétration du porteur. Dès que le ballon passe de l'autre côté du terrain, ne reste surtout pas collé à ton joueur sur la ligne à trois points : recule franchement vers la ligne panier-panier, un pied dans la raquette, afin de couper les pénétrations et les coupes au cercle. Reste prêt à sprinter en sortie dès le premier renversement de balle.",
+   "meneur": "En meneur (n°1), lorsque le ballon part sur une aile ou dans un coin, tu te retrouves souvent en haut de la raquette à une passe du ballon. Tu fermes l'intervalle haut pour bloquer tout retour vers l'axe central, ou tu bascules côté aide si la balle descend profondément au coin opposé.",
+   "ailier": "En ailier (n°3), quand le ballon est à l'opposé, tu te retrouves très souvent le défenseur le plus bas côté faible. Un pied dans la raquette et le regard ouvert, tu formes le dernier rempart pour stopper une pénétration vers le panier avant de ressortir vite sur ton joueur."
+  },
+  "erreurs": [
+   "Rester collé à son adversaire dans le coin côté faible alors que le ballon est à l'opposé, laissant la raquette sans aide.",
+   "S'enfoncer trop loin dans la raquette en oubliant où se trouve son propre joueur dans le coin côté faible.",
+   "Attendre que la passe transversale arrive avant de basculer du côté aide vers le côté ballon."
+  ],
+  "retenir": [
+   "Côté fort (1 passe) : presse ou conteste la ligne de passe.",
+   "Côté faible (2 passes et plus) : recule un pied dans la raquette.",
+   "Dès que le ballon change de côté, change aussitôt de rôle.",
+   "Garde toujours ton joueur et le ballon dans ton champ de vision."
+  ]
+ },
+ {
+  "id": "d18",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "L'aide et la récupération",
+  "resume": "Savoir quand quitter ton joueur pour stopper une pénétration et revenir vite sur ton adversaire après la passe.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Même le meilleur défenseur du monde se fait battre en un contre un de temps en temps. C'est là que la défense d'équipe intervient grâce au principe d'aide et récupération (help and recover). Dès qu'un de tes coéquipiers est dépassé vers le panier, le défenseur le mieux placé quitte temporairement son joueur pour arrêter ou ralentir le porteur de balle. Puis, dès que le porteur s'arrête ou ressort le ballon vers l'extérieur, tu reprends aussitôt ton joueur — ou tes coéquipiers effectuent une rotation — pour ne laisser aucun tir facile."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "L'action se fait en trois temps rapides. D'abord, dès que tu vois un partenaire battu en dribble vers la raquette, tu fais un pas franc pour fermer son chemin (aide franche) ou un pas vif de dissuasion (feinte d'aide, ou stunt) selon ta distance. Deuxièmement, tu annonces immédiatement ton action à voix haute en criant « Aide ! » pour que tes coéquipiers sachent qu'ils doivent couvrir derrière toi. Troisièmement, dès que le porteur ramasse son dribble ou ressort la passe vers le périmètre, tu sprintes en récupération vers ton joueur pour contester son tir."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La grande différence à maîtriser est celle entre une feinte d'aide (stunt) et une aide franche. Si tu es à une passe du ballon côté fort et que ton joueur est un bon shooteur, évite de l'abandonner complètement : fais plutôt une feinte d'aide — un pas agressif vers le dribbleur suivi d'un retour immédiat sur ton adversaire — pour ralentir la pénétration sans offrir un tir ouvert. En revanche, si ton coéquipier est totalement battu en direction du cercle et que tu viens du côté faible, c'est une aide franche : stoppe le porteur avant la raquette, puis récupère ou laisse le coéquipier suivant couvrir ton joueur."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "L'aide et récupération (help and recover) désigne l'aller-retour collectif entre la protection d'un partenaire battu vers la raquette et le retour rapide sur son propre attaquant. La feinte d'aide (stunt) est un coup d'arrêt bref et agressif vers le porteur pour le faire hésiter avant de revenir immédiatement sur un shooteur situé à une passe. Enfin, la passe supplémentaire (extra pass) est l'arme que l'attaque utilise sur l'aile ou dans le coin pour punir une récupération trop lente."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), tu maîtrises particulièrement la feinte d'aide suivie de récupération (stunt and recover). Quand le meneur ou l'ailier adverse pénètre depuis le haut de la raquette ou l'aile voisine, tu fais un pas vif vers le couloir de dribble, bras ouverts, pour obliger le porteur à ralentir ou à s'arrêter, puis tu ressors instantanément sur ton shooteur à l'aile ou dans le coin. Si le ballon est à l'opposé et que tu te trouves côté faible, tu es prêt pour une aide plus profonde dans la raquette dès qu'un coéquipier est battu. Dans tous les cas, ne reste jamais planté à regarder la passe ressortie : dès que le ballon quitte les mains du porteur, ta course de récupération démarre.",
+   "meneur": "En meneur (n°1), tu aides surtout sur les pénétrations qui attaquent le haut de la raquette ou les ailes hautes. Une feinte d'aide rapide depuis le sommet suffit souvent à fermer l'axe central et à donner une seconde précieuse à ton coéquipier pour revenir devant le ballon.",
+   "ailier": "En ailier (n°3), souvent placé côté faible près de la raquette, tu assures les aides profondes près du cercle quand une pénétration passe le premier rideau. Tu cries fort pour déclencher la rotation vers le coin, puis tu récupères sur le joueur le plus dangereux dès que la balle ressort."
+  },
+  "erreurs": [
+   "Arriver en aide trop tard sous le cercle, ce qui entraîne presque toujours un panier plus la faute.",
+   "Rester figé sur le porteur après qu'il a ressorti la balle, offrant un tir totalement ouvert à son propre adversaire.",
+   "Abandonner complètement un bon shooteur à une passe alors qu'une simple feinte d'aide suffisait à freiner la pénétration."
+  ],
+  "retenir": [
+   "Aide tôt pour stopper la pénétration avant qu'elle n'atteigne le cercle.",
+   "Annonce ton aide à voix haute pour coordonner tes partenaires.",
+   "À une passe d'un shooteur, privilégie la feinte d'aide et retour rapide.",
+   "Dès que le ballon ressort, sprinte aussitôt en récupération."
+  ]
+ },
+ {
+  "id": "d19",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Le close-out",
+  "resume": "Sortir vite sur un tireur extérieur en freinant au bon moment pour contester son tir sans te faire déborder.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Après une aide dans la raquette ou une passe transversale vers le côté faible, tu dois revenir en urgence sur ton attaquant qui reçoit le ballon derrière la ligne à trois points. Cette course de rattrapage contrôlée s'appelle la sortie défensive (close-out). Elle représente l'un des gestes les plus exigeants du basket car elle poursuit deux buts opposés : arriver assez vite pour empêcher un tir ouvert, tout en freinant assez tôt pour ne pas te faire éliminer sur le premier dribble."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Démarre ton sprint dès que la passe quitte les mains du passeur, sans attendre que l'attaquant ait attrapé le ballon. Couvre d'abord la plus grande partie de la distance à pleine vitesse pour réduire l'écart. Sur les derniers pas, baisse tes hanches et freine par de petits pas très rapides et bruyants (chop your feet) pour casser ton élan et retrouver ton équilibre. Arrive en position basse, une main haute (high hand) pour contester le tir, prêt à glisser latéralement si l'attaquant part en dribble."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Tu ne fais pas le même close-out contre tous les adversaires : adapte ta distance au profil du joueur. Face à un très bon tireur extérieur, tu sprintes plus loin et tu arrives serré avec une main très haute pour lui enlever tout confort au tir, quitte à accepter un départ en dribble vers ton aide. Face à un fort dribbleur peu dangereux de loin, tu freines plus tôt, à environ une longueur de bras, afin de te garder une marge de sécurité contre son premier pas. Dans tous les cas, ne saute jamais sur une feinte de tir et ne mets jamais tes pieds sous les siens."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "La sortie défensive (close-out) est la course contrôlée effectuée depuis une position d'aide dans la raquette vers un attaquant qui reçoit le ballon en périphérie. Les petits pas de freinage (chop your feet) permettent de casser son élan tout en gardant les hanches basses. La main haute (high hand) sert à gêner le tir sans sauter dans le vide. Enfin, la zone d'atterrissage (landing space) est l'espace au sol dont le tireur a besoin pour retomber en sécurité."
+   }
+  ],
+  "postes": {
+   "arriere": "Pour un arrière (n°2), le close-out est le geste défensif numéro un de chaque match. Parce que tu défends souvent sur les meilleurs tireurs adverses aux ailes et dans les coins, tu vas enchaîner les sorties après chaque pénétration adverse. Dès que la balle est en l'air vers ton joueur, explose en sprint sur les deux tiers de la distance, puis enchaîne tes petits pas de freinage avec les hanches basses et une main haute devant son regard. Ne mords pas à la feinte de tir : reste au sol, solide sur tes appuis, et conteste verticalement s'il déclenche vraiment, sans jamais envahir sa zone d'atterrissage sous peine de lui offrir trois lancers francs.",
+   "meneur": "En meneur (n°1), tu effectues tes close-outs le plus souvent vers le haut de la raquette ou les ailes hautes. Ta priorité, en freinant avec tes petits pas, est de protéger l'axe central afin de ne pas laisser le porteur adverse pénétrer droit dans le cœur de la défense.",
+   "ailier": "En ailier (n°3), tes sorties défensives t'emmènent fréquemment de la raquette jusqu'aux coins. En plus de lever la main haute sur le tir, veille particulièrement à fermer la ligne de fond selon les consignes de ton entraîneur pour ne pas concéder de pénétration directe sous le cercle."
+  },
+  "erreurs": [
+   "Courir debout sans freiner sur les derniers pas, ce qui permet à l'attaquant de te déborder sur un simple pas.",
+   "Sauter en avant sur une feinte de tir (fly-by) et laisser un boulevard ouvert vers la raquette.",
+   "Avancer ses pieds dans la zone d'atterrissage du tireur, ce qui provoque une faute dangereuse et coûteuse."
+  ],
+  "retenir": [
+   "Démarre ton sprint dès que la passe quitte les mains du passeur.",
+   "Sprinte fort au début, puis freine bas avec de petits pas rapides.",
+   "Arrive main haute et reste au sol face aux feintes de tir.",
+   "Adapte ta distance : serré sur un shooteur, plus prudent sur un dribbleur."
+  ]
+ },
+ {
+  "id": "d20",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Boxer-out et rebond défensif",
+  "resume": "Bloquer ton adversaire au déclenchement du tir pour sécuriser le rebond défensif et lancer la contre-attaque.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Une belle séquence défensive ne sert à rien si l'adversaire prend le rebond offensif et obtient une deuxième chance. Le rebond défensif ne se gagne pas seulement en sautant plus haut que tout le monde : il se gagne d'abord par l'écran de retard (box-out). Dès que le tir adverse part, tu interposes ton corps entre ton attaquant et le panier pour l'empêcher d'approcher du cercle. Si les cinq défenseurs font leur écran de retard en même temps, le ballon tombe presque tout seul dans les mains de ton équipe."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Retiens une règle d'or : trouve ton joueur avant de regarder le ballon. Au cri « Tir ! », localise immédiatement ton attaquant. Va chercher le contact proprement avec ton avant-bras ou ton buste — sans jamais le tenir ni le pousser avec les mains — puis pivote pour te retrouver dos à lui et face au panier. Écarte les pieds sur une base large, abaisse ton centre de gravité et écarte légèrement les coudes pour occuper de l'espace. Une fois ton adversaire bloqué derrière toi, attaque le ballon en sautant à deux mains au point haut, puis sécurise-le sous le menton."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Adapte ton écran de retard à la zone du tir. Sur un tir à trois points ou un tir lointain, anticipe un rebond plus long qui va rebondir loin de la raquette : ne te laisse pas aspirer sous le cercle, bloque d'abord ton joueur en périphérie puis va chasser le ballon. Si tu défends côté faible, sois particulièrement vigilant : c'est souvent de ce côté que les attaquants chargent le plus fort vers la raquette pendant que les défenseurs regardent le tireur."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "L'écran de retard (box-out) est l'action légale consistant à prendre contact proprement puis placer son dos entre son attaquant et le panier dès le départ du tir adverse. Aller fort au rebond des deux côtés du terrain se dit « crash the glass ». Enfin, une fois le rebond défensif sécurisé à deux mains sous le menton, la première passe rapide envoyée vers un extérieur sur le côté pour lancer la contre-attaque s'appelle la passe de relance (outlet pass)."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), ne pense jamais que le rebond est réservé aux grands. Au cri « Tir ! », ta première responsabilité est de bloquer ton vis-à-vis en périphérie — sur l'aile ou dans le coin — pour l'empêcher de foncer prendre une claquette ou un rebond long dans ton dos. Une fois le contact établi et ton joueur tenu à distance, tu as deux missions très utiles : soit attraper les rebonds longs sur les tirs extérieurs et remonter directement le terrain, soit t'écarter vite vers la touche dès qu'un de tes intérieurs capte le ballon afin de recevoir la passe de relance (outlet pass) et lancer la contre-attaque.",
+   "meneur": "En meneur (n°1), tu bloques d'abord le porteur ou le tireur en haut de la raquette, puis tu restes attentif aux rebonds longs qui sortent de la peinture. Si un intérieur sécurise le rebond, tu te rends aussitôt disponible sur le côté pour recevoir la passe de relance.",
+   "ailier": "En ailier (n°3), ton rôle au rebond défensif est majeur : tu bloques solidement ton vis-à-vis côté faible et tu viens aider tes intérieurs dans la raquette pour soulager la bataille physique et sécuriser le ballon à deux mains.",
+   "ailier_fort": "L'ailier fort (n°4) verrouille l'un des principaux rebondeurs adverses près de la raquette. Il tient son écran de retard jusqu'au contrôle complet du ballon par l'équipe.",
+   "pivot": "Le pivot (n°5) protège le cœur de la raquette en maintenant le grand adverse loin du cercle. Une fois le rebond capté à deux mains et protégé sous le menton, il cherche vite la passe de relance vers les extérieurs."
+  },
+  "erreurs": [
+   "Regarder le ballon voler en l'air dès le tir au lieu de localiser et bloquer d'abord son adversaire.",
+   "Attendre immobile que le ballon tombe dans ses mains plutôt que d'aller le chercher à deux mains au point haut.",
+   "Pousser ou retenir l'attaquant avec les mains tendues au lieu d'utiliser ses hanches et son dos, ce qui entraîne une faute."
+  ],
+  "retenir": [
+   "Au cri « Tir ! », trouve d'abord ton joueur avant de regarder la balle.",
+   "Contact propre, pivot dos à l'attaquant, base large et hanches basses.",
+   "Anticipe les rebonds longs sur les tirs extérieurs.",
+   "Attrape le ballon à deux mains au point haut et protège-le sous le menton."
+  ]
+ },
+ {
+  "id": "d21",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Défendre un écran : passer dessus ou dessous",
+  "resume": "Choisir entre passer au-dessus ou en dessous d'un écran selon le profil du porteur pour ne concéder ni tir ni pénétration.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Quand l'attaque pose un écran sur toi pour libérer le porteur de balle (pick and roll), tu ne peux pas subir le choc de plein fouet : tu dois anticiper et choisir ta trajectoire autour du poseur. Deux choix de base existent au niveau débutant : passer au-dessus de l'écran (go over), entre le poseur et le porteur, ou passer en dessous (go under), derrière le poseur du côté du panier. Le bon choix dépend avant tout du danger de tir de l'attaquant et des consignes de ton entraîneur."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Tout commence par la voix de ton coéquipier qui défend le poseur d'écran : il te prévient tôt en criant « Écran gauche ! » ou « Écran droite ! ». Pour passer au-dessus (over), abaisse tes hanches, tourne tes épaules de profil pour te faire fin (skinny up) et faufile-toi entre le poseur et ton joueur en engageant d'abord ton pied intérieur par-dessus l'écran, puis retrouve la hanche du porteur. Pour passer en dessous (under), glisse vite derrière le dos du poseur, côté panier, pour retrouver ton adversaire de l'autre côté et lui fermer le chemin de la raquette."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Ta lecture repose sur une question simple : ton adversaire est-il dangereux au tir derrière l'écran ? Contre un bon shooteur, il est interdit de passer en dessous : si tu glisses derrière le poseur, tu lui offres deux mètres d'espace pour un tir ouvert à trois points. Tu dois donc passer au-dessus et rester collé à sa hanche. À l'inverse, contre un porteur maladroit de loin mais très rapide en pénétration, passer en dessous te permet de couper son accès au cercle et de le forcer à prendre un tir qu'il maîtrise moins. Plus l'écran est loin du panier, plus tu peux ajuster ta distance."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Passer au-dessus (go over) signifie contourner l'écran du côté du ballon, au ras du porteur, pour lui interdire le tir. Passer en dessous (go under) signifie glisser derrière le poseur, côté panier, pour couper la pénétration. Se faire fin de profil pour ne pas heurter l'écran de face se dit « skinny up ». En poursuite sur un écran non-porteur, chasser sur la hanche du tireur se dit « trail »."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu subis des écrans sur presque chaque possession, aussi bien porteur que non-porteur sur l'aile ou en haut de la raquette. Parce que tu défends le plus souvent sur un shooteur dangereux, ton réflexe de base est de passer au-dessus de l'écran : écoute l'annonce de ton partenaire, mets-toi bas, tourne tes épaules de profil et passe ton pied intérieur en premier pour rester sur la hanche du porteur. Ne te laisse jamais prendre de face à l'arrêt. Si tu défends exceptionnellement sur un joueur qui ne tire pas à trois points, passe en dessous pour lui fermer la raquette sans te fatiguer inutilement.",
+   "meneur": "En meneur (n°1), tu gères surtout les écrans porteurs posés dans l'axe en haut de la raquette. Dès que ton pivot annonce le côté de l'écran, tu prends de l'avance pour ne pas subir le contact et tu choisis dessus sur un meneur shooteur, ou dessous sur un meneur qui ne menace qu'en pénétration.",
+   "ailier": "En ailier (n°3), tu affrontes des écrans latéraux sur les ailes et des écrans croisés vers les coins. Si tu défends un écran porteur sur l'aile, garde la même lecture dessus/dessous et communique avec ton intérieur pour éviter qu'un intervalle ne s'ouvre entre vous deux.",
+   "pivot": "Le pivot (n°5), comme l'ailier fort (n°4), joue un rôle vital en défendant le poseur : c'est lui qui voit l'écran arriver dans le dos de l'arrière. Il doit crier très tôt le côté de l'écran et contenir brièvement le porteur pour laisser à son extérieur le temps de repasser."
+  },
+  "erreurs": [
+   "Passer en dessous d'un écran face à un bon shooteur et lui offrir un tir à trois points totalement ouvert.",
+   "Subir le choc de l'écran de plein fouet, buste droit et épaules de face, au lieu de se mettre bas et de profil.",
+   "Ralentir après avoir contourné l'écran au lieu de sprinter pour revenir vite sur la hanche du porteur."
+  ],
+  "retenir": [
+   "Contre un shooteur, passe au-dessus : hanches basses, épaules de profil.",
+   "Contre un non-tireur rapide, passe en dessous pour couper le cercle.",
+   "Écoute l'annonce de ton coéquipier avant d'atteindre le poseur.",
+   "Après avoir passé l'écran, accélère aussitôt pour recoller au porteur."
+  ]
+ },
+ {
+  "id": "d22",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Parler en défense",
+  "resume": "Utiliser des annonces courtes, fortes et précoces pour relier les cinq défenseurs et éviter chaque panier facile.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Une défense silencieuse est toujours en retard. Au basket, tu n'as pas d'yeux dans le dos : quand un écran arrive derrière toi ou qu'un adversaire coupe côté faible, tu dépends entièrement de la voix de tes coéquipiers. Parler en défense, ce n'est pas faire du bruit pour rien, c'est partager des informations courtes, fortes et précoces pour que les cinq joueurs agissent comme un seul bloc. Une annonce donnée une seconde avant le contact vaut mieux que le plus grand effort physique après coup."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Retiens cinq mots simples que toute l'équipe doit crier fort. Le défenseur sur le porteur crie « Ballon ! » (ball) pour signaler qu'il prend la balle. Si un coéquipier est battu, celui qui vient fermer l'accès crie « Aide ! » (help) pour déclencher les rotations derrière lui. Quand un écran approche, le défenseur du poseur prévient très tôt avec « Écran gauche ! » ou « Écran droite ! » (screen left/right), et annonce le choix convenu, comme « Changement ! » (switch). Dès qu'un tir part, tout le monde crie « Tir ! » (shot) pour déclencher immédiatement les écrans de retard."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "La règle fondamentale de la communication défensive est simple : celui qui voit l'action parle pour celui qui ne la voit pas. Quand tu défends côté faible avec un pied dans la raquette, tu vois tout le terrain devant toi : tu es les yeux de tes coéquipiers côté fort qui font face à leur joueur. Annonce les écrans aveugles dans leur dos, signale les coupes qui traversent la raquette, et crie les prises en charge pendant le repli défensif pour éviter que deux défenseurs courent sur le même attaquant pendant qu'un autre file seul au panier."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Les annonces doivent rester courtes et identiques pour toute l'équipe : « Ballon ! » (ball) pour la prise en charge du porteur ; « Écran gauche / droite ! » (screen left/right) pour situer un obstacle ; « Changement ! » (switch) si deux défenseurs échangent leurs adversaires ; « Aide ! » (help) quand un partenaire vient stopper une pénétration ; et « Tir ! » (shot) au déclenchement d'un tir pour lancer le rebond défensif."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu es une voix essentielle de la ligne extérieure et le miroir du meneur. En repli défensif, tu cries immédiatement « Ballon ! » ou le numéro du joueur que tu prends afin d'organiser les prises en charge en moins d'une seconde. Sur demi-terrain, quand tu es côté faible sur l'aile ou dans le coin, tu vois tout le jeu devant toi : préviens tes coéquipiers de chaque écran, chaque coupe dans le dos et chaque aide nécessaire. Et quand tu défends sur le porteur, réponds ou confirme ce que tu entends. Même quand la fatigue arrive en fin de match, force-toi à garder la voix haute : c'est souvent ce qui maintient toute l'équipe concentrée.",
+   "meneur": "En meneur (n°1), tu lances l'énergie vocale de l'équipe dès le haut de la raquette. Tu annonces fort « Ballon ! » dès que tu prends le porteur adverse, tu confirmes les appels de ton pivot sur les écrans hauts et tu diriges avec l'arrière les prises en charge rapides pendant le repli défensif.",
+   "ailier": "En ailier (n°3), tu joues très souvent le rôle de « voix de l'aide » depuis le côté faible. Placé près de la raquette avec tout le terrain devant toi, tu annonces les écrans, les aides profondes, les rotations vers le coin et le cri « Tir ! » au déclenchement."
+  },
+  "erreurs": [
+   "Annoncer un écran trop tard, au moment même où son coéquipier heurte déjà le poseur de plein fouet.",
+   "Arrêter de parler dès que la fatigue s'installe ou après avoir encaissé deux paniers de suite.",
+   "Utiliser des phrases longues ou vagues comme « Attention ! » au lieu d'un mot précis indiquant la direction."
+  ],
+  "retenir": [
+   "Celui qui voit le danger parle tôt pour celui qui ne le voit pas.",
+   "Utilise des mots courts et forts : Ballon, Aide, Écran gauche/droite, Tir.",
+   "Parle dès le repli défensif pour éviter deux défenseurs sur le même joueur.",
+   "Garde ta voix haute même quand la fatigue arrive."
+  ]
+ },
+ {
+  "id": "d23",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Défendre l'arrière adverse",
+  "resume": "Neutraliser le tireur extérieur adverse avant la réception, à travers les écrans et sur la contestation sans faute.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Défendre l'arrière adverse est l'un des défis les plus exigeants du basket : c'est souvent le meilleur shooteur de son équipe, un joueur qui court sans arrêt pour sortir d'écrans et tirer en une demi-seconde sur l'aile ou dans le coin. Si tu attends qu'il ait le ballon dans les mains pour commencer à défendre, tu es déjà en retard. Bien défendre un arrière, c'est d'abord le gêner avant la réception, le suivre à travers chaque écran sans jamais décrocher, puis contester son tir proprement sans lui offrir de lancers francs."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Avant qu'il reçoive la balle côté fort, garde ton triangle actif et rends ses réceptions difficiles pour casser son rythme. S'il utilise un écran sans ballon pour remonter vers l'aile ou le haut de la raquette, écoute l'annonce de ton partenaire, passe au-dessus de l'écran ou poursuis-le collé sur sa hanche (chasser, ou trail) avec une main haute pour gêner la passe et le tir immédiat en réception (catch-and-shoot). S'il réussit malgré tout à armer son tir, conteste verticalement avec ta main haute devant son regard, en respectant toujours sa zone d'atterrissage (landing space)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Observe rapidement son profil dès les premières possessions. Si c'est un pur shooteur dangereux derrière l'arc, ta priorité absolue est de lui enlever son tir à trois points : ne passe jamais sous les écrans, fais des sorties défensives (close-outs) serrées main haute et oblige-le à poser le ballon au sol pour dribbler vers ton aide intérieure. S'il utilise des feintes de tir pour provoquer des fautes ou attaquer en dribble, reste solide sur tes pieds sans sauter en avant. Garde aussi un œil sur sa main forte pour lui compliquer ses départs préférés."
+   }
+  ],
+  "postes": {
+   "arriere": "En tant qu'arrière (n°2), défendre l'arrière adverse est ton duel direct de chaque match. Fais-en une affaire de fierté et de discipline : reste concentré même quand il n'a pas le ballon, car c'est dans les coins et derrière les écrans sans ballon qu'il prépare ses meilleurs tirs. Contre un bon tireur, interdis-toi de passer sous les écrans : serre-le sur la hanche en poursuite, lève la main haute dès qu'il attrape la balle et ne relâche jamais ton effort après une feinte. Si tu dois venir aider côté fort à une passe du ballon, privilégie une feinte d'aide rapide (stunt) plutôt que de l'abandonner seul à trois points ; côté faible, assure l'aide franche si un coéquipier est battu au cercle puis communique pour la rotation. Et surtout, conteste toujours droit vers le haut sans jamais toucher son coude ni entrer sous ses pieds.",
+   "meneur": "Quand tu joues meneur (n°1), tu peux te retrouver sur l'arrière adverse après un changement défensif ou sur un repli. Applique les mêmes règles : presse sa réception sur l'aile pour casser son rythme et oriente ses dribbles loin de l'axe central, vers tes aides.",
+   "ailier": "En ailier (n°3), tu es parfois chargé de défendre l'arrière shooteur adverse grâce à ta taille et ton envergure. Utilise tes longs bras pour contester les lignes de passe et gêner sa vision au tir sans te pencher en avant, tout en restant vigilant sur les écrans croisés vers le coin."
+  },
+  "erreurs": [
+   "Se relâcher quand l'arrière adverse n'a pas le ballon et le laisser sortir librement d'un écran sur l'aile.",
+   "Passer sous un écran face à un shooteur confirmé et lui offrir un tir à trois points en rythme.",
+   "Sauter en avant sur le tireur au lieu de contester verticalement, ce qui provoque une faute à trois lancers francs."
+  ],
+  "retenir": [
+   "Défends le shooteur avant qu'il reçoive la balle, pas seulement après.",
+   "Passe au-dessus des écrans ou chasse-le collé sur sa hanche.",
+   "Conteste main haute et verticalement, sans jamais envahir sa zone d'atterrissage.",
+   "Oblige un pur tireur à poser le ballon au sol vers tes aides."
+  ]
+ },
+ {
+  "id": "d24",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Les règles qui changent le jeu : 24 s, 8 s, 5 s",
+  "resume": "Maîtriser les chronomètres FIBA (24 s, 14 s, 8 s, 5 s) et le marcher pour ne jamais offrir une possession gratuite.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Au basket FIBA et FFBB, le chronomètre fait partie intégrante de la tactique. Quatre règles de temps encadrent chaque attaque : 24 secondes (et 14 secondes), 8 secondes et 5 secondes. Si tu dépasses l'un de ces délais, c'est une violation : tu rends immédiatement le ballon à l'adversaire sans même avoir tenté un tir. Connaître ces règles sur le bout des doigts te permet non seulement d'éviter les pertes de balle bêtes, mais aussi de mettre la défense sous pression et d'exploiter ces limites quand c'est toi qui défends."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "L'horloge des tirs (shot clock) te donne 24 secondes pour tenter un tir : le ballon doit quitter la main avant la sirène et toucher l'anneau (sinon le décompte continue). Après un rebond offensif sur un tir ayant touché l'anneau, le chrono est toujours réinitialisé à 14 secondes (même s'il en restait davantage). Tu as aussi 8 secondes pour faire passer le ballon de ta zone arrière à la zone avant : en dribble, le ballon et tes deux pieds doivent être entièrement en contact avec la zone avant ; sur une passe, il suffit que le ballon touche la zone avant ou un coéquipier qui y a déjà ses deux pieds. Enfin, la règle des 5 secondes s'applique sur une remise en jeu, un lancer franc, ou lorsque tu tiens la balle à l'arrêt en étant étroitement marqué à moins d'un mètre."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Prends l'habitude de jeter un coup d'œil rapide à l'horloge des 24 secondes à chaque renversement de balle ou remise en jeu. Dans certains championnats sans chrono officiel affiché, écoute l'arbitre qui décompte à voix haute les dernières secondes. Sous la pression défensive en triple menace, ne garde jamais le ballon bloqué dans tes mains si un défenseur te colle à moins d'un mètre : agis avant les 5 secondes en passant, tirant ou dribblant. Pense aussi au marcher : à l'arrêt, lâche toujours le ballon de tes mains avant de décoller ton pied de pivot pour partir en dribble."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "L'horloge des 24 secondes (shot clock) mesure le temps d'attaque. La zone arrière (backcourt) est ta moitié défensive, la zone avant (frontcourt) ta moitié offensive. Être étroitement marqué (closely guarded) signifie qu'un défenseur est actif à moins d'un mètre de toi quand tu tiens le ballon. La remise en jeu (throw-in) doit partir en moins de 5 secondes. Enfin, le pied de pivot (pivot foot) est le pied ancré au sol que tu ne dois pas décoller avant le premier dribble sous peine de marcher (traveling)."
+   }
+  ],
+  "postes": {
+   "arriere": "À l'arrière (n°2), ces règles te concernent sur chaque possession. Premièrement, lorsque tu reçois sur l'aile ou dans le coin en triple menace et qu'un défenseur te colle à moins d'un mètre, ne reste pas figé : passe, tire ou pars en dribble avant la fin des 5 secondes, en veillant toujours à lâcher le ballon de tes mains avant de lever ton pied de pivot pour éviter le marcher. Deuxièmement, aide ton meneur à passer la ligne médiane en moins de 8 secondes dès que l'adversaire presse tout-terrain, en te démarquant en V côté touche. Troisièmement, quand il reste moins de cinq secondes à l'horloge des 24 secondes ou après une remise à 14 secondes, sois prêt à créer un tir propre et rapide sans paniquer.",
+   "meneur": "En meneur (n°1), tu es le premier gardien des chronomètres. Tu contrôles toujours la traversée de la ligne médiane sous les 8 secondes face à la pression, tu surveilles l'horloge des 24 secondes (et des 14 secondes après rebond offensif) et tu annonces le temps restant à tes partenaires.",
+   "ailier": "En ailier (n°3), ton rôle sur les 5 secondes est décisif : tu te démarques franchement sur les remises en jeu en touche ou ligne de fond pour libérer le passeur, et tu restes prêt à prendre un tir rapide en coin si l'horloge des 24 secondes touche à sa fin."
+  },
+  "erreurs": [
+   "Décoller son pied de pivot avant de lâcher le ballon au premier dribble sur un départ depuis l'aile.",
+   "Chevaucher la ligne médiane en dribble sans avoir posé les deux pieds et le ballon en contact avec la zone avant à la fin des 8 secondes.",
+   "Croire qu'un rebond offensif redonne 24 secondes complètes alors que l'horloge est réinitialisée à 14 secondes."
+  ],
+  "retenir": [
+   "24 s pour tirer sur l'anneau ; 14 s après rebond offensif.",
+   "8 s pour faire entrer le ballon en zone avant (en dribble : ballon et deux pieds en contact avec la zone avant).",
+   "5 s sur remise en jeu, lancer franc, ou bloqué à moins d'un mètre.",
+   "Lâche toujours le ballon avant de décoller ton pied de pivot."
+  ]
+ },
+ {
+  "id": "d25",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Fautes : les éviter et les utiliser",
+  "resume": "Défendre proprement grâce au cylindre et à la verticalité, tout en gérant ton compteur et la pénalité d'équipe.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Faire faute au mauvais moment coûte très cher : tu offres des lancers francs faciles à l'adversaire et tu risques de finir le match sur le banc. En règles FIBA, tu es éliminé à ta cinquième faute (personnelles et techniques confondues), et ton équipe entre dans la pénalité après quatre fautes d'équipe dans un quart-temps : dès la cinquième faute d'équipe, chaque faute défensive hors action de tir offre deux lancers francs à l'adversaire, même loin du panier (les fautes offensives ne donnent jamais de lancers francs). Apprendre à défendre sans faute inutile — et savoir lire le compteur de fautes — change complètement ton impact sur le terrain."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Deux principes FIBA protègent le bon défenseur : le cylindre (cylinder principle) et la verticalité (verticality). Ton cylindre est l'espace vertical au-dessus de tes appuis : si tu prends d'abord une position légale — pieds au sol, buste face à l'attaquant — et que tu gardes tes bras et tes mains à l'intérieur de cet espace, tu as le droit de tenir ta place. Pour contester un tir, saute droit à la verticale, bras tendus vers le plafond, sans pencher le buste ni abaisser les bras sur l'attaquant. Ne touche jamais le dribbleur avec les mains tendues et respecte toujours la zone d'atterrissage du tireur."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Surveille deux compteurs : tes fautes individuelles (personnelles et techniques) et les fautes d'équipe. En repère simple, deux fautes au premier quart-temps, trois à la mi-temps ou quatre au troisième quart-temps te mettent en danger (foul trouble) : tu dois alors défendre proprement, vertical, sans mordre aux feintes ni risquer une faute à neuf mètres du panier. Si ton équipe est dans la pénalité, interdiction de commettre une faute loin du cercle ; si c'est l'adversaire qui est dans la pénalité, utilise cet avantage en attaquant le cercle pour provoquer des lancers francs. Enfin, ne coupe jamais une contre-attaque par une faute tactique (même de face) ni par derrière ou sur le côté sans défenseur devant : en FIBA, c'est une faute antisportive (lancers francs plus possession)."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le principe du cylindre (cylinder principle) définit ton espace vertical légal du sol au plafond. La verticalité (verticality) consiste à sauter droit vers le haut bras levés pour contester un tir sans avancer vers l'attaquant. La pénalité d'équipe (team foul penalty) s'active après quatre fautes d'équipe dans un quart-temps : dès la cinquième faute, chaque faute défensive hors action de tir donne deux lancers francs. La faute antisportive (unsportsmanlike foul) sanctionne un contact excessif, un contact sans intention légitime de jouer le ballon, toute faute tactique inutile qui coupe une transition (même de face) ou tout contact par derrière ou sur le côté sans défenseur entre l'attaquant et le panier."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu défends énormément sur des tirs extérieurs et des sorties défensives. Ta faute la plus coûteuse à éviter est la faute sur tir à trois points : ne saute jamais vers le shooteur et laisse-lui toujours sa zone d'atterrissage, sinon tu lui offres trois lancers francs gratuits. Évite aussi les fautes inutiles à huit ou neuf mètres du panier lorsque ton équipe est dans la pénalité. Si tu as déjà trois fautes, défends avec tes jambes, mains hautes, sans tenter d'interception risquée. En attaque, dès que l'équipe adverse atteint la pénalité, utilise tes feintes de tir sur l'aile pour attaquer le cercle et aller chercher des points faciles sur la ligne des lancers francs.",
+   "meneur": "En meneur (n°1), tu défends souvent loin du panier face au dribbleur adverse. Pour éviter les fautes rapides, défends avec tes pieds et ton buste plutôt qu'en posant les mains sur la hanche du porteur (ce qui est interdit), et reste très discipliné en repli pour ne jamais commettre d'antisportive.",
+   "ailier": "En ailier (n°3), tu défends souvent des aides près de la raquette. Ta meilleure arme est la verticalité : arrive tôt en aide, plante tes deux appuis et saute droit vers le haut bras tendus, sans jamais rabattre tes bras vers le ballon sur le tir adverse."
+  },
+  "erreurs": [
+   "Commettre une faute inutile à huit mètres du panier alors que son équipe est déjà dans la pénalité.",
+   "Avancer sous les pieds d'un tireur à trois points ou rabaisser les bras sur un tir au cercle au lieu de rester vertical.",
+   "Couper une transition par une faute tactique ou retenir un attaquant par derrière ou sur le côté sans défenseur devant, ce qui entraîne une faute antisportive en FIBA."
+  ],
+  "retenir": [
+   "Défends avec tes pieds dans ton cylindre, jamais avec les mains tendues.",
+   "Conteste les tirs droit à la verticale, sans envahir la zone d'atterrissage.",
+   "Élimination à 5 fautes individuelles ; pénalité dès la 5e faute d'équipe.",
+   "Ne coupe jamais une transition par une faute tactique ni par derrière (faute antisportive)."
+  ]
+ },
+ {
+  "id": "d26",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Lire le score et le temps",
+  "resume": "Adapter ton rythme, tes tirs et ta défense selon l'écart au score et les dernières secondes du chronomètre.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Un même tir peut être excellent au deuxième quart-temps et catastrophique à trente secondes de la fin quand ton équipe mène de quatre points. Savoir lire le tableau d'affichage — le score, le temps restant du quart-temps et l'horloge des 24 secondes — fait partie intégrante de ton intelligence de jeu. En adaptant ton rythme (pace) à la situation du match, tu évites de redonner gratuitement des possessions à l'adversaire quand tu es devant, et tu te donnes le maximum de chances de revenir quand tu es derrière."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "À chaque arrêt de jeu et avant chaque montée de balle, regarde le tableau d'affichage. Si ton équipe mène en fin de match, tu allonges les possessions, tu sécurises tes passes et tu ne prends aucun tir précipité en début d'horloge. Si tu es mené, tu accélères le rythme sans paniquer. En fin de quart-temps, quand il reste entre trente et trente-cinq secondes, pense au « deux pour un » (2-for-1) : tenter un bon tir rapide permet à ton équipe de récupérer une toute dernière possession après celle de l'adversaire. En FIBA, retiens aussi que ton coach dispose de deux temps-morts maximum dans les deux dernières minutes du quatrième quart-temps (et d'un seul temps-mort par prolongation)."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Dans les deux dernières minutes d'un match serré, chaque écart dicte une attitude claire. À plus un ou plus deux points, défends solidement sans commettre de faute inutile qui offrirait des lancers francs. À plus trois points, écoute impérativement la consigne du coach avant l'action : soit défendre fort sans jamais faire faute sur un tir à trois points, soit faire une faute au sol avant le geste de tir si le coach le demande — en veillant impérativement, en règles FIBA, à jouer le ballon après la remise en jeu pour éviter une faute antisportive (lancers francs plus possession). À moins un ou moins deux, attaque le cercle pour un panier sûr ou une faute plutôt que de forcer un tir lointain. À moins trois, cherche un tir à trois points ouvert ou un panier à deux points rapide."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le rythme par possession (pace) désigne le fait d'accélérer ou de ralentir l'attaque, tandis que le tempo reflète le style général du match. Le « deux pour un » (2-for-1) consiste à tirer vers trente à trente-cinq secondes de la fin d'un quart-temps pour s'assurer la dernière possession. En FIBA, dans les deux dernières minutes du quatrième quart-temps ou d'une prolongation, un temps-mort demandé alors que ton équipe obtient une remise en jeu en zone arrière permet au coach de choisir une remise en jeu en zone avant (frontcourt throw-in), avec 14 secondes à l'horloge des tirs (ou le temps restant s'il était inférieur)."
+   }
+  ],
+  "postes": {
+   "arriere": "Comme arrière (n°2), tu es très souvent impliqué dans les décisions de fin de quart-temps et de fin de match. Si ton équipe mène dans les deux dernières minutes, résiste à l'envie de prendre un tir rapide sur l'aile dès le début de la possession : fais circuler la balle, force la défense à courir et garde le chrono comme allié. Si ton équipe est menée d'un à trois points, travaille sans ballon pour offrir un tir en réception (catch-and-shoot) propre sur l'aile ou dans le coin, ou attaque le cercle pour provoquer une faute si tu es bon aux lancers francs. En défense à plus trois points, ne laisse jamais un shooteur libre et évite absolument la faute sur tir extérieur.",
+   "meneur": "En meneur (n°1), tu es le chef d'orchestre du chronomètre en haut de la raquette. Tu annonces le temps restant à voix haute à tes coéquipiers, tu gères le « deux pour un » en fin de quart-temps, tu ralentis le rythme quand ton équipe mène et tu protèges le ballon contre la pression finale.",
+   "ailier": "En ailier (n°3), ton impact en fin de match serré passe par la discipline : couper au cercle à moins un ou moins deux pour un panier à fort pourcentage, verrouiller le rebond défensif sur la dernière possession et respecter strictement les consignes défensives du temps-mort."
+  },
+  "erreurs": [
+   "Prendre un tir précipité et déséquilibré en début de possession alors que son équipe mène en fin de match.",
+   "Hésiter à plus trois points et commettre une faute sur un tireur à trois points au lieu de rester discipliné.",
+   "Jouer la dernière minute sans regarder le score ni l'horloge des 24 secondes, et se laisser surprendre par la sirène."
+  ],
+  "retenir": [
+   "Regarde le score et le chrono à chaque arrêt de jeu.",
+   "En avance : allonge les possessions ; en retard : accélère sans paniquer.",
+   "Vers 30–35 s d'un quart-temps, pense au deux pour un.",
+   "À +1 ou +2, défends propre ; à -1 ou -2, attaque le cercle."
+  ]
+ },
+ {
+  "id": "d27",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Ton rôle d'arrière dans l'équipe",
+  "resume": "Rassembler toutes tes missions d'arrière (n°2) en attaque, en défense et dans l'état d'esprit pour devenir indispensable.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "L'arrière (n°2, shooting guard) est bien plus qu'un simple tireur qui attend dans un coin. C'est un joueur complet qui relie tout le collectif : tu étires la défense par ta menace extérieure, tu crées du mouvement sans ballon, tu soulages le meneur face à la pression, tu cours les couloirs en contre-attaque et tu défends souvent le meilleur extérieur adverse. Même lors d'un match où tes tirs ne rentrent pas, ton écartement, ta défense, ta voix et ton langage corporel peuvent faire gagner ton équipe."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Ton jeu s'appuie sur quatre piliers simples. En attaque demi-terrain, tu tiens l'écartement sur les ailes et les coins, tu te démarques en V, tu coupes dans le dos si on te colle, et tu reçois mains prêtes pour tirer en réception ou attaquer la sortie défensive. En transition, tu sprintes large le long de la touche et tu reviens en sécurité arrière (safety) au repli. En défense, tu maîtrises les sorties défensives (close-outs), les écrans de retard sur l'aile et le passage au-dessus des écrans. Enfin, tu parles fort pour relayer le meneur et soutenir le groupe."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "Un bon arrière s'adapte à ce que le match lui demande. Si ton meneur est pressé haut, tu viens l'aider comme deuxième porteur. Si la défense te colle pour t'interdire de tirer à trois points, ta simple présence libère la raquette pour tes partenaires — et tu punis cet excès d'agressivité par une coupe dans le dos. Si tu manques deux tirs ouverts d'affilée, garde la tête haute : ton langage corporel (body language) influence l'énergie de tes quatre coéquipiers. Reste engagé en défense et le prochain bon tir reviendra naturellement."
+   }
+  ],
+  "postes": {
+   "arriere": "Ton poste d'arrière (n°2) te place au cœur de l'équilibre collectif. En attaque, ton objectif est de rendre le jeu facile pour tout le monde : occupe proprement l'aile ou le coin, prépare toujours tes appuis avant de recevoir et prends tes décisions en une demi-seconde entre tir ouvert, attaque du pied haut et passe supplémentaire. Ne reste jamais immobile après une passe : coupe au cercle ou replace-toi dans un espace libre. En défense, tu donnes le ton sur le périmètre en gênant le shooteur adverse, en faisant des feintes d'aide intelligentes côté fort et en parlant tôt sur chaque écran. Enfin, sois un relais positif : encourage après une erreur et calme le jeu avec ton meneur quand l'équipe s'affole.",
+   "meneur": "Lorsque tu dépannes en meneur (n°1), ton leadership devient encore plus visible sur chaque possession : tu annonces clairement les lancements en haut de la raquette, tu règles le tempo selon le score et tu veilles à ce que chaque coéquipier touche le ballon dans une bonne position.",
+   "ailier": "Lorsque tu glisses en ailier (n°3), tu gardes toutes tes qualités d'arrière tout en apportant un supplément d'engagement physique : plus de présence au rebond défensif et offensif, plus de coupes depuis le côté faible et un rôle vocal fort dans le deuxième rideau défensif."
+  },
+  "erreurs": [
+   "Croire que son match dépend uniquement des tirs marqués et baisser la tête après deux échecs ouverts.",
+   "Rester passif dans le coin sans jamais se démarquer, couper ni aider le meneur face à la pression.",
+   "Se concentrer uniquement sur l'attaque en oubliant son repli défensif, son écran de retard et sa communication."
+  ],
+  "retenir": [
+   "L'arrière combine tir ouvert, jeu sans ballon, relais du meneur et défense.",
+   "Même sans toucher la balle, ton écartement aide toute l'équipe.",
+   "Parle tôt en défense et garde un langage corporel positif.",
+   "Un grand arrière impacte le match même quand ses tirs ne rentrent pas."
+  ]
+ },
+ {
+  "id": "d28",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Arrière, meneur, ailier : les trois postes que tu peux occuper",
+  "resume": "Passer sans effort du poste 2 au poste 1 ou au poste 3 pour devenir un extérieur polyvalent utile dans chaque cinq.",
+  "sections": [
+   {
+    "titre": "L'idée",
+    "texte": "Dans le basket d'aujourd'hui, de plus en plus ouvert et sans poste figé (positionless), un arrière (n°2) reste rarement bloqué dans une seule case pendant quarante minutes. Selon les remplacements, les fautes ou les adversaires, ton entraîneur peut te demander de remonter la balle en meneur (n°1), d'évoluer à ton poste naturel d'arrière (n°2), ou de glisser sur l'aile en ailier (n°3). Savoir ajuster tes priorités entre ces trois postes extérieurs multiplie ton temps de jeu et rend ton équipe beaucoup plus difficile à défendre."
+   },
+   {
+    "titre": "Comment ça marche",
+    "texte": "Tes fondamentaux restent les mêmes — triple menace, écartement, démarquage en V, position défensive, écran de retard — mais ta zone principale et ta priorité changent légèrement. En meneur (n°1), tu pars du haut de la raquette : tu remontes la balle, tu gères les 8 secondes et les 24 secondes, et tu organises le jeu avant de scorer. En arrière (n°2), tu joues sur les ailes et les coins : tu menaces au tir extérieur, tu bouges sans ballon et tu secondes le meneur. En ailier (n°3), tu alternes aile et coin côté faible, tu coupes vers le panier, tu aides davantage au rebond et tu défends des joueurs plus physiques."
+   },
+   {
+    "titre": "Comment le lire",
+    "texte": "À chaque fois que tu entres sur le terrain ou qu'un remplacement a lieu, pose-toi une question simple : « Avec qui suis-je sur le parquet ? » Si tu joues avec un meneur pur et un ailier grand, tu occupes naturellement ton rôle d'arrière (n°2). Si tu joues avec un autre arrière tireur et aucun meneur de métier, tu prends les responsabilités d'arrière-meneur (combo guard, n°1/n°2) pour remonter la balle et lancer les attaques. Si deux meneurs sont sur le terrain avec toi, tu glisses naturellement en ailier (n°3) côté faible pour couper, écarter le jeu et aider au rebond."
+   },
+   {
+    "titre": "Le vocabulaire",
+    "texte": "Le basket sans poste fixe (positionless basketball) privilégie la polyvalence technique des joueurs plutôt que des rôles figés sur le terrain. L'arrière-meneur (combo guard) désigne un joueur extérieur capable d'alterner naturellement entre meneur (n°1) et arrière (n°2) selon les besoins de l'équipe. Enfin, l'ailier polyvalent, parfois appelé « 3-and-D » quand il combine adresse à trois points et défense solide sur le périmètre, relie efficacement le jeu des arrières et celui des intérieurs."
+   }
+  ],
+  "postes": {
+   "arriere": "Ton poste d'arrière (n°2) reste ton socle et ton point d'ancrage. C'est là que tu perfectionnes ton tir en réception (catch-and-shoot), tes lectures sur sorties défensives, tes démarquages sur l'aile et ta défense sur les shooteurs adverses. Grâce à ce socle solide, tu peux basculer naturellement vers le poste 1 ou le poste 3 sans perdre tes repères : si le meneur est bloqué, tu remontes la balle sereinement ; si un ailier sort, tu tiens le coin côté faible et tu vas batailler au rebond. Le vrai secret, c'est de ne jamais occuper la même zone qu'un autre extérieur afin de préserver l'écartement des cinq joueurs.",
+   "meneur": "Quand tu occupes le poste de meneur (n°1), change ton réflexe prioritaire : avant de chercher ton tir, sécurise la remontée de balle, gère le chronomètre et veille à faire vivre l'attaque en haut de la raquette. Tu deviens le premier défenseur sur le porteur adverse et le premier responsable de la sécurité arrière.",
+   "ailier": "Quand tu occupes le poste d'ailier (n°3), augmente ton activité sans ballon et ton impact physique : occupe le coin ou l'aile côté faible, plonge sur les coupes au cercle, participe activement au rebond dans la raquette et communique fort comme pilier du côté aide en défense."
+  },
+  "erreurs": [
+   "Jouer exactement de la même façon en meneur, en arrière et en ailier sans adapter sa zone ni ses priorités.",
+   "Rester collé au meneur quand on joue arrière ou ailier, ce qui étouffe l'écartement en haut de la raquette.",
+   "Refuser de remonter la balle ou d'aider au rebond sous prétexte que ce n'est pas son poste habituel."
+  ],
+  "retenir": [
+   "En 1 tu organises, en 2 tu menaces au tir, en 3 tu fais le lien physique.",
+   "Regarde toujours avec quels coéquipiers tu es sur le terrain.",
+   "Garde les mêmes fondamentaux, ajuste simplement ta zone et ta priorité.",
+   "La polyvalence sur les postes 1, 2 et 3 te rend indispensable."
+  ]
+ }
+]

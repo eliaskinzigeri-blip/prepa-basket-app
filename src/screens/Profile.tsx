@@ -50,6 +50,7 @@ export default function Profile() {
         <Row to="/objectifs" icon="target" title="Mes objectifs" sub="Ils choisissent tes tests et orientent ton programme" />
         <Row to="/sommeil" icon="heart" title="VFC du matin" sub="Ta zone normale et la tendance sur 7 jours" />
         <Row to="/profil/tests" icon="timer" title="Fréquence des tests" sub={`Toutes les ${p.test_every_weeks ?? 4} semaines`} />
+        {isNative() ? <Row to="/lecons" icon="ball" title="Leçons de stratégie" sub="Des bases aux systèmes pros, pensées pour l'arrière" /> : null}
         <Row to="/exercices" icon="dumbbell" title="Bibliothèque d'exercices" sub="Pliométrie, renfo, cardio, mobilité…" />
         <Row to="/profil/priorites" icon="target" title="Priorités" sub={p.priorities_high.concat(p.priorities_low).map((s) => skill(s)?.short).join(", ")} />
         <Row to="/profil/lieux" icon="house" title="Lieux & matériel" sub={`${places}${p.home_equipment.length ? ` · ${p.home_equipment.map((e) => HOME_EQUIPMENT.find((h) => h.id === e)?.label).join(", ")}` : ""}`} />
