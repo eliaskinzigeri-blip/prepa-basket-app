@@ -1,0 +1,300 @@
+{
+  "p01": {
+    "titre": "Tu viens de passer à l'aile et ton vis-à-vis te bloque sur place",
+    "probleme": "Tu es en haut de la raquette et tu viens de passer à l'ailier sur l'aile droite. Tu restes planté sur place deux secondes à regarder le ballon au lieu d'enchaîner. Tu es tenté de faire deux pas vers lui pour réclamer la balle, ce qui ferme son couloir et facilite l'aide.",
+    "sortie": [
+      "Coupe franchement vers le cercle juste après ta passe si ton défenseur relâche son attention.",
+      "File sinon côté faible poser un écran loin du ballon pour libérer l'ailier opposé.",
+      "Glisse ensuite vers un poste libre à quatre mètres minimum pour rétablir l'équilibre."
+    ],
+    "conseil": "En motion offense, ne regarde jamais ta passe : coupe au cercle ou pose un écran loin du ballon."
+  },
+  "p02": {
+    "titre": "Ton défenseur ferme la ligne de passe entre l'aile et ton couloir haut",
+    "probleme": "Placé dans le couloir haut côté fort, tu attends le renversement de l'ailier. Ton défenseur ferme agressivement ta ligne de passe pour t'interdire la réception derrière l'arc. Tu es tenté de reculer vers le rond central ou de forcer un dribble inutile loin du cercle.",
+    "sortie": [
+      "Plante un appui net vers l'extérieur pour fixer les hanches de ton défenseur.",
+      "Coupe sèchement dans son dos vers le cercle sans hésiter une seconde.",
+      "Garde les yeux sur le passeur et montre deux mains basses pour recevoir la passe à rebond."
+    ],
+    "conseil": "Dans le système Princeton, tout sur-jeu extérieur s'enchaîne par une coupe sèche dans le dos."
+  },
+  "p03": {
+    "titre": "Tu pars du coin trop tôt et l'écran horizontal arrive en retard",
+    "probleme": "Placé dans le coin côté faible, tu vois la passe partir du haut de la raquette vers l'aile. Tu sprintes aussitôt vers la raquette avant que ton coéquipier au poste bas soit arrêté sur son écran horizontal. Ton défenseur passe facilement devant toi, et tu es tenté de forcer quand même le passage.",
+    "sortie": [
+      "Freine et fais un pas vers la ligne de fond pour fixer ton défenseur.",
+      "Attends que le poseur soit immobile au poste bas, puis frotte son épaule vers le cercle.",
+      "Glisse derrière l'écran pour tirer si le défenseur passe dessous, ou coupe devant.",
+      "Remonte ensuite sur l'écran descendant et renverse la balle s'il n'y a aucune ouverture."
+    ],
+    "conseil": "Dans le Flex, prépare ton défenseur vers la ligne de fond et attends toujours l'arrêt du poseur."
+  },
+  "p04": {
+    "titre": "Le ballon entre au poste bas et tu te rapproches du pivot pour aider",
+    "probleme": "Tu es à l'aile côté fort et tu viens de servir ton pivot au poste bas. Au lieu de bouger avec un espacement propre, tu restes figé puis tu fais deux pas vers la raquette pour réclamer la balle. Ton défenseur peut alors déclencher une prise à deux facile sur ton intérieur.",
+    "sortie": [
+      "Enchaîne sans attendre ta passe par la coupe croisée avec le partenaire du coin.",
+      "Pose un écran solide pour lui ou utilise son écran selon la lecture défensive.",
+      "Ressors large derrière l'arc à cinq mètres du poste si les défenseurs suivent ou aident.",
+      "Reste prêt à punir en tir en réception ou à renverser côté faible."
+    ],
+    "conseil": "Après une passe au poste bas en Triangle, déclenche aussitôt la coupe croisée sans tasser l'espace."
+  },
+  "p05": {
+    "titre": "Tu remontes trop vite du coin pendant l'écran porteur en tête de raquette",
+    "probleme": "Ancré dans le coin côté faible en alignement Horns, tu vois le meneur lancer l'écran porteur avec le pivot en tête de raquette. Impatient de toucher la balle, tu remontes prématurément vers l'aile avant que l'action se développe. Tu ramènes ainsi ton défenseur pile sur le chemin du rouleur.",
+    "sortie": [
+      "Reste collé dans le coin derrière l'arc pour étirer au maximum la couverture défensive.",
+      "Observe ton défenseur et prépare tes appuis pour tirer dès qu'il aide sur le rouleur.",
+      "Coupe dans son dos le long de la ligne de fond s'il surjoue ta réception."
+    ],
+    "conseil": "En Horns, ta patience dans le coin interdit à ton défenseur d'aider sur le rouleur."
+  },
+  "p06": {
+    "titre": "En transition, tu coupes vers l'axe central et fermes le couloir du meneur",
+    "probleme": "Ton équipe récupère le rebond défensif et le meneur pousse déjà le ballon dans l'axe en transition. Pour demander la balle vite, tu cours vers la tête de raquette au lieu de longer la ligne de touche. Tu amènes ton défenseur devant le porteur, qui se retrouve bloqué dans son couloir.",
+    "sortie": [
+      "Sprinte large le long de la ligne de touche jusqu'au coin ou à l'aile derrière l'arc.",
+      "Garde les yeux sur le porteur et montre tes mains prêt à tirer en rythme.",
+      "Attaque son pied avancé en dribble s'il arrive hors de contrôle sur la passe ressortie.",
+      "Passe puis coupe au cercle et remplace un espace libre si aucune brèche ne s'ouvre."
+    ],
+    "conseil": "En 5-out, sprinte toujours large en transition pour ouvrir l'axe au porteur puis punir à 3 points."
+  },
+  "p07": {
+    "titre": "Tu pénètres dans l'intervalle mais tu t'arrêtes pour un tir mi-distance contesté",
+    "probleme": "Depuis le couloir haut côté fort, tu perces en ligne droite l'intervalle vers la raquette. Arrivé près du coude, tu vois le défenseur du pivot surveiller le cercle et une aide fermer ton couloir. Tu es tenté de freiner brusquement pour prendre un tir contesté à mi-distance.",
+    "sortie": [
+      "Garde ton dribble vivant et la tête levée pour lire qui s'engage vraiment sur toi.",
+      "Glisse une passe courte vers ton pivot sous le cercle si son défenseur te bloque.",
+      "Ressors vite la balle ou saute la passe à 3 points si l'aide quitte l'arc."
+    ],
+    "conseil": "En Dribble-Drive, refuse le tir mi-distance contesté : attaque le cercle ou ressors à 3 points."
+  },
+  "p08": {
+    "titre": "Le meneur dribble vers ton aile et tu restes planté sur tes appuis",
+    "probleme": "Placé à l'aile derrière l'arc, tu vois le meneur quitter la tête de raquette pour dribbler directement dans ta direction. Surpris par son arrivée, tu restes statique pour demander un main-à-main ou tu recules dans le coin. En figeant ainsi ton défenseur devant toi, tu bloques toute l'action.",
+    "sortie": [
+      "Plante aussitôt un appui fort vers l'extérieur dès que le porteur franchit ton intervalle.",
+      "Coupe sèchement dans le dos de ton défenseur vers le panier en couche trois.",
+      "Montre tes mains en cible pour recevoir la passe à rebond et finir près du cercle.",
+      "Ressors vers l'opposé pour relancer le remplacement des espaces si la passe ne vient pas."
+    ],
+    "conseil": "Dans Read & React, un dribble vers toi déclenche sans hésiter une coupe dans le dos."
+  },
+  "p09": {
+    "titre": "Tu poses ton écran dans le dos trop tôt et la défense change sans effort",
+    "probleme": "Placé près du coude pour poser l'écran dans le dos du Spain pick and roll, tu cours trop vite vers la raquette avant que l'écran porteur soit engagé. Le défenseur du pivot te voit arriver de loin et prévient ses partenaires à voix haute. Résultat, tu risques la collision avec ton rouleur ou un blocage inutile.",
+    "sortie": [
+      "Patiente une demi-seconde que le porteur prenne l'angle et que le pivot plonge.",
+      "Glisse ensuite dans l'angle mort du défenseur intérieur et plante tes appuis bien immobiles.",
+      "Explose vers l'arc à 3 points, mains prêtes, dès le contact établi ou l'hésitation créée.",
+      "Lis à la réception pour tirer ouvert ou renverser vers le coin si l'aide sort."
+    ],
+    "conseil": "Sur un Spain pick and roll, le timing du troisième joueur décide de toute l'ouverture."
+  },
+  "p10": {
+    "titre": "En sortie d'écran Chicago, tu freines avant le main-à-main et le défenseur revient",
+    "probleme": "Tu sors du coin côté faible sur un écran descendant pour enchaîner sur un main-à-main en tête de raquette dans le lancement Chicago. Après avoir contourné le premier écran, tu trottines pour ajuster tes appuis avant de prendre la balle des mains du pivot. Cette pause laisse le temps à ton poursuivant de passer devant toi.",
+    "sortie": [
+      "Frotte l'épaule de l'écran descendant sans casser ta course vers le haut de la raquette.",
+      "Enchaîne à pleine vitesse vers le pivot pour réceptionner le main-à-main en mouvement.",
+      "Lis ton défenseur : déclenche à 3 points s'il passe dessous, attaque l'axe s'il suit dessus."
+    ],
+    "conseil": "Dans l'action Chicago, la vitesse entre l'écran descendant et le main-à-main empêche tout retour défensif."
+  },
+  "p11": {
+    "titre": "Sous le cercle en Floppy, tu cours droit dans le double écran sans feinter",
+    "probleme": "Après avoir transmis le ballon à l'ailier, tu plonges sous le panier pour lancer ta sortie Floppy vers le côté faible. Pressé d'obtenir le ballon, tu cours tout droit vers le double écran étagé sans fixer ton défenseur au préalable. Il coupe alors facilement par-dessus l'écran et reste collé à toi à l'aile.",
+    "sortie": [
+      "Fais d'abord un pas franc vers le côté opposé sous le panneau pour planter ton défenseur.",
+      "Attends l'immobilité des deux poseurs et rase leurs épaules sans laisser d'espace.",
+      "Lis les hanches du poursuivant : derrière toi tu enroules, dessous tu ressors derrière l'arc."
+    ],
+    "conseil": "En Floppy, prépare toujours ton défenseur à l'opposé puis frotte chaque poseur épaule contre épaule."
+  },
+  "p12": {
+    "titre": "Tu colles ton attaquant à l'aile au lieu de fermer l'intervalle en pack-line",
+    "probleme": "Ton équipe défend en pack-line et le meneur adverse tient la balle en tête de raquette. Placé à une passe à l'aile, tu colles ton joueur derrière l'arc par peur qu'il tire. Ton coéquipier est débordé dans l'axe et tu es tenté d'arriver en retard pour faire faute sous le panier.",
+    "sortie": [
+      "Recule immédiatement à l'intérieur de l'arc imaginaire, sous la ligne du ballon, pour fermer l'intervalle.",
+      "Contiens la pénétration du porteur avec ton buste pour l'orienter loin de l'axe central.",
+      "Sprinte en sortie défensive contrôlée, main haute, dès que le ballon ressort vers ton aile.",
+      "Verrouille ton épaule côté axe à la réception pour orienter ton attaquant vers la touche."
+    ],
+    "conseil": "En pack-line, garde deux pieds dans l'arc d'aide loin du ballon et ferme la ligne du milieu."
+  },
+  "p13": {
+    "titre": "Face à la zone matchup, tu joues statique et la défense te verrouille à l'aile",
+    "probleme": "Ton équipe attaque une zone matchup qui ressemble à une 2-3, et tu restes planté à l'aile derrière l'arc. Dès que tu reçois le ballon après une seule passe, le défenseur du secteur te colle comme en individuelle. Tu es tenté de forcer un un-contre-un ou de rendre la balle à l'arrêt.",
+    "sortie": [
+      "Renverse rapidement le ballon d'une aile à l'autre pour multiplier les relais vocaux défensifs.",
+      "Enchaîne par un écran fantôme ou un écran d'écartement sur le défenseur qui te suit.",
+      "Cherche le poste haut au coude ou coupe dans le dos vers le coin court.",
+      "Déclenche vite à la réception après trois renversements, ou attaque la reprise en un dribble."
+    ],
+    "conseil": "Contre une zone matchup, sature la communication par trois renversements rapides et des écrans."
+  },
+  "p14": {
+    "titre": "Un chasseur te colle en box-and-1 et tu forces des tirs loin de l'arc",
+    "probleme": "L'adversaire passe en box-and-1 et charge un chasseur de te marquer face à face partout sur le terrain. Privé de ballons faciles à l'aile, tu t'éloignes à neuf mètres pour réclamer la balle. La tentation est de forcer un duel ou un tir contesté dès que tu touches enfin le cuir.",
+    "sortie": [
+      "Accepte le statut de leurre et monte poser un écran porteur ou non porteur.",
+      "Piège ton chasseur dans l'écran, puis glisse vers un espace laissé libre par la zone.",
+      "Utilise des démarquages en V tranchants ou un main-à-main en dribble pour recevoir.",
+      "Laisse tes coéquipiers fixer le poste haut et charge agressivement le rebond offensif."
+    ],
+    "conseil": "Contre une box-and-1, transforme le joueur ciblé en poseur d'écran pour punir la zone à quatre."
+  },
+  "p15": {
+    "titre": "Sous presse 2-2-1, tu dribbles le long de la touche vers la ligne médiane",
+    "probleme": "Tu reçois la remise en jeu en zone arrière contre une presse 2-2-1 et tu dribbles vite le long de la touche. Deux défenseurs referment le piège près de la ligne médiane alors que les huit secondes défilent. Tu es tenté de forcer une longue passe en cloche vers l'aile opposée.",
+    "sortie": [
+      "Arrête-toi, protège le ballon sous le menton et pivote loin des deux défenseurs.",
+      "Sers ta soupape de sécurité en retrait par une passe tendue pour renverser le côté.",
+      "Vise le partenaire qui flashe au milieu derrière le premier rideau, sans passe lobée.",
+      "Sprinte dans le couloir latéral dès le rideau cassé pour punir le surnombre."
+    ],
+    "conseil": "Sous presse, attrape et lis avant de dribbler, fuis les coins pièges et casse par le milieu."
+  },
+  "p16": {
+    "titre": "En défense sur l'aile, tu annonces ice trop tard et le porteur prend l'axe",
+    "probleme": "Tu défends sur le porteur à l'aile droite alors que son pivot arrive pour poser un écran latéral. Tu n'as pas encore annoncé la couverture ice et ton pied haut ouvre l'accès vers l'axe central. Tu es tenté de suivre aveuglément derrière l'écran et de concéder une brèche plein axe.",
+    "sortie": [
+      "Annonce « ice » fort et tôt pour caler ton pivot en recul et l'aide côté faible.",
+      "Saute côté haut avant le contact pour verrouiller l'épaule centrale et refuser l'écran.",
+      "Canalise le porteur le long de la ligne de touche sans faute de main.",
+      "Contiens le porteur avec l'aide du pivot s'il rejette l'écran vers la ligne de fond."
+    ],
+    "conseil": "Sur écran latéral en ice, parle avant le contact et ferme d'abord l'épaule côté axe."
+  },
+  "p17": {
+    "titre": "Tu baisses le ballon sur ta feinte de tir et lèves le pied de pivot trop tôt",
+    "probleme": "Tu reçois à l'aile en triple menace face à un défenseur lancé sur toi. Par réflexe, tu baisses le ballon vers la hanche pour amorcer une feinte de tir molle qui le laisse sur ses appuis. La tentation est de forcer quand même le départ croisé en arrachant ton pied de pivot.",
+    "sortie": [
+      "Verrouille ton pied de pivot au sol et ramène le ballon dans ta poche de tir.",
+      "Envoie un jab step vif avec pied, épaules et regard pour tester la réaction défensive.",
+      "Monte directement dans ton tir s'il recule, ou attaque son pied avant s'il reste planté.",
+      "Lâche le ballon au sol avant de décoller ton pied de pivot pour éviter le marcher."
+    ],
+    "conseil": "En triple menace, vends chaque feinte avec les yeux et pose le dribble avant le pied de pivot."
+  },
+  "p18": {
+    "titre": "Tu fonces à vitesse constante à l'aile et le défenseur te bloque en recul",
+    "probleme": "Sur l'aile, tu attaques en dribble vers le coude à pleine vitesse mais de façon uniforme. Ton défenseur cale facilement ses pas glissés devant toi et te coupe l'accès au cercle. La tentation est de sauter en déséquilibre vers l'arrière pour prendre un step-back forcé et plat.",
+    "sortie": [
+      "Décélère d'un coup par une hésitation ou un piétinement vif en levant les yeux vers l'anneau.",
+      "Explose aussitôt vers le cercle sur son côté ouvert s'il se fige ou se redresse.",
+      "Plante ton pied avant, recule en équilibre derrière l'arc et tire verticalement s'il recule."
+    ],
+    "conseil": "Pour créer de l'espace sans forcer, casse le rythme par l'hésitation puis équilibre ton step-back."
+  },
+  "p19": {
+    "titre": "Tu déclenches ton faux écran trop loin du porteur et personne ne bouge",
+    "probleme": "En tête de raquette, tu veux poser un ghost screen pour ton meneur face à une défense qui change. Tu trottines sans conviction puis tu fuis vers l'arc deux mètres avant d'arriver près du porteur. Aucun défenseur ne communique ni ne bouge, et tu es tenté de chercher un contact tardif en courant.",
+    "sortie": [
+      "Freine et évite tout contact en mouvement pour ne pas commettre une faute offensive.",
+      "Approche-toi une nouvelle fois du porteur à pleine vitesse avec la posture d'un vrai écran.",
+      "Fuis aussitôt derrière l'arc dès que les défenseurs annoncent le changement ou sortent haut.",
+      "Pivote avant le contact et plonge vers le cercle si ton défenseur monte trop haut."
+    ],
+    "conseil": "Un ghost screen ne trompe la défense que si tu vends le vrai écran jusqu'au dernier instant."
+  },
+  "p20": {
+    "titre": "Tu bâcles ton premier écran transversal et le piège STS tombe à l'eau",
+    "probleme": "Dans l'action screen the screener, tu dois poser un écran transversal dans la raquette pour ton pivot avant de sortir au tir. Pressé de remonter sur le second écran descendant, tu effleures à peine le défenseur intérieur. Ton propre défenseur ne t'oublie pas une seconde, et tu es tenté de couper quand même trop tôt.",
+    "sortie": [
+      "Plante des appuis larges et immobiles sur le premier écran pour forcer l'aide de ton défenseur.",
+      "Regarde d'abord le poste bas pour laisser le meneur servir le mismatch si ça change.",
+      "Attends que ton partenaire soit arrêté sur le second écran avant d'exploser épaule contre épaule.",
+      "Tire vite en réception derrière l'arc ou sers le second poseur qui glisse au cercle."
+    ],
+    "conseil": "En screen the screener, un premier écran solide distrait ton défenseur et prépare tout le piège."
+  },
+  "p21": {
+    "titre": "Tu obtiens ton duel favorable mais l'aide ferme le couloir devant toi",
+    "probleme": "Tu appelles un coéquipier en tête de raquette pour chasser le maillon faible et tu obtiens enfin le changement défensif sur un pivot lent. Au lieu d'attaquer vite, tu dribbles cinq secondes sur place et la défense envoie une aide depuis le coin. La tentation est de forcer ton un-contre-un contre deux adversaires.",
+    "sortie": [
+      "Arrête de dribbler sur place et lève les yeux vers le coin qui vient d'aider.",
+      "Fixe les deux défenseurs d'un appui ou d'une feinte pour figer toute rotation.",
+      "Lâche aussitôt une passe tendue vers le tireur ouvert à l'aile ou dans le coin.",
+      "Attaque dès le changement obtenu sur l'action suivante, avant l'arrivée du renfort."
+    ],
+    "conseil": "Quand la défense aide pour sauver son maillon faible, passe vite : la chasse a déjà réussi."
+  },
+  "p22": {
+    "titre": "Une feinte d'aide te fait peur dans la raquette et tu penses ramasser ta balle",
+    "probleme": "Tu attaques une sortie défensive depuis l'aile et tu débordes proprement ton premier défenseur. Près du coude, le défenseur du coin fait un pas vif vers toi pour feinter l'aide avant de reculer vers son tireur. Tu es tenté de ramasser ton dribble sous la panique et de te bloquer au milieu du trafic.",
+    "sortie": [
+      "Garde ton dribble vivant, épaules basses et regard fixé sur le buste du défenseur d'aide.",
+      "Pousse un second dribble vers le coude s'il ne fait que feinter avant de reculer.",
+      "Déclenche un tir en cloche (floater) ou un tir en suspension avant le contreur intérieur.",
+      "Décale ton angle d'un pas et ressors vers le coin ouvert s'il s'engage sur toi."
+    ],
+    "conseil": "Ne ramasse jamais ton dribble sur une simple feinte d'aide : garde la balle vive pour lire."
+  },
+  "p23": {
+    "titre": "Face à une zone 1-3-1, tu gardes la balle à l'arrêt sur l'aile et la trappe arrive",
+    "probleme": "Ton équipe attaque une zone 1-3-1 et tu reçois le ballon sur l'aile après une passe lente. Tu hésites à l'arrêt en tenant la balle devant toi, laissant les deux défenseurs de l'aile et de la tête fermer la prise à deux. La tentation est de reculer en dribble le long de la touche.",
+    "sortie": [
+      "Protège le ballon avant de dribbler et cherche aussitôt le coin profond ou le renversement.",
+      "Fends en ligne droite l'intervalle vers le coude si la trappe tarde à se fermer.",
+      "Ressors vite vers le poste haut ou l'opposé dès que deux défenseurs convergent sur toi.",
+      "Glisse toujours sans ballon entre deux défenseurs plutôt que de rester aligné derrière l'un d'eux."
+    ],
+    "conseil": "Contre une zone, ne t'arrête jamais sur l'aile : fends l'intervalle en ligne droite ou renverse vite."
+  },
+  "p24": {
+    "titre": "Tu joues avec le meneur mais tu remontes coller la même zone en tête de raquette",
+    "probleme": "Placé en arrière-meneur aux côtés du meneur titulaire, tu vois celui-ci remonter la balle en tête de raquette. Par habitude de créer le jeu, tu remontes au même endroit pour réclamer un main-à-main inutile ou appeler l'écran au même poste. Tu colles deux défenseurs sur le ballon et tu tues l'espacement.",
+    "sortie": [
+      "Écarte-toi aussitôt vers le coin ou l'aile côté faible pour étirer le premier rideau.",
+      "Reviens en mode arrière sans ballon : coupe dans le dos si ton défenseur aide.",
+      "Ralentis sur l'écran porteur pour lire la couverture, puis accélère lorsque le ballon te revient."
+    ],
+    "conseil": "À deux arrières, n'occupe jamais la zone du meneur : deviens menace sans ballon puis second créateur."
+  },
+  "p25": {
+    "titre": "Tu coupes vers la raquette au moment où ton coéquipier pénètre côté fort",
+    "probleme": "Tu attends dans le coin côté fort derrière l'arc pendant que le meneur attaque son duel vers le cercle. Impatient de te rendre utile, tu coupes droit vers la raquette dès qu'il franchit la ligne à 3 points. Tu attires ton défenseur directement devant lui et tu détruis ta propre gravité de tireur.",
+    "sortie": [
+      "Stoppe ta coupe et replace-toi vite le long de l'arc dans le champ de vision du porteur.",
+      "Reste bas sur tes appuis, mains prêtes, pour déclencher en une demi-seconde sur la ressortie.",
+      "Attaque son pied avancé en ligne droite ou passe si le défenseur arrive lancé."
+    ],
+    "conseil": "En 3-and-D, ta menace derrière l'arc ouvre le terrain : glisse le long de la ligne sans boucher."
+  },
+  "p26": {
+    "titre": "Ton ailier fort remonte la balle en transition et tu viens lui couper la route",
+    "probleme": "Après un rebond défensif, ton ailier fort polyvalent pousse lui-même le ballon à grande vitesse dans l'axe central. Pensant que c'est le rôle d'un arrière de mener le jeu, tu trottines vers lui en tête de raquette pour réclamer la balle. Tu casses la transition et amènes ton défenseur dans son couloir.",
+    "sortie": [
+      "Accepte ta fonction du moment et sprinte large dans le coin ou l'aile pour étirer l'espace.",
+      "Enchaîne par un écran ou un faux écran pour ton partenaire si la transition ralentit.",
+      "Reste prêt à couper dans la raquette vide ou à sanctionner en tir en réception."
+    ],
+    "conseil": "En basket sans poste, ne joue pas ton numéro : remplis la fonction utile sur chaque action."
+  },
+  "p27": {
+    "titre": "À +3 à cinq secondes de la fin, tu fais faute trop tard sur le geste de tir",
+    "probleme": "Il reste six secondes et ton équipe mène de trois points après un temps-mort adverse avec remise en jeu en zone avant. Le coach a demandé de faire faute au sol avant le tir, mais tu hésites quand l'arrière adverse reçoit à l'aile. Tu risques soit de le laisser armer à 3 points, soit d'être sifflé pour faute antisportive.",
+    "sortie": [
+      "Attends la remise en jeu effectuée et ne fais jamais faute avant l'entrée du ballon.",
+      "Commets une faute personnelle nette en jouant le ballon dès son premier dribble au sol.",
+      "Conteste verticalement sans toucher son bras si le tireur a déjà commencé son geste.",
+      "Reste ensuite prêt à verrouiller ton écran de retard si des lancers francs sont tirés."
+    ],
+    "conseil": "À +3 sur consigne de faute, touche au sol en jouant la balle, jamais pendant le tir."
+  },
+  "p28": {
+    "titre": "L'adversaire change sa défense sur écran mais tu récites ton scouting d'avant-match",
+    "probleme": "Le rapport vidéo annonçait que l'équipe adverse défendait toujours en recul (drop) sur écran porteur. En tête de raquette, tu appelles le pivot mais les deux défenseurs sortent finalement en prise à deux agressive sur toi. Aveuglé par ton plan d'avant-match, tu es tenté de forcer quand même le tir après dribble.",
+    "sortie": [
+      "Fais confiance à tes yeux en direct plutôt qu'à la feuille de préparation.",
+      "Recule d'un dribble pour sortir de la prise à deux et ouvrir l'angle de passe.",
+      "Sers vite ton pivot en roulement court ou renverse vers les coins ouverts.",
+      "Préviens tes partenaires au prochain arrêt de jeu que l'adversaire a changé de couverture."
+    ],
+    "conseil": "Le scouting te donne un temps d'avance, mais tes yeux décident toujours sur le terrain."
+  }
+}

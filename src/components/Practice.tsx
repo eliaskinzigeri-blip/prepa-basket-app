@@ -9,7 +9,7 @@ import { judgeTrace, resolve, savePractice, type Exercise, type Pt } from "../li
 
 type Verdict = { ok: boolean; picked?: number | string } | null;
 
-export function Practice({ lessonId, next }: { lessonId: string; next?: { id: string; title: string } | null }) {
+export function Practice({ lessonId, plusTo, backTo }: { lessonId: string; plusTo: string; backTo: string }) {
   const [list, setList] = useState<Exercise[] | null | undefined>(undefined);
   const [i, setI] = useState(0);
   const [score, setScore] = useState(0);
@@ -46,9 +46,10 @@ export function Practice({ lessonId, next }: { lessonId: string; next?: { id: st
         <div className="pb-glass" style={{ padding: "18px 16px", textAlign: "center" }}>
           <div style={{ fontSize: 34, fontWeight: 800 }}>{score} / {list.length}</div>
           <p className="pb-muted" style={{ margin: "6px 0 14px" }}>{score === list.length ? "Sans faute : tu as bien assimilé la leçon." : "Relis « Ton rôle » puis retente pour tout réussir."}</p>
-          <div style={{ display: "flex", gap: 10 }}>
-            <button className="pb-btn lg" style={{ flex: 1 }} onClick={restart}>Recommencer</button>
-            {next ? <Link to={`/lecons/${next.id}`} replace className="pb-btn primary lg" style={{ flex: 1 }}>Leçon suivante</Link> : null}
+          <div style={{ display: "grid", gap: 10 }}>
+            <Link to={backTo} replace className="pb-btn primary lg block">Retour au parcours</Link>
+            <Link to={plusTo} replace className="pb-btn lg block">Aller plus loin (facultatif)</Link>
+            <button className="pb-btn ghost" onClick={restart}>Recommencer</button>
           </div>
         </div>
       </section>

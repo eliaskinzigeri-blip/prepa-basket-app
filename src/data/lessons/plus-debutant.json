@@ -1,0 +1,286 @@
+{
+  "d01": {
+    "titre": "Tu reçois sur l'aile et le défenseur te colle déjà",
+    "probleme": "Tu attrapes la passe sur l'aile et ton défenseur est déjà collé à ton buste, bras levés pour couper ton tir. La tentation est de poser aussitôt un dribble réflexe en reculant vers le milieu de terrain. Si tu grilles ton dribble sans lire, tu perds ta menace et tu subis sa pression.",
+    "sortie": [
+      "Arrête-toi bas en triple menace, pieds largeur d'épaules, et protège le ballon dans ta poche de tir.",
+      "Lève les yeux vers le panier et teste son équilibre par une feinte de tir ou de départ.",
+      "Attaque son appui avant en dribble par un départ croisé ou enroulé, ou passe vers le haut de la raquette."
+    ],
+    "conseil": "Garde ton dribble intact à la réception : c'est toi qui fais réagir ton défenseur, jamais l'inverse."
+  },
+  "d02": {
+    "titre": "Ton meneur pénètre vers ton aile et tu as envie d'aller vers lui",
+    "probleme": "Tu es sur l'aile côté fort quand ton meneur déborde son vis-à-vis et attaque l'intervalle vers la raquette. Tu as envie de faire deux pas vers lui pour réclamer une passe courte. En te rapprochant du porteur, tu ramènes ton propre défenseur droit sur sa route et tu bouches le couloir.",
+    "sortie": [
+      "Reste derrière l'arc à trois points et résiste au réflexe d'approcher le porteur.",
+      "Glisse en drift vers le coin côté fort pour garder une ligne de passe propre.",
+      "Oriente tes pieds face au cercle et prépare tes mains pour un tir en réception si ton défenseur aide."
+    ],
+    "conseil": "Plus ton coéquipier s'approche de toi en dribble, plus tu dois t'écarter dans sa ligne de vision."
+  },
+  "d03": {
+    "titre": "Deux arrières se retrouvent dans la même zone sur l'aile",
+    "probleme": "Ton meneur vient d'être remplacé et tu entres avec un autre arrière qui se place déjà sur ton aile habituelle. Par habitude de ton numéro 2, tu es tenté de rester figé au même endroit pour attendre la balle. À deux dans la même zone, un seul défenseur vous contrôle et le jeu bloque.",
+    "sortie": [
+      "Scanne le terrain en entrant et repère quelle fonction extérieure reste libre sur l'action.",
+      "Si le haut de la raquette est vide, remonte en meneur organiser la possession.",
+      "Si un partenaire tient déjà l'aile, glisse dans le coin ou à l'opposé pour écarter et couper."
+    ],
+    "conseil": "Joue le rôle dont l'équipe a besoin sur l'action, jamais uniquement ton numéro de départ."
+  },
+  "d04": {
+    "titre": "Tu rates deux tirs ouverts et forces un tir contesté sur l'aile",
+    "probleme": "Tu viens de manquer deux tirs ouverts et tu reçois de nouveau sur l'aile avec ton défenseur déjà devant toi, main levée. L'envie de te rassurer te pousse à forcer un tir lointain à deux points en déséquilibre. Ce tir contesté casse le rythme collectif et lance souvent la contre-attaque adverse.",
+    "sortie": [
+      "Évalue en une demi-seconde l'équilibre de tes appuis et la distance de la main adverse.",
+      "Refuse le tir contesté et garde ton calme sans baisser le ballon.",
+      "Lève les yeux vers le coin côté fort ou côté faible pour offrir une passe supplémentaire.",
+      "Attaque le déséquilibre adverse en dribble si aucun partenaire n'est libre, puis ressors si l'aide vient."
+    ],
+    "conseil": "Un bon tir dépend de ton équilibre et de l'espace devant toi, jamais du résultat du tir précédent."
+  },
+  "d05": {
+    "titre": "Tu passes vers le coin puis tu restes planté sur l'aile",
+    "probleme": "Tu es sur l'aile côté fort, tu donnes la balle dans le coin et tu restes figé à regarder ton partenaire jouer. Comme tu ne bouges pas, ton défenseur reste tranquille dans l'intervalle prêt à aider sur lui. Si l'attaque s'arrête dès ta passe, la défense se resserre et bloque toute solution.",
+    "sortie": [
+      "Déclenche ta coupe vers le cercle dès que le ballon quitte tes mains, sans temps mort.",
+      "Lis ton défenseur : coupe devant lui s'il regarde la balle, ou plonge dans son dos s'il te barre la route.",
+      "Garde les yeux sur le porteur dans le coin et présente tes deux mains en cible.",
+      "Si la passe ne vient pas, ressors vite vers l'aile ou le coin côté faible pour libérer la raquette."
+    ],
+    "conseil": "Dès que tu lâches la balle, coupe fort au cercle puis ressors libérer la raquette."
+  },
+  "d06": {
+    "titre": "Ton défenseur barre la ligne de passe sur l'aile",
+    "probleme": "Ton meneur tient la balle en haut de la raquette et tu attends sur l'aile, mais ton défenseur monte haut pour bloquer la passe. La tentation est de reculer encore vers la ligne médiane en levant la main pour forcer la réception. Tu t'éloignes alors du panier et tu offres une interception facile.",
+    "sortie": [
+      "Engage un pas lent vers la raquette pour attirer ton défenseur vers l'intérieur.",
+      "Plante ton pied haut dès qu'il ferme agressivement la ligne de passe vers l'arc.",
+      "Coupe brusquement dans son dos en ligne droite vers le panier, mains prêtes pour une passe à terre ou lobée.",
+      "Si la balle n'arrive pas, libère aussitôt la raquette vers le coin opposé."
+    ],
+    "conseil": "Quand la ligne de passe vers l'extérieur est fermée, la porte derrière son dos est grande ouverte."
+  },
+  "d07": {
+    "titre": "Tu hésites à la réception et le défenseur se replace",
+    "probleme": "Tu reçois la balle dans le coin alors que ton défenseur revient en retard depuis la raquette. Au lieu d'agir, tu te redresses une seconde pour réfléchir entre tirer ou dribbler. Ce temps mort lui permet de freiner devant toi, bras levés, et transforme un tir ouvert en situation bloquée.",
+    "sortie": [
+      "Prépare tes appuis bas face au panier avant même que la passe n'arrive.",
+      "Scanne sa distance et son pied haut en moins d'une demi-seconde dès le contact du ballon.",
+      "Déclenche tout de suite ton tir en réception s'il est loin, ou attaque son pied haut s'il arrive lancé."
+    ],
+    "conseil": "Prends ce que le défenseur te donne dans la première demi-seconde, avant qu'il ne retrouve son équilibre."
+  },
+  "d08": {
+    "titre": "Tu pénètres de l'aile et tu sautes sous le panier sans solution",
+    "probleme": "Tu débordes ton défenseur depuis l'aile côté fort et un intérieur adverse quitte le cœur de la raquette pour fermer ton accès au cercle. La tentation est de sauter quand même en l'air en espérant trouver un tir miracle ou une passe au dernier moment. En quittant le sol devant l'aide, tu offres un contre ou un marcher.",
+    "sortie": [
+      "Garde la tête haute pendant ton dribble pour voir l'aide qui sort devant toi.",
+      "Arrête-toi sur deux appuis solides avant le buste du défenseur sans sauter à l'aveugle.",
+      "Ressors la passe tôt vers le coin côté fort ou vers l'aile côté faible restée libre."
+    ],
+    "conseil": "Ne quitte jamais le sol pour passer : fixe l'aide à deux pieds au sol puis ressors la balle tôt."
+  },
+  "d09": {
+    "titre": "Tu démarres avant l'arrêt du poseur sur l'écran en haut de raquette",
+    "probleme": "Tu as la balle en haut de la raquette et ton pivot monte te poser un écran sur porteur. Pressé de déborder, tu pars en dribble à deux mètres de lui avant qu'il ait posé ses deux appuis. Ton défenseur passe facilement entre vous deux, ou l'arbitre siffle une faute offensive d'écran en mouvement.",
+    "sortie": [
+      "Patiente une seconde en triple menace ou en dribble de contrôle jusqu'à l'arrêt complet du poseur.",
+      "Fixe ton défenseur d'un pas à l'opposé puis accélère en frôlant l'épaule et la hanche de ton partenaire.",
+      "Lis la réaction : tire s'il passe dessous, sinon attaque l'espace pour servir le poseur qui roule ou le coin."
+    ],
+    "conseil": "Attends l'arrêt du poseur, frôle sa hanche et lis la défense avant de choisir."
+  },
+  "d10": {
+    "titre": "Tu fonces au rebond depuis le haut de la raquette et oublies le repli",
+    "probleme": "Ton ailier déclenche un tir à trois points depuis le coin pendant que tu te trouves en haut de la raquette. Frustré par les rebonds perdus avant, tu es tenté de sprinter sous le cercle pour chasser le ballon. Comme personne ne reste en sécurité arrière, l'adversaire capte la balle et file seul au panier.",
+    "sortie": [
+      "Identifie ta position dès le départ du tir : en haut de la raquette, tu es en sécurité.",
+      "Recule aussitôt vers l'axe central et le milieu de terrain au lieu de plonger sous l'arceau.",
+      "Garde les yeux sur le rebond long éventuel et coupe la première passe de relance adverse."
+    ],
+    "conseil": "Au départ du tir, un arrière haut protège d'abord le milieu pour couper la contre-attaque."
+  },
+  "d11": {
+    "titre": "En contre-attaque, tu rentres dans l'axe et gênes ton meneur",
+    "probleme": "Ton pivot sécurise le rebond défensif et envoie la passe de relance à ton meneur qui pousse la balle dans l'axe central. Parti de l'aile, tu es tenté de courir toi aussi vers le milieu de terrain pour demander la passe courte. En quittant ton couloir latéral, un seul défenseur vous barre tous les deux.",
+    "sortie": [
+      "Sprinte large au ras de la ligne de touche jusqu'à la ligne à trois points.",
+      "Garde la tête tournée vers le porteur dans l'axe et reste à sa hauteur ou légèrement devant.",
+      "Coupe au cercle seulement quand l'angle est ouvert, ou arrête-toi dans le coin pour un tir en rythme."
+    ],
+    "conseil": "Touche la largeur en contre-attaque : rester près de la touche étire toujours la défense."
+  },
+  "d12": {
+    "titre": "En 2 contre 1, tu passes dès le milieu sans fixer le défenseur",
+    "probleme": "Vous partez à deux contre un et tu remontes la balle dans l'axe central avec ton ailier large sur la touche. À peine la ligne médiane franchie, tu veux te débarrasser vite de la balle en lui passant trop tôt. Le dernier défenseur n'a même pas bougé et glisse sans effort sur ton partenaire.",
+    "sortie": [
+      "Attaque droit vers la ligne des lancers francs pour forcer le défenseur isolé à choisir.",
+      "Garde ton dribble vivant jusqu'à ce qu'il s'engage sur toi vers le haut de la raquette.",
+      "Fais une passe simple dès qu'il sort sur toi, ou finis toi-même s'il recule."
+    ],
+    "conseil": "Fixe toujours le dernier défenseur en attaquant le cercle avant de lâcher la balle."
+  },
+  "d13": {
+    "titre": "En repli, tu te jettes sur une interception et crées un 2 contre 1",
+    "probleme": "Ton équipe vient de perdre la balle sur l'aile et tu te retrouves seul en couverture arrière en haut de la raquette face au porteur lancé. La tentation est de tendre le bras pour tenter un vol de balle risqué ou de le retenir par le maillot. Si tu rates le ballon, tu offres un deux contre un ou une faute antisportive.",
+    "sortie": [
+      "Recule immédiatement dans l'axe central entre le ballon et ton panier pour protéger la raquette.",
+      "Freine le porteur devant toi en pas glissés et oriente-le vers la ligne de touche.",
+      "Parle fort pour guider tes partenaires qui reviennent vers les attaquants dangereux sans jamais accrocher par derrière."
+    ],
+    "conseil": "En repli, ralentis le ballon vers la touche sans jamais te jeter ni faire de faute par derrière."
+  },
+  "d14": {
+    "titre": "Tu reçois la remise en jeu dans le coin face à la pression",
+    "probleme": "Tu viens d'encaisser un panier et ton pivot récupère la balle derrière la ligne de fond pendant que l'adversaire presse tout-terrain. Pour aider vite, tu es tenté d'aller recevoir la remise en jeu tout près du coin, dos au terrain. Coincé entre deux lignes, tu risques les cinq secondes ou la perte de balle.",
+    "sortie": [
+      "Fais signe à ton passeur de bouger le long de la ligne de fond pour ouvrir un angle.",
+      "Effectue un démarquage en V loin du coin et de la ligne de touche pour recevoir face au jeu.",
+      "Sécurise une passe courte, puis pousse vers l'avant ou aide le meneur à passer la médiane sous huit secondes."
+    ],
+    "conseil": "Ne reçois jamais une remise en jeu dans un coin : démarque-toi face au terrain, loin des lignes."
+  },
+  "d15": {
+    "titre": "Tu te redresses sur tes pas glissés et mords à la feinte de balle",
+    "probleme": "Tu défends sur l'arrière adverse qui tient la balle en triple menace sur l'aile. Pour suivre ses mouvements, tu fixes le ballon dans ses mains en gardant les jambes presque tendues et les talons au sol. À sa première feinte de départ, tu te fais déborder vers la raquette ou tu croises tes pieds.",
+    "sortie": [
+      "Fléchis franchement les genoux, hanches basses et poids sur l'avant des pieds, une main haute et l'autre active.",
+      "Quitte le ballon des yeux et verrouille ton regard sur sa taille et son buste.",
+      "Pousse sur le pied opposé pour glisser latéralement sans jamais croiser tes appuis ni te relever."
+    ],
+    "conseil": "Reste bas sur l'avant des pieds et fixe la taille de l'attaquant : son bassin ne ment jamais."
+  },
+  "d16": {
+    "titre": "Tu fixes le ballon côté faible et ton joueur coupe dans ton dos",
+    "probleme": "Le porteur attaque depuis l'aile opposée et tu recules côté faible près de la raquette. Absorbé par son dribble, tu tournes complètement la tête vers la balle en oubliant ton vis-à-vis resté dans le coin. Sans s'en rendre compte, il plonge silencieusement dans ton dos vers le cercle pour un double-pas seul.",
+    "sortie": [
+      "Ouvre ta posture en triangle entre le ballon et ton joueur pour voir les deux en même temps.",
+      "Garde tes bras en repère, une main vers le ballon et l'autre vers ton attaquant.",
+      "Si ton joueur amorce une coupe devant toi, coupe sa course avec ton buste dès le temps de passe."
+    ],
+    "conseil": "Ne regarde jamais uniquement la balle : ton triangle ouvert protège à la fois la raquette et ton dos."
+  },
+  "d17": {
+    "titre": "Tu restes collé dans le coin côté faible alors que la balle est à l'opposé",
+    "probleme": "Le ballon est dans l'aile opposée et ton attaquant reste immobile dans le coin côté faible, à deux passes de la balle. Par peur de son tir, tu restes collé à lui sur la ligne à trois points au lieu de fermer l'aide. Quand le porteur bat ton coéquipier, la raquette est vide et il marque facilement.",
+    "sortie": [
+      "Compte deux passes depuis le ballon et quitte la ligne à trois points côté faible.",
+      "Recule jusqu'à la ligne d'aide avec au moins un pied dans la raquette, regard ouvert sur le jeu.",
+      "Dès qu'une passe transversale quitte les mains adverses, sprinte vers ton joueur pour contester."
+    ],
+    "conseil": "À deux passes du ballon, un pied dans la raquette : tu aides d'abord, puis tu sors sur la passe."
+  },
+  "d18": {
+    "titre": "Tu abandonnes un shooteur à une passe pour aider trop loin",
+    "probleme": "Tu défends sur un bon shooteur dans le coin côté fort pendant que le meneur adverse pénètre depuis le haut de la raquette. Tu as envie de courir jusqu'au milieu de la raquette pour bloquer le dribbleur. En quittant complètement ton joueur à une passe, tu lui offres un tir ouvert à trois points sur une passe simple.",
+    "sortie": [
+      "Fais une feinte d'aide agressive d'un pas vers le couloir de dribble, bras ouverts, pour freiner le porteur.",
+      "Garde ton équilibre prêt à repartir sans jamais te jeter au cœur de la raquette.",
+      "Sprinte aussitôt en récupération sur ton shooteur dès que le porteur hésite ou amorce sa passe."
+    ],
+    "conseil": "À une passe d'un shooteur, dissuade par une feinte d'aide rapide et reviens avant la passe."
+  },
+  "d19": {
+    "titre": "Tu arrives lancé sur le tireur et sautes sur sa feinte de tir",
+    "probleme": "Une passe transversale part vers ton shooteur dans le coin et tu sprintes en retard depuis la raquette pour faire ton close-out. En voulant absolument contrer son tir, tu cours buste droit sans freiner et tu sautes en avant sur sa feinte de tir. Il passe à côté de toi vers le cercle ou provoque la faute.",
+    "sortie": [
+      "Démarre ton sprint dès que la passe quitte les mains du passeur pour couvrir la distance tôt.",
+      "Casse ton élan sur le dernier tiers par de petits pas rapides et bruyants, hanches basses.",
+      "Lève une main haute devant son regard tout en gardant tes deux pieds au sol.",
+      "Respecte sa zone d'atterrissage s'il déclenche, ou glisse latéralement s'il attaque en dribble."
+    ],
+    "conseil": "Sprinte fort au début, freine bas à petits pas et reste au sol face aux feintes."
+  },
+  "d20": {
+    "titre": "Tu regardes le tir voler et ton attaquant te passe devant au rebond",
+    "probleme": "Un tir à trois points part depuis le haut de la raquette alors que tu défends ton arrière sur l'aile. Dès que la balle s'élève, tu oublies ton joueur pour fixer le cercle en espérant que le rebond te tombe dessus. Pendant que tu regardes en l'air, il sprinte devant toi et capte le rebond long.",
+    "sortie": [
+      "Au cri « Tir ! », localise d'abord ton adversaire sur l'aile avant de regarder le ballon.",
+      "Prends un contact propre avec ton avant-bras puis pivote pour placer ton dos entre lui et le cercle.",
+      "Tiens une base large, hanches basses, puis va chercher le rebond long à deux mains sous le menton."
+    ],
+    "conseil": "Trouve toujours ton joueur avant le ballon : un bon écran de retard gagne le rebond avant le saut."
+  },
+  "d21": {
+    "titre": "Tu passes dessous l'écran face à un shooteur en haut de la raquette",
+    "probleme": "Tu défends sur un arrière adroit à trois points en haut de la raquette quand son pivot vient poser un écran sur toi. Pour éviter le choc contre le poseur, tu choisis la solution facile et glisses derrière son dos côté panier. Dès que tu passes dessous, ton attaquant se retrouve avec deux mètres d'avance pour tirer.",
+    "sortie": [
+      "Écoute l'annonce précoce de ton coéquipier sur le côté de l'écran avant le contact.",
+      "Abaisse tes hanches, mets tes épaules de profil pour te faire fin et passe au-dessus du poseur.",
+      "Engage ton pied intérieur le premier entre les deux attaquants puis accélère pour recoller à sa hanche."
+    ],
+    "conseil": "Contre un shooteur, passe toujours au-dessus de l'écran : bas, de profil et collé à sa hanche."
+  },
+  "d22": {
+    "titre": "Tu vois l'écran dans le dos de ton coéquipier mais tu te tais",
+    "probleme": "Tu défends côté faible avec un pied dans la raquette et tu vois tout le terrain devant toi. Le pivot adverse remonte poser un écran aveugle dans le dos de ton meneur en haut de la raquette, mais la fatigue te pousse à te taire. Sans annonce précoce, ton partenaire heurte l'écran de plein fouet.",
+    "sortie": [
+      "Casse le silence dès que le poseur se déplace : n'attends pas le choc.",
+      "Crie un mot court et directionnel comme « Écran gauche ! » ou « Écran droite ! » dès le départ.",
+      "Prépare ton aide dans la raquette et annonce ensuite « Aide ! » ou « Tir ! » si l'action évolue."
+    ],
+    "conseil": "Côté faible, tu es les yeux de tes coéquipiers : parle fort et tôt avec des mots précis."
+  },
+  "d23": {
+    "titre": "Tu lâches l'arrière adverse sans ballon et il sort d'un écran",
+    "probleme": "L'arrière shooteur adverse vient de passer la balle en haut de la raquette et file vers le coin côté faible. Rassuré parce qu'il n'a plus le ballon, tu te relâches sur tes appuis au lieu de le suivre. Il utilise aussitôt un écran sans ballon pour ressortir libre sur l'aile et déclencher en rythme.",
+    "sortie": [
+      "Reste actif dès qu'il lâche la balle et coupe son chemin en gardant ton triangle ouvert.",
+      "Chasse-le collé sur sa hanche par-dessus l'écran sans jamais passer dessous.",
+      "Lève la main haute à la réception en restant au sol pour contester verticalement et le forcer à dribbler."
+    ],
+    "conseil": "Un vrai shooteur se défend avant la passe : ne le lâche jamais d'une semelle sans ballon."
+  },
+  "d24": {
+    "titre": "Tu es bloqué dans le coin à moins d'un mètre et l'arbitre compte 5 secondes",
+    "probleme": "Tu reçois la balle dans le coin sans avoir dribblé et ton défenseur te colle immédiatement à moins d'un mètre. L'arbitre commence le décompte des cinq secondes et la panique te pousse soit à garder le ballon figé dans les mains, soit à soulever ton pied de pivot avant de lâcher la balle.",
+    "sortie": [
+      "Reste bas sur ton pied de pivot ancré et crée un espace par une feinte de tir ou de départ.",
+      "Regarde ton partenaire sur l'aile ou en haut de la raquette pour trouver une passe simple.",
+      "Si tu pars en dribble, lâche d'abord le ballon au sol avant de décoller ton pied de pivot."
+    ],
+    "conseil": "Sous les cinq secondes, garde le pied de pivot ancré et lâche toujours la balle avant de bouger."
+  },
+  "d25": {
+    "titre": "Ton équipe est dans la pénalité et tu mets les mains à huit mètres",
+    "probleme": "Tu as déjà trois fautes et ton équipe vient d'entrer dans la pénalité au troisième quart-temps. Tu défends sur l'arrière adverse à huit mètres du panier sur l'aile et tu es tenté de tendre les mains sur son dribble pour tenter une interception. Ce contact offre deux lancers francs gratuits et te met à quatre fautes.",
+    "sortie": [
+      "Garde tes mains dans ton cylindre et défends uniquement avec tes pieds et ton buste.",
+      "Laisse un léger coussin sur l'aile et conteste verticalement sans jamais sauter dans sa zone d'atterrissage.",
+      "Appelle l'aide s'il pénètre vers la raquette au lieu de commettre une faute de frustration loin du cercle."
+    ],
+    "conseil": "Dans la pénalité ou chargé en fautes, défends avec tes pieds et ton cylindre, jamais avec les mains."
+  },
+  "d26": {
+    "titre": "Vous menez de quatre points à quarante secondes de la fin et tu veux tirer vite",
+    "probleme": "Il reste quarante secondes au dernier quart-temps, ton équipe mène de quatre points et tu reçois la balle sur l'aile dès la quatrième seconde de possession. Comme tu te sens seul derrière l'arc, la tentation est de déclencher un tir rapide à trois points. Un tir manqué rendrait aussitôt le ballon et du temps à l'adversaire.",
+    "sortie": [
+      "Jette un œil au tableau d'affichage et à l'horloge des 24 secondes avant de choisir.",
+      "Refuse le tir précipité en début d'horloge et garde le ballon protégé à deux mains.",
+      "Fais circuler vers le haut de la raquette pour user le chronomètre et cherche un tir sûr en fin d'horloge."
+    ],
+    "conseil": "Quand tu mènes dans les deux dernières minutes, le chronomètre est ton meilleur allié : allonge la possession."
+  },
+  "d27": {
+    "titre": "Après trois tirs manqués, tu baisses la tête et lâches ton repli",
+    "probleme": "Tu viens de rater trois tirs ouverts depuis le coin et l'aile, et ton tir de ce soir ne veut pas rentrer. Frustré, tu es tenté de rester arrêté à râler après ton tir manqué au lieu d'aider le groupe. Ton mauvais langage corporel plombe l'énergie de l'équipe et laisse ton vis-à-vis partir seul en contre-attaque.",
+    "sortie": [
+      "Redresse la tête tout de suite et sprinte en repli défensif sans penser au tir manqué.",
+      "Parle fort en défense pour guider tes partenaires et sécurise ton écran de retard.",
+      "En attaque, tiens ton écartement sur l'aile, coupe fort après chaque passe et aide le meneur sous pression."
+    ],
+    "conseil": "Un grand arrière pèse sur le match par sa défense, son écartement et sa voix même sans adresse."
+  },
+  "d28": {
+    "titre": "Tu joues avec deux meneurs et tu remontes quand même en haut de la raquette",
+    "probleme": "Après des remplacements, tu te retrouves sur le terrain avec deux meneurs de métier, mais tu remontes par réflexe en haut de la raquette pour demander la balle. En gardant tes habitudes d'arrière-meneur alors que le poste 1 est déjà occupé, tu étouffes l'axe central et tu laisses le coin côté faible vide.",
+    "sortie": [
+      "Regarde avec quels coéquipiers tu entres sur le parquet pour identifier aussitôt ton rôle sur l'action.",
+      "Glisse en ailier dans le coin ou sur l'aile côté faible pour libérer le haut de la raquette.",
+      "Coupe fort au cercle depuis le côté faible et va aider activement au rebond des deux côtés."
+    ],
+    "conseil": "Adapte ta zone à tes quatre partenaires : en 1 tu organises, en 2 tu tires, en 3 tu fais le lien."
+  }
+}

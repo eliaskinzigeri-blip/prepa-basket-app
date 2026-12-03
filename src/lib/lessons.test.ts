@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findWord, LEVELS, loadLessons, loadPractice, loadVocab } from "./lessons";
+import { chaptersOf, findWord, LEVELS, loadLessons, loadPlus, loadPractice, loadVocab } from "./lessons";
 import { resolve } from "./practice";
 
 describe("leçons de stratégie", () => {
@@ -50,6 +50,24 @@ describe("leçons de stratégie", () => {
         expect(v.definition && v.situation, `${l.id} ${v.mot}`).toBeTruthy();
         expect(texts.some((t) => findWord(t, v.mot) >= 0), `${l.id} « ${v.mot} »`).toBe(true);
       }
+    }
+  });
+
+  it("ont une mauvaise situation (« aller plus loin ») complète pour chaque leçon", async () => {
+    const [all, plus] = [await loadLessons(), await loadPlus()];
+    for (const l of all) {
+      const p = plus[l.id];
+      expect(p?.titre && p.probleme && p.conseil, l.id).toBeTruthy();
+      expect(p.sortie.length, l.id).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it("se regroupent en chapitres (thèmes) qui conservent l'ordre des unités", async () => {
+    const all = await loadLessons();
+    for (const lv of LEVELS) {
+      const ofLevel = all.filter((l) => l.level === lv.id), ch = chaptersOf(ofLevel);
+      expect(ch.length, lv.id).toBeGreaterThanOrEqual(4);
+      expect(ch.flatMap((c) => c.units.map((u) => u.id)).sort()).toEqual(ofLevel.map((u) => u.id).sort());
     }
   });
 });

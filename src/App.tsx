@@ -59,6 +59,8 @@ const RestingHeart = lazy(() => import("./screens/tests/RestingHeart"));
 const SleepScreen = lazy(() => import("./screens/Sleep"));
 const Lessons = lazy(() => import("./screens/Lessons"));
 const LessonDetail = lazy(() => import("./screens/LessonDetail"));
+const LessonPractice = lazy(() => import("./screens/LessonDetail").then((m) => ({ default: m.LessonPractice })));
+const LessonPlus = lazy(() => import("./screens/LessonDetail").then((m) => ({ default: m.LessonPlus })));
 
 // Onglets et écrans courants préchargés dès que l'app est au repos : changer d'onglet est instantané.
 const PRELOAD = [loadCalendar, loadProgress, loadProfile, loadTestsHub, loadEventDetail, loadWorkout, loadGoals, loadExerciseDetail, loadLibrary, loadBody, loadSettings];
@@ -126,6 +128,8 @@ export function App() {
           {/* Leçons de stratégie : réservées à l'app iPhone (Capacitor), absentes du site. */}
           {isNative() ? <Route path="/lecons" element={<Lessons />} /> : null}
           {isNative() ? <Route path="/lecons/:id" element={<LessonDetail />} /> : null}
+          {isNative() ? <Route path="/lecons/:id/pratique" element={<LessonPractice />} /> : null}
+          {isNative() ? <Route path="/lecons/:id/plus" element={<LessonPlus />} /> : null}
           <Route path="/test/:testId" element={<TestTracker />} />
           <Route path="/objectifs" element={<Goals />} />
           <Route path="/recap/:sessionId" element={<Recap />} />

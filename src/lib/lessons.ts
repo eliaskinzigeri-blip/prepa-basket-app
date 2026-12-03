@@ -86,3 +86,42 @@ export function findWord(text: string, mot: string): number {
   }
   return -1;
 }
+
+/** « Aller plus loin » : une mauvaise situation liée à la leçon et comment s'en sortir. */
+export interface PlusSituation { titre: string; probleme: string; sortie: string[]; conseil: string }
+const PLUS: (() => Promise<{ default: Record<string, PlusSituation> }>)[] = [
+  () => import("../data/lessons/plus-debutant.json") as never,
+  () => import("../data/lessons/plus-intermediaire.json") as never,
+  () => import("../data/lessons/plus-pro.json") as never,
+];
+let plusCache: Promise<Record<string, PlusSituation>> | null = null;
+export function loadPlus(): Promise<Record<string, PlusSituation>> {
+  plusCache ??= Promise.all(PLUS.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
+  return plusCache;
+}
+
+const BONUS_KEY = "pb-lessons-bonus";
+export function bonusSet(): Set<string> {
+  try { return new Set(JSON.parse(localStorage.getItem(BONUS_KEY) ?? "[]") as string[]); } catch { return new Set(); }
+}
+export function markBonus(id: string) {
+  const s = bonusSet();
+  if (s.has(id)) return;
+  s.add(id);
+  try { localStorage.setItem(BONUS_KEY, JSON.stringify([...s])); } catch { /* sans gravité */ }
+}
+
+/** Textes de la page « Théorie » (ceux où les astérisques de vocabulaire sont posés). */
+export function theoryTexts(l: Lesson, mine: keyof Lesson["postes"]): string[] {
+  return [...l.sections.map((s) => s.texte), l.postes[mine] ?? l.postes.arriere, ...l.erreurs, ...l.retenir];
+}
+
+/** Chapitres d'un niveau : les thèmes, dans l'ordre d'apparition ; leurs unités sont les leçons. */
+export function chaptersOf(lessons: Lesson[]): { theme: string; units: Lesson[] }[] {
+  const out: { theme: string; units: Lesson[] }[] = [];
+  for (const l of lessons) {
+    const c = out.find((x) => x.theme === l.theme);
+    if (c) c.units.push(l); else out.push({ theme: l.theme, units: [l] });
+  }
+  return out;
+}
