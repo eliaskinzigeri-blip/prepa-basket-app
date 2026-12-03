@@ -50,3 +50,16 @@ export function markRead(id: string) {
   s.add(id);
   try { localStorage.setItem(KEY, JSON.stringify([...s])); } catch { /* stockage plein ou refusé : sans gravité */ }
 }
+
+import type { Exercise } from "./practice";
+const PRACTICE: (() => Promise<{ default: Record<string, Exercise[]> }>)[] = [
+  () => import("../data/lessons/pratique-debutant-1.json") as never, () => import("../data/lessons/pratique-debutant-2.json") as never,
+  () => import("../data/lessons/pratique-intermediaire-1.json") as never, () => import("../data/lessons/pratique-intermediaire-2.json") as never,
+  () => import("../data/lessons/pratique-pro-1.json") as never, () => import("../data/lessons/pratique-pro-2.json") as never,
+];
+let practiceCache: Promise<Record<string, Exercise[]>> | null = null;
+/** Exercices pratiques par id de leçon, chargés à la demande. */
+export function loadPractice(): Promise<Record<string, Exercise[]>> {
+  practiceCache ??= Promise.all(PRACTICE.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
+  return practiceCache;
+}

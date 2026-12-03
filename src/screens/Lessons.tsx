@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { Icon } from "../components/Icon";
 import { BackButton, Chip, Spinner } from "../components/ui";
 import { LEVELS, loadLessons, readSet, type Lesson, type LessonLevel } from "../lib/lessons";
+import { practiceState } from "../lib/practice";
 
 const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
@@ -14,6 +15,7 @@ export default function Lessons() {
   const [query, setQuery] = useState("");
   const q = useDeferredValue(fold(query.trim()));
   const read = useMemo(readSet, []);
+  const practiced = useMemo(practiceState, []);
 
   useEffect(() => { loadLessons().then(setAll).catch(() => setAll([])); }, []);
   useEffect(() => { sessionStorage.setItem("pb-lessons-level", level); setTheme(null); }, [level]);
@@ -48,6 +50,7 @@ export default function Lessons() {
             {list.map((l) => (
               <Link key={l.id} to={`/lecons/${l.id}`} className="pb-li">
                 <div className="t">{l.title}<small>{l.theme} · {l.resume}</small></div>
+                {practiced[l.id] ? <span className="pill-sm" style={{ color: practiced[l.id].ok === practiced[l.id].total ? "var(--success)" : undefined }}>{practiced[l.id].ok}/{practiced[l.id].total}</span> : null}
                 {read.has(l.id) ? <Icon name="check" size="sm" className="pb-muted" /> : <Icon name="right" size="sm" className="pb-muted" />}
               </Link>
             ))}

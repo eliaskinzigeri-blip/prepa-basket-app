@@ -4,6 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import { Icon } from "../components/Icon";
 import { useApp } from "../state/app";
 import { BackButton, Notice, Spinner } from "../components/ui";
+import { Practice } from "../components/Practice";
 import { loadLessons, markRead, POSTE_LABEL, type Lesson } from "../lib/lessons";
 import type { Position } from "../lib/types";
 
@@ -64,6 +65,8 @@ export default function LessonDetail() {
       <ul className="pb-glass" style={{ margin: 0, padding: "14px 16px 14px 34px", display: "grid", gap: 8, fontSize: 15, lineHeight: "22px" }}>
         {l.retenir.map((e, k) => <li key={k}>{e}</li>)}
       </ul>
+
+      <Practice lessonId={l.id} next={next} />
 
       {next ? (
         <Link to={`/lecons/${next.id}`} replace className="pb-glass pb-li" style={{ marginTop: 18, borderRadius: 16 }}>
