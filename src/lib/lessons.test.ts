@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { chaptersOf, findWord, LEVELS, loadLessons, loadPlus, loadPractice, loadVocab } from "./lessons";
+import { chaptersOf, findWord, LEVELS, loadEtapes, loadLessons, loadPlus, loadPractice, loadVocab } from "./lessons";
 import { resolve } from "./practice";
 
 describe("leçons de stratégie", () => {
@@ -68,6 +68,29 @@ describe("leçons de stratégie", () => {
       const ofLevel = all.filter((l) => l.level === lv.id), ch = chaptersOf(ofLevel);
       expect(ch.length, lv.id).toBeGreaterThanOrEqual(4);
       expect(ch.flatMap((c) => c.units.map((u) => u.id)).sort()).toEqual(ofLevel.map((u) => u.id).sort());
+    }
+  });
+
+  it("ont 5 à 7 écrans visuels valides par leçon, avec au moins 3 mots de vocabulaire", async () => {
+    const [all, etapes, vocab] = [await loadLessons(), await loadEtapes(), await loadVocab()];
+    for (const l of all) {
+      const v = etapes[l.id];
+      expect(v?.etapes.length, l.id).toBeGreaterThanOrEqual(5);
+      expect(v.etapes.length, l.id).toBeLessThanOrEqual(7);
+      expect(v.etapes[0].type, l.id).toBe("idee");
+      expect(v.etapes.at(-1)!.type, l.id).toBe("retenir");
+      const mots = (vocab[l.id] ?? []).map((m) => m.mot);
+      for (const [k, e] of v.etapes.entries()) {
+        const units = [...e.scene.attaque, ...e.scene.defense], ids = units.map((u) => u.id), at = `${l.id}#${k}`;
+        expect(e.texte.length, at).toBeGreaterThan(40);
+        expect(new Set(ids).size, at).toBe(ids.length);
+        expect(units.filter((u) => u.toi).length, at).toBe(1);
+        for (const u of units) expect(resolve(u.pos), `${at} ${u.id}`).toBeTruthy();
+        for (const f of e.scene.fleches ?? []) for (const p of [f.de, f.vers, ...(f.via ?? [])]) expect(ids.includes(p as string) || resolve(p), `${at} flèche`).toBeTruthy();
+      }
+      const texte = v.etapes.map((e) => e.texte).join(" ");
+      expect(mots.filter((m) => findWord(texte, m) >= 0).length, l.id).toBeGreaterThanOrEqual(3);
+      for (const m of Object.keys(v.schemas ?? {})) expect(mots, `${l.id} schéma ${m}`).toContain(m);
     }
   });
 });

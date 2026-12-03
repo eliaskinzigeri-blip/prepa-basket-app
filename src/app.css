@@ -287,3 +287,21 @@ a.pb-btn.primary{color:var(--ink)}
 .path-bubble::after{content:"";position:absolute;left:50%;bottom:-5px;width:9px;height:9px;background:#fff;transform:translateX(-50%) rotate(45deg)}
 @keyframes path-bob{50%{transform:translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.path-bubble{animation:none}.path-node{transition:none}}
+
+/* Terrain : déplacements animés, halo de « toi », fondu des flèches */
+.court-unit{transition:transform .7s cubic-bezier(.4,.1,.2,1)}
+.court-halo{animation:court-pulse 1.8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes court-pulse{50%{opacity:.35;transform:scale(1.25)}}
+.court-fade{animation:court-in .5s ease .25s both}
+@keyframes court-in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.court-unit{transition:none}.court-halo,.court-fade{animation:none}}
+.vocab-word{background:none;border:0;padding:0;margin:0;font:inherit;color:#a99bff;font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:active{color:#fff}
+
+/* Leçon visuelle */
+.lp-progress{display:flex;gap:5px;margin:0 0 10px}
+.lp-progress span{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.14);transition:background .3s}
+.lp-progress span.on{background:var(--primary-bright)}
+.lp-text{margin-top:12px;padding:14px 16px 16px}
+.lp-text small{display:block;margin-bottom:6px;color:var(--primary-bright)}
+.lp-text p{margin:0;font-size:16.5px;line-height:25px}

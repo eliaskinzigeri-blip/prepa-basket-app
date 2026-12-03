@@ -3,7 +3,11 @@ export type Pt = [number, number];
 export type Pos = string | Pt;
 
 export interface SceneUnit { id: string; pos: Pos; balle?: boolean; toi?: boolean }
-export interface Scene { attaque: SceneUnit[]; defense: SceneUnit[] }
+export type FlecheType = "passe" | "coupe" | "dribble" | "ecran";
+/** `de` / `vers` : une position nommée, des coordonnées ou l'id d'un joueur de la scène. */
+export interface Fleche { type: FlecheType; de: Pos; vers: Pos; via?: Pos[] }
+export interface Etiquette { pos: Pos; texte: string }
+export interface Scene { attaque: SceneUnit[]; defense: SceneUnit[]; fleches?: Fleche[]; etiquettes?: Etiquette[] }
 
 interface Base { consigne: string; explication: string; indice?: string }
 export interface ExChoix extends Base { type: "choix"; options: string[]; bonne: number; scene?: Scene }
