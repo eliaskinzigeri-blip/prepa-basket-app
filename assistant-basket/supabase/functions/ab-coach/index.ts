@@ -8,7 +8,7 @@ const cors = {
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
-const GROQ_MODELS = (Deno.env.get("GROQ_MODELS") ?? "llama-3.3-70b-versatile").split(",");
+const GROQ_MODELS = (Deno.env.get("AB_GROQ_MODELS") ?? "llama-3.3-70b-versatile,llama-3.1-8b-instant").split(",");
 const GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"];
 const HEDGE_MS = 10000;
 type Msg = { role: string; content: string };
@@ -69,10 +69,10 @@ async function viaGroq(key: string, messages: Msg[]): Promise<Record<string, any
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body: JSON.stringify({ model, messages, temperature: 0.4, max_tokens: 5000, response_format: { type: "json_object" } }),
-      signal: AbortSignal.timeout(45000),
-    }).catch(() => null);
-    if (!res) continue;
-    if (!res.ok) { last = `Groq ${res.status}`; if (res.status === 401 || res.status === 403 || res.status === 429) break; continue; }
+      signal: AbortSignal.timeout(30000),
+    }).catch((e) => { console.error("groq réseau", model, String(e)); return null; });
+    if (!res) { last = "Groq injoignable"; continue; }
+    if (!res.ok) { console.error("groq", model, res.status, (await res.text().catch(() => "")).slice(0, 300)); last = `Groq ${res.status}`; if (res.status === 401 || res.status === 403 || res.status === 429) break; continue; }
     const data = await res.json();
     const parsed = parseJson(data.choices?.[0]?.message?.content ?? "");
     if (parsed) return parsed;
@@ -93,10 +93,10 @@ async function viaGemini(key: string, messages: Msg[]): Promise<Record<string, a
         systemInstruction: { parts: [{ text: system }] }, contents,
         generationConfig: { responseMimeType: "application/json", temperature: 0.4, maxOutputTokens: 6000 },
       }),
-      signal: AbortSignal.timeout(45000),
-    }).catch(() => null);
-    if (!res) continue;
-    if (!res.ok) { last = `Gemini ${res.status}`; if (res.status === 429) break; continue; }
+      signal: AbortSignal.timeout(30000),
+    }).catch((e) => { console.error("gemini réseau", model, String(e)); return null; });
+    if (!res) { last = "Gemini injoignable"; continue; }
+    if (!res.ok) { console.error("gemini", model, res.status, (await res.text().catch(() => "")).slice(0, 300)); last = `Gemini ${res.status}`; if (res.status === 429) break; continue; }
     const data = await res.json();
     const parsed = parseJson(data.candidates?.[0]?.content?.parts?.map((p: any) => p.text ?? "").join("") ?? "");
     if (parsed) return parsed;
@@ -148,10 +148,13 @@ Deno.serve(async (req) => {
         : "";
       messages.push({ role: "system", content: `${live}Mets à jour la stratégie complète et les schémas en fonction du dernier message du coach (adversaire, problèmes constatés), puis réponds en JSON.` });
     }
+    const t0 = Date.now();
     const out = await ai(messages);
+    console.log("ab-coach ok", action, Date.now() - t0, "ms");
     return json({ reply: out.reply ?? "", strategy: out.strategy ?? "", schemas: Array.isArray(out.schemas) ? out.schemas.slice(0, 4) : [] });
   } catch (e) {
     const msg = (e as Error).message;
+    console.error("ab-coach échec", msg);
     if (msg === "NO_AI_KEY") return json({ error: "L'IA n'est pas encore configurée sur le serveur (aucune clé Groq ou Gemini)." }, 503);
     return json({ error: "Le service d'IA ne répond pas. Réessaie dans un instant.", detail: msg }, 502);
   }

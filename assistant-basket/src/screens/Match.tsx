@@ -80,7 +80,12 @@ export function MatchStrategy() {
     setBusy(true); setErr(null);
     try {
       const { data, error } = await supabase.functions.invoke("ab-coach", { body: { action, context: await context(), strategy, messages, mode: live ? "live" : "normal", live: live ? { score_us: scoreUs === "" ? null : Number(scoreUs), score_them: scoreThem === "" ? null : Number(scoreThem), period } : undefined } });
-      if (error || data?.error) throw new Error(data?.error ?? "Le service de stratégie ne répond pas.");
+      if (error || data?.error) {
+        let detail = data?.error ?? "";
+        const ctx = (error as { context?: Response } | null)?.context;
+        if (!detail && ctx && typeof ctx.json === "function") { const j = await ctx.json().catch(() => null); detail = [j?.error, j?.detail].filter(Boolean).join(" — "); }
+        throw new Error(detail || (error as Error | null)?.message || "Le service de stratégie ne répond pas.");
+      }
       const next = action === "chat" ? [...messages, { role: "assistant" as const, content: data.reply }] : messages;
       const fresh = sanitizeSchemas(data.schemas);
       const allSchemas = action === "chat" ? mergeSchemas(schemas, fresh) : fresh;
