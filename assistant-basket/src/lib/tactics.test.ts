@@ -58,3 +58,16 @@ describe("schémas à images", () => {
     expect(r[0].scene.defense).toHaveLength(5);
   });
 });
+
+describe("advanceFrame", () => {
+  it("déplace le joueur qui coupe et transmet la balle à chaque image", () => {
+    const [sc] = sanitizeSchemas([{ titre: "t", phase: "attaque", explication: "", etapes: [
+      { legende: "a", scene: { attaque: [{ id: "1", pos: [50, 60], balle: true }, { id: "2", pos: [20, 40] }], defense: [], fleches: [{ type: "passe", de: "1", vers: "2" }, { type: "coupe", de: "2", vers: [30, 15] }] } },
+      { legende: "b", scene: { attaque: [{ id: "1", pos: [50, 60], balle: true }, { id: "2", pos: [20, 40] }], defense: [], fleches: [] } },
+    ] }]);
+    const f = sc.etapes![1].scene;
+    expect(f.attaque.find((u) => u.id === "2")!.pos).toEqual([30, 15]);
+    expect(f.attaque.find((u) => u.id === "2")!.balle).toBe(true);
+    expect(f.attaque.find((u) => u.id === "1")!.balle).toBeUndefined();
+  });
+});

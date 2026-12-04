@@ -1,5 +1,5 @@
 // Schémas tactiques renvoyés par l'assistant : on valide tout avant de dessiner (une réponse mal formée ne doit jamais casser l'écran).
-import { SPOTS, type FlecheType, type Pos, type Scene, type SceneUnit } from "./scene";
+import { SPOTS, dist, resolve, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
 
 export interface TacticFrame { legende: string; scene: Scene }
 /** `etapes` : images successives du schéma (départ, puis chaque déplacement) ; `scene` = la dernière image. */
@@ -52,6 +52,40 @@ function sanitizeScene(s: any): Scene | null {
   return { attaque, defense, fleches, etiquettes };
 }
 
+/**
+ * Image suivante = résultat des flèches de l'image précédente : celui qui coupe, dribble ou pose l'écran
+ * se retrouve au bout de sa flèche, et la passe donne la balle au receveur. Ainsi le terrain évolue vraiment
+ * à chaque « Continuer », même si l'IA a redessiné presque les mêmes positions.
+ */
+export function advanceFrame(prev: Scene, next: Scene): Scene {
+  const byId = new Map(prev.attaque.map((u) => [u.id, u]));
+  const target = (v: Pos): Pt | null => {
+    if (typeof v === "string") { const u = [...prev.attaque, ...prev.defense].find((x) => x.id === v); return u ? resolve(u.pos) : v in SPOTS ? SPOTS[v] : null; }
+    return v;
+  };
+  const moved = new Map<string, Pt>();
+  let holder: string | null = prev.attaque.find((u) => u.balle)?.id ?? null;
+  for (const f of prev.fleches ?? []) {
+    const from = typeof f.de === "string" && byId.has(f.de) ? f.de : null;
+    if (!from) continue;
+    if (f.type === "passe") {
+      if (typeof f.vers === "string" && byId.has(f.vers)) holder = f.vers;
+      continue;
+    }
+    const end = target(f.vers ?? (f.via ?? [])[0]);
+    if (end && dist(resolve(byId.get(from)!.pos), end) >= 5) moved.set(from, [end[0], end[1]]);
+  }
+  if (!moved.size && holder === (prev.attaque.find((u) => u.balle)?.id ?? null)) return next;
+  const nextIds = new Set(next.attaque.map((u) => u.id));
+  const base = next.attaque.length >= prev.attaque.length ? next.attaque : [...next.attaque, ...prev.attaque.filter((u) => !nextIds.has(u.id))];
+  const attaque = base.map((u) => {
+    const { balle: _b, ...rest } = u;
+    const at = moved.get(u.id);
+    return { ...rest, pos: (at ?? u.pos) as Pos, ...(u.id === holder ? { balle: true } : {}) };
+  });
+  return { ...next, attaque };
+}
+
 export function sanitizeSchemas(raw: unknown): TacticSchema[] {
   if (!Array.isArray(raw)) return [];
   const out: TacticSchema[] = [];
@@ -61,6 +95,7 @@ export function sanitizeSchemas(raw: unknown): TacticSchema[] {
       const sc = sanitizeScene(e?.scene);
       return sc ? [{ legende: String(e?.legende ?? "").slice(0, 400), scene: sc }] : [];
     });
+    for (let k = 1; k < frames.length; k++) frames[k] = { ...frames[k], scene: advanceFrame(frames[k - 1].scene, frames[k].scene) };
     const single = sanitizeScene(o?.scene);
     const scene = frames.length ? frames[frames.length - 1].scene : single;
     if (!scene) continue;
