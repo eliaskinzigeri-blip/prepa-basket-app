@@ -18,7 +18,7 @@ function HeartRecap({ h }: { h: HeartSummary }) {
     <>
       <div className="lbl section">Ton cœur pendant la séance</div>
       <div className="grid3"><Stat k="Moyenne" v={`${h.avg} bpm`} center /><Stat k="Max" v={`${h.max} bpm`} center /><Stat k="FC max estimée" v={`${h.hrMax}`} center /></div>
-      <div className="pb-glass" style={{ padding: "12px 14px", marginTop: 10, display: "grid", gap: 8 }}>
+      <div className="pb-glass acc-match" style={{ padding: "12px 14px", marginTop: 10, display: "grid", gap: 8 }}>
         {h.zones.map((sec, i) => sec ? (
           <div key={i} style={{ display: "grid", gridTemplateColumns: "118px 1fr 52px", gap: 8, alignItems: "center", fontSize: 13 }}>
             <span>{ZONE_LABELS[i]}</span>
@@ -42,7 +42,7 @@ function RowerZones({ test, demo, age }: { test: { paceSec: number; distanceM: n
       <div className="lbl section">Tes zones au rameur</div>
       {!test.complete ? <Notice>Test arrêté avant la fin : tes allures ne changent pas. Refais-le sur les 20 minutes.</Notice> : null}
       <p className="pb-muted pb-num" style={{ margin: "8px 2px" }}>{chrono(Math.round(test.paceSec))} /500 m sur {num(test.distanceM)} m.{test.complete && !demo ? " Tes prochaines séances utilisent ces allures." : ""}</p>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         {zones.map((z) => (
           <div key={z} className="pb-li">
             <div className="t">{ZONES[z].short} · {ZONES[z].name}<small>{ZONES[z].talk} · {hrAt(ZONES[z].hr[0], age)}–{hrAt(ZONES[z].hr[1], age)} bpm</small></div>
@@ -92,7 +92,7 @@ export default function Recap() {
   return (
     <main className="pb-page screen no-nav" style={{ paddingBottom: 140 }}>
       <div style={{ display: "grid", justifyItems: "center", textAlign: "center", marginTop: 20 }}>
-        <div style={{ width: 76, height: 76, borderRadius: "50%", display: "grid", placeItems: "center", background: r.partial ? "var(--heat)" : "var(--success)", color: "var(--bg-950)" }}>
+        <div className={`pb-bump lg ${r.partial ? "acc-match" : "acc-success"}`}>
           <Icon name={r.partial ? "pause" : "check"} size="lg" style={{ strokeWidth: 2.6 }} />
         </div>
         <h1 className="t" style={{ margin: "16px 0 4px" }}>{s.kind === "test" ? "Test terminé" : r.partial ? "Séance partiellement faite" : "Séance terminée"}</h1>
@@ -111,10 +111,10 @@ export default function Recap() {
 
       <div className="lbl section">Records battus</div>
       {records.length ? (
-        <div className="pb-glass" style={{ padding: "4px 0" }}>
+        <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
           {records.map((x) => (
             <div key={x.key} className="pb-li">
-              <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--heat)" }}><Icon name="trophy" /></div>
+              <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: "var(--heat)" }}><Icon name="trophy" /></div>
               <div className="t">{x.label}<small>Ancien : {num(x.old, x.old % 1 ? 1 : 0)}{x.unit ? ` ${x.unit}` : ""}</small></div>
               <b className="pb-num" style={{ fontSize: 20 }}>{num(x.value, x.value % 1 ? 1 : 0)}</b>
             </div>

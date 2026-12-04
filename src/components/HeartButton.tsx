@@ -18,7 +18,7 @@ export function HeartButton({ block = false, hint }: { block?: boolean; hint?: s
   return (
     <div className="col" style={{ gap: 6 }}>
       {connected ? (
-        <div className={`pb-btn${block ? " block" : ""}`} role="status" aria-live="polite" style={{ cursor: "default", color: "var(--cat-match)" }}>
+        <div className={`pb-btn${block ? " block" : ""} acc-match`} role="status" aria-live="polite" style={{ cursor: "default", color: "var(--cat-match)" }}>
           <Icon name="heart" size="sm" /><span className="pb-num">{heart.bpm || "–"}</span><span className="pb-muted" style={{ fontWeight: 500 }}>bpm · {heart.name}</span>
         </div>
       ) : (

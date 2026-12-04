@@ -5,7 +5,7 @@ import { Notice } from "../components/ui";
 export function Splash({ welcome, error, onRetry }: { welcome?: boolean; error?: string; onRetry?: () => void }) {
   return (
     <main className="pb-page screen no-nav" style={{ display: "grid", alignContent: "center", justifyItems: "center", textAlign: "center", gap: 18 }}>
-      <div style={{ width: 96, height: 96, borderRadius: 30, display: "grid", placeItems: "center", background: "var(--primary)", boxShadow: "var(--shadow-glow), var(--shadow-inner)" }}>
+      <div className="pb-bump lg acc-primary" style={{ width: 96, height: 96 }}>
         <Icon name="ball" size="lg" style={{ width: 46, height: 46 }} />
       </div>
       <h1 style={{ margin: 0, font: "700 34px/40px var(--font-display)", letterSpacing: "-.02em" }}>Prépa Basket</h1>

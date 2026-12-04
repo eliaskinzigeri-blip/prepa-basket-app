@@ -20,19 +20,19 @@ export default function ExerciseDetail() {
   return (
     <main className="pb-page screen no-nav">
       <div className="hdr"><BackButton /></div>
-      <div className="pb-glass hero" style={{ height: 220, position: "relative", overflow: "hidden", marginTop: 8, background: "radial-gradient(70% 70% at 50% 60%, rgba(122,99,255,.35), transparent 70%),var(--glass-100)" }}>
+      <div className="pb-glass hero acc-primary" style={{ height: 220, position: "relative", overflow: "hidden", marginTop: 8 }}>
         <ExerciseAnim pattern={ex.pattern} photo={ex.photo} name={ex.name} anim={ex.anim} video={ex.video} />
       </div>
       <h1 className="t" style={{ margin: "18px 0 6px" }}>{ex.name}</h1>
       <div className="wrap"><span className="pill-sm">{ex.muscles}</span><span className="pill-sm">{dose(ex)}</span><span className="pill-sm">Repos {ex.rest} s</span>
         {ex.equipment.map((e) => <span key={e} className="pill-sm">{EQ_LABEL[e] ?? e}</span>)}</div>
       <div className="lbl section">Consignes</div>
-      <ol className="pb-glass" style={{ margin: 0, padding: "14px 16px 14px 34px", display: "grid", gap: 8, fontSize: 15, lineHeight: "22px" }}>
+      <ol className="pb-glass acc-club" style={{ margin: 0, padding: "14px 16px 14px 34px", display: "grid", gap: 8, fontSize: 15, lineHeight: "22px" }}>
         {((STEPS as Record<string, string[]>)[ex.id] ?? []).map((s, i) => <li key={i}>{s}</li>)}
       </ol>
       <div className="lbl section">Alternatives avec ton matériel</div>
       {alts.length ? (
-        <div className="pb-glass" style={{ padding: "4px 0" }}>
+        <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
           {alts.slice(0, 8).map((a) => (
             <Link key={a.id} to={`/exercice/${a.id}${qs.get("lieu") ? `?lieu=${qs.get("lieu")}` : ""}`} replace className="pb-li">
               <div className="t">{a.name}<small>{a.muscles} · {dose(a)}</small></div>

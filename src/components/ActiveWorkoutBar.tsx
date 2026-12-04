@@ -32,7 +32,7 @@ function Bar({ a }: { a: ActiveWorkout }) {
   return (
     <Link to={a.path} className={`wo-bar${resting ? " resting" : ""}`} aria-label={resting ? `Repos, ${left} secondes restantes. Revenir à la séance.` : `${progress}. Revenir à la séance.`}>
       {resting ? <span className="wo-bar-fill" style={{ width: `${(left / Math.max(1, a.restTotal)) * 100}%` }} aria-hidden="true" /> : null}
-      <Icon name={resting ? "timer" : "dumbbell"} size="sm" />
+      <span className="pb-bump sm" aria-hidden="true"><Icon name={resting ? "timer" : "dumbbell"} size="sm" /></span>
       {resting ? (
         <span className="wo-bar-txt"><b className="pb-num">Repos {chrono(left)}{a.paused ? " · en pause" : ""}</b><small>Ensuite : {progress}</small></span>
       ) : (

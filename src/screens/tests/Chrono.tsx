@@ -81,8 +81,10 @@ export default function Chrono() {
       {mode === "partenaire" ? (
         <>
           <p className="pb-muted" style={{ fontSize: 14 }}>Ton partenaire tient le téléphone à la ligne d'arrivée. L'app donne le départ à voix haute (son au maximum) et il appuie sur « Arrivée » quand ton buste passe la ligne.</p>
-          <div className="pb-glass" style={{ marginTop: 12, padding: 24, textAlign: "center" }}>
-            <div className="pb-num" style={{ fontSize: 64, lineHeight: "72px" }} aria-live="off">{num(elapsed, 2)} s</div>
+          <div className="pb-glass hero acc-basket" style={{ marginTop: 12, padding: 24, textAlign: "center" }}>
+            <div className="pb-ring lg" style={{ "--p": state === "run" ? Math.min(100, Math.round(((elapsed % 10) / 10) * 100)) : 0, "--ring": "var(--cat-basket)", margin: "0 auto 10px" } as React.CSSProperties}>
+              <div className="pb-num" style={{ fontSize: 34, lineHeight: "40px", fontWeight: 700 }} aria-live="off">{num(elapsed, 2)} s</div>
+            </div>
             {state === "idle" ? <button className="pb-btn primary lg block" style={{ marginTop: 12 }} onClick={go} disabled={trials.length >= 3}>Donner le départ</button>
               : state === "ready" ? <p className="pb-muted" role="status">À vos marques… prêts…</p>
               : <button className="pb-btn primary lg block chrono-stop" style={{ marginTop: 12 }} onClick={finish}>Arrivée</button>}
@@ -99,7 +101,7 @@ export default function Chrono() {
       )}
 
       {trials.length ? (
-        <div className="pb-glass" style={{ marginTop: 14, padding: "4px 0" }}>
+        <div className="pb-glass acc-club" style={{ marginTop: 14, padding: "4px 0" }}>
           {trials.map((t, i) => <div key={i} className="pb-li"><div className="t">Essai {i + 1}</div><b className="pb-num">{num(t, 2)} s</b></div>)}
         </div>
       ) : null}

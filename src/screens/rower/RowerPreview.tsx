@@ -77,13 +77,13 @@ export default function RowerPreview() {
       <p className="lead">{plan.lead}</p>
 
       <div className="lbl section">Le déroulé</div>
-      <ol className="pb-glass" style={{ padding: "4px 0", margin: 0, listStyle: "none" }}>
+      <ol className="pb-glass acc-primary" style={{ padding: "4px 0", margin: 0, listStyle: "none" }}>
         {plan.intervals.map((iv) => <li key={iv.label} className="pb-li"><div className="t">{iv.label}<small className="pb-num">{detail(iv, ref)}</small></div></li>)}
       </ol>
       {plan.intervals.some((i) => i.zone) && refM == null ? <p className="pb-muted" style={{ margin: "8px 2px 0", fontSize: 13 }}>Allures indicatives : <Link to="/rameur/test">fais le test de 20 min</Link> pour les caler sur toi. En attendant, fie-toi au souffle : tu dois pouvoir parler.</p> : null}
 
       <div className="lbl section">Avant de ramer</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-success" style={{ padding: "4px 0" }}>
         <div className="pb-li"><Icon name="check" className="pb-muted" /><div className="t">J'ai mis mes chaussures<small>Obligatoires d'après la notice, dans tous les modes.</small></div><Toggle on={shoes} onChange={setShoes} label="J'ai mis mes chaussures" /></div>
         {junior15 ? <div className="pb-li"><Icon name="user" className="pb-muted" /><div className="t">Un adulte est là et mes parents sont d'accord<small>Obligatoire avant 15 ans.</small></div><Toggle on={adult} onChange={setAdult} label="Un adulte est là et mes parents sont d'accord" /></div> : null}
       </div>
@@ -92,7 +92,7 @@ export default function RowerPreview() {
         {junior15 ? <Notice>Montre la notice à tes parents : un pictogramme de sécurité y barre la présence d'un enfant près du rameur, et aucun âge n'est indiqué. C'est à eux de décider.</Notice> : null}
       </div>
 
-      <details className="pb-glass" style={{ marginTop: 12, padding: "12px 14px" }}>
+      <details className="pb-glass acc-club" style={{ marginTop: 12, padding: "12px 14px" }}>
         <summary style={{ fontWeight: 600 }}>Technique de rame</summary>
         <ul className="pb-muted" style={{ margin: "10px 0 0", paddingLeft: 18, fontSize: 14, display: "grid", gap: 6 }}>
           <li><b>Attaque :</b> jambes fléchies, tibias verticaux, bras tendus, dos droit.</li>
@@ -101,7 +101,7 @@ export default function RowerPreview() {
           <li><b>Retour :</b> bras, buste, jambes, deux fois plus lent que le tirage.</li>
         </ul>
       </details>
-      <details className="pb-glass" style={{ marginTop: 10, padding: "12px 14px" }}>
+      <details className="pb-glass acc-match" style={{ marginTop: 10, padding: "12px 14px" }}>
         <summary style={{ fontWeight: 600 }}>Quand t'arrêter</summary>
         <ul className="pb-muted" style={{ margin: "10px 0 0", paddingLeft: 18, fontSize: 14, display: "grid", gap: 6 }}>
           <li>Douleur dans la poitrine, essoufflement anormal, palpitations, vertiges ou nausées : arrête tout de suite et préviens un adulte.</li>

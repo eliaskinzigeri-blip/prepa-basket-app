@@ -53,7 +53,7 @@ export function GroupReview({ cards, onChange, names, saving, onSave }: {
   const ids = cards.map((c) => identity(c, names)?.key);
   const merged = ids.some((k, i) => k && ids.indexOf(k) !== i);
   return (
-    <div className="pb-glass hero" style={{ padding: 16, background: "rgba(13,27,77,.96)", maxHeight: "78vh", overflowY: "auto" }}>
+    <div className="pb-glass hero acc-primary" style={{ padding: 16, backgroundColor: "rgba(13,27,77,.96)", maxHeight: "78vh", overflowY: "auto" }}>
       <b style={{ fontSize: 16 }}>{cards.length > 1 ? `${cards.length} joueurs repérés` : cards.length ? "1 joueur repéré" : "Aucun tir compté"}</b>
       <p className="pb-muted" style={{ margin: "4px 0 12px", fontSize: 14 }}>Dis qui est qui et corrige le comptage si besoin. La même personne sur deux photos : donne-lui le même nom, ses tirs seront regroupés.</p>
       <datalist id={listId}>{[...new Set(names.values())].map((n) => <option key={n} value={n} />)}</datalist>
@@ -62,10 +62,10 @@ export function GroupReview({ cards, onChange, names, saving, onSave }: {
           const who = identity(c, names);
           const isNew = who && who.key.startsWith("new:");
           return (
-            <div key={i} className="pb-glass" style={{ padding: 12 }}>
+            <div key={i} className="pb-glass acc-basket" style={{ padding: 12 }}>
               <div className="row" style={{ gap: 12, alignItems: "center" }}>
                 {c.photo ? <img src={c.photo} alt={who ? `Visage de ${who.name}` : `Visage du joueur ${i + 1}`} width={64} height={64} style={{ borderRadius: "50%", objectFit: "cover", flex: "none" }} />
-                  : <span className="pb-tile" style={{ width: 64, height: 64, borderRadius: "50%", flex: "none" }} aria-hidden="true"><Icon name="user" /></span>}
+                  : <span className="pb-tile pb-bump" style={{ width: 64, height: 64, borderRadius: "50%", flex: "none" }} aria-hidden="true"><Icon name="user" /></span>}
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <b style={{ fontSize: 16 }}>{who ? (who.key === ME ? "Toi" : who.name) : `Joueur ${i + 1}`}</b>
                   <div className="pb-muted pb-num" style={{ fontSize: 14 }}>{c.made}/{c.attempts} réussis · {c.attempts ? Math.round((c.made / c.attempts) * 100) : 0} %</div>

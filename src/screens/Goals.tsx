@@ -46,7 +46,7 @@ export default function Goals() {
       <p className="lead" style={{ margin: "4px 0 16px" }}>Tes objectifs choisissent les tests de chaque mois et l'orientation de ton programme. Après chaque test, l'estimation se recalcule avec ta vraie progression.</p>
 
       {goals.length ? goals.map((g) => <GoalCard key={g.id} goal={g} onRemove={() => remove(g)} busy={busy} />) : (
-        <div className="pb-glass" style={{ padding: 18 }}>
+        <div className="pb-glass empty acc-primary">
           <b>Aucun objectif pour l'instant.</b>
           <p className="pb-muted" style={{ margin: "6px 0 0" }}>Fixe un ou plusieurs objectifs : dunker, 40 % à 3 points, 100 m en 13 s, un bon cardio…</p>
         </div>
@@ -82,11 +82,17 @@ function GoalCard({ goal, onRemove, busy }: { goal: Goal; onRemove: () => void; 
   const f = useMemo(() => forecast(goal, measurements, profile!), [goal, measurements, profile]);
   const [confirm, setConfirm] = useState(false);
   return (
-    <section className="pb-glass" style={{ padding: 16, marginBottom: 12 }} aria-label={goalTitle(goal)}>
+    <section className={`pb-glass ${f.reached ? "acc-success" : "acc-primary"}`} style={{ padding: 16, marginBottom: 12 }} aria-label={goalTitle(goal)}>
       <div className="row" style={{ alignItems: "flex-start", gap: 10 }}>
-        <div className="pb-tile" style={{ width: 40, height: 40, color: f.reached ? "var(--success)" : "var(--primary-bright)" }}>
-          <Icon name={f.reached ? "check" : GOAL_KINDS.find((k) => k.id === goal.kind)!.icon} size="sm" />
-        </div>
+        {f.current != null ? (
+          <div className="pb-ring sm" style={{ "--p": Math.min(100, Math.round(f.progress * 100)), "--ring": f.reached ? "var(--success)" : "var(--primary-bright)" } as React.CSSProperties} aria-hidden="true">
+            <Icon name={f.reached ? "check" : GOAL_KINDS.find((k) => k.id === goal.kind)!.icon} size="sm" />
+          </div>
+        ) : (
+          <div className="pb-tile pb-bump" style={{ width: 40, height: 40, color: f.reached ? "var(--success)" : "var(--primary-bright)" }}>
+            <Icon name={f.reached ? "check" : GOAL_KINDS.find((k) => k.id === goal.kind)!.icon} size="sm" />
+          </div>
+        )}
         <div style={{ flex: 1, minWidth: 0 }}>
           <h2 className="t" style={{ fontSize: 17, margin: 0 }}>{goalTitle(goal)}</h2>
           <p className="pb-muted" style={{ margin: "2px 0 0", fontSize: 13 }}>
@@ -198,7 +204,7 @@ function AddGoal({ onClose, onSaved, existingKinds, measurements }: {
       {!kind ? (
         <div className="col" style={{ gap: 8 }}>
           {GOAL_KINDS.map((k) => (
-            <button key={k.id} className="pb-li pb-glass" style={{ borderRadius: 14 }} onClick={() => choose(k.id)}>
+            <button key={k.id} className="pb-li pb-glass acc-primary" style={{ borderRadius: 14 }} onClick={() => choose(k.id)}>
               <Icon name={k.icon} className="pb-muted" />
               <div className="t">{k.label}<small>{existingKinds.includes(k.id) && k.id !== "shoot" && k.id !== "sprint" && k.id !== "physique" ? "Déjà un objectif de ce type" : k.hint}</small></div>
               <Icon name="right" size="sm" className="pb-muted" />

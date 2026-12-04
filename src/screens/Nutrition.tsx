@@ -103,10 +103,17 @@ export default function Nutrition() {
       <p className="lead">Des repères pour grandir et prendre du muscle : mange à ta faim, sans jamais sauter de repas.</p>
 
 
-      <section className="pb-glass" style={{ marginTop: 12, padding: 16, display: "grid", gap: 14 }} aria-label="Objectifs du jour">
+      <section className="pb-glass hero acc-success" style={{ marginTop: 12, padding: 16, display: "grid", gap: 14 }} aria-label="Objectifs du jour">
         <div>
-          <span className="pb-muted" style={{ fontSize: 13 }}>Énergie aujourd'hui</span>
-          <div className="pb-num" style={{ fontSize: 34, fontWeight: 700, lineHeight: "40px" }}>{fmt(eaten.calories)}<span className="pb-muted" style={{ fontSize: 16, fontWeight: 500 }}> / {fmt(targets.calories)} kcal</span></div>
+          <div className="row between" style={{ alignItems: "center" }}>
+            <div>
+              <span className="pb-muted" style={{ fontSize: 13 }}>Énergie aujourd'hui</span>
+              <div className="pb-num" style={{ fontSize: 34, fontWeight: 700, lineHeight: "40px" }}>{fmt(eaten.calories)}<span className="pb-muted" style={{ fontSize: 16, fontWeight: 500 }}> / {fmt(targets.calories)} kcal</span></div>
+            </div>
+            <div className="pb-ring" style={{ "--p": Math.min(100, Math.round((eaten.calories / Math.max(1, targets.calories)) * 100)), "--ring": "var(--success)" } as React.CSSProperties} aria-hidden="true">
+              <b className="pb-num" style={{ fontSize: 14 }}>{Math.round((eaten.calories / Math.max(1, targets.calories)) * 100)} %</b>
+            </div>
+          </div>
           <div className="nu-bar" style={{ marginTop: 8 }} aria-hidden="true"><span style={{ width: `${Math.min(100, (eaten.calories / targets.calories) * 100)}%`, background: "var(--primary-bright)" }} /></div>
         </div>
         <Bar label="Protéines" value={eaten.protein_g} target={targets.protein_g} unit="g" color="var(--success)" />
@@ -133,7 +140,7 @@ export default function Nutrition() {
       </div>
 
       <div className="lbl section">Mes repas du jour</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
         {meals == null ? <Spinner /> : meals.length ? MEAL_ORDER.flatMap((t) => meals.filter((m) => m.meal_type === t)).map((m) => (
           <div key={m.id} className="pb-li">
             <div className="t">{m.name}<small>{MEAL_LABEL[m.meal_type]} · {fmt(m.calories)} kcal · {fmt(m.protein_g)} g de protéines</small></div>
@@ -153,7 +160,7 @@ function CantineCard({ menu, date, lunchDone }: { menu: ReturnType<typeof useSch
   const label = new Date(date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
   const items = menuItems(menu.day);
   return (
-    <section className="pb-glass" style={{ marginTop: 12, padding: 16, display: "grid", gap: 10 }} aria-label="Menu de la cantine">
+    <section className="pb-glass acc-match" style={{ marginTop: 12, padding: 16, display: "grid", gap: 10 }} aria-label="Menu de la cantine">
       <div className="row between">
         <h2 className="s" style={{ fontSize: 17, margin: 0 }}>{menu.atCantine ? "Cantine" : "Déjeuner"} · {label}</h2>
         {menu.atCantine && !menu.loading && !menu.needLink ? <button className="pb-icon-btn sm" aria-label="Recharger le menu depuis PRONOTE" onClick={menu.reload}><Icon name="sync" /></button> : null}
@@ -331,7 +338,7 @@ export function MealScan() {
       </div>
 
       {result ? (
-        <section className="pb-glass" style={{ marginTop: 14, padding: 16, display: "grid", gap: 12, opacity: busy ? 0.5 : 1 }} aria-live="polite" aria-busy={busy}>
+        <section className="pb-glass hero acc-success" style={{ marginTop: 14, padding: 16, display: "grid", gap: 12, opacity: busy ? 0.5 : 1 }} aria-live="polite" aria-busy={busy}>
           <div>
             <h2 className="s" style={{ fontSize: 18, margin: 0 }}>{preset.name ?? result.dish}</h2>
             <span className="pb-muted" style={{ fontSize: 13 }}>
@@ -475,7 +482,7 @@ export function MealIdeas() {
 
       <div className="col" style={{ gap: 12, marginTop: 6 }}>
         {ideas.map((s, i) => (
-          <article key={i} className="pb-glass" style={{ padding: 16, display: "grid", gap: 8 }}>
+          <article key={i} className="pb-glass acc-basket" style={{ padding: 16, display: "grid", gap: 8 }}>
             <h2 className="s" style={{ fontSize: 17, margin: 0 }}>{s.emoji ? `${s.emoji} ` : ""}{s.dish}</h2>
             <span className="pb-num pb-muted" style={{ fontSize: 13 }}>{fmt(s.calories)} kcal · {fmt(s.protein_g)} g prot. · {fmt(s.carbs_g)} g gluc.{s.prep_min ? ` · ${s.prep_min} min` : ""}</span>
             {s.why ? <p style={{ margin: 0, fontSize: 14 }}>{s.why}</p> : null}

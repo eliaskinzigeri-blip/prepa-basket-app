@@ -150,7 +150,7 @@ export function StepFfbb({ draft, set }: StepProps) {
             </div>
           </div>
           {clubs.length ? (
-            <div className="pb-glass" style={{ padding: "4px 0" }}>
+            <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
               {clubs.map((c) => (
                 <button key={c.id} className="pb-li" onClick={() => { set({ ffbb_club: { id: c.id, name: c.name, city: c.city }, ffbb_team: null }); }}>
                   <div className="t">{c.name}<small>{c.city}</small></div>
@@ -161,9 +161,9 @@ export function StepFfbb({ draft, set }: StepProps) {
           ) : null}
         </>
       ) : (
-        <div className="pb-glass" style={{ padding: "4px 0" }}>
+        <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
           <div className="pb-li">
-            <div className="pb-tile" style={{ width: 40, height: 40, color: "var(--cat-match)" }}><Icon name="ball" size="sm" /></div>
+            <div className="pb-tile pb-bump" style={{ width: 40, height: 40, color: "var(--cat-match)" }}><Icon name="ball" size="sm" /></div>
             <div className="t">{club.name}<small>{club.city}</small></div>
             <button className="link" onClick={() => { set({ ffbb_club: null, ffbb_team: null }); setQ(""); }}>Changer</button>
           </div>
@@ -181,7 +181,7 @@ export function StepFfbb({ draft, set }: StepProps) {
         <>
           <span className="lbl" style={{ marginTop: 8 }}>Prochains matchs</span>
           {matches.length ? (
-            <div className="pb-glass" style={{ padding: "4px 0" }}>
+            <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
               {matches.slice(0, 4).map((m) => (
                 <div key={m.external_id} className="pb-li">
                   <span className="pill-sm" style={{ background: "var(--cat-match)", color: "var(--bg-950)", borderColor: "transparent" }}>{longDate(m.date).split(" ").slice(0, 2).join(" ")}</span>
@@ -225,7 +225,7 @@ export function StepPriorities({ draft, set, showErrors }: StepProps) {
         ))}
       </div>
       {showErrors && (high.length < 1 || low.length < 1) ? <p className="err" style={{ marginBottom: 12 }}>Choisis 1 à 2 compétences à beaucoup améliorer et 1 à 3 à un peu améliorer.</p> : null}
-      <div className="pb-glass" style={{ padding: 16 }}>
+      <div className="pb-glass acc-primary" style={{ padding: 16 }}>
         <div className="row between" style={{ marginBottom: 12 }}><h3 className="s" style={{ fontSize: 15 }}>Répartition du volume</h3><span className="pb-subtle" style={{ fontSize: 13 }}>par semaine</span></div>
         <div style={{ display: "flex", height: 10, borderRadius: 999, overflow: "hidden", gap: 3 }}>
           <span style={{ flex: 60, background: "var(--primary)" }} /><span style={{ flex: 25, background: "var(--primary-bright)" }} /><span style={{ flex: 15, background: "var(--heat)" }} />
@@ -263,7 +263,7 @@ export function StepPlaces({ draft, set, showErrors }: StepProps) {
           </div>
         </div>
       ) : null}
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
         <div className="pb-li">
           <Icon name="hoop" className="pb-muted" />
           <div className="t">J'ai un panier chez moi<small>Les sessions de shoot pourront se faire à la maison</small></div>
@@ -304,7 +304,7 @@ export function StepWeek({ draft, set }: StepProps) {
       <WeekPreview classes={classes} clubs={w.clubs} latest={latest} />
 
       <span className="lbl" style={{ marginTop: 6 }}>Cours, jour par jour</span>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         {DAYS_SHORT.slice(0, 6).map((d, i) => {
           const c = classes[i];
           return (
@@ -331,7 +331,7 @@ export function StepWeek({ draft, set }: StepProps) {
       </div>
 
       <span className="lbl" style={{ marginTop: 6 }}>Entraînements club</span>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         {w.clubs.map((c, i) => (
           <div key={i} className="pb-li" style={{ gap: 8 }}>
             <select aria-label="Jour de l'entraînement" className="input" value={c.weekday} style={{ height: 44, width: 92, padding: "0 30px 0 10px" }}
@@ -352,7 +352,7 @@ export function StepWeek({ draft, set }: StepProps) {
       <p className="pb-muted" style={{ margin: 0, fontSize: 13 }}>Les matchs arrivent du connecteur FFBB.</p>
 
       <span className="lbl" style={{ marginTop: 6 }}>Lieu possible en dehors des cours</span>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
         {DAYS_SHORT.map((d, i) => (
           <div key={d} className="pb-li" style={{ gap: 6 }}>
             <span className="pill-sm" style={{ width: 46, justifyContent: "center" }}>{d}</span>
@@ -395,7 +395,7 @@ function WeekPreview({ classes, clubs, latest }: { classes: ({ start: number; en
   const y = (m: number) => `${((Math.min(Math.max(m, H0), H1) - H0) / span) * 100}%`;
   const h = (a: number, b: number) => `${((Math.min(b, H1) - Math.max(a, H0)) / span) * 100}%`;
   return (
-    <div className="pb-glass" style={{ padding: "12px 12px 10px" }} aria-label="Aperçu de ta semaine">
+    <div className="pb-glass acc-primary" style={{ padding: "12px 12px 10px" }} aria-label="Aperçu de ta semaine">
       <div style={{ display: "grid", gridTemplateColumns: "28px repeat(6,minmax(0,1fr))", gap: 4, font: "500 11px var(--font-sans)", color: "var(--ink-subtle)" }}>
         <span />{DAYS_SHORT.slice(0, 6).map((d) => <span key={d} style={{ textAlign: "center" }}>{d}</span>)}
       </div>
@@ -425,9 +425,9 @@ export function StepTrackfit({ draft, set }: StepProps) {
   const connected = Boolean(draft.trackfit_connected);
   return (
     <div className="col" style={{ gap: 16 }}>
-      <div className="pb-glass" style={{ padding: 16 }}>
+      <div className="pb-glass acc-success" style={{ padding: 16 }}>
         <div className="row" style={{ marginBottom: 10 }}>
-          <div className="pb-tile" style={{ width: 48, height: 48, color: "var(--success)" }}><Icon name="scale" /></div>
+          <div className="pb-tile pb-bump" style={{ width: 48, height: 48, color: "var(--success)" }}><Icon name="scale" /></div>
           <div><b style={{ fontSize: 16 }}>TrackFit</b><div className="pb-muted" style={{ fontSize: 13 }}>Poids, masse grasse, masse musculaire, fréquence cardiaque au repos</div></div>
         </div>
         <p style={{ margin: 0, fontSize: 14, lineHeight: "21px" }}>Chaque nouvelle pesée arrive dans l'app en moins d'une minute. Tu peux déconnecter TrackFit à tout moment et saisir ton poids à la main.</p>
@@ -438,7 +438,7 @@ export function StepTrackfit({ draft, set }: StepProps) {
           <TrackfitGuide token={draft.trackfit_token!} />
         </>
       ) : (
-        <label className="pb-glass" style={{ padding: 16, display: "flex", gap: 12, alignItems: "flex-start", cursor: "pointer" }}>
+        <label className="pb-glass acc-success" style={{ padding: 16, display: "flex", gap: 12, alignItems: "flex-start", cursor: "pointer" }}>
           <input type="checkbox" style={{ width: 22, height: 22, marginTop: 2, accentColor: "var(--primary)" }}
             onChange={(e) => set({ trackfit_connected: e.target.checked, trackfit_consent_at: e.target.checked ? new Date().toISOString() : null })} />
           <span style={{ fontSize: 14, lineHeight: "21px" }}>J'accepte que Prépa Basket reçoive mes données corporelles depuis TrackFit pour suivre ma progression. Elles ne sont jamais partagées.</span>

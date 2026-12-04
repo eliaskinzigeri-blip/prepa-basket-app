@@ -48,7 +48,7 @@ export default function Library() {
         <Chip active={mine} onClick={() => setMine(!mine)}>{mine ? "✓ " : ""}Avec mon matériel</Chip>
       </div>
       <p className="pb-subtle" aria-live="polite" style={{ fontSize: 13, margin: "14px 0 6px" }}>{list.length} exercice{list.length > 1 ? "s" : ""}</p>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
         {list.map((e) => (
           <Link key={e.id} to={`/exercice/${e.id}`} className="pb-li lib-row">
             {e.photo ? <img className="lib-thumb" src={`/exercises/${e.photo}-0.webp`} alt="" width={64} height={43} loading="lazy" decoding="async" />

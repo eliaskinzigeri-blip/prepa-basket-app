@@ -56,7 +56,7 @@ function MatchDetail({ e }: { e: CalEvent }) {
 
   return (
     <main className="pb-page screen full no-nav">
-      <div style={{ padding: "calc(env(safe-area-inset-top) + 16px) 20px 18px", borderRadius: "0 0 36px 36px", background: "linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.04))", borderBottom: "1px solid var(--stroke-100)" }}>
+      <div className="pb-glass hero acc-match" style={{ padding: "calc(env(safe-area-inset-top) + 16px) 20px 18px", borderRadius: "0 0 36px 36px" }}>
         <div className="hdr"><BackButton /><span className="sp" /><Link to="/profil/notifications" className="pb-icon-btn" aria-label="Rappels de match"><Icon name="bell" /></Link></div>
         <div style={{ display: "grid", gridTemplateColumns: "minmax(0,1fr) auto minmax(0,1fr)", alignItems: "center", gap: 6, marginTop: 22 }}>
           {[left, null, right].map((side, i) => side ? (
@@ -84,7 +84,7 @@ function MatchDetail({ e }: { e: CalEvent }) {
           {p.team ? <span className="pb-chip" style={{ cursor: "default" }}>{p.team.split(" · ")[0]}</span> : null}
         </div>
         {tab === "infos" ? (
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
             <div className="pb-li"><Icon name="cal" className="pb-muted" /><div className="t">{longDate(e.date)}<small>Coup d'envoi {range(e.start_min, null)}{e.start_min ? ` · RDV ${range(e.start_min - 45, null)}` : ""}</small></div></div>
             {mapsUrl ? (
               <a className="pb-li" href={mapsUrl} target="_blank" rel="noreferrer"><Icon name="pin" className="pb-muted" /><div className="t">{p.venue ?? "Salle"}<small>{p.address ?? ""} · {p.home ? "Domicile" : "Extérieur"}</small></div><Icon name="right" size="sm" className="pb-muted" /></a>
@@ -169,7 +169,7 @@ function SessionDetail({ e }: { e: CalEvent }) {
       {rowerSession ? (
         <>
           <div className="lbl section">Au rameur · {Math.round(rowerSession.seconds / 60)} min</div>
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
             {rowerSession.intervals.map((iv) => <div key={iv.label} className="pb-li"><div className="t">{iv.label}<small>{Math.round(iv.seconds / 60)} min{iv.zone ? ` · ${ZONES[iv.zone].short}, facile` : " · très facile"} · {iv.spm[0]}–{iv.spm[1]} coups/min · résistance {iv.resistance}</small></div></div>)}
           </div>
         </>
@@ -177,15 +177,15 @@ function SessionDetail({ e }: { e: CalEvent }) {
       {e.type === "workout" && !rowerSession ? (
         <>
           {offer && e.status === "planned" && !running ? (
-            <Link to={`/rameur/apercu/${offer.kind}?event=${e.id}`} className="pb-glass pb-li" style={{ marginTop: 14, borderRadius: 16 }}>
-              <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--primary-bright)" }}><Icon name="rower" size="sm" /></div>
+            <Link to={`/rameur/apercu/${offer.kind}?event=${e.id}`} className="pb-glass pb-li acc-club" style={{ marginTop: 14 }}>
+              <div className="pb-tile pb-bump" style={{ width: 44, height: 44 }}><Icon name="rower" size="sm" /></div>
               <div className="t">{offer.kind === "recup" ? "Récupérer au rameur" : "S'échauffer au rameur"}<small>{offer.note}</small></div>
               <Icon name="right" size="sm" className="pb-muted" />
             </Link>
           ) : null}
           <div className="lbl section">{TEMPLATES[e.payload.template ?? ""]?.title ?? "Workout"} · {list.length} exercices</div>
           <LevelNote prog={prog} />
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
             {list.map((x) => (
               <Link key={x.id} to={`/exercice/${x.id}?lieu=${e.location ?? "maison"}`} className="pb-li">
                 <div className="t">{x.name}<small>{dose(x)} · {x.muscles}</small></div><Icon name="right" size="sm" className="pb-muted" />
@@ -197,7 +197,7 @@ function SessionDetail({ e }: { e: CalEvent }) {
       {e.type === "basket" ? (
         <>
           <div className="lbl section">{e.payload.mode === "shoot" ? "Jeux de shoot" : "Jeux de dribble"}</div>
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
             {(e.payload.games ?? []).map((g) => <div key={g} className="pb-li"><div className="t">{game(g)?.name}<small>{game(g)?.desc}</small></div></div>)}
           </div>
         </>
@@ -214,7 +214,7 @@ function SessionDetail({ e }: { e: CalEvent }) {
         <Sheet title="Déplacer la séance" onClose={() => setMoving(false)}>
           <p className="pb-muted" style={{ marginTop: 0, fontSize: 14 }}>Créneaux libres des 7 prochains jours, sans cours ni autre séance.</p>
           {options.length ? (
-            <div className="pb-glass" style={{ padding: "4px 0" }}>
+            <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
               {options.map((o) => (
                 <button key={o.d + o.start} className="pb-li" onClick={() => moveTo(o.d, o.start, o.location)}>
                   <div className="t">{longDate(o.d)}<small>{range(o.start, o.start + len)} · {PLACE_LABEL[o.location]}</small></div>

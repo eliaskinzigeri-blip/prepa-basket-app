@@ -79,7 +79,7 @@ export default function Progress() {
           const v = i.kind === "volume" ? list.reduce((n, x) => n + x.value, 0) : list.at(-1)?.value ?? null;
           const first = i.kind === "volume" ? null : list[0]?.value ?? null;
           return (
-            <button key={s.id} className="pb-glass pb-stat" style={{ borderColor: "rgba(140,123,255,.45)", textAlign: "left", color: "inherit" }} onClick={() => setChart(i.kind)} aria-pressed={chart === i.kind}>
+            <button key={s.id} className={`pb-glass pb-stat ${i.kind === "shoot_pct" ? "acc-basket" : i.kind === "rhr" || i.kind === "hrv" ? "acc-match" : "acc-primary"}`} style={{ textAlign: "left", color: "inherit" }} onClick={() => setChart(i.kind)} aria-pressed={chart === i.kind}>
               <span className="k">{s.label}</span>
               <span className="v">{v != null ? num(v, i.digits) : "—"}<small>{i.unit}</small></span>
               {v != null && first != null && list.length > 1 ? <span style={{ justifySelf: "start" }}><Delta diff={v - first} better={i.better} digits={i.digits} unit={i.unit === "%" ? "pts" : ""} /></span>
@@ -89,7 +89,7 @@ export default function Progress() {
         })}
       </div>
 
-      <div className="pb-glass" style={{ marginTop: 12, padding: 14 }}>
+      <div className="pb-glass acc-primary" style={{ marginTop: 12, padding: 14 }}>
         <div className="row between"><h3 className="s" style={{ fontSize: 16 }}>{ind.label}</h3><span className="pill-sm">Hebdo</span></div>
         <LineChart points={points} unit={ind.unit} digits={ind.digits} ariaLabel={`Évolution : ${ind.label}`} />
         <div className="pb-chips" style={{ marginTop: 10 }}>
@@ -98,16 +98,23 @@ export default function Progress() {
       </div>
 
       <div className="lbl section">Bilan de la semaine</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
-        <div className="pb-li"><div className="t">Séances faites<small>prévues jusqu'à aujourd'hui</small></div><b className="pb-num">{num(cur.done, cur.done % 1 ? 1 : 0)}/{cur.planned}</b><Delta diff={cur.done - prev.done} /></div>
+      <div className="pb-glass acc-success" style={{ padding: "4px 0" }}>
+        <div className="pb-li">
+          <span className="pb-ring sm" style={{ "--p": Math.min(100, Math.round((cur.done / Math.max(1, cur.planned)) * 100)), "--ring": "var(--success)" } as React.CSSProperties} aria-hidden="true"><Icon name="check" size="sm" /></span>
+          <div className="t">Séances faites<small>prévues jusqu'à aujourd'hui</small><div className="nu-bar" style={{ marginTop: 6 }} aria-hidden="true"><span style={{ width: `${Math.min(100, (cur.done / Math.max(1, cur.planned)) * 100)}%`, background: "var(--success)" }} /></div></div>
+          <b className="pb-num">{num(cur.done, cur.done % 1 ? 1 : 0)}/{cur.planned}</b><Delta diff={cur.done - prev.done} />
+        </div>
         <div className="pb-li"><div className="t">Volume soulevé</div><b className="pb-num">{num(cur.vol)} kg</b><Delta diff={prev.vol ? cur.vol - prev.vol : null} /></div>
         {hasRower(profile) ? <div className="pb-li"><div className="t">Rameur</div><b className="pb-num">{cur.rowMin} min</b><Delta diff={cur.rowMin - prev.rowMin} /></div> : null}
-        <Link to="/shoot/historique" className="pb-li" style={{ color: "inherit", textDecoration: "none" }}><div className="t">% au shoot<small>Analyses et replays de tes sessions</small></div><b className="pb-num">{cur.pct != null ? `${num(cur.pct)} %` : "—"}</b><Delta diff={cur.pct != null && prev.pct != null ? cur.pct - prev.pct : null} unit="pts" /><Icon name="right" size="sm" className="pb-muted" /></Link>
+        <Link to="/shoot/historique" className="pb-li" style={{ color: "inherit", textDecoration: "none" }}>
+          <span className="pb-ring sm" style={{ "--p": cur.pct != null ? Math.min(100, Math.round(cur.pct)) : 0, "--ring": "var(--cat-basket)" } as React.CSSProperties} aria-hidden="true"><Icon name="hoop" size="sm" /></span>
+          <div className="t">% au shoot<small>Analyses et replays de tes sessions</small></div><b className="pb-num">{cur.pct != null ? `${num(cur.pct)} %` : "—"}</b><Delta diff={cur.pct != null && prev.pct != null ? cur.pct - prev.pct : null} unit="pts" /><Icon name="right" size="sm" className="pb-muted" />
+        </Link>
         <div className="pb-li"><div className="t">Poids{weight.source === "trackfit" ? " (TrackFit)" : ""}</div><b className="pb-num">{weight.value != null ? `${num(weight.value, 1)} kg` : "—"}</b><Delta diff={weight.value != null && weight.prev != null ? weight.value - weight.prev : null} digits={1} /></div>
       </div>
 
       <div className="lbl section">Bilan du mois · tests</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         {TESTS.map((x) => {
           const l = latest(measurements, x.id);
           return (

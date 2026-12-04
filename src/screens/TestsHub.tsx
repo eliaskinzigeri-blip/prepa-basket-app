@@ -33,7 +33,7 @@ export default function TestsHub() {
       {mine.length ? (
         <>
           <div className="lbl section">Pour tes objectifs</div>
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
             {mine.map((x) => {
               const g = goals.find((y) => metricOf(y).test.id === x.id)!;
               const m = metricOf(g);
@@ -41,7 +41,7 @@ export default function TestsHub() {
               const doneToday = l.at?.slice(0, 10) === t;
               return (
                 <Link key={x.id} to={withEvent(x.to)} className="pb-li">
-                  <div className="pb-tile" style={{ width: 44, height: 44, color: doneToday ? "var(--success)" : "var(--primary-bright)" }}><Icon name={doneToday ? "check" : "target"} size="sm" /></div>
+                  <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: doneToday ? "var(--success)" : "var(--primary-bright)" }}><Icon name={doneToday ? "check" : "target"} size="sm" /></div>
                   <div className="t">{x.label}<small>{goals.filter((y) => metricOf(y).test.id === x.id).map(goalTitle).join(" · ")}{l.value != null ? ` · dernier : ${num(l.value, m.digits)} ${m.unit}` : ""}</small></div>
                   <Icon name="right" size="sm" className="pb-muted" />
                 </Link>
@@ -51,17 +51,17 @@ export default function TestsHub() {
           <div className="lbl section">Autres tests</div>
         </>
       ) : (
-        <Link to="/objectifs" className="pb-glass pb-li" style={{ marginTop: 14, borderRadius: 16 }}>
+        <Link to="/objectifs" className="pb-glass pb-li acc-primary" style={{ marginTop: 14 }}>
           <Icon name="target" className="pb-muted" /><div className="t">Fixe tes objectifs<small>Les tests du mois seront choisis pour eux</small></div><Icon name="right" size="sm" className="pb-muted" />
         </Link>
       )}
-      <div className="pb-glass" style={{ padding: "4px 0", marginTop: mine.length ? 0 : 18 }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0", marginTop: mine.length ? 0 : 18 }}>
         {TESTS.filter((x) => !mine.some((y) => y.id === x.id || y.to === `/test/${x.id}`)).map((x) => {
           const l = latest(measurements, x.id);
           const doneToday = l.at?.slice(0, 10) === t;
           return (
             <Link key={x.id} to={`/test/${x.id}${eventId ? `?event=${eventId}` : ""}`} className="pb-li">
-              <div className="pb-tile" style={{ width: 44, height: 44, color: doneToday ? "var(--success)" : "var(--primary-bright)" }}><Icon name={doneToday ? "check" : x.kind === "lines" ? "timer" : "bolt"} size="sm" /></div>
+              <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: doneToday ? "var(--success)" : "var(--primary-bright)" }}><Icon name={doneToday ? "check" : x.kind === "lines" ? "timer" : "bolt"} size="sm" /></div>
               <div className="t">{x.name}<small>{l.value != null ? `Dernier : ${num(l.value, x.digits)} ${x.unit}` : "Jamais mesuré"}</small></div>
               <Delta diff={l.value != null && l.prev != null ? l.value - l.prev : null} better={x.better} digits={x.digits} />
               <Icon name="right" size="sm" className="pb-muted" />
@@ -71,12 +71,12 @@ export default function TestsHub() {
       </div>
       {FEATURES.heartBelt ? (<>
       <div className="lbl section">Cœur</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
         {(() => {
           const l = latest(measurements, "rhr");
           return (
             <Link to={`/test/fc-repos${eventId ? `?event=${eventId}` : ""}`} className="pb-li">
-              <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
+              <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
               <div className="t">FC au repos<small>{l.value != null ? `Dernière : ${num(l.value)} bpm · le matin au réveil, 5 min` : "Le matin au réveil, 5 min avec la ceinture"}</small></div>
               <Delta diff={l.value != null && l.prev != null ? l.value - l.prev : null} better="lower" digits={0} />
               <Icon name="right" size="sm" className="pb-muted" />
@@ -88,9 +88,9 @@ export default function TestsHub() {
       {FEATURES.rower && hasRower(profile) ? (
         <>
           <div className="lbl section">Rameur</div>
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
             <Link to="/rameur/test" className="pb-li">
-              <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--primary-bright)" }}><Icon name="rower" size="sm" /></div>
+              <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: "var(--primary-bright)" }}><Icon name="rower" size="sm" /></div>
               <div className="t">Test de niveau 20 min<small>Cale tes allures au rameur. Ne remplace pas le test navette.</small></div>
               <Icon name="right" size="sm" className="pb-muted" />
             </Link>

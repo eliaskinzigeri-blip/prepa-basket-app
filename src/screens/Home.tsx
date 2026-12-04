@@ -87,7 +87,7 @@ export function Home() {
       {FEATURES.sleep ? <VfcCard /> : null}
 
       {hero ? <HeroCard e={hero} onStart={() => nav(startPath(hero))} /> : (
-        <div className="pb-glass hero empty" style={{ marginTop: 14 }}>
+        <div className="pb-glass hero empty acc-basket" style={{ marginTop: 14 }}>
           <Icon name="cal" size="lg" className="pb-muted" />
           <b>Aucune séance prévue</b>
           <p className="pb-muted" style={{ margin: 0, fontSize: 14 }}>Ton programme se régénère depuis le Profil.</p>
@@ -111,9 +111,9 @@ export function Home() {
       </div>
 
       {nextMatch ? (
-        <Link to={`/evenement/${nextMatch.id}`} className="pb-glass" style={{ marginTop: 12, padding: 8, display: "block", color: "inherit", textDecoration: "none" }}>
+        <Link to={`/evenement/${nextMatch.id}`} className="pb-glass acc-match" style={{ marginTop: 12, padding: 8, display: "block", color: "inherit", textDecoration: "none" }}>
           <div className="pb-row" style={{ padding: 0 }}>
-            <div className="pb-tile" style={{ background: "var(--cat-match)", color: "var(--bg-950)", border: 0, fontWeight: 700 }}>
+            <div className="pb-tile pb-bump" style={{ background: "var(--cat-match)", color: "var(--bg-950)", border: 0, fontWeight: 700 }}>
               <span style={{ fontSize: 11 }}>{DAYS_SHORT[weekday(nextMatch.date)].toUpperCase()}</span>
               <b className="pb-num" style={{ fontSize: 18, color: "var(--bg-950)" }}>{parse(nextMatch.date).getDate()}</b>
             </div>
@@ -125,10 +125,10 @@ export function Home() {
 
       {picker ? (
         <Sheet title="Jeu de dribble" onClose={() => setPicker(false)}>
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
             {GAMES.filter((g) => g.mode === "dribble").map((g) => (
               <button key={g.id} className="pb-li" onClick={() => nav(`/dribble/${g.id}`)}>
-                <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--cat-basket)" }}><Icon name="target" size="sm" /></div>
+                <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: "var(--cat-basket)" }}><Icon name="target" size="sm" /></div>
                 <div className="t">{g.name}<small>{g.desc}</small></div>
                 <Icon name="right" size="sm" className="pb-muted" />
               </button>
@@ -147,9 +147,9 @@ function avg(list: number[]) {
 
 function QuickTile({ icon, title, sub, onClick }: { icon: "ball" | "hoop"; title: string; sub: string; onClick: () => void }) {
   return (
-    <button className="pb-glass" style={{ padding: 8, borderRadius: 20, textAlign: "left", color: "inherit" }} onClick={onClick}>
+    <button className={`pb-glass ${icon === "ball" ? "acc-basket" : "acc-club"}`} style={{ padding: 8, textAlign: "left", color: "inherit" }} onClick={onClick}>
       <div className="pb-row" style={{ padding: 0 }}>
-        <div className="pb-tile" style={{ width: 48, height: 48, color: "var(--cat-basket)" }}><Icon name={icon} /></div>
+        <div className="pb-tile pb-bump" style={{ width: 48, height: 48 }}><Icon name={icon} /></div>
         <div><h4 style={{ fontSize: 15 }}>{title}</h4><p>{sub}</p></div>
       </div>
     </button>
@@ -183,7 +183,7 @@ function HeroCard({ e, onStart }: { e: CalEvent; onStart: () => void }) {
   const when = e.date === t ? "Séance du jour" : `Prochaine séance · ${dayLabel(e.date)}`;
   const color = e.type === "workout" ? "122,99,255" : e.type === "basket" ? "255,138,61" : "140,123,255";
   return (
-    <div className="pb-glass hero" style={{ marginTop: 14, padding: 6, overflow: "hidden" }}>
+    <div className="pb-glass hero acc-basket" style={{ marginTop: 14, padding: 6, overflow: "hidden" }}>
       <div style={{ height: 140, borderRadius: 24, position: "relative", overflow: "hidden", background: `radial-gradient(60% 80% at 75% 30%, rgba(${color},.55), transparent 60%), radial-gradient(50% 70% at 20% 90%, rgba(91,60,255,.6), transparent 70%), #101b45` }}>
         <svg viewBox="0 0 200 120" style={{ position: "absolute", right: -6, top: 4, width: 170, opacity: 0.9 }} aria-hidden="true">
           {e.type === "basket" ? (
@@ -220,20 +220,20 @@ function GoalsCard() {
   if (!profile) return null;
   if (!goals.length) {
     return (
-      <Link to="/objectifs" className="pb-glass pb-li" style={{ marginTop: 14, borderRadius: 20 }}>
-        <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--primary-bright)" }}><Icon name="target" size="sm" /></div>
+      <Link to="/objectifs" className="pb-glass pb-li acc-success" style={{ marginTop: 14 }}>
+        <div className="pb-tile pb-bump" style={{ width: 44, height: 44 }}><Icon name="target" size="sm" /></div>
         <div className="t">Fixe tes objectifs<small>Dunker, 40 % à 3 points, un bon cardio… et en combien de temps</small></div>
         <Icon name="right" size="sm" className="pb-muted" />
       </Link>
     );
   }
   return (
-    <Link to="/objectifs" className="pb-glass" style={{ marginTop: 14, padding: "4px 0", display: "block", color: "inherit", textDecoration: "none" }} aria-label="Mes objectifs">
+    <Link to="/objectifs" className="pb-glass acc-success" style={{ marginTop: 14, padding: "4px 0", display: "block", color: "inherit", textDecoration: "none" }} aria-label="Mes objectifs">
       {goals.slice(0, 2).map((g) => {
         const f = forecast(g, measurements, profile);
         return (
           <div key={g.id} className="pb-li">
-            <div className="pb-tile" style={{ width: 40, height: 40, color: f.reached ? "var(--success)" : "var(--primary-bright)" }}><Icon name={f.reached ? "check" : "target"} size="sm" /></div>
+            <div className="pb-tile pb-bump" style={{ width: 40, height: 40, color: f.reached ? "var(--success)" : "var(--primary-bright)" }}><Icon name={f.reached ? "check" : "target"} size="sm" /></div>
             <div className="t">{goalTitle(g)}<small>{f.reached ? "Atteint" : f.months == null ? "Test de départ à passer" : monthsLabel(f.months)}</small></div>
           </div>
         );

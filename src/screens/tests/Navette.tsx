@@ -125,7 +125,7 @@ export default function Navette() {
       {phase === "setup" ? (
         <>
           <p className="lead">Des allers-retours de 20 m, de plus en plus rapides. Il mesure ton cardio (VMA et VO2max).</p>
-          <ol className="pb-glass" style={{ margin: "18px 0 0", padding: "14px 16px 14px 34px", display: "grid", gap: 8, fontSize: 15, lineHeight: "22px" }}>
+          <ol className="pb-glass acc-primary" style={{ margin: "18px 0 0", padding: "14px 16px 14px 34px", display: "grid", gap: 8, fontSize: 15, lineHeight: "22px" }}>
             <li>Trace deux lignes à 20 m d'écart (plots ou lignes du terrain : une longueur de terrain fait 28 m).</li>
             <li>Monte le son du téléphone et pose-le près de toi. Échauffe-toi 10 minutes avant.</li>
             <li>À chaque bip, tu dois avoir atteint la ligne d'en face. Trois bips = palier suivant, un peu plus vite.</li>
@@ -137,9 +137,11 @@ export default function Navette() {
         </>
       ) : phase === "run" ? (
         <>
-          <div className="pb-glass" style={{ marginTop: 18, padding: 24, textAlign: "center" }}>
+          <div className="pb-glass hero acc-basket" style={{ marginTop: 18, padding: 24, textAlign: "center" }}>
             <div className="lbl">Palier</div>
-            <div className="pb-num" style={{ fontSize: 72, lineHeight: "80px" }}>{pos.stage}</div>
+            <div className="pb-ring lg" style={{ "--p": Math.min(100, Math.max(0, Math.round((1 - pos.next / legTime(pos.stage)) * 100))), "--ring": "var(--cat-basket)", margin: "12px auto" } as React.CSSProperties}>
+              <div className="pb-num" style={{ fontSize: 56, lineHeight: "60px", fontWeight: 700 }}>{pos.stage}</div>
+            </div>
             <div className="pb-muted">{num(speedOf(pos.stage), 1)} km/h · longueur {pos.leg} / {legsIn(pos.stage)}</div>
             <div className="navette-bar" style={{ ["--p" as string]: String(1 - pos.next / legTime(pos.stage)) }} aria-hidden="true" />
           </div>
@@ -147,7 +149,7 @@ export default function Navette() {
         </>
       ) : result ? (
         <>
-          <div className="pb-glass" style={{ marginTop: 18, padding: 20, display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", textAlign: "center", gap: 8 }}>
+          <div className="pb-glass acc-success" style={{ marginTop: 18, padding: 20, display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", textAlign: "center", gap: 8 }}>
             <div><div className="pb-num" style={{ fontSize: 30 }}>{result.stage}</div><div className="pb-muted" style={{ fontSize: 12 }}>palier</div></div>
             <div><div className="pb-num" style={{ fontSize: 30 }}>{num(result.vma, 1)}</div><div className="pb-muted" style={{ fontSize: 12 }}>VMA km/h</div></div>
             <div><div className="pb-num" style={{ fontSize: 30 }}>{num(result.vo2, 0)}</div><div className="pb-muted" style={{ fontSize: 12 }}>VO2max</div></div>

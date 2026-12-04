@@ -25,8 +25,8 @@ export function VfcCard() {
 
   if (measured) {
     return (
-      <Link to="/sommeil" className="pb-glass pb-li" style={{ marginTop: 14, borderRadius: 20 }}>
-        <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
+      <Link to="/sommeil" className="pb-glass pb-li acc-club" style={{ marginTop: 14 }}>
+        <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
         <div className="t">VFC ce matin : {h ? `${h.today} ms` : "mesurée"}<small>{h ? `Zone normale ${h.low} à ${h.high} ms` : `Encore ${hrvCalibration(points, t)} matin(s) pour connaître ta zone normale`}</small></div>
         {r.level ? <ReadyDot level={r.level} /> : <Icon name="right" size="sm" className="pb-muted" />}
       </Link>
@@ -34,8 +34,8 @@ export function VfcCard() {
   }
   if (nowMin() >= 12 * 60) return null;
   return (
-    <Link to="/test/fc-repos?court=1" className="pb-glass pb-li" style={{ marginTop: 14, borderRadius: 20 }}>
-      <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
+    <Link to="/test/fc-repos?court=1" className="pb-glass pb-li acc-club" style={{ marginTop: 14 }}>
+      <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
       <div className="t">Avant de te lever : mesure ta VFC<small>3 min allongé avec ta ceinture{sessionToday ? " : ta séance du jour s'y adapte" : ""}</small></div>
       <Icon name="right" size="sm" className="pb-muted" />
     </Link>
@@ -64,7 +64,7 @@ export default function VfcScreen() {
       <h1 className="t" style={{ margin: "18px 0 6px" }}>VFC du matin</h1>
       <p className="lead">La variabilité de ta fréquence cardiaque montre si ton corps a récupéré. Ta séance du jour s'adapte à ta forme.</p>
 
-      <div className="pb-glass" style={{ marginTop: 16, padding: 14, display: "grid", gap: 8 }}>
+      <div className={`pb-glass hero ${h?.drop || h?.trendLow ? "acc-basket" : "acc-club"}`} style={{ marginTop: 16, padding: 14, display: "grid", gap: 8 }}>
         {h ? (
           <>
             <div className="row between"><span>Ce matin</span><b className="pb-num" style={{ fontSize: 20 }}>{h.today} ms</b></div>
@@ -83,7 +83,7 @@ export default function VfcScreen() {
       </div>
 
       <div className="lbl section">Mes matins</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
         {history.length ? history.map(([d, v]) => (
           <div key={d} className="pb-li"><div className="t">{dayLabel(d)}</div><b className="pb-num">{Math.round(v)} ms</b></div>
         )) : <p className="pb-muted" style={{ padding: 16, margin: 0 }}>Aucune mesure pour l'instant.</p>}

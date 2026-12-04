@@ -118,7 +118,7 @@ function TrackfitSettings() {
         </div>
       ) : (
         <div className="col">
-          <label className="pb-glass" style={{ padding: 16, display: "flex", gap: 12, alignItems: "flex-start", cursor: "pointer" }}>
+          <label className="pb-glass acc-success" style={{ padding: 16, display: "flex", gap: 12, alignItems: "flex-start", cursor: "pointer" }}>
             <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} style={{ width: 22, height: 22, marginTop: 2, accentColor: "var(--primary)" }} />
             <span style={{ fontSize: 14, lineHeight: "21px" }}>J'accepte que Prépa Basket reçoive mes données corporelles depuis TrackFit pour suivre ma progression. Elles ne sont jamais partagées.</span>
           </label>
@@ -150,7 +150,7 @@ function AccountSettings() {
       <div className="hdr"><BackButton to="/profil" /></div>
       <h1 className="t" style={{ margin: "18px 0 6px" }}>Compte & confidentialité</h1>
       <p className="lead" style={{ marginBottom: 18 }}>{session?.user.email}</p>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
         <div className="pb-li"><Icon name="camera" className="pb-muted" /><div className="t">Vidéos<small>Stockées uniquement sur ce téléphone, jamais envoyées</small></div></div>
         <button className="pb-li" onClick={() => supabase.auth.signOut().then(() => window.location.assign("/"))}><Icon name="logout" className="pb-muted" /><div className="t">Se déconnecter</div></button>
         <button className="pb-li" onClick={() => setConfirm(true)}><Icon name="trash" style={{ color: "var(--danger)" }} /><div className="t" style={{ color: "var(--danger)" }}>Supprimer mon compte<small>Toutes tes données sont effacées</small></div></button>
@@ -186,7 +186,7 @@ function StepTests({ draft, set }: StepProps) {
     <div className="col" style={{ gap: 10 }}>
       <div className="col" role="radiogroup" aria-label="Une session de tests toutes les" style={{ gap: 8 }}>
         {TEST_FREQUENCIES.map((f) => (
-          <button key={f.weeks} type="button" role="radio" aria-checked={every === f.weeks} className={`pb-li pb-glass${every === f.weeks ? " active" : ""}`} style={{ borderRadius: 14 }} onClick={() => set({ test_every_weeks: f.weeks })}>
+          <button key={f.weeks} type="button" role="radio" aria-checked={every === f.weeks} className={`pb-li pb-glass${every === f.weeks ? " active acc-success" : ""}`} style={{ borderRadius: 14 }} onClick={() => set({ test_every_weeks: f.weeks })}>
             <div className="t">Toutes les {f.weeks} semaines<small>{f.hint}</small></div>
             {every === f.weeks ? <Icon name="check" size="sm" style={{ color: "var(--success)" }} /> : null}
           </button>

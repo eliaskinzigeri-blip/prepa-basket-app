@@ -58,7 +58,7 @@ export function ReadinessBanner({ e }: { e: CalEvent }) {
   }
 
   return (
-    <div className="pb-glass" style={{ marginTop: 14, padding: 14, display: "grid", gap: 10, borderLeft: `4px solid ${READY_COLOR[r.level]}` }} role="status">
+    <div className={`pb-glass ${r.level === "orange" ? "acc-basket" : "acc-primary"}`} style={{ marginTop: 14, padding: 14, display: "grid", gap: 10, borderLeft: `4px solid ${READY_COLOR[r.level]}` }} role="status">
       <div className="row between"><b>Forme du jour</b><ReadyDot level={r.level} /></div>
       <p style={{ margin: 0, fontSize: 14 }}>
         {effect === "light"

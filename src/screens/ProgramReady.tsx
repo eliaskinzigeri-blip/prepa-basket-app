@@ -52,7 +52,7 @@ export default function ProgramReady() {
   return (
     <main className="pb-page screen no-nav" style={{ paddingBottom: 160 }}>
       <div style={{ margin: "18px 0 0", display: "grid", justifyItems: "center", textAlign: "center" }}>
-        <div style={{ width: 84, height: 84, borderRadius: 28, display: "grid", placeItems: "center", background: "var(--primary)", boxShadow: "var(--shadow-glow), var(--shadow-inner)" }}>
+        <div className="pb-bump lg acc-primary">
           <Icon name="ball" size="lg" style={{ width: 40, height: 40 }} />
         </div>
         <h1 className="t" style={{ margin: "18px 0 6px" }}>{state === "ready" ? `Ta semaine est prête, ${p.first_name}` : "On prépare ta semaine…"}</h1>
@@ -67,14 +67,14 @@ export default function ProgramReady() {
         <>
           <div className="grid4" style={{ margin: "22px 0 18px" }}>
             {(["workout", "basket", "match", "rest"] as const).map((k) => (
-              <div key={k} className="pb-glass" style={{ padding: "12px 6px", textAlign: "center", borderRadius: 18 }}>
+              <div key={k} className={`pb-glass pb-stat ${k === "workout" ? "acc-primary" : k === "basket" ? "acc-basket" : k === "match" ? "acc-match" : "acc-success"}`} style={{ padding: "12px 6px", textAlign: "center" }}>
                 <b className="pb-num" style={{ fontSize: 24, color: CAT_COLOR[k] }}>{count(k)}</b>
                 <div className="pb-muted" style={{ fontSize: 12, marginTop: 2 }}>{{ workout: "Workout", basket: "Basket", match: "Match", rest: "Repos" }[k]}</div>
               </div>
             ))}
           </div>
           <div className="lbl" style={{ marginBottom: 10 }}>Tes 7 prochains jours, dès {longDate(t).toLowerCase()}</div>
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
             {week.map((e) => <WeekRow key={e.id} e={e} />)}
           </div>
         </>

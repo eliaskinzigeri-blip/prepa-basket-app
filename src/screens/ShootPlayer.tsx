@@ -49,7 +49,7 @@ export default function ShootPlayer() {
       <div className="hdr"><BackButton /><div style={{ flex: 1, paddingLeft: 6 }}><b style={{ fontSize: 17 }}>{shown} au shoot</b><div className="pb-subtle" style={{ fontSize: 13 }}>{series.length} série{series.length > 1 ? "s" : ""}</div></div></div>
       <div className="row" style={{ gap: 14, margin: "16px 2px" }}>
         {person?.photo ? <img src={person.photo} alt={`Visage de ${shown}`} width={72} height={72} style={{ borderRadius: "50%", objectFit: "cover" }} />
-          : <span className="pb-tile" style={{ width: 72, height: 72, borderRadius: "50%" }} aria-hidden="true"><Icon name="user" /></span>}
+          : <span className="pb-tile pb-bump" style={{ width: 72, height: 72, borderRadius: "50%" }} aria-hidden="true"><Icon name="user" /></span>}
         <div><b className="pb-num" style={{ fontSize: 30 }}>{attempts ? Math.round((made / attempts) * 100) : 0} %</b><div className="pb-muted" style={{ fontSize: 14 }}>{made} réussis sur {attempts} tirs, toutes séries</div></div>
       </div>
       <div className="grid3">
@@ -58,12 +58,12 @@ export default function ShootPlayer() {
         <Stat k="Meilleure" v={series.length ? Math.max(...series.map((s) => Math.round((s.made / s.attempts) * 100))) : "—"} unit={series.length ? "%" : ""} />
       </div>
       <div className="lbl section">Réussite par série</div>
-      <div className="pb-glass" style={{ padding: 12 }}>
+      <div className="pb-glass acc-basket" style={{ padding: 12 }}>
         <LineChart points={series.slice(-12).map((s) => ({ label: `${s.date.slice(8)}/${s.date.slice(5, 7)}`, value: Math.round((s.made / s.attempts) * 100) }))} unit="%" ariaLabel={`Réussite de ${shown} par série`} />
       </div>
       <div className="lbl section">Séries</div>
       {series.length ? (
-        <div className="pb-glass" style={{ padding: "4px 0" }}>
+        <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
           {[...series].reverse().map((s) => (
             <Link key={s.id} to={`/shoot/${s.id}`} className="pb-li" style={{ color: "inherit", textDecoration: "none" }}>
               <div className="t">{dayLabel(s.date)}<small>{s.group ? "À plusieurs" : "Solo"} · {s.made}/{s.attempts}</small></div>

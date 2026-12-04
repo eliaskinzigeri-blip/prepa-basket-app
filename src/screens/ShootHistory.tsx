@@ -36,7 +36,7 @@ export default function ShootHistory() {
       {error ? <div style={{ marginTop: 14 }}><Notice tone="error">Impossible de charger tes sessions. Vérifie ta connexion et réessaie.</Notice></div> : null}
 
       <div className="lbl section">Joueurs</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         <Link to={`/shoot/joueur/${ME}`} className="pb-li" style={{ color: "inherit", textDecoration: "none" }}>
           <Icon name="user" className="pb-muted" /><div className="t">Toi<small>Ton % sur toutes tes séries</small></div><Icon name="right" size="sm" className="pb-muted" />
         </Link>
@@ -49,7 +49,7 @@ export default function ShootHistory() {
 
       <div className="lbl section">Sessions</div>
       {list.length ? (
-        <div className="pb-glass" style={{ padding: "4px 0" }}>
+        <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
           {list.map((s) => {
             const r = s.results ?? {};
             const players = (r.players ?? []) as PlayerResult[];

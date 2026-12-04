@@ -28,10 +28,10 @@ export default function BasketSession() {
       </div>
       {homeNoHoop ? <div style={{ marginTop: 10 }}><Notice tone="error">Pas de panier à la maison : fais cette séance sur un terrain.</Notice></div> : null}
       <div className="lbl section">Jeux du jour</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
         {games.map((g, i) => (
           <button key={g!.id} className="pb-li" onClick={() => open(g!.id)}>
-            <div className="pb-tile" style={{ width: 44, height: 44, color: "var(--cat-basket)" }}><b className="pb-num" style={{ fontSize: 18 }}>{i + 1}</b></div>
+            <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: "var(--cat-basket)" }}><b className="pb-num" style={{ fontSize: 18 }}>{i + 1}</b></div>
             <div className="t">{g!.name}<small>{g!.minutes} min · {g!.desc}</small></div>
             <Icon name="play" size="sm" className="pb-muted" />
           </button>

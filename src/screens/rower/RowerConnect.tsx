@@ -45,14 +45,14 @@ export default function RowerConnect() {
       <h1 className="t" style={{ margin: "18px 0 6px" }}>Connecte ton rameur</h1>
       <p className="lead">Allume la console en ramant quelques coups, puis lance la recherche.</p>
 
-      <div className="pb-glass" style={{ padding: "4px 0", marginTop: 18 }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0", marginTop: 18 }}>
         <button className="pb-li" onClick={connected ? undefined : search} disabled={busy}>
-          <div className="pb-tile" style={{ width: 44, height: 44, color: connected ? "var(--success)" : "var(--primary-bright)" }}><Icon name="rower" size="sm" /></div>
+          <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: connected ? "var(--success)" : "var(--primary-bright)" }}><Icon name="rower" size="sm" /></div>
           <div className="t">{r?.name ?? known?.name ?? "Domyos Woodrower"}<small>{connected ? (r?.isDemo ? "Rameur simulé : aucune donnée réelle" : r?.control === "control" ? "Résistance pilotée par l'app" : "Lecture seule : tu règles la molette") : known ? "Dernier utilisé" : "Domyos compatible FTMS"}</small></div>
           <b style={{ fontSize: 14, color: connected ? "var(--success)" : undefined }}>{connected ? "Connecté" : busy ? "Recherche…" : "Connecter"}</b>
         </button>
         <button className="pb-li" onClick={hub.hrState === "connected" ? undefined : addHr}>
-          <div className="pb-tile" style={{ width: 44, height: 44, color: hub.hrState === "connected" ? "var(--success)" : "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
+          <div className="pb-tile pb-bump" style={{ width: 44, height: 44, color: hub.hrState === "connected" ? "var(--success)" : "var(--cat-match)" }}><Icon name="heart" size="sm" /></div>
           <div className="t">Ceinture cardio<small>{hub.hrState === "connected" ? hub.hrName : "Facultatif · Bluetooth standard"}</small></div>
           <b style={{ fontSize: 14, color: hub.hrState === "connected" ? "var(--success)" : undefined }}>{hub.hrState === "connected" ? "Connectée" : hub.hrState === "searching" ? "Recherche…" : "Ajouter"}</b>
         </button>
@@ -67,7 +67,7 @@ export default function RowerConnect() {
         {!isIOS() && !hasBle ? <Notice>Ce navigateur ne gère pas le Bluetooth. Ouvre Prépa Basket dans Chrome ou Edge, ou essaie le rameur simulé.</Notice> : null}
       </div>
 
-      <div className="pb-glass" style={{ padding: "4px 0", marginTop: 14 }}>
+      <div className="pb-glass acc-primary" style={{ padding: "4px 0", marginTop: 14 }}>
         <Link to="/rameur/test" className="pb-li"><Icon name="timer" className="pb-muted" /><div className="t">Test de niveau 20 min<small>Cale tes allures au rameur</small></div><Icon name="right" size="sm" className="pb-muted" /></Link>
         <Link to="/rameur/diagnostic" className="pb-li"><Icon name="bluetooth" className="pb-muted" /><div className="t">Diagnostic Bluetooth<small>Relever les réponses du rameur</small></div><Icon name="right" size="sm" className="pb-muted" /></Link>
       </div>
@@ -124,7 +124,7 @@ export function RowerDiagnostic() {
       <div className="hdr"><BackButton /></div>
       <h1 className="t" style={{ margin: "18px 0 6px" }}>Diagnostic Bluetooth</h1>
       <p className="lead">Rame quelques coups pendant le relevé, puis copie le résultat.</p>
-      <div className="pb-glass" style={{ padding: 14, marginTop: 14, display: "grid", gap: 4 }}>
+      <div className="pb-glass acc-club" style={{ padding: 14, marginTop: 14, display: "grid", gap: 4 }}>
         <b>{r ? `${r.name} : ${LINK_TEXT[r.state]}` : "Aucun rameur connecté"}</b>
         <span className="pb-muted" style={{ fontSize: 13 }}>Pilotage : {r ? CONTROL_TEXT[r.control] : "—"}</span>
         {s ? <span className="pb-muted pb-num" style={{ fontSize: 13 }}>{s.spm} coups/min · {s.paceSec} s/500 m · {s.watts} W · {s.distanceM} m · FC {s.hr} · niveau {s.level ?? "?"}</span> : null}
@@ -140,7 +140,7 @@ export function RowerDiagnostic() {
         <span className="lbl">Journal ({hub.log.length} lignes)</span>
         <button className="pb-btn" disabled={!hub.log.length} onClick={copy}>{copied ? "Copié" : "Copier"}</button>
       </div>
-      <pre className="pb-glass" tabIndex={0} aria-label="Journal Bluetooth" style={{ padding: 12, margin: 0, maxHeight: 280, overflow: "auto", fontSize: 12, whiteSpace: "pre-wrap" }}>{hub.log.join("\n") || "Le journal se remplit à la connexion."}</pre>
+      <pre className="pb-glass inset" tabIndex={0} aria-label="Journal Bluetooth" style={{ padding: 12, margin: 0, maxHeight: 280, overflow: "auto", fontSize: 12, whiteSpace: "pre-wrap" }}>{hub.log.join("\n") || "Le journal se remplit à la connexion."}</pre>
     </main>
   );
 }

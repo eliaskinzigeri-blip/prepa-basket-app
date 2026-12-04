@@ -99,8 +99,10 @@ export default function RestingHeart() {
       ) : null}
 
       {phase === "run" ? (
-        <section className="pb-glass" aria-live="polite" style={{ marginTop: 18, padding: "26px 16px", textAlign: "center", display: "grid", gap: 6 }}>
-          <span className="pb-num" style={{ fontSize: 64, lineHeight: "68px", fontWeight: 700, color: "var(--cat-match)" }}>{heart.bpm || "–"}<span style={{ fontSize: 22, marginLeft: 6 }}>bpm</span></span>
+        <section className="pb-glass hero acc-basket" aria-live="polite" style={{ marginTop: 18, padding: "26px 16px", textAlign: "center", display: "grid", justifyItems: "center", gap: 10 }}>
+          <div className="pb-ring lg" style={{ "--p": Math.min(100, Math.round((elapsed / TOTAL) * 100)), "--ring": "var(--cat-basket)" } as React.CSSProperties}>
+            <span className="pb-num" style={{ fontSize: 40, lineHeight: "44px", fontWeight: 700, color: "var(--cat-match)" }}>{heart.bpm || "–"}<span style={{ fontSize: 15, display: "block", fontWeight: 600 }}>bpm</span></span>
+          </div>
           <b style={{ fontSize: 15 }}>{settling ? "Installe-toi, ton cœur se calme" : "Mesure en cours, ne bouge pas"}</b>
           <span className="pb-muted pb-num">{chrono(Math.max(0, TOTAL - elapsed))}</span>
           {!connected ? <Notice tone="error">Ceinture déconnectée : la mesure s'arrête.</Notice> : null}
@@ -108,7 +110,7 @@ export default function RestingHeart() {
       ) : null}
 
       {phase === "done" && result ? (
-        <section className="pb-glass" style={{ marginTop: 18, padding: "22px 16px", display: "grid", gap: 10 }}>
+        <section className="pb-glass acc-success" style={{ marginTop: 18, padding: "22px 16px", display: "grid", gap: 10 }}>
           <div className="row between"><span>FC au repos</span><b className="pb-num" style={{ fontSize: 28 }}>{result.rhr} bpm</b></div>
           <div className="row between"><span>Variabilité cardiaque (RMSSD)</span><b className="pb-num" style={{ fontSize: 20 }}>{result.hrv != null ? `${result.hrv} ms` : "—"}</b></div>
           {diff != null ? <p className="pb-muted" style={{ margin: 0, fontSize: 14 }}>{diff < 0 ? `${-diff} bpm de moins que la dernière fois : ton cœur travaille moins pour le même repos.` : diff > 0 ? `${diff} bpm de plus que la dernière fois. Fatigue, mauvaise nuit ou début de maladie la font monter : regarde la tendance sur plusieurs semaines.` : "Identique à la dernière fois."}</p> : null}

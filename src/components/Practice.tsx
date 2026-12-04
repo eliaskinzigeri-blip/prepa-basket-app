@@ -43,8 +43,8 @@ export function Practice({ lessonId, plusTo, backTo }: { lessonId: string; plusT
     return (
       <section aria-live="polite">
         <div className="lbl section">Pratique terminée</div>
-        <div className="pb-glass" style={{ padding: "18px 16px", textAlign: "center" }}>
-          <div style={{ fontSize: 34, fontWeight: 800 }}>{score} / {list.length}</div>
+        <div className="pb-glass acc-success" style={{ padding: "18px 16px", textAlign: "center" }}>
+          <div className="pb-num" style={{ fontSize: 34, fontWeight: 800 }}>{score} / {list.length}</div>
           <p className="pb-muted" style={{ margin: "6px 0 14px" }}>{score === list.length ? "Sans faute : tu as bien assimilé la leçon." : "Relis « Ton rôle » puis retente pour tout réussir."}</p>
           <div style={{ display: "grid", gap: 10 }}>
             <Link to={backTo} replace className="pb-btn primary lg block">Retour au parcours</Link>
@@ -61,7 +61,7 @@ export function Practice({ lessonId, plusTo, backTo }: { lessonId: string; plusT
   return (
     <section>
       <div className="lbl section">À toi de jouer · {i + 1}/{list.length}</div>
-      <div className="pb-glass" style={{ padding: "14px 14px 16px", display: "grid", gap: 12, gridTemplateColumns: "minmax(0, 1fr)" }}>
+      <div className="pb-glass acc-primary" style={{ padding: "14px 14px 16px", display: "grid", gap: 12, gridTemplateColumns: "minmax(0, 1fr)" }}>
         <p style={{ margin: 0, fontSize: 16, lineHeight: "23px", fontWeight: 600 }}>{ex!.consigne}</p>
 
         {ex!.type === "choix" ? (

@@ -354,7 +354,7 @@ export default function DribbleGame() {
 
       <div className="cam-bottom">
         {phase === "setup" ? (
-          <div className="pb-glass hero" style={{ padding: 16, background: "rgba(13,27,77,.92)" }}>
+          <div className="pb-glass hero acc-basket" style={{ padding: 16, backgroundColor: "rgba(13,27,77,.92)" }}>
             <h1 className="t" style={{ fontSize: 22 }}>{def.name}</h1>
             {rotateHint}
             <p className="lead" style={{ margin: "4px 0 12px" }}>{def.desc}{def.id === "main_faible" ? ` Ta main faible : ${weak === "left" ? "gauche" : "droite"}.` : ""}</p>
@@ -369,7 +369,7 @@ export default function DribbleGame() {
           </div>
         ) : null}
         {phase === "calib" ? (
-          <div className="pb-glass" style={{ padding: 16, background: "rgba(13,27,77,.85)" }}>
+          <div className="pb-glass acc-club" style={{ padding: 16, backgroundColor: "rgba(13,27,77,.85)" }}>
             <b style={{ fontSize: 16 }}>Calibrage</b>
             {rotateHint}
             <p className="pb-muted" style={{ margin: "4px 0 12px", fontSize: 14 }}>Pose le téléphone au sol ou sur un trépied, à {home ? "1,5" : "2–3"} m, écran vers toi.</p>
@@ -389,7 +389,7 @@ export default function DribbleGame() {
           </div>
         ) : null}
         {(phase === "play" || phase === "count") && !landscape ? (
-          <div className="pb-glass">
+          <div className="pb-glass acc-primary">
             <div style={{ padding: "14px 16px", display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 8, textAlign: "center" }}>
               <div><b className="pb-num" style={{ fontSize: 22 }}>{hud.dribbles}</b><div className="pb-muted" style={{ fontSize: 12 }}>dribbles</div></div>
               <div><b className="pb-num" style={{ fontSize: 22 }}>{num(hud.rate, 1)}</b><div className="pb-muted" style={{ fontSize: 12 }}>dribbles/s</div></div>
@@ -402,7 +402,7 @@ export default function DribbleGame() {
           </div>
         ) : null}
         {phase === "done" ? (
-          <div className="pb-glass hero" style={{ padding: 16, textAlign: "center", background: "rgba(13,27,77,.92)" }}>
+          <div className="pb-glass hero acc-success" style={{ padding: 16, textAlign: "center", backgroundColor: "rgba(13,27,77,.92)" }}>
             <div className="lbl">{ambi ? "Main faible / main forte" : lower ? "Temps" : def.id === "sequence" ? "Plus longue séquence" : "Score"}</div>
             <div className="pb-num" style={{ fontSize: 56, fontWeight: 600, lineHeight: "64px" }}>{result ? (ambi ? `${result.score} %` : lower ? (result.score ? `${num(result.score, 2)} s` : "—") : num(result.score)) : "…"}</div>
             {ambi && ambiRes ? <p className="pb-muted" style={{ margin: "4px 0 0", fontSize: 14 }}>Main {handName(weak)} : {num(ambiRes.weak, 1)} dribbles/s · main {handName(weak === "left" ? "right" : "left")} : {num(ambiRes.strong, 1)} dribbles/s</p> : null}

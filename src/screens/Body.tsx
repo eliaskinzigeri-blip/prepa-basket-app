@@ -50,7 +50,7 @@ export default function Body() {
     <main className="pb-page screen no-nav">
       <div className="hdr"><BackButton /><h1 className="t" style={{ fontSize: 22 }}>Mesures corporelles</h1></div>
       {FEATURES.scale ? (<>
-      <div className="pb-glass" style={{ padding: "4px 0", marginTop: 12 }}>
+      <div className={`pb-glass ${profile?.trackfit_connected ? "acc-success" : "acc-club"}`} style={{ padding: "4px 0", marginTop: 12 }}>
         <div className="pb-li">
           <div className="t">TrackFit<small>{profile?.trackfit_connected ? `Synchro ${ago(profile.trackfit_synced_at)}` : "Non connecté · saisie manuelle"}</small></div>
           <span className="pill-sm" style={{ color: profile?.trackfit_connected ? "var(--success)" : "var(--ink-muted)" }}>{profile?.trackfit_connected ? "Connecté" : "Déconnecté"}</span>
@@ -68,12 +68,12 @@ export default function Body() {
       <div className="pb-chips" style={{ margin: "16px 0 0" }}>
         {KINDS.map((k) => <Chip key={k} active={k === kind} onClick={() => { setKind(k); setValue(""); setMsg(null); }}>{INDICATORS[k].label}</Chip>)}
       </div>
-      <div className="pb-glass" style={{ marginTop: 12, padding: 14 }}>
+      <div className="pb-glass acc-club" style={{ marginTop: 12, padding: 14 }}>
         <h3 className="s" style={{ fontSize: 16 }}>{ind.label} · 3 mois</h3>
         <LineChart points={pts} unit={ind.unit} digits={ind.digits} ariaLabel={ind.label} />
       </div>
       {!profile?.trackfit_connected ? (
-        <form className="pb-glass" style={{ marginTop: 12, padding: 14, display: "grid", gap: 10 }} onSubmit={add}>
+        <form className="pb-glass acc-primary" style={{ marginTop: 12, padding: 14, display: "grid", gap: 10 }} onSubmit={add}>
           <label className="lbl" htmlFor="wv">{entry.title}</label>
           <div className="row">
             <div className="input-unit" style={{ flex: 1 }}><input id="wv" className="input" inputMode="decimal" value={value} onChange={(e) => setValue(e.target.value)} placeholder={entry.hint} /><span>{ind.unit}</span></div>
@@ -83,7 +83,7 @@ export default function Body() {
         </form>
       ) : <p className="pb-subtle" style={{ fontSize: 13 }}>Pour saisir tes mesures à la main, déconnecte TrackFit dans <Link className="link" to="/profil/trackfit">Profil › TrackFit</Link>.</p>}
       <div className="lbl section">Historique</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         {history.length ? history.map((m) => (
           <div key={m.id} className="pb-li"><div className="t">{num(Number(m.value), ind.digits)} {ind.unit}<small>{new Date(m.measured_at).toLocaleString("fr-FR", { dateStyle: "medium", timeStyle: "short" })}</small></div><span className="pill-sm">{m.source === "trackfit" ? "TrackFit" : m.source === "camera" ? "Caméra" : "Manuel"}</span></div>
         )) : <p className="pb-muted" style={{ padding: 16, margin: 0 }}>Aucune mesure pour l'instant.</p>}

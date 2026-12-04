@@ -393,7 +393,7 @@ export default function ShootSession() {
 
       <div className="cam-bottom">
         {phase === "setup" ? (
-          <div className="pb-glass hero" style={{ padding: 16, background: "rgba(13,27,77,.92)" }}>
+          <div className="pb-glass hero acc-basket" style={{ padding: 16, backgroundColor: "rgba(13,27,77,.92)" }}>
             <h1 className="t" style={{ fontSize: 22 }}>{def.name}</h1>
             <p className="lead" style={{ margin: "4px 0 12px" }}>{def.desc}</p>
             <div className="pb-chips" style={{ marginBottom: 10 }} role="group" aria-label="Seul ou à plusieurs">
@@ -418,7 +418,7 @@ export default function ShootSession() {
           </div>
         ) : null}
         {phase === "calib" ? (
-          <div className="pb-glass" style={{ padding: 16, background: "rgba(13,27,77,.88)" }}>
+          <div className="pb-glass acc-club" style={{ padding: 16, backgroundColor: "rgba(13,27,77,.88)" }}>
             <b style={{ fontSize: 16 }}>Calibrage du panier</b>
             <p className="pb-muted" style={{ margin: "4px 0 10px", fontSize: 14 }}>{rim ? "Ajuste la taille du cercle violet sur l'arceau." : "Touche le cercle du panier à l'écran."}</p>
             <div className="col" style={{ gap: 10 }}>
@@ -438,7 +438,7 @@ export default function ShootSession() {
           </div>
         ) : null}
         {phase === "play" ? (
-          <div className="pb-glass" style={{ padding: "14px 16px" }}>
+          <div className="pb-glass acc-primary" style={{ padding: "14px 16px" }}>
             <div className="grid3" style={{ textAlign: "center" }}>
               <div><b className="pb-num" style={{ fontSize: 22 }}>{lastShot && lastShot.measured !== false ? `${lastShot.angle}°` : "—"}</b><div className="pb-muted" style={{ fontSize: 12 }}>angle</div></div>
               <div><b className="pb-num" style={{ fontSize: 22 }}>{lastShot && lastShot.measured !== false ? num(lastShot.speed, 1) : "—"}</b><div className="pb-muted" style={{ fontSize: 12 }}>m/s</div></div>
@@ -452,7 +452,7 @@ export default function ShootSession() {
           <GroupReview cards={cards} names={names} saving={saving} onSave={save} onChange={(i, c) => setCards((l) => l.map((x, k) => (k === i ? { ...x, ...c } : x)))} />
         ) : null}
         {phase === "done" && !group ? (
-          <div className="pb-glass hero" style={{ padding: 16, background: "rgba(13,27,77,.94)" }}>
+          <div className="pb-glass hero acc-success" style={{ padding: 16, backgroundColor: "rgba(13,27,77,.94)" }}>
             <b style={{ fontSize: 16 }}>Vérifie le comptage</b>
             <p className="pb-muted" style={{ margin: "4px 0 12px", fontSize: 14 }}>La caméra a compté {shots.filter((s) => s.made).length} réussis sur {shots.length}. Corrige si besoin.</p>
             <div className="row between" style={{ flexWrap: "wrap", gap: 10 }}>

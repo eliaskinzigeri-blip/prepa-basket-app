@@ -50,7 +50,7 @@ export default function ShootAnalysis() {
       {players.length ? (
         <>
           <div className="lbl section" style={{ marginTop: 14 }}>Joueurs</div>
-          <div className="pb-glass" style={{ padding: "4px 0" }}>
+          <div className="pb-glass acc-primary" style={{ padding: "4px 0" }}>
             {players.map((p) => (
               <Link key={p.key} to={`/shoot/joueur/${p.key}`} className="pb-li" style={{ color: "inherit", textDecoration: "none" }}>
                 <Icon name="user" className="pb-muted" />
@@ -72,7 +72,7 @@ export default function ShootAnalysis() {
       </div>
 
       {tab === "chart" ? (
-        <div className="pb-glass hero" style={{ padding: 12 }}>
+        <div className="pb-glass hero acc-basket" style={{ padding: 12 }}>
           <svg viewBox="0 0 330 250" style={{ width: "100%", display: "block" }} role="img" aria-label={`Carte des tirs : ${total.made} réussis sur ${total.attempts}`}>
             <g fill="none" stroke="rgba(255,255,255,.28)" strokeWidth="1.5">
               <rect x="1" y="1" width="328" height="248" rx="14" /><rect x="115" y="1" width="100" height="120" /><circle cx="165" cy="121" r="36" />
@@ -93,7 +93,7 @@ export default function ShootAnalysis() {
           </div>
         </div>
       ) : tab === "shots" ? (
-        <div className="pb-glass" style={{ padding: "4px 0" }}>
+        <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
           {shots.length ? shots.map((sh, i) => (
             <button key={i} className="pb-li" onClick={() => r.hasVideo && setReplay(i)} disabled={!r.hasVideo}>
               <span className="pill-sm" style={{ color: sh.made ? "var(--success)" : "var(--danger)", minWidth: 40, justifyContent: "center" }}>{sh.made ? "✓" : "✕"} {i + 1}</span>
@@ -117,7 +117,7 @@ export default function ShootAnalysis() {
         <Stat k="Distance" v={players.length ? (mDist != null ? num(mDist, 1) : "—") : r.avgDistance != null ? num(r.avgDistance, 1) : "—"} unit="m" />
       </div>
       {(r.advice ?? []).length ? (
-        <div className="pb-glass" style={{ marginTop: 12, padding: 14, borderColor: "rgba(140,123,255,.45)", background: "var(--primary-soft)" }}>
+        <div className="pb-glass acc-primary" style={{ marginTop: 12, padding: 14 }}>
           <div className="row" style={{ marginBottom: 6 }}><Icon name="bolt" size="sm" style={{ color: "var(--primary-bright)" }} /><b style={{ fontSize: 15 }}>Conseil</b></div>
           {(r.advice as string[]).map((a) => <p key={a} style={{ margin: "0 0 4px", fontSize: 14, lineHeight: "21px" }}>{a}</p>)}
         </div>
@@ -211,7 +211,7 @@ function AppleCheck({ sessionId, shots }: { sessionId: string; shots: Shot[] }) 
     setBusy(null);
   }
   return (
-    <div className="pb-glass" style={{ marginTop: 12, padding: 14, display: "grid", gap: 8 }}>
+    <div className="pb-glass acc-club" style={{ marginTop: 12, padding: 14, display: "grid", gap: 8 }}>
       <b style={{ fontSize: 15 }}>Deuxième avis : détection Apple (essai)</b>
       <span className="pb-muted" style={{ fontSize: 13 }}>Apple repère les trajectoires du ballon dans ta vidéo. On compare avec les tirs comptés par l'app, pour voir laquelle est la plus fiable.</span>
       {res ? (

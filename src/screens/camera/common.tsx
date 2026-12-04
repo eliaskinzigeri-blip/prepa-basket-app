@@ -9,7 +9,7 @@ export function WarmupGate({ onDone, children }: { onDone: () => void; children?
   return (
     <div className="col">
       <span className="lbl">Échauffement obligatoire</span>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
         {WARMUP_ITEMS.map((w, i) => (
           <button key={w} className="pb-li" aria-pressed={c[i]} onClick={() => setC((x) => x.map((v, k) => (k === i ? !v : v)))}>
             <span className={`check-row${c[i] ? " ok" : ""}`}><span className="dotc">{c[i] ? <Icon name="check" size="sm" /> : null}</span></span>

@@ -7,7 +7,30 @@
  * - respect strict de prefers-reduced-motion et idempotence à la ré-initialisation.
  */
 
-const REVEAL_SELECTOR = ".pb-glass, .path-chapter, .path-unit-head, .path-node, .lbl.section, .grid2 > *, .lp-text";
+const REVEAL_SELECTOR = [
+  ".pb-glass",
+  ".path-chapter",
+  ".path-unit-head",
+  ".path-node",
+  ".lbl.section",
+  ".grid2 > *",
+  ".lp-text",
+  ".pb-ring",
+  ".pb-stat",
+  ".pb-bump",
+  ".lib-row",
+  ".cal-ev",
+  ".pb-glass .row",
+  ".acc-basket",
+  ".acc-club",
+  ".acc-match",
+  ".acc-success",
+  ".acc-primary",
+  ".goal-bar",
+  ".nu-bar",
+  ".navette-bar",
+  ".rw-progress",
+].join(", ");
 
 let cleanupMotion: (() => void) | null = null;
 let touchListenerAdded = false;
@@ -27,6 +50,7 @@ function isExcluded(el: Element): boolean {
   if (!(el instanceof HTMLElement)) return true;
   if (el.hasAttribute("data-no-reveal") || el.closest("[data-no-reveal]") !== null) return true;
   if (el.closest(".navwrap, .bottom-action, .fade") !== null) return true;
+  if (el.parentElement?.closest("details") !== null) return true;
   if (el.closest("svg") !== null) return true;
   return false;
 }

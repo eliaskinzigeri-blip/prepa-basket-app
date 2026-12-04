@@ -70,7 +70,7 @@ export default function Calendar() {
 
       {view === "week" ? (
         <>
-          <div className="pb-glass" style={{ padding: 12 }}>
+          <div className="pb-glass acc-primary" style={{ padding: 12 }}>
             <div className="row between" style={{ marginBottom: 10 }}>
               <IconButton icon="left" small label="Semaine précédente" onClick={() => setDay(addDays(monday, -7))} />
               <b className="pb-num" style={{ fontSize: 17 }}>{weekRange(monday)}</b>
@@ -235,9 +235,9 @@ function DayRow({ e, highlighted, onOpen, onGo }: { e: CalEvent; highlighted: bo
     ? `${range(e.start_min, null)} · ${e.payload.home ? "Domicile" : "Extérieur"}${e.payload.us != null ? ` · ${e.payload.us}–${e.payload.them}` : ""}`
     : e.type === "rest" ? "Repos complet" : `${range(e.start_min, e.end_min)} · ${PLACE_LABEL[e.location ?? ""] ?? ""}`;
   return (
-    <div className="pb-glass" style={{ padding: 8, outline: highlighted ? "2px solid var(--primary-bright)" : undefined }}>
+    <div className={`pb-glass ${e.type === "match" ? "acc-match" : e.type === "basket" ? "acc-basket" : e.type === "rest" ? "acc-success" : "acc-primary"}`} style={{ padding: 8, outline: highlighted ? "2px solid var(--primary-bright)" : undefined }}>
       <div className="pb-row" style={{ padding: 0 }}>
-        <button className="pb-tile" style={{ color: CAT_COLOR[e.type], cursor: "pointer" }} onClick={onOpen} aria-label={`Détail : ${e.title}`}>
+        <button className="pb-tile pb-bump" style={{ color: CAT_COLOR[e.type], cursor: "pointer" }} onClick={onOpen} aria-label={`Détail : ${e.title}`}>
           <Icon name={tile} />{e.start_min != null ? <span>{range(e.start_min, null)}</span> : null}
         </button>
         <button style={{ flex: 1, minWidth: 0, background: "none", border: 0, textAlign: "left", padding: 0 }} onClick={onOpen} aria-label={`${e.title}, ${sub}`}>
@@ -257,7 +257,7 @@ function MonthView({ month, onPick, onMonth }: { month: string; onPick: (d: stri
   const m = parse(first).getMonth();
   const t = today();
   return (
-    <div className="pb-glass" style={{ padding: 12 }}>
+    <div className="pb-glass acc-club" style={{ padding: 12 }}>
       <div className="row between" style={{ marginBottom: 10 }}>
         <IconButton icon="left" small label="Mois précédent" onClick={() => onMonth(addDays(first, -1))} />
         <b className="pb-num" style={{ fontSize: 17 }}>{monthTitle(first)}</b>
@@ -285,9 +285,9 @@ function MonthView({ month, onPick, onMonth }: { month: string; onPick: (d: stri
 function MatchList({ onOpen }: { onOpen: (id: string) => void }) {
   const { events, profile } = useApp();
   const list = events.filter((e) => e.type === "match").sort((a, b) => a.date.localeCompare(b.date));
-  if (!list.length) return <div className="pb-glass empty"><Icon name="trophy" size="lg" className="pb-muted" /><b>Aucun match</b><p className="pb-muted" style={{ margin: 0, fontSize: 14 }}>{profile?.ffbb_team ? "Ils apparaîtront à la prochaine synchro FFBB." : "Connecte ton club FFBB dans le Profil, ou ajoute un match avec +."}</p></div>;
+  if (!list.length) return <div className="pb-glass empty acc-match"><Icon name="trophy" size="lg" className="pb-muted" /><b>Aucun match</b><p className="pb-muted" style={{ margin: 0, fontSize: 14 }}>{profile?.ffbb_team ? "Ils apparaîtront à la prochaine synchro FFBB." : "Connecte ton club FFBB dans le Profil, ou ajoute un match avec +."}</p></div>;
   return (
-    <div className="pb-glass" style={{ padding: "4px 0" }}>
+    <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
       {list.map((e) => (
         <button key={e.id} className="pb-li" onClick={() => onOpen(e.id)}>
           <span className="pill-sm" style={{ background: "var(--cat-match)", color: "var(--bg-950)", borderColor: "transparent", minWidth: 64, justifyContent: "center" }}>{DAYS_SHORT[weekday(e.date)]} {parse(e.date).getDate()}/{parse(e.date).getMonth() + 1}</span>

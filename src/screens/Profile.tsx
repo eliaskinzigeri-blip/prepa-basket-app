@@ -25,7 +25,7 @@ export default function Profile() {
   return (
     <main className="pb-page screen">
       <div className="hdr" style={{ marginTop: 4 }}><h1 className="t">Profil</h1><span className="sp" /><Link to="/profil/compte" className="pb-icon-btn" aria-label="Compte et confidentialité"><Icon name="gear" /></Link></div>
-      <Link to="/profil/joueur" className="pb-glass hero" style={{ marginTop: 14, padding: 16, display: "flex", alignItems: "center", gap: 14, color: "inherit", textDecoration: "none" }}>
+      <Link to="/profil/joueur" className="pb-glass hero acc-primary" style={{ marginTop: 14, padding: 16, display: "flex", alignItems: "center", gap: 14, color: "inherit", textDecoration: "none" }}>
         <div className="pb-avatar" style={{ width: 64, height: 64, borderRadius: 20, fontSize: 24 }}>{(p.first_name ?? "?")[0]?.toUpperCase()}</div>
         <div style={{ flex: 1, minWidth: 0 }}>
           <b style={{ fontSize: 18 }}>{p.first_name}</b>
@@ -39,7 +39,7 @@ export default function Profile() {
       {pending ? <p className="pb-muted" style={{ fontSize: 13 }}>{pending} séance{pending > 1 ? "s" : ""} en attente de synchro (hors ligne).</p> : null}
 
       <div className="lbl section">Connexions</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         {FEATURES.scale ? (
         <Row to="/profil/trackfit" tile="scale" color="var(--success)" title="TrackFit" sub={p.trackfit_connected ? `Synchro ${ago(p.trackfit_synced_at)}` : "Non connecté"}
           right={<span className="pill-sm" style={{ color: p.trackfit_connected ? "var(--success)" : "var(--ink-muted)" }}>{p.trackfit_connected ? "Connecté" : "Connecter"}</span>} />
@@ -49,7 +49,7 @@ export default function Profile() {
       </div>
 
       <div className="lbl section">Programme</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-basket" style={{ padding: "4px 0" }}>
         <Row to="/objectifs" icon="target" title="Mes objectifs" sub="Ils choisissent tes tests et orientent ton programme" />
         {FEATURES.sleep ? <Row to="/sommeil" icon="heart" title="VFC du matin" sub="Ta zone normale et la tendance sur 7 jours" /> : null}
         <Row to="/profil/tests" icon="timer" title="Fréquence des tests" sub={`Toutes les ${p.test_every_weeks ?? 4} semaines`} />
@@ -62,17 +62,17 @@ export default function Profile() {
       </div>
 
       <div className="lbl section" id="notifications">Notifications</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-match" style={{ padding: "4px 0" }}>
         {isNative() ? <div className="pb-li"><div className="t">Rappels programmés sur ce téléphone<small>Recalculés à chaque ouverture de l'app, pour les 7 prochains jours</small></div></div> : FEATURES.noteflow ? <PushRow /> : null}
         <div className="pb-li"><div className="t">Séance dans 30 min<small>Avec ta forme du jour : normale, allégée ou récupération</small></div><Toggle on={p.notif_session} onChange={(v) => { set({ notif_session: v }); askNotif(v); }} label="Rappel 30 min avant séance" /></div>
         {FEATURES.sleep ? (<div className="pb-li"><div className="t">Le matin<small>Mesure ta VFC avant de te lever, à ton heure de lever prévue par NoteFlow</small></div><Toggle on={p.notif_morning ?? true} onChange={(v) => set({ notif_morning: v })} label="Rappels du matin" /></div>) : null}
         <div className="pb-li"><div className="t">Rappel de match</div><Toggle on={p.notif_match} onChange={(v) => { set({ notif_match: v }); askNotif(v); }} label="Rappel de match" /></div>
       </div>
 
-      {isNative() ? <><div className="lbl section">Sécurité</div><div className="pb-glass" style={{ padding: "4px 0" }}><FaceIdRow /></div></> : null}
+      {isNative() ? <><div className="lbl section">Sécurité</div><div className="pb-glass acc-success" style={{ padding: "4px 0" }}><FaceIdRow /></div></> : null}
 
       <div className="lbl section">Caméra</div>
-      <div className="pb-glass" style={{ padding: "4px 0" }}>
+      <div className="pb-glass acc-club" style={{ padding: "4px 0" }}>
         <div className="pb-li"><Icon name="camera" className="pb-muted" /><div className="t">Analyse sur le téléphone<small>Aucune vidéo n'est envoyée sur un serveur</small></div></div>
         <Row to="/profil/compte" icon="lock" title="Compte & confidentialité" sub="Déconnexion, suppression du compte" />
       </div>
@@ -135,7 +135,7 @@ function askNotif(on: boolean) {
 function Row({ to, icon, tile, color, title, sub, right }: { to: string; icon?: IconName; tile?: IconName; color?: string; title: string; sub?: string; right?: React.ReactNode }) {
   return (
     <Link to={to} className="pb-li">
-      {tile ? <div className="pb-tile" style={{ width: 40, height: 40, color }}><Icon name={tile} size="sm" /></div> : icon ? <Icon name={icon} className="pb-muted" /> : null}
+      {tile ? <div className="pb-tile pb-bump" style={{ width: 40, height: 40, color }}><Icon name={tile} size="sm" /></div> : icon ? <Icon name={icon} className="pb-muted" /> : null}
       <div className="t">{title}{sub ? <small>{sub}</small> : null}</div>
       {right ?? <Icon name="right" size="sm" className="pb-muted" />}
     </Link>

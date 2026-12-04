@@ -109,7 +109,7 @@ export default function Scale() {
       <h1 className="t" style={{ margin: "18px 0 6px" }}>Me peser</h1>
       <p className="lead">Garde cette page ouverte et monte sur ta balance FitTrack : la pesée arrive toute seule.</p>
 
-      <section className="pb-glass" aria-live="polite" style={{ marginTop: 18, padding: "26px 16px", textAlign: "center", display: "grid", gap: 6 }}>
+      <section className={`pb-glass hero ${saved ? "acc-success" : "acc-club"}`} aria-live="polite" style={{ marginTop: 18, padding: "26px 16px", textAlign: "center", display: "grid", gap: 6 }}>
         <span className="pb-num" style={{ fontSize: 64, lineHeight: "68px", fontWeight: 700, color: saved ? "var(--success)" : live?.stable ? "var(--ink)" : "var(--ink-muted)" }}>
           {shown != null ? num(shown, 1) : "—"}<span style={{ fontSize: 22, fontWeight: 600, marginLeft: 6 }}>kg</span>
         </span>
@@ -136,7 +136,7 @@ export default function Scale() {
         {user.age} ans · {user.heightCm} cm, d'après ton profil. Ces réglages sont envoyés à la balance à chaque pesée.
       </p>
 
-      <div className="pb-glass" style={{ padding: "4px 0", marginTop: 14 }}>
+      <div className="pb-glass acc-primary" style={{ padding: "4px 0", marginTop: 14 }}>
         <Link to="/mesures" className="pb-li"><Icon name="chart" className="pb-muted" /><div className="t">Mes mesures<small>Historique et courbes</small></div><Icon name="right" size="sm" className="pb-muted" /></Link>
         <button className="pb-li" onClick={choose}><Icon name="bluetooth" className="pb-muted" /><div className="t">{known ? "Changer de balance" : "Choisir ma balance"}<small>{known ? known.name : "Une seule fois : ensuite l'app la retrouve seule"}</small></div><Icon name="right" size="sm" className="pb-muted" /></button>
       </div>
@@ -146,7 +146,7 @@ export default function Scale() {
         <button className="pb-btn" style={{ margin: "8px 0" }} onClick={() => navigator.clipboard?.writeText(log.join("\n")).then(() => setCopied(true))}>
           <Icon name={copied ? "check" : "edit"} size="sm" />{copied ? "Journal copié" : "Copier le journal"}
         </button>
-        <pre className="pb-glass" style={{ padding: 12, fontSize: 11, whiteSpace: "pre-wrap", wordBreak: "break-all", maxHeight: 260, overflow: "auto", margin: 0 }} translate="no">{log.join("\n") || "Rien pour l'instant."}</pre>
+        <pre className="pb-glass inset" style={{ padding: 12, fontSize: 11, whiteSpace: "pre-wrap", wordBreak: "break-all", maxHeight: 260, overflow: "auto", margin: 0 }} translate="no">{log.join("\n") || "Rien pour l'instant."}</pre>
       </details>
 
       <BottomAction>
