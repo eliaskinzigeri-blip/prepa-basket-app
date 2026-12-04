@@ -8,8 +8,8 @@ const cors = {
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
-const GROQ_MODELS = (Deno.env.get("AB_GROQ_MODELS") ?? "llama-3.3-70b-versatile,llama-3.1-8b-instant").split(",");
-const GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"];
+const GROQ_MODELS = (Deno.env.get("AB_GROQ_MODELS") ?? Deno.env.get("GROQ_MODELS") ?? "qwen/qwen3.8-27b").split(",").map((m) => m.trim()).filter(Boolean);
+const GEMINI_MODELS = ["gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"];
 const HEDGE_MS = 10000;
 type Msg = { role: string; content: string };
 const json = (body: unknown, status = 200) =>
@@ -68,8 +68,8 @@ async function viaGroq(key: string, messages: Msg[]): Promise<Record<string, any
     const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ model, messages, temperature: 0.4, max_tokens: 5000, response_format: { type: "json_object" } }),
-      signal: AbortSignal.timeout(30000),
+      body: JSON.stringify({ model, messages, temperature: 0.4, max_tokens: 8000, response_format: { type: "json_object" } }),
+      signal: AbortSignal.timeout(40000),
     }).catch((e) => { console.error("groq réseau", model, String(e)); return null; });
     if (!res) { last = "Groq injoignable"; continue; }
     if (!res.ok) { console.error("groq", model, res.status, (await res.text().catch(() => "")).slice(0, 300)); last = `Groq ${res.status}`; if (res.status === 401 || res.status === 403 || res.status === 429) break; continue; }
@@ -91,9 +91,9 @@ async function viaGemini(key: string, messages: Msg[]): Promise<Record<string, a
       headers: { "Content-Type": "application/json", "x-goog-api-key": key },
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: system }] }, contents,
-        generationConfig: { responseMimeType: "application/json", temperature: 0.4, maxOutputTokens: 6000 },
+        generationConfig: { responseMimeType: "application/json", temperature: 0.4, maxOutputTokens: 8000 },
       }),
-      signal: AbortSignal.timeout(30000),
+      signal: AbortSignal.timeout(40000),
     }).catch((e) => { console.error("gemini réseau", model, String(e)); return null; });
     if (!res) { last = "Gemini injoignable"; continue; }
     if (!res.ok) { console.error("gemini", model, res.status, (await res.text().catch(() => "")).slice(0, 300)); last = `Gemini ${res.status}`; if (res.status === 429) break; continue; }
