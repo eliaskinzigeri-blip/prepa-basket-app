@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d22-e1",
+    "lesson_id": "d22",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Les cinq mots du terrain : réagir à la voix sans ballon",
+    "resume": "Les joueurs répètent les cinq annonces défensives officielles de l'équipe sur des déplacements guidés en demi-terrain pour installer le réflexe vocal.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place quatre plots représentant les attaquants (sommet, aile gauche, aile droite, coin droit) et quatre défenseurs devant eux en posture fléchie. Un joueur ou toi-même tiens le ballon au sommet et fais circuler ou mimes les situations. Le reste du groupe attend derrière la ligne de fond et tourne toutes les 90 secondes. Tu déclenches les actions une par une en demandant aux défenseurs de crier le mot exact assez fort pour que le groupe derrière la ligne de fond l'entende distinctement.",
+    "deroulement": [
+      {"etape": "Chœur des cinq mots", "duree_min": 2, "description": "Montre chaque situation et fais crier ensemble les cinq mots exacts : « Ballon ! », « Aide ! », « Écran gauche/droite ! », « Changement ! », « Tir ! »."},
+      {"etape": "Réponse aux passes et pénétrations", "duree_min": 3, "description": "Tu passes d'un poste à l'autre puis tu fais semblant de pénétrer : le porteur crie « Ballon ! », le joueur côté faible plonge en criant « Aide ! »."},
+      {"etape": "Annonce des écrans et du tir", "duree_min": 3, "description": "Un remplaçant marche poser un écran derrière un défenseur : celui qui voit crie « Écran gauche ! » ou « Écran droite ! », puis tout le monde crie « Tir ! » au signal."}
+    ],
+    "consignes_coach": [
+      "Je veux entendre des mots courts et clairs, jamais « Attention ! ».",
+      "Parle dès que le mouvement commence, pas quand le contact est déjà là.",
+      "Toi qui es côté faible dans la raquette, tu es la voix de l'équipe : préviens tes partenaires.",
+      "Tout le monde crie « Tir ! » au même instant pour lancer les écrans de retard."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les cinq mots-clés sont utilisés sans erreur ni phrase vague pendant toute la durée.",
+      "Chaque annonce est audible depuis la ligne médiane par l'ensemble du groupe.",
+      "Les annonces d'écran partent avant que le poseur n'atteigne le défenseur."
+    ],
+    "erreurs_frequentes": [
+      "Chuchoter ou parler trop bas par timidité.",
+      "Utiliser « Attention ! » au lieu d'indiquer la direction exacte de l'écran.",
+      "Attendre que le coéquipier soit déjà battu pour crier « Aide ! »."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à 3 défenseurs (sommet, aile gauche, côté faible) avec rotations rapides.",
+      "plus_de_joueurs": "Utilise cinq défenseurs sur le demi-terrain ou organise deux ateliers identiques sur les deux paniers."
+    },
+    "variante_plus_facile": "Annonce toi-même l'action à venir une seconde avant pour laisser aux joueurs le temps de trouver le bon mot.",
+    "variante_plus_difficile": "Les joueurs doivent fermer les yeux deux secondes sur un poste ou regarder uniquement le ballon tandis que le côté faible les guide à la voix.",
+    "progression": "L'exercice suivant passe en situation de repli défensif rapide avec prises en charge vocales immédiates."
+  },
+  {
+    "id": "d22-e2",
+    "lesson_id": "d22",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Repli 3c3 : crier « Ballon ! » et les prises en charge",
+    "resume": "En transition rapide sur trois quarts de terrain, trois défenseurs communiquent en moins d'une seconde pour prendre le porteur et les deux coureurs.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur trois quarts de terrain (du lancer franc opposé jusqu'au panier d'attaque), forme des équipes de trois joueurs. Trois attaquants démarrent au niveau du rond central avec ballon ; trois défenseurs démarrent un mètre devant eux et doivent d'abord toucher la ligne des lancers francs avec un pied avant de revenir défendre en sprint. Dès la remise en jeu, l'attaque fonce vers le panier opposé en écartant ses deux ailes. Les autres équipes attendent hors du terrain et entrent à tour de rôle. Tu notes les annonces depuis la touche.",
+    "deroulement": [
+      {"etape": "Mise en place du repli vocal", "duree_min": 2, "description": "Explique le réflexe : le plus proche du porteur crie « Ballon ! », les deux autres crient leur couloir (« J'ai gauche ! », « J'ai droite ! »)."},
+      {"etape": "Série sans croisement", "duree_min": 4, "description": "Les trois attaquants courent leurs couloirs directs : la défense doit annoncer et stopper la transition avant la zone réservée."},
+      {"etape": "Série avec croisements en attaque", "duree_min": 4, "description": "Les attaquants peuvent croiser en arrivant à trois points ; les défenseurs doivent réajuster à voix haute sans lâcher un joueur."}
+    ],
+    "consignes_coach": [
+      "Premier défenseur devant la balle : crie très fort « Ballon ! » pour libérer tes partenaires.",
+      "Ne courez jamais à deux sur le même attaquant : parlez et pointez du doigt en courant !",
+      "Si deux attaquants croisent, criez « Changement ! » ou « Je garde ! » sans hésiter.",
+      "Terminez par « Tir ! » et verrouillez le rebond."
+    ],
+    "regles_et_score": "Chaque équipe joue 4 replis défensifs de suite. Défense : +2 points par stop sans panier encaissé, +1 point bonus si « Ballon ! » et les deux autres prises en charge ont été criés avant la ligne à trois points sans laisser un attaquant seul sous le panier. Malus : -1 point si deux défenseurs courent sur le même attaquant pendant qu'un troisième marque seul. Attaque : 2 points par panier (3 points derrière l'arc). La meilleure équipe gagne.",
+    "criteres_reussite": [
+      "Sur au moins 3 replis sur 4, « Ballon ! » est crié avant que le porteur atteigne l'arc.",
+      "Zéro panier encaissé avec deux défenseurs sur le même attaquant.",
+      "Sur les croisements offensifs, une annonce claire règle l'échange en moins d'une seconde."
+    ],
+    "erreurs_frequentes": [
+      "Trois joueurs sprintent en silence et arrivent tous dans la raquette au même endroit.",
+      "Le premier défenseur freine le ballon sans rien dire, laissant ses partenaires dans le doute.",
+      "Un défenseur crie trop tard alors que la passe dans le coin est déjà partie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 sur trois quarts de terrain avec deux défenseurs qui communiquent « Ballon ! » et « J'ai l'aile ! ».",
+      "plus_de_joueurs": "Passe en 4c4 avec quatre couloirs de transition pour quatre équipes qui tournent."
+    },
+    "variante_plus_facile": "Les défenseurs partent à égalité de ligne sans avoir à toucher le lancer franc avant le repli.",
+    "variante_plus_difficile": "Donne une seconde d'avance à l'attaque et valide tout double-pas rapide comme 3 points pour accentuer l'urgence du repli vocal.",
+    "progression": "L'exercice suivant revient sur demi-terrain en 4 contre 4 pour travailler le rôle du défenseur côté faible comme voix de l'aide."
+  },
+  {
+    "id": "d22-e3",
+    "lesson_id": "d22",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c4 : le côté faible est les yeux de la défense",
+    "resume": "En 4 contre 4 sur demi-terrain avec écrans aveugles et coupes dans le dos, les défenseurs côté faible doivent guider leurs partenaires côté ballon par des annonces précoces.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, forme trois équipes de quatre joueurs (ou deux équipes avec remplaçants). L'attaque joue avec un meneur au sommet, un ailier côté ballon, un intérieur qui monte poser des écrans aveugles et un joueur côté faible qui peut couper dans le dos. L'équipe défensive joue 4 possessions avant de tourner. Consigne stricte : dès que le poseur bouge ou qu'une coupe démarre, c'est le défenseur côté faible dans la raquette et le défenseur du poseur qui doivent alerter les autres à voix haute.",
+    "deroulement": [
+      {"etape": "Attribution des rôles vocaux", "duree_min": 2, "description": "Désigne clairement le côté faible comme capitaine vocal : il a tout le terrain devant lui et parle pour les joueurs côté ballon."},
+      {"etape": "Travail sur écrans aveugles", "duree_min": 5, "description": "L'attaque pose des écrans dans le dos du porteur ou de l'ailier ; la défense annonce « Écran gauche ! », « Écran droite ! » ou « Changement ! »."},
+      {"etape": "Ajout des coupes et pénétrations", "duree_min": 5, "description": "L'attaque enchaîne écran puis coupe ou pénétration ; les défenseurs enchaînent les annonces (« Coupe ! », « Aide ! », « Tir ! »)."}
+    ],
+    "consignes_coach": [
+      "Toi qui es côté faible dans la raquette, tu vois tout : parle fort pour ceux qui ont le dos tourné !",
+      "Crie « Écran gauche ! » ou « Écran droite ! » dès que le poseur quitte sa place.",
+      "Si vous choisissez de changer sur un écran, criez « Changement ! » les deux en même temps.",
+      "Quand le porteur pénètre, crie « Aide ! » pour que les autres ferment derrière toi."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Au moins 80 % des écrans aveugles sont annoncés par un partenaire avant le contact.",
+      "Aucun défenseur ne heurte un écran en silence ni ne laisse une coupe seule dans son dos.",
+      "Les annonces « Aide ! » et « Changement ! » sont précises et sans ambiguïté."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur côté faible se contente de regarder le ballon en silence au lieu de prévenir son coéquipier.",
+      "Deux défenseurs annoncent des consignes contraires (« Dessus ! » et « Changement ! ») en même temps.",
+      "Le mot « Tir ! » est oublié en fin de possession après avoir bien parlé sur l'écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 8 joueurs en deux équipes de quatre qui alternent toutes les 3 possessions.",
+      "plus_de_joueurs": "Passe en 5c5 avec un joueur supplémentaire dans le coin opposé."
+    },
+    "variante_plus_facile": "Limite l'attaque à un seul écran ou une seule coupe par possession avant de tenter le panier.",
+    "variante_plus_difficile": "Donne la balle gratuite à l'attaque (remise à zéro de la possession) si un écran se produit sans aucune annonce vocale audible.",
+    "progression": "L'exercice suivant passe en jeu réduit 3c3 où le silence coûte des points directs."
+  },
+  {
+    "id": "d22-e4",
+    "lesson_id": "d22",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 zéro silence : chaque annonce précoce fait marquer",
+    "resume": "Jeu réduit 3 contre 3 sur demi-terrain où la défense ne peut valider un stop que si ses annonces vocales ont guidé l'action.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Sur demi-terrain, forme trois équipes de trois joueurs. Deux équipes jouent en 3c3 avec possessions de 16 secondes pendant que la troisième équipe reste sur la touche avec toi pour juger la communication : un joueur note les mots entendus et signale chaque séquence muette. Les équipes tournent toutes les 4 possessions défensives. L'attaque a toute liberté (dribbles, passes, écrans porteurs et sans ballon) pour mettre la communication défensive à l'épreuve.",
+    "deroulement": [
+      {"etape": "Présentation des règles vocales", "duree_min": 2, "description": "Rappelle la liste des cinq mots autorisés et explique pourquoi les phrases vagues ou le silence coûtent des points."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Trois rotations de 4 possessions en défense avec jugement en direct par toi et l'équipe en attente."},
+      {"etape": "Manche 2 sous pression", "duree_min": 5, "description": "Deuxième série où chaque équipe cherche à maintenir le même volume vocal malgré l'intensité et la fatigue."}
+    ],
+    "consignes_coach": [
+      "Un stop muet ne vaut pas son bonus : parlez du premier dribble jusqu'au rebond !",
+      "Je veux entendre trois voix différentes sur chaque possession défensive.",
+      "Annoncez « Ballon ! », « Aide ! », « Écran gauche/droite ! », « Changement ! » ou « Tir ! ».",
+      "Si tu entends un partenaire crier un changement, réponds-lui tout de suite pour confirmer."
+    ],
+    "regles_et_score": "Possessions de 16 secondes. Défense : +2 points par stop sans panier encaissé, +1 point bonus si l'équipe en attente et le coach ont validé au moins deux annonces précoces et précises (parmi Ballon, Aide, Écran gauche/droite, Changement, Tir) durant la possession. Malus : -1 point si un écran ou une aide se produit dans le silence total ou avec un mot vague (« Attention ! »). Attaque : 2 points par panier (3 points derrière l'arc). Première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Au moins 3 possessions défensives sur 4 obtiennent le bonus de communication.",
+      "Aucune équipe ne subit plus d'une pénalité de silence sur la manche.",
+      "Au moins deux voix différentes sont identifiables par possession."
+    ],
+    "erreurs_frequentes": [
+      "Un seul joueur parle pour toute l'équipe pendant que les deux autres restent silencieux.",
+      "Les joueurs crient des mots au hasard sans lien avec l'action juste pour gagner le bonus.",
+      "Les annonces cessent dès que le porteur passe le premier rideau."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à deux équipes de trois qui alternent toutes les 3 possessions ; tu juges seul les annonces.",
+      "plus_de_joueurs": "Passe en 4c4 avec trois équipes ou utilise deux demi-terrains."
+    },
+    "variante_plus_facile": "Accorde le bonus dès qu'une seule annonce précoce et juste est entendue sur la possession.",
+    "variante_plus_difficile": "Annule carrément le stop défensif (0 point même si l'attaque rate) si personne n'a crié « Tir ! » avant le rebond.",
+    "progression": "L'exercice suivant passe en 4 contre 4 sur tout terrain pour enchaîner repli vocal et défense demi-terrain."
+  },
+  {
+    "id": "d22-e5",
+    "lesson_id": "d22",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 tout terrain : connecter repli vocal et demi-terrain",
+    "resume": "En 4 contre 4 sur tout terrain, les équipes enchaînent les annonces de prise en charge en transition puis la communication collective sur demi-terrain sous fatigue.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono"],
+    "organisation": "Sur tout terrain, forme trois équipes de quatre joueurs (ou deux équipes de quatre avec deux à quatre remplaçants). Deux équipes s'affrontent sur des séries continues de 4 minutes (ou premier à 10 points avec changement sur stop/panier). À chaque changement de possession, l'équipe qui passe en défense doit d'abord régler son repli vocal (« Ballon ! », « J'ai aile ! »), puis défendre sur demi-terrain en annonçant écrans, aides et tirs. Tu suis le jeu depuis le côté et comptes les séquences complètes.",
+    "deroulement": [
+      {"etape": "Rappel transition + demi-terrain", "duree_min": 2, "description": "Rappelle la continuité vocale : d'abord les prises en charge du repli, ensuite les écrans, les aides et le cri « Tir ! »."},
+      {"etape": "Manche 1 tout terrain", "duree_min": 5, "description": "Jeu continu en 4c4 sur tout terrain à rythme soutenu pour installer la fatigue."},
+      {"etape": "Pause régulation", "duree_min": 2, "description": "Bilan court : vérifie si les joueurs continuent de parler quand le souffle manque."},
+      {"etape": "Manche 2 tout terrain", "duree_min": 5, "description": "Reprise du jeu sous contrainte vocale stricte et décompte final."}
+    ],
+    "consignes_coach": [
+      "Dès la perte de balle ou le panier marqué, premier cri : « Repli ! » puis « Ballon ! ».",
+      "Une fois sur demi-terrain, ne baissez pas le volume : annoncez les écrans et les aides !",
+      "C'est quand les jambes brûlent que la voix sauve le panier facile.",
+      "Finissez chaque séquence par « Tir ! » et une passe de relance propre."
+    ],
+    "regles_et_score": "Jeu continu sur tout terrain, possessions de 20 secondes. Paniers : 2 points (3 points derrière l'arc). Bonus défensifs : +1 point pour tout repli vocal propre ayant évité un avantage numérique sans panier encaissé, +1 point supplémentaire si la défense réalise un stop sur demi-terrain avec annonces précoces sur écran ou aide suivies de « Tir ! ». Malus : -1 point sur tout panier concédé dans le silence complet en transition ou sur écran. La première équipe à 18 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des transitions défensives comportent l'annonce « Ballon ! » avant la ligne médiane.",
+      "Le volume vocal reste maintenu durant la deuxième moitié de chaque manche malgré la fatigue.",
+      "Moins de 2 paniers faciles concédés par perte de marquage en repli."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs parlent bien la première minute puis deviennent muets dès qu'ils sont essoufflés.",
+      "En transition, personne ne prend la balle pendant que les autres reculent en silence dans la raquette.",
+      "Après un beau repli vocal, toute l'équipe oublie d'annoncer le premier écran sur demi-terrain."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 8 joueurs en deux équipes de quatre avec une pause de 90 secondes entre les manches.",
+      "plus_de_joueurs": "Passe en 5c5 tout terrain ou fais entrer une troisième équipe de quatre toutes les 3 minutes."
+    },
+    "variante_plus_facile": "Réduis l'espace au demi-terrain prolongé jusqu'à la ligne médiane pour limiter la course tout en gardant la phase de repli.",
+    "variante_plus_difficile": "Ajoute la règle : si deux défenseurs restent muets après un panier encaissé, l'équipe adverse garde un lancer franc bonus.",
+    "progression": "Le match à thème final met toute l'équipe en 5 contre 5 tout terrain pour valider le langage défensif en conditions réelles."
+  },
+  {
+    "id": "d22-e6",
+    "lesson_id": "d22",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : la défense la plus vocale gagne",
+    "resume": "Match 5 contre 5 tout terrain où les cinq mots-clés défensifs (« Ballon ! », « Aide ! », « Écran gauche/droite ! », « Changement ! », « Tir ! ») rapportent des points décisifs.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chrono"],
+    "organisation": "Organise un match 5c5 tout terrain (ou demi-terrain avec repli si la salle est partagée) en deux manches de 6 minutes. Les équipes jouent avec les règles normales et des remplaçants éventuels tiennent la table et notent avec toi la qualité des annonces défensives. Entre les manches, 2 minutes d'arrêt permettent de faire le bilan sur les cinq mots-clés entendus et sur les moments de silence sous fatigue. Tout le vocabulaire appris dans le module défense (ligne d'aide, aide, close-out, box-out, écrans) est réuni.",
+    "deroulement": [
+      {"etape": "Briefing vocal du match", "duree_min": 2, "description": "Rappelle les cinq annonces précises et explique comment la communication fait gagner ou perdre des points."},
+      {"etape": "Manche 1", "duree_min": 6, "description": "Match 5c5 avec décompte des paniers, des bonus de communication et des malus de silence."},
+      {"etape": "Ajustement coach", "duree_min": 2, "description": "Fais réagir les capitaines vocaux de chaque équipe sur ce qui a manqué : repli, écrans ou cri du tir."},
+      {"etape": "Manche 2", "duree_min": 6, "description": "Seconde manche plus intense avec suivi strict de la voix même dans les deux dernières minutes."},
+      {"etape": "Bilan final du module", "duree_min": 2, "description": "Annonce du score total et retour sur les progrès collectifs de toute la défense."}
+    ],
+    "consignes_coach": [
+      "Cinq voix reliées du repli jusqu'au rebond : jamais de défense silencieuse !",
+      "En transition : « Ballon ! » et les numéros pris avant le milieu du terrain.",
+      "Sur demi-terrain : « Écran gauche/droite ! », « Changement ! », « Aide ! » et « Tir ! ».",
+      "Quand vous êtes fatigués, parlez encore plus fort : c'est l'énergie de l'équipe."
+    ],
+    "regles_et_score": "Deux manches de 6 minutes, possessions de 24 secondes. Paniers : 2 points (3 points derrière l'arc). Bonus vocaux : +1 point pour chaque stop défensif obtenu avec au moins deux annonces précoces et précises audibles depuis le banc (Ballon, Aide, Écran gauche/droite, Changement, Tir), +1 point supplémentaire si le repli défensif vocal a permis d'éviter tout panier facile sur une attaque rapide. Malus : -1 point si l'équipe encaisse un panier sur écran aveugle ou erreur de prise en charge dans le silence. Le total cumulé désigne l'équipe gagnante.",
+    "criteres_reussite": [
+      "Les cinq mots-clés sont régulièrement entendus depuis le banc tout au long des deux manches.",
+      "Moins de 2 paniers encaissés sur erreur de marquage en repli ou écran non annoncé.",
+      "Maintien de l'intensité vocale jusque dans la dernière minute de chaque manche."
+    ],
+    "erreurs_frequentes": [
+      "Baisse du volume vocal après deux paniers encaissés de suite.",
+      "Retour à des cris vagues (« Attention ! », « Là ! ») sous la pression du score.",
+      "Oubli du cri « Tir ! » en fin de séquence après une bonne communication sur écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4c4 tout terrain avec exactement les mêmes bonus et malus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par manches de 3 minutes : l'équipe au repos compte les annonces vocales."
+    },
+    "variante_plus_facile": "Retire les malus et récompense uniquement les stops obtenus avec deux annonces précoces.",
+    "variante_plus_difficile": "Ajoute la règle : un seul oubli vocal sur écran aveugle ou transition offre un point automatique à l'équipe adverse.",
+    "progression": "Ce match à thème conclut le bloc défensif débutant en reliant placement, aide, close-out, box-out, défense des écrans et communication."
+  }
+]

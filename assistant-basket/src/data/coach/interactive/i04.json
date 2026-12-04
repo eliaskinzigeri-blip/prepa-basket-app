@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe la configuration : le 2 tient la balle au sommet face à D2, 1 et 3 écartent dans les coins, et le 5 monte poser l'écran depuis le coude droit. Demande au 2 de scanner d'abord les pieds de D5 pour identifier un drop, un hedge, un blitz ou un ice."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Premier cas : D5 recule en drop vers la raquette pendant que D2 suit le 2 derrière l'écran du 5, avec 1 et 3 fixes dans les coins. Tu demandes au 2 de ne pas foncer sur le grand devant le cercle, mais de s'arrêter en pointe droite pour un pull-up."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Deuxième cas : dès que le 5 pose l'écran, D5 sort agressivement avec D2 pour piéger le 2 en blitz. Interdis à ton porteur de dribbler dans la trappe : il recule d'un pas derrière l'arc et sert le 5 qui s'arrête en short roll au milieu de la raquette."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 5 capte la balle en short roll au cœur de la raquette, créant un 4 contre 3 pour ton équipe pendant que D2 et D5 récupèrent haut. Dès que D3 quitte le coin droit pour aider sur la plongée, le 5 renverse immédiatement vers le 3 complètement ouvert derrière l'arc."
+    },
+    {
+      "type": "role",
+      "texte": "Sur l'aile droite, tu demandes au 2 de lire le hedge ou l'ice : face au ice où D2 ferme l'axe et D5 attend côté fond, le 2 ne force pas au centre. Il fait retourner l'écran du 5 vers la ligne de fond ou renverse directement côté faible vers le 1."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 baisse la tête et dribble droit entre D2 et D5 lors d'un blitz, s'enfermant dans la trappe contre deux bras levés. Depuis le banc, crie-lui de reculer d'un dribble pour gagner de l'angle et trouver le 5 en short roll ou le renversement."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur écran porteur : le meneur tire dans l'espace face au drop, recule d'un dribble contre le hedge ou le blitz pour servir le short roll en 4 contre 3, et demande au poseur de retourner l'écran ou renverse face à l'ice."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "drop",
+      "situation": "Sur un pick and roll au sommet, le pivot adverse recule profondément vers la raquette pour protéger le cercle tandis que le défenseur du ballon passe derrière l'écran. Demande au porteur de ne pas s'écraser sur le grand et de s'arrêter dans l'espace libre pour prendre son tir."
+    },
+    {
+      "mot": "hedge",
+      "situation": "À la sortie d'un écran sur l'aile, le défenseur du poseur jaillit brièvement devant le porteur pour le ralentir avant de reprendre son joueur. Donne la consigne au porteur de reculer d'un dribble pour élargir l'angle de passe et trouver son intérieur qui plonge."
+    },
+    {
+      "mot": "ice",
+      "situation": "Ton équipe joue un écran à l'aile droite, mais le défenseur du ballon place son pied haut pour couper l'axe pendant que son pivot attend côté ligne de fond. Demande au poseur de retourner son écran ou au porteur de renverser vite la balle à l'opposé."
+    },
+    {
+      "mot": "blitz",
+      "situation": "Dès que ton porteur approche de l'écran, les deux défenseurs sortent ensemble agressivement pour le prendre à deux et lui arracher le ballon. Exige du porteur qu'il recule d'un pas sans forcer et qu'il passe aussitôt au poseur qui s'offre en relais."
+    },
+    {
+      "mot": "short roll",
+      "situation": "Ton porteur subit un blitz à deux défenseurs juste après l'écran sur l'aile ou au sommet. Demande au poseur d'interrompre sa course vers le cercle et de s'arrêter vers la ligne des lancers francs pour servir de relais en supériorité numérique."
+    },
+    {
+      "mot": "trappe",
+      "situation": "Près d'une ligne de touche ou d'un écran, deux défenseurs serrent ton porteur pour l'enfermer et provoquer une perte de balle. Interdis-lui de baisser la tête pour forcer le passage : il doit reculer d'un pas avant le contact et ouvrir une ligne de passe simple."
+    }
+  ]
+}
