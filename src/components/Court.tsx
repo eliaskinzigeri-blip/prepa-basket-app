@@ -1,15 +1,9 @@
 // Demi-terrain SVG « tableau de coach » : joueurs numérotés (toi en surbrillance), balle, flèches, étiquettes,
 // déplacements animés d'une scène à l'autre, tracé au doigt et route attendue (exercices).
 import { useId, useRef, useState } from "react";
-import { dist, resolve, type Fleche, type Pos, type Pt, type Scene } from "../lib/practice";
-
-const PATH = (pts: Pt[]) => pts.map((p, i) => `${i ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
-const STYLE: Record<Fleche["type"], { color: string; width: number; dash?: string }> = {
-  passe: { color: "#ffffff", width: 0.9, dash: "2.2 1.6" },
-  coupe: { color: "#7ad7ff", width: 1.1 },
-  dribble: { color: "#ffb054", width: 1.7 },
-  ecran: { color: "#ffd54a", width: 1.1 },
-};
+import { ArrowDefs, ArrowLegend, ArrowStroke } from "./ArrowLegend";
+import { ARROW_NAME, arrowPath } from "../lib/arrows";
+import { dist, resolve, type Fleche, type FlecheType, type Pos, type Pt, type Scene } from "../lib/practice";
 
 interface Props {
   scene: Scene;
@@ -22,6 +16,8 @@ interface Props {
   marks?: { ok?: string; ko?: string };
   /** Clé qui change à chaque écran : les flèches réapparaissent en fondu. */
   stepKey?: string | number;
+  /** Ouvre une feuille d'explication au toucher d'une flèche (actif par défaut hors tracé / choix de joueur). */
+  explain?: boolean;
 }
 
 const MIN_GAP = 8.6;
@@ -58,10 +54,12 @@ function arrowPoints(f: Fleche, scene: Scene, lay: Record<string, Pt>): Pt[] {
   return pts;
 }
 
-export function Court({ scene, drawing, pick, solution, marks, stepKey }: Props) {
+export function Court({ scene, drawing, pick, solution, marks, stepKey, explain = true }: Props) {
   const ref = useRef<SVGSVGElement>(null);
   const uid = useId().replace(/:/g, "");
   const [active, setActive] = useState(false);
+  const [legend, setLegend] = useState<FlecheType | null>(null);
+  const canExplain = explain !== false && !drawing && !pick;
   const everyone = [...scene.attaque, ...scene.defense];
   const lay = spread(everyone);
   const me = everyone.find((u) => u.toi);
@@ -106,48 +104,66 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey }: Props)
   };
 
   return (
-    <svg ref={ref} viewBox="0 0 100 94" role="img" aria-label="Demi-terrain de basket vu du dessus, panier en haut"
-      onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}
-      style={{ width: "100%", display: "block", touchAction: drawing && !drawing.locked ? "none" : "auto", borderRadius: 16, background: "rgba(255,255,255,.05)" }}>
-      <defs>
-        {(["passe", "coupe", "dribble"] as const).map((k) => (
-          <marker key={k} id={`${uid}-${k}`} viewBox="0 0 6 6" refX="4.5" refY="3" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0 0 6 3 0 6z" fill={STYLE[k].color} /></marker>
-        ))}
-      </defs>
-      <g fill="none" stroke="rgba(255,255,255,.35)" strokeWidth=".6">
-        <rect x=".3" y=".3" width="99.4" height="93.4" />
-        <rect x="34" y="0" width="32" height="39" />
-        <path d="M38 39 A12 12 0 0 0 62 39" /><path d="M38 39 A12 12 0 0 1 62 39" strokeDasharray="2 2" />
-        <path d="M6 0 V19.4 A45 45 0 0 0 94 19.4 V0" />
-        <path d="M42 10 A8 8 0 0 0 58 10" />
-        <path d="M44 6 H56" strokeWidth="1" /><circle cx="50" cy="10" r="1.8" stroke="#ff9b3d" />
-      </g>
-      {solution ? <path d={PATH(solution)} fill="none" stroke="#2ecc71" strokeWidth="1.3" strokeDasharray="3 2" strokeLinecap="round" strokeLinejoin="round" /> : null}
-      {drawing && drawing.path.length > 1 ? <path d={PATH(drawing.path)} fill="none" stroke="#7ad7ff" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /> : null}
-      <g key={`f${stepKey ?? ""}`} className="court-fade">
-        {(scene.fleches ?? []).map((f, i) => {
-          const pts = arrowPoints(f, scene, lay), st = STYLE[f.type], last = pts[pts.length - 1], prev = pts[pts.length - 2];
-          const ang = Math.atan2(last[1] - prev[1], last[0] - prev[0]);
-          return (
-            <g key={i}>
-              <path d={PATH(pts)} fill="none" stroke={st.color} strokeWidth={st.width} strokeDasharray={st.dash} strokeLinecap="round" strokeLinejoin="round"
-                markerEnd={f.type === "ecran" ? undefined : `url(#${uid}-${f.type})`} />
-              {f.type === "ecran" ? <line x1={last[0] - Math.sin(ang) * 3.2} y1={last[1] + Math.cos(ang) * 3.2} x2={last[0] + Math.sin(ang) * 3.2} y2={last[1] - Math.cos(ang) * 3.2} stroke={st.color} strokeWidth="1.6" strokeLinecap="round" /> : null}
-            </g>
-          );
-        })}
-      </g>
-      <g key={`e${stepKey ?? ""}`} className="court-fade">
-        {(scene.etiquettes ?? []).map((t, i) => {
-          const [x, y0] = resolve(t.pos);
-          // première hauteur libre (aucun joueur sous le texte), en descendant ou en montant
-          const free = [0, 8, -8, 15, -15].map((o) => y0 + o).find((yy) => yy > 3 && yy < 92 && everyone.every((u) => Math.abs(lay[u.id][1] - (yy - 1)) > 6 || Math.abs(lay[u.id][0] - x) > 6 + t.texte.length * 0.9)) ?? y0;
-          const y = free;
-          return <text key={i} x={x} y={y} textAnchor="middle" fontSize="3.4" fontWeight="700" fill="#ffe9a8" stroke="#0b1026" strokeWidth=".9" paintOrder="stroke" style={{ pointerEvents: "none" }}>{t.texte}</text>;
-        })}
-      </g>
-      {scene.defense.map((u) => unit(u, true))}
-      {scene.attaque.map((u) => unit(u, false))}
-    </svg>
+    <>
+      <svg ref={ref} viewBox="0 0 100 94" role="img" aria-label="Demi-terrain de basket vu du dessus, panier en haut"
+        onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}
+        style={{ width: "100%", display: "block", touchAction: drawing && !drawing.locked ? "none" : "auto", borderRadius: 16, background: "rgba(255,255,255,.05)" }}>
+        <ArrowDefs uid={uid} />
+        <g fill="none" stroke="rgba(255,255,255,.35)" strokeWidth=".6">
+          <rect x=".3" y=".3" width="99.4" height="93.4" />
+          <rect x="34" y="0" width="32" height="39" />
+          <path d="M38 39 A12 12 0 0 0 62 39" /><path d="M38 39 A12 12 0 0 1 62 39" strokeDasharray="2 2" />
+          <path d="M6 0 V19.4 A45 45 0 0 0 94 19.4 V0" />
+          <path d="M42 10 A8 8 0 0 0 58 10" />
+          <path d="M44 6 H56" strokeWidth="1" /><circle cx="50" cy="10" r="1.8" stroke="#ff9b3d" />
+        </g>
+        {solution ? <path d={arrowPath(solution)} fill="none" stroke="#2ecc71" strokeWidth="1.3" strokeDasharray="3 2" strokeLinecap="round" strokeLinejoin="round" /> : null}
+        {drawing && drawing.path.length > 1 ? <path d={arrowPath(drawing.path)} fill="none" stroke="#7ad7ff" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /> : null}
+        <g key={`f${stepKey ?? ""}`} className="court-fade">
+          {(scene.fleches ?? []).map((f, i) => {
+            const pts = arrowPoints(f, scene, lay);
+            return (
+              <g key={i}>
+                <ArrowStroke type={f.type} pts={pts} uid={uid} />
+                {canExplain ? (
+                  <path
+                    d={arrowPath(pts)}
+                    fill="none"
+                    stroke="transparent"
+                    strokeWidth={6}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    pointerEvents="stroke"
+                    style={{ cursor: "pointer" }}
+                    role="button"
+                    tabIndex={0}
+                    aria-label={`Explication de la flèche : ${ARROW_NAME[f.type]}`}
+                    onClick={() => setLegend(f.type)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        setLegend(f.type);
+                      }
+                    }}
+                  />
+                ) : null}
+              </g>
+            );
+          })}
+        </g>
+        <g key={`e${stepKey ?? ""}`} className="court-fade">
+          {(scene.etiquettes ?? []).map((t, i) => {
+            const [x, y0] = resolve(t.pos);
+            // première hauteur libre (aucun joueur sous le texte), en descendant ou en montant
+            const free = [0, 8, -8, 15, -15].map((o) => y0 + o).find((yy) => yy > 3 && yy < 92 && everyone.every((u) => Math.abs(lay[u.id][1] - (yy - 1)) > 6 || Math.abs(lay[u.id][0] - x) > 6 + t.texte.length * 0.9)) ?? y0;
+            const y = free;
+            return <text key={i} x={x} y={y} textAnchor="middle" fontSize="3.4" fontWeight="700" fill="#ffe9a8" stroke="#0b1026" strokeWidth=".9" paintOrder="stroke" style={{ pointerEvents: "none" }}>{t.texte}</text>;
+          })}
+        </g>
+        {scene.defense.map((u) => unit(u, true))}
+        {scene.attaque.map((u) => unit(u, false))}
+      </svg>
+      {canExplain && legend ? <ArrowLegend type={legend} onClose={() => setLegend(null)} /> : null}
+    </>
   );
 }

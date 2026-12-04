@@ -29,7 +29,7 @@ function Explanation({ entry, scene, onClose }: { entry: VocabEntry; scene?: Sce
   return (
     <Sheet title={entry.mot} onClose={onClose}>
       <p style={{ margin: "0 0 12px", fontSize: 15.5, lineHeight: "23px" }}>{entry.definition}</p>
-      {scene ? <div style={{ marginBottom: 12 }}><Court scene={scene} /></div> : null}
+      {scene ? <div style={{ marginBottom: 12 }}><Court scene={scene} explain={false} /></div> : null}
       <button type="button" className="pb-btn block" aria-expanded={more} onClick={() => setMore(!more)}>{more ? "Masquer la situation" : "Situation explicative"}</button>
       {more ? <p style={{ margin: "12px 0 0", fontSize: 15, lineHeight: "22px", padding: "10px 12px", borderRadius: 12, background: "rgba(255,255,255,.06)" }}>{entry.situation}</p> : null}
     </Sheet>

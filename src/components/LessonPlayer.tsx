@@ -40,7 +40,7 @@ export function LessonPlayer({ resetKey, etapes, vocab, schemas, finishLabel, on
         <small className="lbl">{ETAPE_LABEL[e.type] ?? ""}</small>
         <p>{words(e.texte)}</p>
       </div>
-      <p className="pb-subtle" style={{ fontSize: 12.5, margin: "8px 4px 0" }}>Touche un mot en violet pour son explication.</p>
+      <p className="pb-subtle" style={{ fontSize: 12.5, margin: "8px 4px 0" }}>Touche un mot en violet ou une flèche pour son explication.</p>
       <div style={{ height: 96 }} />
       <BottomAction>
         <div style={{ display: "flex", gap: 10 }}>
