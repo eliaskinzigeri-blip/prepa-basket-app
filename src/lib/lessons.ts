@@ -67,7 +67,13 @@ const PRACTICE: (() => Promise<{ default: Record<string, Exercise[]> }>)[] = [
 let practiceCache: Promise<Record<string, Exercise[]>> | null = null;
 /** Exercices pratiques par id de leçon, chargés à la demande. */
 export function loadPractice(): Promise<Record<string, Exercise[]>> {
-  practiceCache ??= Promise.all(PRACTICE.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
+  practiceCache ??= Promise.all(PRACTICE.map((l) => l())).then(async (all) => {
+    const base: Record<string, Exercise[]> = Object.assign({}, ...all.map((m) => m.default));
+    if (import.meta.env.VITE_EDITION !== "ami") return base;
+    // Édition ailier fort : exercices réécrits pour le 4
+    const { PRATIQUE_AMI } = await import("./lessonsAmi");
+    return Object.assign(base, ...(await Promise.all(PRATIQUE_AMI.map((l) => l()))).map((m) => m.default)) as Record<string, Exercise[]>;
+  });
   return practiceCache;
 }
 

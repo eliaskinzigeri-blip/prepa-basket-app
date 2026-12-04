@@ -17,4 +17,10 @@ export const PLUS_ETAPES_AMI: (() => Promise<{ default: Record<string, { etapes:
   () => import("../data/lessons/af-plusetapes-pro-1.json") as never, () => import("../data/lessons/af-plusetapes-pro-2.json") as never,
 ];
 
+export const PRATIQUE_AMI: (() => Promise<{ default: Record<string, unknown[]> }>)[] = [
+  () => import("../data/lessons/af-pratique-debutant-1.json") as never, () => import("../data/lessons/af-pratique-debutant-2.json") as never,
+  () => import("../data/lessons/af-pratique-intermediaire-1.json") as never, () => import("../data/lessons/af-pratique-intermediaire-2.json") as never,
+  () => import("../data/lessons/af-pratique-pro-1.json") as never, () => import("../data/lessons/af-pratique-pro-2.json") as never,
+];
+
 export type { LessonVisuelle };
