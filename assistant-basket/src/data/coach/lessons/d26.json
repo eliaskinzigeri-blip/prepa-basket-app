@@ -1,0 +1,136 @@
+{
+  "id": "d26",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Lire le score et le temps : rythme collectif et gestion des fins de match",
+  "resume": "Tu fais travailler à l'équipe l'adaptation collective du rythme, des choix de tirs et de la défense selon l'écart au score, le temps restant et les règles FIBA de fin de match.",
+  "objectif_equipe": "En 5c5 sous scénario chronométré, les cinq joueurs ajustent ensemble leur tempo : allonger les possessions quand l'équipe mène, jouer le deux pour un vers 30 à 35 secondes de la fin d'un quart-temps, attaquer le cercle à -1/-2, et appliquer sans faute ni panique les consignes défensives à +1/+2 ou +3.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un tir pris à la cinquième seconde de possession peut être une excellente initiative au deuxième quart-temps et une erreur grave à quarante secondes de la fin quand ton équipe mène de quatre points. En tant que coach, tu dois apprendre à tout ton collectif à relier chaque choix de jeu au tableau d'affichage : l'écart au score, le temps du quart-temps et l'horloge des 24 secondes. Lorsque les cinq joueurs lisent ensemble le contexte du match, personne ne force un tir prématuré devant au score, tout le groupe comprend quand accélérer en étant mené, et les deux dernières minutes deviennent un exercice maîtrisé plutôt qu'une loterie."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise des scénarios courts de 5c5 à haute valeur pédagogique : « +4 à 45 secondes de la fin », « 33 secondes dans le quart-temps pour jouer le deux pour un », « -2 à 18 secondes avec temps-mort FIBA ». Pour les fins de quart-temps ou de match, explique et répète les règles FIBA exactes : tu disposes de deux temps-morts maximum dans les deux dernières minutes du quatrième quart-temps (et d'un seul par prolongation), et un temps-mort sur remise en jeu en zone arrière permet d'avancer la remise en zone avant avec 14 secondes à l'horloge (ou le temps restant s'il était inférieur)."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord le premier réflexe de tes joueurs à chaque arrêt de jeu ou rebond : lèvent-ils les yeux vers le tableau d'affichage ou foncent-ils tête baissée ? Quand l'équipe mène en fin de match, vérifie que les ailiers ne prennent pas un tir rapide dès la première passe et que les cinq joueurs proposent des lignes de passe sûres pour user le chrono. À 30-35 secondes de la fin d'un quart-temps, regarde si le meneur accélère tôt pour obtenir la dernière possession. À +1, +2 ou +3 en défense, contrôle que personne ne commet une faute bête sur tireur, ni une faute sans jouer le ballon qui coûterait une antisportive FIBA."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne à ton groupe une grille de lecture simple à retenir avant même de sortir du vestiaire. Résume les attitudes par écart : « En avance : le chrono est notre sixième joueur, on fait tourner et on cherche le panier sûr en fin d'horloge. En retard : on accélère sans se précipiter. » Pour le deux pour un, donne un repère horaire clair : « Entre 35 et 30 secondes avant le buzzer du quart-temps, on tire vite pour récupérer la dernière balle. » Et dans les deux dernières minutes serrées, fixe deux règles d'or : « À -1 ou -2, on attaque le cercle ; à +1, +2 ou +3, zéro faute gratuite sur un tireur, et si je demande une faute au sol à +3, on joue toujours le ballon ! »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Scénario +5 à 45 s de la fin : 1 tient la balle au sommet, 2 et 3 sont sur les ailes, 4 et 5 remontent haut pour offrir des relais sûrs. 1 passe à 2 à l'aile droite.",
+      "defense": "D1, D2 et D3 mettent la pression sur les lignes de passe pour forcer une perte de balle ou un tir rapide.",
+      "regard_du_coach": "2 refuse un tir ouvert prématuré dès la 5e seconde, protège la balle et fait circuler vers 1 ou 4 pour user l'horloge des 24 secondes."
+    },
+    {
+      "temps": "2",
+      "attaque": "Scénario 33 s avant fin de quart-temps (deux pour un) : 1 pousse vite la balle depuis le rebond, 2 et 3 courent large dans les couloirs, 5 suit vers le cercle.",
+      "defense": "D1 recule pour protéger la raquette, D2 et D3 couvrent les ailes, D4 et D5 ferment la peinture.",
+      "regard_du_coach": "L'équipe obtient un bon tir dès 26-28 secondes restantes afin de récupérer une dernière possession après celle de l'adversaire."
+    },
+    {
+      "temps": "3",
+      "attaque": "Scénario -2 à 10 s de la fin : après temps-mort FIBA, remise en jeu en zone avant par 4 avec 10 s restantes. 1 et 2 croisent pour recevoir, 3 et 5 écartent la raquette.",
+      "defense": "D4 gêne la remise, D1 et D2 suivent serré sans faire faute, D5 protège le cercle contre la pénétration.",
+      "regard_du_coach": "Le receveur attaque le cercle pour un panier à fort pourcentage ou une faute au lieu de forcer un tir lointain contesté."
+    },
+    {
+      "temps": "4",
+      "attaque": "Scénario +3 à 6 s de la fin (adversaire en attaque) : 2 et 3 adverses cherchent un tir derrière l'arc après passe de 1, pendant que 4 et 5 posent des écrans.",
+      "defense": "D2 et D3 restent collés derrière l'arc sans jamais sauter dans la zone d'atterrissage. Si le coach a demandé une faute au sol avant le geste de tir, D1 joue clairement le ballon pour éviter l'antisportive FIBA.",
+      "regard_du_coach": "Les cinq défenseurs appliquent exactement la consigne du temps-mort sans hésitation ni faute à trois lancers."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'être la voix du tableau d'affichage : il annonce le score et le temps restant, lance le deux pour un à 33 secondes de la fin du quart-temps et calme le rythme quand l'équipe mène.",
+    "arriere": "Demande au 2 de résister aux tirs trop rapides quand l'équipe est devant au score, de proposer des relais sûrs au meneur et de ne jamais faire faute sur un tireur extérieur à +1, +2 ou +3.",
+    "ailier": "Demande au 3 d'attaquer le cercle avec détermination à -1 ou -2 pour marquer près ou obtenir des lancers francs, et de verrouiller le rebond défensif sur la dernière possession.",
+    "ailier_fort": "Demande au 4 d'exécuter proprement les remises en jeu avancées en zone avant (frontcourt throw-in) après temps-mort FIBA et de sécuriser les passes de sortie quand l'équipe gère son avance.",
+    "pivot": "Demande au 5 de poser des écrans propres pour libérer le porteur sous pression en fin de match et de protéger le cercle sans faute inutile quand l'équipe mène d'un ou deux points."
+  },
+  "points_observation": [
+    "Les joueurs consultent le score et le temps restant à chaque arrêt de jeu et avant la montée de balle.",
+    "Quand l'équipe mène dans les deux dernières minutes, elle allonge ses possessions et évite les tirs précipités.",
+    "Vers 30 à 35 secondes de la fin d'un quart-temps, le porteur et les coureurs jouent le deux pour un.",
+    "À -1 ou -2 en fin de match, l'attaque cherche le cercle plutôt qu'un tir lointain forcé.",
+    "À +1, +2 ou +3, la défense respecte strictement la consigne du banc sans faute sur un tir à trois points.",
+    "Lors d'une consigne de faute au sol à +3, le défenseur joue franchement le ballon pour éviter l'antisportive FIBA."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Prendre un tir contesté dès la quatrième seconde de possession alors que l'équipe mène de cinq points à la dernière minute.",
+      "cause": "Le joueur joue uniquement à l'instinct sur son duel sans relier son geste au tableau d'affichage.",
+      "correction_coach": "Arrête le scénario, montre le chrono au groupe et retire immédiatement les points si l'équipe devant au score tire avant 16 secondes écoulées sans panier tout fait."
+    },
+    {
+      "erreur": "Ne pas jouer le deux pour un entre 35 et 30 secondes de la fin d'un quart-temps et laisser l'adversaire garder le dernier tir.",
+      "cause": "Le meneur trottine en zone arrière sans regarder le chronomètre du quart-temps.",
+      "correction_coach": "Donne un repère sonore collectif : dès que l'horloge passe sous 35 secondes, tous les joueurs crient « deux pour un ! » et poussent la balle vite."
+    },
+    {
+      "erreur": "Hésiter à +3 points et commettre une faute sur un tireur à trois points ou une faute sans jouer la balle après la remise en jeu.",
+      "cause": "La consigne du temps-mort n'était pas assez précise ou les joueurs paniquent sur la sortie d'écran.",
+      "correction_coach": "Répète les deux scénarios séparément à l'entraînement : soit « zéro faute, main haute sur l'arc », soit « joue la balle au sol avant la ligne des trois points »."
+    },
+    {
+      "erreur": "Chercher un tir difficile à trois points alors que l'équipe n'est menée que de 1 ou 2 points dans les vingt dernières secondes.",
+      "cause": "Les joueurs veulent être le héros du tir lointain au lieu d'aller chercher le panier le plus sûr.",
+      "correction_coach": "Valorise par des points bonus toute pénétration vers la raquette ou faute provoquée sur scénario -1/-2."
+    }
+  ],
+  "retenir": [
+    "Regarde le score et le chrono à chaque arrêt de jeu : le contexte change le bon choix.",
+    "Devant au score en fin de match : allonge les possessions ; mené : accélère sans paniquer.",
+    "Entre 30 et 35 s de la fin d'un quart-temps, cherche le deux pour un.",
+    "À +1/+2 défends sans faute ; à -1/-2 attaque le cercle ; à +3 suis exactement la consigne du coach."
+  ],
+  "quiz": [
+    {
+      "question": "Il reste 1 minute dans le quatrième quart-temps et ton équipe mène de 5 points. Un de tes joueurs reçoit totalement seul sur l'aile dès la 5e seconde des 24 s. Quelle consigne appliques-tu ?",
+      "options": [
+        "Tirer immédiatement à trois points pour tenter de mener de 8 points",
+        "Refuser le tir rapide, protéger la balle et faire circuler pour user l'horloge avant de chercher un panier sûr",
+        "Provoquer une faute volontaire pour arrêter le chrono",
+        "Laisser filer les 24 secondes sans même chercher à tirer"
+      ],
+      "bonne": 1,
+      "explication": "Quand on mène dans les deux dernières minutes, le chronomètre est un allié précieux : il faut allonger la possession et éviter d'offrir du temps et des ballons faciles sur un tir trop précoce."
+    },
+    {
+      "question": "Il reste 14 secondes au match, ton équipe est menée de 2 points (-2) et tu obtiens une remise en jeu en zone arrière. Que te permet le règlement FIBA après un temps-mort ?",
+      "options": [
+        "Demander de rajouter 24 secondes à l'horloge des tirs",
+        "Choisir une remise en jeu en zone avant (frontcourt throw-in) avec 14 secondes à l'horloge (ou le temps restant s'il était inférieur)",
+        "Tirer deux lancers francs à la place de la remise en jeu",
+        "Faire entrer un sixième joueur pour la dernière action"
+      ],
+      "bonne": 1,
+      "explication": "Dans les deux dernières minutes du 4e quart-temps ou d'une prolongation, un temps-mort pris sur une remise en jeu en zone arrière permet au coach de déplacer la remise en zone avant avec 14 secondes à l'horloge des tirs (ou le temps restant s'il était plus court)."
+    },
+    {
+      "question": "Ton équipe mène de 3 points (+3) à 7 secondes de la fin et tu décides de demander une faute au sol avant le geste de tir. Quel avertissement crucial donnes-tu en FIBA ?",
+      "options": [
+        "Retenir l'adversaire par le maillot dès qu'il attrape la balle",
+        "Ne rien dire et laisser les défenseurs pousser dans le dos",
+        "Jouer clairement le ballon en faisant la faute au sol pour éviter une faute antisportive (2 lancers + possession)",
+        "Attendre que le tireur ait déjà sauté à trois points avant de faire faute"
+      ],
+      "bonne": 2,
+      "explication": "En FIBA, une faute sans intention légitime de jouer le ballon (ou sur une transition) est sanctionnée d'une antisportive, offrant lancers francs et conservation de balle à l'adversaire."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de tirs pris dans les 8 premières secondes de possession alors que l'équipe mène dans les deux dernières minutes.",
+    "Réussite collective de la gestion du deux pour un autour de 30–35 secondes en fin de quart-temps.",
+    "Conformité aux consignes des fins de match serrées : attaques au cercle à -1/-2 et zéro faute sur tireur extérieur à +1/+2/+3."
+  ],
+  "duree_presentation_min": 10
+}

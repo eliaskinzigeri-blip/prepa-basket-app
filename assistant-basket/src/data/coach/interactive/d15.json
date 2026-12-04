@@ -1,0 +1,50 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe la passe de 1 depuis le sommet vers 2 sur l'aile droite, pendant que D1 protège l'axe. Demande à D2 d'adopter sa defensive stance avant même la réception de 2 : hanches basses, pieds larges et dos droit pour réagir instantanément au premier démarrage offensif."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que 2 reçoit le ballon sur l'aile droite, D1 se recentre légèrement en soutien pendant que D2 contient le porteur. Exige de D2 qu'il reste bas sur les balls of the feet, avec une main haute sur la menace de tir et l'axe central totalement fermé."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 2 attaque en dribble vers le centre pour pénétrer dans la raquette, D1 reste vigilant en couverture au sommet. D2 doit pousser fort en defensive slides sans jamais croiser les pieds, tout en gardant les yeux fixés sur la taille de 2 pour ne pas mordre aux feintes."
+    },
+    {
+      "type": "role",
+      "texte": "Sur cette séquence, demande à D2 de ne surtout pas se redresser pendant ses pas glissés face à 2. Sa mission est de couper l'accès direct au cercle et de forcer le porteur à dribbler vers la ligne de touche droite, là où l'aide défensive attend."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique que tu vois souvent : le défenseur sur le porteur se relève ou fixe le ballon au lieu des hanches de 2, ouvrant l'axe central en un pas vers le panier. Depuis le banc, crie immédiatement de fléchir les appuis et de verrouiller la taille."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour toute l'équipe : chaque défenseur sur le porteur garde sa defensive stance basse sur les balls of the feet. Rappelle à tes joueurs d'enchaîner les pas glissés sans croiser les pieds, de fixer la taille de l'attaquant et de fermer l'axe central."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "defensive stance",
+      "situation": "Sur demi-terrain, l'arrière adverse reçoit la balle sur l'aile gauche pendant que le reste de ta défense se place en soutien. Demande au défenseur du porteur d'adopter immédiatement sa defensive stance — hanches basses, dos droit, une main sur le tir — pour absorber le premier pas sans faute."
+    },
+    {
+      "mot": "balls of the feet",
+      "situation": "En haut de la raquette, ton défenseur fait face à un porteur très vif qui multiplie les feintes de départ pendant que les coéquipiers surveillent les ailes. Rappelle-lui du banc de garder son poids sur les balls of the feet, talons décollés, pour pousser instantanément sur son appui opposé."
+    },
+    {
+      "mot": "defensive slides",
+      "situation": "Lorsque l'attaquant démarre fort en dribble depuis l'aile droite vers le milieu, toute ta défense se prépare à contenir la pénétration. Exige de ton défenseur trois defensive slides rapides, pieds larges sans jamais croiser les appuis, pour lui couper la route et le bloquer près de la touche."
+    },
+    {
+      "mot": "pas glissés",
+      "situation": "Quand le porteur dribble vers le coin gauche pour chercher un tir extérieur, tes aides côté faible surveillent la raquette. Fais en sorte que le défenseur sur la balle reste fléchi en pas glissés le long de la ligne à trois points, buste toujours devant ses hanches."
+    },
+    {
+      "mot": "axe central",
+      "situation": "Sur l'aile droite, l'arrière adverse menace de pénétrer pendant que ton aide intérieure se positionne dans la raquette. Donne la consigne au défenseur du porteur de fermer l'axe central avec son corps pour orienter l'attaque vers la touche, droit dans la zone d'aide."
+    }
+  ]
+}

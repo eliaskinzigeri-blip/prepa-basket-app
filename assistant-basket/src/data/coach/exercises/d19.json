@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d19-e1",
+    "lesson_id": "d19",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Sprint et petits pas : l'étoile des close-outs",
+    "resume": "Chaque défenseur part du milieu de la raquette pour exécuter un close-out freiné devant trois postes extérieurs, sans opposition réelle.",
+    "duree_min": 8,
+    "effectif": {"min": 5, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place trois attaquants fixes derrière la ligne à trois points (aile gauche, sommet, aile droite) et un plot juste devant les pieds de chacun pour matérialiser la zone d'atterrissage. Le passeur est sous le cercle avec un ballon. Un défenseur démarre au milieu de la raquette, les autres attendent en file derrière la ligne de fond. Tu te tiens au lancer franc pour crier « Passe ! » ou désigner le poste et vérifier les petits pas de freinage avant le plot. Après trois sorties, le défenseur passe en file et le suivant entre.",
+    "deroulement": [
+      {"etape": "Apprentissage du freinage", "duree_min": 2, "description": "Sans ballon, chaque joueur court 4 mètres puis freine bas en faisant entendre cinq petits pas rapides et bruyants main haute."},
+      {"etape": "Close-out sur passe du coach", "duree_min": 3, "description": "Le passeur sous le panier passe à l'un des trois postes. Le défenseur part dès le lâcher du ballon et s'arrête derrière le plot."},
+      {"etape": "Enchaînement deux sorties de suite", "duree_min": 3, "description": "L'attaquant feinte le tir puis passe au poste voisin : le défenseur enchaîne un repli dans la raquette puis un second close-out."}
+    ],
+    "consignes_coach": [
+      "Pars dès que le ballon quitte les mains du passeur, pas quand il arrive.",
+      "Je veux entendre tes petits pas rapides et bruyants juste avant le plot.",
+      "Hanches basses, dos droit et main haute devant ses yeux.",
+      "Tes pieds ne touchent jamais le plot : respecte la zone d'atterrissage."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 9 sorties, au moins 7 freinages se font à petits pas bas sans dépasser le plot.",
+      "La main haute est levée à l'arrivée sur chaque sortie.",
+      "Le démarrage intervient pendant le vol de la passe dans 8 cas sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Courir buste relevé et glisser sur les talons au dernier moment.",
+      "Sauter en avant au bout de la course au lieu de rester équilibré au sol.",
+      "Attendre que l'attaquant attrape la balle avant de démarrer de la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise deux postes extérieurs (deux ailes) et fais passer les défenseurs toutes les deux sorties.",
+      "plus_de_joueurs": "Installe deux ateliers sur les deux paniers ou ajoute les deux coins pour tourner avec deux défenseurs à la fois."
+    },
+    "variante_plus_facile": "Place le défenseur déjà à mi-distance dans la raquette et limite l'exercice à une seule sortie à la fois.",
+    "variante_plus_difficile": "Demande à l'attaquant de faire une feinte de tir rapide dès réception : le défenseur ne doit surtout pas décoller du sol.",
+    "progression": "L'exercice suivant passe en 1c1 après close-out avec des consignes adaptées au profil du receveur."
+  },
+  {
+    "id": "d19-e2",
+    "lesson_id": "d19",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "1c1 sur passe de sortie : lire shooteur ou dribbleur",
+    "resume": "Après une passe depuis la raquette, le défenseur sort en close-out et s'adapte au profil annoncé (shooteur ou dribbleur) pour jouer le 1 contre 1.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, forme deux files de travail, une sur l'aile gauche et une dans le coin droit (ou les deux ailes). Le défenseur démarre les deux pieds dans la raquette avec un ballon dans les mains, l'attaquant attend sur l'aile derrière l'arc. Tu annonces discrètement au défenseur ou à voix haute « Shooteur ! » ou « Dribbleur ! ». Le défenseur fait une passe à l'attaquant et déclenche immédiatement son close-out. Après l'action (tir, panier ou rebond), les joueurs changent de rôle et rejoignent l'autre file.",
+    "deroulement": [
+      {"etape": "Démonstration des deux distances", "duree_min": 2, "description": "Montre la sortie serrée main haute sur le shooteur et la sortie freinée à une longueur de bras sur le dribbleur."},
+      {"etape": "Série sur annonce du coach", "duree_min": 4, "description": "Tu annonces « Shooteur » ou « Dribbleur » avant la passe ; l'attaquant joue en deux dribbles maximum après réception."},
+      {"etape": "Série en duel libre", "duree_min": 4, "description": "L'attaquant a le droit de tirer, feinter ou attaquer sur 5 secondes ; le défenseur doit rester au sol et contenir le premier pas."}
+    ],
+    "consignes_coach": [
+      "Sur « Shooteur ! », sors vite, freine court main haute et ne saute jamais sur la feinte.",
+      "Sur « Dribbleur ! », casse ton élan un pas plus tôt pour garder ton avance latérale.",
+      "Si l'attaquant pose le ballon, glisse bas sur tes appuis sans croiser les jambes.",
+      "Termine toujours par un écran de retard au rebond."
+    ],
+    "regles_et_score": "Chaque joueur joue 5 duels en défense. La défense marque 2 points par stop (tir contesté manqué + rebond ou perte de balle), +1 point bonus si le défenseur a gardé ses deux pieds au sol face à une feinte de tir et respecté la zone d'atterrissage. L'attaque marque 2 points par panier (3 points derrière l'arc). En cas de faute sur le tireur, l'attaque obtient 2 points automatiques.",
+    "criteres_reussite": [
+      "Au moins 3 stops défensifs sur 5 duels joués.",
+      "Aucun saut dans le vide (fly-by) sur feinte de tir pendant au moins 4 duels sur 5.",
+      "Zéro faute commise pour non-respect de la zone d'atterrissage."
+    ],
+    "erreurs_frequentes": [
+      "Sortir à la même vitesse contre le dribbleur et se faire déborder ligne de fond.",
+      "Oublier de lever la main haute face au shooteur et le laisser tirer confortablement.",
+      "Arrêter de glisser latéralement après le premier dribble de l'attaquant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise une seule aile avec tous les joueurs en rotation rapide attaque-défense.",
+      "plus_de_joueurs": "Utilise les deux ailes et les deux coins sur les deux demi-terrains en parallèle."
+    },
+    "variante_plus_facile": "Limite l'attaquant à un seul choix : soit tir sans dribble, soit un dribble vers le milieu.",
+    "variante_plus_difficile": "Fais partir le défenseur depuis la ligne opposée de la raquette pendant qu'un passeur neutre envoie une vraie passe transversale.",
+    "progression": "L'exercice suivant passe en 2c2 puis 3c3 pour associer le close-out d'un joueur à l'aide de son partenaire derrière lui."
+  },
+  {
+    "id": "d19-e3",
+    "lesson_id": "d19",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 après passe transversale : close-out et couverture derrière",
+    "resume": "Trois défenseurs enchaînent un close-out contrôlé sur une passe transversale tout en replaçant immédiatement l'aide dans la raquette.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Place trois attaquants sur demi-terrain : un sur l'aile gauche (avec ballon), un au sommet et un dans le coin droit (ou aile droite). Les trois défenseurs se positionnent selon la ligne d'aide : le défenseur de gauche est devant le porteur, celui du sommet ferme l'axe, et celui de droite a un pied dans la raquette. Les autres équipes attendent derrière la ligne de fond et entrent toutes les 3 possessions. Au signal, l'aile gauche envoie une passe transversale vers la droite et le jeu démarre en 3c3 réel. Tu observes depuis l'axe central.",
+    "deroulement": [
+      {"etape": "Placement initial et lecture", "duree_min": 2, "description": "Vérifie que le défenseur côté faible est bien dans la peinture avant la passe transversale."},
+      {"etape": "Close-out et premier repli d'aide", "duree_min": 5, "description": "Sur la passe transversale, le défenseur de droite fait son close-out pendant que les deux autres replongent fermer la peinture."},
+      {"etape": "Enchaînement sur deuxième passe", "duree_min": 5, "description": "Si l'attaque ressort la balle vers le sommet ou la gauche, la défense doit enchaîner un second close-out coordonné."}
+    ],
+    "consignes_coach": [
+      "Pendant que ton partenaire fait le close-out à droite, les deux autres plongent déjà en aide dans la raquette.",
+      "Toi qui sors dans le coin, ferme la ligne de fond et oriente-le vers l'aide intérieure.",
+      "Crie « J'ai balle ! » en arrivant pour que tes partenaires sachent qu'ils peuvent souffler une seconde.",
+      "Reste bas face aux feintes de tir et glisse si l'attaquant pose le dribble."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le close-out démarre pendant le vol de la passe transversale dans au moins 7 actions sur 10.",
+      "Pendant la sortie du défenseur droit, au moins un coéquipier est déjà revenu un pied dans la raquette.",
+      "Aucun tir à trois points totalement ouvert n'est concédé sur la réception."
+    ],
+    "erreurs_frequentes": [
+      "Le défenseur qui a fait la passe côté gauche reste spectateur au lieu de plonger dans la peinture.",
+      "Le défenseur du coin saute sur la feinte de tir et oblige un partenaire à commettre une faute d'aide.",
+      "Les deux défenseurs extérieurs ne se parlent pas sur l'orientation du dribbleur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à deux contre deux avec un passeur neutre fixe à gauche qui lance la passe transversale.",
+      "plus_de_joueurs": "Passe en 4c4 en ajoutant un quatrième joueur dans le coin gauche."
+    },
+    "variante_plus_facile": "Limite l'attaque à 2 passes supplémentaires après la passe transversale de départ.",
+    "variante_plus_difficile": "Autorise l'attaquant de l'aile gauche à feinter la passe transversale ou à pénétrer avant de renverser.",
+    "progression": "L'exercice suivant transforme ce travail en jeu réduit 3c3 continu avec bonus sur les close-outs propres."
+  },
+  {
+    "id": "d19-e4",
+    "lesson_id": "d19",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 : passe obligatoire côté faible et close-out sans faute",
+    "resume": "Jeu 3 contre 3 où chaque attaque doit renverser vers le côté faible pour déclencher des séries de close-outs en condition de match.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Sur demi-terrain, forme trois équipes de trois joueurs. Chaque attaque démarre avec trois joueurs répartis entre sommet, aile gauche et aile droite (ou coin). L'attaque a l'obligation d'effectuer au moins une passe qui traverse la ligne panier-panier avant de pouvoir marquer. L'équipe en défense défend une série de 4 possessions avant la rotation avec l'équipe en attente. Un joueur remplaçant t'aide à compter les close-outs réussis sans fly-by ni faute.",
+    "deroulement": [
+      {"etape": "Présentation de la contrainte", "duree_min": 2, "description": "Explique l'obligation de renverser le ballon et le barème qui valorise les close-outs contrôlés."},
+      {"etape": "Manche 1 de rotations", "duree_min": 5, "description": "Chaque équipe défend 4 possessions en enchaînant aide dans la raquette et close-out sur renversement."},
+      {"etape": "Manche 2 avec cible de progrès", "duree_min": 5, "description": "Tu donnes une consigne précise sur les petits pas de freinage puis seconde série avec décompte final."}
+    ],
+    "consignes_coach": [
+      "Quand la balle traverse, sprinte fort sur les deux premiers tiers puis freine bas.",
+      "Main haute devant son visage, pieds au sol : ne mords pas à la feinte !",
+      "Les deux défenseurs qui ne sortent pas ferment aussitôt la raquette.",
+      "Bloquez votre joueur au rebond dès que le tir contesté part."
+    ],
+    "regles_et_score": "Possessions de 15 secondes, panier valable uniquement après un changement de côté de la ligne d'aide. Défense : +2 points par stop sans panier, +1 point bonus si le close-out après renversement force un tir contesté ou une passe arrière sans débordement ni fly-by. Malus : -1 point si un défenseur saute en avant sur une feinte de tir ou fait faute sur le tireur. Attaque : 2 points par panier (3 points derrière l'arc). La première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "La défense obtient au moins 2 stops avec bonus de close-out par série de 4 possessions.",
+      "Moins de 2 fly-bys ou fautes sur tireur par équipe sur l'ensemble du jeu.",
+      "L'équipe bloque au rebond défensif après au moins 75 % des tirs contestés."
+    ],
+    "erreurs_frequentes": [
+      "Sortir en courant trop droit pour empêcher le 3 points et offrir un double-pas gratuit.",
+      "Oublier de reculer en aide pendant que le coéquipier effectue son close-out.",
+      "Regarder voler le tir contesté sans bloquer l'attaquant en box-out."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 continu entre deux équipes en changeant attaque et défense toutes les 3 possessions.",
+      "plus_de_joueurs": "Utilise les deux paniers ou passe à 4 équipes de 3 en rotation rapide."
+    },
+    "variante_plus_facile": "Limite le receveur après renversement à un tir ou 2 dribbles maximum.",
+    "variante_plus_difficile": "Accorde +1 point bonus à l'attaque sur tout panier marqué directement en pénétration contre un close-out mal freiné.",
+    "progression": "L'exercice suivant élargit l'espace au 4 contre 4 avec enchaînement de pénétrations et ressorties multiples."
+  },
+  {
+    "id": "d19-e5",
+    "lesson_id": "d19",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : tenir les close-outs en chaîne sous pression",
+    "resume": "En 4 contre 4 sur demi-terrain, l'attaque enchaîne pénétrations et passes supplémentaires pour tester la solidité des close-outs collectifs sur toute la possession.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono"],
+    "organisation": "Sur demi-terrain, forme trois équipes de quatre joueurs (ou deux équipes de quatre plus des remplaçants qui arbitrent le thème). L'attaque joue avec quatre joueurs écartés derrière l'arc (deux ailes, deux coins ou un sommet et trois périphériques) et gagne un point bonus si elle déclenche deux passes après une pénétration. La défense doit donc enchaîner aide, rotation et plusieurs close-outs sur une même possession. Rotation toutes les 3 possessions. Tu observes depuis la ligne médiane.",
+    "deroulement": [
+      {"etape": "Briefing sur les sorties en chaîne", "duree_min": 2, "description": "Rappelle qu'après un close-out réussi, la balle ressort souvent : les partenaires doivent être prêts pour le deuxième et troisième close-out."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu 4c4 intensif sur 16 secondes par possession avec suivi des fly-bys et des débordements."},
+      {"etape": "Régulation ciblée", "duree_min": 2, "description": "Arrête le jeu 2 minutes pour montrer comment le dernier défenseur côté faible protège le cercle pendant les sorties."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Reprise du 4c4 avec les ajustements et comptage final des points."}
+    ],
+    "consignes_coach": [
+      "Premier close-out réussi ne veut pas dire action finie : préparez tout de suite la sortie suivante !",
+      "Fermez la ligne de fond dans les coins pour pousser l'attaquant vers notre aide.",
+      "Petits pas bruyants, mains hautes, zéros sauts dans le vide.",
+      "Parlez sur chaque passe ressortie : « J'ai balle ! », « Je ferme le cercle ! »."
+    ],
+    "regles_et_score": "Possessions de 16 secondes. Défense : +2 points par stop complet (tir raté + rebond ou balle perdue), +1 point si l'attaque n'obtient aucun double-pas ni tir à trois points ouvert durant toute la possession malgré au moins deux passes ressorties. Malus : -1 point par débordement direct sur close-out (fly-by ou mauvais freinage) menant au panier. Attaque : 2 points par panier (3 points derrière l'arc), +1 point sur extra pass menant à un tir ouvert. Première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Sur au moins 70 % des possessions, la défense tient deux close-outs consécutifs sans être débordée.",
+      "Moins de 2 débordements directs sur close-out par équipe sur une manche.",
+      "Au moins 50 % des possessions se terminent par un stop défensif avec rebond."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs relâchent l'effort après un premier bon close-out et subissent la passe suivante.",
+      "La défense néglige la couverture dans la raquette pendant la seconde sortie.",
+      "Fatigue vocale : plus personne n'annonce qui sort sur la troisième passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue avec deux équipes de 4 qui enchaînent des manches de 3 minutes avec pause récupération.",
+      "plus_de_joueurs": "Passe en 5c5 avec des séries de 3 possessions pour trois équipes."
+    },
+    "variante_plus_facile": "Limite la possession offensive à 12 secondes avec un tir obligatoire avant la fin.",
+    "variante_plus_difficile": "Accorde 20 secondes à l'attaque et valide uniquement les paniers pris à l'intérieur de la raquette ou derrière l'arc après deux renversements.",
+    "progression": "Le match à thème final intègre ces close-outs en chaîne dans un 5 contre 5 complet."
+  },
+  {
+    "id": "d19-e6",
+    "lesson_id": "d19",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : maîtriser les close-outs sous pression",
+    "resume": "Match 5 contre 5 en demi-terrain où la discipline des close-outs (zéro fly-by, zone d'atterrissage respectée, orientation vers l'aide) fait gagner des points.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chrono"],
+    "organisation": "Organise un match 5c5 sur demi-terrain en deux manches de 6 minutes. Les équipes portent des chasubles contrastées et jouent des possessions de 20 secondes en homme à homme avec aide. Les remplaçants éventuels servent d'observateurs officiels du thème à tes côtés pour signaler chaque close-out réussi ou chaque fly-by. Entre les deux manches, 2 minutes de bilan permettent de corriger la discipline de freinage et l'aide derrière les sorties.",
+    "deroulement": [
+      {"etape": "Briefing et règles du match", "duree_min": 2, "description": "Rappelle les repères du close-out (départ en l'air de la passe, petits pas bas, main haute, zone d'atterrissage) et le barème."},
+      {"etape": "Manche 1", "duree_min": 6, "description": "Match 5c5 avec comptage en direct des stops et des bonus ou malus de close-out."},
+      {"etape": "Mise au point coach", "duree_min": 2, "description": "Feedback collectif ciblé sur les fautes sur tireurs ou les sorties trop droites observées."},
+      {"etape": "Manche 2", "duree_min": 6, "description": "Deuxième manche avec application des consignes corrigées et rotation des remplaçants."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Totalisation des points, désignation du vainqueur et retour sur les indicateurs de match."}
+    ],
+    "consignes_coach": [
+      "Partez dès que le ballon quitte les mains du passeur.",
+      "Petits pas rapides sur le dernier tiers, hanches basses, une main haute.",
+      "Ne sautez pas sur les feintes et laissez de la place aux pieds du tireur.",
+      "Derrière chaque close-out, la raquette doit être fermée."
+    ],
+    "regles_et_score": "Deux manches de 6 minutes, possessions de 20 secondes. Paniers marqués : 2 points (3 points derrière l'arc). Bonus défensifs : +1 point pour chaque tir extérieur contesté par un close-out propre (main haute, sans saut ni faute) suivi d'un rebond défensif, +1 point si un close-out oriente le dribbleur vers une aide qui provoque un stop. Malus : -1 point sur tout fly-by (saut dans le vide) ou faute commise dans la zone d'atterrissage d'un tireur. Le total cumulé détermine le vainqueur.",
+    "criteres_reussite": [
+      "Au moins 4 close-outs propres suivis d'un stop ou d'une orientation vers l'aide par manche.",
+      "Maximum 1 fly-by ou faute sur tireur extérieur par équipe sur tout le match.",
+      "Cohésion permanente entre le défenseur sortant et les aides dans la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Les défenseurs sautent sous l'effet de la fatigue ou du score serré.",
+      "Les ailiers oublient de fermer la ligne de fond dans les coins.",
+      "Les joueurs admirent leur bonne contestation au lieu d'enchaîner le box-out au rebond."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4c4 avec exactement les mêmes bonus et malus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 toutes les 3 minutes ; l'équipe en attente arbitre le thème avec toi."
+    },
+    "variante_plus_facile": "Retire le malus sur les fly-bys et récompense uniquement les stops obtenus après close-out.",
+    "variante_plus_difficile": "Joue sur tout terrain avec transition rapide afin d'enchaîner repli défensif et close-outs immédiats sur les ailes.",
+    "progression": "Une fois le tir contesté par le close-out, la leçon suivante enseigne comment sécuriser le ballon grâce au box-out et au rebond défensif."
+  }
+]

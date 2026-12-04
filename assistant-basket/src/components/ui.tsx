@@ -97,3 +97,7 @@ export function RichText({ text }: { text: string }) {
 
 export const fmtDate = (iso: string, opts: Intl.DateTimeFormatOptions = { weekday: "long", day: "numeric", month: "long" }) =>
   new Intl.DateTimeFormat("fr-FR", opts).format(new Date(`${iso}T12:00:00`));
+
+export function BottomAction({ children }: { children: ReactNode }) {
+  return (<><div className="fade" aria-hidden="true" /><div className="bottom-action">{children}</div></>);
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "i11-e1",
+    "lesson_id": "i11",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Le DHO épaule contre épaule",
+    "resume": "Les duos répètent la remise en dribble avec les bonnes prises de mains, sans défenseur.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots"],
+    "organisation": "Utilise un demi-terrain avec quatre ateliers sur les ailes et au coude. Forme des duos : un donneur avec un ballon au coude, un receveur au coin, marqués par un plot à 4 mètres de distance. Le donneur dribble vers le plot, s'arrête et présente le ballon en prise nord-sud ; le receveur fixe un pas vers le fond, puis arrive épaule contre épaule en prise est-ouest. Après dix remises, les joueurs échangent les rôles. Les duos tournent d'un atelier à chaque changement.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Remises à l'arrêt, donneur et receveur face à face, pour montrer les prises nord-sud et est-ouest."},
+      {"etape": "DHO en mouvement", "duree_min": 3, "description": "Le donneur dribble vers le plot, le receveur arrive lancé. Cinq remises chacun, puis changement de rôle."},
+      {"etape": "Ajout de la lecture", "duree_min": 3, "description": "Le receveur finit par un tir à 3 points ou par un turn the corner vers le cercle selon la consigne du coach."}
+    ],
+    "consignes_coach": [
+      "Dépose le ballon, ne le lance pas.",
+      "Épaule contre épaule : je ne dois pas voir un espace entre vous.",
+      "Donneur nord-sud, receveur est-ouest.",
+      "Fixe d'abord un pas vers le fond, puis explose."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Dix remises sans chute de ballon par duo",
+      "Aucun espace visible entre les deux joueurs",
+      "Receveur déjà lancé à la prise de balle",
+      "Prises nord-sud et est-ouest respectées sur au moins huit remises"
+    ],
+    "erreurs_frequentes": [
+      "Le donneur jette le ballon au lieu de le déposer",
+      "Les deux joueurs utilisent la même prise de mains",
+      "Le receveur arrive en courbe et laisse un espace"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Un seul atelier à deux duos, les joueurs en attente comptent les remises réussies.",
+      "plus_de_joueurs": "Ajoute des ateliers sur l'autre aile et au coude opposé pour que chaque duo travaille en continu."
+    },
+    "variante_plus_facile": "Remise à l'arrêt avec le donneur immobile, sans dribble.",
+    "variante_plus_difficile": "Le receveur démarre de plus loin et doit finir par un tir en sortie de remise.",
+    "progression": "Dans l'exercice suivant, on ajoute un défenseur et on apprend à choisir la bonne réponse."
+  },
+  {
+    "id": "i11-e2",
+    "lesson_id": "i11",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2 contre 2 : DHO ou keep",
+    "resume": "Un duo attaque un duo défensif et choisit entre tir, angle, back-door ou keep.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 8, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Joue sur une moitié de demi-terrain côté droit, limité à la raquette, à l'aile et au coin. Forme des équipes de deux : une attaque (un donneur au coude avec le ballon, un receveur au coin) et une défense (deux défenseurs). Les autres joueurs attendent derrière la ligne de fond et comptent les points. L'attaque démarre à chaque série avec le ballon au donneur. Après chaque possession, l'attaque devient défense, la défense sort et un nouveau duo entre. Le coach précise à voix haute la réaction défensive demandée.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Le coach montre le DHO, puis le keep et le back-door avec deux joueurs."},
+      {"etape": "Défense annoncée", "duree_min": 4, "description": "Le coach annonce une défense (dessous, dessus ou saut) et l'attaque répond. Quatre possessions par duo."},
+      {"etape": "Défense libre", "duree_min": 4, "description": "Les défenseurs choisissent librement leur réaction et l'attaque lit la situation."}
+    ],
+    "consignes_coach": [
+      "Lis ton défenseur avant de choisir : dessous, tire ; dessus, tourne l'angle.",
+      "S'il saute, coupe ou garde la balle.",
+      "Donneur, protège le ballon avec ton corps.",
+      "Décide vite, la remise ne doit pas ralentir."
+    ],
+    "regles_et_score": "1 point pour un panier après un DHO propre sans couloir ouvert ; 2 points pour un panier obtenu en punissant un défenseur qui saute (back-door ou keep) ; 0 point si la remise est ratée. Le DHO est obligatoire avant tout tir. Le premier duo à 6 points gagne.",
+    "criteres_reussite": [
+      "Au moins 4 remises propres sur 6 possessions",
+      "Le bon choix de réponse sur 3 défenses annoncées sur 4",
+      "Au moins un back-door ou keep réussi par duo"
+    ],
+    "erreurs_frequentes": [
+      "Forcer la remise malgré un défenseur qui saute",
+      "Ralentir juste avant la remise",
+      "Oublier de protéger le ballon côté extérieur"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais jouer deux duos sur un atelier, l'un attaque, l'autre défend, sans rotation.",
+      "plus_de_joueurs": "Ouvre un second atelier sur l'aile gauche avec un coach adjoint ou un capitaine."
+    },
+    "variante_plus_facile": "Le défenseur du receveur reste passif et ne saute jamais.",
+    "variante_plus_difficile": "Les défenseurs ont le droit de changer sur le DHO.",
+    "progression": "Le prochain exercice met le DHO dans une situation à cinq avec des aides défensives."
+  },
+  {
+    "id": "i11-e3",
+    "lesson_id": "i11",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "DHO à l'aile avec trois joueurs écartés",
+    "resume": "Les cinq attaquants jouent un DHO sur l'aile, les trois autres écartent le jeu pour empêcher les aides.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Joue sur un demi-terrain complet avec cinq attaquants et cinq défenseurs. L'attaque démarre avec le 5 au coude droit, le 2 au coin droit, le 1 à la pointe gauche, le 3 au coin gauche et le 4 en tête côté faible. Les défenseurs jouent à 80 % de leur intensité. Chaque joueur reste sur son poste pendant trois possessions, puis les équipes changent de rôle. Les autres joueurs observent la zone d'espace entre donneur et receveur avec une grille de critères.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Placement des cinq attaquants et des défenseurs avec explications sur les rôles."},
+      {"etape": "Répétition lente", "duree_min": 4, "description": "DHO sans que les défenseurs sautent. Les trois joueurs écartés comptent leurs appuis."},
+      {"etape": "Défense libre sur le DHO", "duree_min": 4, "description": "Les défenseurs choisissent : dessous, dessus ou saut. L'attaque réagit."},
+      {"etape": "Bilan collectif", "duree_min": 2, "description": "Reviens sur les cas où le couloir était ouvert et sur les bonnes lectures."}
+    ],
+    "consignes_coach": [
+      "Les trois joueurs au large restent derrière l'arc, pas de rapprochement.",
+      "Le donneur s'arrête, protège, puis dépose le ballon.",
+      "Si l'aide arrive, le receveur ressort vers le coin faible.",
+      "Parle : annonce DHO avant le départ."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Huit possessions sur dix sans perte de balle sur la remise",
+      "Les trois joueurs écartés restent derrière l'arc sur au moins huit possessions",
+      "Au moins trois réponses correctes aux réactions des défenseurs"
+    ],
+    "erreurs_frequentes": [
+      "Un joueur écarté se rapproche du ballon et ferme l'espace",
+      "Donneur et receveur sont trop éloignés",
+      "Le receveur ignore l'aide qui arrive sur la prise d'angle"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 4 contre 4 sans le 4, les trois autres restent écartés.",
+      "plus_de_joueurs": "Crée une deuxième équipe qui prend le relais à chaque série de trois possessions."
+    },
+    "variante_plus_facile": "Les défenseurs restent à 50 % d'intensité et n'aident pas.",
+    "variante_plus_difficile": "Les défenseurs peuvent changer sur le DHO.",
+    "progression": "L'exercice suivant transforme la situation en jeu réduit avec points pour la bonne lecture."
+  },
+  {
+    "id": "i11-e4",
+    "lesson_id": "i11",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 : punir l'anticipation",
+    "resume": "Deux équipes de trois jouent avec un DHO obligatoire et des points bonus pour le back-door et le keep.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Joue à 3 contre 3 sur un demi-terrain. Chaque équipe a un donneur (grand), un receveur (rapide) et un joueur d'écart. Les équipes sont identifiées par des chasubles. L'attaque démarre au sommet avec le ballon. Le donneur doit faire un DHO avant tout tir. Les défenseurs sautent régulièrement sur la remise pour tester l'équipe. Les équipes alternent attaque et défense à chaque panier ou perte de balle. Les joueurs en attente comptent les points.",
+    "deroulement": [
+      {"etape": "Rappel", "duree_min": 2, "description": "Explique les points bonus et le rôle du joueur d'écart."},
+      {"etape": "Premier tour", "duree_min": 4, "description": "Match à 3 contre 3 avec un DHO obligatoire."},
+      {"etape": "Deuxième tour", "duree_min": 4, "description": "Les défenseurs doivent sauter au moins une fois par possession."},
+      {"etape": "Retour au calme", "duree_min": 2, "description": "Compte rapide des points et retour sur les bonnes lectures."}
+    ],
+    "consignes_coach": [
+      "Donneur : si le défenseur saute, garde le ballon.",
+      "Receveur : si tu vois un dos, coupe.",
+      "Joueur d'écart : reste loin, ne bouche pas le couloir.",
+      "Un DHO propre vaut un point, une punition en vaut deux."
+    ],
+    "regles_et_score": "Un panier après un DHO valide vaut 1 point ; un panier après un keep ou un back-door vaut 3 points ; un tir sans DHO ne compte pas. Un DHO raté (couloir ouvert ou perte de balle) donne 1 point à la défense. La première équipe à 8 points gagne, avec changement de rôle après chaque série.",
+    "criteres_reussite": [
+      "Au moins 2 punitions (back-door ou keep) par équipe",
+      "Moins de 2 pertes de balle sur la remise par équipe",
+      "Un joueur d'écart bien placé sur toutes les possessions"
+    ],
+    "erreurs_frequentes": [
+      "Forcer la remise sur un défenseur qui saute",
+      "Le joueur d'écart reste dans la raquette",
+      "Le donneur lance le ballon au lieu de le déposer"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 2 contre 2 avec un DHO obligatoire.",
+      "plus_de_joueurs": "Joue sur deux demi-terrains avec des rotations toutes les 4 minutes."
+    },
+    "variante_plus_facile": "Les défenseurs ne sautent jamais sur la remise.",
+    "variante_plus_difficile": "Le DHO doit être suivi d'un tir en moins de 5 secondes.",
+    "progression": "Dans l'exercice suivant, on joue à 4 contre 4 avec rotations et aides."
+  },
+  {
+    "id": "i11-e5",
+    "lesson_id": "i11",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 avec DHO et rotation des aides",
+    "resume": "Deux équipes de quatre jouent avec un DHO obligatoire et des défenseurs libres de changer ou de sauter.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Joue à 4 contre 4 sur un demi-terrain. Forme deux équipes avec des chasubles et désigne un capitaine. L'attaque démarre avec le ballon au sommet et doit placer un DHO sur l'aile avant de pouvoir tirer. Les défenseurs ont le droit de changer, de passer dessous ou de sauter sur la remise. Les joueurs en attente observent avec une feuille de critères et comptent les points. Chaque équipe attaque deux fois de suite avant de passer en défense.",
+    "deroulement": [
+      {"etape": "Consignes", "duree_min": 2, "description": "Explique le score et les réactions autorisées aux défenseurs."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "4 contre 4 avec DHO obligatoire."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Échange des équipes et nouvelle consigne de défense (saut obligatoire)."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Retour collectif sur les choix et les points."}
+    ],
+    "consignes_coach": [
+      "Lisez avant de jouer : dessus, dessous, saut ou changement ?",
+      "Sur un changement, attaquez le mismatch ou servez le donneur qui roule.",
+      "Le DHO doit être propre, sans espace.",
+      "Annoncez votre lecture à voix haute."
+    ],
+    "regles_et_score": "1 point par panier ; 2 points si le panier suit un back-door, un keep ou un mismatch obtenu après changement ; 1 point de pénalité pour une perte de balle sur la remise. Le DHO est obligatoire avant le tir. Le premier à 10 points gagne, avec une rotation après chaque panier.",
+    "criteres_reussite": [
+      "Plus de 50 % des possessions avec un DHO propre",
+      "Au moins 3 punitions (back-door, keep ou mismatch) par équipe",
+      "Moins de 3 pertes de balle sur la remise par équipe"
+    ],
+    "erreurs_frequentes": [
+      "Ne pas réagir au changement défensif",
+      "Les joueurs hors action se rapprochent du ballon",
+      "Le donneur garde le ballon trop longtemps"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 3 contre 3 avec le même système de points.",
+      "plus_de_joueurs": "Organise deux terrains en parallèle avec rotation entre les groupes."
+    },
+    "variante_plus_facile": "Interdis le changement défensif.",
+    "variante_plus_difficile": "Impose une limite de 10 secondes pour jouer le DHO.",
+    "progression": "L'exercice final place ces lectures dans un vrai match à thème."
+  },
+  {
+    "id": "i11-e6",
+    "lesson_id": "i11",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : le DHO paie",
+    "resume": "Match 5 contre 5 avec points bonus pour les DHO propres et les punitions d'anticipation.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Joue un match à 5 contre 5 sur un demi-terrain, avec deux équipes et des remplaçants sur le côté. Chaque possession doit comporter au moins un DHO avant le tir. Les défenseurs peuvent sauter, changer ou passer dessous. Un capitaine par équipe annonce le DHO. Un assistant ou un remplaçant tient le score. Le jeu s'arrête à chaque panier pour changer d'équipe en attaque. Rotation des remplaçants toutes les 4 minutes.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le score, le DHO obligatoire et les réactions défensives autorisées."},
+      {"etape": "Première période", "duree_min": 7, "description": "Match à 5 contre 5, tu observes les remises."},
+      {"etape": "Pause coaching", "duree_min": 2, "description": "Donne une consigne précise à chaque équipe."},
+      {"etape": "Deuxième période", "duree_min": 7, "description": "Même match, les équipes appliquent les correctifs."}
+    ],
+    "consignes_coach": [
+      "Chaque possession commence par un DHO, pas de tir sans remise.",
+      "Défenseur qui saute : on punit par back-door ou keep.",
+      "Les trois autres joueurs écartent le jeu.",
+      "Parlez : donneur et receveur annoncent leur choix."
+    ],
+    "regles_et_score": "Un panier sans DHO ne vaut rien. 2 points pour un panier normal après un DHO propre ; 4 points pour un panier obtenu par un back-door ou un keep après une anticipation défensive ; 3 points pour un tir à 3 points en sortie de DHO. Une perte de balle sur la remise donne 2 points à l'autre équipe. L'équipe qui atteint 20 points gagne, ou celle qui mène à la fin du temps.",
+    "criteres_reussite": [
+      "Au moins 70 % des possessions avec un DHO propre",
+      "Au moins 3 punitions d'anticipation par équipe",
+      "Moins de 3 pertes de balle sur la remise par équipe",
+      "Les trois joueurs sans ballon restent écartés"
+    ],
+    "erreurs_frequentes": [
+      "Sauter la remise pour tirer directement",
+      "Ne pas punir un défenseur qui saute",
+      "Ne pas réagir au changement défensif",
+      "Les joueurs écartés se rapprochent du ballon"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 4 contre 4 avec les mêmes règles.",
+      "plus_de_joueurs": "Organise deux terrains avec rotation des équipes toutes les 6 minutes."
+    },
+    "variante_plus_facile": "Les défenseurs ne peuvent ni changer ni sauter plus d'une fois par possession.",
+    "variante_plus_difficile": "Le DHO doit être joué avec un joueur différent à chaque possession.",
+    "progression": "Après ce match, tu peux travailler la lecture des écrans sans ballon dans la leçon suivante."
+  }
+]

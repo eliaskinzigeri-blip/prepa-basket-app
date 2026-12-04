@@ -1,0 +1,136 @@
+{
+  "id": "p06",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le 5-out et le pace and space : enseigner la vitesse et l'espace à toute l'équipe",
+  "resume": "Tu fais travailler à l'équipe une relance rapide où les quatre joueurs sans ballon sprintent large pendant que le porteur pousse dans l'axe, pour attaquer une raquette vide avant le replacement défensif.",
+  "objectif_equipe": "Après un rebond défensif, l'équipe prend un tir ou une pénétration dans les dix premières secondes avec quatre joueurs écartés derrière l'arc, et enchaîne pénétration, ressortie et remplacement des postes libres sans temps mort.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le 5-out place tes cinq joueurs derrière la ligne à 3 points : un en tête de raquette, deux aux ailes et deux dans les coins. La raquette reste totalement vide, sans intérieur fixe au poste bas. Le pace and space ajoute la vitesse : ton équipe attaque dans les six à dix premières secondes de possession, avant que la défense soit replacée et ait pu communiquer. Ce que tu enseignes, c'est un réflexe collectif : dès le rebond défensif ou le panier encaissé, tout le monde court large, le porteur pousse le ballon dans l'axe et personne ne ferme son couloir. Une raquette vide oblige chaque défenseur à choisir entre protéger le cercle et rester sur son tireur."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Commence par la relance : le meneur récupère le ballon et pousse dans l'axe central, les deux joueurs les plus rapides longent les lignes de touche jusqu'aux coins, les deux autres prennent les ailes. Le cinquième joueur arrive en suiveur et peut poser un écran porteur en pleine course sans casser le rythme. Ensuite, impose l'enchaînement sans pause : pénétration dans la raquette vide, passe ressortie vers le tireur ouvert, puis remplacement immédiat de chaque poste libéré par une coupe. Donne un repère simple aux joueurs : quatre joueurs derrière l'arc, un porteur qui attaque, et personne ne reste immobile après sa passe. Commence sans défense, puis ajoute cinq défenseurs qui reculent vite."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord le placement dans les trois premières secondes : combien de joueurs ont atteint l'arc sur les lignes de touche, et combien ont coupé vers l'axe et gêné le porteur. Observe ensuite la raquette : reste-t-elle vide ou un coéquipier s'y arrête-t-il ? Surveille chaque pénétration et compte les passes ressorties : le joueur laissé ouvert reçoit-il le ballon en rythme, les pieds prêts ? Note aussi les joueurs qui restent spectateurs après leur passe et ceux qui ne remplacent pas un spot libre. Enfin, regarde la réaction sur une sortie défensive lancée : l'équipe tire s'il reste de l'espace, ou elle attaque le pied avancé du défenseur pour relancer une pénétration."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à l'équipe que la défense est plus faible dans les dix premières secondes, quand elle n'est pas encore en place. Utilise une image : la raquette est une autoroute, personne n'a le droit d'y garer sa voiture. Donne trois mots d'ordre : « Large », pour sprinter vers les coins et les ailes ; « Vide », pour garder la raquette libre ; « Ressors », pour renvoyer le ballon dès que l'aide ferme. Demande à chaque joueur d'annoncer à voix haute son spot. Précise qu'un défenseur qui sort vite sur un tireur peut être battu par un dribble sur son pied avancé. Rappelle enfin qu'en 5-out, les cinq joueurs doivent être dangereux à 3 points, sinon la défense referme la raquette."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Rebond défensif : le 1 pousse le ballon dans l'axe, le 2 et le 3 sprintent le long des lignes de touche vers les coins, le 4 prend l'aile, le 5 arrive en suiveur dans l'axe.",
+      "defense": "D1 à D5 reculent vers leur peinture, D1 est pris de vitesse devant le porteur, les autres cherchent leur joueur.",
+      "regard_du_coach": "Les coins et les ailes sont occupés avant la ligne médiane et personne ne court vers le centre."
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 5 pose un écran porteur en pleine course devant D1, le 1 prend l'angle et attaque la raquette vide, les 2, 3 et 4 restent derrière l'arc.",
+      "defense": "D5 et D1 hésitent sur l'écran, D2 et D3 restent collés aux coins, D4 est en retard à l'aile.",
+      "regard_du_coach": "L'écran ne ralentit pas le porteur et la raquette reste vide autour de lui."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 1 attire deux défenseurs et ressort le ballon vers le joueur ouvert au coin, pendant que le 3 et le 4 remplacent les spots libérés par des coupes.",
+      "defense": "D2 quitte son joueur pour aider, D5 ferme le cercle, les autres se replacent en retard.",
+      "regard_du_coach": "La passe ressortie est tendue et rapide, et les remplacements se font sans que personne n'attende."
+    },
+    {
+      "temps": "4",
+      "attaque": "Le receveur du coin lit la sortie du défenseur : tir en rythme s'il est loin, dribble sur son pied avancé s'il arrive lancé, pendant que les quatre autres gardent l'espace.",
+      "defense": "D2 sprinte en sortie défensive hors de contrôle, les aides tournent pour couvrir la raquette.",
+      "regard_du_coach": "Le joueur décide en une demi-seconde et les coéquipiers ne s'approchent pas de lui."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de pousser le ballon dans l'axe dès la relance et de déclencher la première pénétration. Il doit toujours lire les coins et ressortir rapidement dès que l'aide ferme.",
+    "arriere": "Demande-lui de sprinter large sur la ligne de touche jusqu'au coin ou à l'aile, sans jamais couper vers le centre. Après chaque passe, il coupe fort ou remplace un spot libre.",
+    "ailier": "Demande-lui de remplir le couloir opposé en transition puis de tenir le coin ou l'aile derrière l'arc. Il enchaîne les remplacements et punit les ressorties à 3 points.",
+    "ailier_fort": "Demande-lui de courir à l'aile sans fermer l'axe et de rester une menace à 3 points. Il remplace un spot libre ou joue le suiveur sur le dribble du porteur.",
+    "pivot": "Demande-lui d'arriver en suiveur pour poser l'écran porteur en pleine course, puis de rouler vers le cercle ou de s'écarter à 3 points. Il peut jouer cinquième extérieur."
+  },
+  "points_observation": [
+    "Quatre joueurs derrière l'arc sur les lignes de touche avant la ligne médiane",
+    "Le porteur pousse dans l'axe sans qu'un coéquipier coupe son couloir",
+    "La raquette est vide pendant la pénétration",
+    "La passe ressortie part dès que l'aide ferme le couloir",
+    "Chaque joueur qui passe coupe ou remplace un spot libre",
+    "Le premier tir ou la première pénétration arrive en moins de dix secondes"
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un joueur court vers l'axe central en transition",
+      "cause": "Il veut recevoir le ballon vite et oublie qu'il ferme le couloir du porteur",
+      "correction_coach": "Arrête l'action, replace-le sur la ligne de touche et demande « Large d'abord, ballon ensuite ». Refais la relance avec ce joueur en premier."
+    },
+    {
+      "erreur": "Les joueurs restent spectateurs après leur passe",
+      "cause": "Ils pensent que leur rôle est fini une fois le ballon parti",
+      "correction_coach": "Impose la règle : après une passe, coupe au cercle ou remplace un spot libre. Compte à voix haute les joueurs immobiles."
+    },
+    {
+      "erreur": "Un ou deux joueurs ne menacent pas à 3 points et la défense referme la raquette",
+      "cause": "Le joueur est au bon endroit mais son défenseur n'a pas peur de son tir",
+      "correction_coach": "Place ce joueur au coin et demande-lui de tirer en réception. Si la défense l'ignore, fais-le tirer deux fois de suite pour gagner le respect."
+    },
+    {
+      "erreur": "Le receveur de la ressortie temporise ballon en main",
+      "cause": "Il veut observer la défense avant de décider",
+      "correction_coach": "Demande une décision en une demi-seconde : tir si le défenseur est loin, dribble sur le pied avancé s'il arrive lancé."
+    }
+  ],
+  "retenir": [
+    "Sprinte large vers les coins et les ailes dès la récupération du ballon.",
+    "Une raquette vide force la défense à choisir entre le cercle et le tir à 3 points.",
+    "Pénétration, ressortie et remplacement s'enchaînent sans pause.",
+    "En 5-out, les cinq joueurs doivent être menaçants à 3 points."
+  ],
+  "quiz": [
+    {
+      "question": "Ton équipe prend le rebond défensif. Un joueur court vers la tête de raquette alors que le meneur pousse dans l'axe. Que lui demandes-tu ?",
+      "options": [
+        "De sprinter large sur la ligne de touche jusqu'au coin ou à l'aile",
+        "De rester en tête de raquette pour recevoir le ballon",
+        "De ralentir pour attendre le reste de l'équipe",
+        "De monter le ballon à la place du meneur"
+      ],
+      "bonne": 0,
+      "explication": "Courir large ouvre le couloir de pénétration du porteur et étire la défense. Couper vers le centre amène un défenseur devant le porteur."
+    },
+    {
+      "question": "Le porteur pénètre dans la raquette vide et une aide ferme son couloir depuis le coin. Que dois-tu voir ?",
+      "options": [
+        "Une passe ressortie vers le coin laissé ouvert",
+        "Un tir forcé au cercle contre trois défenseurs",
+        "Un arrêt du jeu pour reformer l'attaque",
+        "Une passe vers un joueur dans la raquette"
+      ],
+      "bonne": 0,
+      "explication": "Le défenseur qui a quitté son joueur laisse un tireur ouvert. La ressortie punit l'aide au lieu de forcer."
+    },
+    {
+      "question": "Le receveur d'une ressortie voit son défenseur arriver en sortie défensive hors de contrôle. Quelle consigne donnes-tu ?",
+      "options": [
+        "Tirer immédiatement quoi qu'il arrive",
+        "Attaquer son pied avancé en dribble pour relancer une pénétration",
+        "Reculer pour prendre un tir plus lointain",
+        "Rendre le ballon au passeur"
+      ],
+      "bonne": 1,
+      "explication": "Un défenseur lancé ne peut pas freiner : un dribble sur son pied avancé utilise son élan contre lui dans une raquette vide."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de tirs ou de pénétrations pris dans les dix premières secondes après un rebond défensif",
+    "Nombre de tirs à 3 points ouverts obtenus sur des passes ressorties",
+    "Nombre de fois où un joueur coupe vers l'axe en transition et ferme le couloir du porteur"
+  ],
+  "duree_presentation_min": 10
+}

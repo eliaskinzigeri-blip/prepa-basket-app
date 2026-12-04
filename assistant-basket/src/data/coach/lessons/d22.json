@@ -1,0 +1,136 @@
+{
+  "id": "d22",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Parler en défense : les cinq mots qui relient toute l'équipe",
+  "resume": "Tu installes un langage défensif court, fort et précoce (« Ballon ! », « Aide ! », « Écran gauche/droite ! », « Changement ! », « Tir ! ») pour connecter les cinq joueurs en repli et sur demi-terrain.",
+  "objectif_equipe": "Sur tout terrain et demi-terrain en 5c5, les cinq défenseurs utilisent à voix haute les mêmes mots-clés précis avant les contacts et dès le repli défensif, permettant d'éviter les chocs dans les écrans, les doubles oublis de marquage et les tirs ouverts.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Une défense silencieuse est toujours en retard. Aucun joueur n'a d'yeux dans le dos : lorsqu'un écran arrive derrière lui ou qu'un attaquant coupe côté faible, il dépend entièrement de la voix de ses coéquipiers. Parler en défense ne consiste pas à crier pour s'encourager dans le vide, mais à partager des informations courtes, fortes et précoces qui relient les cinq défenseurs en un seul bloc. Une annonce claire donnée une seconde avant le danger vaut mieux que le plus gros sprint de rattrapage après coup. Avec un vocabulaire commun, toute l'équipe anticipe et réagit au même instant."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Définis avec ton groupe un lexique fixe de cinq annonces courtes et interdis les phrases longues ou vagues. En repli défensif, le joueur qui prend le porteur crie « Ballon ! » et les autres annoncent leur prise en charge (« J'ai le 2 ! », « J'ai le coin ! »). Sur demi-terrain, fais travailler deux exercices clés : d'abord le côté faible comme voix d'alerte face aux coupes et aux écrans aveugles (« Écran gauche ! », « Écran droite ! », « Changement ! »), puis les séquences de pénétration avec « Aide ! » et « Tir ! » au déclenchement. Commence à voix obligatoirement audible depuis le milieu du terrain, même à l'échauffement."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Ferme presque les yeux quelques secondes pendant un jeu pour juger uniquement à l'oreille : entends-tu cinq voix ou seulement le bruit des chaussures ? Vérifie d'abord la précision des mots : « Attention ! » ne renseigne personne sur le côté d'un écran, alors que « Écran droite ! » donne immédiatement la direction. Observe ensuite la précocité : la voix doit partir quand le poseur se met en route ou quand le repli démarre, jamais au moment du choc. Enfin, surveille les moments de fatigue ou après deux paniers encaissés : c'est là que les jeunes deviennent muets."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne une règle simple et responsabilisante : « Celui qui voit l'action parle pour celui qui ne la voit pas ». Explique au défenseur côté faible dans la raquette qu'il est le capitaine vocal de l'équipe parce qu'il a tout le terrain devant ses yeux, tandis que son partenaire côté ballon fait face au porteur. Compare les cinq défenseurs à des gardiens reliés par radio : si la radio coupe, chacun défend tout seul et se fait piéger. Félicite autant une belle annonce qui sauve un panier qu'un contre ou une interception. Fais répéter les cinq mots ensemble en début de séance."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "L'attaque part vite en transition : 1 remonte l'axe en dribble, 2 et 3 courent les ailes vers les coins.",
+      "defense": "Les cinq défenseurs sprintent en repli. D1 se place devant le porteur en criant « Ballon ! ». D2 et D3 annoncent fort « J'ai le 2 ! » et « J'ai le 3 ! » pour équilibrer les couloirs.",
+      "regard_du_coach": "Les prises en charge sont annoncées avant la ligne à trois points : aucun couple ne court sur le même attaquant."
+    },
+    {
+      "temps": "2",
+      "attaque": "Sur demi-terrain, 1 tient la balle au sommet pendant que 5 monte poser un écran aveugle dans le dos de D1. 2 et 4 sont côté faible.",
+      "defense": "D5 et D2, qui voient tout depuis la peinture, crient tôt « Écran droite ! ». D1 baisse ses appuis et anticipe le passage sans heurter 5.",
+      "regard_du_coach": "La voix de D5 et D2 devance le contact d'une bonne seconde et évite le choc de plein fouet."
+    },
+    {
+      "temps": "3",
+      "attaque": "1 attaque vers l'aile gauche et passe D1 vers la peinture. 4 reste dans le coin gauche et 2 coupe dans le dos côté faible.",
+      "defense": "D4 ou D5 vient fermer l'accès au cercle en criant « Aide ! ». D3 glisse vers le coin pendant que D2 avertit de la coupe et ferme la ligne panier-panier.",
+      "regard_du_coach": "Le mot « Aide ! » déclenche aussitôt la rotation des coéquipiers sans flottement silencieux."
+    },
+    {
+      "temps": "4",
+      "attaque": "1 ressort vers 2 qui arme un tir à trois points depuis l'aile droite pendant que 4 et 5 chargent au rebond.",
+      "defense": "D2 sort main haute en criant « J'ai balle ! », puis toute l'équipe crie « Tir ! » au lâcher du ballon pour verrouiller les cinq écrans de retard.",
+      "regard_du_coach": "Cinq voix lancent simultanément le box-out collectif pour finir la possession par le rebond."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de lancer l'énergie vocale dès le repli (« Ballon ! »), de confirmer les appels sur les écrans hauts et d'organiser avec l'arrière les premières prises en charge.",
+    "arriere": "Demande au 2 d'être le miroir vocal du meneur en transition, puis de prévenir ses coéquipiers de chaque coupe ou écran quand il se trouve côté faible avec tout le jeu devant lui.",
+    "ailier": "Demande au 3 de jouer le rôle de voix de l'aide depuis le côté faible : il annonce les écrans dans le dos, les aides profondes, les rotations vers le coin et le cri « Tir ! ».",
+    "ailier_fort": "Demande au 4 de signaler très tôt chaque mouvement de son adversaire vers un écran ou une coupe au cercle, et de confirmer fort « Aide ! » ou « Je couvre ! » dans la raquette.",
+    "pivot": "Demande au 5 d'être le chef d'orchestre de la peinture : il voit toute l'attaque face à lui et dirige par la voix les écrans hauts (« Écran gauche/droite ! »), les aides et les écrans de retard."
+  },
+  "points_observation": [
+    "Les annonces utilisent uniquement les mots-clés convenus (« Ballon ! », « Aide ! », « Écran gauche/droite ! », « Changement ! », « Tir ! »).",
+    "Chaque annonce est assez forte pour être entendue depuis le banc ou le rond central.",
+    "L'information est précoce : elle arrive avant le contact sur l'écran ou avant l'entrée dans la raquette.",
+    "En repli défensif, les prises en charge sont criées tôt pour éviter deux défenseurs sur le même joueur.",
+    "Les joueurs placés côté faible parlent pour ceux qui tournent le dos au danger.",
+    "Le volume vocal reste élevé même lorsque la fatigue arrive ou après un panier encaissé."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un joueur crie l'écran au moment même où son partenaire heurte déjà le poseur.",
+      "cause": "Il attend de voir l'écran posé à l'arrêt au lieu d'annoncer dès que le poseur se déplace.",
+      "correction_coach": "Arrête l'action si le cri arrive après le premier pas du poseur vers le porteur et fais rejouer avec annonce dès le départ de la course."
+    },
+    {
+      "erreur": "Les joueurs utilisent des mots vagues comme « Attention ! » ou « Derrière ! » sans direction.",
+      "cause": "Ils réagissent à l'instinct au lieu d'appliquer le lexique court de l'équipe.",
+      "correction_coach": "Bannis « Attention ! » à l'entraînement : siffle perte de balle défensive si un joueur n'emploie pas la direction exacte (« Écran gauche ! » ou « droite ! »)."
+    },
+    {
+      "erreur": "En repli défensif, deux défenseurs courent sur le porteur en silence et laissent un tireur seul dans le coin.",
+      "cause": "Personne ne prend la responsabilité de crier « Ballon ! » et d'annoncer son attaquant.",
+      "correction_coach": "Travaille le repli en 3c2 puis 5c5 en imposant que le premier défenseur arrêté crie « Ballon ! » et pointe le suivant du doigt pour son coéquipier."
+    },
+    {
+      "erreur": "L'équipe devient totalement silencieuse dès qu'elle encaisse deux paniers ou qu'elle fatigue.",
+      "cause": "Les jeunes associent la parole à un moment de calme et se replient sur eux-mêmes sous pression.",
+      "correction_coach": "Crée des séquences de fin de séance sous fatigue où les stops ne comptent double que si trois voix différentes ont été entendues."
+    }
+  ],
+  "retenir": [
+    "Celui qui voit le danger parle tôt pour celui qui ne le voit pas.",
+    "Cinq mots courts et forts : Ballon, Aide, Écran gauche/droite, Changement, Tir.",
+    "Parle dès le repli défensif pour éviter deux joueurs sur le même attaquant.",
+    "Garde la voix haute même quand la fatigue arrive."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un 5c5, le pivot adverse remonte poser un écran aveugle dans le dos de ton meneur côté ballon. Qui doit crier l'information en priorité ?",
+      "options": [
+        "Le meneur lui-même après avoir touché l'écran",
+        "Les défenseurs qui voient l'action devant eux (défenseur du poseur et défenseur côté faible)",
+        "Uniquement les remplaçants assis sur le banc",
+        "Personne, pour ne pas dévoiler la défense à l'attaque"
+      ],
+      "bonne": 1,
+      "explication": "Celui qui voit l'action parle pour celui qui ne la voit pas : le défenseur du poseur et les joueurs côté faible ont tout le jeu devant eux pour prévenir tôt le meneur."
+    },
+    {
+      "question": "Pourquoi interdis-tu le mot « Attention ! » en défense au profit de « Écran gauche ! » ou « Écran droite ! » ?",
+      "options": [
+        "Parce que le mot « Attention ! » est interdit par le règlement",
+        "Parce qu'une alerte vague oblige le coéquipier à tourner la tête, alors qu'un mot court directionnel lui donne immédiatement la solution",
+        "Parce que « Attention ! » fait perdre du temps au rebond",
+        "Parce que seul le capitaine a le droit de dire « Attention ! »"
+      ],
+      "bonne": 1,
+      "explication": "Un mot court et directionnel indique tout de suite de quel côté vient l'obstacle sans quitter des yeux le porteur de balle."
+    },
+    {
+      "question": "Lors d'un repli défensif rapide, deux de tes joueurs courent ensemble vers le porteur tandis qu'un adversaire file seul dans le coin. Que dois-tu exiger ?",
+      "options": [
+        "Que le plus proche du porteur crie fort « Ballon ! » et que l'autre annonce tout de suite son repli vers le coin",
+        "Que les deux défenseurs s'arrêtent au milieu de la raquette sans parler",
+        "Que les joueurs attendent que l'adversaire entre dans la raquette pour décider",
+        "Qu'ils fassent tous les deux faute sur le porteur avant le tir"
+      ],
+      "bonne": 0,
+      "explication": "Annoncer « Ballon ! » et le nom ou le placement du deuxième joueur règle la prise en charge en moins d'une seconde et évite les paniers faciles en transition."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre d'annonces précises (« Ballon ! », « Aide ! », « Écran gauche/droite ! », « Tir ! ») entendues depuis le banc sur chaque quart-temps.",
+    "Nombre de paniers encaissés en transition par erreur de prise en charge (deux défenseurs sur le porteur, un attaquant libre).",
+    "Nombre d'écrans subis de plein fouet par le défenseur du porteur faute d'annonce vocale."
+  ],
+  "duree_presentation_min": 10
+}

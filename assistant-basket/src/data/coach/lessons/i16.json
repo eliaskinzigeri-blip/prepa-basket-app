@@ -1,0 +1,136 @@
+{
+  "id": "i16",
+  "level": "intermediaire",
+  "theme": "Coupes et mouvement",
+  "title": "Enseigner la coupe UCLA et le split cut à toute l'équipe",
+  "resume": "Tu fais travailler à l'équipe deux enchaînements collectifs autour du poste haut et du poste bas : la coupe UCLA (écran dans le dos au coude) et le split cut (deux extérieurs qui se séparent après une passe au poste). Le but est de créer des tirs ouverts et des paniers faciles.",
+  "objectif_equipe": "À la fin, l'équipe enchaîne sans arrêt une coupe UCLA puis, si elle est fermée, un split cut, et les cinq joueurs lisent si la défense suit (tir en flare) ou change (slip vers le cercle).",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Ce que tu veux faire comprendre à tes joueurs : une passe ne termine pas l'action, elle la déclenche. Après chaque passe, une défense a tendance à se relâcher une demi-seconde, et c'est là que ton équipe frappe. La coupe UCLA envoie un joueur de la tête de raquette plonger vers le cercle en rasant un écran dans le dos posé au coude par ton intérieur. Le split cut utilise une passe au poste haut ou au poste bas, puis deux extérieurs qui se croisent et se séparent : l'un s'écarte au tir, l'autre glisse vers le panier. Les deux actions s'enchaînent naturellement. Tu travailles donc la lecture collective, pas un geste isolé : les cinq joueurs doivent savoir ce que font les quatre autres."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place les cinq attaquants ainsi : le 1 à l'aile gauche, le 2 en tête de raquette avec la balle, le 3 à l'aile droite, le 4 au bloc gauche et le 5 au coude droit. Face à eux, cinq défenseurs en défense individuelle. Consigne de départ : le 2 passe au 3, attend que le 5 soit totalement immobile au coude, puis rase son épaule et plonge vers le bloc fort. Si le 3 ne peut pas servir, le 2 dégage vers le coin droit, le 5 s'ancre au bloc fort et le 3 lui passe la balle. Le 3 descend ensuite vers le 2 pour jouer le split cut : un écran ou une feinte d'écran, puis séparation en sens opposés. Pendant ce temps, le 1 et le 4 occupent le côté faible pour garder l'espace."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord le timing : le coupeur part-il seulement quand l'écran est arrêté au coude ? Vérifie le contact, car un écran mou ou un coupeur qui passe à un mètre de l'épaule laisse le défenseur se glisser devant. Observe ensuite la sortie : si la coupe n'est pas servie, le joueur dégage-t-il vite vers le coin, ou reste-t-il planté dans la raquette ? Sur le split cut, note la lecture : défense qui suit derrière l'écran donne un tir en flare à 3 points, défense qui change donne un slip vers le cercle. Compte enfin les passes : la passe au poste est-elle franche et à terre ? Regarde aussi le côté faible : le 1 et le 4 restent-ils écartés, prêts à punir une aide, sans venir encombrer la zone de jeu ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Commence par une démonstration à vitesse lente avec cinq joueurs et aucun défenseur, puis ajoute les défenseurs. Donne une phrase simple pour chaque action : « Je passe, j'attends l'arrêt de l'écran, je rase l'épaule et je plonge. » Pour le split cut : « Défense qui suit, je sors au tir ; défense qui change, je glisse au cercle. » Fais répéter les mots clés à voix haute : UCLA, coude, flare, slip. Insiste sur le fait que personne ne reste immobile : celui qui n'a pas la balle bouge toujours pour créer un tir ou libérer un espace. Termine par un rappel : si ta coupe est fermée, tu libères la raquette vers le coin, car deux attaquants au même endroit n'embêtent qu'un seul défenseur. Corrige un point à la fois et félicite le jeu collectif plutôt que le panier."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 2 en tête de raquette passe au 3 à l'aile droite. Le 5 vient s'arrêter au coude droit, dos au 2. Le 1 reste à l'aile gauche et le 4 au bloc gauche.",
+      "defense": "D2 reste sur le 2, D5 suit le 5 au coude, D3 reste à l'aile. D1 et D4 gardent leurs joueurs du côté faible.",
+      "regard_du_coach": "Le 5 est-il totalement immobile avant que le 2 ne démarre ? La passe au 3 est-elle franche et à terre ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 2 rase l'épaule du 5 et plonge à pleine vitesse vers le bloc fort. Le 3 patiente une seconde puis sert la coupe si elle est ouverte.",
+      "defense": "D2 se heurte à l'écran du 5 ou reste en retard. D5 hésite entre aider et suivre. D3 regarde la balle.",
+      "regard_du_coach": "Le coupeur passe-t-il collé à l'écran ? Le 3 attend-il l'avantage avant de passer, sans dribbler par réflexe ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Coupe fermée : le 2 libère la raquette vers le coin droit, le 5 s'ancre au bloc fort et reçoit du 3. Le 3 descend aussitôt vers le 2 pour le split cut.",
+      "defense": "D2 et D3 se retrouvent sur deux joueurs qui se croisent. D5 protège le cercle. D1 et D4 restent en aide légère.",
+      "regard_du_coach": "Le 2 dégage-t-il vite, sans rester planté dans la raquette ? Le 3 enchaîne-t-il sans temps mort ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Split cut : le 3 pose un écran ou feinte, le 2 s'écarte en flare à l'aile pour un tir, ou le 3 glisse en slip vers le cercle si la défense change. Le 5 voit les deux options.",
+      "defense": "Si D2 et D3 suivent, le tir est ouvert. S'ils changent et sautent sur le tireur, le poseur est seul vers le panier.",
+      "regard_du_coach": "Les deux joueurs partent-ils en sens opposés ? Le 5 passe-t-il au bon moment, face au jeu ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de lancer la coupe UCLA depuis la tête de raquette, de passer à l'aile puis de plonger au cercle, et de rester interchangeable avec le 2 dans le split cut. Il ne démarre jamais avant l'arrêt de l'écran.",
+    "arriere": "Demande au 2 de ne pas dribbler par réflexe quand il reçoit à l'aile, de servir le coupeur en passe à terre ou lobée, et d'alterner entre poser l'écran et sortir au tir sur le split cut.",
+    "ailier": "Demande au 3 de servir le coupeur avec patience, puis de former le duo du split cut avec l'arrière. Il garde une vraie menace de tir ou de coupe back-door pour étirer la défense.",
+    "ailier_fort": "Demande au 4 de tenir le côté faible écarté, de rester prêt à tirer sur une aide défensive et d'occuper le coin ou l'aile libre quand le jeu se déplace.",
+    "pivot": "Demande au 5 de s'ancrer immobile au coude pour l'écran, puis de recevoir au poste bas en regardant face au jeu. Il doit voir à la fois le tireur qui s'écarte et le poseur qui glisse."
+  },
+  "points_observation": [
+    "Le poseur d'écran est immobile avant que le coupeur ne démarre",
+    "Le coupeur rase l'épaule de l'écran et plonge à pleine vitesse",
+    "Si la coupe est fermée, la raquette est libérée vers le coin en moins de deux secondes",
+    "Sur le split cut, les deux joueurs se séparent en sens opposés",
+    "La lecture est bonne : flare si la défense suit, slip si elle change",
+    "Les joueurs du côté faible restent écartés et prêts à tirer"
+  ],
+  "erreurs": [
+    {
+      "erreur": "La coupe UCLA est déclenchée avant que le poseur soit arrêté au coude.",
+      "cause": "Le coupeur est pressé et ne regarde pas son partenaire.",
+      "correction_coach": "Fais compter « un, deux » à voix haute après la passe à l'aile. Le coupeur ne part qu'au deuxième temps, quand l'écran est figé."
+    },
+    {
+      "erreur": "Le joueur reste planté dans la raquette après une coupe non servie.",
+      "cause": "Il attend encore la balle au lieu de lire que l'action est fermée.",
+      "correction_coach": "Impose la règle « coupe fermée, coin ouvert » : au signal, il sort vers le coin opposé et le 5 s'ancre au bloc."
+    },
+    {
+      "erreur": "L'écran du split cut est mou, sans contact.",
+      "cause": "Le poseur pense déjà à sa propre action et ne protège pas son partenaire.",
+      "correction_coach": "Demande un écran immobile, pieds écartés, avant toute feinte. Arrête le jeu et fais rejouer trois fois de suite avec contact."
+    },
+    {
+      "erreur": "Le poseur ne glisse pas vers le cercle quand la défense change.",
+      "cause": "Il n'a pas lu le changement et reste figé à l'extérieur.",
+      "correction_coach": "Crie « change ! » depuis le banc pendant l'exercice. Le poseur doit décrocher immédiatement vers le cercle en montrant une cible."
+    }
+  ],
+  "retenir": [
+    "Sur une coupe UCLA, passe à l'aile puis attends l'arrêt de l'écran au coude.",
+    "Coupe fermée : libère la raquette vers le coin.",
+    "Après une passe au poste, joue un split cut pour diviser la défense.",
+    "Défense qui suit : tir en flare. Défense qui change : slip au cercle."
+  ],
+  "quiz": [
+    {
+      "question": "Sur une coupe UCLA, à quel moment le coupeur doit-il démarrer ?",
+      "options": [
+        "Dès qu'il a passé le ballon",
+        "Quand l'écran au coude est complètement arrêté",
+        "Quand le défenseur regarde ailleurs",
+        "Après deux dribbles de l'ailier"
+      ],
+      "bonne": 1,
+      "explication": "Un écran en mouvement est une faute possible et ne bloque pas le défenseur. Le coupeur attend donc l'arrêt complet du poseur."
+    },
+    {
+      "question": "Sur un split cut, D2 et D3 changent et sautent sur le tireur qui s'écarte. Que demandes-tu au poseur d'écran ?",
+      "options": [
+        "De rester figé pour poser un second écran",
+        "De reculer au milieu de terrain",
+        "De glisser tout de suite vers le cercle (slip)",
+        "De courir vers le coin opposé sans regarder"
+      ],
+      "bonne": 2,
+      "explication": "Quand les deux défenseurs s'occupent du tireur, personne ne couvre le poseur vers la raquette : le slip donne un panier facile."
+    },
+    {
+      "question": "La coupe UCLA est fermée par la défense. Quel est le bon réflexe collectif ?",
+      "options": [
+        "Le coupeur reste dans la raquette près du pivot",
+        "Le coupeur libère la raquette vers le coin et le jeu continue en split cut",
+        "L'équipe arrête le jeu et recommence",
+        "Le porteur force un tir contesté"
+      ],
+      "bonne": 1,
+      "explication": "Deux attaquants au même endroit n'occupent qu'un défenseur. Libérer le coin garde l'espace et relance l'action."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de coupes UCLA servies ou fermées, avec la sortie au coin quand elle est fermée",
+    "Nombre de split cuts qui finissent par un tir ouvert ou un slip au cercle",
+    "Nombre de fois où la raquette est bouchée par deux attaquants proches"
+  ],
+  "duree_presentation_min": 10
+}

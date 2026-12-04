@@ -1,0 +1,259 @@
+[
+  {
+    "id": "d27-e1",
+    "lesson_id": "d27",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Demi-seconde de décision : tir en rythme ou attaque du pied haut",
+    "resume": "Les joueurs sur l'aile préparent leurs appuis avant la réception pour enchaîner en une demi-seconde un tir ouvert ou une attaque du pied haut sur la sortie du coach.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers sur l'aile droite et l'aile gauche. Un passeur se place dans la raquette (simulant un meneur qui a pénétré) et un défenseur passif part d'un plot près de la ligne des lancers francs pour effectuer la sortie défensive au moment de la passe. Les receveurs attendent derrière un plot à l'aile, mains prêtes, genoux fléchis. Selon la sortie du défenseur (arrêt loin ou pied haut lancé), le receveur tire en réception ou attaque l'intervalle en deux dribbles. Rotation receveur-défenseur-passeur toutes les 2 actions.",
+    "deroulement": [
+      {"etape": "Préparation des appuis sans ballon", "duree_min": 2, "description": "Avant chaque passe, les receveurs sautillent fléchis, mains en cible devant le torse, pieds orientés vers le cercle."},
+      {"etape": "Lecture avec sortie contrôlée", "duree_min": 3, "description": "Si le défenseur freine à deux mètres, le receveur déclenche son tir en rythme sans dribble ; s'il sort lancé pied haut, il attaque en ligne droite."},
+      {"etape": "Enchaînement tir ou passe dans le coin", "duree_min": 3, "description": "Place un plot (ou un coéquipier) dans le coin : si le défenseur ferme bien le tir et la ligne de fond, l'attaquant fait la passe dans le coin."}
+    ],
+    "consignes_coach": [
+      "Prépare tes mains et tes pieds avant même que le passeur lâche la balle !",
+      "Décide en une demi-seconde : si tu vois le défenseur freiner loin, tire tout de suite.",
+      "S'il sort fort sur toi avec un pied haut devant, attaque ce côté en un ou deux dribbles forts.",
+      "Défenseur : varie tes sorties pour forcer l'attaquant à vraiment lire."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le receveur est déjà fléchi, mains prêtes, avant d'attraper la balle sur 9 passes sur 10.",
+      "La décision (tir ou départ) est prise en moins d'une seconde sans faux-pas.",
+      "Aucun tir forcé face à un défenseur lancé à moins d'un bras."
+    ],
+    "erreurs_frequentes": [
+      "Recevoir debout, jambes raides, puis perdre une seconde à se baisser.",
+      "Prendre le tir systématiquement sans regarder si le défenseur arrive lancé.",
+      "Attaquer en dribble du côté du pied arrière fermé du défenseur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un seul atelier côté droit avec un passeur fixe dans la raquette et quatre joueurs en rotation.",
+      "plus_de_joueurs": "Ouvre deux ailes et un atelier dans un coin avec trois passeurs dans la raquette."
+    },
+    "variante_plus_facile": "Annonce « tir ! » ou « pied haut ! » juste avant la passe pour guider la réaction.",
+    "variante_plus_difficile": "Le défenseur sort avec deux pas de retard ou feinte de sortir pour tromper le receveur.",
+    "progression": "L'exercice suivant ajoute un deuxième attaquant dans le coin et deux défenseurs pour travailler l'extra pass en 3c2."
+  },
+  {
+    "id": "d27-e2",
+    "lesson_id": "d27",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 côté fort : largeur de l'arrière et extra pass au coin",
+    "resume": "Après pénétration du meneur, l'arrière tient la largeur sur l'aile puis choisit entre tir ouvert, attaque du pied haut ou passe supplémentaire vers le coin.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise le demi-terrain côté droit. Place un meneur (1) au sommet, un arrière (2) sur l'aile droite et un ailier (3) dans le coin droit, face à deux défenseurs (D2 sur l'aile, D3 dans le coin). Des plots marquent les zones d'écartement derrière l'arc pour 2 et 3. Au signal, 1 pénètre vers le bloc droit en forçant D2 à aider dans la raquette, puis ressort vers 2. D3 sort alors sur 2 et D2 tente de récupérer vers le coin. Les groupes de cinq tournent toutes les 4 actions.",
+    "deroulement": [
+      {"etape": "Repères d'écartement du 2 et du 3", "duree_min": 2, "description": "Montre pourquoi 2 doit rester derrière l'arc pendant la pénétration de 1 au lieu de marcher vers la raquette."},
+      {"etape": "Manche 1 : lecture à deux défenseurs", "duree_min": 4, "description": "1 pénètre et passe à 2 ; 2 tire si D3 reste en coin, ou fait la passe supplémentaire à 3 si D3 sort fort."},
+      {"etape": "Manche 2 : attaque du pied haut avant passe", "duree_min": 4, "description": "D3 sort serré sur 2 tout en essayant de couper la ligne de passe directe vers 3 : 2 attaque d'abord le pied haut pour fixer D2 puis sert 3."}
+    ],
+    "consignes_coach": [
+      "Arrière, interdiction de marcher vers 1 quand il pénètre : tiens ta largeur derrière l'arc !",
+      "Si D3 sort sur toi, ne force pas : déclenche tout de suite l'extra pass vers le coin.",
+      "Coin : reste écarté mains prêtes pour punir en catch-and-shoot.",
+      "Défenseurs : parlez sur votre rotation entre aile et coin."
+    ],
+    "regles_et_score": "Chaque trio offensif joue 6 possessions. 3 points pour un panier à trois points ouvert issu d'une extra pass vers le coin ou d'un catch-and-shoot propre sur l'aile ; 2 points pour un panier près du cercle après attaque du pied haut ; 0 point si un tir est pris face à une main à bout portant ou si 2 a quitté son espace pendant la pénétration de 1. Le meilleur trio gagne.",
+    "criteres_reussite": [
+      "L'arrière reste derrière l'arc pendant la pénétration du meneur sur au moins 9 actions sur 10.",
+      "La passe supplémentaire part sans dribble inutile dès que D3 quitte le coin.",
+      "Le tir du coin est armé immédiatement dès la réception."
+    ],
+    "erreurs_frequentes": [
+      "Se rapprocher du meneur qui pénètre et empêcher toute passe de ressortie propre.",
+      "Hésiter ballon en mains à l'aile et laisser le temps aux deux défenseurs de se replacer.",
+      "Poser un dribble inutile vers le coin alors que la ligne de passe directe était ouverte."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner six joueurs (trois attaquants, deux défenseurs et un remplaçant qui entre en défense après chaque action).",
+      "plus_de_joueurs": "Installe le même dispositif côté gauche pour faire travailler dix joueurs simultanément."
+    },
+    "variante_plus_facile": "D2 aide à fond jusqu'au cercle et ne revient pas contester le coin après la passe de 1.",
+    "variante_plus_difficile": "Ajoute D1 derrière le meneur pour mettre la pression dès le sommet et limiter le temps de décision à 5 secondes.",
+    "progression": "L'exercice suivant travaille les coupes en V, les coupes dans le dos et le replacement sans ballon de l'arrière."
+  },
+  {
+    "id": "d27-e3",
+    "lesson_id": "d27",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 jeu sans ballon : V-cut, backdoor et relais du meneur",
+    "resume": "L'arrière alterne démarquage en V, coupe dans le dos quand le défenseur monte haut, et replacement immédiat après chaque passe.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants (1 au sommet, 2 sur l'aile droite, 3 dans le coin gauche ou à l'aile gauche) face à trois défenseurs. Le jeu commence avec la balle dans les mains du 1, pressé par D1. D2 doit défendre agressivement la ligne de passe sur l'aile droite. 2 lit D2 : si D2 recule, 2 fait un V-cut et reçoit ; si D2 barre la passe en montant haut, 2 coupe dans le dos (backdoor) vers le cercle pendant que 3 remonte en équilibre. Les trios tournent toutes les 3 actions.",
+    "deroulement": [
+      {"etape": "Mise en place du V-cut et du backdoor", "duree_min": 2, "description": "Rappelle la lecture : défenseur dans le triangle = V-cut ; défenseur au-dessus de la ligne de passe = coupe dans le dos."},
+      {"etape": "Série lecture sur l'aile droite puis gauche", "duree_min": 5, "description": "D2 varie sa position entre retrait et sur-marquage haut ; 1 lit la coupe de 2 et 3 remonte en relais si la raquette est fermée."},
+      {"etape": "Série passe et bouge", "duree_min": 5, "description": "Une fois que 2 reçoit et passe à 1 ou 3, interdiction de rester figé : il doit couper au cercle ou libérer vers le coin opposé."}
+    ],
+    "consignes_coach": [
+      "Meneur : si tu es pressé, regarde d'abord ton arrière ; s'il est sur-marqué, attends sa coupe dans le dos !",
+      "Arrière : plante un appui fort vers l'extérieur avant de plonger dans son dos vers le panier.",
+      "Après chaque passe, ne reste jamais planté à regarder : coupe ou replace-toi dans un espace vide !",
+      "Ailier côté opposé : remonte dès que ton partenaire coupe pour garder l'équilibre du jeu."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'arrière déclenche une coupe dans le dos dès que D2 monte au-dessus de la ligne de passe (7 cas sur 10).",
+      "Aucun joueur ne reste immobile plus de 2 secondes après avoir effectué une passe.",
+      "Le meneur dispose toujours d'au moins une cible ouverte pour sortir de la pression."
+    ],
+    "erreurs_frequentes": [
+      "Tenter de recevoir en haut de la raquette quand D2 coupe la ligne de passe, provoquant une interception.",
+      "Passer la balle puis rester figé au même endroit à regarder le jeu.",
+      "Couper vers le panier en même temps que le coéquipier côté opposé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 (meneur et arrière) avec un plot pour marquer le couloir de repli et libération.",
+      "plus_de_joueurs": "Fais tourner quatre trios toutes les deux possessions ou utilise les deux moitiés de terrain."
+    },
+    "variante_plus_facile": "D1 reste passif au sommet pour permettre au meneur de lever les yeux tranquillement et voir la coupe de l'arrière.",
+    "variante_plus_difficile": "D1 met une pression tout terrain à 5 secondes sur le meneur, obligeant l'arrière à venir l'aider immédiatement en V-cut ou backdoor.",
+    "progression": "L'exercice suivant intègre la sécurité arrière et la réaction mentale positive après un tir manqué en 4c4."
+  },
+  {
+    "id": "d27-e4",
+    "lesson_id": "d27",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 transition : sécurité arrière et langage corporel positif",
+    "resume": "Dès qu'un tir part en 4c4, l'arrière et le meneur verrouillent le repli en sécurité arrière, avec bonus pour la voix et l'attitude après échec.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise tout le terrain (ou un demi-terrain où la défense qui récupère le rebond doit pousser au-delà d'une ligne de plots à 11 mètres avant d'attaquer l'aller-retour). Deux équipes de quatre jouent des allers-retours continus : un meneur, un arrière, un ailier et un intérieur. Sur chaque tir pris en attaque, l'arrière et le meneur doivent crier « Sécurité ! » et se replier au sommet pendant que les deux autres vont au rebond. Tu juges aussi la réactivité et l'attitude après chaque tir manqué.",
+    "deroulement": [
+      {"etape": "Attribution des rôles au tir", "duree_min": 2, "description": "Fixe la règle simple : les deux joueurs les plus hauts (1 et 2) assurent la sécurité arrière au sommet dès le lâcher de balle."},
+      {"etape": "Manche 1 : repli et voix après tir", "duree_min": 4, "description": "Jeu en 4c4 continu sur 4 minutes ; l'équipe qui encaisse une contre-attaque parce que personne n'était en sécurité perd un point."},
+      {"etape": "Manche 2 : défi réaction après erreur", "duree_min": 4, "description": "Après tout tir manqué ou perte de balle, le joueur doit sprinter en repli et encourager à voix haute ; aucun signe de frustration toléré."},
+      {"etape": "Débriefing attitude", "duree_min": 2, "description": "Fais remarquer combien de contre-attaques ont été stoppées grâce au duo de sécurité arrière."}
+    ],
+    "consignes_coach": [
+      "Au moment du tir, 1 et 2 au sommet crient « Sécurité ! » : zéro panier facile en contre-attaque !",
+      "Si tu rates ton tir ouvert, oublie-le en une demi-seconde et sprinte devant le ballon !",
+      "Tapez-vous dans les mains et parlez fort : le langage corporel tire toute l'équipe vers le haut.",
+      "Défenseurs au rebond : ouvrez vite la passe vers la touche pour tester leur repli."
+    ],
+    "regles_et_score": "Jeu en deux manches de 4 minutes. Panier normal : 2 points (3 points derrière l'arc). Bonus : +1 point à l'équipe défensive si elle stoppe une contre-attaque grâce à sa sécurité arrière déjà placée au sommet au moment du rebond. Malus : -1 point si un joueur râle, baisse la tête ou reste arrêté après un tir manqué en laissant un surnombre adverse. L'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Un joueur est déjà positionné en sécurité arrière au sommet sur au moins 8 tirs sur 10.",
+      "Aucun signe de découragement ou de retard au repli après un tir manqué.",
+      "La communication vocale (« Sécurité ! », « J'ai la balle ! ») est claire à chaque transition."
+    ],
+    "erreurs_frequentes": [
+      "Regarder le vol du ballon après avoir tiré au lieu de démarrer son repli ou sa sécurité.",
+      "Courir tous les quatre au rebond offensif et laisser tout le terrain libre derrière.",
+      "Laisser une frustration sur un tir raté ralentir toute l'équipe sur la possession suivante."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 (un en sécurité arrière, deux au rebond) avec aller-retour sur demi-terrain étendu.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre : l'équipe gagnante reste sur le terrain deux séquences maximum."
+    },
+    "variante_plus_facile": "Désigne uniquement un joueur fixe en sécurité arrière (le plus loin du cercle au moment du tir) sans inverser les rôles.",
+    "variante_plus_difficile": "Récompense d'un double bonus (+2 points) tout panier marqué par un joueur dans l'action qui suit immédiatement un tir manqué s'il a fait un repli parfait.",
+    "progression": "L'exercice suivant rassemble toutes les missions de l'arrière dans un 4c4 demi-terrain structuré."
+  },
+  {
+    "id": "d27-e5",
+    "lesson_id": "d27",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : le jeu complet de l'arrière sans ballon et en relais",
+    "resume": "En 4c4, l'équipe marque des points bonus lorsque son arrière impacte la possession sans dribbler excessivement : coupe backdoor, relais au meneur, extra pass ou stop défensif.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 (1, 2, 3 et 5). Chaque équipe désigne son joueur dans le rôle complet du poste 2 (qui change entre les deux manches afin que chacun vive le rôle). L'attaque débute chaque possession sous pression tout demi-terrain sur le meneur (1) pendant 3 secondes pour obliger le 2 à venir en relais ou créer de l'espace, puis le jeu se déroule librement jusqu'au tir. L'équipe restante compte les actions collectives réussies par le duo 1-2.",
+    "deroulement": [
+      {"etape": "Présentation des quatre missions du 2", "duree_min": 2, "description": "Rappelle les critères récompensés : aider le meneur sous pression, tenir l'écartement, couper dans le dos ou faire l'extra pass, et défendre le tireur adverse."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Quatre minutes de jeu ou 6 possessions par équipe avec comptage des paniers et des actions collectives du poste 2."},
+      {"etape": "Pause et rotation du rôle", "duree_min": 2, "description": "Un autre extérieur prend la chasuble du poste 2 ; tu corriges un détail d'espacement ou d'extra pass."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Nouvelle manche avec la même exigence d'impact même en cas de tirs manqués."}
+    ],
+    "consignes_coach": [
+      "Dès que le meneur est pressé haut, viens en V-cut à angle sûr pour l'aider !",
+      "Quand il pénètre, garde ta largeur derrière l'arc pour ouvrir la peinture.",
+      "Passe et coupe : ne reste pas spectateur après avoir donné la balle.",
+      "Défenseurs : parlez tôt sur les écrans et gardez les mains hautes sur les sorties."
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus collectifs (+1 point chacun, cumulables) : aide au meneur contre la pression par V-cut propre ; coupe backdoor réussie ou extra pass décisive vers un tireur plus ouvert ; stop défensif sur l'arrière adverse avec écran de retard propre. La première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Au moins 3 actions sans ballon utiles (relais, backdoor, coupe après passe, extra pass) par manche.",
+      "Aucun regroupement de deux extérieurs dans le même espace.",
+      "Les écrans de retard sur l'aile sont tenus sur au moins 7 tirs sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Croire qu'un joueur en rôle d'arrière doit tirer sur chaque ballon touché.",
+      "Oublier de couper ou de se replacer après avoir passé la balle.",
+      "Laisser le meneur se débrouiller seul face à la pression."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un meneur, un arrière et un ailier/pivot en gardant les mêmes bonus.",
+      "plus_de_joueurs": "Organise trois équipes de quatre qui tournent toutes les 3 possessions."
+    },
+    "variante_plus_facile": "Limite le jeu offensif à 2 dribbles maximum par joueur après la ligne des trois points pour favoriser le jeu de passes et de coupes.",
+    "variante_plus_difficile": "Interdis à l'arrière de marquer deux fois de suite : s'il marque une fois, il doit obligatoirement créer pour un coéquipier sur l'action suivante.",
+    "progression": "Le match à thème final valide en 5c5 l'équilibre complet du poste d'arrière au service de l'équipe."
+  },
+  {
+    "id": "d27-e6",
+    "lesson_id": "d27",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : l'arrière moteur du collectif",
+    "resume": "Match 5c5 récompensant tout le jeu complet autour de l'arrière : écartement, extra pass, coupes dans le dos, sécurité arrière et attitude positive.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise tout le terrain (ou un demi-terrain en 5c5 avec remise au sommet si un seul panier est disponible). Deux équipes de cinq s'affrontent avec deux périodes de 5 minutes. Chaque joueur occupant les postes extérieurs (2 et 3) doit appliquer les quatre piliers de la leçon : écartement et jeu sans ballon, lecture en une demi-seconde, sécurité arrière au tir et voix/attitude positive. Les éventuels remplaçants notent au tableau les bonus d'extra pass, de sécurité arrière et de coupes.",
+    "deroulement": [
+      {"etape": "Briefing collectif des quatre piliers", "duree_min": 3, "description": "Rappelle qu'un grand arrière fait gagner son équipe même sans marquer, grâce à son espacement, son jeu sans ballon, sa défense et sa voix."},
+      {"etape": "Période 1", "duree_min": 5, "description": "Match 5c5 fluide avec valorisation à voix haute des extra pass, des coupes backdoor et des replis en sécurité arrière."},
+      {"etape": "Mi-temps coaching", "duree_min": 2, "description": "Bref retour sur l'espacement lors des pénétrations et sur le langage corporel après les tirs manqués."},
+      {"etape": "Période 2", "duree_min": 5, "description": "Deuxième période avec rotation des joueurs extérieurs au poste 2."},
+      {"etape": "Bilan de la leçon", "duree_min": 3, "description": "Annonce le score final et fais désigner par l'équipe le joueur ayant eu le meilleur impact collectif sans forcément marquer le plus."}
+    ],
+    "consignes_coach": [
+      "Tenez votre largeur sur les ailes et les coins : votre simple présence ouvre la raquette !",
+      "Extra pass : renoncez à un bon tir contesté pour donner un grand tir ouvert à votre partenaire.",
+      "Sur chaque tir, sécurité arrière immédiate au sommet et voix forte en défense.",
+      "Un tir manqué ne dure qu'une seconde : tête haute, encouragez et défendez plus fort !"
+    ],
+    "regles_et_score": "Match en deux périodes de 5 minutes. Panier normal : 2 points (3 points derrière l'arc). Bonus collectifs (+1 point chacun) : panier issu d'une passe supplémentaire (extra pass) après sortie défensive ; panier sur coupe dans le dos (backdoor) ; panier évité en transition grâce à une sécurité arrière déjà placée. Bonus d'état d'esprit : +2 points à la fin de chaque période pour l'équipe ayant maintenu un langage corporel positif constant (zéro plainte ni tête baissée après échec). L'équipe avec le plus de points totaux gagne.",
+    "criteres_reussite": [
+      "Au moins 3 extra pass ou coupes backdoor réussies par équipe sur le match.",
+      "Aucune contre-attaque concédée sans joueur en sécurité arrière.",
+      "Attitude positive et communication continue de tous les joueurs, même après plusieurs tirs manqués."
+    ],
+    "erreurs_frequentes": [
+      "Rester passif dans le coin sans jamais couper ni aider le meneur.",
+      "Marcher vers le porteur qui pénètre et fermer les espaces de la raquette.",
+      "Baisser les bras après deux échecs au tir et oublier son écran de retard ou son repli.",
+      "Forcer un tir contesté au lieu de donner la passe supplémentaire au partenaire libre."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain avec les mêmes règles de bonus collectifs et d'attitude.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les 4 minutes ; l'équipe qui attend arbitre les bonus d'extra pass et d'attitude."
+    },
+    "variante_plus_facile": "Limite la défense à une pression modérée sur le porteur pour faciliter la lecture des coupes et des extra pass.",
+    "variante_plus_difficile": "Impose un passage à trois passes ou une fixation intérieure avant tout tir à trois points, sauf sur contre-attaque ou extra pass immédiate.",
+    "progression": "Enchaîne avec la dernière leçon débutant (d28) sur la polyvalence entre les postes 1, 2 et 3."
+  }
+]

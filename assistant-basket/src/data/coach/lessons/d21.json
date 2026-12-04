@@ -1,0 +1,136 @@
+{
+  "id": "d21",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Défendre un écran à deux et à cinq : passer dessus ou dessous",
+  "resume": "Tu apprends à toute l'équipe à défendre les écrans ensemble : annonce précoce du défenseur du poseur, lecture shooteur/dribbleur pour passer dessus ou dessous, et protection de l'axe par les aides.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, dès qu'un écran arrive, le défenseur du poseur prévient tôt à voix haute, aide brièvement à contenir le porteur, tandis que le défenseur du porteur choisit dessus sur un shooteur ou dessous sur un non-tireur et que les trois autres ferment la raquette.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un écran sur porteur ou sans ballon vise à créer un avantage numérique en bloquant un défenseur. Pour ton équipe, défendre un écran est toujours un travail à deux au cœur d'une organisation à cinq : le défenseur du porteur ne peut pas voir l'obstacle arriver dans son dos, et le défenseur du poseur voit tout le jeu devant lui. Ensemble, ils doivent choisir entre deux réponses de base : passer au-dessus (go over) contre un bon shooteur pour lui interdire le tir, ou passer en dessous (go under) contre un non-tireur rapide pour lui couper le chemin du cercle. Derrière eux, les trois autres défenseurs ferment la raquette."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Commence en 2c2 au sommet ou sur l'aile en donnant clairement le profil du porteur : « C'est un shooteur » ou « C'est un dribbleur ». Travaille d'abord l'annonce précoce du défenseur du poseur (« Écran gauche ! » ou « Écran droite ! ») un mètre avant le contact. Montre au défenseur du porteur la posture pour passer dessus : hanches basses, épaules tournées de profil pour se faire fin, pied intérieur engagé entre le porteur et le poseur, puis accélération sur la hanche. Pour passer dessous, fais-le glisser vite derrière le dos du poseur, côté panier, pendant que son intérieur contient un instant le ballon. Termine en 4c4 et 5c5 avec aides."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Écoute d'abord la communication : si le défenseur du porteur heurte l'écran de plein fouet, c'est presque toujours parce que son coéquipier a parlé trop tard ou n'a rien dit. Regarde ensuite l'attitude corporelle au moment du contact : reste-t-il buste droit de face ou se baisse-t-il de profil ? Vérifie le choix tactique selon le profil : passe-t-il bien dessus contre un shooteur, et dessous contre un joueur peu dangereux de loin ? Observe enfin ce qui se passe après l'écran : le défenseur du porteur accélère-t-il pour recoller à la hanche, et le défenseur du poseur contrôle-t-il la coupe vers le cercle ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Pose une question simple que toute l'équipe doit maîtriser avant même le début de l'action : « Est-ce qu'il tire derrière l'écran ? ». Si la réponse est oui, la règle est stricte : on passe dessus, jamais dessous. Utilise deux images parlantes pour des U13 ou U15 : « Fais-toi fin comme une feuille de papier pour te faufiler dessus » et « Sois les yeux de ton copain qui a l'écran dans le dos ». Sur un écran sans ballon, apprends le mot « poursuite » (trail) : on reste collé derrière la hanche du tireur pour l'empêcher de recevoir proprement. Rappelle enfin de courir une fois l'écran passé."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient le ballon au sommet. 5 remonte du coude droit pour poser un écran dans le dos de D1. 2 et 3 sont sur les ailes, 4 dans le coin gauche.",
+      "defense": "D5 voit 5 monter et crie tôt « Écran droite ! » tout en gardant un pas de sécurité vers l'axe. D1 reste bas sur ses appuis. D2, D3 et D4 maintiennent leurs aides.",
+      "regard_du_coach": "L'annonce de D5 arrive un mètre avant que 5 ne s'arrête, laissant à D1 le temps d'anticiper son passage."
+    },
+    {
+      "temps": "2",
+      "attaque": "1, bon shooteur, utilise l'écran de 5 vers la droite. 5 reste immobile en écran puis roule vers la raquette.",
+      "defense": "D1 s'abaisse de profil, engage le pied entre 1 et 5 et passe au-dessus. D5 fait un pas vers le porteur pour contenir 1 le temps que D1 passe, puis suit le roulement de 5.",
+      "regard_du_coach": "D1 passe sans choc entre les deux attaquants et D5 ne laisse aucun couloir direct vers le cercle pendant la seconde d'échange."
+    },
+    {
+      "temps": "3",
+      "attaque": "Sur la possession suivante, 2 (peu adroit de loin mais très rapide) reçoit un écran haut de 5. 3 et 4 restent écartés.",
+      "defense": "D5 crie « Écran gauche ! » et reste côté panier pour bloquer la pénétration. D2 glisse rapidement en dessous, derrière le dos de 5.",
+      "regard_du_coach": "D2 passe vite entre D5 et 5 côté panier et retrouve 2 devant lui pour fermer l'accès à la raquette."
+    },
+    {
+      "temps": "4",
+      "attaque": "Pendant que 1 attaque, 4 et 2 jouent un écran sans ballon côté aile droite pour libérer un tir.",
+      "defense": "D4 annonce l'écran et garde la peinture ; D2 suit en poursuite collé sur la hanche de 2 tandis que D3 côté faible ferme l'axe dans la raquette.",
+      "regard_du_coach": "Sur l'écran sans ballon, D2 ne lâche jamais 2 et la défense à cinq reste compacte derrière l'écran."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'écouter tôt l'annonce de son intérieur avant de subir le choc, puis de choisir dessus contre un shooteur ou dessous contre un dribbleur non-tireur.",
+    "arriere": "Demande au 2, souvent opposé à des tireurs sur écrans porteurs ou sans ballon, de se mettre bas de profil pour passer au-dessus ou chasser sur la hanche en poursuite.",
+    "ailier": "Demande au 3 de lire les écrans latéraux sur l'aile de la même façon (dessus sur shooteur, dessous sur dribbleur) et de surveiller la coupe dans le dos côté faible.",
+    "ailier_fort": "Demande au 4 de prévenir très tôt quand son joueur va poser un écran, de contenir une seconde le porteur si son extérieur passe dessus, puis de reprendre le poseur.",
+    "pivot": "Demande au 5 d'être la voix numéro un de la défense sur écrans : crier tôt « Écran gauche / droite ! », protéger le chemin du cercle et contrôler la coupe du poseur."
+  },
+  "points_observation": [
+    "Le défenseur du poseur annonce le côté de l'écran avant le contact (« Écran gauche ! » ou « Écran droite ! »).",
+    "Le défenseur du porteur baisse les hanches et tourne les épaules de profil avant d'atteindre l'écran.",
+    "Face à un bon shooteur, le défenseur passe au-dessus (entre le porteur et le poseur) et recolle à sa hanche.",
+    "Face à un non-tireur rapide, le défenseur glisse vite en dessous, côté panier, pour fermer la raquette.",
+    "Le défenseur du poseur contient brièvement l'axe pour empêcher la pénétration directe sans oublier le poseur qui roule.",
+    "Les défenseurs côté faible restent prêts à aider dans la peinture en cas de retard."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le défenseur passe en dessous d'un écran face à un bon shooteur à trois points.",
+      "cause": "Il cherche à éviter le contact avec le poseur au lieu d'évaluer le danger de tir.",
+      "correction_coach": "Annonce le profil « Shooteur ! » avant l'action et arrête le jeu si le défenseur glisse derrière le poseur."
+    },
+    {
+      "erreur": "Le défenseur du porteur heurte l'écran de plein fouet, buste droit et pieds parallèles.",
+      "cause": "Il est pris par surprise faute d'annonce précoce et ne s'est pas mis de profil.",
+      "correction_coach": "Exige le cri du défenseur du poseur deux pas avant l'écran et fais travailler le passage de profil à vitesse modérée devant un plot."
+    },
+    {
+      "erreur": "Le défenseur s'arrête de sprinter après avoir contourné l'écran et reste derrière le porteur.",
+      "cause": "Il croit le danger passé une fois l'écran évité et relâche son effort.",
+      "correction_coach": "Fixe l'objectif : « Retrouve sa hanche avant le deuxième dribble ! » et encourage l'accélération immédiate après le poseur."
+    },
+    {
+      "erreur": "Un grand intervalle s'ouvre dans l'axe parce que le défenseur du poseur recule trop loin sous le cercle.",
+      "cause": "Il n'aide pas à contenir un instant le porteur pendant que son partenaire passe au-dessus.",
+      "correction_coach": "Place le défenseur du poseur à hauteur de l'écran pour montrer sa main et freiner le premier dribble avant de suivre son joueur."
+    }
+  ],
+  "retenir": [
+    "Le défenseur du poseur annonce tôt le côté de l'écran à voix haute.",
+    "Contre un shooteur : passe au-dessus, hanches basses et épaules de profil.",
+    "Contre un non-tireur rapide : glisse en dessous pour couper le cercle.",
+    "Une fois l'écran passé, accélère tout de suite pour recoller au porteur."
+  ],
+  "quiz": [
+    {
+      "question": "En 5c5, ton meneur subit un écran au sommet face à un adversaire très adroit à trois points. Quel choix et quelle organisation demandes-tu ?",
+      "options": [
+        "Passer en dessous pendant que le pivot reste sous le cercle",
+        "Annonce précoce du pivot, passage au-dessus de profil du meneur et courte contention du pivot",
+        "Abandonner le porteur pour doubler le poseur au sommet",
+        "Laisser le meneur heurter l'écran pour obtenir une faute offensive"
+      ],
+      "bonne": 1,
+      "explication": "Contre un shooteur, passer dessous offre un tir ouvert à trois points. L'annonce précoce permet au meneur de passer au-dessus de profil pendant que le pivot freine un instant le porteur."
+    },
+    {
+      "question": "À quel moment sais-tu que le défenseur du poseur d'écran remplit mal son rôle sur pick and roll ?",
+      "options": [
+        "Quand il crie « Écran droite ! » très fort avant que le poseur n'arrive",
+        "Quand son coéquipier heurte l'écran sans avoir été prévenu ou que le porteur file droit au cercle sans aucune contention",
+        "Quand il reste fléchi à hauteur de l'écran pour protéger l'intervalle",
+        "Quand il reprend son joueur dès que le meneur est repassé devant"
+      ],
+      "bonne": 1,
+      "explication": "Sans annonce précoce ni présence pour freiner le premier pas du porteur, le défenseur du ballon est piégé par l'écran et la raquette est ouverte."
+    },
+    {
+      "question": "Dans quel cas précis demandes-tu à ton défenseur extérieur de passer en dessous de l'écran porteur ?",
+      "options": [
+        "Contre un spécialiste du tir à trois points en haut de la raquette",
+        "Contre un joueur peu dangereux au tir extérieur mais très rapide en pénétration",
+        "Chaque fois que l'écran est posé près du cercle sur un ailier shooteur",
+        "Uniquement lorsque le défenseur est fatigué en fin de match"
+      ],
+      "bonne": 1,
+      "explication": "Passer en dessous contre un mauvais shooteur très rapide ferme directement le chemin du cercle et le force à prendre un tir extérieur peu confortable."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre d'annonces précoces (« Écran gauche/droite ! ») entendues avant le contact sur les écrans adverses.",
+    "Nombre de tirs à trois points ouverts concédés après un passage en dessous face à un shooteur.",
+    "Nombre de pénétrations directes dans l'axe suite à un choc dans l'écran ou à une absence de contention du défenseur du poseur."
+  ],
+  "duree_presentation_min": 10
+}

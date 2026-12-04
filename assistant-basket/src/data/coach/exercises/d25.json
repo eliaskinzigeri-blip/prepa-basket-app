@@ -1,0 +1,259 @@
+[
+  {
+    "id": "d25-e1",
+    "lesson_id": "d25",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Mur vertical et cylindre dans la raquette",
+    "resume": "Les défenseurs apprennent à planter leurs appuis puis à sauter droit à la verticale, bras levés, sans rabaisser les mains sur le tireur.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers identiques sur les deux côtés de la raquette. Deux plots marquent l'emplacement des pieds du défenseur juste devant le demi-cercle de non-charge (ou à 1,5 mètre du cercle). Un attaquant part du coude en dribble contrôlé pour venir tirer en flottant ou en double pas, tandis qu'un défenseur part du plot opposé pour se placer pieds fixes face à lui et sauter droit vers le plafond. Après trois passages, les rôles s'inversent. Tu te places sur la ligne de fond pour vérifier la verticalité des bras et des pieds.",
+    "deroulement": [
+      {"etape": "Échauffement du saut vertical sur place", "duree_min": 2, "description": "Sans ballon, chaque joueur saute dix fois droit vers le haut, bras tendus parallèles, en retombant exactement sur ses deux plots."},
+      {"etape": "Contestation verticale au ralenti", "duree_min": 3, "description": "L'attaquant attaque le cercle à vitesse moyenne ; le défenseur arrive avant le contact, plante ses pieds et saute droit sans abaisser les bras."},
+      {"etape": "Contestation avec contact léger dans le buste", "duree_min": 3, "description": "L'attaquant cherche un contact léger d'épaule en montant au tir ; le défenseur reste vertical dans son cylindre sans reculer ni tendre les bras."}
+    ],
+    "consignes_coach": [
+      "Arrive tôt, plante tes deux pieds au sol et rentre tes coudes dans ton cylindre.",
+      "Saute droit comme un mur : tes mains visent le plafond, jamais le ballon devant toi.",
+      "Retombe sur tes mêmes traces, sans avancer vers l'attaquant.",
+      "Garde le buste droit : si tu te penches en avant, il y a faute."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le défenseur retombe au même endroit sans avancer vers le tireur dans 8 cas sur 10.",
+      "Les bras restent tendus vers le haut sans jamais s'abaisser sur les bras de l'attaquant.",
+      "Les deux pieds sont déjà posés au sol avant le décollage de l'attaquant."
+    ],
+    "erreurs_frequentes": [
+      "Abaisser les bras en tapant sur les avant-bras du tireur pour tenter un contre.",
+      "Sauter vers l'avant ou de côté en créant un contact illégal.",
+      "Arriver en retard en déséquilibre latéral."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un seul couloir dans l'axe de la raquette avec rotation continue attaquant-défenseur.",
+      "plus_de_joueurs": "Ouvre un troisième couloir depuis la ligne de fond ou répartis sur les deux demi-terrains."
+    },
+    "variante_plus_facile": "L'attaquant tient un ballon en mousse ou s'arrête à deux mètres pour un tir en suspension sans contact.",
+    "variante_plus_difficile": "L'attaquant peut feinter le premier saut du défenseur ou faire un pas d'écart sur le côté pour tester le contrôle de ses appuis.",
+    "progression": "L'exercice suivant transfère la discipline du cylindre sur les duels extérieurs loin du cercle."
+  },
+  {
+    "id": "d25-e2",
+    "lesson_id": "d25",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "1c1 extérieur : défendre avec les jambes sans les mains",
+    "resume": "En 1c1 dans un couloir délimité, le défenseur doit contenir le porteur uniquement avec son placement de buste et ses pieds, sans aucune faute de main.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain divisé en deux couloirs latéraux (aile droite et aile gauche) délimités par des plots à la ligne des trois points et vers la ligne de fond. Dans chaque couloir, un attaquant reçoit la balle à 7 mètres du cercle et dispose de 6 secondes pour attaquer le panier en 1c1. Le défenseur défend en tenant un ballon dégonflé, un plot léger ou simplement mains derrière le dos sur les trois premiers mètres pour bannir tout contact des mains sur la hanche. Les joueurs tournent après chaque duel.",
+    "deroulement": [
+      {"etape": "Mise en place du cylindre en mouvement", "duree_min": 2, "description": "Montre comment couper la trajectoire avec le torse dans son cylindre sans jamais tendre le bras sur la hanche du porteur."},
+      {"etape": "Manche 1 : mains derrière le dos loin du cercle", "duree_min": 4, "description": "Sur les trois premiers mètres, le défenseur garde les mains derrière le dos, puis lève les bras à la verticale près de la raquette."},
+      {"etape": "Manche 2 : mains actives mais légales", "duree_min": 4, "description": "Bras libres en garde défensive large, mais zéro contact de main autorisé sur le dribbleur sous peine de lancers."}
+    ],
+    "consignes_coach": [
+      "Place ton torse devant la ligne de dribble : ce sont tes pieds qui défendent, pas tes doigts.",
+      "Si le dribbleur te dépasse d'un demi-pas, pousse fort sur ta jambe arrière au lieu d'attraper sa hanche.",
+      "Près du cercle, monte les bras droit vers le haut sans les abaisser.",
+      "Attaquant : change de rythme pour tester la légalité de sa position."
+    ],
+    "regles_et_score": "Chaque joueur joue 4 duels en attaque et 4 en défense. Défense : 2 points par stop sans panier ni faute, 1 point si l'attaquant tire contesté sans faute et rate. Attaque : 2 points par panier marqué, +2 points automatiques (équivalent deux lancers en pénalité) dès que le défenseur touche la hanche ou le bras avec les mains. Le joueur avec le plus de points dans son couloir gagne.",
+    "criteres_reussite": [
+      "Moins d'une faute de main par série de 4 duels.",
+      "Le défenseur garde sa poitrine entre l'attaquant et le panier grâce au jeu de jambes.",
+      "Aucune faute commise loin du cercle à plus de 6 mètres."
+    ],
+    "erreurs_frequentes": [
+      "Poser la main sur la hanche ou l'avant-bras du dribbleur dès le démarrage.",
+      "Croiser les jambes et tendre le bras par-derrière quand on est battu.",
+      "Reculer en ligne droite jusque sous le cercle sans jamais couper l'angle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille sur un seul couloir central avec cinq ou six joueurs qui enchaînent attaque, défense, attente.",
+      "plus_de_joueurs": "Ajoute un troisième couloir au sommet avec limitation à 3 dribbles."
+    },
+    "variante_plus_facile": "Limite l'attaquant à deux dribbles maximum pour favoriser le placement du défenseur.",
+    "variante_plus_difficile": "Autorise l'attaquant à tirer à trois points si le défenseur recule trop, obligeant à contester sans entrer dans la zone d'atterrissage.",
+    "progression": "L'exercice suivant combine verticalité intérieure et respect de la zone d'atterrissage sur tireur en 3c3."
+  },
+  {
+    "id": "d25-e3",
+    "lesson_id": "d25",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 : aide verticale au cercle et sortie propre à l'arc",
+    "resume": "La défense enchaîne une aide verticale dans la raquette puis une sortie freinée sur le tireur extérieur sans envahir sa zone d'atterrissage.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants (1 au sommet, 2 dans le coin droit, 3 à l'aile gauche) et trois défenseurs. Un plot marque la limite d'atterrissage à 50 cm devant 2 et 3. Au signal, 1 attaque l'axe en dribble pour forcer l'aide de D3 ou D2 près de la raquette. L'aide doit arriver deux pieds posés dans la verticalité, puis ressortir sans faute si 1 passe à l'extérieur. Le jeu se poursuit jusqu'au tir et au rebond. Les trios changent toutes les 3 actions.",
+    "deroulement": [
+      {"etape": "Repères d'aide et de sortie", "duree_min": 2, "description": "Montre les deux gestes clés : saut droit à la verticale dans la raquette et freinage à petits pas devant le plot d'atterrissage."},
+      {"etape": "Série avec choix imposé du porteur", "duree_min": 5, "description": "Tu annonces si 1 finit au cercle (aide verticale testée) ou ressort dans le coin (sortie défensive main haute sans toucher le plot)."},
+      {"etape": "Série en lecture libre", "duree_min": 5, "description": "1 lit l'aide : s'il y a deux bras verticaux devant lui, il ressort sur 2 ou 3 qui tirent ou attaquent le close-out."}
+    ],
+    "consignes_coach": [
+      "Aide dans la raquette : pieds plantés, bras au ciel, zéro coup de hache !",
+      "Sur la passe ressortie, freine avant le plot et conteste droit vers le haut.",
+      "Défenseur du porteur : ne lâche pas l'action, reviens contester ou prends l'écran de retard.",
+      "Si tu es en retard sur le tireur, lève la main devant ses yeux sans sauter sous ses pieds."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'aide dans la raquette saute à la verticale sans abaisser les bras sur au moins 8 actions sur 10.",
+      "Les défenseurs sur les sorties respectent le plot d'atterrissage à chaque tir extérieur.",
+      "Aucune faute inutile n'est sifflée sur les pénétrations ou les tirs."
+    ],
+    "erreurs_frequentes": [
+      "Arriver en retard en aide et percuter le porteur en mouvement au lieu de rester vertical.",
+      "Sauter vers l'avant sur le tireur dans le coin et marcher sur le plot d'atterrissage.",
+      "Oublier de communiquer qui sort sur le tireur et qui protège le cercle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à six joueurs : deux trios qui alternent toutes les deux possessions avec courte pause.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un terrain ou utilise les deux moitiés de terrain en parallèle."
+    },
+    "variante_plus_facile": "Limite les attaquants extérieurs au tir en réception sans dribble après la passe ressortie.",
+    "variante_plus_difficile": "Autorise les tireurs à faire une feinte de tir pour tester la discipline de saut vertical de la défense.",
+    "progression": "L'exercice suivant travaille le repli défensif rapide pour bannir les fautes antisportives en transition."
+  },
+  {
+    "id": "d25-e4",
+    "lesson_id": "d25",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 transition : repli propre sans faute antisportive",
+    "resume": "En situation de contre-attaque déséquilibrée, les défenseurs apprennent à sprinter dans l'axe devant le ballon sans jamais couper la transition par une faute tactique.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise le terrain entier ou un demi-terrain prolongé depuis la ligne médiane. Trois défenseurs touchent d'abord la ligne de fond offensive (ou un plot dans la raquette) puis sprintent vers le panier opposé pendant que trois attaquants partent en contre-attaque depuis la ligne des lancers francs avec un mètre d'avance. L'objectif défensif est de revenir dans l'axe, protéger le cercle en verticalité et contester proprement, avec interdiction absolue de retenir un joueur par derrière, de côté ou par faute tactique. Rotation des trios à chaque aller-retour.",
+    "deroulement": [
+      {"etape": "Explication de la règle FIBA antisportive", "duree_min": 2, "description": "Rappelle qu'en FIBA toute faute tactique coupant une transition (même de face) ou toute faute par derrière sans défenseur devant donne deux lancers plus possession."},
+      {"etape": "Manche 1 : départ à égalité de vitesse", "duree_min": 4, "description": "Les trois défenseurs partent à la hauteur de la ligne des lancers francs pour travailler le sprint de repli et la communication (« j'ai la balle ! »)."},
+      {"etape": "Manche 2 : défense en léger retard", "duree_min": 4, "description": "L'attaque part avec 2 mètres d'avance ; la défense sprinte dans l'axe pour fermer le cercle en verticalité sans faute illégale."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Revois les choix défensifs réussis et explique quand il faut accepter de contester verticalement plutôt que de faire faute."}
+    ],
+    "consignes_coach": [
+      "Sprinte dans l'axe central, les yeux devant toi, et parle dès que tu reviens devant le porteur.",
+      "Si tu es derrière l'attaquant, interdiction de le toucher au bras ou à l'épaule : dépasse-le d'abord !",
+      "Protège le cercle en arrivant pieds posés et bras droits vers le plafond.",
+      "Attaquants : poussez la contre-attaque vite et cherchez les contacts propres vers le panier."
+    ],
+    "regles_et_score": "Chaque trio joue 4 transitions en défense et 4 en attaque. Attaque : 2 points sur panier marqué, 3 points sur panier plus faute légale. Défense : 2 points par stop propre sans panier ni faute, 1 point si l'attaquant rate un tir contesté verticalement. Pénalité immédiate : toute faute tactique de transition ou faute par derrière (antisportive FIBA) retire 3 points à la défense et donne 2 points automatiques à l'attaque.",
+    "criteres_reussite": [
+      "Zéro faute antisportive (faute tactique ou par derrière) sur l'ensemble des manches.",
+      "Un défenseur se replace dans la raquette avant la passe finale sur au moins 7 transitions sur 10.",
+      "La communication (« balle ! », « cercle ! ») est audible dès la ligne médiane."
+    ],
+    "erreurs_frequentes": [
+      "Tendre le bras par-derrière ou retenir le maillot quand l'attaquant a pris de l'avance.",
+      "Couper la contre-attaque au milieu du terrain par une faute volontaire de face.",
+      "Regarder uniquement le porteur et oublier le coureur côté opposé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 en transition sur demi-terrain prolongé depuis la ligne médiane.",
+      "plus_de_joueurs": "Fais tourner quatre trios : deux en jeu pendant qu'un trio attend à chaque ligne de fond."
+    },
+    "variante_plus_facile": "Réduis l'avance de départ des attaquants à 1 mètre pour laisser le temps de revenir dans la raquette.",
+    "variante_plus_difficile": "Lance la transition après un ballon jeté au hasard sur la planche par le coach pour reproduire un rebond ou une perte de balle réelle.",
+    "progression": "L'exercice suivant intègre le compteur de fautes d'équipe et la pénalité dans un jeu à 4c4."
+  },
+  {
+    "id": "d25-e5",
+    "lesson_id": "d25",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : défendre à quatre fautes et attaquer la pénalité",
+    "resume": "En 4c4 avec compteur de fautes affiché, l'équipe défensive démarre déjà à 4 fautes d'équipe (pénalité) tandis que l'attaque cherche à attaquer le cercle.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise un demi-terrain en 4c4. Affiche clairement le compteur fictif de fautes au tableau : l'équipe qui défend démarre la manche à 4 fautes d'équipe, donc dans la pénalité dès la prochaine faute défensive ! Les autres joueurs attendent sur la ligne de fond et jouent le rôle d'arbitres des fautes de main et d'annonceurs du score sous ta supervision. Chaque manche dure 4 minutes ou 6 possessions avant d'inverser les rôles entre attaque et défense.",
+    "deroulement": [
+      {"etape": "Mise en situation du tableau", "duree_min": 2, "description": "Explique la situation : la défense est à 4 fautes d'équipe (prochaine faute = 2 lancers), l'attaque doit lire cet avantage."},
+      {"etape": "Manche 1 : équipe A en pénalité", "duree_min": 5, "description": "Équipe A défend en évitant toute faute à 8 mètres et toute faute sur tir ; équipe B attaque fort le cercle et utilise des feintes."},
+      {"etape": "Débriefing tactique", "duree_min": 2, "description": "Tu corriges les fautes inutiles loin du cercle et la frilosité de l'attaque qui tire trop vite de loin."},
+      {"etape": "Manche 2 : équipe B en pénalité", "duree_min": 5, "description": "Inversion des rôles avec la même pression du compteur de fautes."}
+    ],
+    "consignes_coach": [
+      "Défenseurs : vous êtes dans la pénalité ! Mains propres à huit mètres, zéro contact inutile !",
+      "Dans la raquette, restez verticaux et laissez retomber le tireur sans toucher son coude.",
+      "Attaquants : ils sont à 4 fautes, attaquez les intervalles vers le cercle au lieu de vous contenter de tirs lointains !",
+      "Sur une feinte de tir, le défenseur qui saute offre des lancers gratuits : restez au sol !"
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Toute faute défensive hors action de tir donne 2 lancers francs (ou 2 points automatiques si les lancers ne sont pas tirés pour garder du rythme, ou 1 point par lancer réussi). Toute faute sur tir donne 2 ou 3 lancers francs. Bonus défensif : +2 points à la défense si elle réalise 3 stops consécutifs sans aucune faute. L'équipe avec le meilleur total sur les deux manches gagne.",
+    "criteres_reussite": [
+      "La défense concède au maximum une faute hors action de tir sur une manche de 5 minutes.",
+      "Au moins 60 % des attaques incluent une pénétration vers la raquette pour exploiter la pénalité.",
+      "Les défenseurs ne mordent pas aux feintes de tir à trois points."
+    ],
+    "erreurs_frequentes": [
+      "Commettre une faute de frustration à neuf mètres du panier alors que l'équipe est dans la pénalité.",
+      "Se contenter de passes autour de la ligne à trois points sans attaquer un adversaire chargé en fautes.",
+      "Sauter sur chaque feinte de tir en oubliant le principe du cylindre."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes règles de pénalité et un joueur ou toi-même au tableau de fautes.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les 4 minutes ; l'équipe au repos note les fautes et gère les lancers."
+    },
+    "variante_plus_facile": "Accorde une faute de marge (départ à 3 fautes d'équipe) avant d'entrer dans la pénalité.",
+    "variante_plus_difficile": "Désigne en plus un joueur défensif déjà à 4 fautes individuelles (élimination à la 5e) pour obliger l'attaque à le cibler et la défense à le protéger.",
+    "progression": "Le match à thème final applique toutes les règles FIBA des fautes (cylindre, verticalité, pénalité et antisportive) en 5c5."
+  },
+  {
+    "id": "d25-e6",
+    "lesson_id": "d25",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : zéro faute gratuite et lecture du compteur",
+    "resume": "Match 5c5 avec décompte réel des fautes individuelles et d'équipe, où la défense propre et la provocation de lancers francs font basculer le score.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "sifflet"],
+    "organisation": "Utilise tout le terrain (ou un demi-terrain avec séquences de transition) en 5c5. Un joueur remplaçant ou assistant tient le tableau complet des fautes d'équipe (pénalité dès la 5e faute) et des fautes individuelles (élimination ou sortie temporaire de 2 minutes à la 5e faute). Tu arbitres avec précision le cylindre, la verticalité, la zone d'atterrissage et les fautes antisportives en transition. Deux mi-temps de 5 minutes avec temps-mort tactique à la pause.",
+    "deroulement": [
+      {"etape": "Briefing FIBA des fautes", "duree_min": 3, "description": "Rappelle le cylindre, la verticalité, l'activation de la pénalité à la 5e faute d'équipe et l'interdiction de couper les transitions."},
+      {"etape": "Mi-temps 1", "duree_min": 5, "description": "Match 5c5 à haute intensité avec annonce vocale de chaque faute d'équipe (1, 2, 3, 4 = pénalité)."},
+      {"etape": "Temps-mort stratégique", "duree_min": 2, "description": "Chaque équipe regarde le tableau des fautes et ajuste : qui doit défendre sans faute ? Où faut-il attaquer le cercle ?"},
+      {"etape": "Mi-temps 2", "duree_min": 5, "description": "Reprise avec pression du compteur : les joueurs à 3 fautes ou plus doivent tenir leur duel proprement."},
+      {"etape": "Bilan et analyse", "duree_min": 3, "description": "Compare le nombre de lancers concédés par faute inutile et souligne les meilleures défenses verticales."}
+    ],
+    "consignes_coach": [
+      "Annoncez à voix haute dès qu'une équipe atteint quatre fautes : « Attention pénalité ! »",
+      "Défenseurs : jambes actives, bras dans le cylindre, saut vertical au cercle.",
+      "Zéro faute sur tir à trois points : laissez toujours la zone d'atterrissage libre.",
+      "En transition, sprintez devant le ballon : jamais de faute tactique ni par derrière !"
+    ],
+    "regles_et_score": "Match en deux périodes de 5 minutes. Panier normal : 2 points (3 points derrière l'arc), lancer franc réussi : 1 point. Pénalité d'équipe activée dès la 5e faute d'équipe par période (chaque faute défensive hors tir = 2 lancers francs). Toute faute antisportive en transition donne 2 lancers francs plus conservation de balle. Bonus collectif : +2 points à l'équipe qui termine une période sans aucune faute loin du cercle en pénalité et sans aucune antisportive. L'équipe au score le plus élevé gagne.",
+    "criteres_reussite": [
+      "Zéro faute antisportive et zéro faute sur tir à trois points dans la zone d'atterrissage sur le match.",
+      "Moins de 2 fautes commises loin du panier une fois la pénalité atteinte.",
+      "Les attaquants attaquent le cercle dès que l'adversaire entre dans la pénalité."
+    ],
+    "erreurs_frequentes": [
+      "Oublier que son équipe est dans la pénalité et commettre une faute de main à huit mètres.",
+      "Rabaisser les bras sur un double pas adverse au lieu de rester vertical.",
+      "Retenir un attaquant en contre-attaque par réflexe.",
+      "Continuer à prendre des tirs lointains forcés quand l'adversaire a déjà 4 fautes d'équipe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain avec comptage identique des fautes d'équipe (pénalité à la 4e faute).",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les 4 minutes ; l'équipe au repos tient la table des fautes."
+    },
+    "variante_plus_facile": "Active la pénalité à la 6e faute d'équipe et remplace l'élimination à 5 fautes par une simple annonce de vigilance.",
+    "variante_plus_difficile": "Démarre la seconde période avec les deux équipes déjà à 3 fautes d'équipe pour accélérer la gestion stratégique de la pénalité.",
+    "progression": "Enchaîne avec la leçon suivante sur la lecture du score et du chronomètre en fin de quart-temps et de match."
+  }
+]

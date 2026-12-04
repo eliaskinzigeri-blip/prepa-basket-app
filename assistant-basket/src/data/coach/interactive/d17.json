@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Visualise la help line qui coupe le terrain en deux entre côté fort et côté faible. Quand 1 passe à 3 sur l'aile gauche, D3 monte sur la balle, D4 serre l'aile gauche, D1 suit le ballon et D2 bascule aussitôt vers l'aide."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Avec 3 balle en main côté fort, D3 le presse et D4 protège la passe en coin gauche pendant que D1 coupe l'axe. Comme 2 est à deux passes côté faible, D2 quitte l'arc et recule un pied dans la raquette sur la ligne panier-panier."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Observe la longue skip pass de 3 vers 2 à droite : toute la défense doit réagir dès le départ du ballon. Exige que D2 sprinte depuis l'aide pour contester 2 sur l'aile droite, pendant que D1, D3 et D4 commencent leur repli vers le centre."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Désormais, 2 tient la balle côté fort et D2 le contient face à lui pour bloquer la pénétration. En même temps, D1 se place en soutien au sommet pendant que D3 et D4 plongent à leur tour sur la ligne panier-panier pour fermer complètement l'aide."
+    },
+    {
+      "type": "role",
+      "texte": "Quand 1 tient le ballon au sommet face à D1, les ailes deviennent côté fort à une passe. Demande à D2 sur l'aile droite, comme à D3 à gauche, de monter en denial avec un pied et un bras avancés pour fermer la ligne de passe."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique que tu dois corriger : D2 reste collé à 2 dans le coin côté faible alors que 3 attaque depuis la gauche, laissant la raquette grande ouverte sans aide. Depuis le banc, crie immédiatement à tes défenseurs côté faible de rentrer un pied dans la peinture."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : à une passe côté fort, presse le porteur ou passe en denial sur les ailes. À deux passes côté faible, demande à tes joueurs de reculer sur la ligne panier-panier, puis de sprinter dès le départ d'une skip pass."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "help line",
+      "situation": "Le meneur adverse remonte côté gauche pendant que ta défense se met en place sur demi-terrain. Trace mentalement la help line reliant les deux paniers et demande au défenseur du coin droit de quitter l'arc pour poser un pied sur cet axe central."
+    },
+    {
+      "mot": "côté fort",
+      "situation": "Le meneur adverse passe à l'ailier gauche, juste à côté du coin occupé par un autre attaquant. Rappelle à tes défenseurs de ce côté qu'ils basculent aussitôt côté fort : chacun doit monter proche de son joueur pour contester la réception ou réduire l'intervalle."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Le ballon est sur l'aile droite et l'attaquant opposé patiente dans le coin gauche sans bouger. Exige de ton défenseur côté faible qu'il ne reste pas collé à son joueur, mais recule un pied dans la raquette pour rester prêt à aider ou ressortir."
+    },
+    {
+      "mot": "denial",
+      "situation": "Le porteur tient la balle en haut de la raquette pendant que l'arrière shooteur cherche à recevoir à une passe sur l'aile droite. Donne la consigne à ton ailier défensif de passer en denial — un pied et une main dans la ligne de passe — pour forcer le renversement."
+    },
+    {
+      "mot": "skip pass",
+      "situation": "Pendant que le porteur dribble sur l'aile droite, l'attaque envoie une longue skip pass par-dessus la défense vers le coin gauche. Ordonne à ton défenseur côté faible, placé un pied dans la peinture, de sprinter dès que la balle quitte les mains du passeur pour contester le tir."
+    },
+    {
+      "mot": "ligne panier-panier",
+      "situation": "La balle circule jusque dans le coin droit alors que l'ailier opposé reste à trois points à gauche. Fais reculer ton défenseur côté faible jusqu'à la ligne panier-panier, un pied dans la peinture, afin qu'il protège le cercle contre toute pénétration venant de droite."
+    }
+  ]
+}

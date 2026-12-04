@@ -1,0 +1,136 @@
+{
+  "id": "d20",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Boxer-out et rebond défensif : verrouiller à cinq puis relancer",
+  "resume": "Tu apprends à toute l'équipe à bloquer les cinq adversaires dès l'annonce « Tir ! », à sécuriser les rebonds courts et longs à deux mains, et à déclencher vite la passe de relance.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, dès qu'un tir part, les cinq défenseurs crient « Tir ! », localisent chacun leur attaquant avant le ballon, établissent un écran de retard propre puis sécurisent le rebond à deux mains sous le menton avant de trouver la passe de relance.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Une belle séquence défensive est gâchée si l'attaque capte le rebond offensif et obtient une seconde chance facile. Le rebond défensif ne dépend pas uniquement de la taille ou de la détente de tes intérieurs : c'est une tâche collective des cinq défenseurs grâce à l'écran de retard (box-out). Dès que le tir adverse part, chaque joueur interpose son corps entre son attaquant et le cercle pour lui interdire l'accès à la raquette. Si tes cinq joueurs verrouillent leur vis-à-vis en même temps, le ballon tombe dans une zone protégée où l'équipe sécurise la possession et lance aussitôt la contre-attaque."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Commence par des situations simples de 2c2 puis 3c3 avec un tireur désigné pour installer la routine : cri « Tir ! », localisation de l'adversaire avant le ballon, contact propre avec l'avant-bras ou le buste, puis pivot dos à l'attaquant sur une base large, hanches basses. Insiste sur les tirs extérieurs à trois points pour travailler les rebonds longs, où les arrières et ailiers doivent bloquer loin du cercle avant d'aller chercher la balle. Termine chaque séquence de rebond par une passe de relance vers un extérieur écarté sur la touche pour lier défense et relance."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe les têtes et les pieds au moment exact où le tir quitte les mains de l'adversaire. Si les cinq joueurs tournent immédiatement la tête vers l'arceau en oubliant leur attaquant, tu vas subir des claquettes dans le dos, surtout depuis le côté faible. Vérifie que le contact est légal, avec les hanches et le dos, jamais en poussant ou en tenant avec les bras tendus. Regarde aussi la prise de balle : le joueur saute-t-il attraper le rebond à deux mains au point haut pour le ramener sous le menton, et ses extérieurs offrent-ils déjà des cibles propres sur les côtés ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Répète une règle d'or très claire à tes jeunes : « D'abord mon joueur, ensuite le ballon ! ». Explique que le rebond se gagne dans la seconde qui suit le tir, au sol, bien avant que la balle ne touche l'arceau. Fais-leur sentir la posture du box-out : pieds larges, fesses basses, coudes sortis pour occuper l'espace sans accrocher les maillots. Valorise les arrières et meneurs qui bloquent leur joueur en périphérie autant que le pivot qui capte le rebond : dis-leur que celui qui bloque son adversaire gagne autant le rebond que celui qui attrape la balle. Termine par le réflexe : deux mains, menton, tête levée pour la relance."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tire à trois points depuis l'aile gauche. 5 et 4 chargent vers la raquette, 2 et 3 foncent depuis l'aile droite et le sommet pour chercher le rebond offensif.",
+      "defense": "Les cinq défenseurs crient « Tir ! ». D1 conteste sans regarder la balle tout de suite. D2, D3, D4 et D5 tournent la tête vers leur attaquant avant de chercher le cercle.",
+      "regard_du_coach": "Aucun défenseur ne recule aveuglément sous l'arceau en fixant la trajectoire du tir : chacun localise d'abord son adversaire."
+    },
+    {
+      "temps": "2",
+      "attaque": "5 et 4 cherchent la position intérieure près du cercle tandis que 2 contourne côté faible pour chasser le rebond long.",
+      "defense": "D5 et D4 prennent contact proprement puis pivotent dos à 5 et 4. D2 et D3 font leur écran de retard en périphérie avec base large et hanches basses.",
+      "regard_du_coach": "Les cinq écrans de retard sont en place : les coudes et le dos maintiennent les attaquants hors du demi-cercle."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le tir extérieur rebondit loin du cercle vers le coude droit. 2 essaie de se glisser devant pour récupérer la balle.",
+      "defense": "D2 garde 2 dans son dos, puis se détache pour sauter attaquer le ballon à deux mains au point haut. D5 et D4 tiennent leurs intérieurs bloqués jusqu'au contrôle.",
+      "regard_du_coach": "D2 sécurise le rebond long à deux mains et ramène aussitôt le ballon sous le menton, coudes écartés."
+    },
+    {
+      "temps": "4",
+      "attaque": "L'attaque commence son repli défensif ou presse le porteur pour ralentir la sortie de balle.",
+      "defense": "1 et 3 s'écartent vite vers les touches pour ouvrir des lignes de passe. D2 (ou D5 s'il a capté le rebond) envoie une passe de relance propre sur le côté.",
+      "regard_du_coach": "La transition démarre en moins de deux secondes sans dribble dangereux dans la raquette encombrée."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de bloquer le tireur ou le porteur en haut de la raquette pour couper les rebonds longs, puis de s'écarter vite vers une touche si un intérieur sécurise le ballon.",
+    "arriere": "Demande au 2 de ne jamais regarder le rebond sans bloquer son vis-à-vis sur l'aile ou dans le coin, puis de chasser les rebonds longs ou de courir offrir la passe de relance.",
+    "ailier": "Demande au 3, souvent placé côté faible, de bloquer très fort l'attaquant qui charge dans le dos de la défense et d'aider dans la raquette à deux mains.",
+    "ailier_fort": "Demande au 4 de verrouiller l'un des principaux rebondeurs près du cercle et de tenir son écran de retard jusqu'à ce qu'un coéquipier contrôle la balle à deux mains.",
+    "pivot": "Demande au 5 de protéger le cœur de la raquette en maintenant le grand adverse loin de la zone réservée, de capter au point haut sous le menton et d'envoyer vite la passe de relance."
+  },
+  "points_observation": [
+    "Le cri « Tir ! » est lancé collectivement dès le déclenchement du tir adverse.",
+    "Les cinq défenseurs localisent leur adversaire avant de regarder la trajectoire du ballon.",
+    "Le contact de l'écran de retard est propre (avant-bras/dos), sans pousser ni tenir avec les mains.",
+    "Les pieds sont larges et les hanches basses pour résister au contact des attaquants.",
+    "Sur les tirs lointains, les extérieurs bloquent en périphérie au lieu de se précipiter sous l'arceau.",
+    "Le rebond est attrapé à deux mains au point haut, protégé sous le menton, puis suivi d'une passe de relance."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les défenseurs regardent le ballon voler en l'air et oublient leur attaquant derrière eux.",
+      "cause": "Ils sont attirés par la trajectoire du tir au lieu de respecter la priorité joueur puis balle.",
+      "correction_coach": "Pendant l'exercice, crie « Touche ! » au départ du tir : personne ne regarde le panier tant que les mains n'ont pas localisé l'adversaire."
+    },
+    {
+      "erreur": "Les joueurs attendent immobiles sous le panier que le ballon leur tombe dans les mains.",
+      "cause": "Ils pensent qu'un écran de retard réussi dispense d'attaquer la balle au rebond.",
+      "correction_coach": "Exige que le rebondeur fasse un pas et saute attraper le ballon à deux mains le plus haut possible en criant « Rebond ! »."
+    },
+    {
+      "erreur": "Un défenseur pousse ou accroche l'attaquant avec les bras tendus et commet une faute.",
+      "cause": "Il n'utilise pas le pivot dos au joueur avec les hanches basses pour prendre la place.",
+      "correction_coach": "Fais répéter le pivot mains croisées sur la poitrine : les joueurs sentent qu'ils bloquent avec le dos et les fesses, sans les mains."
+    },
+    {
+      "erreur": "Le défenseur qui capte le rebond baisse la tête ou dribble au milieu de la raquette encombrée.",
+      "cause": "Il panique sous la pression adverse et les extérieurs ne s'écartent pas vers les touches.",
+      "correction_coach": "Impose deux secondes balle sous le menton, menton levé, pendant que deux partenaires sprintent aux ailes pour recevoir la passe de relance."
+    }
+  ],
+  "retenir": [
+    "Au cri « Tir ! », trouve ton joueur avant de regarder le ballon.",
+    "Contact propre, pivot dos à l'attaquant, base large et hanches basses.",
+    "Sur tir à trois points, protège les rebonds longs loin de l'arceau.",
+    "Attrape le ballon à deux mains au point haut, protège sous le menton et relance."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'un 5c5, l'adversaire déclenche un tir à trois points dans l'aile gauche et tes joueurs côté faible courent tout de suite sous le cercle en fixant le ballon. Quel est le danger ?",
+      "options": [
+        "Ils risquent de se gêner et de laisser les attaquants côté faible prendre les rebonds longs ou des claquettes dans leur dos",
+        "Le tireur va automatiquement obtenir trois lancers francs",
+        "La passe de relance sera interdite par l'arbitre",
+        "Le pivot adverse n'a plus le droit de rester dans la raquette"
+      ],
+      "bonne": 0,
+      "explication": "Fixer le ballon sans localiser son attaquant laisse le côté faible ouvert aux rebonds offensifs, surtout sur tir à trois points où le rebond repart souvent loin de l'anneau."
+    },
+    {
+      "question": "Comment corriges-tu un intérieur qui commet souvent des fautes au rebond en repoussant son adversaire avec les mains ?",
+      "options": [
+        "Tu lui demandes de ne plus sauter au rebond de tout le match",
+        "Tu lui fais travailler le contact propre puis le pivot dos à l'attaquant avec hanches basses et base large",
+        "Tu le places systématiquement sur la ligne à trois points en défense",
+        "Tu lui demandes de regarder uniquement le filet pendant le tir"
+      ],
+      "bonne": 1,
+      "explication": "Un écran de retard légal utilise les hanches, le dos et une base large pour garder l'attaquant derrière soi sans tenir ni pousser avec les bras."
+    },
+    {
+      "question": "Une fois le rebond défensif capté par ton pivot, que dois-tu observer immédiatement chez tes arrières et ailiers ?",
+      "options": [
+        "Qu'ils restent groupés dans la raquette pour féliciter le pivot",
+        "Qu'ils courent directement sous le panier adverse sans regarder le porteur",
+        "Qu'ils s'écartent rapidement vers les lignes de touche pour offrir une cible claire à la passe de relance",
+        "Qu'ils demandent la balle dans le dos du pivot"
+      ],
+      "bonne": 2,
+      "explication": "S'écarter vers la touche libère la raquette et crée un angle de passe sûr pour lancer rapidement la contre-attaque."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de rebonds offensifs concédés sur les tirs extérieurs ou depuis le côté faible.",
+    "Nombre de fautes évitables commises au rebond pour poussette ou accrochage avec les bras.",
+    "Temps mis après un rebond défensif sécurisé pour sortir une passe de relance propre vers un extérieur."
+  ],
+  "duree_presentation_min": 10
+}

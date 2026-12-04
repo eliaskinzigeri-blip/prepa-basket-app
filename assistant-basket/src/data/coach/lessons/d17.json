@@ -1,0 +1,136 @@
+{
+  "id": "d17",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Côté ballon, côté aide : couper le terrain en deux collectivement",
+  "resume": "Tu apprends à toute l'équipe à se placer selon la ligne d'aide : pression et contestation côté fort, repli avec un pied dans la raquette côté faible, puis bascule immédiate sur chaque passe.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, les cinq défenseurs ajustent ensemble leur position à chaque passe : le défenseur du porteur cadre le ballon, les joueurs à une passe ferment l'intervalle ou contestent, et ceux à deux passes ou plus placent un pied dans la raquette en gardant ballon et attaquant dans leur champ de vision.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Pour défendre ensemble, tu traces mentalement une ligne droite entre les deux paniers : la ligne d'aide. Elle divise le terrain en deux moitiés : le côté fort, où se trouve le ballon, et le côté faible, à l'opposé. Plus un attaquant est proche du ballon, plus son défenseur monte pour contester ou fermer l'intervalle. Plus il en est loin, plus son défenseur recule vers l'axe central pour protéger la raquette. Ce principe collectif évite les pénétrations faciles : si un défenseur est battu côté ballon, un coéquipier côté faible ferme déjà le chemin du cercle. Dès que la balle change de côté, toute l'équipe bascule en même temps."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain avec un ballon qui circule autour de la ligne à trois points : meneur au sommet, deux ailiers et deux joueurs dans les coins. Au début, fais passer la balle à vitesse lente et gèle le jeu au sifflet après chaque passe pour vérifier les cinq placements. Côté fort, à une passe, demande de fermer la ligne de passe ou l'intervalle. Côté faible, à deux passes ou plus, exige un pied dans la raquette sur la ligne panier-panier, en posture ouverte. Augmente ensuite le rythme avec des passes transversales d'une aile à l'autre pour obliger les cinq défenseurs à sprinter dès le départ du ballon."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe derrière la ligne médiane pour voir la ligne panier-panier et les cinq défenseurs d'un coup d'œil. Vérifie d'abord la position des défenseurs côté faible : restent-ils collés à la ligne à trois points dans le coin ou posent-ils bien un pied dans la raquette ? Regarde ensuite leur posture : tête et épaules ouvertes pour voir à la fois le ballon et leur adversaire, jamais le dos tourné au jeu. Observe enfin le déclenchement des bascules : dès qu'une passe transversale quitte les mains du porteur, les défenseurs concernés doivent sprinter en l'air de la balle, sans attendre la réception."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Utilise une image simple : le ballon est un aimant qui attire la défense vers lui, mais la raquette reste la maison à protéger. Pose un ruban ou des plots sur la ligne panier-panier pour matérialiser la ligne d'aide lors du premier entraînement. Donne deux repères chiffrés faciles à retenir pour des jeunes : « Une passe, je suis proche et je gêne ; deux passes, j'ai un pied dans la peinture ». Insiste sur le triangle de vision en leur demandant de pointer du doigt le ballon d'une main et leur attaquant de l'autre à l'arrêt. Félicite chaque sprint déclenché avant même que la passe transversale n'arrive."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient le ballon au sommet. 2 et 3 sont sur les ailes, 4 et 5 dans les coins gauche et droit pour bien écarter le jeu.",
+      "defense": "D1 cadre le porteur à distance d'un bras. D2 et D3 sont à une passe côté haut et ferment la ligne de passe. D4 et D5 sont côté bas près de la raquette.",
+      "regard_du_coach": "Les cinq défenseurs sont fléchis, bras actifs, avec D2 et D3 à une passe prêts à contester ou fermer l'intervalle."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe à 3 sur l'aile gauche. 4 reste dans le coin gauche côté fort ; 2 et 5 restent à l'aile et dans le coin droit.",
+      "defense": "D3 cadre 3. D1 et D4 sont à une passe côté fort et ferment les intervalles. D2 et D5 traversent la ligne d'aide pour poser un pied dans la raquette.",
+      "regard_du_coach": "D2 et D5 ont quitté l'arc à trois points dès le vol de la passe et pointent du regard à la fois 3 et leur joueur."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 envoie une longue passe transversale par-dessus la raquette vers 2 sur l'aile droite. 5 reste dans le coin droit.",
+      "defense": "D2 sprinte dès que le ballon quitte les mains de 3 pour sortir devant 2. D5 ajuste côté fort. D1, D3 et D4 replongent vers l'axe central.",
+      "regard_du_coach": "D2 démarre avant la réception de 2 pendant que D3 et D4 referment la raquette sans rester collés à gauche."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 reçoit sur l'aile droite côté fort et cherche une ouverture vers 5 dans le coin ou vers 1 au sommet.",
+      "defense": "D2 contrôle 2 devant lui. D1 et D5 ferment les passes à une passe. D3 et D4 tiennent chacun un pied dans la raquette côté faible.",
+      "regard_du_coach": "Toute l'équipe a inversé ses rôles en moins de deux secondes : la raquette est verrouillée."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de cadrer le porteur au sommet, puis de fermer l'intervalle haut dès que la balle part sur une aile pour bloquer tout retour vers l'axe. Il bascule côté aide si le ballon descend au coin opposé.",
+    "arriere": "Demande au 2 de faire l'essuie-glace entre contestation côté fort et aide dans la raquette à deux passes. Il doit sprinter dès le départ d'une passe transversale pour ne pas concéder de tir ouvert.",
+    "ailier": "Demande au 3 de contester à une passe quand le ballon est sur son côté, puis de plonger vite un pied dans la raquette côté faible quand la balle part à l'opposé.",
+    "ailier_fort": "Demande au 4 de verrouiller la zone basse côté faible en gardant un pied dans la peinture et les yeux ouverts sur le ballon et le coin. Il annonce à voix haute quand il se trouve en aide.",
+    "pivot": "Demande au 5 de contrôler l'axe bas de la ligne panier-panier et de guider ses coéquipiers par la voix. Il protège l'accès direct au cercle dès qu'un joueur côté ballon est débordé."
+  },
+  "points_observation": [
+    "Les défenseurs à deux passes ou plus ont au moins un pied dans la raquette, sur la ligne panier-panier.",
+    "Chaque défenseur côté faible garde le ballon et son attaquant dans son champ de vision (triangle ouvert).",
+    "Les défenseurs à une passe côté fort ferment l'intervalle ou contestent la ligne de passe.",
+    "Sur chaque passe transversale, le sprint défensif démarre dès que le ballon quitte les mains du passeur.",
+    "L'espace autour de la raquette reste compact sans que deux défenseurs se collent au même endroit.",
+    "Les joueurs communiquent le changement de côté à voix haute."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un défenseur reste collé à son joueur dans le coin côté faible alors que le ballon est à l'aile opposée.",
+      "cause": "Il a peur que son adversaire tire ou croit qu'il doit rester collé à lui tout le match.",
+      "correction_coach": "Gèle le jeu au sifflet, montre la raquette vide et demande au défenseur de poser un pied dans la peinture tant que le ballon est à deux passes."
+    },
+    {
+      "erreur": "Le défenseur côté faible recule mais tourne complètement le dos à son attaquant pour fixer le ballon.",
+      "cause": "Il se concentre uniquement sur le porteur de balle et perd son repère visuel.",
+      "correction_coach": "Demande-lui de former deux pistolets avec ses index pour pointer en même temps le ballon et son attaquant avant de reprendre le jeu."
+    },
+    {
+      "erreur": "La défense réagit seulement après que la passe transversale est attrapée.",
+      "cause": "Les joueurs observent la trajectoire de la balle au lieu d'anticiper dès la passe.",
+      "correction_coach": "Lance l'action avec un signal verbal « Ballon en l'air ! » : chaque défenseur doit avoir déjà fait deux pas avant la réception."
+    },
+    {
+      "erreur": "Les deux défenseurs côté faible se marchent dessus au même endroit sous le cercle.",
+      "cause": "Ils confondent aider près de la ligne panier-panier et se coller dans le demi-cercle.",
+      "correction_coach": "Place deux plots sur la ligne médiane de la raquette, un haut et un bas, pour attribuer un étage précis à chaque défenseur côté faible."
+    }
+  ],
+  "retenir": [
+    "La ligne d'aide coupe le terrain en deux entre côté fort et côté faible.",
+    "À une passe : proche du joueur pour gêner ou fermer l'intervalle.",
+    "À deux passes ou plus : un pied dans la raquette en posture ouverte.",
+    "Dès que le ballon traverse le terrain, tout le monde bascule en l'air de la passe."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un 5c5, le ballon est à l'aile gauche et tu vois ton arrière rester collé à son adversaire dans le coin droit. Quel est le problème collectif ?",
+      "options": [
+        "La raquette reste grande ouverte côté faible sans aucune aide sur une pénétration",
+        "L'attaquant de l'aile gauche ne peut plus passer au sommet",
+        "Le défenseur du coin droit risque de faire une faute sur le porteur",
+        "Les deux intérieurs doivent sortir derrière la ligne à trois points"
+      ],
+      "bonne": 0,
+      "explication": "À deux passes du ballon, l'arrière est côté faible et doit reculer un pied dans la raquette. S'il reste collé au coin, le porteur qui pénètre n'a aucun rideau d'aide devant le panier."
+    },
+    {
+      "question": "À quel moment précis le défenseur côté faible doit-il sprinter vers son joueur lors d'une passe transversale ?",
+      "options": [
+        "Après que l'attaquant a attrapé la balle et regardé le panier",
+        "Uniquement si l'attaquant pose un dribble vers la raquette",
+        "Dès que le ballon quitte les mains du passeur, pendant le vol de la passe",
+        "Quand le coach crie de sortir depuis le banc"
+      ],
+      "bonne": 2,
+      "explication": "En démarrant pendant le trajet du ballon, le défenseur réduit l'écart avant la réception et arrive en position de contester sans laisser un tir ouvert."
+    },
+    {
+      "question": "Que vérifies-tu en priorité dans la posture d'un défenseur placé côté faible dans la raquette ?",
+      "options": [
+        "Qu'il soit dos au ballon pour bloquer son attaquant",
+        "Qu'il garde un triangle de vision ouvert pour voir à la fois le ballon et son joueur",
+        "Qu'il reste jambes tendues pour se reposer entre deux passes",
+        "Qu'il se colle sous le panneau avec les deux pieds hors du terrain"
+      ],
+      "bonne": 1,
+      "explication": "La posture ouverte permet de voir le ballon (pour aider ou anticiper une passe) tout en contrôlant son attaquant (pour éviter une coupe dans le dos)."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pénétrations côté ballon stoppées ou ralenties par une présence dans la raquette côté faible.",
+    "Nombre de fois où un défenseur côté faible reste collé à la ligne à trois points au lieu de fermer la peinture.",
+    "Nombre de tirs ouverts concédés sur passe transversale par manque d'anticipation au départ du ballon."
+  ],
+  "duree_presentation_min": 10
+}

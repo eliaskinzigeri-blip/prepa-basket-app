@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Quand un défenseur est battu, toute ton équipe joue en help and recover. Sur cette attaque de 1 face à D1 depuis le sommet, D3 maintient son aile gauche tandis que D4 côté faible et D2 doivent anticiper et réagir ensemble."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que 1 déborde D1 vers la raquette, D3 reste vigilant à gauche et D2 se prépare à coulisser. D4 quitte le côté faible pour venir en aide franche au milieu et crie fort « Aide ! » afin de bloquer l'accès au cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D4 stoppe 1, qui ressort aussitôt la balle vers 4 dans le coin droit pendant que D3 contrôle l'autre aile. D2 déclenche alors la rotation depuis l'aile droite vers 4, tandis que D1 glisse vite pour couvrir 2 plus haut."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 4 enchaîne vite une extra pass vers 2 sur l'aile droite, D4 ressort vers le coin et D1 se replace dans l'axe. Exige que D2 sprinte aussitôt en récupération vers 2 pour contester son tir avant qu'il n'arme proprement."
+    },
+    {
+      "type": "role",
+      "texte": "À une passe de 1 qui attaque le coude droit, demande à D2 de ne jamais abandonner un shooteur comme 2 pendant que D3 ferme le côté faible. D2 doit faire un stunt agressif d'un pas vers 1 pour le freiner, puis revenir aussitôt sur 2."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique de ton équipe : D2 reste planté dans la raquette à regarder 1 après la passe ressortie, pendant que la rotation tarde. Résultat, un tir ouvert est offert à 2. Depuis le banc, crie de partir dès le lâcher de balle."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour le collectif : le défenseur côté faible vient tôt en aide franche et crie pour lancer la rotation. À une passe du ballon, demande un stunt rapide sur les shooteurs, puis exige un sprint collectif dès qu'une extra pass part."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "help and recover",
+      "situation": "Le meneur adverse déborde son défenseur en haut de la raquette pendant que l'ailier fort surveille l'aide. Fais appliquer le help and recover : ton défenseur aide franchement en criant « Aide ! », puis sprinte en récupération dès la passe ressortie vers son joueur."
+    },
+    {
+      "mot": "aide franche",
+      "situation": "L'ailier adverse bat complètement son vis-à-vis vers le cercle alors que ton défenseur côté faible a un pied dans la raquette. Crie-lui de déclencher une aide franche devant la raquette en s'annonçant fort pour stopper le double-pas pendant que le partenaire couvre derrière."
+    },
+    {
+      "mot": "stunt",
+      "situation": "Le meneur adverse attaque l'axe alors que ton défenseur sur l'aile droite garde un bon shooteur à une passe. Demande-lui de ne pas quitter son tireur, mais d'exécuter un stunt vif d'un pas bras ouverts pour freiner le dribble puis de revenir immédiatement."
+    },
+    {
+      "mot": "rotation",
+      "situation": "Votre ailier quitte le côté faible pour aider sous le cercle, laissant un attaquant seul dans le coin gauche. Exige que le défenseur de l'aile gauche lance la rotation en glissant vers le coin pendant qu'un partenaire coulisse derrière lui."
+    },
+    {
+      "mot": "extra pass",
+      "situation": "Après une aide dans l'axe, ton défenseur sprinte en récupération vers l'ailier droit mais arrive un peu tard. Dès que le porteur refuse le tir et envoie une extra pass vers le coin droit, toute ta défense doit anticiper le décalage suivant."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Le jeu adverse se déroule côté droit pendant que l'attaquant opposé patiente sur l'aile gauche, côté faible. Place ton défenseur un pied dans la raquette avec le regard ouvert sur le terrain pour qu'il ferme l'accès au cercle si la ligne de fond est battue."
+    }
+  ]
+}

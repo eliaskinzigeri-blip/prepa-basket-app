@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d21-e1",
+    "lesson_id": "d21",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "De profil dessus ou vite dessous : la mécanique à deux sur écran",
+    "resume": "Deux défenseurs répètent l'annonce précoce et les deux trajets autour d'un écran fixe (au-dessus de profil ou en dessous) à vitesse contrôlée.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place deux attaquants en haut de la raquette (porteur au sommet, poseur au coude droit ou gauche) et deux défenseurs face à eux. Les autres joueurs attendent par paires derrière la ligne de fond et tournent toutes les 4 répétitions. Tu annonces « Dessus ! » ou « Dessous ! » avant l'action, et le défenseur du poseur doit d'abord crier le côté de l'écran avant que le porteur ne pose son dribble. Tu te places sous le cercle pour observer les hanches et les pieds.",
+    "deroulement": [
+      {"etape": "Posture de profil à vide", "duree_min": 2, "description": "Face à un poseur immobile, les défenseurs s'exercent à baisser les hanches, tourner les épaules de profil et passer le pied intérieur en premier."},
+      {"etape": "Passage au-dessus (go over) avec annonce", "duree_min": 3, "description": "Le poseur monte, son défenseur crie « Écran droite ! » un mètre avant, et le défenseur du porteur se faufile entre les deux attaquants."},
+      {"etape": "Passage en dessous (go under)", "duree_min": 3, "description": "À ton signal « Dessous ! », le défenseur du poseur recule d'un pas et le défenseur du porteur glisse vite derrière son dos côté panier."}
+    ],
+    "consignes_coach": [
+      "Défenseur du poseur : parle avant le contact, crie « Écran gauche ! » ou « Écran droite ! ».",
+      "Pour passer dessus : baisse les hanches, mets-toi fin de profil et passe ton pied intérieur.",
+      "Pour passer dessous : glisse vite derrière le poseur et retrouve le porteur devant toi.",
+      "Une fois l'écran passé, accélère tout de suite pour recoller à la hanche."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'annonce du défenseur du poseur retentit avant que le poseur n'atteigne l'écran dans 8 cas sur 10.",
+      "Aucun défenseur ne heurte le poseur de face buste droit lors des passages au-dessus.",
+      "Le défenseur retrouve l'avant du porteur en moins de deux dribbles après le passage."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de parler ou annoncer l'écran après le choc.",
+      "Rester buste relevé et épaules de face au moment de passer entre porteur et poseur.",
+      "S'arrêter de courir une fois l'écran évité au lieu de recoller au porteur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec deux attaquants fixes et deux paires de défenseurs qui alternent à chaque passage.",
+      "plus_de_joueurs": "Installe un deuxième atelier identique sur le panier opposé pour éviter les files d'attente."
+    },
+    "variante_plus_facile": "Le poseur reste déjà arrêté sur le côté et le porteur avance au petit trot.",
+    "variante_plus_difficile": "Le poseur change de côté (gauche ou droite) au dernier moment pour obliger son défenseur à lire vite et crier la bonne direction.",
+    "progression": "L'exercice suivant met les deux choix (dessus et dessous) en duel réel 2 contre 2 selon le profil du porteur."
+  },
+  {
+    "id": "d21-e2",
+    "lesson_id": "d21",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 pick and roll : lire le profil shooteur ou dribbleur",
+    "resume": "En 2 contre 2 sur un écran porteur au sommet, la paire défensive applique la consigne adaptée (dessus sur shooteur, dessous sur dribbleur) pour stopper l'attaque.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place deux attaquants au sommet et au coude, et deux défenseurs face à eux. Les autres paires attendent au rond central et entrent toutes les 3 possessions. Avant chaque action, tu désignes discrètement ou à voix haute le profil du porteur : « Shooteur ! » (l'attaque a le droit de tirer à 3 points derrière l'écran) ou « Dribbleur ! » (tir à 3 points interdit, le porteur cherche le cercle). Le jeu dure jusqu'au tir ou stop défensif. Tu observes depuis l'aile.",
+    "deroulement": [
+      {"etape": "Mise en place des deux règles", "duree_min": 2, "description": "Rappelle le lien direct : Shooteur = dessus de profil + contention courte ; Dribbleur = dessous côté panier."},
+      {"etape": "Série avec profil annoncé", "duree_min": 4, "description": "Tu annonces le profil avant l'écran ; la paire défensive ajuste sa stratégie et contient le poseur qui roule."},
+      {"etape": "Série avec changement d'angle sur l'aile", "duree_min": 4, "description": "Même jeu en décalant l'écran porteur sur l'aile gauche puis l'aile droite pour varier les angles."}
+    ],
+    "consignes_coach": [
+      "Sur un shooteur, jamais en dessous : annoncez tôt et passez entre les deux joueurs !",
+      "Défenseur du poseur, fais un pas pour freiner le dribbleur avant de reprendre ton joueur.",
+      "Sur un dribbleur, passe vite derrière le poseur et ferme le chemin de la raquette.",
+      "Restez liés à deux : parlez du début à la fin de l'action."
+    ],
+    "regles_et_score": "Chaque paire joue 4 actions en défense. Défense : +2 points par stop complet sans panier encaissé, +1 point bonus si l'annonce précoce a été faite et le bon trajet (dessus sur shooteur, dessous sur dribbleur) respecté sans contact brutal. Attaque : 2 points par panier (3 points derrière l'arc). La paire totalisant le plus de points après deux passages gagne.",
+    "criteres_reussite": [
+      "Au moins 3 stops défensifs sur 4 séquences.",
+      "Aucun passage en dessous contre le profil shooteur.",
+      "Le porteur est ralenti sur l'écran sans obtenir d'accès libre jusqu'au cercle."
+    ],
+    "erreurs_frequentes": [
+      "Passer en dessous contre le shooteur par crainte de toucher le poseur.",
+      "Le défenseur du poseur laisse un boulevard au porteur en reculant sous l'arceau dès l'écran.",
+      "Les deux défenseurs se gênent lors du passage en dessous faute d'espace laissé par l'intérieur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 6 joueurs avec trois paires en rotation continue attaque-défense-attente.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec les mêmes règles."
+    },
+    "variante_plus_facile": "Interdis au poseur de rouler vite vers le cercle : il reste 2 secondes sur place après l'écran.",
+    "variante_plus_difficile": "Ne dis plus le profil à voix haute : l'attaquant porte une chasuble d'une couleur pour shooteur ou d'une autre pour dribbleur, ou la défense doit le connaître d'après son tir précédent.",
+    "progression": "L'exercice suivant passe à 3 contre 3 pour défendre un écran avec un troisième attaquant prêt à aider ou couper."
+  },
+  {
+    "id": "d21-e3",
+    "lesson_id": "d21",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 écran sans ballon et écran porteur : poursuite et aide",
+    "resume": "Trois défenseurs enchaînent la défense d'un écran sans ballon en poursuite (trail) puis d'un écran porteur avec un défenseur en aide dans la raquette.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place trois attaquants : meneur au sommet avec ballon, pivot au bloc droit et arrière shooteur dans le coin droit. Les trois défenseurs sont face à eux. Les autres équipes de trois attendent derrière la ligne de fond et entrent toutes les 3 séquences. L'action commence par un écran sans ballon du pivot pour faire sortir l'arrière vers l'aile droite, puis se poursuit immédiatement par un pick and roll entre ces deux joueurs ou avec le meneur. Tu te places dans le coin gauche pour voir les courses.",
+    "deroulement": [
+      {"etape": "Défense de l'écran sans ballon en poursuite", "duree_min": 4, "description": "Le défenseur du pivot crie « Écran ! » ; le défenseur de l'arrière chasse collé à sa hanche (trail) pendant que l'intérieur protège la coupe."},
+      {"etape": "Enchaînement sur pick and roll", "duree_min": 4, "description": "Dès que l'arrière reçoit sur l'aile, le pivot remonte poser un écran porteur : la défense applique dessus + aide côté faible du meneur."},
+      {"etape": "Lecture libre gauche et droite", "duree_min": 4, "description": "L'attaque peut enchaîner sans pause pendant 14 secondes ; les trois défenseurs communiquent chaque écran."}
+    ],
+    "consignes_coach": [
+      "Sur l'écran sans ballon, ne lâche jamais sa hanche : poursuis-le en trail !",
+      "Défenseur du poseur : préviens tôt avant chaque écran et garde un œil sur la raquette.",
+      "Défenseur du meneur : dès que tu es côté faible, pose un pied dans la peinture pour couvrir le roulement du pivot.",
+      "Parlez sur les deux écrans d'affilée sans jamais baisser la garde."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur l'écran sans ballon, l'arrière est chassé sur sa hanche sans obtenir un tir en réception ouvert.",
+      "Sur l'écran porteur qui suit, l'annonce vocale est faite et le défenseur passe au-dessus sans choc.",
+      "Le troisième défenseur (côté faible) protège la peinture si le pivot roule vers le cercle."
+    ],
+    "erreurs_frequentes": [
+      "Le défenseur de l'arrière passe loin derrière l'écran sans ballon et offre un tir à trois points facile.",
+      "Le troisième défenseur reste collé au meneur à l'opposé, laissant le roulement du pivot seul sous le panier.",
+      "Personne ne parle sur le deuxième écran enchaîné."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 6 joueurs en changeant attaque et défense toutes les 3 actions.",
+      "plus_de_joueurs": "Ajoute un quatrième joueur dans le coin opposé pour passer en 4c4."
+    },
+    "variante_plus_facile": "Marque une pause d'une seconde entre l'écran sans ballon et l'écran porteur.",
+    "variante_plus_difficile": "Autorise l'arrière à refuser l'écran sans ballon et à couper directement vers le panier si son défenseur anticipe trop.",
+    "progression": "L'exercice suivant passe en jeu réduit 3 contre 3 avec score et obligation pour l'attaque de poser un écran par possession."
+  },
+  {
+    "id": "d21-e4",
+    "lesson_id": "d21",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 pick and roll obligatoire : bonus passage propre et stop",
+    "resume": "Jeu réduit 3 contre 3 où chaque possession attaque inclut au moins un écran, récompensant la communication et les bons trajets défensifs.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Sur demi-terrain, forme trois équipes de trois joueurs. Chaque possession démarre au sommet avec deux partenaires sur les ailes ou au poste. L'attaque a l'obligation de jouer au moins un écran (porteur ou sans ballon) avant de pouvoir marquer. L'équipe en défense enchaîne 4 possessions avant la rotation avec l'équipe qui attend au bord du terrain. Un joueur remplaçant t'aide à noter les annonces précoces et les passages au-dessus ou en dessous adaptés au tireur.",
+    "deroulement": [
+      {"etape": "Rappel des consignes et du barème", "duree_min": 2, "description": "Rappelle : annonce précoce du poseur, dessus sur shooteur, dessous sur non-tireur, aide du troisième joueur."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Trois rotations de 4 possessions en défense avec suivi en direct des points."},
+      {"etape": "Manche 2 après régulation", "duree_min": 5, "description": "Tu ajustes la contention du défenseur du poseur et la présence du troisième défenseur dans la peinture."}
+    ],
+    "consignes_coach": [
+      "Avant chaque contact : criez le côté de l'écran !",
+      "Sur les shooteurs, on se fait fin et on passe dessus, pas de cadeaux à 3 points.",
+      "Troisième défenseur côté faible : protège le roulement du poseur dans la raquette !",
+      "Gardez vos mains actives sans accrocher le poseur."
+    ],
+    "regles_et_score": "Possessions de 16 secondes avec au moins un écran obligatoire avant le tir. Défense : +2 points par stop sans panier encaissé, +1 point bonus si l'écran a été annoncé tôt et défendu avec le bon trajet (dessus sur shooteur, dessous sur dribbleur) sans ouvrir le cercle. Malus : -1 point si un tir ouvert à 3 points est concédé juste derrière un écran par passage en dessous non justifié. Attaque : 2 points par panier (3 points derrière l'arc). La première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des écrans sont annoncés à voix haute avant le contact.",
+      "La défense réalise au moins 2 stops avec bonus par série de 4 possessions.",
+      "Moins de 2 paniers encaissés sur roulement du poseur grâce à l'aide du troisième joueur."
+    ],
+    "erreurs_frequentes": [
+      "Les défenseurs échangent au hasard sans se parler, laissant deux joueurs sur le porteur.",
+      "Le défenseur du poseur reste collé au porteur trop longtemps et oublie son joueur qui coupe au cercle.",
+      "Le défenseur du porteur subit l'écran faute d'avoir baissé son centre de gravité."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à deux équipes de 3 en changeant de rôle toutes les 3 possessions.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains ou fais tourner quatre équipes de 3."
+    },
+    "variante_plus_facile": "Désigne à l'avance qui pose toujours les écrans pour aider les défenseurs à anticiper.",
+    "variante_plus_difficile": "Autorise l'attaque à enchaîner deux écrans porteurs d'affilée (re-screen) si le premier ne suffit pas.",
+    "progression": "L'exercice suivant passe à 4 contre 4 pour gérer les écrans avec deux joueurs côté faible en aide."
+  },
+  {
+    "id": "d21-e5",
+    "lesson_id": "d21",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : défendre le pick and roll avec aide et rotation",
+    "resume": "En 4 contre 4 sur demi-terrain, les deux joueurs sur l'écran et les deux joueurs côté faible coordonnent dessus/dessous, aide sur le roulement et close-out.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono"],
+    "organisation": "Sur demi-terrain, forme trois équipes de quatre joueurs (ou deux équipes de quatre avec remplaçants). L'attaque joue avec un porteur, un poseur d'écran (souvent le grand) et deux joueurs écartés sur l'aile opposée et le coin. Chaque possession dure 16 secondes. Les équipes tournent toutes les 3 possessions. Tu observes depuis la ligne médiane pour vérifier que les deux joueurs hors écran ferment bien le roulement dans la peinture et ressortent sur les passes extérieures.",
+    "deroulement": [
+      {"etape": "Mise en place à quatre", "duree_min": 2, "description": "Rappelle le rôle des deux défenseurs hors écran : fermer la peinture (tag) sur le roulement puis sortir en close-out si la balle ressort."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu 4c4 avec écrans porteurs et sans ballon libres, comptage des stops et annonces."},
+      {"etape": "Ajustement tactique", "duree_min": 2, "description": "Montre comment le défenseur le plus bas côté faible vient freiner le poseur qui roule pendant que son partenaire garde deux extérieurs en surveillance."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Reprise du jeu 4c4 avec décompte final des points défensifs et offensifs."}
+    ],
+    "consignes_coach": [
+      "Sur l'écran : annonce tôt, passe de profil dessus sur un shooteur ou vite dessous sur un dribbleur.",
+      "Défenseur le plus bas côté faible : ferme l'accès au cercle si le poseur roule dans la raquette !",
+      "Dès que la passe ressort vers le périmètre, close-out bas main haute.",
+      "Quatre joueurs qui parlent valent cinq joueurs silencieux."
+    ],
+    "regles_et_score": "Possessions de 16 secondes. Défense : +2 points par stop complet (tir raté + rebond ou perte de balle), +1 point bonus si l'écran a été franchi sans tir ouvert ni panier sur roulement du poseur grâce à l'aide côté faible. Malus : -1 point si le porteur ou le poseur marque un panier direct dans la raquette juste après un écran sans aucune aide. Attaque : 2 points par panier (3 points derrière l'arc). La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Dans au moins 70 % des pick and rolls, le défenseur du porteur reste connecté et le roulement est freiné par l'aide.",
+      "Moins de 2 paniers faciles concédés sur le roulement du poseur durant tout l'exercice.",
+      "Les close-outs après ressortie du pick and roll sont maîtrisés sans faute."
+    ],
+    "erreurs_frequentes": [
+      "Le défenseur côté faible reste collé à son coin et laisse le poseur recevoir seul sous le panneau.",
+      "Le défenseur qui passe dessous s'accroche au poseur et perd deux secondes.",
+      "Les défenseurs oublient de bloquer au rebond une fois le tir contesté."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 8 joueurs en deux équipes de quatre qui alternent toutes les 3 possessions.",
+      "plus_de_joueurs": "Passe en 5c5 avec des équipes tournantes toutes les 3 possessions."
+    },
+    "variante_plus_facile": "Interdis au porteur de refuser l'écran : il doit obligatoirement passer du côté du poseur.",
+    "variante_plus_difficile": "Autorise le porteur à refuser l'écran si son défenseur anticipe déjà de passer dessus trop tôt.",
+    "progression": "Le match à thème final met en jeu l'équipe complète à 5 contre 5 pour maîtriser tous les types d'écrans."
+  },
+  {
+    "id": "d21-e6",
+    "lesson_id": "d21",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : écrans verrouillés à cinq",
+    "resume": "Match 5 contre 5 en demi-terrain où la défense gagne des points bonus par ses annonces précoces, sa lecture dessus/dessous et ses aides sur les écrans.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chrono"],
+    "organisation": "Organise un match 5c5 sur demi-terrain en deux manches de 6 minutes, possessions de 20 secondes. Les équipes portent des chasubles contrastées ; d'éventuels remplaçants notent avec toi les annonces d'écrans et les choix dessus/dessous ou poursuite. L'attaque joue librement avec la possibilité d'utiliser écrans porteurs et écrans sans ballon. Entre les deux manches, tu animes un bilan de 2 minutes sur la voix des intérieurs et la protection de la raquette derrière les écrans.",
+    "deroulement": [
+      {"etape": "Briefing et barème écrans", "duree_min": 2, "description": "Rappelle la règle collective sur écrans (voix du défenseur du poseur, choix dessus/dessous, aide côté faible) et le barème."},
+      {"etape": "Manche 1", "duree_min": 6, "description": "Match 5c5 avec comptage en direct des stops sur écrans et des erreurs de lecture."},
+      {"etape": "Ajustement coach", "duree_min": 2, "description": "Correction collective ciblée sur la précocité des annonces ou le placement de l'aide dans la raquette."},
+      {"etape": "Manche 2", "duree_min": 6, "description": "Seconde manche avec application des corrections et rotation des remplaçants."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Décompte final, félicitations pour la communication et rappel des points à garder en match officiel."}
+    ],
+    "consignes_coach": [
+      "Intérieurs : vous êtes les yeux de vos extérieurs, annoncez chaque écran un mètre avant !",
+      "Extérieurs : bas, de profil au-dessus contre un shooteur ; vite dessous contre un non-tireur.",
+      "Sur écran sans ballon, poursuivez sur la hanche sans jamais décrocher.",
+      "Côté faible : protégez le roulement puis sortez en close-out contrôlé."
+    ],
+    "regles_et_score": "Deux manches de 6 minutes, possessions de 20 secondes. Paniers : 2 points (3 points derrière l'arc). Bonus défensifs sur écrans : +1 point pour tout écran annoncé tôt à voix haute et défendu avec le bon trajet sans choc ni tir ouvert concédé, +1 point supplémentaire si la défense réalise un stop complet sur la possession comportant au moins un écran. Malus : -1 point si un joueur est laissé libre à 3 points pour être passé dessous face à un shooteur ou si le poseur marque seul sous l'arceau sans aide. Le total cumulé désigne l'équipe gagnante.",
+    "criteres_reussite": [
+      "Au moins 75 % des écrans porteurs et sans ballon déclenchent une annonce vocale précoce.",
+      "Moins de 2 tirs ouverts concédés sur passage en dessous erroné sur l'ensemble du match.",
+      "Cohésion visible entre les deux défenseurs sur l'écran et les trois aides côté faible."
+    ],
+    "erreurs_frequentes": [
+      "Retour du silence quand les équipes fatiguent en fin de manche.",
+      "Chocs évitables dans les écrans faute de mise de profil.",
+      "Oubli de l'écran de retard au rebond après avoir bien défendu le pick and roll."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4c4 avec les mêmes règles et bonus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par tranches de 3 minutes : l'équipe en attente arbitre le thème avec toi."
+    },
+    "variante_plus_facile": "Retire les malus et récompense uniquement les écrans annoncés et stoppés proprement.",
+    "variante_plus_difficile": "Accorde +1 point bonus à l'attaque sur tout panier ou faute provoquée directement dans les 4 secondes suivant un écran.",
+    "progression": "La dernière leçon de ce module réunit toute la défense collective autour d'un levier décisif : parler tôt et précisément en défense."
+  }
+]

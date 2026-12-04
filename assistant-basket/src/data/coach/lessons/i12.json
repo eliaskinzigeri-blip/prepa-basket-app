@@ -1,0 +1,136 @@
+{
+  "id": "i12",
+  "level": "intermediaire",
+  "theme": "Écrans sans ballon",
+  "title": "Lire le défenseur sur un écran sans ballon : la méthode en trois temps",
+  "resume": "Tu donnes à ton équipe une méthode unique pour tous les écrans sans ballon : préparer, frôler, lire. Les joueurs choisissent leur sortie selon la réaction du défenseur, pas selon un schéma figé.",
+  "objectif_equipe": "À la fin, sur chaque écran sans ballon, le coupeur prépare son défenseur, frôle le poseur sans espace puis choisit curl, fade ou back-door selon la défense, pendant que le passeur lit la même chose et que les deux autres joueurs écartent le jeu.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Quel que soit le nom de l'écran sans ballon (pin-down, flare, stagger), ton équipe applique la même méthode en trois temps : piéger le défenseur avant l'écran (setup), frôler le poseur au contact (rub), puis prendre l'espace que le défenseur laisse libre. C'est l'adversaire qui dicte la sortie. Pour toi, le point clé est collectif : le coupeur, le poseur d'écran et le passeur doivent lire la même chose en même temps, et les deux autres joueurs écartent le jeu pour garder leurs défenseurs loin de l'action. Tu cesses d'enseigner des trajets par cœur pour enseigner à regarder les hanches et le regard du défenseur."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place le 1 avec le ballon à la pointe gauche, le 5 au coude droit pour poser l'écran, le 2 au bloc droit pour utiliser l'écran, le 3 au coin gauche et le 4 au coin droit. Fais travailler les trois temps un par un. D'abord le setup : deux appuis francs vers le cercle avant de repartir. Puis le rub : le coupeur frôle l'épaule du poseur, mains en cible. Enfin la lecture : un défenseur actif choisit de suivre dans le dos, de passer dessous ou de sur-jouer devant. Le poseur reste immobile jusqu'au contact, le passeur attend le regard du coupeur avant de passer."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Repère d'abord le setup : le coupeur part-il droit à vitesse constante, ou change-t-il de rythme après une feinte ? Regarde ensuite le contact avec le poseur : un espace d'un mètre annule l'écran. Observe le poseur, qui doit être arrêté avant le contact. Lis enfin la réaction du coupeur selon son défenseur : curl si le défenseur est dans son dos, fade s'il passe dessous, reject en back-door s'il sur-joue devant l'écran. Vérifie aussi que le passeur voit la même chose que le coupeur et que les deux autres joueurs ne viennent pas encombrer l'espace. Si la défense change, regarde qui attaque le mismatch."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Résume la méthode en trois mots que les joueurs peuvent dire à voix haute : prépare, frôle, lis. Dis-leur que personne ne décide de la sortie avant l'écran : c'est le défenseur qui choisit pour eux. Donne une règle simple : défenseur dans mon dos, j'enroule ; défenseur dessous, je recule derrière l'arc ; défenseur devant moi, je coupe dans son dos. Insiste sur le rythme : lent pour piéger, vite pour frôler. Fais refaire la séquence ralentie par un duo devant le groupe, puis demande aux observateurs de nommer ce que le défenseur a choisi. Cette habitude de parler du jeu accélère l'apprentissage."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 a le ballon à la pointe gauche ; le 5 descend au coude droit pour poser l'écran ; le 2 est au bloc droit ; le 3 et le 4 restent dans les coins.",
+      "defense": "D1 est sur le porteur ; D5 reste proche du 5 ; D2 suit le 2 ; D3 et D4 restent en aide côté faible.",
+      "regard_du_coach": "Le 2 prépare son défenseur par deux appuis francs vers le cercle au lieu de partir droit ; le 5 est arrêté, pieds stables."
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 2 explose et frôle l'épaule du 5, mains déjà en cible vers le 1 ; le 1 reste prêt à passer.",
+      "defense": "D2 tente de suivre et rencontre l'écran de D5 ; D5 hésite entre changer et aider.",
+      "regard_du_coach": "Aucun espace entre le 2 et le 5 ; le 2 change de rythme (lent puis explosif)."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 2 lit les hanches de D2 : curl vers la raquette si D2 est dans son dos, fade derrière l'arc s'il passe dessous. Le 1 passe dans la course ou dans la poche de tir.",
+      "defense": "D2 choisit de suivre ou de passer dessous ; D5 peut sortir en aide sur le curl ; D4 reste prêt à fermer l'aide.",
+      "regard_du_coach": "La sortie correspond au choix du défenseur, et le passeur attend le regard du coupeur."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si D2 sur-joue devant l'écran, le 2 rejette et plonge back-door vers le cercle ; si la défense change, le 5 attaque le mismatch en roulant ou en se postant.",
+      "defense": "D2 est dans le mauvais côté de l'écran ; D5 doit réagir au changement ; D1 doit lire la passe vers le cercle.",
+      "regard_du_coach": "L'équipe punit l'anticipation et ne persiste pas à sortir vers l'aile."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de lire la même chose que le coupeur : passe à terre sur le back-door, passe dans la course sur le curl, passe dans la poche de tir sur le fade.",
+    "arriere": "Demande-lui d'appliquer la méthode complète : setup, rub, puis choix de sortie selon les hanches du défenseur, et de recevoir mains prêtes.",
+    "ailier": "Demande-lui d'utiliser la même lecture sur les écrans côté faible et, quand il pose l'écran, de rester immobile pour offrir un point d'appui fiable.",
+    "ailier_fort": "Demande-lui de poser l'écran sans bouger jusqu'au contact, puis de rouler ou de décrocher vers le panier si la défense change.",
+    "pivot": "Demande-lui d'être un poseur immobile et solide, de regarder le défenseur du coupeur et de punir un changement en se postant ou en roulant au cercle."
+  },
+  "points_observation": [
+    "Le coupeur fait un setup : deux appuis francs avant d'attaquer l'écran.",
+    "Le poseur est arrêté avant le contact.",
+    "Pas d'espace entre le coupeur et le poseur au moment du rub.",
+    "La sortie (curl, fade ou back-door) correspond à la réaction du défenseur.",
+    "Le passeur attend le regard du coupeur avant de passer.",
+    "Les deux autres joueurs restent écartés et ne gênent pas l'action."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le coupeur court droit vers l'écran à vitesse constante.",
+      "cause": "Il ne pense pas à piéger son défenseur et applique un schéma appris par cœur.",
+      "correction_coach": "Demande deux appuis francs vers le cercle, puis un changement de rythme lent puis explosif, et refais la séquence."
+    },
+    {
+      "erreur": "Un espace reste entre le coupeur et le poseur.",
+      "cause": "Le coupeur contourne large par peur du contact ou le poseur bouge.",
+      "correction_coach": "Place un plot derrière le poseur et demande au coupeur de frôler son épaule ; le poseur reste immobile."
+    },
+    {
+      "erreur": "La sortie est mécanique et ne tient pas compte du défenseur.",
+      "cause": "Le coupeur ne regarde pas les hanches de son défenseur.",
+      "correction_coach": "Annonce la réaction défensive avant chaque série et demande à l'observateur de nommer la bonne sortie."
+    },
+    {
+      "erreur": "Le coupeur part avant que le poseur soit arrêté.",
+      "cause": "Mauvais timing, l'écran n'est pas encore en place.",
+      "correction_coach": "Impose un mot du poseur (« prêt ») avant que le coupeur démarre."
+    }
+  ],
+  "retenir": [
+    "Trois temps : prépare lentement, frôle vite, lis les hanches.",
+    "Défenseur dans le dos : curl ; dessous : fade ; devant : back-door.",
+    "Le coupeur ne part jamais avant que le poseur soit arrêté.",
+    "Le passeur lit la même chose que le coupeur."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un écran sans ballon, le défenseur du coupeur passe dessous l'écran. Que demandes-tu au coupeur ?",
+      "options": [
+        "Un fade derrière l'arc, mains prêtes",
+        "Un curl dans la raquette",
+        "Un back-door immédiat",
+        "Un arrêt à côté du poseur"
+      ],
+      "bonne": 0,
+      "explication": "Un défenseur qui passe dessous laisse l'espace derrière l'arc : le fade donne un tir en rythme."
+    },
+    {
+      "question": "D2 passe devant l'écran pour fermer la ligne de passe. Quelle réponse collective est la meilleure ?",
+      "options": [
+        "Le coupeur persiste à sortir vers l'aile",
+        "Le coupeur rejette l'écran et plonge back-door, le passeur sert à terre",
+        "Le poseur quitte l'écran",
+        "Le passeur lance haut dans le bras de D2"
+      ],
+      "bonne": 1,
+      "explication": "Le défenseur qui sur-joue laisse son dos ouvert : le back-door combiné à une passe à terre punit cette anticipation."
+    },
+    {
+      "question": "Depuis le banc, tu vois un coupeur frôler le poseur avec un mètre d'espace. Quelle erreur corriges-tu en premier ?",
+      "options": [
+        "Le rythme du passeur",
+        "L'écran inutile à cause du manque de contact",
+        "La position du 3 dans le coin",
+        "Le choix de l'équipe en défense"
+      ],
+      "bonne": 1,
+      "explication": "Sans contact, le défenseur reste collé au coupeur : l'écran n'a aucun effet."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre d'écrans sans ballon qui donnent un tir ouvert ou un panier.",
+    "Nombre de sorties adaptées à la réaction défensive (curl, fade ou back-door).",
+    "Nombre de pertes de balle ou de passes interceptées sur écran sans ballon."
+  ],
+  "duree_presentation_min": 10
+}

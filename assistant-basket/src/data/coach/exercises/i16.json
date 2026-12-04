@@ -1,0 +1,261 @@
+[
+  {
+    "id": "i16-e1",
+    "lesson_id": "i16",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Coupe UCLA sans défense",
+    "resume": "Les joueurs répètent le timing passe, attente de l'écran, plongée au cercle.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Un demi-terrain, deux ateliers identiques (un par panier si possible). Dans chaque atelier, trois groupes : les passeurs à l'aile droite, les poseurs d'écran au coude droit, les coupeurs en tête de raquette avec un ballon. Un plot marque le coude et un autre le bloc fort. Le coupeur passe à l'aile, attend l'arrêt du poseur, rase son épaule et plonge au bloc fort pour recevoir et finir en lay-up. Rotation : le coupeur devient passeur, le passeur poseur, le poseur coupeur. Le coach se place sous le panier et observe le contact.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Marche lente : passe, un temps d'arrêt, plongée sans ballon pour fixer le trajet de la coupe."},
+      {"etape": "Répétitions à vitesse moyenne", "duree_min": 4, "description": "Le coupeur reçoit et finit en lay-up. Le poseur reste immobile, pieds écartés, jusqu'au passage du coupeur."},
+      {"etape": "Répétitions à pleine vitesse", "duree_min": 3, "description": "Même action à pleine vitesse. Le passeur sert à terre ou lobé selon l'avance prise sur le plot."},
+      {"etape": "Changement de côté", "duree_min": 1, "description": "Refais deux passages complets côté gauche pour travailler les deux mains."}
+    ],
+    "consignes_coach": [
+      "Attends que ton partenaire soit arrêté avant de partir.",
+      "Rase son épaule, ne passe pas à un mètre.",
+      "Passeur, ne dribble pas : passe tout de suite quand le coupeur a pris un pas d'avance.",
+      "Poseur, tu es immobile, les pieds écartés."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le poseur est immobile avant le départ du coupeur sur 8 passages sur 10",
+      "Le coupeur passe à moins d'un demi-mètre de l'épaule",
+      "Au moins 6 lay-ups réussis sur 10 passages par groupe"
+    ],
+    "erreurs_frequentes": [
+      "Départ du coupeur avant l'arrêt du poseur",
+      "Passe trop haute ou trop lente qui laisse le coupeur s'arrêter",
+      "Coupeur qui s'écarte de l'écran en arrondissant sa course"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Un seul atelier avec trois joueurs qui tournent : le passeur devient poseur, le poseur devient coupeur.",
+      "plus_de_joueurs": "Ajoute un deuxième atelier côté gauche et fais courir les joueurs en attente autour du terrain en rebond."
+    },
+    "variante_plus_facile": "Le poseur marque l'écran avec un plot à la place d'un joueur.",
+    "variante_plus_difficile": "Le coupeur doit finir en lay-up main faible ou après une feinte de départ.",
+    "progression": "Dans l'exercice 2, ajoute un défenseur qui subit l'écran et oblige le coupeur à lire la défense."
+  },
+  {
+    "id": "i16-e2",
+    "lesson_id": "i16",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 2 : UCLA ou sortie au coin",
+    "resume": "Un trio attaque contre deux défenseurs et choisit entre la plongée UCLA et le dégagement au coin.",
+    "duree_min": 12,
+    "effectif": {"min": 5, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Un demi-terrain. Trois attaquants : un en tête de raquette avec la balle, un à l'aile droite, un poseur au coude droit. Deux défenseurs : un sur le passeur-coupeur et un sur le poseur. Le troisième attaquant n'a pas de défenseur au départ. Après chaque possession, les attaquants deviennent défenseurs, les défenseurs sortent, et un nouveau trio entre. Le coach se place à hauteur des lancers francs et annonce la fin de la possession.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre une coupe servie et une coupe fermée avec le dégagement vers le coin."},
+      {"etape": "Série 1 : 6 possessions", "duree_min": 4, "description": "Le défenseur du coupeur joue normalement. Les attaquants cherchent un panier avant 8 secondes."},
+      {"etape": "Série 2 : le défenseur ferme", "duree_min": 4, "description": "Le défenseur du coupeur essaie de fermer l'axe. L'attaque doit libérer la raquette au coin."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Le groupe cite ce qui a marché et ce qu'il garde."}
+    ],
+    "consignes_coach": [
+      "Passe à l'aile, puis attends l'arrêt de l'écran.",
+      "Coupe fermée, tu files au coin tout de suite.",
+      "Le passeur ne dribble pas avant d'avoir regardé la plongée.",
+      "Défenseurs, parlez : annoncez l'écran."
+    ],
+    "regles_et_score": "Chaque possession dure 8 secondes maximum. Un panier sur la coupe UCLA vaut 2 points pour l'attaque, un panier après sortie au coin vaut 3 points. Le défenseur marque 1 point s'il récupère la balle ou provoque un tir raté. Le premier groupe à 10 points gagne la manche. Une perte de balle ou un coupeur qui part avant l'arrêt de l'écran donne 1 point aux défenseurs.",
+    "criteres_reussite": [
+      "Au moins 4 possessions sur 6 se terminent par un tir ouvert",
+      "Aucun départ avant l'arrêt de l'écran lors de la série 2",
+      "Le coupeur libère la raquette en moins de 2 secondes quand la coupe est fermée"
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur reste dans la raquette après la coupe fermée",
+      "Le passeur dribble au lieu de passer à la plongée",
+      "Le poseur bouge au moment du passage"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 1 : le passeur et le poseur contre un seul défenseur sur le coupeur.",
+      "plus_de_joueurs": "Utilise les deux paniers avec deux trios en parallèle."
+    },
+    "variante_plus_facile": "Le défenseur du coupeur reste passif et ne ferme pas l'axe.",
+    "variante_plus_difficile": "Réduis la possession à 6 secondes et ajoute un 4e attaquant au coin gauche.",
+    "progression": "Dans l'exercice 3, tu ajoutes le split cut à la suite de la coupe fermée."
+  },
+  {
+    "id": "i16-e3",
+    "lesson_id": "i16",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "UCLA puis split cut en 4 contre 4",
+    "resume": "L'équipe enchaîne la coupe UCLA fermée et le split cut avec lecture suit ou change.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Un demi-terrain avec quatre attaquants et quatre défenseurs : un meneur en tête, un arrière à l'aile droite, un pivot au coude droit, un ailier au côté faible. Les défenseurs jouent en individuelle. Le coach indique à voix haute avant chaque possession ce que doit faire la défense sur le split cut : « suit » ou « change ». Les attaquants lisent et réagissent. Après quatre possessions, les attaquants deviennent défenseurs. Les joueurs en attente tiennent les chasubles et comptent les réussites.",
+    "deroulement": [
+      {"etape": "Rappel du schéma", "duree_min": 2, "description": "Montre l'enchaînement complet sans défense : UCLA, sortie au coin, passe au poste, split cut."},
+      {"etape": "Défense qui suit", "duree_min": 4, "description": "Les défenseurs suivent derrière l'écran. L'attaque cherche le tir en flare."},
+      {"etape": "Défense qui change", "duree_min": 4, "description": "Les défenseurs changent. L'attaque cherche le slip vers le cercle."},
+      {"etape": "Choix libre", "duree_min": 4, "description": "Tu ne dis plus rien : les défenseurs choisissent, les attaquants lisent."}
+    ],
+    "consignes_coach": [
+      "Défense qui suit, tu sors en flare.",
+      "Défense qui change, tu glisses au cercle.",
+      "Pose un vrai écran avant de feinter.",
+      "Le pivot, regarde les deux joueurs en même temps."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Au moins 5 lectures correctes sur 8 possessions en choix libre",
+      "Les deux joueurs du split cut partent en sens opposés à chaque fois",
+      "Le pivot reçoit face au jeu sur au moins 6 possessions sur 8"
+    ],
+    "erreurs_frequentes": [
+      "Écran mou ou sans contact",
+      "Les deux joueurs vont du même côté",
+      "Le poseur reste figé quand la défense change"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 avec le meneur, l'arrière et le pivot uniquement.",
+      "plus_de_joueurs": "Fais deux groupes de 4 contre 4 sur deux paniers et fais tourner les observateurs."
+    },
+    "variante_plus_facile": "Annonce la défense avant chaque possession pendant tout l'exercice.",
+    "variante_plus_difficile": "Les défenseurs peuvent aussi fermer la plongée au début, ce qui oblige à lire trois choix.",
+    "progression": "Dans l'exercice 4, tu passes en jeu libre avec des points pour la coupe et le split cut."
+  },
+  {
+    "id": "i16-e4",
+    "lesson_id": "i16",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : points pour la coupe et le slip",
+    "resume": "Jeu à quatre où l'attaque marque davantage si elle utilise UCLA, flare ou slip.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Un demi-terrain en 4 contre 4. Les équipes alternent attaque et défense : l'équipe qui perd la balle ou qui concède un panier passe en défense. Les joueurs en attente attendent sur la touche avec un ballon pour relancer immédiatement. Chaque équipe a un pivot désigné qui peut poser l'écran. Le coach compte les points à voix haute et fait des arrêts rapides de 15 secondes pour corriger un point précis. Tous les joueurs doivent toucher la balle avant le tir.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Deux possessions d'essai sans score pour rappeler les mots UCLA, flare, slip."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 4 contre 4 avec le barème de points. L'équipe qui atteint 8 points gagne."},
+      {"etape": "Arrêt coach", "duree_min": 2, "description": "Rappel d'un seul point d'amélioration, choisi par toi."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Même jeu, les équipes se mélangent à moitié."}
+    ],
+    "consignes_coach": [
+      "Après chaque passe, tu bouges : coupe, écran ou écart.",
+      "Écran posé, tu attends son arrêt avant de plonger.",
+      "Si la défense change, glisse au cercle.",
+      "Parlez : annoncez l'action que vous jouez."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier après une coupe UCLA : 3 points. Panier de flare à 3 points ou lay-up après un slip : 3 points. Panier sans écran ni coupe avant le tir : 0 point (le tir compte pas). Un tir sans que le ballon ait changé de mains trois fois : annulé. Une défense qui récupère la balle marque 1 point. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Chaque équipe réussit au moins 2 actions UCLA ou slip",
+      "Moins de 3 paniers à 1 point par équipe",
+      "Le pivot pose au moins 4 écrans avec contact"
+    ],
+    "erreurs_frequentes": [
+      "Tir précipité sans action collective",
+      "Joueurs immobiles après la passe",
+      "Coupeur qui part avant l'arrêt de l'écran"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 et réduis la cible à 8 points.",
+      "plus_de_joueurs": "Utilise un second demi-terrain et fais tourner les gagnants sur le terrain voisin."
+    },
+    "variante_plus_facile": "Donne 2 points au panier simple à la place de 1 pour garder le rythme.",
+    "variante_plus_difficile": "Ajoute un défenseur supplémentaire qui joue en aide côté faible.",
+    "progression": "Dans l'exercice 5, tu passes à un 5 contre 5 avec contrainte et une consigne de lecture."
+  },
+  {
+    "id": "i16-e5",
+    "lesson_id": "i16",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : trois passes puis action",
+    "resume": "Jeu à cinq où l'attaque doit jouer une coupe UCLA ou un split cut avant de tirer.",
+    "duree_min": 16,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U15", "U18", "Seniors", "U13"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Un demi-terrain en 5 contre 5. Une équipe attaque avec un meneur, un arrière, un ailier, un ailier fort et un pivot ; l'autre défend en individuelle. Les équipes changent de rôle après chaque panier ou chaque récupération. Les joueurs en attente se placent derrière la ligne de fond avec un ballon. Un assistant ou un joueur remplaçant compte les actions réussies. Tu observes depuis le haut du terrain et tu arrêtes le jeu pour une correction courte quand une erreur se répète.",
+    "deroulement": [
+      {"etape": "Rappel", "duree_min": 2, "description": "Revois ensemble le schéma complet UCLA puis split cut, avec les rôles des cinq postes."},
+      {"etape": "Manche 1", "duree_min": 6, "description": "Jeu à 5 contre 5. L'équipe doit jouer une coupe UCLA ou un split cut avant le tir."},
+      {"etape": "Correction collective", "duree_min": 2, "description": "Arrêt et rappel d'un point précis."},
+      {"etape": "Manche 2", "duree_min": 6, "description": "Mêmes règles. Les équipes sont rééquilibrées."}
+    ],
+    "consignes_coach": [
+      "Pas de tir sans avoir joué UCLA ou split cut.",
+      "Écartez le côté faible pour punir l'aide.",
+      "Après la passe au poste, deux joueurs se croisent immédiatement.",
+      "Défenseurs, choisissez : suivez ou changez, mais décidez ensemble."
+    ],
+    "regles_et_score": "L'attaque doit jouer une coupe UCLA ou un split cut avant de tirer, sinon le panier est annulé. Panier marqué sur coupe UCLA : 2 points. Panier ou tir ouvert de flare réussi : 3 points. Slip converti en lay-up : 3 points. Perte de balle de l'attaque : 1 point pour la défense. Chaque stop défensif (récupération ou tir raté contesté) vaut 1 point. La première équipe à 15 points gagne la manche. En cas d'égalité, la prochaine action utile gagne.",
+    "criteres_reussite": [
+      "Chaque équipe joue au moins 6 coupes UCLA ou split cuts par manche",
+      "Moins de 3 pertes de balle par équipe et par manche",
+      "Le côté faible reste écarté sur au moins 80 % des actions"
+    ],
+    "erreurs_frequentes": [
+      "L'attaque oublie le split cut après la coupe fermée",
+      "Les 3 joueurs côté faible se rapprochent du ballon",
+      "La défense change sans parler"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 sans l'ailier fort.",
+      "plus_de_joueurs": "Fais deux terrains en parallèle ou ajoute un joker offensif sur un seul panier."
+    },
+    "variante_plus_facile": "Autorise un tir libre après deux passes si le jeu bloque.",
+    "variante_plus_difficile": "La défense peut changer à tout moment et l'attaque doit marquer en moins de 12 secondes.",
+    "progression": "Dans l'exercice 6, tu transformes ces actions en match à thème avec un barème plus complet."
+  },
+  {
+    "id": "i16-e6",
+    "lesson_id": "i16",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : UCLA et split cut",
+    "resume": "Match 5 contre 5 où le barème récompense la coupe UCLA, le flare et le slip.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Un match 5 contre 5 sur demi-terrain, ou sur terrain entier si l'espace le permet. Deux équipes équilibrées de cinq joueurs, avec les remplaçants qui tournent toutes les 4 minutes. Chaque équipe garde ses rôles : meneur, arrière, ailier, ailier fort, pivot. Un arbitre (toi ou un assistant) valide les actions thématiques. Tu observes depuis la touche et tu notes les actions sur une feuille. Après chaque période, les équipes se retrouvent 1 minute pour choisir leur plan.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Explique le barème et rappelle les mots clés : UCLA, flare, slip."},
+      {"etape": "Période 1", "duree_min": 7, "description": "Match avec le barème. Pas d'arrêt sauf blessure."},
+      {"etape": "Pause tactique", "duree_min": 2, "description": "Chaque équipe choisit une action à améliorer, sous ton regard."},
+      {"etape": "Période 2", "duree_min": 7, "description": "Même barème, les équipes inversent les côtés."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Compte des actions et félicitations pour le jeu collectif."}
+    ],
+    "consignes_coach": [
+      "Je veux voir la coupe UCLA au moins deux fois par minute.",
+      "Après la passe au poste, croisez-vous tout de suite.",
+      "Pas d'isolation : si personne n'a coupé ou posé d'écran, c'est zéro point.",
+      "Si on vous ferme la coupe, sortez au coin et rejouez."
+    ],
+    "regles_et_score": "Match 5 contre 5 en deux périodes de 7 minutes. Panier normal : 1 point. Panier sur coupe UCLA servie : 4 points. Panier de flare à 3 points après split cut : 4 points. Lay-up après slip : 4 points. Coupe fermée suivie d'un split cut réussi (panier ou tir ouvert) : 1 point bonus. Panier sans coupe ni écran avant le tir : 0 point. Une perte de balle : 1 point pour l'adversaire. Chaque équipe a droit à trois possessions libres par période où le barème normal s'applique. L'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Chaque équipe marque au moins 8 points sur des actions thématiques",
+      "Moins de 5 paniers à 0 point par équipe",
+      "L'équipe lit correctement suit ou change sur au moins 2 actions sur 3"
+    ],
+    "erreurs_frequentes": [
+      "Isolation et dribbles sans coupe ni écran",
+      "Poseur d'écran figé après un changement défensif",
+      "Côté faible rapproché du ballon et raquette encombrée"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 et enlève le bonus de la coupe fermée.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : le perdant sort, le suivant entre."
+    },
+    "variante_plus_facile": "Donne 2 possessions libres supplémentaires par période.",
+    "variante_plus_difficile": "Réduis le temps de possession à 14 secondes et supprime les possessions libres.",
+    "progression": "À la fin, compare les actions de ce match avec celles du match de la semaine suivante pour mesurer la progression."
+  }
+]

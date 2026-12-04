@@ -1,0 +1,136 @@
+{
+  "id": "d24",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Maîtriser les chronomètres FIBA (24 s, 14 s, 8 s, 5 s) et le pied de pivot",
+  "resume": "Tu fais travailler à toute l'équipe la gestion collective des délais FIBA (24 s, 14 s après rebond offensif, 8 s en zone avant, 5 s sous pression ou sur remise en jeu) et la règle du pied de pivot.",
+  "objectif_equipe": "En 5c5, l'équipe franchit la ligne médiane en moins de 8 secondes face à la pression, se démarque sous 5 secondes sur remise en jeu ou marquage serré, connaît le temps restant après un rebond offensif (14 s) et déclenche un tir avant la fin des 24 secondes.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Chez les U13 et U15, beaucoup de possessions sont perdues non pas par maladresse technique, mais par méconnaissance des quatre chronomètres FIBA : 24 secondes, 14 secondes, 8 secondes et 5 secondes. En tant que coach, tu ne veux pas que ces règles restent de simples lignes du règlement : elles doivent devenir des repères tactiques partagés par les cinq joueurs. Quand toute l'équipe connaît les délais, elle évite les violations gratuites sous pression et sait au contraire provoquer ces pertes de balle quand elle défend. Ce travail lie directement la règle au jeu collectif : démarquage sur remise en jeu, aides au meneur pour passer la ligne médiane et création d'un tir propre en fin d'horloge."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise des situations dynamiques avec décompte sonore du banc ou d'un assistant. Commence sur demi-terrain avec une règle stricte de 5 secondes pour libérer un porteur étroitement marqué à moins d'un mètre et pour exécuter les remises en jeu, en insistant sur le départ en dribble : lâcher la balle avant de décoller le pied de pivot. Passe ensuite sur tout-terrain ou demi-terrain étendu pour travailler la traversée de la ligne médiane en moins de 8 secondes, avec deux aides extérieures qui viennent en V. Termine par des séquences de 24 secondes incluant un rebond offensif remis à 14 secondes pour apprendre à réorganiser l'attaque vite."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Écoute autant que tu regardes. Observe d'abord si les joueurs sans ballon viennent activement aider le porteur dès qu'il est compté 5 secondes ou bloqué en zone arrière avant les 8 secondes. Sur la ligne médiane, vérifie un détail précis : en dribble, les deux pieds et le ballon doivent être entièrement en contact avec la zone avant. Sur les départs depuis l'aile en triple menace, surveille le pied de pivot : le joueur décolle-t-il son talon avant de poser le ballon au sol sous pression ? Enfin, après un rebond offensif sur un tir qui a touché l'anneau, vérifie que toute l'équipe annonce et joue 14 secondes, sans croire qu'elle dispose à nouveau de 24 secondes."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne aux jeunes des repères concrets qu'ils peuvent retenir immédiatement en match. Résume les quatre délais par une phrase courte : « 5 pour sortir la balle, 8 pour passer le milieu, 14 après rebond sur l'anneau, 24 pour toucher le cercle. » Explique que le porteur sous pression ne doit jamais lutter seul : dès que l'arbitre tend le bras pour compter cinq secondes, c'est le signal pour ses quatre partenaires d'offrir une passe simple. Pour éviter le marcher au départ, fais répéter la règle d'or : « La balle touche le sol avant que le pied ne bouge. » Quand c'est vous qui défendez, montre-leur comment utiliser ces chronos pour pousser l'adversaire à la faute."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Remise en jeu en touche en zone arrière par 4, avec 5 secondes pour passer. 1 se démarque dans l'axe arrière, 2 et 3 proposent des angles côté touche, 5 reste en sécurité vers la ligne médiane.",
+      "defense": "D4 gêne la remise en jeu à un mètre. D1 presse le receveur, D2 et D3 coupent les lignes de passe directes, D5 surveille la passe longue.",
+      "regard_du_coach": "4 passe en moins de 5 secondes grâce aux démarquages en V de 1 et 2, sans paniquer ni jeter le ballon."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 reçoit et remonte vers la ligne médiane (délai de 8 secondes). 2 monte côté droit en zone avant pour offrir une passe, 3 coupe côté gauche, 4 suit en soutien, 5 s'ancre à l'intérieur.",
+      "defense": "D1 oriente 1 vers la ligne de touche pour ralentir sa progression. D2 anticipe devant 2 près de la ligne médiane pour provoquer la violation des 8 secondes.",
+      "regard_du_coach": "1 fait entrer le ballon en zone avant (deux pieds et balle passés en dribble, ou passe à 2 qui a déjà ses deux pieds en zone avant) avant la 8e seconde."
+    },
+    {
+      "temps": "3",
+      "attaque": "En zone avant, 2 reçoit à l'aile droite en triple menace. 1 coupe à l'opposé, 3 est dans le coin gauche, 4 au coude gauche, 5 prend position au bloc gauche.",
+      "defense": "D2 colle 2 à moins d'un mètre pour déclencher le décompte des 5 secondes. D1, D3, D4 et D5 ferment les passes faciles.",
+      "regard_du_coach": "2 garde son pied de pivot ancré, lâche le ballon au sol avant de lever le pied s'il dribble, ou trouve 1 ou 5 avant la 5e seconde."
+    },
+    {
+      "temps": "4",
+      "attaque": "Un tir de 3 touche l'anneau et 5 capte le rebond offensif. L'horloge repart à 14 secondes. 1 et 2 s'écartent immédiatement derrière l'arc pour relancer, 4 coupe au cercle.",
+      "defense": "D5 conteste la seconde chance, D1 et D2 se replacent vite sur les extérieurs, D3 et D4 protègent la raquette en connaissant le chrono réduit à 14 secondes.",
+      "regard_du_coach": "Aucun attaquant ne traîne : toute l'équipe joue vite pour obtenir un tir sur l'anneau avant la fin des 14 secondes."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'être le gardien des chronomètres : il traverse la ligne médiane sous 8 secondes, annonce à voix haute le temps restant aux 24 secondes ou aux 14 secondes après rebond, et dirige le tempo.",
+    "arriere": "Demande au 2 d'offrir un appui systématique en zone avant pour aider le meneur à battre les 8 secondes, et de lâcher le ballon avant son pied de pivot quand il est collé sous 5 secondes.",
+    "ailier": "Demande au 3 de se démarquer franchement sur chaque remise en jeu (délai de 5 secondes) et de rester prêt à prendre un tir propre quand il reste moins de cinq secondes à l'horloge.",
+    "ailier_fort": "Demande au 4 d'exécuter des remises en jeu rapides et sûres sous 5 secondes, puis de lire l'horloge lorsqu'il est dans la raquette pour attaquer ou ressortir sans attendre la sirène.",
+    "pivot": "Demande au 5 de crier « 14 ! » ou d'écarter tout de suite après un rebond offensif si le tir a touché l'anneau, et d'être un point d'appui fiable quand un extérieur est compté 5 secondes."
+  },
+  "points_observation": [
+    "Sur remise en jeu, les quatre receveurs se démarquent dès que le ballon est pris en main (passe sous 5 s).",
+    "Sous pression tout-terrain, le ballon entre complètement en zone avant avant la 8e seconde.",
+    "En dribble à la ligne médiane, les deux pieds et le ballon franchissent la ligne sans hésitation.",
+    "Face à un défenseur à moins d'un mètre, le porteur agit sous 5 secondes sans lever son pied de pivot avant le dribble.",
+    "Après un rebond offensif sur l'anneau, l'équipe sait qu'il reste 14 secondes et relance immédiatement.",
+    "En défense, les joueurs ferment la ligne médiane et collent le porteur arrêté pour provoquer les 8 s ou 5 s."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le joueur décolle son pied de pivot une fraction de seconde avant de lâcher le ballon au premier dribble.",
+      "cause": "Sous la pression des 5 secondes, ses jambes réagissent plus vite que ses mains.",
+      "correction_coach": "Fais travailler le départ en dribble face à un défenseur collé à moins d'un mètre en imposant un bruit sec du rebond avant tout mouvement du pied arrière."
+    },
+    {
+      "erreur": "Le porteur chevauche la ligne médiane ou reste trop longtemps en zone arrière jusqu'à la violation des 8 secondes.",
+      "cause": "Il dribble sur place face à la pression tandis que ses coéquipiers restent immobiles trop loin.",
+      "correction_coach": "Demande aux deux ailiers de revenir en V juste après la ligne médiane et compte à voix haute « 4, 5, 6… » à l'entraînement."
+    },
+    {
+      "erreur": "Les joueurs croient disposer de 24 secondes après un rebond offensif et laissent sonner l'horloge.",
+      "cause": "Ils ne distinguent pas la remise à zéro à 14 secondes du chrono initial de 24 secondes.",
+      "correction_coach": "Pendant les oppositions, fais annoncer à voix haute « 14 secondes ! » par toute l'équipe dès qu'un rebond offensif est capté après un tir sur l'anneau."
+    },
+    {
+      "erreur": "Lorsqu'un porteur est bloqué à moins d'un mètre, les quatre autres attaquants le regardent sans bouger.",
+      "cause": "Ils pensent que le duel à 5 secondes ne concerne que le joueur qui a le ballon.",
+      "correction_coach": "Installe la règle collective : dès que le coach lève cinq doigts, deux partenaires doivent couper ou venir à angle court sous deux secondes."
+    }
+  ],
+  "retenir": [
+    "24 s pour tirer sur l'anneau ; 14 s après un rebond offensif sur l'anneau.",
+    "8 s pour entrer en zone avant (en dribble : balle et deux pieds passés).",
+    "5 s sur remise en jeu, lancer franc ou porteur arrêté marqué à moins d'un mètre.",
+    "Pour démarrer sans marcher, lâche toujours le ballon avant de lever le pied de pivot."
+  ],
+  "quiz": [
+    {
+      "question": "Il reste 18 secondes à l'horloge quand ton ailier tire ; le ballon touche l'anneau et ton pivot prend le rebond offensif. Que cries-tu depuis le banc ?",
+      "options": [
+        "« Prenez votre temps, on a 24 secondes ! »",
+        "« Attention, il ne reste que 18 secondes ! »",
+        "« On joue vite, l'horloge est remise à 14 secondes ! »",
+        "« Sortez derrière le milieu de terrain pour relancer ! »"
+      ],
+      "bonne": 2,
+      "explication": "En règles FIBA, un rebond offensif capté après un tir ayant touché l'anneau réinitialise toujours l'horloge des tirs à 14 secondes, même s'il restait plus de temps avant le tir."
+    },
+    {
+      "question": "Ton meneur remonte la balle en dribble à l'approche de la ligne médiane à la 7e seconde. À quel moment les 8 secondes sont-elles validées ?",
+      "options": [
+        "Dès que le ballon seul a franchi la ligne médiane",
+        "Dès qu'un seul pied du dribbleur a touché la zone avant",
+        "Lorsque le ballon et les deux pieds du dribbleur sont entièrement en contact avec la zone avant",
+        "Uniquement lorsque le meneur arrive à la ligne des trois points"
+      ],
+      "bonne": 2,
+      "explication": "En dribble, le ballon et les deux pieds du porteur doivent être entièrement en contact avec la zone avant. En passe, il suffit que la balle touche la zone avant ou un partenaire qui y a déjà ses deux pieds."
+    },
+    {
+      "question": "Ton arrière reçoit sur l'aile et reste arrêté pendant qu'un défenseur le colle à moins d'un mètre. Que doit faire l'équipe ?",
+      "options": [
+        "Attendre qu'il gagne son 1c1 seul sans bouger",
+        "Deux partenaires proposent une passe rapide et le porteur agit sous 5 secondes en gardant son pied de pivot ancré avant de lâcher la balle",
+        "Prendre un temps-mort automatique à chaque pression",
+        "Lui demander de lever son pied de pivot pour prendre de l'élan avant de dribbler"
+      ],
+      "bonne": 1,
+      "explication": "Étroitement marqué à moins d'un mètre sans dribbler, il dispose de 5 secondes pour passer, tirer ou dribbler en lâchant le ballon avant de décoller le pied de pivot ; les coéquipiers doivent lui offrir des angles de passe."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de violations de 5 secondes (remise en jeu ou porteur collé), de 8 secondes, de 24/14 secondes ou de marcher au départ en dribble.",
+    "Nombre de fois où les partenaires viennent en aide (V-cut en zone avant ou coupe d'appui) dans les 2 secondes quand un coéquipier est pressé.",
+    "Nombre de violations des 8 secondes ou des 5 secondes provoquées par notre défense collective."
+  ],
+  "duree_presentation_min": 10
+}

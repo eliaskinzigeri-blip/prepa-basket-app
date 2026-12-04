@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 1 en haut qui passe à 2 sur l'aile droite, pendant que 3 tient le coin droit sous la surveillance de D3. Tu demandes à 2 de s'arrêter fléchi en triple menace dès la réception, ballon protégé dans sa poche de tir. Face au cercle, 2 garde ses trois options libres devant D2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Ici, 2 a la balle sur l'aile droite et tu vois D2 rester loin dans la raquette pour protéger le cercle, tandis que 1 et 3 fixent D1 et D3. Tu veux que 2 profite de cet espace : pieds orientés vers le panier, il déclenche un catch-and-shoot rapide avant que D2 ne sorte."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Cette fois, D2 sort tout près sur 2 pour l'empêcher de tirer, alors que 1 reste au sommet et 3 au coin droit face à D1 et D3. Tu demandes à 2 d'exécuter un jab step vif vers l'appui de D2 ou un sweep bas pour protéger la balle, puis d'attaquer l'espace en dribble vers la raquette."
+    },
+    {
+      "type": "role",
+      "texte": "Après avoir débordé D2 en dribble, 2 fixe D3 qui vient aider côté fort, tandis que 1 maintient D1 en haut. Tu demandes à 2 de garder la tête levée pour lire la rotation, et à 3 de rester prêt derrière l'arc afin de recevoir la passe dès que D3 quitte le coin."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 2 pose un dribble réflexe tête baissée dès la réception sur l'aile, grillant sa triple menace, pendant que 1 et 3 restent statiques. Il fonce droit dans D2 sans voir D3 prêt à aider. Depuis le banc, exige un arrêt fléchi et une lecture préalable avant tout dribble."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe sur l'aile : dès la passe de 1, 2 s'arrête équilibré dans sa poche de tir avant de dribbler. Rappelle-leur la lecture simple : espace devant D2 égale tir, pression de D2 égale dribble après jab step, et aide de D3 côté fort égale passe immédiate vers 3."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "triple menace",
+      "situation": "En match, le meneur sert l'ailier sur l'aile gauche, qui s'arrête net genoux fléchis, ballon contre la hanche, sans poser de dribble. Comme le défenseur recule d'un demi-pas par crainte du tir, demande à ton joueur d'exploiter cette triple menace pour armer aussitôt un tir ouvert."
+    },
+    {
+      "mot": "poche de tir",
+      "situation": "Sur une passe rapide dans le coin droit face à un défenseur lancé, l'ailier doit descendre la balle dans sa poche de tir, coudes serrés et loin des mains adverses. Depuis le banc, exige cette base stable pour enchaîner une feinte de tir puis un départ en dribble vers la raquette."
+    },
+    {
+      "mot": "jab step",
+      "situation": "Lorsqu'un attaquant reçoit la balle sur l'aile droite face à un défenseur collé très près, fais-lui lancer un jab step sec vers l'appui avant adverse sans lever le pied de pivot. Dès que le défenseur recule pour protéger la pénétration, donne la consigne de monter immédiatement au tir."
+    },
+    {
+      "mot": "sweep",
+      "situation": "Si ton ailier reçoit le ballon à gauche et que son vis-à-vis tente de le voler côté droit, demande-lui de rester fléchi et d'exécuter un sweep vif au ras des genoux jusqu'à sa hanche gauche. Insiste sur cette protection basse pour libérer l'angle d'attaque vers la ligne de fond."
+    },
+    {
+      "mot": "côté fort",
+      "situation": "Quand le meneur sert l'aile droite, toute l'action bascule côté fort et le défenseur du coin vient fermer le couloir de pénétration. Demande au porteur de garder la tête haute pour renverser vite la balle vers un coéquipier libre à l'opposé."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "Lorsque le pivot fixe la défense dans la raquette et ressort une passe dans le coin gauche, le défenseur du shooteur reste souvent bloqué à deux mètres pour aider. Rappelle à ton tireur de préparer ses pieds vers le panier et de garder la balle haute pour déclencher son catch-and-shoot avant le retour défensif."
+    }
+  ]
+}

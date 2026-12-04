@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d18-e1",
+    "lesson_id": "d18",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Aider, crier, ressortir : le parcours à deux défenseurs",
+    "resume": "Deux défenseurs répètent l'aide franche dans la raquette puis le sprint de récupération vers un passeur extérieur sans dribble libre.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place trois attaquants fixes avec un ballon au sommet, un passeur à l'aile droite et un passeur dans le coin droit. Deux défenseurs démarrent en posture ouverte : l'un au sommet devant le porteur, l'autre un pied dans la raquette côté aide. Le reste du groupe attend derrière la ligne de fond et tourne toutes les 3 répétitions. Au signal, le porteur fait deux dribbles prévus vers le coude gauche, le défenseur côté aide ferme le plot central puis ressort vers son joueur après la passe. Tu te places sous le panier pour vérifier le timing.",
+    "deroulement": [
+      {"etape": "Mise en place du geste", "duree_min": 2, "description": "Montre le déplacement vers le plot d'aide au milieu de la raquette, le cri « Aide ! », puis le sprint de retour."},
+      {"etape": "Aide franche et récupération directe", "duree_min": 3, "description": "Le porteur ressort la balle dans le coin ; le défenseur qui a aidé sprinte aussitôt contester devant le receveur."},
+      {"etape": "Enchaînement avec feinte d'aide", "duree_min": 3, "description": "Le défenseur à une passe sur l'aile exécute une feinte d'aide d'un pas agressif avant de revenir sur son joueur."}
+    ],
+    "consignes_coach": [
+      "Arrive au plot dans la raquette avant que le porteur ne pose son deuxième dribble.",
+      "Crie « Aide ! » assez fort pour que je t'entende depuis le milieu du terrain.",
+      "Dès que la passe ressortie quitte ses mains, sprinte vers ton joueur sans regarder en arrière.",
+      "Sur la feinte d'aide, un pas court et explosif, puis tu reviens aussitôt."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le défenseur d'aide atteint la peinture avant le porteur sur au moins 8 passages sur 10.",
+      "Le cri « Aide ! » est audible à chaque intervention.",
+      "Le sprint de récupération démarre avant que la balle n'arrive dans le coin."
+    ],
+    "erreurs_frequentes": [
+      "Attendre que le porteur soit déjà dans la peinture pour quitter le plot d'aide.",
+      "Rester planté au milieu de la raquette après la passe ressortie.",
+      "Aller trop loin sur la feinte d'aide et oublier son shooteur à une passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise deux attaquants fixes et deux défenseurs qui tournent avec deux remplaçants derrière la ligne de fond.",
+      "plus_de_joueurs": "Installe deux groupes symétriques, un à gauche et un à droite sur deux paniers, avec un passeur commun."
+    },
+    "variante_plus_facile": "Annonce à voix haute « Maintenant ! » pour déclencher l'aide puis « Ressors ! » au moment de la passe.",
+    "variante_plus_difficile": "Le porteur choisit librement de passer dans le coin ou à l'aile pour obliger les deux défenseurs à lire la passe.",
+    "progression": "L'exercice suivant passe en 2c2 réel où un défenseur est volontairement en retard pour déclencher l'aide."
+  },
+  {
+    "id": "d18-e2",
+    "lesson_id": "d18",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 départ décalé : stopper tôt puis récupérer",
+    "resume": "Un premier défenseur part avec un temps de retard pour obliger son partenaire à effectuer une aide franche suivie d'une récupération.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place un attaquant avec ballon au sommet et un second attaquant dans le coin droit (ou sur l'aile droite). Le premier défenseur touche d'abord un plot placé à un mètre derrière l'attaquant du sommet avant de revenir ; le second défenseur est placé un pied dans la raquette. Les autres paires attendent au rond central et entrent toutes les 3 possessions. Dès le sifflet, le porteur attaque la raquette et le second défenseur doit fermer l'accès avant la passe vers le coin. Tu te places sur la ligne de fond.",
+    "deroulement": [
+      {"etape": "Explication du départ décalé", "duree_min": 2, "description": "Montre pourquoi D1 en retard oblige D2 à stopper le porteur avant la zone réservée."},
+      {"etape": "Jeu avec récupération simple", "duree_min": 4, "description": "D2 arrête le porteur puis D1 ou D2 reprend le tireur sur la passe ressortie selon le cri « Aide ! »."},
+      {"etape": "Jeu avec attaque libre du second attaquant", "duree_min": 4, "description": "Le receveur dans le coin peut tirer ou attaquer la récupération ; la paire défend jusqu'au rebond."}
+    ],
+    "consignes_coach": [
+      "Premier défenseur : touche ton plot et reviens à fond, ne lâche jamais la poursuite.",
+      "Défenseur d'aide : arrête le dribbleur tôt avec tes bras hauts et crie « Aide ! ».",
+      "Dès la passe ressortie, décidez à la voix qui prend le tireur et qui reprend le passeur.",
+      "Finissez l'action par le rebond défensif."
+    ],
+    "regles_et_score": "Chaque paire joue 4 séquences en défense. La défense marque 2 points pour un stop (tir manqué + rebond ou balle perdue), +1 point bonus si la pénétration a été stoppée hors de la zone réservée grâce au cri « Aide ! ». L'attaque marque 2 points sur panier et 1 point sur lancer franc obtenu. La paire au meilleur score après deux passages gagne.",
+    "criteres_reussite": [
+      "Au moins 3 pénétrations sur 4 sont stoppées avant la zone réservée.",
+      "Le tir du coin après passe ressortie est contesté dans au moins 75 % des séquences.",
+      "Aucune hésitation silencieuse entre les deux défenseurs après la passe."
+    ],
+    "erreurs_frequentes": [
+      "Le second défenseur reste dans le coin par peur de laisser un tir à trois points.",
+      "Les deux défenseurs courent sur le coin après la passe et oublient le premier attaquant.",
+      "Le premier défenseur s'arrête de courir dès qu'il est dépassé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 6 joueurs avec une paire qui attaque, une qui défend et une qui récupère.",
+      "plus_de_joueurs": "Ouvre un second terrain sur le panier opposé avec la même configuration."
+    },
+    "variante_plus_facile": "Limite le second attaquant à un tir sans dribble après la passe ressortie.",
+    "variante_plus_difficile": "Place le second attaquant sur l'aile et autorise-le à couper dans le dos si le défenseur d'aide le perd de vue.",
+    "progression": "L'exercice suivant ajoute un troisième attaquant pour introduire la feinte d'aide côté fort et la rotation à trois."
+  },
+  {
+    "id": "d18-e3",
+    "lesson_id": "d18",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 avec extra pass : feinte d'aide ou aide et rotation",
+    "resume": "Trois défenseurs lisent une pénétration depuis le sommet pour choisir entre feinte d'aide côté fort et aide franche avec rotation sur la passe supplémentaire.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Place trois attaquants sur demi-terrain : meneur au sommet, arrière sur l'aile droite et ailier dans le coin droit (ou gauche). Les trois défenseurs se placent face à eux, le défenseur du coin ayant un pied dans la raquette. Les autres équipes de trois attendent derrière la ligne de fond et remplacent la défense après 3 possessions. Au signal, le meneur déborde son défenseur vers le milieu. Tu arbitres le placement depuis la ligne médiane pour vérifier la feinte d'aide de l'aile et la rotation du coin.",
+    "deroulement": [
+      {"etape": "Lecture feinte d'aide contre aide franche", "duree_min": 3, "description": "Montre comment D2 à une passe fait une feinte d'aide tandis que D3 depuis le coin fait l'aide franche."},
+      {"etape": "Travail sur la passe supplémentaire", "duree_min": 4, "description": "L'attaque cherche systématiquement l'extra pass coin vers aile ; D2 et D1 doivent couvrir et récupérer."},
+      {"etape": "Lecture libre sur 12 secondes", "duree_min": 5, "description": "Le porteur choisit d'attaquer à droite ou à gauche ; la défense enchaîne feinte d'aide, aide franche et rotation."}
+    ],
+    "consignes_coach": [
+      "À une passe d'un shooteur : feinte d'aide courte, jamais les deux pieds dans la peinture.",
+      "Côté faible dans le coin : aide franche au milieu et crie « Aide ! ».",
+      "Sur la passe vers le coin, le voisin glisse et l'autre remonte : zéro joueur oublié.",
+      "Ne regardez pas la balle voler : courez pendant la passe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le défenseur à une passe réalise une feinte d'aide équilibrée sans abandonner le tir à trois points.",
+      "Le défenseur du coin arrive tôt dans la raquette et lance la rotation par la voix.",
+      "L'extra pass vers l'aile est contestée à moins d'un bras dans au moins 7 actions sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le défenseur à une passe plonge trop loin dans la peinture et laisse son shooteur seul.",
+      "Après l'aide franche, personne ne glisse vers le coin libre.",
+      "Le défenseur battu au sommet trottine au lieu de sprinter en rotation."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 continu avec 6 joueurs, en changeant attaque et défense toutes les 3 possessions.",
+      "plus_de_joueurs": "Ajoute un quatrième attaquant et un quatrième défenseur dans le coin opposé pour passer en 4c4."
+    },
+    "variante_plus_facile": "Impose au meneur d'attaquer toujours du même côté pendant une série de 4 ballons.",
+    "variante_plus_difficile": "Autorise l'attaque à enchaîner deux pénétrations de suite sur la même possession.",
+    "progression": "L'exercice suivant passe en jeu réduit 3c3 avec décompte des points sur les aides et récupérations."
+  },
+  {
+    "id": "d18-e4",
+    "lesson_id": "d18",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 chronométré : stop avant le cercle et zéro tir ouvert",
+    "resume": "En 3 contre 3 avec contrainte de pénétration, la défense marque des points en stoppant les drives dans la peinture et en contestant chaque extra pass.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Sur demi-terrain, forme trois équipes de trois joueurs. Chaque possession commence par une remise au sommet, avec les deux autres attaquants sur une aile et dans le coin opposé. L'attaque a l'obligation d'attaquer la peinture en dribble dans les 6 premières secondes pour provoquer l'aide. L'équipe qui défend joue une série de 4 possessions avant de sortir au profit de l'équipe en attente. Tu te tiens sur le côté et tu comptes les stops et les tirs ouverts.",
+    "deroulement": [
+      {"etape": "Rappel du thème et du score", "duree_min": 2, "description": "Explique comment l'équipe défensive gagne des points bonus sur les aides et les récupérations."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Trois rotations de 4 possessions chacune avec décompte en direct des points défensifs et offensifs."},
+      {"etape": "Manche 2 avec ajustement", "duree_min": 5, "description": "Tu corriges le temps de réaction sur les récupérations puis chaque équipe rejoue une série défensive."}
+    ],
+    "consignes_coach": [
+      "Chaque pénétration doit rencontrer un mur avant la zone réservée.",
+      "Crie « Aide ! » dès que tu quittes ton joueur pour que ton partenaire couvre derrière toi.",
+      "Quand la passe ressort, explose sur les deux premiers pas pour arriver main haute.",
+      "Reste au sol sur le close-out après la récupération."
+    ],
+    "regles_et_score": "Possessions de 14 secondes avec pénétration obligatoire dans les 6 premières secondes. L'équipe en défense marque +2 points par stop sans panier, +1 point bonus si le porteur est obligé de s'arrêter ou de ressortir la balle avant la zone réservée, et +1 point si une extra pass est contestée sans faute. Un tir ouvert encaissé après passe ressortie retire 1 point. L'attaque marque 2 points par panier (3 points derrière l'arc). La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "Au moins 60 % des pénétrations s'arrêtent avant la zone réservée.",
+      "Moins de 2 tirs ouverts concédés après passe ressortie sur toute la séance.",
+      "Chaque série défensive comporte au moins deux annonces « Aide ! » audibles."
+    ],
+    "erreurs_frequentes": [
+      "Faire faute en aidant latéralement au lieu d'arriver en avance face au dribbleur.",
+      "Oublier de récupérer après une bonne aide, ce qui offre un tir gratuit.",
+      "Hésiter entre aider et rester, arrivant à mi-chemin sans gêner personne."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à deux équipes de trois qui alternent après chaque panier ou stop.",
+      "plus_de_joueurs": "Passe en 4c4 avec quatre équipes ou utilise les deux paniers."
+    },
+    "variante_plus_facile": "Limite l'attaque à une seule passe ressortie après la pénétration, sans tir en deuxième dribble.",
+    "variante_plus_difficile": "Réduis la possession à 10 secondes et accorde +2 points à l'attaque sur tout tir à trois points après extra pass.",
+    "progression": "L'exercice suivant passe à 4 contre 4 sur demi-terrain avec rotation complète après chaque pénétration."
+  },
+  {
+    "id": "d18-e5",
+    "lesson_id": "d18",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : rotations complètes sur pénétration et extra pass",
+    "resume": "En 4 contre 4 avec espaces complets, l'équipe défensive enchaîne aide franche, rotation vers le coin et récupération jusqu'au tir contesté.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono"],
+    "organisation": "Sur demi-terrain, forme trois équipes de quatre joueurs (ou deux équipes de quatre et deux remplaçants tournants). Les quatre attaquants se placent au sommet, sur les deux ailes et dans un coin. L'équipe en défense défend en individuel avec obligation de protéger la raquette. Les équipes tournent toutes les 3 possessions. Tu observes depuis la ligne médiane avec un assistant ou un joueur remplaçant qui note les tirs contestés après rotation.",
+    "deroulement": [
+      {"etape": "Mise en place et objectif", "duree_min": 2, "description": "Rappelle le mécanisme à 4 joueurs : aide du coin, glissement de l'aile, récupération du défenseur battu."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu 4c4 continu sur 16 secondes par possession avec suivi des rotations."},
+      {"etape": "Ajustement vidéo ou oral", "duree_min": 2, "description": "Fais rejouer au ralenti une rotation mal coordonnée pour montrer qui devait glisser."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Reprise du jeu avec comptage des stops et des récupérations réussies."}
+    ],
+    "consignes_coach": [
+      "Premier principe : bloquez la ligne de pénétration avant qu'elle n'entre dans le demi-cercle.",
+      "Si le coin vient aider, l'aile du même côté glisse couvrir deux joueurs puis choisit sur la passe.",
+      "Défenseur battu : ne marche pas, c'est toi qui sprintes reprendre le haut de la raquette.",
+      "Parlez sans arrêt : « Aide ! », « Je couvre ! », « J'ai balle ! »."
+    ],
+    "regles_et_score": "Possessions de 16 secondes. Défense : +2 points pour un stop complet (tir raté + rebond ou perte de balle), +1 point si l'aide a forcé un arrêt ou une passe arrière hors raquette, +1 point si une double passe ressortie (kick-out puis extra pass) est contestée à moins d'un bras. Malus : -1 point si un tir ouvert est pris dans le coin après une aide. L'attaque marque 2 ou 3 points au panier. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Sur au moins 70 % des aides franches, la rotation vers le coin est amorcée avant la passe.",
+      "Le premier défenseur battu revient couvrir un attaquant extérieur dans les 2 secondes.",
+      "Au moins la moitié des possessions se terminent par un stop défensif."
+    ],
+    "erreurs_frequentes": [
+      "Deux défenseurs sortent sur le joueur du coin et laissent l'aile entièrement seule.",
+      "L'ailier côté fort fait une aide complète alors qu'il devait juste feinter.",
+      "Le défenseur d'aide oublie de bloquer au rebond après avoir stoppé le porteur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue avec deux équipes de quatre qui enchaînent des manches de 3 minutes.",
+      "plus_de_joueurs": "Passe en 5c5 avec une troisième équipe qui tourne toutes les 3 possessions."
+    },
+    "variante_plus_facile": "Accorde un bonus de +2 points à l'attaque uniquement sur tir dans la raquette, afin de pousser la défense à prioriser l'aide.",
+    "variante_plus_difficile": "Impose deux pénétrations ou une passe transversale obligatoire en attaque pour multiplier les rotations.",
+    "progression": "Le match à thème final réunit les 5 joueurs sur demi-terrain pour noter l'ensemble de l'aide et récupération en situation réelle."
+  },
+  {
+    "id": "d18-e6",
+    "lesson_id": "d18",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : aides précoces et rotations payantes",
+    "resume": "Match 5 contre 5 en demi-terrain où chaque aide franche suivie d'une récupération propre et chaque feinte d'aide efficace rapportent des points.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chrono"],
+    "organisation": "Organise un 5c5 sur demi-terrain en deux manches de 6 minutes. Deux équipes en chasubles jouent avec possessions de 20 secondes ; les remplaçants éventuels suivent le match avec toi depuis le bord pour valider les aides annoncées et les récupérations réussies. Entre les deux manches, un arrêt collectif de 2 minutes permet de corriger un point précis de rotation ou de feinte d'aide. Les équipes défendent en homme à homme strict avec aide et récupération.",
+    "deroulement": [
+      {"etape": "Briefing du match", "duree_min": 2, "description": "Rappelle le thème (feinte d'aide à une passe, aide franche côté faible, récupération rapide) et le barème."},
+      {"etape": "Manche 1", "duree_min": 6, "description": "Match 5c5 avec décompte des paniers et des bonus défensifs d'aide et récupération."},
+      {"etape": "Retour collectif", "duree_min": 2, "description": "Point rapide sur les retards d'aide ou le manque de voix pendant les rotations."},
+      {"etape": "Manche 2", "duree_min": 6, "description": "Seconde manche avec application des corrections et rotation des remplaçants."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce du score final et mise en avant des meilleurs comportements collectifs."}
+    ],
+    "consignes_coach": [
+      "Annoncez « Aide ! » avant que le dribbleur ne soit dans la zone réservée.",
+      "À une passe d'un shooteur : feinte d'aide et retour immédiat, ne donnez pas de 3 points gratuit.",
+      "Dès la passe ressortie, tout le monde bouge en même temps.",
+      "Terminez chaque rotation par un écran de retard au rebond."
+    ],
+    "regles_et_score": "Deux manches de 6 minutes, possessions de 20 secondes. Paniers : 2 points (3 points derrière l'arc). Bonus défensifs : +1 point pour un stop après une aide franche dans la raquette sans faute, +1 point pour une récupération qui conteste proprement une passe ressortie ou une extra pass, +1 point pour une feinte d'aide qui force le porteur à s'arrêter sans laisser de tir à son shooteur. Malus : -1 point si un tir ouvert est pris dans le coin suite à une absence de rotation. L'équipe avec le plus haut total sur les deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 3 stops défensifs par manche grâce à une aide franche suivie d'une récupération.",
+      "Moins de 2 fautes commises par des défenseurs d'aide arrivés en retard.",
+      "Les annonces vocales accompagnent la majorité des pénétrations."
+    ],
+    "erreurs_frequentes": [
+      "La défense redevient silencieuse dès que le score se resserre.",
+      "Le défenseur d'aide saute pour contrer au lieu de rester vertical et récupérer.",
+      "Un extérieur oublie de glisser couvrir le coin lorsque l'aide part en bas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4c4 avec les mêmes règles et bonus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par tranches de 3 minutes : l'équipe au repos compte les bonus avec toi."
+    },
+    "variante_plus_facile": "Supprime le malus de -1 point et accorde 24 secondes en attaque pour poser calmement les aides.",
+    "variante_plus_difficile": "Passe en tout terrain pour obliger l'équipe à enchaîner repli défensif et aide et récupération.",
+    "progression": "La leçon suivante approfondit la dernière phase de la récupération : le close-out maîtrisé sur le tireur extérieur."
+  }
+]

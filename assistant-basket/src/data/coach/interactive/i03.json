@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le dispositif : le 2 tient la balle au sommet face à D2, avec le 1 à l'arrière gauche et le 3 dans le coin droit. Tu demandes au 4 de monter depuis le coude droit pour poser un écran. Comme D4 reste très bas dans la raquette, l'option du pick and pop s'ouvre."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 4 bloque D2 puis recule derrière l'arc en pointe droite pour son pick and pop, tandis que 1 et 3 maintiennent l'écartement. Tu demandes au 2 d'attaquer fort sur deux dribbles vers le coude gauche afin d'aspirer D4 dans la raquette et de libérer la passe."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D4 est fixé bas et D2 reste derrière le 2. Demande à ton 2 de claquer une passe précise au 4 dans sa poche de tir à 3 points, pendant que 1 et 3 fixent D1 et D3. D4 sprinte en reprise défensive hors de contrôle, mais le tir part avant."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le ballon est renversé au 1 à gauche, tandis que 3 et 4 écartent à droite. Quand le 2 monte poser l'écran au 1, observe D1 et D2 qui sortent très haut pour changer. Tu demandes aussitôt au 2 de pivoter sans bloquer et de filer en slip vers le cercle."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 shooteur d'utiliser le ghost screen pour le 1 au sommet, pendant que 3 et 4 étirent la défense. Le 2 sprinte vers D1 comme pour un vrai écran, provoque l'hésitation entre D1 et D2, puis décroche aussitôt à l'aile droite pour sanctionner avant la reprise défensive."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 passe trop tôt au 4 en pick and pop sans avoir attaqué le coude en dribble, laissant D4 haut pour couper la fenêtre de tir. Depuis le banc, exige que le porteur fixe d'abord la raquette par son dribble avant de lâcher la balle."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe : si le défenseur du poseur recule bas, le porteur attaque vers le coude pour le fixer puis sert le pick and pop dans la poche de tir. Si la défense sort fort ou change tôt, le poseur punit par un slip ou un ghost screen."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pick and pop",
+      "situation": "Sur une attaque placée au sommet, ton ailier fort pose un écran pour le porteur puis s'écarte derrière l'arc pendant que son défenseur reste bas dans la raquette. Demande au porteur de fixer deux dribbles vers l'intérieur avant de servir le shooteur dans le rythme."
+    },
+    {
+      "mot": "slip",
+      "situation": "Ton arrière monte poser un écran sur l'aile pour le meneur, mais les deux défenseurs annoncent un changement et sortent très haut avant le contact. Donne la consigne au poseur de pivoter aussitôt sans bloquer et de plonger au cercle pour recevoir la passe."
+    },
+    {
+      "mot": "ghost screen",
+      "situation": "Ton meneur tient la balle au sommet et ton shooteur sprinte vers son défenseur comme pour poser un vrai écran. Dès que la défense panique et amorce le changement, demande au poseur de décrocher vite derrière l'arc sans contact pour punir à 3 points."
+    },
+    {
+      "mot": "poche de tir",
+      "situation": "Ton intérieur s'écarte à 3 points sur l'aile en montrant ses mains après son écran, tandis que le porteur fixe la raquette. Exige une passe tendue et précise à hauteur de hanche ou de ventre du tireur afin qu'il déclenche sans baisser la balle."
+    },
+    {
+      "mot": "coude",
+      "situation": "Ton meneur sort d'un écran vers l'axe tandis que ton ailier fort se place à l'angle de la ligne des lancers francs, oublié par son défenseur resté bas. Demande au porteur de servir cette zone libre pour un tir ouvert à mi-distance ou une nouvelle lecture."
+    },
+    {
+      "mot": "reprise défensive",
+      "situation": "Après un ghost screen ou un renversement, ton shooteur reçoit la balle à 3 points pendant que le défenseur sprinte hors de contrôle depuis la raquette pour contester. Demande au receveur de feinter le tir si l'adversaire arrive trop vite, puis d'attaquer en dribble à côté de lui."
+    }
+  ]
+}

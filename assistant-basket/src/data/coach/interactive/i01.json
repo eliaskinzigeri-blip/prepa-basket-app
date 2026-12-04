@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe la mise en place : le 2 tient la balle à l'aile droite, tandis que 1 en pointe gauche et 3 dans le coin gauche écartent le côté faible. Tu demandes au 5 de monter depuis le coude droit poser un pick and roll sur D2. Le 2 doit d'abord fixer D2 avant d'accélérer."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que le 5 est arrêté sur son bloc, le 2 frôle son épaule vers le coude droit pendant que 1 et 3 maintiennent l'écartement. Observe D2 qui choisit de passer over au-dessus de l'écran pour contester le tir. Tu demandes au 2 de garder D2 sur sa hanche et d'attaquer l'angle pendant que le 5 roule."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 atteint le coude droit avec D2 bloqué dans son dos. Regarde la défense : D5 recule bas dans la raquette et D3 quitte son coin pour freiner le 5. Tu laisses le choix au 2 : servir le 3 ouvert côté faible, ou ressortir en dribble en pointe droite pour appeler un re-screen."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 ressort en dribble derrière l'arc et le 5 remonte vite poser le re-screen à droite, tandis que 1 et 3 restent écartés. Observe D2 qui plonge cette fois under sous l'écran pour fermer l'accès à la raquette. Il abandonne ainsi tout l'espace au 2 au-dessus de la ligne à 3 points."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 shooteur de punir immédiatement ce passage under. Il doit planter ses deux appuis dès la sortie de l'écran du 5 et déclencher son pull-up en rythme au-dessus de D2, pendant que 1 et 3 fixent leurs défenseurs. Si D5 sort trop tard, le tir part avant sa contestation."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 démarre son dribble avant l'arrêt complet du 5 ou laisse un couloir, ce qui laisse D2 se faufiler ou provoque une faute offensive du 5. Depuis le banc, impose au 2 d'attendre le bloc immobile du 5 et de frôler son épaule sans laisser d'espace."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le pick and roll : le porteur attend l'arrêt du poseur et frôle épaule contre hanche, pendant que le côté faible reste écarté. Il attaque l'angle si le défenseur passe over et sanctionne par un pull-up s'il passe under : ralentir pour lire, accélérer pour punir."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pick and roll",
+      "situation": "Sur une attaque placée côté droit, ton arrière tient la balle à l'aile et ton pivot monte poser un écran sur son défenseur avant de rouler vers le cercle. Demande au porteur de frôler l'épaule du poseur pour forcer la défense à choisir entre suivre le dribble ou couvrir la plongée vers la raquette."
+    },
+    {
+      "mot": "over",
+      "situation": "En haut de la raquette, ton meneur utilise l'écran du pivot et son défenseur passe au-dessus du bloc pour lui couper l'accès au tir à 3 points. Demande aussitôt au porteur de garder ce défenseur sur sa hanche et d'attaquer l'angle vers le cercle pendant que l'intérieur roule."
+    },
+    {
+      "mot": "under",
+      "situation": "Sur l'aile gauche, ton intérieur pose un écran et le défenseur du porteur glisse par-dessous, côté panier, pour fermer la pénétration. Demande à ton shooteur de profiter des deux mètres laissés derrière l'arc en plantant ses appuis pour tirer sans hésiter."
+    },
+    {
+      "mot": "pull-up",
+      "situation": "À la sortie d'un écran en haut de la raquette, ton porteur voit le défenseur rester en retrait près de la ligne des lancers francs après être passé dessous. Donne-lui la consigne de s'arrêter net sur deux appuis après un ou deux dribbles pour déclencher un tir en suspension en rythme."
+    },
+    {
+      "mot": "re-screen",
+      "situation": "Ton arrière appelle un écran sur l'aile, mais le défenseur anticipe et reste devant lui sans se faire bloquer. Demande au porteur de ressortir en dribble et au pivot de se replacer vite dans l'autre sens pour poser un nouvel écran qui prend la défense à contre-pied."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Ton équipe joue un pick and roll sur l'aile droite et attire l'aide du défenseur placé dans le coin opposé au ballon. Exige des joueurs sans ballon qu'ils restent bien écartés de ce côté opposé et que le porteur renverse vite la passe vers le shooteur laissé seul."
+    }
+  ]
+}

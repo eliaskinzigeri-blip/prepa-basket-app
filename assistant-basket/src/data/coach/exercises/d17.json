@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d17-e1",
+    "lesson_id": "d17",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "L'essuie-glace sur la ligne d'aide : bascule à 4 défenseurs",
+    "resume": "Quatre défenseurs ajustent ensemble leur position entre côté fort et côté faible sur des passes sans opposition active.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux lignes de plots : trois plots côté fort et côté faible sur les ailes et au sommet, et deux plots sur la ligne panier-panier dans la raquette. Place quatre passeurs fixes (sommet, aile gauche, aile droite, coin droit) et quatre défenseurs devant eux. Le reste du groupe attend derrière la ligne de fond et entre par rotation toutes les quatre passes. Tu te places au sommet pour donner le signal des passes et vérifier en un coup d'œil les pieds dans la raquette et le triangle de vision.",
+    "deroulement": [
+      {"etape": "Repérage de la ligne d'aide", "duree_min": 2, "description": "Montre les deux plots centraux et explique le repère : une passe = proche, deux passes = un pied dans la raquette."},
+      {"etape": "Passes lentes avec arrêt au sifflet", "duree_min": 3, "description": "Les passeurs font tourner la balle. À chaque passe, tu siffles 2 secondes et les quatre défenseurs pointent ballon et attaquant."},
+      {"etape": "Enchaînement avec passes transversales", "duree_min": 3, "description": "Les passes s'enchaînent toutes les 2 secondes, incluant une passe transversale d'une aile à l'autre pour sprinter dès le départ du ballon."}
+    ],
+    "consignes_coach": [
+      "À deux passes du ballon, recule tout de suite un pied dans la raquette.",
+      "Montre-moi tes deux doigts : un vers le ballon, un vers ton attaquant.",
+      "Dès que la balle quitte les mains sur une transversale, déclenche ton sprint.",
+      "Parlez à chaque passe : « J'ai la balle ! » ou « Je suis en aide ! »."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 10 arrêts au sifflet, au moins 8 placements respectent le pied dans la raquette côté faible.",
+      "Aucun défenseur n'a le dos tourné à son attaquant lors des contrôles visuels.",
+      "Le sprint sur passe transversale démarre avant que le receveur ne touche la balle."
+    ],
+    "erreurs_frequentes": [
+      "Les défenseurs attendent que le ballon soit attrapé pour commencer à se déplacer.",
+      "Le défenseur du coin reste collé à la touche au lieu de rentrer dans la peinture.",
+      "Les joueurs oublient de garder leur attaquant dans leur champ de vision."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue avec trois passeurs (sommet, aile gauche, aile droite) et trois défenseurs qui tournent avec deux remplaçants.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec quatre passeurs et quatre défenseurs de chaque côté."
+    },
+    "variante_plus_facile": "Supprime les passes transversales et garde uniquement des passes au poste voisin avec un arrêt de 3 secondes entre chaque.",
+    "variante_plus_difficile": "Autorise les passeurs à feinter une passe avant de lancer une transversale pour tester la réactivité sans anticipation erronée.",
+    "progression": "L'exercice suivant passe en 2c2 avec ballon vivant pour appliquer la bascule côté fort et côté faible sur des duels."
+  },
+  {
+    "id": "d17-e2",
+    "lesson_id": "d17",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 + 1 passeur fixe : fermer côté faible puis sortir",
+    "resume": "Deux défenseurs gèrent alternativement le côté fort et le côté faible face à deux attaquants reliés par un passeur au sommet.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place un passeur neutre au sommet, un attaquant sur l'aile gauche et un autre dans le coin droit (ou sur l'aile droite). Deux défenseurs se placent face aux deux attaquants. Les autres paires attendent derrière la ligne médiane et entrent après deux possessions jouées. Le passeur du sommet envoie la balle à un attaquant : le défenseur opposé doit immédiatement poser un pied dans la raquette avant que l'attaque ne démarre. Tu te tiens sur la ligne de fond pour vérifier l'aide et les sorties.",
+    "deroulement": [
+      {"etape": "Mise en place des repères", "duree_min": 2, "description": "Explique le rôle du passeur fixe et montre la position d'aide dans la raquette quand la balle va à l'opposé."},
+      {"etape": "Série avec passe vers une aile", "duree_min": 4, "description": "Le passeur choisit une aile. L'attaquant peut pénétrer ou renverser au sommet puis vers l'autre aile."},
+      {"etape": "Série avec passe transversale autorisée", "duree_min": 4, "description": "Les attaquants peuvent faire une passe transversale directe ; le défenseur côté faible doit sprinter en sortie."}
+    ],
+    "consignes_coach": [
+      "Quand la balle va de l'autre côté, pose un pied dans la raquette avant de bouger.",
+      "Si ton coéquipier est battu vers le cercle, ferme son couloir avec l'aide côté faible.",
+      "Dès que la transversale part, sprinte et arrive bas devant le receveur.",
+      "Annonce fort : « J'ai le ballon ! » ou « Je ferme la raquette ! »."
+    ],
+    "regles_et_score": "Chaque paire joue 4 possessions en défense. 1 point défensif pour chaque stop sans panier encaissé, +1 point bonus si le défenseur côté faible avait un pied dans la raquette avant la pénétration ou a contesté la passe transversale sans laisser de tir ouvert. La paire qui totalise le plus de points sur deux passages gagne.",
+    "criteres_reussite": [
+      "Dans au moins 3 possessions sur 4, le défenseur opposé pose un pied dans la raquette dès la première passe.",
+      "Aucune pénétration directe ne finit en double-pas sans opposition dans la peinture.",
+      "Les annonces vocales sont audibles sur chaque changement de côté."
+    ],
+    "erreurs_frequentes": [
+      "Le défenseur opposé reste sur l'aile et laisse l'attaquant côté ballon filer au panier.",
+      "Le défenseur côté faible arrive trop tard sur la passe transversale car il part après la réception.",
+      "Les deux défenseurs oublient de changer de rôle quand la balle passe par le sommet."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 5 joueurs : un passeur fixe et deux paires qui alternent attaque et défense à chaque panier ou stop.",
+      "plus_de_joueurs": "Organise deux ateliers identiques sur les deux demi-terrains avec deux passeurs neutres."
+    },
+    "variante_plus_facile": "Limite l'attaque à 2 dribbles maximum par possession et interdit les tirs rapides avant deux passes.",
+    "variante_plus_difficile": "Autorise le passeur au sommet à pénétrer lui aussi si son espace n'est pas fermé après deux passes.",
+    "progression": "L'exercice suivant passe à 4 contre 3 puis 4 contre 4 en situation de passe transversale pour travailler la lecture côté fort/côté faible."
+  },
+  {
+    "id": "d17-e3",
+    "lesson_id": "d17",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Surcharge côté fort : lire qui ferme la raquette en 4c4",
+    "resume": "Face à trois attaquants groupés d'un côté et un seul à l'opposé, la défense doit identifier qui conteste et qui protège la raquette.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, forme des équipes de quatre joueurs. Trois attaquants se placent du même côté (sommet décalé, aile gauche, coin gauche) et le quatrième attaquant reste seul à l'opposé sur l'aile droite ou dans le coin droit. Les quatre défenseurs prennent place avant la remise en jeu. Une troisième équipe attend derrière la ligne de fond et remplace la défense après trois actions. L'attaque joue 10 secondes maximum à partir de la première passe sur l'aile. Tu te places sur la ligne de fond pour vérifier l'ouverture du triangle de vision.",
+    "deroulement": [
+      {"etape": "Démonstration de la surcharge", "duree_min": 2, "description": "Montre pourquoi les trois défenseurs côté fort serrent les passes tandis que le quatrième défend seul tout le côté faible dans la raquette."},
+      {"etape": "Jeu dirigé avec arrêt", "duree_min": 4, "description": "L'attaque fait 2 passes côté fort puis choisit entre pénétrer ou envoyer une passe transversale vers le joueur isolé."},
+      {"etape": "Jeu libre sur 10 secondes", "duree_min": 6, "description": "Les attaquants peuvent inverser le côté fort en cours d'action ; toute la défense doit basculer sans perdre la protection de la raquette."}
+    ],
+    "consignes_coach": [
+      "Trois défenseurs côté fort ferment les intervalles : pas de pénétration dans l'axe.",
+      "Toi qui es seul côté faible, pose tes deux pieds près de la ligne panier-panier.",
+      "Garde les yeux sur les deux côtés : si la balle traverse, sprinte dès le départ de la passe.",
+      "Annoncez quand le ballon traverse la ligne d'aide : « Ça renverse ! »."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le défenseur isolé côté faible est dans la raquette tant que la balle reste dans les trois joueurs côté fort.",
+      "Sur une pénétration côté fort, le défenseur côté faible ferme l'accès au cercle avant le tir.",
+      "Lors d'une passe transversale, le tir du joueur isolé est contesté à moins d'un bras dans 75 % des cas."
+    ],
+    "erreurs_frequentes": [
+      "Le défenseur du joueur isolé reste collé à lui à l'opposé, laissant la raquette sans dernière ligne d'aide.",
+      "Le défenseur côté fort du haut oublie de descendre dans la raquette quand la balle file à l'opposé.",
+      "L'équipe reste muette et deux défenseurs sortent sur le même joueur après la transversale."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 3c3 avec deux attaquants côté fort et un attaquant isolé côté faible.",
+      "plus_de_joueurs": "Utilise cinq attaquants contre cinq défenseurs avec trois joueurs côté fort et deux côté faible."
+    },
+    "variante_plus_facile": "Interdis la passe transversale directe en lob : l'attaque doit obligatoirement passer par le sommet pour renverser.",
+    "variante_plus_difficile": "Autorise le joueur isolé côté faible à couper dans le dos de son défenseur dès qu'il voit le dos tourné.",
+    "progression": "L'exercice suivant passe en jeu réduit 3c3 avec points pour récompenser la contestation à une passe et la protection de la raquette."
+  },
+  {
+    "id": "d17-e4",
+    "lesson_id": "d17",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 : bonus raquette fermée et passe contestée",
+    "resume": "Jeu réduit à trois contre trois sur demi-terrain où la défense marque des points en coupant les pénétrations côté fort et en fermant côté faible.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Sur demi-terrain, forme trois ou quatre équipes de trois joueurs. Deux équipes s'affrontent pendant que la troisième observe depuis la ligne médiane en comptant les réussites défensives avec toi. L'attaque démarre au sommet avec deux partenaires sur les ailes ou dans les coins. Chaque manche dure 4 possessions défensives avant rotation : l'équipe qui défend sort, l'attaque passe en défense et la relève entre en attaque. Les défenseurs ont interdiction de faire faute volontaire pour stopper la pénétration.",
+    "deroulement": [
+      {"etape": "Rappel des consignes et du barème", "duree_min": 2, "description": "Explique comment la défense gagne des points en protégeant la raquette et en contestant à une passe."},
+      {"etape": "Manche 1 de rotations", "duree_min": 5, "description": "Chaque équipe défend une série de 4 possessions en appliquant la ligne d'aide à chaque passe."},
+      {"etape": "Manche 2 après ajustement", "duree_min": 5, "description": "Tu donnes une correction ciblée sur la réactivité lors des passes transversales, puis seconde série."}
+    ],
+    "consignes_coach": [
+      "Côté fort : serre ton joueur à une passe pour empêcher la passe facile.",
+      "Côté faible : un pied dans la peinture tant que ton joueur est à deux passes.",
+      "Parlez dès que la balle change de côté : « Je sors ! », « Je ferme ! ».",
+      "Interdiction de laisser un double-pas gratuit dans l'axe."
+    ],
+    "regles_et_score": "Chaque possession attaque dure 14 secondes maximum. En défense : 2 points pour un stop complet (tir raté + rebond défensif ou perte de balle adverse), +1 point bonus si l'attaquant côté fort n'a pas pu recevoir directement à cause de la contestation ou si une pénétration a été arrêtée hors de la raquette par le joueur côté faible. L'attaque marque 2 points par panier (3 points derrière l'arc). La première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "La défense obtient au moins 2 stops sur 4 possessions par passage.",
+      "Moins d'un tir pris dans la zone réservée sous le cercle par manche.",
+      "Les changements de côté se font sans qu'un tireur reste seul plus d'une seconde."
+    ],
+    "erreurs_frequentes": [
+      "Les défenseurs suivent leur joueur partout sans tenir compte de l'emplacement du ballon.",
+      "Un défenseur conteste trop haut à une passe et se fait battre dans le dos par manque de vision.",
+      "Personne ne communique pendant la bascule, créant deux joueurs sur le même attaquant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 à 8 joueurs, joue deux équipes fixes de 3 en alternant attaque et défense toutes les 3 possessions.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec deux équipes par moitié de terrain."
+    },
+    "variante_plus_facile": "Limite les attaquants à un maximum de 3 dribbles par joueur sur la possession.",
+    "variante_plus_difficile": "Impose à l'attaque de toucher la raquette ou de faire au moins une passe transversale avant tout tir.",
+    "progression": "L'exercice suivant élargit l'espace au 4 contre 4 avec la contrainte d'une passe transversale obligatoire à défendre."
+  },
+  {
+    "id": "d17-e5",
+    "lesson_id": "d17",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : défendre la passe transversale et l'écartement",
+    "resume": "En 4 contre 4 sur demi-terrain, la défense doit bloquer les couloirs de pénétration tout en basculant sur des passes transversales rapides.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono"],
+    "organisation": "Sur demi-terrain, forme des équipes de quatre joueurs (quatre espaces : deux ailes, deux coins ou un sommet et trois périphériques). L'équipe en attente derrière la ligne de fond entre après trois stops défensifs ou deux paniers encaissés. L'attaque dispose de 16 secondes par possession et gagne un point bonus si elle touche la raquette. Tu observes depuis la ligne médiane avec un joueur remplaçant chargé de signaler chaque fois qu'un défenseur côté faible oublie de mettre un pied dans la peinture.",
+    "deroulement": [
+      {"etape": "Mise en place et rappel", "duree_min": 2, "description": "Rappelle la règle : deux passes = pied dans la peinture, et le déclenchement du sprint dès le départ du ballon."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu 4c4 continu avec rotation des équipes toutes les 3 possessions."},
+      {"etape": "Pause correction", "duree_min": 2, "description": "Corrige un défaut précis : temps de réaction sur transversale ou manque de vision ballon-joueur."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Reprise du 4c4 avec les ajustements ; décompte final des points défensifs."}
+    ],
+    "consignes_coach": [
+      "Ne laissez jamais le ballon entrer dans la raquette sans qu'un pied côté faible soit déjà en aide.",
+      "Quand la balle traverse le terrain, partez tous en même temps, pas un par un.",
+      "Côté fort, fermez les intervalles entre vous pour interdire la ligne droite vers le cercle.",
+      "Gardez le menton haut : je veux voir tout le monde regarder ballon et attaquant."
+    ],
+    "regles_et_score": "Chaque équipe défend par séries de 3 possessions. Défense : +2 points par stop sans panier, +1 point supplémentaire si aucun tir adverse n'est pris à l'intérieur de la raquette. Pénalité de -1 point si un défenseur à deux passes reste hors de la raquette au moment d'une pénétration. Attaque : +2 points par panier (3 points derrière l'arc), +1 point si l'équipe obtient un tir ouvert après une passe transversale. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des pénétrations rencontrent un défenseur déjà placé dans la raquette.",
+      "Moins de 2 pénalités de placement côté faible par équipe sur l'ensemble de la séance.",
+      "Au moins un tir contesté ou une passe interceptée par série grâce à une bonne anticipation."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs se concentrent sur leur duel individuel et oublient la ligne d'aide.",
+      "Un défenseur quitte la raquette trop tard et commet une faute en arrivant de côté.",
+      "Après une passe transversale, le défenseur côté ballon oublie de replonger côté faible."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 continu avec 8 joueurs en changeant de camp toutes les 3 minutes.",
+      "plus_de_joueurs": "Ajoute un cinquième joueur pour passer en 5c5 ou fais tourner trois équipes de quatre."
+    },
+    "variante_plus_facile": "Interdis les écrans sur porteur afin de garder la lecture pure sur côté fort et côté faible.",
+    "variante_plus_difficile": "Autorise les coupes dos au ballon côté faible pour obliger le défenseur à contrôler visuellement son joueur.",
+    "progression": "Le match à thème final met en jeu les 5 joueurs sur demi-terrain avec les mêmes repères de ligne d'aide."
+  },
+  {
+    "id": "d17-e6",
+    "lesson_id": "d17",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : la ligne d'aide rapporte des points",
+    "resume": "Match 5 contre 5 en demi-terrain où la défense est récompensée pour ses placements sur la ligne d'aide, ses fermetures de raquette et ses bascules rapides.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chrono"],
+    "organisation": "Organise un 5c5 sur demi-terrain (ou tout terrain avec repli si tu as beaucoup d'espace) avec deux équipes en chasubles et d'éventuels remplaçants qui arbitrent le thème depuis le bord du terrain. Chaque manche dure 6 minutes. L'équipe en défense applique strictement la ligne d'aide : un pied dans la raquette à deux passes, contestation à une passe. Les remplaçants notent avec toi les bonus défensifs. Entre les deux manches, tu fais un point de 2 minutes sur les indicateurs observés.",
+    "deroulement": [
+      {"etape": "Briefing du match et du barème", "duree_min": 2, "description": "Rappelle les deux règles d'or (1 passe proche, 2 passes dans la raquette) et présente le barème."},
+      {"etape": "Manche 1", "duree_min": 6, "description": "Match 5c5 de 6 minutes avec comptage en direct des bonus défensifs et des stops."},
+      {"etape": "Ajustement collectif", "duree_min": 2, "description": "Bilan court : montre une action réussie et corrige une bascule trop lente sur passe transversale."},
+      {"etape": "Manche 2", "duree_min": 6, "description": "Seconde manche de 6 minutes avec changement de côté ou rotation des remplaçants."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Additionne les points des deux manches, désigne le vainqueur et résume les progrès."}
+    ],
+    "consignes_coach": [
+      "Cinq joueurs reliés sur chaque passe : la raquette est notre maison.",
+      "Dès que le ballon traverse, sprinte avant la réception, pas après.",
+      "Parlez sans arrêt : annoncez « Ballon ! », « Aide ! » et « Ça renverse ! ».",
+      "Ne concédez aucun double-pas gratuit sans un défenseur côté faible dans la peinture."
+    ],
+    "regles_et_score": "Match de deux manches de 6 minutes (possessions de 20 secondes). Paniers marqués : 2 points (3 points derrière l'arc). Bonus défensifs : +1 point pour chaque stop sans panier encaissé, +1 point supplémentaire si un défenseur côté faible ferme la raquette et force l'arrêt ou la ressortie du porteur, +1 point si une passe transversale est contestée à l'arrivée ou interceptée grâce à un départ anticipé. Malus défensif : -1 point sur tout double-pas encaissé avec raquette vide. Le score cumulé désigne le vainqueur.",
+    "criteres_reussite": [
+      "Au moins 50 % des possessions défensives se terminent par un stop ou un tir contesté.",
+      "Moins de 2 doubles-pas encaissés avec la raquette vide sur l'ensemble du match.",
+      "Les 5 défenseurs communiquent et basculent ensemble sur au moins 75 % des renversements."
+    ],
+    "erreurs_frequentes": [
+      "Sous la fatigue, les défenseurs arrêtent de reculer dans la raquette côté faible.",
+      "Les extérieurs oublient de parler pendant les renversements de balle.",
+      "Les défenseurs sautent sur la première feinte après une sortie rapide sur passe transversale."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4c4 avec les mêmes bonus et malus défensifs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par tranches de 3 minutes : l'équipe qui attend compte les bonus."
+    },
+    "variante_plus_facile": "Supprime le malus de -1 point et accorde une pause de 10 secondes entre chaque possession pour replacer les cinq défenseurs.",
+    "variante_plus_difficile": "Joue sur tout terrain en incluant le repli défensif rapide puis la mise en place immédiate de la ligne d'aide.",
+    "progression": "Ce match valide la maîtrise du côté ballon et côté aide ; la leçon suivante aborde l'aide franche et la récupération."
+  }
+]

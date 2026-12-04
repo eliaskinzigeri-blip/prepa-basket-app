@@ -1,0 +1,136 @@
+{
+  "id": "d23",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Défendre le shooteur extérieur : travail collectif sans ballon et contestation",
+  "resume": "Tu fais travailler à toute l'équipe la défense collective sur l'arrière shooteur adverse : gêne avant la réception, annonce des écrans, poursuite par-dessus et contestation verticale sans faute.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, les cinq défenseurs communiquent sur chaque écran sans ballon pour maintenir D2 collé à la hanche de 2, contestent sans envahir la zone d'atterrissage et obligent le tireur à poser la balle au sol vers les aides.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Défendre le meilleur shooteur extérieur adverse est une responsabilité collective, pas un duel isolé. Si ton arrière attend que son vis-à-vis touche la balle pour réagir, le tir part déjà en une demi-seconde. En tant que coach, tu installes une chaîne d'entraide à cinq joueurs : le défenseur direct gêne les déplacements et les lignes de passe avant la réception, tandis que ses quatre partenaires protègent les écrans, annoncent les coupes et restent prêts à contester. Quand l'équipe suit ces règles communes, le shooteur ne reçoit jamais dans son rythme. Il est contraint de poser un dribble vers tes aides intérieures, ce qui transforme une menace à trois points en attaque prévisible et contrôlée."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place un 5c5 en demi-terrain où l'attaque joue des sorties d'écrans pour son arrière (2), d'abord depuis le coin vers l'aile, puis sur des écrans croisés. Commence à vitesse modérée pour installer trois repères : le triangle défensif avant la passe, l'annonce vocale du partenaire du poseur (« écran à droite ! »), et la poursuite collée à la hanche par-dessus l'écran. Demande ensuite aux défenseurs de rester dans leur cylindre lors des sorties défensives et de contester verticalement, main haute, sans jamais entrer sous les pieds du tireur. Termine en ajoutant la lecture de l'aide côté fort : une feinte rapide sans abandonner le shooteur."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe ou côté opposé au ballon pour voir le comportement sans ballon de toute ta défense. Vérifie d'abord la vigilance de D2 lorsque 2 lâche la balle : relâche-t-il ses appuis ou coupe-t-il déjà la course vers l'écran ? Écoute ensuite la communication : le défenseur du poseur d'écran (D5 ou D4) parle-t-il assez tôt pour éviter que D2 heurte l'écran ? Observe le passage sur l'écran : D2 passe-t-il bien par-dessus, collé à la hanche, sans jamais glisser dessous ? Sur le tir, contrôle la verticalité des bras et le respect de la zone d'atterrissage. Enfin, vérifie que D2 utilise bien une feinte d'aide côté fort au lieu de déserter le shooteur."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à ton groupe que la défense sur un shooteur commence trois secondes avant qu'il touche la balle. Donne une image claire : « Ne le regarde pas courir, colle ta main dans sa ligne de passe et reste sur sa hanche comme son ombre. » Aux quatre autres défenseurs, confie une mission simple : être les yeux de leur coéquipier. Insiste sur deux mots clés faciles à crier : « Écran ! » pour prévenir tôt, et « Main haute ! » à la réception. Pour la contestation, fais répéter la règle de sécurité : « Saute droit comme un ascenseur, jamais en avant comme un plongeoir. » Ainsi, chacun comprend que stopper le tireur protège toute l'équipe."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient le ballon au sommet, 2 démarre du coin droit pour contourner l'écran de 5 au bloc droit. 3 est sur l'aile gauche et 4 dans le coin gauche.",
+      "defense": "D1 met une pression modérée sur 1. D2 garde son triangle ouvert et coupe la ligne de passe devant 2. D5 se place juste sous 5, prêt à annoncer l'écran. D3 et D4 protègent le côté aide.",
+      "regard_du_coach": "D2 ne se relâche pas sans ballon et D5 crie déjà « écran » avant que 2 n'arrive à hauteur de 5."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 remonte vers l'aile droite en frôlant l'écran de 5 pour recevoir en catch-and-shoot. 1 prépare la passe, 3 et 4 restent écartés à gauche.",
+      "defense": "D5 ouvre un pas de couverture pour ralentir la sortie de 2 pendant que D2 chasse en trail, collé sur la hanche de 2 et passant par-dessus l'écran. D1 gêne la passe, D3 et D4 restent dans la raquette côté aide.",
+      "regard_du_coach": "D2 ne passe jamais sous l'écran de 5 et garde une main haute dans la fenêtre de passe."
+    },
+    {
+      "temps": "3",
+      "attaque": "1 passe à 2 sur l'aile droite ; 2 reçoit pour armer son tir ou feinter et poser un dribble vers le coude droit. 5 roule vers le cercle, 3 et 4 gardent leurs espaces.",
+      "defense": "D2 sort serré main haute, s'arrête équilibré devant 2 et conteste verticalement sans entrer dans sa zone d'atterrissage. D5 reprend 5, D3 et D4 préparent l'aide intérieure si 2 dribble.",
+      "regard_du_coach": "D2 oblige 2 à renoncer au tir à trois points et à dribbler vers l'aide intérieure sans commettre de faute."
+    },
+    {
+      "temps": "4",
+      "attaque": "Plus tard dans l'action, 1 attaque l'axe en dribble pendant que 2 attend à une passe à l'aile droite ; 3, 4 et 5 se placent pour les ressorties.",
+      "defense": "D1 contient le dribble, D5 protège le cercle. D2 fait une feinte d'aide rapide (stunt) d'un pas vers 1 puis revient fort sur 2 main haute, pendant que D3 et D4 assurent l'aide côté faible.",
+      "regard_du_coach": "D2 dissuade la pénétration de 1 par sa feinte mais n'abandonne jamais le shooteur seul derrière l'arc."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 (D1) de presser suffisamment le porteur adverse pour retarder et décaler la passe vers le shooteur, sans se faire battre dans l'axe.",
+    "arriere": "Demande au 2 (D2) de gêner l'arrière adverse avant même la réception, de le chasser collé à la hanche par-dessus les écrans, et de privilégier une feinte d'aide côté fort plutôt que de le laisser seul.",
+    "ailier": "Demande au 3 (D3) d'utiliser son envergure pour fermer les lignes de passe côté faible, d'assurer l'aide franche si le porteur perce, et de défendre les écrans croisés vers le coin avec la même rigueur.",
+    "ailier_fort": "Demande au 4 (D4) d'annoncer fort les écrans côté opposé, de rester prêt à fermer la pénétration si le shooteur est forcé au dribble, et de communiquer les rotations côté faible.",
+    "pivot": "Demande au 5 (D5) d'être la voix de la défense sur les écrans sans ballon en criant tôt le côté, d'ouvrir brièvement le passage pour que son arrière passe par-dessus, puis de protéger le cercle."
+  },
+  "points_observation": [
+    "Le défenseur direct reste actif sur ses appuis dès que le shooteur lâche le ballon.",
+    "Les partenaires du poseur annoncent les écrans avant le contact (« écran droite ! »).",
+    "Le poursuivant passe systématiquement par-dessus l'écran ou colle la hanche en poursuite (trail).",
+    "Sur la sortie défensive, la main est haute et le corps reste vertical sans envahir la zone d'atterrissage.",
+    "Face à une pénétration à une passe, le défenseur du shooteur fait une feinte d'aide puis revient vite.",
+    "Le pur tireur est forcé de poser un dribble vers les aides intérieures plutôt que de tirer en rythme."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le défenseur se relâche dès que l'arrière adverse n'a plus la balle.",
+      "cause": "Il fixe le porteur de balle et oublie de garder son triangle ouvert pour surveiller les déplacements du shooteur.",
+      "correction_coach": "Fige le jeu dès que le shooteur prend deux mètres d'avance sans ballon et fais toucher sa hanche par son défenseur avant de reprendre."
+    },
+    {
+      "erreur": "Le défenseur passe sous l'écran sans ballon face à un shooteur confirmé.",
+      "cause": "Il n'a pas entendu l'annonce d'écran assez tôt ou choisit le chemin le plus court côté raquette.",
+      "correction_coach": "Exige que le défenseur du poseur annonce l'écran deux secondes avant, et donne un point d'attaque automatique si un défenseur glisse dessous."
+    },
+    {
+      "erreur": "Le défenseur saute en avant dans la zone d'atterrissage sur le tir à trois points.",
+      "cause": "Il arrive en retard sur sa sortie défensive et tente de contrer le ballon au lieu de contester la vision.",
+      "correction_coach": "Fais travailler des sorties défensives avec arrêt court devant un plot : main haute devant les yeux, pieds bloqués avant le tapis d'atterrissage."
+    },
+    {
+      "erreur": "Le défenseur du shooteur vient aider complètement dans la raquette depuis une passe de distance.",
+      "cause": "Il veut corriger le duel du porteur et oublie la hiérarchie des priorités côté fort.",
+      "correction_coach": "Rappelle la règle : aide franche côté faible, feinte d'aide rapide (stunt) côté fort pour ne jamais offrir un tir à trois points ouvert."
+    }
+  ],
+  "retenir": [
+    "Un shooteur se défend à cinq et commence avant la réception de la balle.",
+    "Annonce tôt chaque écran et poursuis collé sur la hanche par-dessus.",
+    "Conteste main haute et à la verticale, sans entrer dans la zone d'atterrissage.",
+    "Côté fort à une passe, fais une feinte d'aide mais n'abandonne jamais le tireur."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un 5c5, l'arrière shooteur adverse remonte du coin droit derrière l'écran du pivot (5) et son défenseur glisse sous l'écran. Que corriges-tu immédiatement ?",
+      "options": [
+        "Tu félicites le défenseur d'avoir évité le contact avec le pivot",
+        "Tu demandes à D5 d'annoncer l'écran plus tôt et à D2 de poursuivre collé à la hanche par-dessus",
+        "Tu demandes à D2 d'attendre directement dans la raquette",
+        "Tu fais venir deux défenseurs sur le meneur au sommet"
+      ],
+      "bonne": 1,
+      "explication": "Passer sous un écran face à un shooteur lui offre un tir ouvert en rythme. Il faut une annonce précoce de D5 et une poursuite par-dessus de D2."
+    },
+    {
+      "question": "Le meneur adverse pénètre dans l'axe tandis que l'arrière shooteur attend sur l'aile droite à une passe. Quelle réaction collective attends-tu de ta défense ?",
+      "options": [
+        "D2 abandonne totalement le shooteur pour aller contrer le meneur",
+        "D2 recule dans le coin pour laisser l'aile libre",
+        "D2 fait une feinte d'aide rapide (stunt) vers le porteur puis revient sur le shooteur, tandis que l'aide franche vient du côté faible",
+        "Tous les défenseurs restent collés à leurs joueurs sans aider"
+      ],
+      "bonne": 2,
+      "explication": "Côté fort à une passe du ballon, on dissuade la pénétration par une feinte d'aide sans abandonner le shooteur, la vraie aide venant du côté faible."
+    },
+    {
+      "question": "Ton joueur arrive lancé sur un tir à trois points dans le coin et l'arbitre siffle souvent faute sur lui. Quel repère lui donnes-tu ?",
+      "options": [
+        "Sauter encore plus haut vers le tireur pour toucher le ballon",
+        "Baisser les deux mains pour éviter tout contact",
+        "Couper sa course en freinant avant le tireur, contester verticalement main haute et laisser libre la zone d'atterrissage",
+        "Regarder uniquement le ballon une fois que le tir est armé"
+      ],
+      "bonne": 2,
+      "explication": "Une sortie contrôlée suivie d'une contestation verticale gêne le tir légalement et évite d'offrir trois lancers francs en envahissant la zone d'atterrissage."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de tirs à trois points pris en rythme et sans contestation par l'arrière shooteur adverse après une sortie d'écran.",
+    "Nombre de fautes commises sur des tireurs extérieurs (envahissement de la zone d'atterrissage ou bras abaissés).",
+    "Fréquence des annonces d'écran audibles depuis le banc et des poursuites par-dessus l'écran."
+  ],
+  "duree_presentation_min": 10
+}

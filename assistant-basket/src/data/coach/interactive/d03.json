@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe l'équilibre des cinq postes face à D1-D5 : 1 en point guard au sommet avec la balle, 2 en shooting guard sur l'aile droite et 3 à gauche. À l'intérieur, tu places 4 en ailier fort au coude gauche et 5 en pivot au bloc droit pour ancrer le jeu près du cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 lance l'attaque en passant à 2 sur l'aile droite, pendant que 3 fixe D3 à gauche. Simultanément, demande à 4 de s'écarter du coude vers le coin gauche en stretch pour attirer D4 hors de la raquette et libérer tout l'espace intérieur pour 5 face à D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Tu veux que 2 serve son pivot 5 au bloc bas droit puis libère l'aile en descendant vers le coin droit, pendant que 1 et 3 maintiennent D1 et D3 en haut. Grâce à 4 écarté en stretch dans le coin gauche, D4 ne peut pas venir aider sans punition."
+    },
+    {
+      "type": "role",
+      "texte": "Quand D2 et D5 se resserrent finalement sur 5 dans la raquette, tu demandes à ton pivot de ressortir vite la balle, et à 2, en shooting guard, de tenir son coin droit prêt au tir. De leur côté, 1, 3 et 4 restent écartés pour sanctionner à trois points."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 2 oublie son spacing et remonte coller 1 au sommet pendant que 4 et 5 s'entassent aux deux blocs, et que 3 attend à gauche. Un seul défenseur bloque deux extérieurs et l'attaque s'asphyxie. Depuis le banc, renvoie aussitôt 2 au coin et écarte 4."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe : 1 organise en point guard, 2 menace au tir et relaie, et 3 coupe avec polyvalence sur l'aile gauche. À l'intérieur, 4 en ailier fort et 5 en pivot alternent écrans, jeu près du cercle et jeu stretch selon l'espace libre."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "positionless",
+      "situation": "Si ton meneur se retrouve coincé sous le panier après une coupe et qu'un ailier récupère la balle au sommet, ne laisse pas l'équipe attendre son retour. Dans un basket positionless, demande au porteur d'organiser aussitôt le jeu depuis le haut pendant que le meneur glisse dans le coin."
+    },
+    {
+      "mot": "point guard",
+      "situation": "Quand l'adversaire presse fort après un panier et bloque le meneur habituel près de la ligne de fond, envoie un autre extérieur recevoir la remise en jeu et assurer le rôle de point guard. Demande-lui de remonter la balle dans l'axe puis d'annoncer le système au sommet."
+    },
+    {
+      "mot": "shooting guard",
+      "situation": "Pendant que le meneur observe la défense au sommet, ton shooting guard doit effectuer un appel franc sur l'aile droite pour étirer le bloc adverse. Donne-lui la consigne de glisser au coin si besoin afin de sanctionner à trois points dès que son défenseur aide sur la pénétration."
+    },
+    {
+      "mot": "ailier fort",
+      "situation": "Face à une défense placée sur l'aile gauche, demande à ton ailier fort de monter de la raquette poser un écran solide puis de s'écarter derrière l'arc. Si le porteur fixe deux défenseurs en pénétrant, l'ailier fort doit être prêt à recevoir la ressortie pour un tir ouvert."
+    },
+    {
+      "mot": "pivot",
+      "situation": "Lorsque ton pivot ancre sa position au bloc bas côté droit dos au panier, demande à l'ailier de lui servir une passe propre puis de glisser vers le coin. Dès qu'un deuxième défenseur vient aider, exige que le pivot ressorte la balle vers le tireur ouvert."
+    },
+    {
+      "mot": "stretch",
+      "situation": "Pour ouvrir la raquette, demande à un intérieur habituellement près du cercle de jouer stretch dans le coin gauche derrière l'arc. Comme son grand défenseur doit sortir le surveiller, les extérieurs profitent aussitôt de la raquette grande ouverte pour pénétrer depuis l'aile opposée."
+    }
+  ]
+}

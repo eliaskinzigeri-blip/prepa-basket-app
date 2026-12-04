@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Place tes cinq joueurs derrière l'arc à trois points en 5-out : 1 au sommet avec la balle, 2 et 3 aux ailes, 4 et 5 dans les coins. Tu installes ainsi un spacing qui vide complètement la raquette devant 1 et oblige chaque défenseur, de D1 à D5, à choisir entre coller son joueur ou aider dans l'axe."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur cette action, 1 passe à 3 sur l'aile gauche et coupe droit vers le cercle devant D1, tandis que 4 reste au coin gauche. Pour préserver le spacing, tu demandes à 2 d'enchaîner un fill immédiat de l'aile droite au sommet pendant que 5 remonte du coin droit."
+    },
+    {
+      "type": "mecanique",
+      "texte": "La rotation est en place : 2 tient le sommet, 1 occupe le coin droit et 5 l'aile droite, côté faible, sous le contrôle de D2, D1 et D5. Quand 3 attaque la ligne de fond face à D3, demande à 4 de réaliser un lift du coin gauche vers l'aile pour libérer l'angle."
+    },
+    {
+      "type": "role",
+      "texte": "Après le ressort de 3 vers 4 qui attaque l'axe devant D4, 1 et 5 maintiennent l'écartement à droite. Tu demandes surtout à 2 au sommet de résister à l'envie de se rapprocher : il doit tenir sa largeur derrière l'arc pour recevoir le tir ouvert si D2 aide."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 4 pénètre dans la raquette et 2 descend du sommet vers lui pour réclamer la balle, pendant que 1, 3 et 5 attendent à l'extérieur. 2 amène D2 droit sur 4 et crée un embouteillage. Depuis le banc, fige 2 derrière l'arc et exige des partenaires immobiles au large."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe en 5-out : les cinq postes doivent toujours être occupés, au sommet, aux deux ailes et dans les deux coins. Rappelle la règle d'or : aucun joueur ne se rapproche du porteur qui pénètre, et le partenaire voisin enchaîne un fill rapide dès qu'une coupe part vers le cercle."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "spacing",
+      "situation": "En match, lorsque le meneur attaque l'axe depuis le haut de la raquette, les joueurs dans le coin et sur l'aile doivent rester bien larges derrière l'arc. Exige ce spacing propre pour faire hésiter les défenseurs extérieurs et ouvrir au meneur un double-pas seul au cercle."
+    },
+    {
+      "mot": "5-out",
+      "situation": "Au début d'une possession en 5-out, place ton meneur au sommet, deux extérieurs aux ailes et les deux intérieurs dans les coins derrière l'arc. La raquette étant totalement vide, demande à l'ailier de passer au meneur puis de couper droit au cercle sans croiser de partenaire."
+    },
+    {
+      "mot": "fill",
+      "situation": "Lorsqu'un ailier coupe depuis l'aile droite vers le panier sans recevoir la balle, le joueur placé dans le coin droit doit sprinter aussitôt vers l'aile libérée. Insiste depuis le banc sur ce fill rapide pour occuper l'espace vide et offrir au meneur une passe de relance."
+    },
+    {
+      "mot": "drift",
+      "situation": "Quand le meneur bat son défenseur et pénètre fort vers l'aile droite, l'ailier de ce côté ne doit pas rester sur sa trajectoire. Donne-lui la consigne d'effectuer un drift vers le coin droit derrière l'arc pour obliger l'aide à choisir et recevoir la ressortie."
+    },
+    {
+      "mot": "lift",
+      "situation": "Si un porteur pénètre sur la ligne de fond à droite et se retrouve bloqué pour la passe directe, le joueur du coin gauche ne doit pas rester figé. Demande-lui un lift vif du coin vers l'aile gauche afin d'entrer dans le champ de vision du porteur."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Lorsque le meneur et le pivot jouent une action à deux sur l'aile droite, les autres attaquants doivent tenir la largeur côté faible, à gauche derrière l'arc. Dès que la défense se resserre côté ballon, demande au porteur de renverser sur le shooteur seul à l'opposé."
+    }
+  ]
+}

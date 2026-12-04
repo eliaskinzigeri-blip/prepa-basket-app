@@ -1,0 +1,136 @@
+{
+  "id": "d18",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "L'aide et la récupération : fermer la raquette puis ressortir vite",
+  "resume": "Tu fais travailler à l'équipe la réaction collective lorsqu'un défenseur est battu : stopper tôt le dribbleur dans la raquette, communiquer l'aide, déclencher la rotation et sprinter en récupération dès la passe ressortie.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, dès qu'un défenseur est débordé, un partenaire côté faible ferme tôt la raquette en criant « Aide ! », le reste de l'équipe couvre derrière lui ou fait la rotation, et chacun récupère son joueur ou le plus dangereux dès que la balle ressort.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Au basket, même le meilleur défenseur finit par être battu en un contre un. C'est à ce moment que l'équipe doit agir comme un filet de sécurité grâce au principe d'aide et récupération. Quand un porteur déborde son défenseur vers la raquette, le coéquipier le mieux placé côté faible quitte son joueur pour bloquer l'accès au cercle. Pendant ce temps, les autres défenseurs coulissent pour couvrir le joueur laissé libre, puis chacun sprinte vers son attaquant dès que le ballon ressort. Sans cette coordination collective, chaque pénétration offre un double-pas ou un tir à trois points totalement ouvert."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise des situations progressives sur demi-terrain, d'abord en 3c3 puis en 5c5. Demande au porteur d'attaquer volontairement un intervalle pour forcer le débordement. Dès que le premier défenseur est passé, enseigne deux réponses distinctes selon la position : côté faible, le défenseur le plus bas vient faire une aide franche au milieu de la raquette en criant « Aide ! » ; à une passe du porteur, un voisin réalise une simple feinte d'aide d'un pas vif avant de revenir sur son shooteur. Travaille ensuite l'enchaînement avec une passe ressortie suivie d'une passe supplémentaire pour exercer la rotation et le sprint de récupération."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe ou sur la ligne de fond pour juger le moment où l'aide part. Si le défenseur côté faible arrive sous le cercle après le double-pas, l'aide est trop tardive : elle doit intervenir dès le premier pas de débordement, avant que le porteur entre dans la raquette. Regarde ensuite si la voix précède ou accompagne le geste : sans le cri « Aide ! », les partenaires ne savent pas qu'il faut couvrir derrière lui. Observe enfin l'après-passe : le défenseur qui a aidé reste-t-il figé à regarder le ballon ou sprinte-t-il immédiatement en récupération vers le tireur laissé libre ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Découpe l'action en trois temps faciles à mémoriser : « J'aide tôt, je crie fort, je ressors vite ». Explique clairement la différence entre freiner un adversaire et l'abandonner. Montre sur le terrain qu'à une passe d'un bon shooteur, un pas agressif vers le dribbleur suffit pour le faire ralentir tout en pouvant revenir sur le tir : c'est la feinte d'aide. À l'inverse, côté faible, il faut s'engager franchement dans la peinture pour fermer le cercle, puis laisser le coéquipier le plus proche couvrir le coin pendant qu'on remonte. Valorise autant le joueur qui arrête la pénétration que celui qui couvre dans son dos."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient le ballon au sommet. 2 et 3 sont sur les ailes, 4 dans le coin droit et 5 au poste bas gauche. 1 attaque l'intervalle gauche pour déborder D1.",
+      "defense": "D1 est battu d'un demi-pas vers la raquette. D3 et D2 contrôlent à une passe. D4 et D5 sont côté aide avec un pied dans la peinture.",
+      "regard_du_coach": "D1 ne lâche pas le duel et pousse vers le côté ; D5 ou D4 lit déjà la trajectoire de pénétration."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 entre dans le coude gauche en dribble vers le cercle. 4 reste dans le coin droit et 2 reste prêt sur l'aile droite.",
+      "defense": "D4 quitte la ligne panier-panier pour venir en aide franche au milieu de la raquette et crie « Aide ! ». D2 glisse légèrement vers la raquette pour surveiller 4 et 2.",
+      "regard_du_coach": "L'aide de D4 arrive avant la zone réservée, appuis stables et bras hauts pour forcer l'arrêt de 1 sans faire faute."
+    },
+    {
+      "temps": "3",
+      "attaque": "1 est stoppé par D4 et ressort la passe vers 4 dans le coin droit. 2 reste libre sur l'aile droite pour l'extra pass.",
+      "defense": "D2 déclenche la rotation et sprinte vers 4 dans le coin. D1 récupère vers le haut sur 2 pendant que D4 reprend l'intérieur ou remonte selon l'action.",
+      "regard_du_coach": "Aucun joueur ne regarde la balle voyager sans bouger : la rotation entre D2 et D1 démarre dès que la balle quitte les mains de 1."
+    },
+    {
+      "temps": "4",
+      "attaque": "4 enchaîne vite une passe supplémentaire vers 2 sur l'aile droite qui arme un tir extérieur.",
+      "defense": "D1 ou D4 termine son sprint de récupération devant 2 avec une main haute pendant que D3 et D5 verrouillent la raquette.",
+      "regard_du_coach": "La passe supplémentaire est contestée à temps et personne n'est resté collé dans la raquette à regarder le jeu."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 battu de ne jamais abandonner la poursuite : il revient sur l'épaule du dribbleur ou glisse prendre le premier extérieur libre lors de la rotation.",
+    "arriere": "Demande au 2 de maîtriser la feinte d'aide quand il est à une passe d'un shooteur, et de déclencher la rotation vers le coin quand l'aide vient d'en bas.",
+    "ailier": "Demande au 3 de couvrir les pénétrations profondes depuis le côté faible et de crier « Aide ! » très tôt pour lancer les déplacements de ses partenaires.",
+    "ailier_fort": "Demande au 4 de lire très vite entre aide franche dans la peinture et couverture du coin opposé, sans rester figé après la ressortie du porteur.",
+    "pivot": "Demande au 5 de protéger l'axe du cercle en dernière ligne de défense, vertical sans baisser les bras, puis de retrouver son vis-à-vis dès que la balle ressort."
+  },
+  "points_observation": [
+    "L'aide part dès que le défenseur du porteur est battu, avant l'entrée dans la zone réservée.",
+    "Le joueur qui aide crie « Aide ! » à voix haute pour déclencher la couverture.",
+    "À une passe d'un shooteur, le défenseur utilise une feinte d'aide rapide au lieu d'abandonner son joueur.",
+    "Dès que le porteur arrête son dribble ou lâche la balle, les défenseurs sprintent en récupération.",
+    "Lors de la rotation, les coéquipiers ne courent pas à deux sur le même attaquant.",
+    "Le premier défenseur battu poursuit son effort pour revenir dans la rotation."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le défenseur d'aide arrive trop tard sous le cercle et commet une faute sur le tir.",
+      "cause": "Il attend que son coéquipier soit complètement dépassé au lieu d'anticiper le premier pas.",
+      "correction_coach": "Interromps l'action dès le début de la pénétration et place un plot au milieu de la raquette : l'aide doit y être avant le porteur."
+    },
+    {
+      "erreur": "Le défenseur qui a aidé reste planté devant le porteur après la passe ressortie.",
+      "cause": "Il relâche son attention une fois la pénétration arrêtée et regarde le ballon partir.",
+      "correction_coach": "Exige le cri « Je ressors ! » dès que la balle quitte les mains du porteur et compte à voix haute une seconde pour la récupération."
+    },
+    {
+      "erreur": "Un joueur à une passe abandonne complètement un bon tireur pour venir dans la raquette.",
+      "cause": "Il veut absolument aider fort même quand son adversaire est juste à côté du porteur.",
+      "correction_coach": "Fais répéter la feinte d'aide en 2c2 : un pas vif bras écartés puis retour immédiat, en interdisant de poser les deux pieds dans la peinture."
+    },
+    {
+      "erreur": "Personne ne communique pendant l'aide, ce qui laisse deux défenseurs au milieu et un coin libre.",
+      "cause": "Les joueurs se fient uniquement à ce qu'ils voient et hésitent à quitter leur joueur.",
+      "correction_coach": "Refais la possession en imposant que le jeu s'arrête et donne la balle à l'attaque si le mot « Aide ! » n'est pas crié avant le contact."
+    }
+  ],
+  "retenir": [
+    "Aide tôt pour bloquer la pénétration avant la zone réservée.",
+    "Annonce ton action à voix haute avec « Aide ! » pour lancer la rotation.",
+    "À une passe d'un shooteur, fais une feinte d'aide puis reviens vite.",
+    "Dès que la balle ressort, sprinte aussitôt en récupération."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un 5c5, le porteur pénètre depuis le sommet et ton défenseur à une passe sur l'aile garde un excellent shooteur. Que dois-tu lui demander ?",
+      "options": [
+        "D'abandonner totalement son shooteur pour aller sous le cercle",
+        "De faire une feinte d'aide d'un pas vif vers le couloir puis de revenir aussitôt sur son joueur",
+        "De rester collé à l'aile sans regarder la pénétration",
+        "De sauter vers le ballon les deux mains levées dès le premier dribble"
+      ],
+      "bonne": 1,
+      "explication": "Une feinte d'aide rapide freine le dribbleur sans offrir un tir à trois points ouvert à un bon shooteur situé à une passe."
+    },
+    {
+      "question": "Quel est le rôle principal du cri « Aide ! » lancé par le défenseur côté faible qui vient stopper la pénétration ?",
+      "options": [
+        "Intimider l'attaquant pour qu'il rate son dribble",
+        "Demander à l'arbitre de siffler une faute offensive",
+        "Prévenir les coéquipiers qu'il quitte son joueur et déclencher la rotation derrière lui",
+        "Signaler au coach qu'il faut changer de joueur au prochain arrêt"
+      ],
+      "bonne": 2,
+      "explication": "L'annonce vocale coordonne toute l'équipe : le voisin sait immédiatement qu'il doit couvrir le coin ou effectuer la rotation pendant que le premier défenseur récupère."
+    },
+    {
+      "question": "Ton équipe stoppe bien la première pénétration, mais concède toujours un tir ouvert après la passe supplémentaire. Que corriges-tu en priorité ?",
+      "options": [
+        "Le déclenchement du sprint de récupération dès que le porteur lâche le ballon",
+        "L'interdiction totale d'aider dans la raquette",
+        "Le passage immédiat en défense de zone fixe sous le panier",
+        "Le blocage au rebond avant même que la passe ne soit faite"
+      ],
+      "bonne": 0,
+      "explication": "Si le tir est ouvert sur l'extra pass, les défenseurs restent figés à regarder la première passe au lieu de sprinter en rotation et récupération dès le départ du ballon."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pénétrations arrêtées avant la zone réservée grâce à une aide précoce.",
+    "Nombre de tirs ouverts concédés sur passe ressortie et passe supplémentaire par manque de récupération.",
+    "Fréquence des annonces « Aide ! » entendues depuis le banc lors des débordements."
+  ],
+  "duree_presentation_min": 10
+}

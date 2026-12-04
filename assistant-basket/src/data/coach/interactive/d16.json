@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "En man-to-man defense, D2 défend sur 2 mais son placement dépend toujours du ballon. Observe la passe de 1 depuis le sommet vers 3 à gauche : pendant que D1 et D3 s'adaptent côté balle, D2 doit ajuster son triangle dès que la passe part."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 3 tient le ballon sur l'aile gauche avec D3 devant lui et D1 en soutien, 2 est à l'opposé. Demande à D2 de reculer en open stance vers la raquette selon la règle ball-you-man, afin que sa split-vision garde simultanément 3 et 2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Lorsque 3 renverse la passe vers 1 au sommet et que D1 monte au contest, D2 ne doit surtout pas attendre la réception. Exige qu'il exécute son jump to the ball pendant que le ballon vole pour fermer immédiatement la ligne de passe vers 2."
+    },
+    {
+      "type": "role",
+      "texte": "Quand 1 passe enfin à 2 sur l'aile droite, D1 et D3 se replient côté aide. Demande à D2 d'utiliser son avance prise pendant le vol du ballon pour arriver déjà placé entre 2 et le cercle, afin de lui couper d'entrée la pénétration centrale."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique côté faible : tes défenseurs font du ball-watching en fixant uniquement 3 avec le ballon, comme D2 qui tourne le dos à 2 qui coupe seul au cercle. Depuis le banc, crie à tes aides de pointer le ballon et leur joueur en permanence."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : chaque défenseur loin du ballon applique la règle ball-you-man en open stance pour garder sa split-vision sur le porteur et son joueur. Insiste sur le jump to the ball collectif dès que la passe quitte les mains, jamais après."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "man-to-man defense",
+      "situation": "Quand ton équipe défend en man-to-man defense, l'arrière shooteur adverse reçoit sur l'aile droite tandis que tes autres défenseurs se placent selon le ballon. Demande au défenseur sur la balle de fermer l'axe central, et aux quatre autres de rester connectés aux aides."
+    },
+    {
+      "mot": "ball-you-man",
+      "situation": "Le meneur adverse tient la balle en haut de la raquette pendant que l'attaquant du coin droit attend sans ballon. Fais reculer son défenseur vers la raquette selon la règle ball-you-man afin qu'il forme un triangle ouvert, prêt à stopper une pénétration au centre sans perdre son joueur."
+    },
+    {
+      "mot": "split-vision",
+      "situation": "Le ballon est sur l'aile droite et ton défenseur côté faible surveille son attaquant sur l'aile gauche. Exige qu'il utilise sa split-vision — une main pointée vers la balle, l'autre vers son joueur — pour couper sa trajectoire avant la passe s'il amorce une coupe."
+    },
+    {
+      "mot": "open stance",
+      "situation": "Le meneur adverse dribble sur l'aile droite tandis que l'attaquant côté faible reste dans le coin gauche. Ordonne à ton défenseur côté faible de rester en open stance face au terrain plutôt que dos au ballon, pour barrer la route si son joueur coupe vers la raquette."
+    },
+    {
+      "mot": "jump to the ball",
+      "situation": "En haut de la raquette, le meneur adverse lâche la passe vers l'aile droite alors que la défense se réorganise. Crie immédiatement à ton défenseur de faire un jump to the ball pendant le vol du ballon pour reculer vers la raquette et anticiper la coupe."
+    },
+    {
+      "mot": "ball-watching",
+      "situation": "Pendant que le pivot adverse attaque dos au panier à droite, l'arrière côté faible s'apprête à plonger dans le coin gauche. Surveille que tes défenseurs côté faible ne fassent pas de ball-watching : rappelle-leur de garder les hanches ouvertes pour voir la coupe le long de la ligne de fond."
+    }
+  ]
+}

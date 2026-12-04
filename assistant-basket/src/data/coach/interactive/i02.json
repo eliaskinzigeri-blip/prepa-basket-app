@@ -1,0 +1,50 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le côté droit : le 2 tient la balle à l'aile face à D2 pendant que 1 et 3 écartent à gauche. Le 5 monte depuis le coude poser l'écran tandis que D5 recule très bas dans la raquette. Tu prépares deux options pour ton 2 : le snake dribble au centre ou le reject."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 utilise l'écran du 5 vers le sommet, mais D2 s'accroche sur sa hanche par-dessus pendant que D5 reste très bas devant le cercle. Tu demandes alors au 2 de croiser son dribble devant D2 vers le coude gauche pour lancer son snake dribble, pendant que le 5 roule côté droit."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 enferme D2 dans son dos en hostage dribble au milieu de la raquette, tandis que 1 et 3 maintiennent l'écartement. Demande au 2 de ralentir pour lire D5 qui protège l'anneau : soit il lève un floater au-dessus de ses bras, soit il sert le 5 qui plonge vers le cercle."
+    },
+    {
+      "type": "role",
+      "texte": "Sur cette variante, tu demandes au 2 de lire D2 qui triche très haut sur son épaule gauche pour lui refuser l'écran du 5. Consigne claire : ne jamais forcer vers le centre, mais déclencher un reject explosif le long de la ligne de fond avant de trouver le renversement vers le 3."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 force le passage sur l'écran du 5 alors que D2 verrouille déjà le haut, ou croise son snake dribble trop loin, laissant D2 repasser devant. Depuis le banc, exige une lecture des hanches de D2 avant l'écran et un croisement serré pour garder l'avantage."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe : le porteur lit les hanches de son défenseur avant l'écran pour punir en reject si le haut est verrouillé, et utilise le snake dribble pour le garder en hostage dribble dans son dos face au pivot bas, prêt pour le floater ou la passe."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "snake dribble",
+      "situation": "Sur un écran posé à l'aile droite, le défenseur s'accroche sur la hanche du porteur par-dessus tandis que le pivot adverse reste bas dans la raquette. Demande à ton meneur de croiser son dribble devant ce défenseur vers le milieu pour l'enfermer derrière lui face au panier."
+    },
+    {
+      "mot": "hostage dribble",
+      "situation": "Après son changement de direction en sortie d'écran, ton porteur a bloqué son défenseur dans son dos près de la ligne des lancers francs. Donne-lui la consigne de ralentir son dribble en le gardant collé derrière ses hanches afin de lire tranquillement la réaction du pivot adverse."
+    },
+    {
+      "mot": "reject",
+      "situation": "Ton arrière tient la balle à l'aile droite et son défenseur anticipe trop haut sur son épaule intérieure pour bloquer l'accès à l'écran du pivot. Demande au porteur de refuser l'écran et d'attaquer aussitôt côté opposé le long de la ligne de fond avant l'arrivée de l'aide."
+    },
+    {
+      "mot": "floater",
+      "situation": "Ton porteur garde son défenseur piégé dans son dos au niveau du coude, mais le pivot adverse reste planté devant le cercle pour empêcher le lay-up. Au lieu de foncer au contact, demande-lui de lever un tir haut et doux en cloche au-dessus des bras tendus."
+    },
+    {
+      "mot": "renversement",
+      "situation": "Ton porteur rejette l'écran côté droit et attaque la ligne de fond, ce qui oblige l'ailier opposé à quitter le coin gauche pour venir en aide. Exige une passe rapide à l'opposé vers le coéquipier laissé libre afin de punir une défense en retard."
+    }
+  ]
+}

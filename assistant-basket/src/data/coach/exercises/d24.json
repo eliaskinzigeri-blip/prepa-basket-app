@@ -1,0 +1,259 @@
+[
+  {
+    "id": "d24-e1",
+    "lesson_id": "d24",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Départ sans marcher sous la pression des 5 secondes",
+    "resume": "Chaque receveur apprend à lâcher la balle au sol avant de bouger son pied de pivot face à un défenseur qui compte cinq secondes à moins d'un mètre.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers sur les deux ailes. Sur chaque aile, un passeur est au sommet, un receveur attend derrière un plot à 6 mètres et un défenseur passif se tient à 1,5 mètre. Au moment où l'attaquant reçoit, le défenseur avance à moins d'un mètre et compte fort « 1, 2, 3, 4, 5 ». L'attaquant fixe son pied de pivot, choisit un départ croisé ou direct et lâche la balle avant de décoller le pied arrière, pour finir par un tir ou une passe. Après deux essais, attaquant, défenseur et passeur tournent.",
+    "deroulement": [
+      {"etape": "Atelier pied de pivot à l'arrêt", "duree_min": 2, "description": "Sans défenseur, tous les joueurs s'exercent à poser le premier dribble avant de lever le pied de pivot, en écoutant le bruit du rebond."},
+      {"etape": "Décompte à 5 secondes avec défenseur semi-actif", "duree_min": 3, "description": "Le défenseur avance à moins d'un mètre et compte fort jusqu'à 5 ; le receveur doit partir en dribble en moins de 4 secondes sans marcher."},
+      {"etape": "Option passe ou dribble sous pression", "duree_min": 3, "description": "Ajoute un coéquipier cible au sommet ou au coin : si le défenseur coupe le départ, le porteur pivote et passe avant 5 secondes."}
+    ],
+    "consignes_coach": [
+      "Ancrage du pied de pivot : interdiction de le soulever avant d'entendre la balle rebondir.",
+      "Défenseur : colle à moins d'un mètre et compte fort pour installer le rythme.",
+      "Baisse tes appuis et protège la balle à la hanche dès la réception.",
+      "Si le départ est fermé, pivote et trouve une passe avant la quatrième seconde."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le ballon touche le sol avant le décollement du pied de pivot sur au moins 9 départs sur 10.",
+      "Aucune action ne dépasse 5 secondes ballon tenu à l'arrêt.",
+      "Le joueur garde la tête levée pour voir le défenseur et la cible de passe."
+    ],
+    "erreurs_frequentes": [
+      "Décoller le talon du pied de pivot une fraction de seconde avant de poser le dribble.",
+      "Paniquer au mot « trois » et jeter une passe aveugle.",
+      "Tenir la balle au-dessus de la tête sans protection."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille sur une seule aile avec un passeur fixe et une rotation continue entre les quatre ou cinq joueurs.",
+      "plus_de_joueurs": "Ouvre un troisième poste au sommet pour faire travailler neuf joueurs en même temps."
+    },
+    "variante_plus_facile": "Le défenseur reste à 1 mètre les mains dans le dos et compte lentement sans tenter d'interception.",
+    "variante_plus_difficile": "Le défenseur a le droit de contester le départ dans son cylindre, obligeant l'attaquant à protéger la balle et utiliser un pivot arrière.",
+    "progression": "L'exercice suivant applique la règle des 5 secondes aux remises en jeu collectives sous pression."
+  },
+  {
+    "id": "d24-e2",
+    "lesson_id": "d24",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Remise en jeu express en moins de 5 secondes",
+    "resume": "En 3c3 depuis la touche ou la ligne de fond, les deux partenaires se démarquent en V pour libérer le passeur avant la fin du décompte de 5 secondes.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise un demi-terrain avec trois points de remise en jeu marqués par des plots : ligne de fond droite, touche droite à hauteur de la ligne des lancers francs et touche gauche. Trois attaquants affrontent trois défenseurs. Un joueur hors ligne tient le ballon et toi, tu comptes 5 secondes à voix haute dès qu'il a la balle en mains. Les deux attaquants sur le terrain doivent coordonner des coupes en V sans se croiser dans la même zone. Dès que la balle entre, les équipes jouent 3c3 jusqu'au tir ou au rebond, puis les trios tournent.",
+    "deroulement": [
+      {"etape": "Mise en place des démarquages en V", "duree_min": 2, "description": "Montre aux deux receveurs comment s'opposer : l'un coupe vers le ballon pendant que l'autre s'éloigne vers l'espace libre."},
+      {"etape": "Manche 1 : remises depuis la touche", "duree_min": 4, "description": "Chaque trio enchaîne quatre remises en jeu depuis la touche sous pression défensive et décompte sonore de 5 secondes."},
+      {"etape": "Manche 2 : remises sous le panier", "duree_min": 4, "description": "Même jeu depuis la ligne de fond avec 10 secondes au total pour conclure l'action après la passe."}
+    ],
+    "consignes_coach": [
+      "Dès que le passeur saisit la balle, vos deux coupes doivent partir en même temps.",
+      "Ne courez pas au même endroit : un vers le ballon, un dans le dos.",
+      "Passeur : fais une feinte de passe haute ou basse pour ouvrir l'angle.",
+      "Défenseurs : gênez les lignes de passe sans mordre dans la ligne hors limites."
+    ],
+    "regles_et_score": "Chaque trio joue 4 remises en attaque puis 4 en défense. Attaque : 1 point si la remise est réussie proprement en moins de 4 secondes, +2 points si l'action aboutit à un panier. Défense : 2 points si elle provoque une violation des 5 secondes ou une interception sur la remise. Un marcher sur la remise annule les points de la possession. Le trio avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 8 remises sur 10 partent avant la quatrième seconde.",
+      "Les deux receveurs offrent deux cibles distinctes à des hauteurs différentes.",
+      "Aucune passe risquée en cloche au-dessus de la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Attendre immobile que le passeur jette la balle.",
+      "Courir tous les deux vers le ballon au même endroit et amener deux défenseurs.",
+      "Oublier que le passeur a le droit de courir le long de la ligne après un panier encaissé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 (un passeur fixe et deux receveurs contre deux défenseurs) pour garder la pression de 5 secondes.",
+      "plus_de_joueurs": "Forme quatre trios et fais tourner deux équipes sur un demi-terrain pendant que deux autres travaillent en 2c2 sur l'autre moitié."
+    },
+    "variante_plus_facile": "Le défenseur du passeur reste les bras écartés à 2 mètres sans sauter ni crier.",
+    "variante_plus_difficile": "Autorise les défenseurs à changer sur les croisements des receveurs et limite la remise à 4 secondes.",
+    "progression": "L'exercice suivant prolonge la remise en jeu avec la remontée de balle sous la règle des 8 secondes."
+  },
+  {
+    "id": "d24-e3",
+    "lesson_id": "d24",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Passer la zone avant en moins de 8 secondes",
+    "resume": "Sous pression tout-terrain, le porteur et deux aides doivent franchir la ligne médiane en moins de 8 secondes en respectant les critères FIBA.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise tout le terrain ou, si tu n'as qu'un demi-terrain, place une ligne de plots à 10 mètres de la ligne médiane comme ligne de fond arrière et la ligne des trois points ou une ligne de plots à 12 mètres comme zone avant à franchir. Trois attaquants remontent la balle face à trois défenseurs actifs depuis la remise en jeu. Un joueur en attente ou toi-même déclenches un chronomètre de 8 secondes à voix haute dès que le receveur touche la balle en zone arrière. Une fois en zone avant, l'action s'arrête ou se conclut par un tir rapide.",
+    "deroulement": [
+      {"etape": "Explication des deux modes de franchissement", "duree_min": 2, "description": "Montre en marchant qu'en dribble les deux pieds et le ballon doivent passer, tandis qu'une passe suffit si un coéquipier a déjà ses deux pieds en zone avant."},
+      {"etape": "Série 1 : passe vers la zone avant", "duree_min": 5, "description": "Un ailier se démarque en zone avant pendant que le meneur fixe la pression : passe validée avant 8 secondes."},
+      {"etape": "Série 2 : choix dribble ou passe", "duree_min": 5, "description": "La défense choisit d'orienter le meneur sur une touche ou de bloquer la passe ; l'attaque choisit dribble ou relais avant les 8 secondes."}
+    ],
+    "consignes_coach": [
+      "Meneur : avance avec la tête levée, ne te laisse pas enfermer dans un coin près de la ligne.",
+      "En dribble, vérifie que tes deux pieds et la balle passent complètement la ligne médiane.",
+      "Partenaires en zone avant : posez vos deux pieds devant la ligne pour offrir une passe sûre.",
+      "Défenseurs : orientez le porteur côté touche pour l'obliger à ralentir."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'équipe valide l'entrée en zone avant en moins de 7 secondes sur au moins 8 montées sur 10.",
+      "Aucune erreur de retour en zone ni de pied traînant sur la ligne médiane en dribble.",
+      "Au moins une solution de passe est proposée en zone avant à chaque montée."
+    ],
+    "erreurs_frequentes": [
+      "S'arrêter à cheval sur la ligne médiane sans avoir passé les deux pieds et se faire piéger.",
+      "Passer à un partenaire qui saute encore à cheval sur la ligne médiane.",
+      "Dribbler tête baissée en reculant vers la ligne de fond sous pression."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 avec un meneur et un ailier qui vient offrir le relais en zone avant.",
+      "plus_de_joueurs": "Fais partir les vagues de 3c3 toutes les 20 secondes sur toute la longueur du terrain avec deux équipes qui attendent derrière les lignes."
+    },
+    "variante_plus_facile": "Les défenseurs ne peuvent pas prendre à deux avant la ligne médiane et restent en 1c1 strict.",
+    "variante_plus_difficile": "Autorise la prise à deux dès que le meneur tourne le dos, et réduis le délai à 6 secondes.",
+    "progression": "L'exercice suivant travaille la lecture de l'horloge des tirs et le passage à 14 secondes après rebond offensif."
+  },
+  {
+    "id": "d24-e4",
+    "lesson_id": "d24",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "Rebond offensif à 14 secondes en 4c4",
+    "resume": "En 4c4 sur demi-terrain, l'équipe attaque avec un chrono court puis enchaîne dès le rebond offensif sur une horloge remise à 14 secondes.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise un demi-terrain en 4c4 (meneur, deux extérieurs, un intérieur). Un joueur remplaçant ou ton assistant gère le chronomètre à voix haute. L'attaque démarre avec 10 secondes restantes sur l'horloge des tirs pour forcer un tir qui touche l'anneau. Si un attaquant capte le rebond offensif, toute l'équipe crie « 14 ! » et le chronomètre repart immédiatement pour 14 secondes. Après deux possessions offensives (ou dès que la défense prend le rebond), les équipes changent de rôle ou tournent avec l'équipe en attente.",
+    "deroulement": [
+      {"etape": "Rappel de la règle des 14 secondes", "duree_min": 2, "description": "Explique la différence entre un tir qui touche l'anneau (14 s) et un tir manqué qui ne touche rien (l'horloge continue)."},
+      {"etape": "Manche 1 : relance après rebond offensif", "duree_min": 4, "description": "Les équipes attaquent avec 10 s au départ ; si elles prennent le rebond, elles doivent ressortir ou finir proprement dans les 14 secondes."},
+      {"etape": "Manche 2 : fin de possession sous pression", "duree_min": 4, "description": "Même jeu mais avec seulement 6 secondes après un premier tir manqué si tu annonces « airball » pour tester l'écoute de l'horloge."},
+      {"etape": "Bilan collectif", "duree_min": 2, "description": "Fais le point sur la vitesse d'écartement des extérieurs après le rebond offensif."}
+    ],
+    "consignes_coach": [
+      "Au rebond offensif sur l'anneau, criez « 14 ! » et replacez-vous tout de suite derrière l'arc.",
+      "Intérieur : si la finition est bloquée, ressors vite sur un extérieur démarqué.",
+      "Défenseurs : restez vigilants sur le deuxième tir, le jeu repart très vite.",
+      "Regardez ou écoutez le temps restant : le tir doit quitter la main avant la sirène."
+    ],
+    "regles_et_score": "Chaque équipe joue 5 possessions. Panier sur première action (avant 10 s) : 2 points. Panier après rebond offensif validé sous les 14 secondes : 3 points (4 points si ressortie à trois points réussie). Violation de fin d'horloge (tir trop tardif ou sans toucher l'anneau) : -1 point et balle perdue. Un rebond défensif propre donne 1 point à la défense. L'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Aucun tir n'est bloqué par la sirène des 14 secondes après rebond offensif.",
+      "Les extérieurs se replacent derrière l'arc dans les 2 secondes suivant le rebond offensif.",
+      "Les joueurs distinguent clairement un tir ayant touché l'anneau d'un tir court."
+    ],
+    "erreurs_frequentes": [
+      "Croire qu'on a 24 secondes après le rebond offensif et faire tourner la balle sans attaquer.",
+      "Forcer une mauvaise claquette dans trois défenseurs alors qu'il reste 12 secondes pour ressortir.",
+      "Laisser le ballon dans les mains à la dernière seconde sans tenter de tir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un intérieur et deux extérieurs en gardant le décompte à 10 s puis 14 s.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre joueurs toutes les trois possessions."
+    },
+    "variante_plus_facile": "Lance l'action directement sur un tir volontaire manqué sur l'anneau par le coach pour travailler la réaction à 14 secondes.",
+    "variante_plus_difficile": "Démarre à 8 secondes au chrono et attribue 2 points à la défense si aucun tir ne touche l'anneau à temps.",
+    "progression": "L'exercice suivant réunit les quatre délais (5 s, 8 s, 14 s, 24 s) dans une opposition en 4c4."
+  },
+  {
+    "id": "d24-e5",
+    "lesson_id": "d24",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 chronos en chaîne : 5 s, 8 s, 24 s et 14 s",
+    "resume": "En 4c4 sur terrain complet ou demi-terrain étendu, chaque possession enchaîne remise en 5 s, passage en 8 s et tir avant 24 s (ou 14 s).",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre", "sifflet"],
+    "organisation": "Utilise le terrain entier (ou un demi-terrain où une ligne de plots à 10 mètres figure la ligne médiane à franchir vers le panier). Deux équipes de quatre s'opposent : chaque possession débute par une remise en jeu ligne de fond arrière (5 s). L'équipe doit ensuite franchir la zone avant en moins de 8 secondes et conclure en 24 secondes (14 s sur rebond offensif). Un joueur remplaçant ou un assistant tient le chrono et crie les paliers (« 5 », « 8 », « 10 restantes »). Les équipes tournent toutes les 4 minutes ou après 4 possessions.",
+    "deroulement": [
+      {"etape": "Briefing sur l'enchaînement", "duree_min": 2, "description": "Rappelle la chronologie complète d'une possession et désigne un annonceur de chrono sur le bord du terrain."},
+      {"etape": "Manche 1 : pression sur toute la possession", "duree_min": 5, "description": "Quatre minutes de jeu continu avec application stricte des 5 s, 8 s, 24 s, 14 s et du pied de pivot."},
+      {"etape": "Pause et correction", "duree_min": 2, "description": "Analyse la violation la plus fréquente de la première manche et corrige l'aide des non-porteurs."},
+      {"etape": "Manche 2 : inversion et intensité", "duree_min": 5, "description": "Deuxième manche de 4 minutes avec bonus défensif si une équipe provoque une violation de chrono."}
+    ],
+    "consignes_coach": [
+      "Passeur sur remise en jeu : joue sous 4 secondes pour laisser du temps aux 8 secondes.",
+      "En zone arrière, gardez toujours une passe courte en sécurité et une passe longue en zone avant.",
+      "À cinq secondes de la fin des 24 s, attaquez le cercle ou prenez un tir ouvert : jamais de sirène !",
+      "Défenseurs : chaque seconde gagnée en zone arrière aide l'équipe en zone avant."
+    ],
+    "regles_et_score": "Panier normal : 2 points (3 points derrière l'arc). Bonus attaque : +1 point si l'équipe franchit la ligne médiane en moins de 5 secondes et marque sur la même possession. Bonus défense : +2 points pour chaque violation provoquée (5 secondes sur remise ou porteur collé, 8 secondes en zone arrière, 24/14 secondes ou marcher au départ en dribble). La première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 violations de chrono ou de marcher au départ sur toute la durée d'une manche.",
+      "Les joueurs annoncent spontanément le temps restant en fin d'horloge.",
+      "La défense provoque au moins 2 situations de 5 secondes ou 8 secondes par manche."
+    ],
+    "erreurs_frequentes": [
+      "Perdre 4 secondes sur la remise en jeu et être déjà en retard pour les 8 secondes.",
+      "Lever le pied de pivot au démarrage quand un défenseur approche pour compter 5 secondes.",
+      "Arrêter de jouer à 3 secondes de la sirène au lieu de tenter un tir sur l'anneau."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 sur un demi-terrain étendu avec une ligne médiane matérialisée par des plots.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre ou cinq joueurs : celle qui attend assure le chronométrage des 5 s, 8 s et 24 s."
+    },
+    "variante_plus_facile": "Accorde 10 secondes pour passer en zone avant et 28 secondes d'attaque pendant la première manche.",
+    "variante_plus_difficile": "Interdis de dribbler pour passer la ligne médiane lors de la manche 2 : l'équipe doit franchir en passe avant 8 secondes.",
+    "progression": "Le match à thème final met ces règles en situation réelle de 5c5 avec arbitres et tableau de score."
+  },
+  {
+    "id": "d24-e6",
+    "lesson_id": "d24",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : la maîtrise des chronos FIBA",
+    "resume": "Match 5c5 où la rigueur sur les 5 s, 8 s, 14 s, 24 s et le pied de pivot rapporte des points bonus et sanctionne chaque violation.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 (ou un demi-terrain étendu avec ligne médiane tracée par des plots si tu n'as qu'une moitié). Deux équipes de cinq jouent avec une éventuelle relève sur le banc. Un joueur ou assistant gère l'horloge des 24/14 s à voix haute et toi, tu arbitres les 5 s, les 8 s et le pied de pivot. Chaque mi-temps dure 5 minutes, avec un arrêt bref à la pause pour ajuster la communication collective. Le score combine paniers marqués et gestion des chronos.",
+    "deroulement": [
+      {"etape": "Briefing réglementaire", "duree_min": 3, "description": "Rappelle les quatre délais FIBA, la remise à 14 s sur rebond offensif et le lâcher de balle avant le pied de pivot."},
+      {"etape": "Mi-temps 1", "duree_min": 5, "description": "Match 5c5 avec décompte sonore des derniers instants de chaque horloge et marquage des bonus/malus."},
+      {"etape": "Temps-mort collectif", "duree_min": 2, "description": "Identifie si les pertes viennent plutôt des 5 s, des 8 s, des 14/24 s ou du pied de pivot et donne une consigne d'équipe."},
+      {"etape": "Mi-temps 2", "duree_min": 5, "description": "Reprise du match en changeant les meneurs et les responsables des remises en jeu."},
+      {"etape": "Bilan et quiz oral", "duree_min": 3, "description": "Annonce le score final et vérifie par trois questions rapides que tout le groupe maîtrise les quatre délais."}
+    ],
+    "consignes_coach": [
+      "Meneur, parle fort : annonce le temps restant dès qu'il reste moins de 8 secondes.",
+      "Remise en jeu : on court tout de suite, balle lâchée avant 4 secondes.",
+      "Sous pression à moins d'un mètre, deux coéquipiers viennent offrir une passe courte.",
+      "En défense, comptez ensemble pour forcer les 5 secondes ou enfermer avant la ligne médiane."
+    ],
+    "regles_et_score": "Match en deux périodes de 5 minutes. Panier normal : 2 points (3 points derrière l'arc). Bonus : +1 point pour un panier inscrit après un rebond offensif géré sous les 14 secondes, +1 point pour l'équipe qui provoque une violation adverse de 5 s, 8 s ou 24/14 s par sa défense collective. Malus : -1 point à l'équipe qui commet un marcher au départ en dribble ou une violation de chronomètre. L'équipe totalisant le plus de points à l'issue des deux périodes gagne.",
+    "criteres_reussite": [
+      "Zéro violation des 8 secondes et au maximum une violation de 5 s ou 24 s sur une période de 5 minutes.",
+      "Chaque rebond offensif donne lieu à une annonce vocale et à une tentative avant la fin des 14 s.",
+      "Moins de deux marchers au départ sur l'ensemble du match."
+    ],
+    "erreurs_frequentes": [
+      "Se précipiter dès l'entrée en zone avant alors qu'il reste encore 16 secondes à l'horloge.",
+      "Oublier de venir aider le meneur face au pressing tout-terrain avant la 5e seconde.",
+      "Croire avoir 24 secondes après un rebond offensif et laisser passer l'occasion de tirer.",
+      "Soulever le pied de pivot sous l'effet de la surprise quand un défenseur colle à moins d'un mètre."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les mêmes règles et un coach ou joueur blessé au chronomètre.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les 4 minutes ; l'équipe au repos tient le score et les chronomètres."
+    },
+    "variante_plus_facile": "Annonce systématiquement les 3 dernières secondes de chaque chrono (« 3, 2, 1 ! ») pour guider les jeunes.",
+    "variante_plus_difficile": "N'annonce plus les temps depuis le banc : les joueurs sur le terrain et la relève doivent gérer eux-mêmes le rythme et la communication.",
+    "progression": "Enchaîne avec la leçon suivante sur la gestion des fautes, du cylindre et de la pénalité d'équipe."
+  }
+]

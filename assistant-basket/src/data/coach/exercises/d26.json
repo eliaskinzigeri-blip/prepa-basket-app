@@ -1,0 +1,259 @@
+[
+  {
+    "id": "d26-e1",
+    "lesson_id": "d26",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Changer de rythme au signal : tempo rapide ou conservation",
+    "resume": "Les cinq joueurs sans opposition apprennent à accélérer en contre-attaque pour un tir rapide ou à calmer le jeu en faisant circuler la balle selon le score annoncé.",
+    "duree_min": 8,
+    "effectif": {"min": 5, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise un demi-terrain (ou le terrain entier si disponible) avec cinq joueurs en jeu : meneur, deux ailiers, deux intérieurs. L'équipe part depuis un rebond défensif fictif sous le panier ou au milieu du terrain. Juste avant de lancer la balle au meneur, tu annonces un scénario à voix haute : soit « -4, 30 secondes » (rythme rapide), soit « +6, 40 secondes » (rythme lent et sûr). Les cinq joueurs enchaînent l'action demandée, puis la vague suivante de cinq entre en jeu.",
+    "deroulement": [
+      {"etape": "Présentation des deux rythmes", "duree_min": 2, "description": "Explique l'écart de vitesse entre une attaque rapide en 6 secondes et une possession contrôlée qui cherche un panier sûr après 16 secondes."},
+      {"etape": "Passages en rythme rapide (-4 ou 2-for-1)", "duree_min": 3, "description": "Dès ton annonce, les extérieurs sprintent dans les couloirs et le meneur déclenche un tir ouvert ou un double pas en moins de 7 secondes."},
+      {"etape": "Passages en conservation (+6 en fin de match)", "duree_min": 3, "description": "Dès ton annonce, l'équipe s'écarte, enchaîne au moins 6 passes propres sans dribble inutile et termine par un tir facile près du cercle après 16 secondes."}
+    ],
+    "consignes_coach": [
+      "Écoute l'annonce avant même de toucher la balle : le score dicte ta vitesse !",
+      "En rythme +6, refusez les tirs lointains rapides et gardez le ballon protégé à deux mains.",
+      "En rythme rapide, poussez la passe vers l'avant au lieu de dribbler sur place.",
+      "Parlez ensemble pour valider le tempo : « On calme ! » ou « On pousse ! »."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "En scénario rapide, le tir est pris proprement en moins de 7 secondes sur 4 vagues sur 5.",
+      "En scénario conservation, aucune passe risquée ni aucun tir avant 15 secondes sur 4 vagues sur 5.",
+      "Les cinq joueurs adaptent visiblement leur vitesse de course dès l'annonce du coach."
+    ],
+    "erreurs_frequentes": [
+      "Tirer dès la quatrième seconde même quand le coach a annoncé +6.",
+      "Trottiner sur le scénario rapide et dépasser les 8 secondes.",
+      "Rester statique et attendre la balle au lieu d'offrir des passes sûres en conservation."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille par vagues de trois ou quatre joueurs (un meneur, deux ailiers, un pivot) sur un demi-terrain.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : une en jeu, une prête derrière la ligne de fond, une qui récupère sur le côté."
+    },
+    "variante_plus_facile": "Annonce le scénario trois secondes avant la passe de départ pour laisser aux joueurs le temps de réagir.",
+    "variante_plus_difficile": "Change le scénario en cours de possession en criant « Temps mort +6 ! » ou « -2 ! » quand l'équipe passe la ligne médiane.",
+    "progression": "L'exercice suivant ajoute trois défenseurs pour travailler la conservation à +5 sous pression réelle."
+  },
+  {
+    "id": "d26-e2",
+    "lesson_id": "d26",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 à +5 : protéger la balle et user l'horloge",
+    "resume": "En 3c3 avec score fictif de +5 à 45 secondes de la fin, l'attaque doit conserver la balle 18 secondes et obtenir un tir sûr sans faute ni perte de balle.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants (sommet, aile droite, aile gauche) et trois défenseurs. Un joueur en attente ou ton assistant compte fort les secondes à partir de 24 jusqu'à 0. Le scénario est fixe : l'attaque mène de 5 points à 45 secondes du buzzer et joue une possession complète. Les défenseurs mettent une forte pression sur les lignes de passe pour récupérer la balle ou provoquer un tir rapide. Chaque trio joue trois possessions en attaque puis défend trois possessions.",
+    "deroulement": [
+      {"etape": "Mise en place du scénario +5", "duree_min": 2, "description": "Rappelle la règle : en avance de 5 points, on ne prend pas de tir à trois points rapide ; on fait courir la défense et on garde la balle."},
+      {"etape": "Manche 1 : garder la balle 18 secondes", "duree_min": 4, "description": "L'attaque doit tenir au moins 18 secondes avant de tenter un tir près du cercle ou un tir très ouvert."},
+      {"etape": "Manche 2 : pression tout demi-terrain", "duree_min": 4, "description": "Les défenseurs ont le droit de nier la première passe et d'attaquer la balle, obligeant les trois attaquants à faire des coupes en V et des renversements."}
+    ],
+    "consignes_coach": [
+      "Même si tu es seul à 7 mètres à la sixième seconde, refuse le tir et fais tourner !",
+      "Les non-porteurs : venez en V à hauteur de passe sûre, jamais de passe traversante risquée.",
+      "Protégez le ballon sous le menton ou à la hanche si le défenseur vous colle à moins d'un mètre.",
+      "Terminez par un panier sûr dans les cinq dernières secondes de l'horloge."
+    ],
+    "regles_et_score": "Chaque trio joue 3 possessions en attaque puis 3 en défense. Attaque : 2 points si l'équipe tient au moins 18 secondes sans perte de balle et tente un tir sur l'anneau avant la 24e seconde (+1 point supplémentaire si le panier est marqué). 0 point si un tir est pris avant 15 secondes (hors double pas tout seul sous le panier). Défense : 2 points si elle vole la balle ou provoque une violation des 5 s ou 24 s.",
+    "criteres_reussite": [
+      "Au moins 7 possessions sur 10 dépassent les 18 secondes sans perte de balle.",
+      "Aucun tir précipité pris dans les 12 premières secondes.",
+      "Les passes restent courtes et tendues vers des cibles démarquées en V."
+    ],
+    "erreurs_frequentes": [
+      "Prendre un tir lointain par peur de la pression défensive.",
+      "Se faire compter 5 secondes à l'arrêt faute d'avoir gardé son dribble ou d'avoir eu une aide proche.",
+      "Tenter une passe lobée au-dessus de la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 + un passeur neutre au sommet pour conserver la pression sur les passes.",
+      "plus_de_joueurs": "Fais tourner quatre trios : deux en jeu pendant que les deux autres comptent le chrono et observent les passes."
+    },
+    "variante_plus_facile": "Interdis la prise à deux aux défenseurs pour faciliter la circulation des passes.",
+    "variante_plus_difficile": "Réduis l'espace de jeu au-dessus de la ligne des lancers francs pendant les 12 premières secondes avant d'ouvrir la raquette.",
+    "progression": "L'exercice suivant passe au scénario opposé : être mené de 2 points en fin de match avec remise en jeu en zone avant."
+  },
+  {
+    "id": "d26-e3",
+    "lesson_id": "d26",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Fin de match à -2 : remise en jeu zone avant (14 s FIBA)",
+    "resume": "Après temps-mort FIBA dans les deux dernières minutes, l'équipe menée de 2 points exécute une remise en jeu en zone avant pour attaquer le cercle.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise un demi-terrain en 4c4 ou 5c5. Place un plot sur la ligne de touche en zone avant, à hauteur de la ligne des lancers francs prolongée : c'est la remise en jeu après temps-mort FIBA. Tu donnes deux scénarios à l'attaque : « -2 points, 12 secondes restantes » (attaquer le cercle pour égaliser ou obtenir des lancers) ou « -3 points, 10 secondes restantes » (tir ouvert derrière l'arc ou panier rapide à deux points). Les deux équipes inversent les rôles toutes les 3 actions.",
+    "deroulement": [
+      {"etape": "Explication de la règle FIBA zone avant", "duree_min": 2, "description": "Rappelle qu'après temps-mort dans les 2 dernières minutes du 4e quart-temps ou d'une prolongation, le coach peut avancer la remise en zone avant avec 14 s (ou le temps restant si inférieur)."},
+      {"etape": "Série 1 : scénario -2 (12 secondes)", "duree_min": 5, "description": "Remise en jeu rapide vers un porteur qui attaque l'intervalle vers le cercle avec les quatre autres écartés ou au rebond."},
+      {"etape": "Série 2 : scénario -3 (10 secondes)", "duree_min": 5, "description": "Remise vers le meneur ou l'arrière avec écran sans ballon pour chercher un tir propre derrière l'arc ou une finition très rapide."}
+    ],
+    "consignes_coach": [
+      "Passeur sur la touche : lis la défense, entre la balle proprement en moins de 4 secondes.",
+      "À -2, attaque le cercle : un double pas ou deux lancers francs valent autant qu'un tir héroïque !",
+      "À -3, si le tir derrière l'arc est fermé, prends le panier à deux points très vite et prépare le pressing.",
+      "Défenseurs : zéro faute sur le tireur et verrouillez le rebond jusqu'à la sirène !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "La remise en jeu entre proprement sans perte de balle sur au moins 8 actions sur 10.",
+      "En scénario -2, l'équipe attaque la raquette dans au moins 8 possessions sur 10.",
+      "Un tir propre est tenté avant la fin du chrono imparti à chaque possession."
+    ],
+    "erreurs_frequentes": [
+      "Forcer un tir contesté à trois points alors que l'équipe n'est menée que de 2 points.",
+      "Rater la remise en jeu parce que les quatre joueurs restent immobiles derrière leurs défenseurs.",
+      "Tirer trop tard après le coup de sifflet final."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un remiseur fixe sur la ligne de touche côté droit.",
+      "plus_de_joueurs": "Fais tourner trois groupes de quatre ou cinq joueurs : un en attaque, un en défense, un en observation/chronométrage."
+    },
+    "variante_plus_facile": "Accorde 14 secondes pleines à l'attaque et interdis à la défense de contester la passe de remise en jeu à moins d'un mètre.",
+    "variante_plus_difficile": "Réduis le chrono restant à 6 secondes pour obliger un déclenchement ultra-rapide dès la remise.",
+    "progression": "L'exercice suivant travaille le timing spécifique des fins de quart-temps avec le jeu du deux pour un."
+  },
+  {
+    "id": "d26-e4",
+    "lesson_id": "d26",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : réussir le deux pour un (35 secondes au chrono)",
+    "resume": "En 4c4 avec chronomètre lancé à 35 secondes de la fin du quart-temps, l'équipe en attaque doit obtenir un bon tir rapide puis défendre pour récupérer une dernière possession.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise tout le terrain (ou un demi-terrain où la défense repart de la ligne médiane après panier ou rebond pour simuler l'aller-retour). Deux équipes de quatre jouent des séquences complètes de 35 secondes de fin de quart-temps. Au coup de sifflet, le chronomètre de 35 secondes démarre pour l'équipe A qui attaque depuis la ligne médiane (ou son camp) : elle doit tirer vers 27–30 secondes restantes, puis défendre la possession de l'équipe B (maximum 24 s), puis profiter des dernières secondes pour reprendre un dernier tir !",
+    "deroulement": [
+      {"etape": "Comprendre la fenêtre 35–26 secondes", "duree_min": 2, "description": "Explique avec un chrono visible pourquoi tirer vers 27 secondes restantes garantit de récupérer la balle après l'horloge des 24 s adverses."},
+      {"etape": "Séquences équipe A en attaque initiale", "duree_min": 4, "description": "Équipe A joue trois séquences de 35 secondes en visant le deux pour un sans forcer un mauvais tir."},
+      {"etape": "Séquences équipe B en attaque initiale", "duree_min": 4, "description": "Inversion des rôles : équipe B gère les 35 secondes tandis qu'équipe A essaie de consommer le chrono sur sa possession."},
+      {"etape": "Débriefing horloge", "duree_min": 2, "description": "Compare les séquences réussies et montre la différence entre un bon tir rapide et une balle jetée."}
+    ],
+    "consignes_coach": [
+      "À 35 secondes, poussez vite sans paniquer : cherchez un bon tir avant 26 secondes restantes !",
+      "Ne jetez pas un tir impossible juste pour le chrono : attaquez un intervalle ou un tir ouvert.",
+      "Dès le tir ou le panier, repliez vite pour ne pas prendre un panier facile sur la contre-attaque.",
+      "Équipe qui défend d'abord : si vous récupérez à 25 secondes, gardez la balle pour leur laisser le moins de secondes possible !"
+    ],
+    "regles_et_score": "Chaque séquence de 35 secondes est notée. Points normaux sur les paniers (2 points ou 3 points). Bonus tactique : +2 points à l'équipe initiale si elle prend un bon tir avant la 26e seconde restante ET parvient à tenter un deuxième tir avant la sirène des 35 secondes. Bonus à l'équipe adverse : +2 points si elle empêche le deux pour un ou marque en gardant le dernier tir du quart-temps. L'équipe avec le plus de points après 6 séquences gagne.",
+    "criteres_reussite": [
+      "L'équipe en attaque déclenche sa première tentative entre 30 et 25 secondes restantes sur 4 séquences sur 6.",
+      "Le tir initial est un vrai tir ouvert ou près du cercle (pas un tir déséquilibré à 9 mètres).",
+      "Les joueurs annoncent spontanément le temps restant au rebond défensif."
+    ],
+    "erreurs_frequentes": [
+      "Prendre trop de temps (tir à 18 secondes restantes) et offrir la toute dernière possession à l'adversaire.",
+      "Balancer un tir forcé après 2 secondes sans regarder ses partenaires.",
+      "Oublier de se replier après le premier panier marqué."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 sur un demi-terrain étendu (la balle ressort derrière une ligne de plots à 10 mètres entre deux possessions).",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre joueurs toutes les deux séquences ; l'équipe au repos gère le chrono et l'annonce à voix haute."
+    },
+    "variante_plus_facile": "Lance la séquence à 38 secondes restantes pour donner plus de marge au premier tir.",
+    "variante_plus_difficile": "Démarre à 31 secondes restantes et exige un panier ou un tir ouvert propre avant 25 secondes.",
+    "progression": "L'exercice suivant travaille la défense et les décisions à +3 points dans les dernières secondes."
+  },
+  {
+    "id": "d26-e5",
+    "lesson_id": "d26",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 fin de match à +3 : défendre l'arc ou faute au sol légale",
+    "resume": "En 4c4 avec +3 points à 12 secondes de la fin, la défense applique exactement la consigne du coach : zéro faute sur tir à trois points ou faute au sol propre sur le ballon.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec remise en jeu sur la touche en zone avant. Avant chaque action de 12 secondes (ou 8 secondes), tu réunis brièvement la défense comme lors d'un temps-mort et tu donnes une des deux consignes : Option A « Défense pure : zéro faute sur un tir à trois points, passez au-dessus de tous les écrans » ; Option B « Faute au sol avant le geste de tir, mais jouez clairement le ballon pour éviter l'antisportive FIBA ». Les autres joueurs attendent et observent pour devenir arbitres du contact.",
+    "deroulement": [
+      {"etape": "Mise au point des deux options à +3", "duree_min": 2, "description": "Explique la différence tactique entre défendre l'arc sans faute et commettre une faute au sol propre sur le ballon en FIBA."},
+      {"etape": "Série Option A : verrouiller la ligne à 3 points", "duree_min": 5, "description": "L'attaque cherche un tir à trois points en 10 secondes ; la défense conteste tout derrière l'arc sans sauter sur les feintes ni faire faute."},
+      {"etape": "Pause et vérification FIBA", "duree_min": 2, "description": "Corrige les mains qui traînent ou les contacts dans la zone d'atterrissage avant de passer à l'option B."},
+      {"etape": "Série Option B : faute au sol en jouant le ballon", "duree_min": 5, "description": "Dès la remise en jeu avant le geste de tir, le défenseur cherche à toucher la balle proprement pour obtenir le coup de sifflet légal (2 lancers, pas d'antisportive)."}
+    ],
+    "consignes_coach": [
+      "Option A : acceptez même un panier à deux points rapide s'il le faut, mais ZÉRO trois points ni faute sur tir !",
+      "Sur les écrans derrière l'arc, annoncez et changez ou passez au-dessus sans hésiter.",
+      "Option B : intervenez avant que l'attaquant ne lève le ballon pour tirer, et touchez le ballon ou l'avant-bras devant lui — jamais dans le dos !",
+      "Attaquants : si vous sentez qu'ils veulent faire faute, déclenchez vite vers le cercle ou en tir."
+    ],
+    "regles_et_score": "Chaque équipe défend 4 possessions en Option A et 4 en Option B. Option A : défense gagne 2 points si l'attaque ne marque pas à 3 points et ne obtient aucun lancer franc ; l'attaque gagne 3 points sur un panier à 3 points ou une faute sur tir à 3 points. Option B : défense gagne 2 points si elle provoque une faute ordinaire au sol en jouant la balle avant le tir ; elle perd 3 points si l'arbitre siffle faute antisportive ou faute sur action de tir à 3 points.",
+    "criteres_reussite": [
+      "En Option A, aucune faute sur tir à trois points et aucun tir à trois points complètement ouvert.",
+      "En Option B, la faute est commise avant le geste de tir et en jouant le ballon (zéro antisportive).",
+      "La défense communique collectivement sur les écrans dès la remise en jeu."
+    ],
+    "erreurs_frequentes": [
+      "Confondre les deux consignes et faire faute alors que le tireur a déjà armé derrière l'arc.",
+      "Retenir l'attaquant par le maillot en Option B et concéder une antisportive (lancers + balle).",
+      "Laisser un shooteur libre dans le coin en aidant inutilement dans la raquette à +3."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un remiseur sur touche et deux extérieurs qui utilisent un écran.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les 4 actions."
+    },
+    "variante_plus_facile": "Ralentis l'action en jouant uniquement l'Option A avec interdiction des écrans croisés.",
+    "variante_plus_difficile": "Réduis le chrono à 6 secondes et laisse la défense choisir secrètement entre Option A et Option B à chaque possession.",
+    "progression": "Le match à thème final rassemble toutes les situations de score et de temps en 5c5."
+  },
+  {
+    "id": "d26-e6",
+    "lesson_id": "d26",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : quatre scénarios de fin de match",
+    "resume": "Match 5c5 divisé en quatre courtes séquences scénarisées (+4, 33 s pour le deux pour un, -2 avec remise zone avant, +1 dernière défense) pour juger la lecture collective.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre", "tableau de score"],
+    "organisation": "Utilise tout le terrain (ou un demi-terrain étendu) en 5c5 avec deux équipes et une éventuelle relève sur le banc qui gère le tableau d'affichage et l'horloge. Au lieu d'un match continu banal, tu enchaînes quatre séquences réalistes de 2 à 3 minutes simulées (45 s réelles à 1 min 30), en inversant les rôles à mi-parcours pour que chaque équipe vive les situations d'avance et de retard. Tu donnes à chaque équipe ses deux temps-morts FIBA utilisables en fin de séquence pour avancer la remise en jeu.",
+    "deroulement": [
+      {"etape": "Briefing et remise des feuilles de scénario", "duree_min": 3, "description": "Explique les quatre situations et rappelle la règle FIBA d'avancée de la remise en jeu en zone avant après temps-mort."},
+      {"etape": "Séquence 1 et 2 : gestion de l'avance (+4) et deux pour un (34 s)", "duree_min": 5, "description": "Une équipe défend +4 pendant 50 secondes puis les deux jouent une fin de quart-temps à 34 secondes pour le deux pour un."},
+      {"etape": "Temps-mort de régulation", "duree_min": 2, "description": "Fais verbaliser par les meneurs et arrières les erreurs de tempo ou les choix justes observés."},
+      {"etape": "Séquence 3 et 4 : -2 à 18 secondes et inversion des rôles", "duree_min": 5, "description": "Utilisation du temps-mort pour remise en jeu en zone avant (14 s) à -2, puis inversion complète des scénarios pour la deuxième équipe."},
+      {"etape": "Bilan final du match", "duree_min": 3, "description": "Additionne les points réels et les points de lecture tactique pour désigner l'équipe la plus intelligente au chrono."}
+    ],
+    "consignes_coach": [
+      "Avant chaque remise en jeu, regardez le tableau et annoncez le score à voix haute !",
+      "En avance, allongez l'horloge ; en retard, attaquez fort sans jeter la balle.",
+      "Utilisez le temps-mort intelligemment pour passer la remise en jeu en zone avant.",
+      "Dernière défense à +1 ou +2 : pieds actifs, mains hautes, zéro faute bête !"
+    ],
+    "regles_et_score": "Chaque scénario remporté (garder l'avantage ou reprendre l'avantage dans le temps imparti) rapporte 3 points de match. Points bonus de coaching : +1 point pour un deux pour un réussi autour de 27 secondes restantes, +1 point si l'équipe en avance tient au moins 18 secondes sans tirer trop tôt ni perdre la balle, +1 point pour une défense propre à +1/+2 sans faute gratuite dans les 15 dernières secondes. Malus : -1 point pour un tir précipité à +4 ou une faute inutile sur tir extérieur en avance. L'équipe avec le plus de points totaux gagne.",
+    "criteres_reussite": [
+      "Les joueurs vérifient le tableau et annoncent le temps restant avant chaque remise en jeu.",
+      "Aucune possession en avance n'est gâchée par un tir précipité en début d'horloge.",
+      "Les deux équipes appliquent correctement le temps-mort FIBA pour remise en zone avant."
+    ],
+    "erreurs_frequentes": [
+      "Jouer exactement au même rythme à +4 qu'à -2.",
+      "Oublier de demander le temps-mort avant de remettre la balle en zone arrière dans les deux dernières minutes.",
+      "Commettre une faute inutile à 8 mètres sur la dernière possession à +1.",
+      "Se laisser surprendre par la sirène finale en attendant trop longtemps pour attaquer le cercle à -2."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain en utilisant des plots comme ligne médiane pour simuler la remise en zone avant.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq joueurs sur les quatre scénarios : chaque équipe joue deux scénarios en attaque initiale et deux en défense."
+    },
+    "variante_plus_facile": "Annonce depuis le banc les moments clés (« Calmez ! », « Temps-mort maintenant ! », « 10 secondes ! »).",
+    "variante_plus_difficile": "Laisse les joueurs sur le terrain décider eux-mêmes de prendre le temps-mort et gérer les annonces sans aucune indication du banc.",
+    "progression": "Enchaîne avec la leçon suivante qui rassemble toutes les missions collectives de l'arrière (n°2) dans l'équipe."
+  }
+]

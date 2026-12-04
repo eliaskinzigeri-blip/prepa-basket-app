@@ -1,0 +1,136 @@
+{
+  "id": "i07",
+  "level": "intermediaire",
+  "theme": "Écrans sans ballon",
+  "title": "Le flare screen : écarter ton tireur côté faible",
+  "resume": "Tu apprends à ton équipe à poser un écran de fuite dans l'angle mort d'un défenseur pour libérer un tireur loin du ballon. Le passeur délivre une passe sautée et l'équipe punit chaque réaction défensive.",
+  "objectif_equipe": "Sur un flare screen, le tireur feinte vers le ballon, fuit large derrière l'arc, le poseur reste immobile, le passeur envoie une skip pass tendue, et chaque joueur lit les trois réactions du défenseur.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Contrairement au down screen qui ramène le tireur vers le ballon, le flare screen l'envoie à l'opposé, vers l'aile faible ou le coin. Il exploite un réflexe des défenseurs : quand ils regardent le ballon ou aident côté fort, leur dos reste ouvert côté faible. Un poseur vient se placer dans cet angle mort, le tireur fuit vers le large et reçoit une passe transversale sautée (skip pass) pour tirer ouvert. Pour toi, c'est une action à trois joueurs : le tireur, le poseur et le passeur. Elle demande de l'espace, donc tes deux autres attaquants doivent écarter la défense."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place le passeur (1) à l'aile gauche avec le ballon, le tireur (2) au sommet, le poseur (4) près du coude droit et le 5 au bloc gauche. Le 4 se place derrière ou sur la hanche du défenseur du tireur, dos orienté vers la touche où le tireur va fuir. Le 2 fait un ou deux pas vifs vers le ballon, puis explose par-dessus l'écran vers l'aile droite, large derrière l'arc. Le 1 attend, regarde, puis envoie une passe tendue et haute. Commence sans défense, puis ajoute le défenseur du tireur, ensuite le défenseur du poseur et enfin l'aide côté ballon."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord la feinte du tireur : fait-il un vrai pas vers le ballon avant de fuir ? Vérifie que le poseur est placé dans l'angle mort, immobile, et non devant le défenseur. Observe l'écartement : le tireur doit s'éloigner du ballon et rester derrière la ligne à 3 points, sinon la fenêtre de passe se ferme. Regarde le passeur : sa passe est-elle tendue et rapide, pas en cloche ? Note aussi les réactions du défenseur : sous l'écran, trop haut, ou changement. Vérifie que le 5 et le 3 ne se placent pas sur la trajectoire de la skip pass."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique que le défenseur regarde le ballon, donc il ne voit pas ce qui arrive derrière lui. Dis aux joueurs : « Vends un appel vers la balle, puis pars de l'autre côté. » Le tireur doit retenir deux mots : feinte et large. Le poseur retient : dos à la touche, immobile. Le passeur retient : tendue, pas en cloche. Montre les trois lectures avec des défenseurs volontaires : dessous, trop haut, changement. Pour chaque lecture, fais répéter la réponse : tir ou change cut, back-door ou curl, passe au poseur qui glisse. Termine en demandant à chaque joueur de nommer son rôle."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 tient le ballon à l'aile gauche, le 2 est au sommet, le 5 au bloc gauche, le 3 dans le coin gauche. Le 4 glisse vers la hanche de D2, dos à la touche droite.",
+      "defense": "D1 est sur le porteur. D2 regarde le ballon. D4 suit le poseur. D3 et D5 sont en aide côté ballon.",
+      "regard_du_coach": "Le 4 est-il bien dans l'angle mort de D2, et à l'arrêt avant le départ du 2 ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 2 fait un pas vif vers le 1 pour attirer D2, puis fuit par-dessus l'écran vers l'aile droite. Le 1 garde les yeux sur le tireur.",
+      "defense": "D2 s'engage vers la balle puis se heurte au poseur. D4 doit décider : rester sur le 4 ou aider.",
+      "regard_du_coach": "La feinte est-elle vraie ? Le 2 passe-t-il près de l'épaule du poseur ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 2 s'écarte derrière l'arc à l'aile droite, mains prêtes. Le 1 envoie une skip pass haute et tendue. Le 3 et le 5 restent loin de la trajectoire.",
+      "defense": "D2 est en retard. Les aides côté ballon doivent choisir entre rester ou couvrir la skip pass.",
+      "regard_du_coach": "La passe est-elle rapide ? Le 2 reçoit-il équilibré pour tirer sans repartir ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Si D2 anticipe trop haut, le 2 coupe back-door. S'il plonge dessous trop tôt, il fait un change cut vers le ballon. Sur un changement, le 4 glisse vers le cercle.",
+      "defense": "D2 et D4 changent ou se gênent. Un défenseur sort sur le tireur, l'autre se retrouve en retard.",
+      "regard_du_coach": "Le 1 voit-il le poseur qui glisse ? Le 5 libère-t-il la raquette ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur de délivrer la skip pass tendue, sans la télégraphier trop tôt, puis de regarder le poseur qui glisse en cas de changement.",
+    "arriere": "Demande à l'arrière de feinter vers le porteur, puis de fuir par-dessus l'écran, large derrière l'arc, et de lire le défenseur : tir, change cut ou back-door.",
+    "ailier": "Demande à l'ailier de garder le coin ou de poser l'écran avec un angle dos à la touche, puis de décrocher vers le panier si les deux défenseurs changent.",
+    "ailier_fort": "Demande à l'ailier fort de poser l'écran dans l'angle mort, de rester immobile au contact, puis d'ouvrir vers la raquette si le défenseur du tireur change sur lui.",
+    "pivot": "Demande au pivot de rester côté ballon, loin de la trajectoire de la passe, pour fixer une aide et donner un appui si la skip pass n'est pas jouée."
+  },
+  "points_observation": [
+    "Le tireur feinte vraiment vers le ballon avant de fuir.",
+    "Le poseur est dans l'angle mort du défenseur, dos à la touche, immobile.",
+    "Le tireur s'écarte derrière la ligne à 3 points et ne se rapproche pas du ballon.",
+    "La skip pass est tendue, haute, rapide et arrive dans la poche de tir.",
+    "Le tireur lit le défenseur : tir, change cut ou back-door.",
+    "Sur un changement, le poseur glisse vers le cercle et il est servi."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le tireur fuit sans feinter vers le ballon.",
+      "cause": "Il part dès qu'il voit le poseur arriver, sans penser à engager le défenseur.",
+      "correction_coach": "Impose un pas visible vers le porteur, puis demande-lui de compter « un » avant d'exploser vers le large."
+    },
+    {
+      "erreur": "Le tireur se rapproche du ballon au lieu d'écarter.",
+      "cause": "Il cherche une passe facile et oublie que l'espace fait la différence.",
+      "correction_coach": "Marque un plot derrière l'arc à l'aile droite et demande au tireur d'y arriver à chaque passage."
+    },
+    {
+      "erreur": "La skip pass est lente ou trop basse.",
+      "cause": "Le passeur regarde trop tard ou lance en cloche, par peur de l'interception.",
+      "correction_coach": "Demande une passe tendue à hauteur de poitrine et chronomètre le temps entre la sortie du tireur et la réception."
+    },
+    {
+      "erreur": "Le poseur part avant d'être fixé ou bouge au contact.",
+      "cause": "Il veut déjà décrocher et oublie que l'écran doit être immobile.",
+      "correction_coach": "Fais compter au poseur deux secondes d'immobilité au contact, puis seulement il glisse ou s'écarte."
+    }
+  ],
+  "retenir": [
+    "Un pas vers le ballon, puis explose loin de lui.",
+    "Écarte-toi franchement derrière l'arc pour offrir une vraie fenêtre.",
+    "Défenseur dessous : tir ou change cut. Défenseur trop haut : back-door.",
+    "Sur un changement, le poseur glisse aussitôt vers le cercle."
+  ],
+  "quiz": [
+    {
+      "question": "Ton tireur part vers le coin sans feinter et son défenseur coupe la passe. Quelle correction donnes-tu en premier ?",
+      "options": [
+        "Un pas vif vers le ballon avant de fuir",
+        "Courir plus vite",
+        "Demander au poseur de bouger",
+        "Passer au 5 dans la raquette"
+      ],
+      "bonne": 0,
+      "explication": "Sans feinte, le défenseur lit l'écran et passe dessous. Le pas vers le ballon engage ses appuis et protège l'angle mort."
+    },
+    {
+      "question": "Les deux défenseurs changent sur le flare screen et D4 saute sur le tireur. Que demandes-tu au passeur ?",
+      "options": [
+        "La skip pass sur le tireur",
+        "Un dribble sur place",
+        "Regarder le poseur qui glisse vers le cercle",
+        "Renvoyer la balle au sommet"
+      ],
+      "bonne": 2,
+      "explication": "Sur le changement, le tireur est contesté mais le poseur est seul vers le panier : le passeur doit le voir."
+    },
+    {
+      "question": "D2 anticipe trop haut par-dessus l'écran pour interdire le 3 points. Quelle réponse veux-tu voir ?",
+      "options": [
+        "Le tireur coupe back-door vers le cercle",
+        "Le tireur s'arrête pour tirer",
+        "Le tireur revient au sommet",
+        "Le poseur s'écarte au coin"
+      ],
+      "bonne": 0,
+      "explication": "Si le défenseur anticipe haut, le chemin vers le panier est ouvert dans son dos : le back-door punit cette anticipation."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de tirs à 3 points ouverts obtenus côté faible après un écran de fuite.",
+    "Qualité de la skip pass : tendue et jouée avant le retour de la défense.",
+    "Nombre de glissés du poseur ou de back-door sur les anticipations défensives."
+  ],
+  "duree_presentation_min": 10
+}

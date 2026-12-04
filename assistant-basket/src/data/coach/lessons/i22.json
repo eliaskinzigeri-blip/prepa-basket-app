@@ -1,0 +1,121 @@
+{
+  "id": "i22",
+  "level": "intermediaire",
+  "theme": "Contre les zones",
+  "title": "Attaquer une zone 3-2 et 1-3-1 : le plan collectif du coach",
+  "resume": "Tu apprends à ton équipe à reconnaître les zones à front impair (3-2 et 1-3-1) et à les battre avec deux gardes hauts, des renversements rapides et les coins profonds. Tu installes aussi l'interdit majeur : ne jamais s'arrêter près de la touche face à la 1-3-1.",
+  "objectif_equipe": "Face à une zone 3-2 ou 1-3-1, l'équipe s'installe à deux gardes en tête, fait circuler la balle en moins de 2 secondes par joueur, touche le coin profond opposé au moins une fois par possession et ne subit aucune prise à deux sur l'aile.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Les zones 3-2 et 1-3-1 sont des zones à front impair : un seul défenseur est placé en pointe pour gêner le porteur. Tu fais travailler à ton équipe une idée simple : une zone ne se bat pas avec un joueur isolé, mais avec un placement collectif qui crée des surnombres locaux. La 3-2 laisse seulement deux défenseurs sur la ligne de fond, donc les coins et le rebond offensif sont fragiles. La 1-3-1 place un chasseur devant un rideau de trois joueurs à hauteur des lancers francs et un seul défenseur bas, donc le coin profond est la faille. Ton rôle est de donner à tes cinq joueurs des repères fixes, une circulation rapide et un interdit clair."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Commence par un placement de base que tout le monde connaît : deux gardes (1 et 2) en tête de raquette, un ailier dans chaque coin (3 et 4) et le pivot (5) près du bloc, mobile vers le haut de la raquette. Fixe la règle des deux gardes hauts pour obliger le défenseur de pointe à choisir un côté. Impose ensuite un tempo : chaque joueur joue la balle en moins de deux secondes, avec renversement pointe-aile-coin. Contre la 3-2, demande de surcharger un coin et la ligne de fond. Contre la 1-3-1, demande des passes sautées par-dessus le rideau vers le coin profond opposé et des appels vers le coude opposé."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord l'espacement : tes deux gardes sont-ils vraiment côte à côte en tête, et tes deux coins occupés en permanence ? Ensuite le rythme : si un joueur garde la balle plus de deux secondes ou dribble vers la touche en 1-3-1, la prise à deux arrive. Observe la défense : quel défenseur bas glisse vers le ballon, et quel coin devient libre derrière lui ? Vérifie que le coin opposé est servi. Contre la 3-2, regarde si le pivot et un extérieur vont au rebond offensif, car deux défenseurs seuls ne peuvent pas boxer tout le monde. Note aussi qui tire ouvert et qui force dans un intervalle fermé."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Dessine sur le tableau les deux zones avec des défenseurs en cercles et montre les espaces vides : devant, entre les joueurs et surtout dans les coins. Donne trois phrases à retenir : « Deux gardes en haut », « Le ballon bouge avant la défense » et « Jamais à l'arrêt près de la touche en 1-3-1 ». Fais mimer le placement à pied, sans ballon, en annonçant 3-2 ou 1-3-1 pour que chacun lise la zone. Explique que le tir extérieur n'est pas un échec : il force la zone à sortir. Termine en demandant à un joueur de redire le plan avec ses mots, puis passe tout de suite à la pratique."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 et 2 se placent côte à côte en pointe gauche et pointe droite, 3 et 4 occupent les deux coins, 5 se met au bloc gauche. 1 a la balle.",
+      "defense": "Zone 3-2 : D1 en pointe, D2 et D3 sur les ailes hautes, D4 et D5 en bas. Ils s'alignent sur le ballon.",
+      "regard_du_coach": "Les deux gardes sont à égale distance du panier et D1 doit choisir lequel suivre."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe à 2 qui renverse vite à droite pendant que 5 file côté ballon vers le coin court et que 4 reste prêt au coin.",
+      "defense": "D1 et D3 se décalent vers le ballon, D5 sort vers le coin droit et D4 reste seul sous le cercle.",
+      "regard_du_coach": "Vois si 4 reçoit en tir ouvert ou si 5 profite du surnombre en bas contre D5 isolé."
+    },
+    {
+      "temps": "3",
+      "attaque": "Contre la 1-3-1, 1 fixe à gauche puis passe à 2 sur l'aile. 2 saute le rideau vers 3 seul dans le coin profond opposé ; 5 se met au coude opposé en relais.",
+      "defense": "D1 chasse, D2 D4 D3 forment le rideau intermédiaire, D5 seul au fond arrive en retard sur le coin.",
+      "regard_du_coach": "2 ne reste jamais à l'arrêt : il tire, perce l'intervalle central ou passe en moins de 2 secondes."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si 2 est piégé sur l'aile, 1 et 5 se rapprochent en soupape (coude et haut de raquette) pendant que 3 et 4 restent ouverts dans les coins.",
+      "defense": "D1 et D3 referment la prise à deux près de la touche, D4 couvre l'axe, D5 reste au fond.",
+      "regard_du_coach": "Une sortie de passe existe-t-elle toujours ? Repère le joueur qui n'a pas bougé pour aider."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de ne plus jouer seul en tête : il partage l'axe avec l'arrière, enchaîne les renversements rapides et refuse toute passe lente qui permettrait la prise à deux.",
+    "arriere": "Demande-lui de monter en deuxième garde pour étirer le défenseur de pointe, puis de sprinter au coin sur une 3-2. Face à la 1-3-1, il ne s'arrête jamais à l'aile près de la touche.",
+    "ailier": "Demande-lui d'occuper un coin profond en permanence et de surcharger la ligne de fond contre la 3-2. Contre la 1-3-1, il alterne coin profond et flash dans le dos du rideau.",
+    "ailier_fort": "Demande-lui de multiplier les appels vers le coude opposé et dans le dos du défenseur central pour offrir un relais sûr contre la 1-3-1, et de prendre le rebond offensif côté faible.",
+    "pivot": "Demande-lui de se placer au bloc ou au haut de la raquette sans rester collé au cercle, de recevoir en relais et de punir le surnombre bas contre la 3-2."
+  },
+  "points_observation": [
+    "Deux gardes sont placés en tête de raquette avant chaque lancement",
+    "Les deux coins sont occupés en permanence",
+    "Aucun joueur ne garde la balle plus de 2 secondes",
+    "Aucun dribble vers la touche ou arrêt sur l'aile face à la 1-3-1",
+    "Le coin profond opposé est servi au moins une fois par possession",
+    "Le rebond offensif est pris à deux joueurs minimum contre la 3-2"
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un joueur garde la balle ou dribble vers la ligne de touche sur l'aile face à la 1-3-1",
+      "cause": "Il ne lit pas la zone et cherche à gagner du temps",
+      "correction_coach": "Arrête le jeu, replace-le à l'aile et impose : réception, puis tir, passe ou percée en moins de 2 secondes."
+    },
+    {
+      "erreur": "Un seul meneur isolé en tête de raquette",
+      "cause": "L'équipe garde son placement habituel de jeu contre individuelle",
+      "correction_coach": "Demande à l'arrière de monter à côté du meneur avant chaque possession et valide le placement en comptant à voix haute."
+    },
+    {
+      "erreur": "Les coins profonds et la ligne de fond ne sont jamais utilisés",
+      "cause": "Les joueurs cherchent seulement les intervalles devant la zone",
+      "correction_coach": "Impose un point bonus ou une obligation de toucher le coin avant tout tir de la possession."
+    },
+    {
+      "erreur": "Passes lentes et à plat pendant les renversements",
+      "cause": "Les joueurs attendent d'être sûrs avant de passer",
+      "correction_coach": "Demande un renversement en deux passes maximum et félicite chaque passe qui précède le replacement des défenseurs."
+    }
+  ],
+  "retenir": [
+    "Contre une zone à front impair, on attaque avec deux gardes hauts.",
+    "Contre la 3-2, on vise les coins, la ligne de fond et le rebond offensif.",
+    "Contre la 1-3-1, on ne tient jamais la balle à l'aile près de la touche.",
+    "Le ballon voyage vite : renversement puis passe sautée vers le coin opposé."
+  ],
+  "quiz": [
+    {
+      "question": "Ton équipe affronte une 1-3-1 et ton arrière reçoit à l'aile droite, près de la touche. Quelle consigne lui donnes-tu ?",
+      "options": ["Dribbler vers la touche pour attirer deux défenseurs", "Tenir la balle jusqu'à ce que le coach appelle un système", "Jouer en moins de 2 secondes : tir ouvert, intervalle central ou passe au coin opposé", "Reculer vers la ligne de fond pour attendre un écran"],
+      "bonne": 2,
+      "explication": "La 1-3-1 est faite pour piéger le porteur arrêté près de la touche : une décision immédiate empêche la fermeture de la prise à deux."
+    },
+    {
+      "question": "Contre une 3-2, ton meneur fixe un intervalle en haut et le coin côté faible reste libre. Que veux-tu voir ?",
+      "options": ["Le meneur force un tir contesté à mi-distance", "La balle passe vite jusqu'au coin libre, avec rebond offensif organisé", "Le pivot sort à l'aile pour réclamer la balle", "L'équipe reprend tout le placement depuis le début"],
+      "bonne": 1,
+      "explication": "Deux défenseurs seulement en bas ne couvrent pas tout : le coin libre et le rebond offensif sont les cibles prioritaires."
+    },
+    {
+      "question": "Pourquoi demandes-tu deux gardes en tête de raquette contre ces zones ?",
+      "options": ["Pour que le défenseur de pointe soit forcé de choisir un côté et que le premier rideau s'étire", "Pour que les deux meilleurs tireurs restent loin du panier", "Pour éviter de jouer dans les coins", "Pour ralentir le jeu en début de possession"],
+      "bonne": 0,
+      "explication": "Un seul défenseur en pointe ne peut pas gêner deux gardes à la fois, ce qui étire la zone et ouvre les intervalles."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de possessions contre zone où le coin profond opposé est touché avant le tir",
+    "Nombre de pertes de balle sur l'aile face à la 1-3-1 (prises à deux)",
+    "Qualité des tirs pris : ouverts et équilibrés ou contestés après un seul passage"
+  ],
+  "duree_presentation_min": 10
+}

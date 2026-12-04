@@ -1,0 +1,136 @@
+{
+  "id": "d19",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Le close-out collectif : sortir vite sans ouvrir de brèche",
+  "resume": "Tu enseignes à toute l'équipe la sortie défensive contrôlée (close-out) : partir dès que la passe quitte les mains du passeur, freiner bas avec de petits pas rapides main haute, et orienter le porteur vers les aides collectives.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, après toute aide ou renversement, chaque défenseur sortant déclenche son sprint dès le départ de la passe, freine bas à petits pas en levant une main haute et oriente le dribble vers l'aide déjà replacée de ses coéquipiers.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Après une aide dans la raquette ou une passe transversale vers le côté faible, les défenseurs doivent sortir d'urgence sur les tireurs extérieurs : c'est le close-out. Pour ton équipe, cette course répond à une double mission : enlever le tir ouvert à trois points tout en évitant le débordement sur le premier dribble. Si un seul joueur sort hors contrôle et se fait éliminer, toute l'organisation défensive s'effondre en cascade. Tu apprends donc un close-out coordonné : celui qui sort freine tôt pour cadrer le tir ou orienter vers le côté fermé, pendant que ses quatre partenaires se replacent en aide derrière lui."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Démarre sans opposition sur demi-terrain avec des joueurs placés dans la raquette qui sprintent vers les ailes et les coins au moment où tu lâches la passe. Impose trois repères mécaniques : partir en l'air de la balle, couvrir deux tiers de la distance à pleine vitesse, puis freiner bas sur le dernier tiers par de petits pas rapides et bruyants, une main haute. Passe ensuite au 2c2 puis au 4c4 avec annonce du profil de l'attaquant : serré sur un shooteur, à une longueur de bras sur un dribbleur. Exige aussi des partenaires qu'ils protègent le couloir opposé pendant la sortie."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord le moment du départ : le défenseur attend-il que le tireur attrape la balle ou explose-t-il dès que la passe part ? Regarde ensuite le freinage sur les deux derniers mètres : si le joueur reste buste droit avec de grandes enjambées, il va se faire passer au premier dribble ou commettre une faute. Vérifie que la main haute reste levée sans sauter sur les feintes de tir et que ses pieds ne glissent jamais sous ceux du shooteur. Enfin, jette un œil aux partenaires : pendant que l'un fait le close-out, les autres doivent déjà fermer la raquette."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Utilise des images sonores et visuelles très concrètes. Dis aux jeunes : « Sprint silencieux, freinage bruyant ! » pour qu'ils entendent leurs propres petits pas rapides sur le parquet sur le dernier mètre. Explique la règle du scooter et du mur : s'ils arrivent à cent à l'heure sans freiner, ils passent tout droit comme un scooter sans frein sur une feinte. Insiste sur la sécurité avec la règle de la zone d'atterrissage : on lève le bras droit devant les yeux du tireur, jamais les pieds sous ses chaussures. Rappelle enfin de toujours crier « J'ai balle ! » à l'arrivée pour rassurer le reste de la défense."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 a pénétré dans la raquette puis envoie une longue passe vers 2 dans le coin droit. 3 est à l'aile gauche, 4 au sommet et 5 au poste bas gauche.",
+      "defense": "D1 contrôle 1 dans la peinture. D2, placé un pied dans la raquette côté aide, voit la passe partir. D3, D4 et D5 sont en attente de bascule.",
+      "regard_du_coach": "D2 déclenche son sprint dès que le ballon quitte les mains de 1, sans attendre que 2 réceptionne dans le coin."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 attrape la balle dans le coin droit et regarde aussitôt le panier pour évaluer l'espace avant de tirer ou dribbler.",
+      "defense": "D2 couvre vite les deux premiers tiers puis enchaîne de petits pas rapides hanches basses en approchant de 2. D4 et D5 replongent vers l'axe central.",
+      "regard_du_coach": "D2 casse son élan tôt, reste équilibré main haute sans sauter, pendant que D4 et D5 ferment la raquette côté faible."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 fait une feinte de tir puis attaque en dribble vers l'aile droite ou le milieu. 4 se rend disponible au sommet pour une passe.",
+      "defense": "D2, resté au sol grâce à son freinage bas, glisse latéralement en fermant la ligne de fond pour pousser 2 vers D4 qui verrouille l'intervalle.",
+      "regard_du_coach": "D2 n'a pas sauté sur la feinte : il garde son corps devant l'épaule de 2 et l'oriente vers l'aide déjà prête."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 est contraint de s'arrêter et renverse vers 4 au sommet pendant que 3 glisse vers le coin gauche.",
+      "defense": "D4 fait un nouveau close-out contrôlé vers 4 au sommet. D2 recule vers l'axe à une passe ; D3 et D5 se replacent côté faible.",
+      "regard_du_coach": "Toute l'équipe enchaîne le deuxième close-out sans paniquer et aucun joueur n'a concédé de pénétration directe."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'effectuer des close-outs fermes vers le sommet et les ailes hautes en coupant d'abord l'axe central pour empêcher les pénétrations tout droit.",
+    "arriere": "Demande au 2 de sortir plus serré sur les bons shooteurs aux ailes et dans les coins, main haute devant le regard, en restant toujours au sol sur les feintes de tir.",
+    "ailier": "Demande au 3 de fermer la ligne de fond lors de ses sorties dans les coins et de forcer l'attaquant à dribbler vers l'intérieur où l'aide attend.",
+    "ailier_fort": "Demande au 4 de s'adapter face aux postes 4 qui s'écartent derrière l'arc : sprint tôt dès la passe, freinage bas à une longueur de bras contre les joueurs plus rapides.",
+    "pivot": "Demande au 5 de protéger la raquette derrière les close-outs de ses extérieurs, prêt à aider si l'un d'eux se fait déborder, et de crier « Tenez le sol ! »."
+  },
+  "points_observation": [
+    "Le défenseur démarre son sprint dès que la passe quitte les mains du passeur.",
+    "Les deux premiers tiers de la course sont rapides ; le dernier tiers se fait hanches basses avec de petits pas de freinage.",
+    "À l'arrivée, une main est levée haut pour gêner le tir sans jamais sauter sur une feinte.",
+    "La distance d'arrivée s'adapte au joueur : serrée sur un shooteur, plus prudente sur un dribbleur.",
+    "Les pieds du défenseur ne pénètrent jamais dans la zone d'atterrissage du tireur.",
+    "Les coéquipiers se replacent aussitôt en aide dans la raquette derrière le close-out."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le défenseur arrive lancé buste droit et se fait déborder sur le premier pas.",
+      "cause": "Il ne freine pas sur le dernier tiers de sa course et garde le centre de gravité trop haut.",
+      "correction_coach": "Trace une ligne au sol à un mètre devant l'attaquant : oblige le défenseur à faire entendre cinq petits pas rapides hanches basses avant cette marque."
+    },
+    {
+      "erreur": "Le défenseur saute en avant sur une feinte de tir (fly-by) et laisse un chemin libre.",
+      "cause": "Il veut absolument contrer le ballon au lieu de simplement contester la prise de tir.",
+      "correction_coach": "Donne la consigne « Main haute, talons collés au sol » et sanctionne chaque saut dans le vide par une remise à zéro de la série."
+    },
+    {
+      "erreur": "Le défenseur met un pied sous les chaussures du tireur pendant la contestation.",
+      "cause": "Il finit sa course trop près sans avoir cassé son élan avant le contact.",
+      "correction_coach": "Place un plot juste devant les pieds du tireur : le défenseur doit freiner derrière ce plot pour préserver la zone d'atterrissage."
+    },
+    {
+      "erreur": "Le défenseur part trop tard car il attend que l'attaquant attrape la balle.",
+      "cause": "Il manque d'anticipation et reste spectateur de la passe transversale.",
+      "correction_coach": "Fais partir l'attaquant au tir dès deux secondes après le départ de passe : le joueur comprend vite qu'il doit sprinter pendant le vol du ballon."
+    }
+  ],
+  "retenir": [
+    "Pars en sprint dès que la passe quitte les mains du passeur.",
+    "Freine bas avec de petits pas rapides et bruyants sur le dernier tiers.",
+    "Arrive main haute et reste au sol face aux feintes de tir.",
+    "Adapte ta distance : serré sur un shooteur, une longueur de bras sur un dribbleur."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un exercice collectif, tu vois ton ailier sauter en avant sur une feinte de tir lors de son close-out. Que corriges-tu immédiatement ?",
+      "options": [
+        "Tu lui demandes de ne plus sortir du tout sur les tireurs dans les coins",
+        "Tu lui demandes de casser son élan tôt à petits pas hanches basses et de rester au sol main haute",
+        "Tu lui demandes de courir encore plus vite jusqu'au contact poitrine contre poitrine",
+        "Tu places un deuxième défenseur dans le coin en permanence"
+      ],
+      "bonne": 1,
+      "explication": "Sauter en avant vient d'un manque de freinage et d'équilibre. Des petits pas rapides hanches basses permettent de contester main haute tout en restant prêt à glisser si l'attaquant dribble."
+    },
+    {
+      "question": "Quel réglage tactique donnes-tu à ton équipe face à un attaquant très rapide en dribble mais maladroit au tir à trois points ?",
+      "options": [
+        "Sortir collé à lui en envahissant son espace pour bloquer son tir",
+        "Freiner un peu plus tôt, à environ une longueur de bras, pour protéger la pénétration",
+        "Sauter dès qu'il attrape le ballon",
+        "Lui tourner le dos pour aller directement au rebond"
+      ],
+      "bonne": 1,
+      "explication": "Contre un fort dribbleur qui tire mal de loin, laisser une petite marge protège l'accès au cercle et encourage un tir difficile, au lieu de se faire passer sur le premier pas."
+    },
+    {
+      "question": "Pourquoi le close-out est-il aussi une responsabilité collective des quatre autres défenseurs ?",
+      "options": [
+        "Parce qu'ils doivent quitter la raquette pour regarder le duel de loin",
+        "Parce qu'ils doivent tous sauter en même temps que le défenseur du porteur",
+        "Parce qu'ils doivent replacer l'aide dans la raquette et communiquer le côté fermé pendant la sortie",
+        "Parce qu'ils n'ont plus besoin de bloquer au rebond si le tir est contesté"
+      ],
+      "bonne": 2,
+      "explication": "Le défenseur qui fait le close-out oriente le porteur vers une aide déjà replacée et entend ses partenaires crier les informations pour sécuriser la suite de la possession."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de tirs à trois points ouverts encaissés par démarrage tardif sur les passes ressorties.",
+    "Nombre de débordements directs subis sur un close-out mal freiné ou après une feinte de tir.",
+    "Nombre de fautes évitables sifflées sur tireur extérieur pour non-respect de la zone d'atterrissage."
+  ],
+  "duree_presentation_min": 10
+}

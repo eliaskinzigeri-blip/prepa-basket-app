@@ -1,0 +1,136 @@
+{
+  "id": "d25",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Gérer les fautes collectivement : cylindre, verticalité, pénalité et repli",
+  "resume": "Tu fais travailler à toute l'équipe la défense sans faute grâce au cylindre et à la verticalité, la lecture des compteurs de fautes et de la pénalité FIBA, et la prévention des fautes antisportives en repli.",
+  "objectif_equipe": "En 5c5, les défenseurs contestent les pénétrations et les tirs dans leur cylindre et à la verticale sans toucher avec les mains, évitent les fautes loin du cercle en pénalité ainsi que les fautes antisportives en transition, et attaquent le cercle quand l'adversaire est dans la pénalité.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Beaucoup de matchs U13 et U15 se perdent sur la ligne des lancers francs par manque de discipline collective. En règles FIBA, un joueur est éliminé à sa cinquième faute (personnelles et techniques confondues) et une équipe entre dans la pénalité dès la cinquième faute d'équipe du quart-temps : chaque faute défensive hors tir offre alors deux lancers francs gratuits (les fautes offensives ne donnent jamais de lancers). En tant que coach, tu enseignes donc deux volets complémentaires : d'abord défendre légalement grâce au cylindre et à la verticalité pour ne pas offrir de points, ensuite lire le tableau des fautes pour protéger les joueurs chargés et attaquer le cercle lorsque l'adversaire entre dans la pénalité."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe d'abord des duels contrôlés près de la raquette où les défenseurs gardent les mains dans le dos ou levées à la verticale pour sentir leur espace légal (cylindre) et apprendre à sauter droit comme un mur sans rabaisser les bras. Ajoute ensuite un 5c5 à thème avec un tableau visible affichant les fautes d'équipe et individuelles : annonce à voix haute quand une équipe atteint quatre fautes pour observer l'adaptation immédiate du groupe. Intègre enfin des séquences de transition où les défenseurs doivent sprinter dans l'axe pour revenir devant le porteur, sans jamais couper la contre-attaque par une faute tactique ou par derrière."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Surveille d'abord les mains et les bras de tes défenseurs : tendent-ils la main sur la hanche du dribbleur à huit mètres du panier ou rabattent-ils les bras sur le tir près du cercle ? Vérifie la prise de position précoce des aides : arrivent-elles deux pieds posés face à l'attaquant avant le saut vertical ? Observe aussi les sorties sur tireurs extérieurs : tes joueurs freinent-ils avant d'entrer dans la zone d'atterrissage ? Enfin, regarde la réaction collective au tableau des fautes : tes joueurs évitent-ils les contacts gratuits quand vous êtes dans la pénalité, et provoquent-ils des pénétrations quand l'adversaire y est ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique aux jeunes qu'une bonne défense ne cherche pas à taper le ballon à tout prix, mais à prendre de l'espace avec les jambes. Donne des repères très simples : « Tes pieds te placent, ton buste protège ton cylindre, et tes bras montent droit vers le plafond sans jamais descendre sur le tireur. » Pour les fautes de pénalité, résume : « À quatre fautes d'équipe, mains dans les poches à huit mètres du cercle ! » Et sur le repli, pose une règle absolue en FIBA : « Si tu es battu en contre-attaque, sprinte pour passer devant, mais n'attrape jamais le bras ni le maillot, même de face, sinon c'est faute antisportive : deux lancers plus la balle rendue ! »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient la balle au sommet, 2 est à l'aile droite, 3 à l'aile gauche, 4 dans le coin gauche et 5 au bloc gauche. 2 reçoit et attaque en dribble vers le coude droit.",
+      "defense": "D1 contrôle le sommet, D2 glisse avec ses pieds devant 2 sans poser la main sur sa hanche. D3, D4 et D5 sont placés côté aide.",
+      "regard_du_coach": "D2 arrive en position légale avant 2, pieds au sol et bras à l'intérieur de son cylindre."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 s'approche du cercle pour finir en double pas. 5 coupe derrière pour le rebond offensif, 1, 3 et 4 se placent pour une éventuelle ressortie.",
+      "defense": "D5 arrive tôt en aide, plante ses deux pieds et saute droit à la verticale, bras tendus vers le plafond. D2 reste solide sur le côté sans pousser dans le dos.",
+      "regard_du_coach": "D5 garde les bras verticaux sans les rabattre vers le ballon ni pencher le buste sur 2."
+    },
+    {
+      "temps": "3",
+      "attaque": "Ressortie de 2 vers 3 dans le coin gauche pour un tir à trois points. L'adversaire a 4 fautes d'équipe : 3 peut aussi feinter et attaquer pour provoquer une faute.",
+      "defense": "D3 sort en freinant et saute verticalement main haute en laissant la zone d'atterrissage libre. Les quatre autres évitent tout contact inutile loin du ballon.",
+      "regard_du_coach": "Zéro contact sous les pieds de 3 et aucune faute gratuite loin du panier alors que l'équipe est dans la pénalité."
+    },
+    {
+      "temps": "4",
+      "attaque": "Sur une perte de balle, 2 et 3 partent en contre-attaque vers le panier opposé pendant que 1, 4 et 5 suivent en deuxième vague.",
+      "defense": "D2 et D1 sprintent fort dans l'axe pour revenir entre le ballon et le panier ; aucun défenseur ne retient 2 par le bras ou ne coupe la transition par une faute tactique.",
+      "regard_du_coach": "Repli collectif dans l'axe pour contester devant le cercle sans concéder de faute antisportive."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de défendre loin du cercle avec ses pieds et son buste sans jamais poser les mains sur la hanche du dribbleur, et de diriger le repli défensif pour éviter toute faute antisportive.",
+    "arriere": "Demande au 2 de freiner avant la zone d'atterrissage sur les tirs extérieurs, de défendre sans tendre les mains s'il est chargé en fautes, et d'utiliser des feintes pour attaquer le cercle quand l'adversaire est dans la pénalité.",
+    "ailier": "Demande au 3 d'arriver tôt en aide dans la raquette et de sauter droit à la verticale bras tendus, tout en verrouillant les couloirs de transition pour protéger le cercle sans faute par derrière.",
+    "ailier_fort": "Demande au 4 de maintenir un positionnement légal au poste et au rebond sans pousser dans le dos, et d'attaquer fort près du cercle lorsque la défense adverse atteint quatre fautes d'équipe.",
+    "pivot": "Demande au 5 d'incarner la règle de verticalité sous le cercle — pieds plantés, saut droit, bras au ciel — et de communiquer à l'équipe le nombre de fautes d'équipe adverses ou personnelles."
+  },
+  "points_observation": [
+    "Les défenseurs sur le porteur défendent avec les jambes et gardent les mains dans leur cylindre.",
+    "Près du cercle, l'aide arrive pieds posés et saute droit à la verticale sans rabaisser les bras.",
+    "Sur les tirs extérieurs, le défenseur respecte toujours la zone d'atterrissage du tireur.",
+    "Quand l'équipe atteint 4 fautes dans le quart-temps, aucune faute de main n'est commise à huit mètres du cercle.",
+    "En transition défensive, les joueurs sprintent devant le ballon et ne commettent jamais de faute tactique ou par derrière.",
+    "En attaque face à un adversaire dans la pénalité, l'équipe privilégie les pénétrations au cercle."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le défenseur tend la main ou pose le bras sur la hanche du porteur loin du panier alors que l'équipe est dans la pénalité.",
+      "cause": "Il réagit par réflexe quand il est légèrement battu au lieu de pousser sur ses appuis.",
+      "correction_coach": "Fais jouer une séquence de 3 minutes où les défenseurs tiennent une balle de tennis ou gardent les mains collées à la poitrine loin du cercle."
+    },
+    {
+      "erreur": "Le défenseur intérieur abaisse les bras sur le tireur ou saute vers l'avant dans la raquette.",
+      "cause": "Il cherche le contre à tout prix au lieu de gêner le tir par sa taille verticale.",
+      "correction_coach": "Fige l'action, place le défenseur face à un plot devant lui et demande-lui de sauter et retomber exactement sur les mêmes empreintes de pieds."
+    },
+    {
+      "erreur": "Un joueur battu en contre-attaque retient l'attaquant par le bras ou coupe la transition de face par une faute tactique.",
+      "cause": "Il croit bien faire en empêchant un panier facile comme on le voit parfois ailleurs, sans maîtriser la règle FIBA.",
+      "correction_coach": "Siffle immédiatement faute antisportive à l'entraînement (2 lancers plus possession) et impose le sprint de repli dans l'axe jusqu'à la ligne de lancer franc."
+    },
+    {
+      "erreur": "Un joueur avec trois fautes à la mi-temps continue de tenter des interceptions risquées, ou l'attaque oublie d'attaquer un adversaire en pénalité.",
+      "cause": "L'équipe ne regarde pas le tableau d'affichage et joue de la même manière quel que soit le contexte.",
+      "correction_coach": "Annonce le compteur de fautes à chaque temps-mort ou arrêt de jeu et donne un objectif simple : « Zéro faute inutile » ou « On attaque le cercle ! »."
+    }
+  ],
+  "retenir": [
+    "Défends dans ton cylindre avec les jambes, jamais avec les mains sur le porteur.",
+    "Conteste au cercle droit à la verticale et laisse libre la zone d'atterrissage.",
+    "5 fautes = élimination ; dès la 5e faute d'équipe, chaque faute défensive hors tir = 2 lancers.",
+    "Ne coupe jamais une contre-attaque par une faute tactique ni par derrière (faute antisportive)."
+  ],
+  "quiz": [
+    {
+      "question": "Votre équipe a déjà quatre fautes d'équipe dans le quart-temps et ton meneur tend la main sur le dribbleur adverse à neuf mètres du panier. Quelle est la conséquence en FIBA ?",
+      "options": [
+        "Une simple remise en jeu sur la ligne de touche",
+        "Un seul lancer franc de pénalité",
+        "Deux lancers francs immédiats pour l'adversaire, car dès la 5e faute d'équipe vous êtes dans la pénalité",
+        "Aucune sanction si le tir n'était pas déclenché"
+      ],
+      "bonne": 2,
+      "explication": "Après quatre fautes d'équipe dans un quart-temps, toute faute défensive (hors action de tir) à partir de la 5e offre deux lancers francs, même loin du panier."
+    },
+    {
+      "question": "Sur une perte de balle, l'adversaire part en contre-attaque et ton arrière le retient par le bras (ou coupe la transition sans jouer la balle). Que dois-tu expliquer à l'équipe ?",
+      "options": [
+        "C'est une bonne faute intelligente pour replacer la défense",
+        "En FIBA, couper une transition sans jouer légitimement la balle ou par derrière sans défenseur devant est une faute antisportive (lancers + possession)",
+        "C'est autorisé une fois par quart-temps sans sanction",
+        "Cela ne compte que comme une faute d'équipe normale"
+      ],
+      "bonne": 1,
+      "explication": "La règle FIBA sanctionne d'une faute antisportive toute faute tactique coupant une transition (même de face) et tout contact par derrière ou sur le côté sans défenseur devant l'attaquant."
+    },
+    {
+      "question": "L'adversaire vient d'entrer dans la pénalité alors qu'il reste trois minutes dans le quart-temps. Quel ajustement collectif demandes-tu en attaque ?",
+      "options": [
+        "Prendre uniquement des tirs rapides à huit mètres pour éviter les contacts",
+        "Ralentir complètement et attendre la fin des 24 secondes sans attaquer",
+        "Attaquer le cercle en dribble et utiliser les feintes pour provoquer des fautes et aller aux lancers francs",
+        "Ne plus passer le ballon dans la raquette"
+      ],
+      "bonne": 2,
+      "explication": "Quand l'adversaire est dans la pénalité, chaque faute défensive sur pénétration donne deux lancers francs : attaquer le cercle devient très rentable."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de fautes évitables commises loin du panier en situation de pénalité et nombre de fautes antisportives en repli.",
+    "Pourcentage de contestations près du cercle effectuées en verticalité sans faute de bras abaissés.",
+    "Nombre de lancers francs obtenus par l'équipe une fois que l'adversaire entre dans la pénalité."
+  ],
+  "duree_presentation_min": 10
+}

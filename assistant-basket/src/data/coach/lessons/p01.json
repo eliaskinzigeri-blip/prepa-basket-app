@@ -1,0 +1,136 @@
+{
+  "id": "p01",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "La motion offense : construire une attaque libre et structurée",
+  "resume": "Tu fais travailler à toute l'équipe une attaque sans schéma figé, basée sur cinq règles de mouvement : espacement, coupe après la passe, écran loin du ballon, remplacement des postes vides et renversement.",
+  "objectif_equipe": "À la fin, les cinq joueurs gardent 4 à 5 m d'écart, enchaînent une coupe ou un écran loin du ballon après chaque passe, remplacent les postes libérés et renversent la balle au moins une fois avant de conclure.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "La motion offense est une attaque libre mais structurée. Tu ne donnes pas une chorégraphie à réciter : tu donnes quelques règles simples que les cinq joueurs appliquent en continu. Le point de départ est souvent le 5-out : cinq joueurs écartés derrière l'arc, avec la raquette totalement ouverte. Tu peux ensuite passer en 4-out/1-in ou en 3-out/2-in selon ton effectif. Chaque joueur reste à quatre ou cinq mètres de ses partenaires pour qu'un défenseur ne puisse jamais en contrôler deux. Comme le jeu s'adapte aux réactions de la défense, l'adversaire ne peut pas préparer un plan unique contre ton équipe. Ton travail de coach est donc d'enseigner des principes, pas des mouvements."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Commence en 5-out sur un demi-terrain avec cinq défenseurs. Place le 1 au sommet, les 2 et 3 aux ailes, les 4 et 5 dans les coins. Impose trois règles : après chaque passe, on coupe vers le panier ou on pose un écran loin du ballon ; quand un poste se libère, le joueur le plus proche le remplace ; le ballon doit changer de côté au moins une fois avant le tir. Fixe un repère clair : aucun joueur ne reste immobile plus de deux secondes sans ballon. Au début, joue sans défense puis ajoute des défenseurs passifs, enfin des défenseurs normaux. Accepte que les premières possessions soient brouillonnes : la fluidité vient avec les répétitions."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord l'espacement : si deux attaquants se retrouvent à moins de trois mètres, le défenseur peut aider facilement. Ensuite, observe ce qui se passe juste après chaque passe : le passeur coupe-t-il ou reste-t-il à regarder le ballon ? Vérifie que les postes libérés sont remplacés tout de suite, sinon un côté se vide et la raquette se bouche. Surveille les renversements : le ballon passe-t-il vite d'une aile à l'autre ? Enfin, regarde la lecture des défenseurs : un sur-jeu doit être puni par une coupe dans le dos, un défenseur qui recule par un tir en réception. Note aussi les joueurs qui coupent sans regarder leur défenseur."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Dis-leur que la motion n'a pas de plan fixe, mais que tout le monde parle le même langage. Utilise quatre mots : spacing, coupe, écran loin du ballon, renversement. Montre d'abord le schéma à cinq, puis fais marcher l'équipe sans défense. Explique la lecture avec une phrase simple : je regarde mon défenseur, s'il surjoue je coupe dans son dos, s'il recule je tire. Insiste sur le fait que couper, c'est aussi aider un partenaire en lui libérant de l'espace. Demande à chaque joueur de dire à voix haute le mot de l'action qu'il va faire, au début. Termine par une question à l'équipe : pourquoi la défense n'a-t-elle pas pu nous lire ?"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "5-out : le 1 au sommet avec la balle, les 2 et 3 aux ailes, les 4 et 5 dans les coins, tous à 4-5 m les uns des autres. Le 1 passe au 2 à l'aile droite.",
+      "defense": "D1 à D5 en défense individuelle, chacun face à son joueur ; D2 se place sur la ligne de passe côté ballon, D4 et D5 restent près des coins.",
+      "regard_du_coach": "Les cinq attaquants sont-ils bien écartés derrière l'arc, et le passeur lance-t-il son mouvement dès la passe ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 1 coupe fort vers le cercle, le 3 remonte au sommet et le 4 glisse à l'aile gauche pour remplacer les postes libérés.",
+      "defense": "D1 suit la coupe, D3 et D4 doivent s'ajuster à ces remplacements ; D5 reste prêt à aider depuis le coin.",
+      "regard_du_coach": "Les remplacements sont-ils immédiats, sans trou dans le dispositif, et la raquette reste-t-elle libre après la coupe ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Renversement : 2 passe au 3 au sommet, qui renverse vers le 4. Côté faible, le 2 descend poser un écran loin du ballon pour le 5.",
+      "defense": "Les cinq défenseurs doivent déplacer leur aide d'un côté à l'autre ; D5 doit gérer l'écran et choisir entre passer dessus ou dessous.",
+      "regard_du_coach": "Le ballon change-t-il de côté en moins de trois secondes, et l'écran est-il posé loin du ballon avant la fin du renversement ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Le 3 a la balle au sommet. Si D2 surjoue la ligne de passe, le 2 coupe dans son dos vers le cercle ; s'il recule, le 2 ressort derrière l'arc pour tirer.",
+      "defense": "D2 doit choisir de fermer la ligne ou de reculer ; les autres défenseurs gardent leur placement d'aide sans se rapprocher du ballon.",
+      "regard_du_coach": "Le joueur lit-il l'épaule et les appuis de son défenseur, et punit-il le bon choix (coupe dans le dos ou tir en réception) ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de donner le tempo : première passe vers l'aile, puis coupe ou écran sans rester planté. Il doit orchestrer les renversements rapides et punir un retard défensif par une pénétration directe.",
+    "arriere": "Demande-lui de tenir l'espacement strict à l'aile ou au coin et d'être moteur du mouvement : coupe forte ou écran loin du ballon dès qu'il passe. Il plonge dans le dos sur un sur-jeu et ressort tirer sur une aide.",
+    "ailier": "Demande-lui d'occuper l'aile ou le coin opposé au ballon pour garder la raquette ouverte et de remplacer vite les postes laissés vacants. Il tire en réception après renversement ou attaque la sortie défensive.",
+    "ailier_fort": "Demande-lui de s'écarter dans un coin ou à l'aile en 5-out, puis de rejoindre la raquette pour poser un écran loin du ballon. Il doit remplacer le poste libéré et rester disponible pour la passe de renversement.",
+    "pivot": "Demande-lui de s'écarter dans un coin en 5-out sans bloquer la raquette. Il pose des écrans loin du ballon avec un arrêt solide, coupe vers le cercle quand l'espace s'ouvre et reste lisible pour la passe."
+  },
+  "points_observation": [
+    "Les cinq joueurs gardent 4 à 5 m d'écart sur le périmètre",
+    "Chaque passe est suivie d'une coupe ou d'un écran en moins de deux secondes",
+    "Les postes libérés sont remplacés immédiatement par le joueur le plus proche",
+    "Le ballon est renversé d'un côté à l'autre au moins une fois par possession",
+    "Les coupes dans le dos et les tirs en réception correspondent à ce que fait le défenseur",
+    "Les écrans loin du ballon sont posés arrêtés, avant que le coupeur ne parte"
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les joueurs restent statiques plus de deux ou trois secondes après leur passe",
+      "cause": "Ils regardent le ballon et pensent que leur action est terminée une fois la passe faite",
+      "correction_coach": "Impose la règle : passe puis coupe ou écran. Arrête le jeu quand un joueur reste planté et fais-lui nommer son prochain mouvement."
+    },
+    {
+      "erreur": "Un joueur se rapproche du porteur et casse l'espacement",
+      "cause": "Il veut recevoir la balle plus vite ou se rassurer près du ballon",
+      "correction_coach": "Trace des repères au sol à 4-5 m avec des plots et demande aux joueurs de revenir sur leur marque quand ils n'ont pas de mouvement à faire."
+    },
+    {
+      "erreur": "Coupes et écrans mécaniques, sans lecture du défenseur",
+      "cause": "Les joueurs récitent un schéma au lieu de regarder la position et les épaules de leur défenseur",
+      "correction_coach": "Joue en 5c5 avec défense active et demande à chaque coupeur de dire ce que faisait son défenseur : surjeu, recul ou contact."
+    },
+    {
+      "erreur": "Les postes libérés ne sont pas remplacés, la raquette se bouche",
+      "cause": "Personne ne se sent responsable du poste vide",
+      "correction_coach": "Donne une règle claire : le plus proche remplace. Utilise des chasubles pour montrer les trous et fais corriger le placement à l'arrêt."
+    }
+  ],
+  "retenir": [
+    "Après chaque passe, coupe ou pose un écran loin du ballon.",
+    "Garde 4 à 5 m d'écart entre les cinq joueurs.",
+    "Renverse le ballon pour déplacer la défense.",
+    "Lis le défenseur : surjeu égale coupe dans le dos, recul égale tir."
+  ],
+  "quiz": [
+    {
+      "question": "Ton ailier vient de passer et reste immobile à l'aile en regardant le ballon. Quelle consigne lui donnes-tu ?",
+      "options": [
+        "Reste là pour garder l'espacement et attends le retour de balle",
+        "Coupe vers le panier ou pose un écran loin du ballon aussitôt après ta passe",
+        "Rapproche-toi du porteur pour l'aider à passer",
+        "Reviens en défense pour équilibrer"
+      ],
+      "bonne": 1,
+      "explication": "Après chaque passe, un joueur doit couper ou écranter. Rester immobile tue le rythme et se rapprocher du porteur casse l'espacement."
+    },
+    {
+      "question": "Depuis le banc, tu vois deux attaquants à moins de 3 m l'un de l'autre sur l'aile. Que risque l'équipe ?",
+      "options": [
+        "Rien, c'est plus facile de se passer la balle",
+        "Un seul défenseur peut en contrôler deux et les aides arrivent plus vite",
+        "Une faute de marcher systématique",
+        "Une faute de 5 secondes"
+      ],
+      "bonne": 1,
+      "explication": "Un espacement trop faible permet à un défenseur de gêner deux joueurs et facilite les aides. Il faut revenir à 4-5 m."
+    },
+    {
+      "question": "Le défenseur du 2 recule et passe sous l'écran loin du ballon. Quelle lecture attends-tu de lui ?",
+      "options": [
+        "Un enroulement serré vers la raquette",
+        "Une coupe dans le dos vers le cercle",
+        "Un retour vers le porteur de balle",
+        "Une sortie derrière l'arc pour un tir en réception"
+      ],
+      "bonne": 3,
+      "explication": "Quand le défenseur passe dessous ou recule, il cède le tir extérieur. L'attaquant ressort derrière l'arc prêt à tirer en réception."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de possessions avec au moins un renversement de balle avant le tir",
+    "Nombre de tirs pris après une coupe ou un écran loin du ballon, et non en un contre un",
+    "Nombre de fois où un joueur reste immobile plus de deux secondes sans ballon"
+  ],
+  "duree_presentation_min": 10
+}

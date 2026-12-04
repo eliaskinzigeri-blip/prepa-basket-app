@@ -1,0 +1,260 @@
+[
+  {
+    "id": "p01-e1",
+    "lesson_id": "p01",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Passe et coupe en 5-out sans défense",
+    "resume": "Les cinq joueurs apprennent à enchaîner passe, coupe et remplacement de poste dans un 5-out sans opposition.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U11", "U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Demi-terrain. Forme des groupes de cinq. Place les cinq joueurs en 5-out : un au sommet, deux aux ailes, deux dans les coins, à 4-5 m les uns des autres (marque les postes avec des plots). Un seul ballon par groupe, aucun défenseur. Les autres groupes attendent derrière la ligne de fond et passent à tour de rôle. Tu te places sur le côté pour voir tous les groupes. Chaque joueur doit connaître le poste qu'il remplace : le plus proche du poste libéré prend sa place.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Marche en 5-out : le joueur au sommet passe à l'aile, coupe au cercle et ressort dans le coin, les autres décalent d'un poste."},
+      {"etape": "Passe et coupe", "duree_min": 4, "description": "À vitesse normale, chaque passe est suivie d'une coupe vers le cercle. Le joueur qui reçoit en aile repère le coupeur et ne dribble pas."},
+      {"etape": "Remplacement et renversement", "duree_min": 3, "description": "Ajoute le remplacement du poste libéré et un renversement : le ballon doit passer de l'aile droite à l'aile gauche avant le tir."},
+      {"etape": "Tir et rotation", "duree_min": 1, "description": "Le groupe termine par un tir ouvert, rebond, puis le groupe suivant entre."}
+    ],
+    "consignes_coach": [
+      "Passe puis coupe : tu ne restes jamais planté après ton lancer.",
+      "Retourne à 4-5 m des autres dès que tu n'as pas de mouvement à faire.",
+      "Le poste libre, c'est le plus proche qui le prend, tout de suite.",
+      "Dis à voix haute : coupe, remplace, renverse."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "5 enchaînements passe, coupe, remplacement consécutifs sans trou dans le 5-out",
+      "Écart de 4 à 5 m maintenu par les cinq joueurs",
+      "Au moins un renversement d'aile à aile avant chaque tir"
+    ],
+    "erreurs_frequentes": [
+      "Rester immobile après la passe",
+      "Se rapprocher du porteur de balle",
+      "Oublier de remplacer le poste libéré"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec quatre joueurs, travaille en 4-out : supprime un coin et garde les mêmes règles de coupe et de remplacement.",
+      "plus_de_joueurs": "Avec quinze joueurs, forme trois groupes de cinq sur trois ateliers (deux demi-terrains plus un panier annexe) et fais tourner toutes les trois minutes."
+    },
+    "variante_plus_facile": "Marche l'enchaînement sans ballon, puis avec ballon à vitesse lente.",
+    "variante_plus_difficile": "Impose un maximum de deux secondes entre la réception et la passe suivante.",
+    "progression": "Dans l'exercice 2, tu ajoutes un défenseur sur le passeur pour apprendre à couper quand il suit le ballon."
+  },
+  {
+    "id": "p01-e2",
+    "lesson_id": "p01",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 puis 4c3 : couper vers le cercle",
+    "resume": "En surnombre, les attaquants doivent couper après chaque passe pour récompenser le mouvement.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U11", "U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Demi-terrain divisé en deux zones, une de chaque côté du panier si besoin. Chaque groupe est composé de trois attaquants et deux défenseurs. Les attaquants commencent aux postes sommet, aile et coin. Les défenseurs jouent en individuel actif mais ne vont pas à l'interception en force. Les groupes tournent : l'attaquant qui marque devient défenseur, le défenseur devient attaquant, un nouveau joueur remplace les attaquants. Tu comptes les points et tu stoppes le jeu pour corriger les placements.",
+    "deroulement": [
+      {"etape": "Explication", "duree_min": 2, "description": "Montre une coupe après passe contre un défenseur qui surjoue puis une coupe quand il recule."},
+      {"etape": "3c2", "duree_min": 5, "description": "Trois attaquants contre deux défenseurs : chaque attaquant doit couper après sa passe."},
+      {"etape": "4c3", "duree_min": 5, "description": "Ajoute un joueur de chaque côté : attaquants en 4-out, défenseurs en trois, avec la même règle de coupe."}
+    ],
+    "consignes_coach": [
+      "Après chaque passe, ta première pensée est la coupe.",
+      "Si ton défenseur monte, plonge dans son dos.",
+      "Si ton défenseur recule, reste ouvert et écarte-toi.",
+      "Ne dribble pas : passe-moi la balle avant de compter jusqu'à deux."
+    ],
+    "regles_et_score": "Un panier marqué après une coupe vaut 2 points, un panier sans coupe vaut 1 point. Une perte de balle donne 1 point à la défense. Le premier groupe à 8 points gagne ; les perdants changent de rôle. Un joueur qui reste immobile plus de deux secondes entraîne un point perdu.",
+    "criteres_reussite": [
+      "Au moins 60 pour cent des paniers sont obtenus après une coupe",
+      "Aucun attaquant ne reste immobile plus de deux secondes",
+      "Les attaquants gardent au minimum 4 m d'écart"
+    ],
+    "erreurs_frequentes": [
+      "Dribbler au lieu de passer",
+      "Se rapprocher du porteur en demandant la balle",
+      "Couper sans regarder le défenseur"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, joue un seul 3c3 sans surnombre mais garde le bonus de coupe.",
+      "plus_de_joueurs": "Avec quinze joueurs, installe trois groupes en rotation sur deux demi-terrains."
+    },
+    "variante_plus_facile": "Défenseurs passifs sur les premières possessions.",
+    "variante_plus_difficile": "Les défenseurs ont le droit d'interceptes et doivent marquer un point de plus pour gagner.",
+    "progression": "En e3, tu ajoutes l'écran loin du ballon, qui complète la coupe."
+  },
+  {
+    "id": "p01-e3",
+    "lesson_id": "p01",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lire le défenseur : backdoor ou tir en réception",
+    "resume": "Les attaquants lisent le défenseur de l'aile et choisissent entre la coupe dans le dos et le tir en réception.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Demi-terrain, groupes de cinq joueurs : un meneur au sommet, un joueur en aile droite avec un défenseur, deux autres attaquants et un second défenseur qui joue le rôle d'aide. Le défenseur de l'aile applique la consigne que tu lui donnes en secret (surjouer ou reculer). L'attaquant à l'aile doit lire et choisir la bonne réponse. Après trois lectures, on change de rôle : l'attaquant devient défenseur, le défenseur passe au sommet, le meneur va en coin. Tu observes les épaules et les appuis.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre les deux réponses : backdoor quand le défenseur surjoue, tir en réception quand il recule."},
+      {"etape": "Lecture guidée", "duree_min": 4, "description": "Tu annonces la consigne du défenseur à voix haute, l'attaquant applique la bonne réponse."},
+      {"etape": "Lecture libre", "duree_min": 4, "description": "Le défenseur choisit lui-même sans le dire, l'attaquant doit lire et réagir."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande à chaque attaquant ce qu'il a vu avant de couper."}
+    ],
+    "consignes_coach": [
+      "Regarde ses pieds et ses épaules avant de bouger.",
+      "Il te ferme la passe : coupe dans son dos, bras prêts.",
+      "Il recule : ressors derrière l'arc, prêt à tirer.",
+      "Meneur, passe à la coupe quand elle part, pas après."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Bonne lecture dans au moins 7 situations sur 10",
+      "Coupe dans le dos exécutée avant que le défenseur ne se retourne",
+      "Tir en réception pris en moins d'une seconde après la réception"
+    ],
+    "erreurs_frequentes": [
+      "Couper dans le dos alors que le défenseur ne surjoue pas",
+      "Regarder le ballon au lieu du défenseur",
+      "Recevoir sans les mains prêtes"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, un seul atelier : trois attaquants et trois défenseurs tournent sur les rôles.",
+      "plus_de_joueurs": "Avec quinze joueurs, forme trois ateliers de cinq sur deux demi-terrains et un panier annexe."
+    },
+    "variante_plus_facile": "Le défenseur annonce sa consigne à voix haute.",
+    "variante_plus_difficile": "Le défenseur change de réaction toutes les deux possessions et l'aide peut faire une fausse sortie.",
+    "progression": "En e4, tu transformes cette lecture en jeu avec un score qui récompense la bonne décision."
+  },
+  {
+    "id": "p01-e4",
+    "lesson_id": "p01",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 à quatre passes minimum",
+    "resume": "Les quatre attaquants doivent faire circuler le ballon avec coupes et écrans avant de tirer.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Demi-terrain, 4c4 en 4-out : quatre attaquants autour de l'arc, aucun intérieur fixe. Les équipes sont repérées par des chasubles. Deux équipes jouent pendant que les autres attendent sur la touche avec un ballon pour relancer. À chaque panier ou récupération, l'équipe qui défend passe en attaque après avoir sorti la balle au-dessus de la ligne des trois points. Les équipes en attente remplacent l'équipe qui perd deux manches de suite. Tu comptes les passes à voix haute.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Rappelle les règles : passe puis coupe ou écran, renversement obligatoire."},
+      {"etape": "Manches de jeu", "duree_min": 9, "description": "Jouez des manches de trois minutes avec rotation des équipes."},
+      {"etape": "Arrêt et correction", "duree_min": 3, "description": "Arrête le jeu deux fois pour corriger l'espacement et les remplacements."}
+    ],
+    "consignes_coach": [
+      "Quatre passes minimum avant de tirer.",
+      "Après ta passe, tu bouges : coupe ou écran.",
+      "Renverse la balle d'un côté à l'autre au moins une fois.",
+      "Ne vous collez pas : quatre mètres entre vous."
+    ],
+    "regles_et_score": "Un panier marqué après au moins quatre passes et un renversement vaut 3 points ; après moins de quatre passes, 1 point. Un panier sur coupe dans le dos vaut 1 point bonus. Un tir avant la quatrième passe, même réussi, vaut 1 point. Une perte de balle donne 1 point à la défense. Manche de trois minutes, l'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 50 pour cent des possessions avec quatre passes et un renversement",
+      "Pas plus de deux pertes de balle par manche",
+      "Espacement de 4 m minimum maintenu"
+    ],
+    "erreurs_frequentes": [
+      "Tirer trop tôt pour marquer vite",
+      "Attaquants agglutinés autour du ballon",
+      "Coupe sans remplacement du poste libéré"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, une seule opposition 4c4 en continu avec arrêt toutes les trois minutes.",
+      "plus_de_joueurs": "Avec seize joueurs, joue deux 4c4 sur deux demi-terrains et fais tourner les équipes."
+    },
+    "variante_plus_facile": "Réduis à trois passes minimum.",
+    "variante_plus_difficile": "Exige cinq passes et deux écrans loin du ballon avant le tir.",
+    "progression": "En e5, tu passes en 5c5 en ajoutant un intérieur et des contraintes de score plus exigeantes."
+  },
+  {
+    "id": "p01-e5",
+    "lesson_id": "p01",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 motion avec bonus de mouvement",
+    "resume": "En 5c5 complet, l'équipe applique les cinq règles de motion et gagne des points quand elle les respecte.",
+    "duree_min": 16,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Demi-terrain, 5c5. Les équipes sont marquées avec des chasubles. Le reste de l'effectif attend sur le côté et remplace l'équipe perdante après chaque manche. Les attaquants jouent en 5-out ou en 4-out/1-in selon ton choix. Un assistant ou toi comptez les passes et les écrans. Le jeu repart par une remise en jeu au sommet après chaque panier ou rebond défensif. Une équipe a droit à 20 secondes pour attaquer.",
+    "deroulement": [
+      {"etape": "Explication des règles", "duree_min": 2, "description": "Rappelle le système de points et les règles de motion."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Cinq minutes de jeu avec comptage des points et arrêts brefs pour corriger."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Rotation des équipes, mêmes règles, tu ajoutes une exigence supplémentaire."},
+      {"etape": "Bilan", "duree_min": 4, "description": "Montre les points forts et les points à corriger sur un schéma."}
+    ],
+    "consignes_coach": [
+      "Chaque passe appelle une coupe ou un écran, sans exception.",
+      "Remplacez les postes tout de suite et parlez-vous.",
+      "Lisez votre défenseur : sur-jeu égale dos, recul égale tir.",
+      "Renversez au moins une fois avant de conclure."
+    ],
+    "regles_et_score": "Panier normal : 2 points (3 points derrière l'arc). Bonus de +1 si au moins un renversement a eu lieu dans la possession. Bonus de +1 si le panier vient d'une coupe dans le dos ou d'un tir en réception après écran. Aucun panier ne compte pour du bonus si un joueur est resté immobile plus de trois secondes sans ballon : tu annonces alors une perte du bonus. Perte de balle : 1 point pour la défense. Premier à 15 points gagne.",
+    "criteres_reussite": [
+      "Au moins 60 pour cent des possessions avec renversement",
+      "Au moins 4 paniers de bonus sur la manche",
+      "Moins de 3 pertes de balle par manche"
+    ],
+    "erreurs_frequentes": [
+      "Tirer en un contre un avant que le mouvement ne s'installe",
+      "Laisser un poste vide près du panier",
+      "Poser un écran avant d'être arrêté"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, une seule opposition continue ; remplace par un joueur extérieur à tour de rôle.",
+      "plus_de_joueurs": "Avec quinze joueurs, joue en trois équipes de cinq : deux jouent, une attend, rotation à chaque panier."
+    },
+    "variante_plus_facile": "Retire la limite de 20 secondes et autorise des défenseurs passifs sur les premières possessions.",
+    "variante_plus_difficile": "Impose un maximum de deux dribbles par possession pour toute l'équipe.",
+    "progression": "En e6, tu appliques la motion dans un vrai match avec un système de points complet."
+  },
+  {
+    "id": "p01-e6",
+    "lesson_id": "p01",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : la motion récompensée",
+    "resume": "Un vrai match sur 5c5 où chaque panier est valorisé selon le mouvement, l'espacement et les lectures.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "feuille de score"],
+    "organisation": "Demi-terrain ou terrain entier selon la place, 5c5. Deux équipes de cinq jouent, le reste de l'effectif forme une troisième équipe qui entre à chaque pause. Un assistant ou un joueur de touche compte les passes, les coupes et les écrans sur une feuille. Tu gardes la responsabilité de l'arbitrage et de l'annonce des bonus. Les joueurs connaissent les règles avant le coup d'envoi. L'équipe qui attaque a 24 secondes. Pause d'une minute entre deux périodes pour corriger.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Explique le système de points et rappelle les règles de motion en une minute."},
+      {"etape": "Période 1", "duree_min": 7, "description": "Match sous contraintes, tu arrêtes brièvement pour corriger un point à la fois."},
+      {"etape": "Pause", "duree_min": 2, "description": "Bilan rapide avec l'équipe sur les bonus obtenus et manqués."},
+      {"etape": "Période 2", "duree_min": 7, "description": "Même match, rotation de l'équipe en attente, objectif de battre le score de bonus de la première période."},
+      {"etape": "Conclusion", "duree_min": 2, "description": "Résume les points forts et fixe un objectif pour le prochain entraînement."}
+    ],
+    "consignes_coach": [
+      "Chaque passe est suivie d'un mouvement, vous êtes jugés là-dessus.",
+      "Gardez 4 à 5 mètres : la défense ne doit pas pouvoir aider facilement.",
+      "Renversez, vous êtes payés pour ça.",
+      "Parlez : remplacement, écran, coupe."
+    ],
+    "regles_et_score": "Panier à 2 points : 2 ; derrière l'arc : 3. Bonus +1 pour un panier avec renversement dans la possession. Bonus +1 pour un panier sur coupe dans le dos ou tir en réception après écran. Malus -1 si le tir est pris sans passe préalable ni mouvement. Perte de balle : 1 point pour l'adversaire. Les deux périodes sont additionnées, l'équipe avec le plus de points gagne. En cas d'égalité, la première à réaliser trois bonus consécutifs l'emporte.",
+    "criteres_reussite": [
+      "Au moins 5 paniers de bonus par période",
+      "Aucun tir pris sans mouvement collectif préalable",
+      "Moins de 4 pertes de balle par période",
+      "Espacement de 4 m maintenu sur plus de 80 pour cent des possessions"
+    ],
+    "erreurs_frequentes": [
+      "Revenir au un contre un sous la pression du chrono",
+      "Oublier les renversements quand le score est serré",
+      "Écrans mal posés qui génèrent des fautes offensives"
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, joue en deux équipes de cinq sans rotation, et fais des pauses plus longues.",
+      "plus_de_joueurs": "Avec quinze joueurs, joue en trois équipes de cinq : deux jouent, une attend, la gagnante reste sur le terrain."
+    },
+    "variante_plus_facile": "Retire le malus de tir sans mouvement et ajoute 4 secondes au chrono.",
+    "variante_plus_difficile": "Impose un maximum de trois dribbles par possession pour l'équipe et valorise double un panier sans dribble.",
+    "progression": "Après cette séance, tu enchaînes avec le système Princeton, qui demande encore moins de dribbles et plus de passes."
+  }
+]

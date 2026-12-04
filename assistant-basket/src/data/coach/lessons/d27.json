@@ -1,0 +1,136 @@
+{
+  "id": "d27",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Intégrer l'arrière (n°2) au cœur du jeu collectif : espacement, lecture et état d'esprit",
+  "resume": "Tu fais travailler à toute l'équipe les missions complètes du poste d'arrière (n°2) et la façon dont les cinq joueurs s'appuient sur son écartement, ses coupes, sa sécurité arrière et son langage corporel.",
+  "objectif_equipe": "En 5c5, l'arrière tient la largeur sur l'aile ou le coin pour libérer les pénétrations, lit la sortie défensive (tir ouvert, attaque du pied haut ou passe supplémentaire), assure la sécurité arrière sur les tirs extérieurs et maintient une communication et un langage corporel positifs.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Dans beaucoup d'équipes jeunes, l'arrière (n°2) se voit uniquement comme un tireur qui attend le ballon dans un coin. En réalité, c'est le maillon qui relie tout le collectif. Par sa menace derrière l'arc, il étire la défense et ouvre la raquette pour le meneur et les intérieurs. Sans ballon, il crée du mouvement par ses démarquages en V, ses coupes dans le dos et ses replacements après passe. En transition, il court large puis garantit l'équilibre du repli en sécurité arrière. En tant que coach, tu montres à toute l'équipe que l'arrière impacte le match même les soirs sans adresse, grâce à sa défense, sa voix et son langage corporel positif."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Construis une progression en demi-terrain puis en transition autour du jeu à cinq autour du poste 2. D'abord, travaille la lecture après pénétration du meneur : l'arrière garde sa largeur derrière l'arc pour recevoir mains prêtes, puis choisit en une demi-seconde entre tir ouvert, attaque du pied haut sur la sortie défensive ou passe supplémentaire vers le coin. Ajoute ensuite le rôle de sécurité arrière dès que le ballon monte vers le cercle, ainsi que l'aide au meneur contre la pression par un démarquage en V côté touche. Enfin, intègre en match à thème l'exigence de voix et d'attitude positive après chaque tir manqué."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Surveille d'abord l'espacement lorsque le meneur pénètre : l'arrière reste-t-il large derrière l'arc pour forcer son défenseur à choisir, ou s'approche-t-il du porteur en bouchant la raquette ? Observe ensuite la qualité de sa réception : ses pieds et ses mains sont-ils déjà prêts avant la passe pour déclencher vite ou lire le pied haut ? Quand le tir part du coin ou de l'aile, regarde qui sprinte au sommet en sécurité arrière pour stopper la contre-attaque. Enfin, garde un œil sur les visages et les épaules après deux tirs ratés : l'arrière baisse-t-il la tête en oubliant son repli, ou encourage-t-il ses partenaires en défendant plus fort ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique aux cinq joueurs que le tir n'est qu'une partie du travail de l'arrière. Dis-leur : « Quand le 2 tient bien son espace, il marque des points même sans toucher la balle parce qu'il empêche son défenseur d'aider dans la raquette ! » Pour la prise de décision à la réception, donne la règle des trois options en une demi-seconde : « Espace = je tire ; pied haut = j'attaque ; deuxième aide = extra pass. » Sur l'état d'esprit, installe une règle d'équipe simple : « Un tir raté dure une demi-seconde, jamais deux actions : redresse la tête, parle fort en repli et prends le prochain tir ouvert avec confiance. »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 a la balle au sommet et attaque l'intervalle vers la raquette. 2 tient strictement sa largeur à l'aile droite, 3 est dans le coin droit, 4 dans le coin gauche et 5 au bloc gauche.",
+      "defense": "D1 est légèrement battu sur la pénétration. D2 hésite entre aider dans la raquette et rester sur 2 ; D3, D4 et D5 ferment la peinture.",
+      "regard_du_coach": "2 ne marche pas vers 1 ; son écartement oblige D2 à choisir et laisse le couloir ouvert."
+    },
+    {
+      "temps": "2",
+      "attaque": "D2 aide d'un pas : 1 ressort vers 2 sur l'aile droite qui reçoit mains prêtes. 3 reste ouvert dans le coin droit, 4 et 5 gardent les espaces à l'opposé.",
+      "defense": "D2 tente de revenir sur 2 pendant que D3 quitte le coin pour sortir fort sur 2 en close-out (pied haut en avant).",
+      "regard_du_coach": "2 lit la sortie de D3 en moins d'une demi-seconde : il attaque le pied haut en dribble puis donne la passe supplémentaire vers 3 ouvert dans le coin."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 arme son tir à trois points dans le coin. Dès le lâcher de balle, 2 sprinte vers le haut de la raquette pour former le tandem de sécurité arrière avec 1, tandis que 4 et 5 vont au rebond.",
+      "defense": "D3 conteste le tir du coin, D1 et D2 contrôlent le périmètre et préparent la course en transition si le tir est manqué.",
+      "regard_du_coach": "2 assure immédiatement le rôle de sécurité arrière sans regarder son tir ni râler, et parle pour replacer 1."
+    },
+    {
+      "temps": "4",
+      "attaque": "Plus tard, D2 coupe agressivement la ligne de passe sur l'aile droite : 2 plante son appui, coupe dans le dos vers le cercle pendant que 1 cherche la passe intérieure.",
+      "defense": "D2 est pris de vitesse par la coupe dans le dos ; D5 doit venir aider tardivement en laissant 5 libre près du bloc gauche.",
+      "regard_du_coach": "Toute l'équipe récompense le mouvement sans ballon : 1 lit la coupe dans le dos et 3 se replace vers l'aile libérée."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de fixer la défense avant de ressortir sur l'arrière écarté, d'utiliser la coupe dans le dos si le 2 est sur-marqué, et de s'appuyer sur lui comme second porteur contre la pression.",
+    "arriere": "Demande au 2 de tenir l'écartement sur l'aile ou le coin, de préparer ses appuis avant la passe pour lire en une demi-seconde (tir, pied haut ou extra pass), d'assurer la sécurité arrière et de garder un langage corporel positif.",
+    "ailier": "Demande au 3 de rester parfaitement écarté dans le coin côté fort ou côté faible pour recevoir la passe supplémentaire de l'arrière, et de communiquer avec lui sur les aides défensives.",
+    "ailier_fort": "Demande au 4 de libérer le côté fort par son placement ou ses coupes opportunes, et d'aller au rebond offensif pendant que le meneur et l'arrière verrouillent la sécurité arrière.",
+    "pivot": "Demande au 5 de poser des écrans ou de tenir sa position intérieure en profitant de l'espace créé par la menace extérieure de l'arrière, et de féliciter verbalement le jeu sans ballon."
+  },
+  "points_observation": [
+    "L'arrière reste large derrière l'arc lors des pénétrations au lieu de se rapprocher du porteur.",
+    "À la réception, ses pieds et mains sont prêts et sa décision suit en une demi-seconde (tir, attaque pied haut ou extra pass).",
+    "Si son défenseur sur-joue la ligne de passe sur l'aile, il coupe franchement dans le dos vers le cercle.",
+    "Après une passe ou lors d'un tir pris par un partenaire, l'arrière se replace ou assure la sécurité arrière au sommet.",
+    "En défense, il maîtrise les sorties défensives, les feintes d'aide côté fort et les écrans de retard sur l'aile.",
+    "Après un tir manqué, son langage corporel reste droit, engagé et vocalement positif."
+  ],
+  "erreurs": [
+    {
+      "erreur": "L'arrière se rapproche du porteur qui pénètre ou reste figé dans le coin sans jamais bouger.",
+      "cause": "Il croit aider le meneur en venant demander la balle, ou attend passivement que l'action se termine.",
+      "correction_coach": "Place des plots derrière la ligne à trois points : interdiction de franchir la ligne sans ballon tant que le porteur pénètre dans la raquette."
+    },
+    {
+      "erreur": "Il force un tir contesté sur une sortie défensive rapide au lieu d'attaquer le pied haut ou de donner la passe supplémentaire.",
+      "cause": "Il prend sa décision avant de recevoir la balle sans lire l'élan du défenseur.",
+      "correction_coach": "Travaille en 3c2 côté fort : si le défenseur sort en déséquilibre, un point bonus uniquement sur attaque du pied haut ou passe supplémentaire vers le coin."
+    },
+    {
+      "erreur": "Après deux tirs ouverts manqués, le joueur baisse la tête, râle et oublie son repli défensif.",
+      "cause": "Il juge l'ensemble de son match uniquement sur son pourcentage de réussite au tir.",
+      "correction_coach": "Installe une règle d'équipe : toute plainte ou tête baissée après un tir coûte un sprint de repli immédiat ou un point à l'adversaire ; valorise à voix haute sa voix et sa défense."
+    },
+    {
+      "erreur": "Personne n'assure la sécurité arrière quand le tir part depuis l'aile ou le coin.",
+      "cause": "Tous les joueurs regardent le ballon ou courent au rebond offensif en laissant le terrain ouvert.",
+      "correction_coach": "Désigne clairement les rôles sur chaque tir : 4 et 5 au rebond, 1 et 2 en sécurité arrière au sommet avec communication immédiate."
+    }
+  ],
+  "retenir": [
+    "L'arrière complet relie tout le collectif : tir ouvert, jeu sans ballon, relais et défense.",
+    "Même sans toucher la balle, ton écartement ouvre la raquette pour tes partenaires.",
+    "Lis la sortie en une demi-seconde : tir ouvert, attaque du pied haut ou extra pass.",
+    "Garde un langage corporel positif, parle fort et assure toujours la sécurité arrière."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'une pénétration du meneur dans la raquette, tu vois ton arrière quitter l'aile droite pour se rapprocher du meneur. Quelle conséquence expliques-tu à l'équipe ?",
+      "options": [
+        "C'est idéal pour faire une petite passe de main à main dans la peinture",
+        "Il amène son propre défenseur sur le porteur, ferme le couloir de pénétration et supprime la passe de ressortie",
+        "Cela force les cinq défenseurs à reculer sous le panier",
+        "Cela facilite le tir à trois points dans le coin opposé"
+      ],
+      "bonne": 1,
+      "explication": "En se rapprochant du porteur qui pénètre, l'arrière réduit l'espacement collectif et permet à un seul défenseur de gêner deux attaquants."
+    },
+    {
+      "question": "Ton arrière reçoit une ressortie sur l'aile droite, mais le défenseur du coin sort très fort sur lui (pied haut) en laissant le coin droit libre. Quelle lecture attends-tu ?",
+      "options": [
+        "Prendre un tir forcé immédiatement par-dessus la main du défenseur",
+        "Attaquer le pied haut en dribble puis déclencher la passe supplémentaire (extra pass) vers le partenaire ouvert dans le coin",
+        "Attendre quatre secondes en triple menace sans bouger",
+        "Renvoyer la balle en arrière au-delà de la ligne médiane"
+      ],
+      "bonne": 1,
+      "explication": "Face à une sortie défensive lancée qui vient aider depuis le coin, attaquer le pied haut ou faire directement la passe supplémentaire offre un tir encore plus ouvert au coéquipier."
+    },
+    {
+      "question": "Un de tes extérieurs rate trois tirs ouverts d'affilée et commence à baisser les épaules et à tarder à se replier. Comment interviens-tu comme coach ?",
+      "options": [
+        "Tu lui demandes de ne plus tirer du tout jusqu'à la fin du match",
+        "Tu lui dis de continuer à tirer encore plus vite à chaque possession",
+        "Tu lui rappelles son impact collectif (écartement, voix, sécurité arrière, coupes dans le dos) et tu exiges un langage corporel positif immédiat",
+        "Tu ignores son attitude tant qu'il court en attaque"
+      ],
+      "bonne": 2,
+      "explication": "L'attitude et la voix d'un joueur influencent tout le groupe. Rappeler ses missions collectives (défense, écartement, repli, extra pass) le maintient utile et ramène la confiance."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pénétrations où les extérieurs gardent leur largeur derrière l'arc pour offrir une ressortie propre.",
+    "Ratio entre tirs forcés sur sortie défensive et bonnes décisions (attaque du pied haut ou extra pass vers un joueur ouvert).",
+    "Présence systématique d'une sécurité arrière (1 ou 2) au sommet au moment du tir, et qualité du repli après tir manqué."
+  ],
+  "duree_presentation_min": 10
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "i06-e1",
+    "lesson_id": "i06",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Setup et rub sans défense",
+    "resume": "Les joueurs apprennent la préparation de deux pas puis le frôlement de l'épaule du poseur, sans défenseur.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers, un par côté. Dans chaque atelier, un passeur est en pointe avec un ballon, un poseur au coude et un tireur au bloc opposé. Les autres joueurs font la file derrière le bloc. Pose un plot sur la position finale du poseur au poste bas. Après chaque passage, le tireur devient passeur, le passeur devient poseur et le poseur va en fin de file du tireur. Tu observes un atelier et tu fais corriger l'autre par un joueur en attente.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Sans ballon, le poseur descend et s'arrête sur le plot, le tireur marche le parcours : deux pas vers la raquette, puis remontée."},
+      {"etape": "Setup et rub à vitesse lente", "duree_min": 3, "description": "Le tireur frôle l'épaule du poseur à chaque passage. Le passeur envoie la balle dès que le tireur arrive à l'aile."},
+      {"etape": "Changement de rythme", "duree_min": 3, "description": "Le tireur marche le setup, puis accélère après l'écran. Il tire dès la réception."},
+      {"etape": "Rotation et bilan", "duree_min": 2, "description": "Chaque joueur passe aux trois postes. Tu fais le bilan sur le setup et sur le poseur immobile."}
+    ],
+    "consignes_coach": [
+      "Deux pas francs vers la raquette, puis explose sur l'épaule du poseur.",
+      "Poseur, tu t'arrêtes complètement avant que le tireur arrive.",
+      "Passeur, tu attends que le tireur sorte de l'écran pour passer.",
+      "Mains en cible dès que tu sors à l'aile."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le poseur est immobile avant le départ du tireur dans 8 passages sur 10.",
+      "Le tireur frôle l'épaule du poseur sans couloir.",
+      "Le tireur reçoit à l'aile en équilibre, face au panier, dans 7 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le tireur court droit vers l'écran sans faire les deux pas de préparation.",
+      "Le poseur bouge au moment du contact.",
+      "Le passeur passe avant que le tireur ait fini sa sortie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un seul atelier avec trois joueurs qui tournent aux trois postes.",
+      "plus_de_joueurs": "Ajoute un troisième atelier sur un autre panier ou au poste opposé."
+    },
+    "variante_plus_facile": "Le tireur marche tout le parcours sans ballon, puis réalise le mouvement à vitesse lente.",
+    "variante_plus_difficile": "Un défenseur passif suit le tireur sans contester, pour obliger à lire sa position.",
+    "progression": "Dans l'exercice 2, tu ajoutes de l'opposition légère et un but de passes pour garder l'écran vivant."
+  },
+  {
+    "id": "i06-e2",
+    "lesson_id": "i06",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2 contre 2 plus poseur : le pin-down vivant",
+    "resume": "Un tireur, un poseur et un passeur contre deux défenseurs avec un point supplémentaire pour le tir ouvert.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue sur un demi-terrain avec des équipes de 3 attaquants (passeur, poseur, tireur) contre 2 défenseurs placés sur le tireur et sur le poseur. Le passeur n'est pas défendu. Les attaquants jouent 4 possessions, puis deux nouveaux défenseurs entrent et les anciens défenseurs attaquent. Un joueur sur le côté compte les points. Tu observes surtout la préparation du tireur et la qualité de l'écran.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Explique les règles et fais jouer deux possessions sans défense active pour fixer les repères."},
+      {"etape": "Jeu avec défense passive", "duree_min": 3, "description": "Les défenseurs suivent le tireur sans gêner le tir. L'attaque cherche curl ou fade selon leur placement."},
+      {"etape": "Jeu avec défense active", "duree_min": 4, "description": "Les défenseurs jouent normalement. Les équipes tournent après 4 possessions."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Demande aux défenseurs quelle réponse était la plus dure à défendre."}
+    ],
+    "consignes_coach": [
+      "Prépare ton défenseur avant de monter sur l'écran.",
+      "Défenseurs, choisissez : poursuivre dans le dos ou passer dessous, et annoncez-le.",
+      "Tireur, regarde les hanches de ton défenseur avant de décider.",
+      "Poseur, ne bouge pas avant que le tireur soit passé."
+    ],
+    "regles_et_score": "Chaque possession doit commencer par un down screen. Tir ouvert marqué en catch-and-shoot : 3 points. Panier sur curl ou back-door : 2 points. Écran en mouvement ou possession sans écran : 0 point et la balle change de camp. Après 4 possessions, on compte et les rôles tournent. L'équipe qui a le plus de points sur trois rotations gagne.",
+    "criteres_reussite": [
+      "Au moins 3 possessions sur 4 démarrent avec un écran correctement posé.",
+      "Le tireur utilise au moins deux sorties différentes sur 4 possessions.",
+      "Le passeur ne passe pas avant que le tireur soit sorti de l'écran."
+    ],
+    "erreurs_frequentes": [
+      "Le tireur fait toujours la même sortie.",
+      "Le poseur s'écarte avant le passage du tireur.",
+      "Le passeur reste immobile et ne décale pas son angle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 1 plus poseur, un seul défenseur sur le tireur.",
+      "plus_de_joueurs": "Ouvre deux terrains parallèles, chaque groupe joue sur son demi-terrain."
+    },
+    "variante_plus_facile": "Les défenseurs annoncent à l'avance s'ils passent dessous ou derrière.",
+    "variante_plus_difficile": "Ajoute un compteur de 6 secondes pour tirer après le contact avec l'écran.",
+    "progression": "Dans l'exercice 3, tu passes à la situation 4 contre 4 avec des lectures imposées par le défenseur."
+  },
+  {
+    "id": "i06-e3",
+    "lesson_id": "i06",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lecture du défenseur : curl, fade ou back-door",
+    "resume": "Le défenseur du tireur choisit sa réaction et l'attaque doit lire la bonne sortie.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4 contre 4 : passeur en pointe, poseur au coude, tireur au bloc, un joueur dans le coin, et quatre défenseurs. Le défenseur du tireur reçoit une carte de la part de toi, ou un signal : trail, dessous ou trop haut. L'attaque ne connaît pas le choix. Les rôles tournent après chaque possession : attaquants vers la défense, défenseurs en fin de file. Un joueur en dehors du terrain note la sortie choisie.",
+    "deroulement": [
+      {"etape": "Rappel des trois lectures", "duree_min": 2, "description": "Montre curl, fade et back-door sans défenseur, avec l'étiquette de chaque défense."},
+      {"etape": "Défense qui annonce", "duree_min": 3, "description": "Le défenseur annonce son choix avant le départ. L'attaque répond immédiatement."},
+      {"etape": "Défense secrète", "duree_min": 5, "description": "Tu donnes le choix à voix basse au défenseur. L'attaque doit lire sans le savoir."},
+      {"etape": "Bilan par lecture", "duree_min": 2, "description": "Fais un point sur les erreurs : sorties au mauvais endroit ou passes trop tôt."}
+    ],
+    "consignes_coach": [
+      "Il te colle dans le dos : curl vers la raquette.",
+      "Il passe dessous : tu t'écartes derrière l'arc et tu tires.",
+      "Il monte trop haut avant l'écran : tu coupes dans son dos.",
+      "Passeur, tu passes sur le mouvement, pas avant."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le tireur choisit la bonne sortie dans 6 possessions sur 10.",
+      "La passe part au moment où le tireur a choisi sa sortie.",
+      "Le poseur reste immobile sur toutes les possessions."
+    ],
+    "erreurs_frequentes": [
+      "Le tireur choisit sa sortie avant l'écran.",
+      "Le passeur passe sur la mauvaise sortie.",
+      "Le défenseur du poseur ne communique pas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 sans le joueur du coin.",
+      "plus_de_joueurs": "Fais jouer deux groupes en alternance et demande au groupe en attente de noter les lectures."
+    },
+    "variante_plus_facile": "Le défenseur annonce son choix à voix haute avant de bouger.",
+    "variante_plus_difficile": "Le défenseur peut changer de choix après le contact avec le poseur.",
+    "progression": "Dans l'exercice 4, tu lâches la lecture et tu ajoutes une vraie défense collective en 3 contre 3."
+  },
+  {
+    "id": "i06-e4",
+    "lesson_id": "i06",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 : une action avec écran à chaque possession",
+    "resume": "Un 3 contre 3 où chaque possession doit utiliser un down screen avant de pouvoir tirer.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 3 contre 3 sur un demi-terrain, avec un panier. Les trois attaquants sont meneur, tireur et poseur. Les défenseurs sont à l'homme sur chaque attaquant. Les équipes sont de 3 ou 4 joueurs, le remplaçant tourne à chaque panier. Tu places des plots au coude et au poste bas pour fixer les repères du down screen. Un joueur remplaçant compte les écrans et les tirs ouverts pour l'équipe de son choix.",
+    "deroulement": [
+      {"etape": "Rappel et placement", "duree_min": 2, "description": "Rappelle l'écran, les trois sorties et les règles du score."},
+      {"etape": "Manche 1", "duree_min": 4, "description": "Match en 3 contre 3 avec écran obligatoire. Les équipes changent à chaque panier."},
+      {"etape": "Manche 2", "duree_min": 4, "description": "Même match, mais le défenseur du tireur doit changer de réaction à chaque possession."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Compare les scores et les types de tirs obtenus."}
+    ],
+    "consignes_coach": [
+      "Pas d'écran, pas de tir : on joue d'abord le down screen.",
+      "Défenseurs, parlez : je suis dessous, je poursuis, je change.",
+      "Poseur, tu t'arrêtes et tu comptes un avant de partir.",
+      "Tireur, ton premier choix n'est pas forcément le bon."
+    ],
+    "regles_et_score": "Un tir n'est autorisé qu'après un down screen posé. Panier après écran : 2 points, panier à 3 points après écran : 4 points. Panier sans écran : annulé. Faute d'écran : balle à la défense. Chaque possession dure au plus 12 secondes. La première équipe à 12 points gagne la manche. Deux manches, l'équipe gagnante est celle qui en gagne le plus.",
+    "criteres_reussite": [
+      "L'équipe pose au moins 6 écrans corrects sur 8 possessions.",
+      "Le tireur utilise au moins deux sorties différentes.",
+      "Au moins 2 tirs ouverts en catch-and-shoot par équipe."
+    ],
+    "erreurs_frequentes": [
+      "L'équipe oublie l'écran et attaque en un contre un.",
+      "Le poseur pose en mouvement.",
+      "Les défenseurs ne parlent pas sur l'écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 2 contre 2 et ne garde que le poseur et le tireur.",
+      "plus_de_joueurs": "Fais deux matchs en parallèle sur deux paniers."
+    },
+    "variante_plus_facile": "Retire le chrono de 12 secondes.",
+    "variante_plus_difficile": "Autorise le défenseur du poseur à changer sur le tireur.",
+    "progression": "Dans l'exercice 5, tu passes à 4 contre 4 avec un second écran et des défenseurs qui doivent changer."
+  },
+  {
+    "id": "i06-e5",
+    "lesson_id": "i06",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : pin-down côté faible",
+    "resume": "Un 4 contre 4 avec ballon côté fort et pin-down côté faible, pour travailler le timing et l'espace.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4 contre 4 sur un demi-terrain. Les attaquants commencent avec le ballon côté gauche (passeur et un joueur dans le coin) et le pin-down côté droit (poseur et tireur). Les défenseurs sont à l'homme. L'équipe qui attaque doit faire au moins une passe de renversement avant de tirer. Les équipes tournent après 3 possessions. Tu te places côté faible pour observer le timing du pin-down et la communication.",
+    "deroulement": [
+      {"etape": "Rappel", "duree_min": 2, "description": "Rappelle les trois lectures et le timing de la passe."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "4 contre 4 avec règles du pin-down côté faible. Un joueur par équipe compte les tirs ouverts."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Mêmes règles, mais le défenseur du poseur peut changer sur le tireur."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande à chaque équipe quelle lecture a marché le mieux."}
+    ],
+    "consignes_coach": [
+      "Passeur, attends que le tireur sorte avant de renverser le ballon.",
+      "Tireur, si tu vois un changement, écarte-toi vite.",
+      "Poseur, si ton défenseur change, glisse vers le cercle.",
+      "Défenseurs, aidez le côté ballon sans lâcher le tireur."
+    ],
+    "regles_et_score": "Chaque possession commence côté gauche avec une passe de renversement avant le tir. Panier après pin-down : 2 points, tir à 3 points ouvert réussi après renversement : 4 points. Panier du poseur qui décroche après changement : 3 points. Une possession sans pin-down : 0 point. La première équipe à 15 points gagne. Les équipes changent de rôle après trois possessions.",
+    "criteres_reussite": [
+      "L'attaque génère au moins 5 tirs ouverts sur 10 possessions.",
+      "Le poseur est servi au moins une fois quand sa défense change.",
+      "La passe de renversement est tendue et arrive en moins de 2 secondes après la sortie."
+    ],
+    "erreurs_frequentes": [
+      "Le renversement est trop lent et permet le retour défensif.",
+      "Le tireur se rapproche du ballon au lieu de s'écarter.",
+      "Le poseur reste figé après le changement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 avec le ballon au sommet et sans joueur dans le coin.",
+      "plus_de_joueurs": "Ajoute un cinquième attaquant au poste haut pour rendre la défense plus difficile."
+    },
+    "variante_plus_facile": "Ne compte que les paniers réussis, sans imposer la passe de renversement.",
+    "variante_plus_difficile": "Les défenseurs peuvent piéger l'écran avec les deux joueurs concernés.",
+    "progression": "Dans l'exercice 6, tu passes au match en 5 contre 5 avec le pin-down comme action principale."
+  },
+  {
+    "id": "i06-e6",
+    "lesson_id": "i06",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : le pin-down paie",
+    "resume": "Un 5 contre 5 où les paniers après pin-down valent plus de points et les écrans non réglementaires sont pénalisés.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Joue en 5 contre 5 sur un demi-terrain, avec un remplaçant qui tient le score. Deux équipes de 5, les équipes alternent attaque et défense à chaque panier ou perte de balle. Chaque équipe a un capitaine qui annonce les rotations. Tu places des plots sur les blocs et aux coudes pour fixer les repères. Les remplaçants comptent les écrans valides, les tirs ouverts et les fautes d'écran, pour le bilan final.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Rappelle le thème, les règles de score et les trois sorties possibles."},
+      {"etape": "Première période", "duree_min": 6, "description": "Match en 5 contre 5. Le tireur doit passer par un down screen ou pin-down avant chaque tir de l'équipe."},
+      {"etape": "Pause tactique", "duree_min": 2, "description": "Chaque capitaine désigne un point à améliorer, tu ajoutes une consigne."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "Même match, avec les consignes ajustées. Les défenseurs peuvent changer sur l'écran."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Compte les écrans, les tirs ouverts et les erreurs, puis conclus."}
+    ],
+    "consignes_coach": [
+      "Chaque possession commence par un écran, prenez le temps de le placer.",
+      "Défenseurs, communiquez avant le contact : je passe dessous, je suis dans le dos, je change.",
+      "Poseur, après l'écran, roule ou écarte-toi, ne reste pas planté.",
+      "Reste patient : 15 secondes pour attaquer, pas de précipitation."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier après down screen ou pin-down validé : 3 points. Tir à 3 points ouvert réussi après écran : 4 points. Panier du poseur après changement défensif : 3 points. Écran en mouvement ou possession sans écran avant le tir : 0 point et la balle change de camp. Les défenseurs gagnent 1 point s'ils font perdre la balle ou contestent le tir sans faute. Manche de 6 minutes, deux manches. L'équipe qui a le plus de points au total gagne.",
+    "criteres_reussite": [
+      "Au moins 60 % des possessions démarrent par un écran valide.",
+      "Au moins 4 tirs ouverts par équipe sur l'ensemble du match.",
+      "Maximum 2 écrans en mouvement par équipe."
+    ],
+    "erreurs_frequentes": [
+      "L'équipe oublie l'écran quand le score est serré.",
+      "Le tireur ne lit pas la défense et sort toujours au même endroit.",
+      "Les défenseurs ne communiquent pas sur les changements."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant le pivot.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 : l'équipe qui perd sort."
+    },
+    "variante_plus_facile": "Supprime le chronomètre de 15 secondes et autorise l'écran sans lecture imposée.",
+    "variante_plus_difficile": "Impose un second écran après le premier pour que chaque tir soit pris après deux actions.",
+    "progression": "Avec ce match, tu relies le pin-down aux autres écrans de la séquence : flare screen, back screen et cross screen dans les leçons suivantes."
+  }
+]

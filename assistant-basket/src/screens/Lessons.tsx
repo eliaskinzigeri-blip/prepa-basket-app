@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
+import { LessonPlayer } from "../components/LessonPlayer";
+import { loadInteractive, type Interactive } from "../lib/interactive";
 import { BackButton, Chip, Spinner } from "../components/ui";
 import { DIFF_LABEL, LEVEL_LABEL, POSTE_LABEL, TYPE_LABEL, loadExercisesOf, loadLessons } from "../lib/content";
 import { lessonLevelFor, themeMatchesObjectives } from "../lib/level";
@@ -44,7 +46,8 @@ export function LessonDetail() {
   const { seen, markSeen, logs } = useStore();
   const [lesson, setLesson] = useState<CoachLesson | null | undefined>(undefined);
   const [exos, setExos] = useState<Exercise[]>([]);
-  const [tab, setTab] = useState<Tab>("lecon");
+  const [sp] = useSearchParams();
+  const [tab, setTab] = useState<Tab>((sp.get("tab") as Tab) || "lecon");
   const [answers, setAnswers] = useState<Record<number, number>>({});
   useEffect(() => { void loadLessons().then((l) => setLesson(l.find((x) => x.id === id) ?? null)); void loadExercisesOf(id).then(setExos); }, [id]);
   if (lesson === undefined) return <main className="pb-page screen"><Spinner /></main>;
@@ -56,8 +59,9 @@ export function LessonDetail() {
       <div className="lbl" style={{ marginTop: 8 }}>{lesson.theme}</div>
       <h1 className="t" style={{ margin: "4px 0 8px" }}>{lesson.title}</h1>
       <div className="pb-glass acc-success" style={{ padding: 14 }}><div className="lbl">Objectif pour l'équipe</div><p className="body" style={{ margin: "4px 0 0" }}>{lesson.objectif_equipe}</p></div>
+      <Link to={`/lecons/${lesson.id}/interactif`} className="pb-btn primary lg block" style={{ marginTop: 12 }}>Lancer la leçon interactive</Link>
       <div className="tabs" style={{ marginTop: 12 }}>
-        {([["lecon", "Leçon"], ["terrain", "Sur le terrain"], ["exos", "Exercices"], ["quiz", "Quiz"]] as [Tab, string][]).map(([t, l]) => <Chip key={t} active={tab === t} onClick={() => setTab(t)}>{l}</Chip>)}
+        {([["lecon", "Fiche"], ["terrain", "Sur le terrain"], ["exos", "Exercices"], ["quiz", "Quiz"]] as [Tab, string][]).map(([t, l]) => <Chip key={t} active={tab === t} onClick={() => setTab(t)}>{l}</Chip>)}
       </div>
 
       {tab === "lecon" && (<div className="stack">
@@ -102,6 +106,23 @@ export function LessonDetail() {
         {seen.has(lesson.id) ? <p className="tag seen" style={{ display: "inline-flex" }}>Leçon vue avec l'équipe</p> :
           <button type="button" className="pb-btn primary lg block" onClick={() => markSeen(lesson.id)}>J'ai vu cette leçon avec l'équipe</button>}
       </div>
+    </main>
+  );
+}
+
+export function LessonInteractive() {
+  const { id = "" } = useParams();
+  const nav = useNavigate();
+  const { markSeen } = useStore();
+  const [data, setData] = useState<Interactive | null | undefined>(undefined);
+  useEffect(() => { void loadInteractive(id).then(setData); }, [id]);
+  return (
+    <main className="pb-page screen no-nav">
+      <div className="hdr"><BackButton to={`/lecons/${id}`} /><span className="sp" /></div>
+      {data === undefined ? <Spinner /> : !data ? <p className="lead">Cette leçon n'a pas encore de version interactive.</p> : (
+        <LessonPlayer resetKey={id} etapes={data.etapes} vocab={data.vocab} schemas={data.schemas} finishLabel="Voir les exercices"
+          onFinish={() => { void markSeen(id); nav(`/lecons/${id}?tab=exos`); }} />
+      )}
     </main>
   );
 }
