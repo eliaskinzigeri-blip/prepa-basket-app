@@ -10,7 +10,7 @@ import type { Scene } from "../lib/practice";
 
 export const ETAPE_LABEL: Record<EtapeType, string> = {
   idee: "L'idée", mecanique: "Pas à pas", role: "Ton rôle", erreur: "L'erreur classique", retenir: "À retenir",
-  probleme: "Mauvaise situation", sortie: "Comment t'en sortir", meneur: "Si tu joues meneur", ailier: "Si tu joues ailier", autre: "Autre poste", conseil: "Le conseil",
+  probleme: "Mauvaise situation", sortie: "Comment t'en sortir", meneur: "Si tu joues meneur", pivot: "Si tu joues pivot", ailier: "Si tu joues ailier", autre: "Autre poste", conseil: "Le conseil",
 };
 
 interface Props {

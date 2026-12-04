@@ -24,7 +24,11 @@ function mediapipeForWorker(): Plugin {
 
 export default defineConfig({
   // date de construction, affichée dans Profil : permet de vérifier que le téléphone a la dernière version
-  define: { __BUILD__: JSON.stringify(new Date().toISOString()) },
+  define: {
+    __BUILD__: JSON.stringify(new Date().toISOString()),
+    // édition de l'app (« ami » = APK Android pour un ailier fort) ; fixée ici pour que le code de l'autre édition soit retiré du paquet
+    "import.meta.env.VITE_EDITION": JSON.stringify(process.env.VITE_EDITION ?? "standard"),
+  },
   plugins: [
     react(),
     mediapipeForWorker(),

@@ -1,4 +1,5 @@
 // Les trois cases d'une unité du parcours : Théorie, Pratique, Aller plus loin (facultatif).
+import { IS_AMI } from "../lib/edition";
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { useApp } from "../state/app";
@@ -95,7 +96,7 @@ export function LessonPlus() {
   useEffect(() => { loadPlus().then((p) => setPlus(p[id] ?? null)).catch(() => setPlus(null)); }, [id]);
   useEffect(() => { loadPlusEtapes().then((p) => setPe(p[id]?.etapes ?? null)).catch(() => setPe(null)); }, [id]);
   if (!l) return <Missing loading={!all} />;
-  const mine: Position = profile?.position && l.postes[profile.position] ? profile.position : "arriere";
+  const mine: Position = profile?.position && l.postes[profile.position] ? profile.position : (IS_AMI ? "ailier_fort" : "arriere");
   const others = ORDER.filter((p) => p !== mine && l.postes[p]);
   const finish = () => { markBonus(l.id); setDone(true); nav("/lecons"); };
   if (pe === undefined) return <Shell id={id} step="plus"><Spinner /></Shell>;

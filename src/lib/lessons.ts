@@ -36,7 +36,14 @@ const LOADERS: Record<LessonLevel, () => Promise<{ default: Lesson[] }>> = {
 let cache: Promise<Lesson[]> | null = null;
 /** Toutes les leçons, dans l'ordre débutant → pro. */
 export function loadLessons(): Promise<Lesson[]> {
-  cache ??= Promise.all(LEVELS.map((l) => LOADERS[l.id]())).then((all) => all.flatMap((m) => m.default));
+  cache ??= Promise.all(LEVELS.map((l) => LOADERS[l.id]())).then(async (all) => {
+    const lessons = all.flatMap((m) => m.default);
+    if (import.meta.env.VITE_EDITION !== "ami") return lessons;
+    // Édition ailier fort : titres et résumés réécrits pour le poste 4
+    const { ETAPES_AMI } = await import("./lessonsAmi");
+    const af = Object.assign({}, ...(await Promise.all(ETAPES_AMI.map((l) => l()))).map((m) => m.default)) as Record<string, { titre?: string; resume?: string }>;
+    return lessons.map((l) => ({ ...l, title: af[l.id]?.titre ?? l.title, resume: af[l.id]?.resume ?? l.resume }));
+  });
   return cache;
 }
 
@@ -123,7 +130,7 @@ export function chaptersOf(lessons: Lesson[]): { theme: string; units: Lesson[] 
 
 
 /** Un écran de leçon visuelle : une scène sur le terrain + un court texte. */
-export type EtapeType = "idee" | "mecanique" | "role" | "erreur" | "retenir" | "probleme" | "sortie" | "meneur" | "ailier" | "autre" | "conseil";
+export type EtapeType = "idee" | "mecanique" | "role" | "erreur" | "retenir" | "probleme" | "sortie" | "meneur" | "pivot" | "ailier" | "autre" | "conseil";
 export interface Etape { type: EtapeType; texte: string; scene: Scene }
 export interface LessonVisuelle { etapes: Etape[]; schemas?: Record<string, Scene> }
 const ETAPES: (() => Promise<{ default: Record<string, LessonVisuelle> }>)[] = [
@@ -133,7 +140,15 @@ const ETAPES: (() => Promise<{ default: Record<string, LessonVisuelle> }>)[] = [
 ];
 let etapesCache: Promise<Record<string, LessonVisuelle>> | null = null;
 export function loadEtapes(): Promise<Record<string, LessonVisuelle>> {
-  etapesCache ??= Promise.all(ETAPES.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
+  etapesCache ??= Promise.all(ETAPES.map((l) => l())).then(async (all) => {
+    const base: Record<string, LessonVisuelle> = Object.assign({}, ...all.map((m) => m.default));
+    if (import.meta.env.VITE_EDITION !== "ami") return base;
+    // Édition ailier fort : écrans réécrits pour le 4, schémas du vocabulaire gardés
+    const { ETAPES_AMI } = await import("./lessonsAmi");
+    const af = Object.assign({}, ...(await Promise.all(ETAPES_AMI.map((l) => l()))).map((m) => m.default));
+    for (const id of Object.keys(af)) base[id] = { ...base[id], etapes: af[id].etapes };
+    return base;
+  });
   return etapesCache;
 }
 
@@ -145,6 +160,11 @@ const PLUS_ETAPES: (() => Promise<{ default: Record<string, { etapes: Etape[] }>
 ];
 let plusEtapesCache: Promise<Record<string, { etapes: Etape[] }>> | null = null;
 export function loadPlusEtapes(): Promise<Record<string, { etapes: Etape[] }>> {
-  plusEtapesCache ??= Promise.all(PLUS_ETAPES.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
+  plusEtapesCache ??= Promise.all(PLUS_ETAPES.map((l) => l())).then(async (all) => {
+    const base: Record<string, { etapes: Etape[] }> = Object.assign({}, ...all.map((m) => m.default));
+    if (import.meta.env.VITE_EDITION !== "ami") return base;
+    const { PLUS_ETAPES_AMI } = await import("./lessonsAmi");
+    return Object.assign(base, ...(await Promise.all(PLUS_ETAPES_AMI.map((l) => l()))).map((m) => m.default));
+  });
   return plusEtapesCache;
 }
