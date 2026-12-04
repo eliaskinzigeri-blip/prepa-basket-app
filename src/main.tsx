@@ -4,10 +4,12 @@ import { BrowserRouter } from "react-router-dom";
 import "./design-system/tokens.css";
 import "./design-system/bundle.css";
 import "./app.css";
+import "./design-system/relief.css";
 import { App } from "./App";
 import { AppProvider } from "./state/app";
 import { registerSW } from "virtual:pwa-register";
 import { initNative, isNative } from "./native";
+import { initMotion } from "./lib/motion";
 
 // Nouvelle version disponible : on l'installe seulement quand l'app n'est plus à l'écran (changement d'app,
 // écran verrouillé), pour ne jamais recharger la page pendant qu'on navigue.
@@ -40,3 +42,6 @@ createRoot(document.getElementById("root")!).render(
     </BrowserRouter>
   </StrictMode>,
 );
+
+// Démarre les animations au défilement et les retours tactiles après le rendu initial.
+initMotion();
