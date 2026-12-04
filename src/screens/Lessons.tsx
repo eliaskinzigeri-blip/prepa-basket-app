@@ -2,7 +2,7 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Icon, type IconName } from "../components/Icon";
-import { BackButton, Chip, Spinner } from "../components/ui";
+import { BackButton, BottomNav, Chip, Spinner } from "../components/ui";
 import { bonusSet, chaptersOf, LEVELS, loadLessons, readSet, type Lesson, type LessonLevel } from "../lib/lessons";
 import { practiceState } from "../lib/practice";
 
@@ -51,7 +51,7 @@ export default function Lessons() {
   const total = shown.reduce((s, c) => s + c.units.length, 0);
 
   return (
-    <main className="pb-page screen no-nav">
+    <main className="pb-page screen">
       <div className="hdr"><BackButton /><h1 className="t" style={{ fontSize: 22 }}>Leçons de stratégie</h1></div>
       {!all ? <Spinner /> : (
         <>
@@ -109,6 +109,7 @@ export default function Lessons() {
           {!shown.length ? <p className="pb-muted" style={{ padding: 16 }}>Aucune leçon ne correspond. Essaie un autre mot ou retire un filtre.</p> : null}
         </>
       )}
+      <BottomNav />
     </main>
   );
 }

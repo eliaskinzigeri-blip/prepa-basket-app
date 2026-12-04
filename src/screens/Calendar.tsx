@@ -21,6 +21,8 @@ const CLASS_NAME: Record<string, string> = { workout: "c-workout", basket: "c-ba
 
 type View = "week" | "month" | "matches";
 
+const TYPE_ICON = (type: string) => (type === "match" ? "trophy" : type === "basket" ? "ball" : type === "rest" ? "pause" : type === "test" ? "bolt" : "dumbbell") as "trophy" | "ball" | "pause" | "bolt" | "dumbbell";
+
 export default function Calendar() {
   const { profile, slots, events, reloadEvents, reload } = useApp();
   const nav = useNavigate();
@@ -92,6 +94,7 @@ export default function Calendar() {
               })}
             </div>
           </div>
+          <WeekSummary days={days} />
           <WeekGrid days={days} selectedDay={selectedDay} selectedId={selectedId}
             onSelect={(e) => { setSelectedId(e.id); setDay(e.date); }} onMove={moveEvent} />
           <Legend />
@@ -115,6 +118,23 @@ export default function Calendar() {
       {sheet === "match" ? <MatchSheet date={selectedDay} onClose={() => setSheet(null)} onDone={async (msg) => { setSheet(null); await reloadEvents(); flash("ok", msg); }} /> : null}
       <BottomNav />
     </main>
+  );
+}
+
+/** Trois pastilles de bilan de la semaine affichée : séances prévues, faites, matchs. */
+function WeekSummary({ days }: { days: string[] }) {
+  const { events } = useApp();
+  const week = events.filter((e) => days.includes(e.date));
+  const sessions = week.filter((e) => MOVABLE.has(e.type));
+  const done = sessions.filter(isDone).length;
+  const matches = week.filter((e) => e.type === "match").length;
+  const pct = sessions.length ? Math.round((done / sessions.length) * 100) : 0;
+  return (
+    <div className="week-sum" style={{ marginTop: 12 }}>
+      <div className="pb-glass acc-basket pb-stat"><span className="k">Séances</span><span className="v">{sessions.length}</span></div>
+      <div className="pb-glass acc-success pb-stat"><span className="k">Faites</span><span className="v">{done}<small>/{sessions.length}</small></span><span className="bar" aria-hidden="true"><i style={{ width: `${pct}%` }} /></span></div>
+      <div className="pb-glass acc-match pb-stat"><span className="k">Matchs</span><span className="v">{matches}</span></div>
+    </div>
   );
 }
 
@@ -218,6 +238,8 @@ function WeekGrid({ days, selectedDay, selectedId, onSelect, onMove }: {
                   style={{ top: y(start), height: Math.max(14, y(end) - y(start)), transform: col ? `translateX(calc(${col * 100}% + ${col * 3}px))` : undefined }}
                   onPointerDown={(pe) => down(pe, e)} onPointerUp={up}
                   aria-label={`${e.title}, ${DAYS_SHORT[weekday(e.date)]} ${range(e.start_min, e.end_min)}${isDone(e) ? ", terminée" : isPartial(e) ? ", partiellement faite" : ""}`}>
+                  <Icon name={TYPE_ICON(e.type)} size="sm" className="ev-ic" />
+                  {Math.max(14, y(end) - y(start)) > 44 ? <b className="ev-h">{range(start, null)}</b> : null}
                   <span className="sr-only">{e.title}</span>
                 </button>
               );
@@ -230,14 +252,14 @@ function WeekGrid({ days, selectedDay, selectedId, onSelect, onMove }: {
 }
 
 function DayRow({ e, highlighted, onOpen, onGo }: { e: CalEvent; highlighted: boolean; onOpen: () => void; onGo: () => void }) {
-  const tile = e.type === "match" ? "trophy" : e.type === "basket" ? "ball" : e.type === "rest" ? "pause" : e.type === "test" ? "bolt" : "dumbbell";
+  const tile = TYPE_ICON(e.type);
   const sub = e.type === "match"
     ? `${range(e.start_min, null)} · ${e.payload.home ? "Domicile" : "Extérieur"}${e.payload.us != null ? ` · ${e.payload.us}–${e.payload.them}` : ""}`
     : e.type === "rest" ? "Repos complet" : `${range(e.start_min, e.end_min)} · ${PLACE_LABEL[e.location ?? ""] ?? ""}`;
   return (
     <div className={`pb-glass ${e.type === "match" ? "acc-match" : e.type === "basket" ? "acc-basket" : e.type === "rest" ? "acc-success" : "acc-primary"}`} style={{ padding: 8, outline: highlighted ? "2px solid var(--primary-bright)" : undefined }}>
-      <div className="pb-row" style={{ padding: 0 }}>
-        <button className="pb-tile pb-bump" style={{ color: CAT_COLOR[e.type], cursor: "pointer" }} onClick={onOpen} aria-label={`Détail : ${e.title}`}>
+      <div className="pb-row day-card" style={{ padding: 0, "--c": CAT_COLOR[e.type] } as React.CSSProperties}>
+        <button className="pb-tile pb-bump day-time" style={{ cursor: "pointer" }} onClick={onOpen} aria-label={`Détail : ${e.title}`}>
           <Icon name={tile} />{e.start_min != null ? <span>{range(e.start_min, null)}</span> : null}
         </button>
         <button style={{ flex: 1, minWidth: 0, background: "none", border: 0, textAlign: "left", padding: 0 }} onClick={onOpen} aria-label={`${e.title}, ${sub}`}>
@@ -271,7 +293,7 @@ function MonthView({ month, onPick, onMonth }: { month: string; onPick: (d: stri
           const evs = events.filter((e) => e.date === d && e.type !== "club");
           const done = evs.some((e) => MOVABLE.has(e.type)) && evs.filter((e) => MOVABLE.has(e.type)).every(isDone);
           return (
-            <button key={d} className={`month-day${parse(d).getMonth() !== m ? " out" : ""}${d === t ? " today" : ""}`} onClick={() => onPick(d)} aria-label={`${longDate(d)} : ${evs.map((e) => e.title).join(", ") || "rien"}`}>
+            <button key={d} className={`month-day${parse(d).getMonth() !== m ? " out" : ""}${d === t ? " today" : ""}${evs.length ? " has" : ""}`} style={evs.length ? ({ "--c": CAT_COLOR[(evs.find((x) => x.type === "match") ?? evs[0]).type] } as React.CSSProperties) : undefined} onClick={() => onPick(d)} aria-label={`${longDate(d)} : ${evs.map((e) => e.title).join(", ") || "rien"}`}>
               <span>{parse(d).getDate()}{done ? <span style={{ color: "var(--success)" }}> ✓</span> : null}</span>
               <span className="dots">{evs.slice(0, 3).map((e) => <i key={e.id} style={{ background: CAT_COLOR[e.type] }} />)}</span>
             </button>

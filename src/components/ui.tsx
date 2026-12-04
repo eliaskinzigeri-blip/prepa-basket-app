@@ -116,11 +116,12 @@ export const BottomNav = memo(function BottomNav() {
   );
 });
 
-export function BottomAction({ children }: { children: ReactNode }) {
+/** Barre d'action fixée en bas ; `aboveNav` la remonte au-dessus du menu du bas quand il est affiché. */
+export function BottomAction({ children, aboveNav }: { children: ReactNode; aboveNav?: boolean }) {
   return (
     <>
       <div className="fade" aria-hidden="true" />
-      <div className="bottom-action">{children}</div>
+      <div className={`bottom-action${aboveNav ? " above-nav" : ""}`}>{children}</div>
     </>
   );
 }

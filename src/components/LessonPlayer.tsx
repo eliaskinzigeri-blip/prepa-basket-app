@@ -41,8 +41,8 @@ export function LessonPlayer({ resetKey, etapes, vocab, schemas, finishLabel, on
         <p>{words(e.texte)}</p>
       </div>
       <p className="pb-subtle" style={{ fontSize: 12.5, margin: "8px 4px 0" }}>Touche un mot en violet ou une flèche pour son explication.</p>
-      <div style={{ height: 96 }} />
-      <BottomAction>
+      <div style={{ height: 170 }} />
+      <BottomAction aboveNav>
         <div style={{ display: "flex", gap: 10 }}>
           {i > 0 ? <button className="pb-btn lg" aria-label="Écran précédent" onClick={() => setI(i - 1)}><Icon name="left" size="sm" /></button> : null}
           <button className="pb-btn primary lg" style={{ flex: 1 }} onClick={last ? onFinish : () => setI(i + 1)}>{last ? finishLabel : "Continuer"}</button>
