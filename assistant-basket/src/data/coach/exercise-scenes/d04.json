@@ -1,0 +1,299 @@
+{
+  "d04-e1": [
+    {
+      "legende": "Le passeur au sommet envoie la balle à l'aile droite tandis qu'un coéquipier attend dans le coin droit et que le défenseur démarre dans la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [63, 24]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "lire la distance"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur sprinte pour contester l'aile main levée : le receveur annonce « Contesté ! » et fait aussitôt la passe au coin ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [77, 38]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "Contesté = passe"}
+        ]
+      }
+    }
+  ],
+  "d04-e2": [
+    {
+      "legende": "En 2c1 côté droit (aile et coin contre un défenseur dans la raquette), le passeur au sommet lance l'action vers l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "appuis prêts"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le défenseur sort fort sur l'aile, l'ailier refuse le tir et joue la passe supplémentaire sans dribble vers le coin grand ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [76, 37]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir parfait"}
+        ]
+      }
+    }
+  ],
+  "d04-e3": [
+    {
+      "legende": "Trois attaquants (sommet, aile droite, coin droit) affrontent deux défenseurs placés au coude et au bloc bas droits ; le sommet attaque le coude en dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [64, 30]},
+          {"id": "D3", "pos": [62, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [61, 33]}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "attirer D2"}
+        ]
+      }
+    },
+    {
+      "legende": "1 fixe D2 près du coude droit et sert 2 sur l'aile tandis que D3 amorce sa sortie pour fermer le premier tir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [61, 33], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [61, 26]},
+          {"id": "D3", "pos": [71, 27]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "lire D3"}
+        ]
+      }
+    },
+    {
+      "legende": "D3 sort contester 2 sur l'aile : 2 refuse le tir moyen et enchaîne immédiatement la passe supplémentaire vers 3 ouvert dans le coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [61, 33]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [61, 26]},
+          {"id": "D3", "pos": [77, 36]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "passe supplémentaire"}
+        ]
+      }
+    }
+  ],
+  "d04-e4": [
+    {
+      "legende": "En 4c4, l'attaque s'installe au sommet, sur les deux ailes et dans un coin ; le sommet sert l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "4 feux verts"}
+        ]
+      }
+    },
+    {
+      "legende": "Devant un feu rouge (main contestante sur l'aile), le porteur renverse vers le côté faible ouvert pendant qu'un partenaire charge le rebond et que le sommet assure la sécurité.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [78, 39]},
+          {"id": "D3", "pos": [35, 32]},
+          {"id": "D4", "pos": [73, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": [58, 15]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "Feu vert"},
+          {"pos": "sommet", "texte": "sécurité arrière"}
+        ]
+      }
+    }
+  ],
+  "d04-e5": [
+    {
+      "legende": "En 5c5, le porteur pénètre dans la raquette pour fixer la défense et ressort vers l'aile droite alors que le défenseur du coin commence à fermer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 26], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 33]},
+          {"id": "D2", "pos": [71, 33]},
+          {"id": "D3", "pos": [32, 34]},
+          {"id": "D4", "pos": [72, 24]},
+          {"id": "D5", "pos": [25, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "extra pass prête"}
+        ]
+      }
+    },
+    {
+      "legende": "L'aile droite refuse le tir contesté face à la sortie de D4 et joue une passe supplémentaire vers le coin droit ouvert pour un tir à trois points (+2 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 26]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [53, 32]},
+          {"id": "D2", "pos": [70, 31]},
+          {"id": "D3", "pos": [34, 32]},
+          {"id": "D4", "pos": [78, 36]},
+          {"id": "D5", "pos": [26, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir ouvert +2"}
+        ]
+      }
+    }
+  ],
+  "d04-e6": [
+    {
+      "legende": "Match à thème 5c5 : en transition, le porteur attaque l'axe pour servir un coéquipier qui file au double-pas ouvert près du cercle plutôt qu'un tir contesté de loin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 34], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [44, 24]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 29]},
+          {"id": "D2", "pos": [70, 38]},
+          {"id": "D3", "pos": [31, 38]},
+          {"id": "D4", "pos": [72, 22]},
+          {"id": "D5", "pos": [56, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "double-pas ouvert"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur demi-terrain, l'ailier contesté à mi-distance refuse le tir et envoie la passe supplémentaire au coin droit pour un tir en réception « feu vert ».",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [78, 38]},
+          {"id": "D3", "pos": [30, 35]},
+          {"id": "D4", "pos": [70, 21]},
+          {"id": "D5", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "4 feux verts"}
+        ]
+      }
+    }
+  ]
+}

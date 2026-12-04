@@ -1,0 +1,257 @@
+[
+  {
+    "id": "p11-e1",
+    "lesson_id": "p11",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Mécanique Zipper puis Floppy : appuis, préparation et frottement d'épaule",
+    "resume": "Par groupes de cinq sans défenseur, les joueurs répètent la remontée Zipper suivie du placement en Floppy et des trois sorties de tir.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec plots placés au bloc droit, au coude droit, sous le cercle et de part et d'autre de la raquette pour matérialiser l'écran simple et le staggered screen. Forme des groupes de cinq joueurs (un par poste) qui passent tour à tour à vitesse progressive. Le 1 ajuste son dribble, le 4 descend poser l'écran Zipper, le 2 remonte au sommet, passe au 3 à l'aile et plonge sous le cercle pour lancer Floppy. Tu te places sous le panneau et annonces la sortie à exécuter : « curl », « fade » ou « flare ».",
+    "deroulement": [
+      {"etape": "Démonstration du rythme complet", "duree_min": 2, "description": "Montre l'arrêt complet des poseurs, le pas de feinte sous le panneau et le frottement épaule contre épaule."},
+      {"etape": "Série Zipper + fade à 3 points", "duree_min": 4, "description": "Le groupe répète l'enchaînement complet jusqu'au tir équilibré derrière l'arc avec rotation des postes."},
+      {"etape": "Série avec annonce curl, fade ou flare", "duree_min": 4, "description": "À la sortie du premier écran, tu annonces le mot-clé pour que le tireur ajuste immédiatement sa course et le 3 sa passe."}
+    ],
+    "consignes_coach": [
+      "Tireur : attends que le 4 et le 5 soient arrêtés avant de démarrer ta course !",
+      "Sous le panneau, fais un pas franc à l'opposé avant d'attaquer l'écran.",
+      "Frotte l'épaule du 4 puis celle du 5 sans laisser la largeur d'un pied entre vous.",
+      "Passeur à l'aile : garde ton dribble pour ajuster l'angle et passe dans la poche de tir."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le tireur attend l'immobilité complète des poseurs sur 9 passages sur 10.",
+      "La feinte sous le panneau et le frottement d'épaule sont nets à chaque passage.",
+      "Les cinq joueurs connaissent l'enchaînement des déplacements sans temps d'arrêt."
+    ],
+    "erreurs_frequentes": [
+      "Démarrer le sprint Zipper avant l'arrêt du 4.",
+      "Passer à un mètre des poseurs sur le staggered screen.",
+      "Le 3 dribble déjà sur place avant même que le 2 descende sous le cercle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à quatre (1, 2, 3, 4) avec un plot pour représenter le second écran du Floppy.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains avec cinq à sept joueurs par moitié de terrain."
+    },
+    "variante_plus_facile": "Travaille d'abord le Zipper seul puis le Floppy seul avant de les coller dans le même exercice.",
+    "variante_plus_difficile": "Ajoute un défenseur fantôme sur le 2 qui se place en retard sur son dos pour forcer le tir rapide dès la réception.",
+    "progression": "L'exercice suivant isole le Zipper avec opposition réelle pour lire entre remontée au sommet et coupe dans le dos."
+  },
+  {
+    "id": "p11-e2",
+    "lesson_id": "p11",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 Zipper : lire la remontée au sommet ou le backdoor",
+    "resume": "Avec un passeur en tête et un duel 2c2 sur l'écran descendant Zipper, l'arrière lit si son défenseur suit ou surjoue la ligne de passe.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit avec un meneur passeur au sommet, un arrière au bloc droit et un ailier fort au coude droit, face à deux défenseurs (D2 sur le tireur et D4 sur l'écranneur). Les autres joueurs attendent au centre en colonnes et tournent toutes les deux actions. Le meneur ajuste son dribble vers la gauche pendant que le 4 descend poser l'écran Zipper. Si D2 suit derrière ou passe par l'écran, le 2 remonte au sommet pour jouer ; si D2 anticipe devant le 4, le 2 coupe en backdoor vers le cercle.",
+    "deroulement": [
+      {"etape": "Démonstration des deux lectures", "duree_min": 2, "description": "Montre la remontée au sommet sur écran propre et la coupe backdoor si D2 coupe la route par le haut."},
+      {"etape": "Série à droite", "duree_min": 4, "description": "Les binômes enchaînent les actions à droite face aux deux défenseurs actifs."},
+      {"etape": "Série à gauche", "duree_min": 4, "description": "Inverse tout au bloc gauche pour lire des deux côtés du terrain."}
+    ],
+    "consignes_coach": [
+      "Fixe d'abord D2 vers la ligne de fond avant de lancer ton sprint sur l'écran du 4 !",
+      "Si D2 passe au-dessus du 4 pour fermer le sommet, plonge tout de suite en backdoor au cercle !",
+      "Écranneur : si D4 et D2 changent, roule fort au cercle avec une main levée.",
+      "Passeur au sommet : dribble vers la gauche pour ouvrir l'angle de passe."
+    ],
+    "regles_et_score": "Chaque duo joue 4 actions de 7 secondes maximum à partir de l'écran. Panier sur backdoor ou passe au poseur qui roule après switch : 3 points. Tir équilibré ou pénétration gagnante après réception propre du Zipper au sommet : 2 points (3 si derrière l'arc). Faute offensive sur écran mobile : -1 point. Stop défensif : 1 point. Le meilleur duo gagne.",
+    "criteres_reussite": [
+      "Au moins 7 lectures sur 10 entre remontée au sommet et backdoor correspondent au placement de D2.",
+      "Aucune faute offensive sur le départ du coupeur.",
+      "Le 4 punit le changement défensif en plongeant au cercle."
+    ],
+    "erreurs_frequentes": [
+      "Continuer à monter au sommet alors que D2 barre déjà la ligne de passe.",
+      "Bouger pendant la pose de l'écran descendant.",
+      "Le passeur reste statique au sommet sans ajuster son angle de passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un passeur fixe (ou coach) et un seul duel 2c2 qui alterne attaque et défense.",
+      "plus_de_joueurs": "Ouvre un second atelier Zipper sur l'autre demi-terrain avec quatre ou cinq joueurs."
+    },
+    "variante_plus_facile": "Demande à D2 d'annoncer ou de montrer très tôt s'il passe au-dessus pour fermer le sommet.",
+    "variante_plus_difficile": "Ajoute le défenseur du passeur (D1) pour obliger le meneur à réussir une passe sous pression.",
+    "progression": "L'exercice suivant passe sur la deuxième partie du système : la lecture du staggered screen en Floppy."
+  },
+  {
+    "id": "p11-e3",
+    "lesson_id": "p11",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Floppy côté staggered : lire curl, fade ou flare en 3c3 avec passeur",
+    "resume": "Avec un passeur à l'aile et un 3c3 autour du double écran étagé, le tireur lit les hanches de D2 entre curl, fade et flare.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place un passeur fixe à l'aile gauche avec ballon, un tireur sous le cercle et deux intérieurs posant un staggered screen à droite, face à trois défenseurs (D2, D4, D5). Les autres joueurs attendent derrière la ligne médiane et entrent toutes les deux actions. Le tireur fait sa feinte vers la gauche, attaque le staggered screen à droite et lit D2 : s'il suit en trail, curl vers le cercle ; s'il passe under, fade à 3 points ; s'il triche par-dessus le deuxième écran, flare au coin droit.",
+    "deroulement": [
+      {"etape": "Mise en place des 3 lectures", "duree_min": 2, "description": "Rappelle visuellement la différence entre trail (curl), under (fade) et anticipation (flare)."},
+      {"etape": "Couverture défensive imposée", "duree_min": 5, "description": "D2 applique tour à tour trail, under puis tricherie en avance pour fixer la réaction du coupeur."},
+      {"etape": "Couverture libre avec switch possible", "duree_min": 5, "description": "Les défenseurs choisissent librement de suivre, passer dessous ou changer sur le dernier écran."}
+    ],
+    "consignes_coach": [
+      "Sous le cercle, feinte d'abord à gauche puis frotte les deux épaules à droite !",
+      "D2 dans ton dos (trail) ? Enroule serré vers la raquette !",
+      "D2 passe dessous (under) ? Arrête-toi derrière l'arc en fade et arme ton tir !",
+      "Si D2 anticipe le second écran, coupe vers le coin (flare) — et si ça change, 5 plonge !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le coupeur choisit la sortie adaptée au placement de D2 dans au moins 7 actions sur 10.",
+      "Le frottement d'épaule empêche D2 de passer entre le 4 et le 5.",
+      "Le passeur à l'aile adapte son angle en un ou deux dribbles et sert dans la course ou la poche de tir."
+    ],
+    "erreurs_frequentes": [
+      "Enrouler dans la raquette alors que D2 est déjà passé dessous.",
+      "Sortir mécaniquement à l'aile sans regarder où se trouve D2.",
+      "Ne pas servir l'intérieur qui plonge lorsque D5 change sur le tireur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 2c2 autour d'un seul écran avec passeur fixe à l'aile.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle ou fais tourner deux groupes de six à sept joueurs."
+    },
+    "variante_plus_facile": "Annonce le choix défensif dans le dos du tireur pour qu'il s'habitue d'abord aux trois trajets de sortie.",
+    "variante_plus_difficile": "Ajoute le défenseur du passeur à l'aile (D3) pour mettre la pression sur la passe de sortie.",
+    "progression": "L'exercice suivant réunit les deux portes du Floppy (écran simple et staggered) à quatre contre quatre."
+  },
+  {
+    "id": "p11-e4",
+    "lesson_id": "p11",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 Floppy complet : choisir entre porte gauche et porte droite",
+    "resume": "En 4c4 avec le meneur en écran simple et les intérieurs en staggered screen, le tireur lit D2 dès le dessous du panneau.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 : un passeur à l'aile gauche (3), un écran simple à gauche (1), un staggered screen à droite (4 et 5) et le tireur (2) sous le cercle, face à quatre défenseurs complets. Une troisième équipe de quatre attend sur le côté. Le 2 observe comment D2 se place sous le panneau pour décider s'il sort côté écran simple (gauche) ou côté staggered (droite), puis lit la suite (curl, fade, flare ou passe à l'intérieur après switch).",
+    "deroulement": [
+      {"etape": "Lecture du choix de porte", "duree_min": 2, "description": "Montre comment l'orientation de D2 sous le cercle indique quel côté attaquer en premier."},
+      {"etape": "Manche 1 : passeur à gauche", "duree_min": 5, "description": "Les équipes jouent à 10 points en utilisant librement les deux sorties Floppy."},
+      {"etape": "Manche 2 : passeur à droite", "duree_min": 5, "description": "Inverse la position du passeur et du staggered screen pour équilibrer les deux côtés."}
+    ],
+    "consignes_coach": [
+      "Tireur : regarde les pieds de D2 sous le cercle avant de décider droite ou gauche !",
+      "Si tu prends l'écran simple côté ballon, prépare-toi à tirer vite ou attaquer l'axe.",
+      "Poseurs : si votre défenseur aide fort ou change, plongez au cercle en montrant les mains.",
+      "Passeur : ne force pas sur le tireur s'il est verrouillé — joue avec le poseur qui roule !"
+    ],
+    "regles_et_score": "Chaque attaque dure 12 secondes maximum. Panier marqué directement après sortie Floppy (tir ouvert sur fade/flare, finition sur curl ou passe au poseur qui plonge après switch) : 3 points (ou 4 si à 3 points). Panier après deuxième action si le Floppy est contenu : 2 points. Faute offensive sur écran ou sortie sans préparation : 0 point. Stop défensif : 1 point. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Le tireur exploite les deux côtés du Floppy selon le placement initial de D2.",
+      "Au moins la moitié des tirs pris sont ouverts à 3 points ou au cercle sur curl/switch.",
+      "Le passeur alterne entre servir le tireur et punir le switch sur les intérieurs."
+    ],
+    "erreurs_frequentes": [
+      "Toujours sortir du côté du double écran même quand D2 bouche ce couloir d'avance.",
+      "Les intérieurs restent figés après avoir posé le staggered screen au lieu de plonger sur switch.",
+      "Le passeur force une passe dangereuse à travers deux défenseurs."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec deux passeurs/écrans et le tireur, ou utilise un plot à la place d'un des trois poseurs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Annonce côté gauche ou côté droit juste avant la plongée sous le cercle pour concentrer l'attention sur le frottement d'épaule.",
+    "variante_plus_difficile": "Autorise l'attaque à enchaîner un deuxième Floppy (re-screen) si aucune ouverture nette n'est trouvée au premier passage.",
+    "progression": "L'exercice suivant réunit les cinq joueurs en 5c5 pour enchaîner Zipper puis Floppy face à une défense complète."
+  },
+  {
+    "id": "p11-e5",
+    "lesson_id": "p11",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 Zipper enchaîné Floppy : lecture totale face aux aides",
+    "resume": "En 5c5 sur demi-terrain, l'attaque lance Zipper puis Floppy et punit chaque couverture défensive (trail, under, switch ou aide côté faible).",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec la position de départ classique du Zipper (1 au sommet, 2 au bloc droit, 4 au coude droit, 3 à l'aile gauche, 5 au bloc gauche). Des remplaçants éventuels tournent toutes les deux possessions. L'attaque lance Zipper vers le sommet : si le 2 est servi ouvert ou coupe backdoor, il joue tout de suite ; sinon il transmet au 3 et plonge sous le cercle pour lancer Floppy. La défense joue en individuel complète avec droit de changer ou d'aider.",
+    "deroulement": [
+      {"etape": "Mise en place de l'enchaînement", "duree_min": 2, "description": "Rappelle la transition fluide entre la réception Zipper et la passe au 3 qui déclenche Floppy."},
+      {"etape": "Manche 1 : exécution et lectures", "duree_min": 5, "description": "Les équipes jouent à 12 points en enchaînant Zipper et Floppy sur chaque possession."},
+      {"etape": "Régulation coaching", "duree_min": 2, "description": "Montre comment le 1 ou l'intérieur opposé ouvre une passe de sécurité si Floppy est bien défendu."},
+      {"etape": "Manche 2 : enchaînement vers jeu libre", "duree_min": 5, "description": "Si Floppy ne donne pas de tir immédiat, le 2 ou l'ailier enchaîne aussitôt un pick and roll avec le 5."}
+    ],
+    "consignes_coach": [
+      "Sur Zipper, si le sommet est ouvert, tire ou attaque tout de suite ! Sinon passe et plonge en Floppy.",
+      "Frotte les épaules de tes écrans : ne laisse jamais D2 se faufiler.",
+      "Intérieurs : si la défense change sur le tireur, verrouillez le petit défenseur dans la raquette !",
+      "Défenseurs : parlez fort sur le staggered screen (« passe ! », « switch ! »)."
+    ],
+    "regles_et_score": "Possession de 18 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus thème : +1 point pour un panier marqué sur backdoor Zipper, sortie Floppy propre (curl/fade/flare) ou punition de mismatch après switch sur le staggered screen ; +1 point si le système est enchaîné en moins de 8 secondes sans perte de balle. Malus : -1 point en cas d'écran mobile sifflé. La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "La transition entre la réception Zipper et la plongée sous le cercle pour Floppy se fait sans temps mort.",
+      "Le tireur lit et applique la bonne sortie selon la défense sur au moins 70 % des séquences.",
+      "Lorsque la défense change, les intérieurs punissent le mismatch ou attirent une aide pour ressortir."
+    ],
+    "erreurs_frequentes": [
+      "Ralentir au sommet après Zipper au lieu d'enchaîner directement sur l'aile.",
+      "Ignorer la coupe backdoor offerte lorsque D2 surjoue Zipper.",
+      "Rester bloqué après Floppy si la défense a fermé la première option."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec un seul écran simple côté opposé au passeur pour le Floppy.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les trois possessions ou place des joueurs en rotation aux ailes."
+    },
+    "variante_plus_facile": "Laisse 22 secondes de possession et interdis à la défense de changer sur l'écran simple du 1.",
+    "variante_plus_difficile": "Impose de jouer un pick and roll immédiat entre le 2 et le 5 si Floppy ne donne pas de tir en première intention.",
+    "progression": "Le dernier exercice place Zipper et Floppy en match 5c5 tout terrain pour savoir les appeler au bon moment."
+  },
+  {
+    "id": "p11-e6",
+    "lesson_id": "p11",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : appeler Zipper et Floppy contre défense placée",
+    "resume": "Match 5c5 tout terrain récompensant l'appel opportun de Zipper et Floppy sur attaque placée et l'efficacité des sorties d'écrans.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les 2 à 3 minutes. En match, si aucune contre-attaque rapide ne s'ouvre, le meneur annonce « Zipper ! » ou « Floppy ! » pour installer le système. Tout le monde participe à la création du tir ouvert (ou du mismatch intérieur) puis assure l'équilibre du repli dès que le tir part. Un adjoint ou un remplaçant note les points bonus au tableau.",
+    "deroulement": [
+      {"etape": "Briefing des signaux et du score", "duree_min": 2, "description": "Rappelle le placement initial et détaille les bonus pour les lectures Zipper, Floppy et switch."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match tout terrain avec liberté de transition rapide puis appel Zipper/Floppy sur jeu placé."},
+      {"etape": "Ajustement mi-temps", "duree_min": 3, "description": "Analyse comment la défense adverse défend les écrans sans ballon et adapte les sorties (plus de curl, de fade ou de switch)."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les équipes appliquent les ajustements offensifs et défensifs sur une deuxième manche de 6 minutes."},
+      {"etape": "Bilan collectif", "duree_min": 3, "description": "Fais le point sur les indicateurs de réussite collective et les écrans sans ballon."}
+    ],
+    "consignes_coach": [
+      "Meneur : annonce « Zipper ! » ou « Floppy ! » dès que la défense est replacée.",
+      "Poseurs d'écrans : soyez des murs immobiles, puis plongez si la défense change !",
+      "Tireur : fixe ton défenseur, frotte chaque épaule et lis les hanches.",
+      "Sur chaque tir extérieur, gardez deux joueurs en sécurité pour le repli défensif."
+    ],
+    "regles_et_score": "Match 5c5 en deux mi-temps de 6 minutes avec possession de 24 secondes. Paniers comptés normalement (2 points ou 3 points). Bonus thème : +2 points pour tout panier marqué directement sur sortie Floppy (fade, curl ou flare) ou backdoor Zipper ; +1 point pour un panier intérieur marqué après punition d'un switch sur le staggered screen ; +1 point défensif si une équipe communique et stoppe deux systèmes Zipper/Floppy consécutifs sans faute ni tir ouvert concédé. L'équipe totalisant le plus de points gagne.",
+    "criteres_reussite": [
+      "Chaque équipe exécute au moins 4 appels Zipper/Floppy fluides par mi-temps sans faute d'écran mobile.",
+      "Les tireurs prennent leurs décisions (tir, curl, flare ou passe intérieure) sans hésitation prolongée.",
+      "La qualité de communication défensive progresse nettement entre les deux mi-temps."
+    ],
+    "erreurs_frequentes": [
+      "Forcer l'appel Zipper alors qu'une contre-attaque en surnombre était possible.",
+      "Se placer trop haut pour le staggered screen et gêner l'espace de passe à l'aile.",
+      "Oublier le repli défensif quand tous les joueurs regardent le tir du 2."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout terrain avec Zipper et Floppy adaptés à quatre joueurs.",
+      "plus_de_joueurs": "Organise trois équipes de cinq qui tournent toutes les 3 minutes pendant que la troisième arbitre les écrans et compte les bonus."
+    },
+    "variante_plus_facile": "Autorise plusieurs joueurs différents à jouer le rôle du tireur Floppy afin que chacun travaille les lectures sans ballon.",
+    "variante_plus_difficile": "Permets à la défense de passer en boîte-et-un (box-and-one) sur le tireur pendant deux minutes pour tester l'adaptation collective.",
+    "progression": "Après ces systèmes offensifs, la leçon suivante aborde deux systèmes défensifs majeurs et leurs contre-mesures : la pack-line et le no-middle."
+  }
+]

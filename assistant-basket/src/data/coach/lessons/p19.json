@@ -1,0 +1,131 @@
+{
+  "id": "p19",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Le ghost screen et le slip : piéger les défenses agressives sur écran",
+  "resume": "Apprends à ton équipe à tromper les défenses qui sortent haut ou changent systématiquement grâce aux faux écrans vers l'arc et aux décrochages avant contact.",
+  "objectif_equipe": "Vendre la menace d'un écran porteur jusqu'au dernier instant, fuir avant tout contact en ghost screen derrière l'arc ou en slip vers le cercle selon le placement défensif, et sanctionner collectivement l'hésitation adverse.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le faux écran fantôme (ghost screen) et le décrochage anticipé (slip) sont deux armes de manipulation collective conçues pour punir les défenses qui changent tout, sortent haut ou trappent les écrans porteurs. Sur un ghost screen, le poseur sprinte vers le porteur exactement comme pour poser un écran classique, puis fuit brutalement derrière la ligne à 3 points au dernier instant sans jamais toucher le défenseur. Sur un slip, il pivote tôt avant tout contact pour plonger droit vers le cercle. Dans les deux cas, la simple menace de l'écran déclenche une communication défensive qui laisse les deux défenseurs dans le vide."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Tu construis d'abord le réalisme de l'approche chez tous les poseurs, extérieurs comme intérieurs. Le poseur arrive vers le porteur avec la même posture, la même vitesse et le même regard que sur un vrai écran, suffisamment près pour obliger les deux défenseurs à annoncer un changement ou une sortie haute. Puis, une fraction de seconde avant le contact, il change de rythme et de direction : vers l'arc mains prêtes en ghost screen, ou vers la raquette en slip. Pendant ce temps, le porteur garde son dribble menaçant et les trois partenaires sans ballon tiennent les coins et l'aile opposée."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe deux défauts très fréquents dès les premières répétitions. Premièrement, si le poseur trottine à vitesse uniforme ou s'enfuit à deux mètres du porteur, aucun défenseur ne bouge et la feinte n'a aucun effet. Deuxièmement, s'il cherche quand même un contact en courant vers l'aile, l'arbitre siffle un écran mobile en faute offensive. Vérifie ensuite la lecture du buste du défenseur du poseur : s'il monte haut en hedge, en blitz ou en pré-changement, le poseur doit déclencher le slip vers le panier. Regarde enfin si les coins restent bien écartés pour offrir une passe ressortie."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne à ton groupe une formule facile à retenir sur le terrain : « Vends l'écran jusqu'à la dernière seconde, mais ne touche personne ; s'ils changent ou sortent haut, décroche tout de suite ! » Explique au poseur que son arme est le changement de vitesse : « Arrive comme pour bloquer le défenseur du porteur, puis explose d'un coup vers les trois points ou vers l'anneau. » Dis au porteur de rester menaçant en dribble vers l'axe : « Si les deux défenseurs hésitent ou suivent le fantôme, tu as l'autoroute au milieu ; s'ils restent sur toi, sers le fantôme ou le coupeur au cercle ! »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le meneur 1 porte le ballon au sommet ou en pointe gauche. L'arrière 2 sprinte depuis l'aile droite vers 1 comme pour poser un vrai écran porteur. L'ailier 3 et l'ailier fort 4 tiennent les deux coins, le pivot 5 reste à l'aile gauche ou au dunker spot opposé.",
+      "defense": "D1 contrôle 1 au sommet pendant que D2 suit 2 à travers le terrain ; D3, D4 et D5 gardent les ailes et les coins prêts à aider.",
+      "regard_du_coach": "Vérifie la vitesse et la trajectoire réaliste de 2 : il doit venir assez près de D1 pour obliger D1 et D2 à parler."
+    },
+    {
+      "temps": "2",
+      "attaque": "Une fraction de seconde avant le contact, 2 lit D2. Si D2 et D1 font une sortie haute ou hésitent sur l'échange, 2 fuit en ghost screen à 3 points à l'aile droite pendant que 1 décale son dribble à gauche ; si D2 anticipe un pré-changement haut, 2 pivote en slip droit vers le cercle.",
+      "defense": "D1 et D2 annoncent fort le changement ou la sortie haute et se retrouvent soit tous les deux attirés par le dribble de 1, soit pris dans le dos par la plongée de 2.",
+      "regard_du_coach": "Observe l'absence de contact en mouvement de 2 (zéro faute offensive) et la menace réelle du dribble de 1 pour fixer D1 et D2."
+    },
+    {
+      "temps": "3",
+      "attaque": "Sur le ghost screen, 1 délivre une passe tendue vers 2 grand ouvert à 3 points à l'aile droite. Sur le slip, 2 reçoit dans la raquette et finit au cercle ou fixe l'aide de D4 pour ressortir vers 4 ouvert dans le coin droit.",
+      "defense": "D2 arrive en retard sur le tir à 3 points à droite, ou D4 doit abandonner le coin droit pour sauver la raquette sur la coupe de 2.",
+      "regard_du_coach": "Contrôle la rapidité de la passe de 1 et la disponibilité de 2 mains prêtes au tir comme à la finition près du panier."
+    }
+  ],
+  "roles": {
+    "meneur": "En porteur principal, maintiens ton dribble menaçant vers le cercle pour fixer les deux défenseurs, puis décale ton angle de passe afin de servir le fantôme derrière l'arc, le décrochage vers l'anneau, ou l'attaque plein axe.",
+    "arriere": "Exploite ta menace à 3 points en vendant l'écran entre extérieurs jusqu'à la dernière seconde avant de fuir vers l'arc en ghost screen, et punis chaque hésitation par un tir immédiat ou une attaque de sortie défensive.",
+    "ailier": "Alterne le rôle de poseur fantôme à l'aile ou en transition avec le rôle de tireur immobile au coin pour interdire aux aides d'abandonner ton côté quand un partenaire plonge en slip.",
+    "ailier_fort": "Maintiens un espacement rigoureux dans le coin côté fort ou à l'aile opposée, et reste prêt soit à recevoir la passe ressortie après un slip fixé dans la peinture, soit à charger le rebond offensif.",
+    "pivot": "Utilise prioritairement le slip dès que ton défenseur monte haut pour piéger le porteur en blitz ou pour pré-changer : pivote tôt avant le contact et plonge vers une raquette ouverte."
+  },
+  "points_observation": [
+    "Le poseur sprinte près du porteur avec la posture d'un vrai écran pour forcer l'annonce défensive.",
+    "La fuite vers l'arc (ghost screen) ou vers le cercle (slip) se déclenche sans aucun contact en mouvement.",
+    "Le poseur choisit le slip dès que son défenseur anticipe haut pour changer ou faire hedge.",
+    "Le porteur garde son dribble actif et menaçant vers le panier pour fixer la défense.",
+    "Les partenaires sans ballon tiennent les coins et les ailes sans couper dans la trajectoire du slip.",
+    "La passe arrive dans les mains du fantôme ou du coupeur avant que la défense ne se réorganise."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Trottiner à allure molle et fuir à deux mètres du porteur sans inquiéter la défense.",
+      "cause": "Peur de commettre une faute offensive ou manque d'engagement dans la feinte.",
+      "correction_coach": "Rappelle que sans menace crédible, aucun défenseur ne parle : approche jusqu'à l'épaule du défenseur du porteur avant d'exploser."
+    },
+    {
+      "erreur": "Heurter le défenseur en courant au moment de ressortir vers l'arc (écran mobile).",
+      "cause": "Changement de direction trop tardif ou volonté de bousculer l'adversaire au passage.",
+      "correction_coach": "Fixe la limite claire : soit tu plantes deux pieds immobiles sur un vrai écran, soit tu fuis à un demi-pas avant tout contact."
+    },
+    {
+      "erreur": "Le porteur arrête son dribble trop tôt ou tourne le dos au cercle pendant le ghost screen.",
+      "cause": "Regard fixé uniquement sur le poseur fantôme au lieu d'attaquer l'espace.",
+      "correction_coach": "Demande au porteur d'attaquer l'axe sur deux dribbles vifs pour forcer les deux défenseurs à choisir entre lui et le fantôme."
+    },
+    {
+      "erreur": "Un coéquipier côté faible coupe dans la raquette au moment où le poseur déclenche son slip.",
+      "cause": "Manque de lecture du rôle de chacun et encombrement des espaces.",
+      "correction_coach": "Impose aux joueurs des coins de rester derrière la ligne à 3 points tant que l'écran porteur se joue."
+    }
+  ],
+  "retenir": [
+    "Vends l'écran avec la même approche qu'un vrai écran porteur pour forcer la communication.",
+    "Fuis avant tout contact : vers l'arc en ghost screen, vers le panier en slip.",
+    "Règle d'or du poseur : si la défense sort haut ou change tôt, décroche en slip.",
+    "Le porteur attaque l'espace en dribble pour obliger les deux défenseurs à se tromper.",
+    "Les partenaires restent larges aux coins pour protéger l'espace de la raquette."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'une séance, tes joueurs tentent des ghost screens mais la défense adverse ne communique même pas et garde chacun son joueur. Quelle correction principale donnes-tu ?",
+      "options": [
+        "Demander au poseur de heurter volontairement le défenseur du porteur en courant.",
+        "Demander au poseur de sprinter jusqu'à proximité du défenseur du porteur avec la posture d'un vrai écran avant de changer brusquement de direction juste avant le contact.",
+        "Remplacer tous les ghost screens par des tirs lointains sans écran.",
+        "Demander aux joueurs des coins de venir aider au sommet."
+      ],
+      "bonne": 1,
+      "explication": "Si la feinte s'amorce trop loin ou à vitesse lente, les défenseurs ne ressentent aucune menace et ne déclenchent ni changement ni sortie haute."
+    },
+    {
+      "question": "Sur un écran entre meneur et pivot, tu vois le défenseur du pivot monter très haut pour anticiper un changement ou un blitz. Quel réflexe dois-tu exiger de ton pivot ?",
+      "options": [
+        "Poser l'écran malgré tout en avançant dans le défenseur.",
+        "Déclencher un slip immédiat avant tout contact en pivotant vers le porteur pour plonger droit dans la raquette libre.",
+        "S'éloigner dans le coin opposé sans regarder le ballon.",
+        "Attendre cinq secondes immobile au milieu du terrain."
+      ],
+      "bonne": 1,
+      "explication": "Lorsque le défenseur monte haut pour anticiper, il libère son dos : le slip avant contact punit instantanément cette agression par une coupe directe au panier."
+    },
+    {
+      "question": "Pendant qu'un arrière fait un ghost screen vers l'aile après une hésitation des deux défenseurs, que doit faire le porteur de balle ?",
+      "options": [
+        "Arrêter aussitôt son dribble à neuf mètres et attendre.",
+        "Rester menaçant en dribble vers le panier pour fixer les deux défenseurs, puis passer au fantôme ouvert ou pénétrer si l'espace se libère.",
+        "Envoyer la balle au hasard vers le bloc opposé sans lever la tête.",
+        "Poser un écran à son tour sur son arrière."
+      ],
+      "bonne": 1,
+      "explication": "C'est la menace réelle du dribble qui empêche la défense de récupérer à temps : soit les deux défenseurs restent sur le porteur (passe au fantôme), soit ils suivent le fantôme (pénétration)."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de fautes d'écran mobile commises sur les faux écrans ou décrochages (objectif zéro).",
+    "Nombre de tirs ouverts à 3 points ou de paniers dans la raquette obtenus sur ghost screen ou slip face à une défense qui change.",
+    "Fluidité de la réaction : déclenchement du slip dès la première sortie haute ou anticipation défensive."
+  ],
+  "duree_presentation_min": 10
+}

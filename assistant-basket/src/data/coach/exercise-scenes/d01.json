@@ -1,0 +1,266 @@
+{
+  "d01-e1": [
+    {
+      "legende": "Deux files attendent sur les ailes tandis qu'un passeur se place au sommet avec le ballon près du plot, sans défenseur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [57, 56], "balle": true},
+          {"id": "2", "pos": [42, 56]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "plot"},
+          {"pos": "aile_g", "texte": "file aile gauche"},
+          {"pos": "aile_d", "texte": "file aile droite"}
+        ]
+      }
+    },
+    {
+      "legende": "Le receveur part du plot en courant, reçoit la passe du sommet et s'arrête équilibré face au cercle dans sa poche de tir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [57, 56], "balle": true},
+          {"id": "2", "pos": [42, 56]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [30, 44]},
+          {"type": "passe", "de": "1", "vers": [30, 44]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "plot"},
+          {"pos": [30, 44], "texte": "arrêt face cercle"}
+        ]
+      }
+    }
+  ],
+  "d01-e2": [
+    {
+      "legende": "Sur le poste de l'aile droite, le passeur au sommet sert l'attaquant qui doit s'arrêter en triple menace face au défenseur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [73, 37]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [73, 31], "texte": "couleur annoncée"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur annonce rouge, le défenseur colle le porteur : l'attaquant lit la pression, feinte et attaque l'espace en dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [78, 40]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 25]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "rouge = départ"}
+        ]
+      }
+    }
+  ],
+  "d01-e3": [
+    {
+      "legende": "Trois attaquants s'installent côté droit (sommet, aile, coin) face à deux défenseurs : le sommet passe à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "triple menace"}
+        ]
+      }
+    },
+    {
+      "legende": "L'attaquant de l'aile attaque en dribble et fixe D3 qui vient aider : il joue aussitôt la passe vers le coin libre.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [75, 35]},
+          {"id": "D3", "pos": [65, 21]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [68, 27]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [65, 16], "texte": "aide de D3"}
+        ]
+      }
+    }
+  ],
+  "d01-e4": [
+    {
+      "legende": "En 3c3, l'attaque se place au sommet, sur l'aile droite et dans le coin opposé ; le jeu démarre par une passe depuis le sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "arrêt sans dribble"}
+        ]
+      }
+    },
+    {
+      "legende": "Le receveur s'arrête, lève la tête et profite du recul de son défenseur pour prendre un tir sans dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [64, 26]},
+          {"id": "D3", "pos": [22, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [64, 21], "texte": "espace = tir"}
+        ]
+      }
+    }
+  ],
+  "d01-e5": [
+    {
+      "legende": "En 4c4, les attaquants occupent le sommet, les deux ailes et un coin face à une défense individuelle ; le sommet lance la circulation.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "3 réceptions min"}
+        ]
+      }
+    },
+    {
+      "legende": "Chaque porteur s'arrête équilibré avant de renverser la balle pour enchaîner trois réceptions et trouver un tir ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [30, 35]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "écart 3-4 m"}
+        ]
+      }
+    }
+  ],
+  "d01-e6": [
+    {
+      "legende": "Match 5c5 sur demi-terrain : l'attaque s'espace sur les cinq postes et démarre par une passe depuis le sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "arrêt équilibré"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur sur l'aile attaque l'intervalle, attire l'aide de D4 et ressort immédiatement vers le coin pour un tir ouvert bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [75, 36]},
+          {"id": "D3", "pos": [32, 33]},
+          {"id": "D4", "pos": [63, 20]},
+          {"id": "D5", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [68, 28]},
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [63, 15], "texte": "passe de sortie"}
+        ]
+      }
+    }
+  ]
+}

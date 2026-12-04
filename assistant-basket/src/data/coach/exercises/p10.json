@@ -1,0 +1,257 @@
+[
+  {
+    "id": "p10-e1",
+    "lesson_id": "p10",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Circuit des trois lancements : 1-4 high, Elbow et Chicago à vide",
+    "resume": "Par groupes de cinq sans opposition, les joueurs répètent successivement la coupe UCLA (1-4 high), la split action (Elbow) et le Zoom (Chicago).",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec des plots aux deux coudes et aux deux coins. Forme deux groupes de cinq joueurs qui alternent toutes les trois séquences (ou travaille sur les deux demi-terrains). Le premier bloc travaille la coupe UCLA depuis 1-4 high, le deuxième la passe au coude suivie de split action, et le troisième l'enchaînement pin-down plus main-à-main de Chicago/Zoom. Tu te places à hauteur des lancers francs pour contrôler le contact d'épaule et la vitesse sans pause entre les écrans.",
+    "deroulement": [
+      {"etape": "Bloc 1 : coupe UCLA depuis 1-4 high", "duree_min": 3, "description": "Passe à l'aile, coupe verticale du meneur en rasant le coude opposé au plot et finition près du cercle."},
+      {"etape": "Bloc 2 : Elbow et split action", "duree_min": 3, "description": "Passe au 5 au coude, puis écran croisé des deux extérieurs devant lui avec finition au tir ou en backdoor."},
+      {"etape": "Bloc 3 : Chicago / Zoom sans freiner", "duree_min": 4, "description": "Le 5 pose le pin-down au coin, le 2 sprinte sans ralentir vers le main-à-main du 4 et conclut à 3 points ou au cercle."}
+    ],
+    "consignes_coach": [
+      "En 1-4 high, garde la raquette vide jusqu'au départ de la coupe UCLA.",
+      "Sur Elbow, ne regarde pas ta passe au coude : lance la split action tout de suite !",
+      "Sur Chicago, aucune pause entre l'écran descendant et le main-à-main : un seul élan !",
+      "Poseurs d'écrans : plantez vos appuis bien larges avant l'arrivée du partenaire."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "En Chicago, le tireur enchaîne pin-down et DHO en moins de 2 secondes sans trottiner.",
+      "La coupe UCLA rase l'épaule du poseur au coude sur au moins 8 passages sur 10.",
+      "Les cinq joueurs connaissent leur placement de départ sur chacun des trois lancements."
+    ],
+    "erreurs_frequentes": [
+      "Ralentir avant de prendre le ballon dans le main-à-main du Zoom.",
+      "Rester statique après avoir passé au coude dans le set Elbow.",
+      "Couper en arrondi loin du coude sur l'action UCLA."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à quatre joueurs sans le poste opposé (1, 2, 4, 5) sur les trois circuits.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec cinq ou six joueurs par moitié de terrain."
+    },
+    "variante_plus_facile": "Fais répéter chaque lancement au trot avant de passer à vitesse de match.",
+    "variante_plus_difficile": "Enchaîne les trois lancements sur la même séquence si tu annonces « coupe refusée ! ».",
+    "progression": "L'exercice suivant oppose trois défenseurs à l'action Chicago/Zoom pour apprendre à lire la sortie du main-à-main."
+  },
+  {
+    "id": "p10-e2",
+    "lesson_id": "p10",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 Chicago/Zoom : punir dessous au tir ou dessus vers l'axe",
+    "resume": "À trois contre trois sur un côté, le tireur sort du pin-down puis du DHO pour lire si son défenseur passe dessous ou poursuit dans son dos.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit avec un trio offensif (4 au coude ou couloir haut avec ballon, 5 à l'aile pour le pin-down, 2 dans le coin droit) face à trois défenseurs. Les autres trios attendent derrière la ligne médiane et entrent toutes les deux actions. Le 5 descend poser le pin-down sur D2 pendant que le 2 remonte à pleine vitesse vers le main-à-main du 4. Selon le choix de D2 (passer dessous, suivre dessus ou changer), l'attaque conclut en moins de 8 secondes.",
+    "deroulement": [
+      {"etape": "Démonstration des deux lectures", "duree_min": 2, "description": "Montre le tir à 3 points si D2 passe sous le DHO, et l'attaque de l'axe (ou passe au rouleur) s'il poursuit."},
+      {"etape": "Série côté droit", "duree_min": 4, "description": "Les trios enchaînent les actions à droite avec rotation attaque-défense toutes les deux possessions."},
+      {"etape": "Série côté gauche", "duree_min": 4, "description": "Inverse tout le dispositif à gauche pour travailler les deux mains et les deux angles."}
+    ],
+    "consignes_coach": [
+      "Ne freine pas entre le 5 et le 4 : frotte l'épaule puis la hanche d'un seul trait !",
+      "D2 passe sous le main-à-main ? Tire tout de suite derrière le 4 !",
+      "D2 te poursuit dessus ? Accélère dans l'axe et lis le défenseur du 4.",
+      "Défenseurs : variez entre passer dessous, chasser fort et changer sur le DHO."
+    ],
+    "regles_et_score": "Chaque trio joue 4 possessions de 8 secondes maximum. Tir à 3 points ouvert derrière le DHO (quand D2 passe dessous) : 3 points. Panier au cercle sur attaque de l'axe ou passe au 4 qui roule (quand D2 poursuit ou change) : 2 points, plus 1 point bonus si l'enchaînement pin-down vers DHO a été fait sans pause. Stop défensif : 1 point. Le meilleur trio gagne.",
+    "criteres_reussite": [
+      "Le receveur déclenche à 3 points ou attaque l'axe en moins d'une seconde après le main-à-main.",
+      "Aucun ralentissement visible entre l'écran descendant et le DHO sur 7 actions sur 10.",
+      "En cas de switch, le 4 ou le 5 est servi dans la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Attendre à l'arrêt la balle des mains du 4.",
+      "Refuser un tir ouvert à 3 points quand D2 glisse sous le main-à-main.",
+      "Dribbler contre D2 au lieu d'enrouler ou de passer au rouleur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 (4 et 2 contre D4 et D2) avec un plot à la place du 5 pour le premier écran.",
+      "plus_de_joueurs": "Ouvre un second atelier sur l'autre demi-terrain ou fais tourner quatre trios toutes les deux actions."
+    },
+    "variante_plus_facile": "Annonce en secret à D2 de passer une fois dessous puis une fois dessus pour installer le contraste.",
+    "variante_plus_difficile": "Autorise D5 à anticiper l'écran descendant en passant côté ligne de fond (backdoor possible avant le DHO).",
+    "progression": "L'exercice suivant travaille le set Elbow à quatre contre quatre avec lecture de la split action."
+  },
+  {
+    "id": "p10-e3",
+    "lesson_id": "p10",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c4 Elbow : split action devant le passeur au coude",
+    "resume": "Quatre attaquants face à quatre défenseurs déclenchent le set Elbow et lisent l'écran à deux devant le coude entre tir, backdoor et get.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 (5 au coude droit, 1 et 2 côté droit à l'aile et au coin, 3 côté opposé) face à quatre défenseurs. Une troisième équipe attend sur le côté. Le jeu démarre par l'entrée au 5 au coude. Immédiatement, 1 et 2 déclenchent une split action : 2 pose un écran pour 1 (ou l'inverse) pendant que 3 coupe ou garde la largeur à gauche. Si la défense surjoue l'écran à deux, backdoor ; si elle suit, get ou tir ouvert. Tu observes la patience du 5 depuis la ligne de fond.",
+    "deroulement": [
+      {"etape": "Mise en place de la split action", "duree_min": 3, "description": "Répète les trois lectures devant le coude : backdoor sur sur-marquage, tir à 3 points si le défenseur passe dessous, main-à-main court (get) s'il suit."},
+      {"etape": "Séquence 4c4 côté droit puis gauche", "duree_min": 6, "description": "Les équipes enchaînent quatre possessions de chaque côté avec le 5 puis le 4 au coude."},
+      {"etape": "Correction d'espacement", "duree_min": 3, "description": "Montre comment le joueur côté opposé (3) punit toute aide sur le backdoor."}
+    ],
+    "consignes_coach": [
+      "Dès que le 5 a la balle au coude, lancez la split action tout de suite !",
+      "Si ton défenseur passe au-dessus de l'écran, plonge immédiatement en backdoor au cercle.",
+      "Passeur au coude : protège la balle haute et utilise une feinte de passe avant de servir.",
+      "Côté faible : reste prêt à punir si ton défenseur aide sur la coupe au cercle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Chaque entrée au coude déclenche la split action en moins de 2 secondes.",
+      "Le 5 garde son pivot et lit les deux options (coupe au cercle ou ressortie) sans dribble précipité.",
+      "Sur sur-marquage, la coupe backdoor est trouvée au moins 6 fois sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le passeur extérieur reste immobile après avoir servi le coude.",
+      "Le 5 dribble tout de suite dos au panier sans regarder le jeu à deux.",
+      "Les deux joueurs de la split action courent l'un sur l'autre sans poser d'écran réel."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 (1, 2 et 5 autour du coude droit) sans le joueur côté faible.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Interdis à D5 de gêner les passes du 5 au coude pour faciliter l'apprentissage des coupes.",
+    "variante_plus_difficile": "Ajoute la lecture où le 5 remet en jeu rapide (get) à l'un des extérieurs puis roule vers le cercle.",
+    "progression": "L'exercice suivant travaille le lancement rapide Pistol en transition à quatre contre quatre."
+  },
+  {
+    "id": "p10-e4",
+    "lesson_id": "p10",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 Pistol en transition : pitch-ahead, main-à-main et écran du suiveur",
+    "resume": "En 4c4 sur trois quarts de terrain, les équipes lancent Pistol dès la remontée de balle pour enchaîner main-à-main et écran porteur.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise les trois quarts du terrain en 4c4 (1, 2, 3 et 4 suiveur) avec une troisième équipe en attente sous le panier de départ. Tu lances la possession en passant au 2 ou au 1 derrière la ligne des lancers francs opposée ; les défenseurs démarrent à hauteur de la ligne médiane. Le porteur passe vite devant (pitch-ahead) à l'aile, suit sa passe pour prendre le main-à-main en dribble, puis enchaîne aussitôt avec l'écran porteur du 4 suiveur pendant que le 3 étire le coin opposé.",
+    "deroulement": [
+      {"etape": "Mise en place du rythme Pistol", "duree_min": 2, "description": "Montre les trois temps continus : pitch-ahead à l'aile, DHO en mouvement, puis écran porteur du suiveur."},
+      {"etape": "Manche 1 : lancer à droite", "duree_min": 5, "description": "Chaque équipe attaque avec déclenchement Pistol côté droit pendant 5 minutes."},
+      {"etape": "Manche 2 : côté libre selon la défense", "duree_min": 5, "description": "Le porteur lance Pistol du côté où la ligne de passe est la plus ouverte."}
+    ],
+    "consignes_coach": [
+      "Lève les yeux tôt : envoie la passe pitch-ahead dès la ligne médiane !",
+      "Après ta passe à l'aile, sprinte aussitôt derrière elle pour le main-à-main.",
+      "Suiveur : arrive sans casser ta course pour poser l'écran porteur dès la sortie du DHO.",
+      "Coin opposé : reste écarté derrière l'arc pour interdire l'aide sur le rouleur."
+    ],
+    "regles_et_score": "Chaque attaque dure 12 secondes maximum après la ligne médiane. Panier marqué directement après le main-à-main ou sur l'écran porteur du suiveur : 3 points (ou 4 si tir ouvert à 3 points). Tir pris dans le coin opposé après renversement sur aide : 3 points. Arrêt complet de la balle pendant plus de 2 secondes sans action : 0 point sur la séquence. Stop défensif : 1 point. La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "La passe pitch-ahead part avant que le porteur ne touche la ligne à 3 points.",
+      "L'enchaînement DHO puis écran porteur du 4 se fait sans arrêt du dribble.",
+      "Au moins 60 % des attaques créent une finition au cercle ou un tir ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur garde la balle en dribble jusqu'à l'aile au lieu de faire la passe pitch-ahead.",
+      "L'ailier dribble trop tôt après réception et casse l'angle du main-à-main.",
+      "Le 4 suiveur arrive en retard et ne pose pas son écran dans le timing."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 (1, 2 et 4 suiveur) sans le joueur du coin opposé.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions sur tout le terrain."
+    },
+    "variante_plus_facile": "Les défenseurs attendent un mètre derrière la ligne à 3 points pour laisser le premier temps du Pistol se lancer.",
+    "variante_plus_difficile": "Autorise la défense à piéger le main-à-main (keep du porteur à l'aile vers le cercle si le passeur est trop marqué).",
+    "progression": "L'exercice suivant passe en 5c5 complet avec alternance entre défense homme à homme et zone 2-3 face au 1-4 high."
+  },
+  {
+    "id": "p10-e5",
+    "lesson_id": "p10",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 1-4 high et contre-mesure zone 2-3",
+    "resume": "En 5c5 sur demi-terrain, la défense alterne homme à homme et zone 2-3 à ton signal pour forcer l'équipe à adapter le 1-4 high.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des plots pour l'alignement 1-4 high (deux coudes, deux ailes hautes). Si plus de dix joueurs sont présents, des remplaçants tournent toutes les deux possessions. Au début de chaque attaque, tu montres en silence aux défenseurs s'ils doivent défendre en individuelle (coupe UCLA, Elbow, Zoom ou Pistol possibles) ou se replier en zone 2-3. L'attaque doit lire la défense en 2 secondes et ajuster immédiatement le 1-4 high si c'est une zone.",
+    "deroulement": [
+      {"etape": "Rappel des deux adaptations", "duree_min": 2, "description": "Montre ce qu'il faut faire face à la 2-3 : flash au coude opposé et plongée vers les coins courts."},
+      {"etape": "Manche 1 : reconnaissance rapide", "duree_min": 5, "description": "La défense alterne homme à homme et zone 2-3 à chaque possession ; l'attaque doit identifier et punir."},
+      {"etape": "Régulation coaching", "duree_min": 2, "description": "Corrige une action où l'équipe est restée statique en 1-4 high face à la zone."},
+      {"etape": "Manche 2 : jeu enchaîné", "duree_min": 5, "description": "Les équipes enchaînent librement 1-4 high, Elbow ou Zoom face aux changements de défense."}
+    ],
+    "consignes_coach": [
+      "Levez les yeux dès la ligne médiane : individuelle ou zone 2-3 ?",
+      "Si c'est individuelle : lancez coupe UCLA, Elbow ou Zoom à pleine vitesse !",
+      "Si c'est zone 2-3 : ne restez pas figés en 1-4 high ! Flashez au coude et plongez aux coins courts !",
+      "Passe au coude ou au coin court : attaquez vite le dos de la zone."
+    ],
+    "regles_et_score": "Possession de 18 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus thème : +1 point pour un panier marqué sur coupe UCLA, split action ou Zoom face à l'homme à homme ; +1 point pour un panier marqué après fixation du coude ou du coin court face à la zone 2-3. Malus : -1 point si l'équipe reste plus de 4 secondes alignée immobile en 1-4 high contre une zone 2-3. La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "L'équipe reconnaît la zone 2-3 et casse l'alignement statique en moins de 3 secondes.",
+      "Contre l'individuelle, au moins deux des trois lancements (1-4 high, Elbow, Zoom) produisent des paniers ouverts.",
+      "Les passes vers le coude et les coins courts provoquent des tirs ouverts dans les coins ou près du cercle."
+    ],
+    "erreurs_frequentes": [
+      "Rester statique à quatre en haut face à la 2-3 en passant la balle autour de l'arc.",
+      "Oublier de couper après l'entrée au coude en set Elbow.",
+      "Confondre les rôles entre le 4 et le 5 lors des lancements rapides."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 contre une défense individuelle ou une zone 2-2 adaptée.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les trois possessions ou place des joueurs en rotation aux ailes."
+    },
+    "variante_plus_facile": "Annonce « Zone ! » ou « Homme ! » à voix haute les deux premières minutes pour faciliter l'identification.",
+    "variante_plus_difficile": "Autorise la défense à passer de la zone 2-3 à l'individuelle après la première passe au coude.",
+    "progression": "Le dernier exercice réunit tous ces lancements en match tout terrain avec choix autonome du meneur."
+  },
+  {
+    "id": "p10-e6",
+    "lesson_id": "p10",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : cahier de jeu Pistol, Chicago, Elbow et 1-4 high",
+    "resume": "Match 5c5 tout terrain où les équipes enchaînent transition rapide en Pistol/Zoom ou attaque placée en Elbow/1-4 high selon la défense.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les 2 à 3 minutes. Chaque équipe dispose des quatre appels vus dans la leçon : « Pistol » et « Zoom » en transition rapide, « Elbow » et « 1-4 high » face à une défense replacée (avec adaptation automatique si l'adversaire défend en zone 2-3). Un adjoint ou un remplaçant note les bonus par lancement réussi au tableau.",
+    "deroulement": [
+      {"etape": "Briefing du cahier de jeu", "duree_min": 2, "description": "Rappelle les quatre annonces verbales du meneur et le barème des points bonus."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match tout terrain : les défenses peuvent alterner homme à homme et zone 2-3."},
+      {"etape": "Ajustement mi-temps", "duree_min": 3, "description": "Analyse quels lancements ont été les plus efficaces et corrige la vitesse d'enchaînement sur Zoom."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les équipes ajustent leurs appels en fonction de la défense adverse."},
+      {"etape": "Bilan final", "duree_min": 3, "description": "Récapitule le nombre de réussites par lancement et félicite la qualité de lecture collective."}
+    ],
+    "consignes_coach": [
+      "Meneur : annonce tôt ton lancement pour que les quatre autres soient prêts avant la ligne à 3 points !",
+      "En transition, utilisez Pistol ou Chicago sans casser la vitesse.",
+      "Sur défense placée, 1-4 high ou Elbow : ne restez jamais spectateurs après la passe.",
+      "Face à une 2-3, flashez tout de suite aux coudes et aux coins courts."
+    ],
+    "regles_et_score": "Match 5c5 en deux mi-temps de 6 minutes avec possession de 24 secondes. Paniers comptés normalement (2 points ou 3 points). Bonus thème : +1 point pour un panier marqué directement dans les 6 secondes suivant un lancement Pistol ou Zoom exécuté sans pause ; +1 point pour un panier issu d'une coupe UCLA (1-4 high) ou d'une split action (Elbow) ; +1 point si l'équipe punit une zone 2-3 via le coude ou le coin court. Malus : -1 point si l'équipe reste figée en 1-4 high contre une zone 2-3. L'équipe totalisant le plus de points gagne.",
+    "criteres_reussite": [
+      "L'équipe utilise au moins trois des quatre lancements avec cohérence pendant le match.",
+      "Aucune hésitation prolongée à la mise en place des alignements sur attaque placée.",
+      "Les tireurs enchaînent les sorties d'écran Chicago et les splits Elbow sans ralentir."
+    ],
+    "erreurs_frequentes": [
+      "Annoncer un système trop tard une fois la défense déjà regroupée.",
+      "Oublier les options de contre-attaque directe en voulant absolument poser un set.",
+      "Rester statique à l'arc face à la zone 2-3."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout terrain avec Pistol, Zoom et Elbow autour de quatre postes.",
+      "plus_de_joueurs": "Organise trois équipes de cinq qui tournent toutes les 3 minutes pendant que la troisième compte les bonus par lancement."
+    },
+    "variante_plus_facile": "Limite le cahier de jeu à deux lancements seulement par mi-temps (Pistol/Zoom en première, 1-4/Elbow en seconde).",
+    "variante_plus_difficile": "Impose que l'équipe enchaîne un deuxième lancement si le premier est neutralisé dans les 10 premières secondes.",
+    "progression": "Après ces lancements collectifs, la leçon suivante se concentre sur deux systèmes dédiés à libérer l'arrière tireur : Zipper et Floppy."
+  }
+]

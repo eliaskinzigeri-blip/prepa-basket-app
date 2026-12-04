@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i14-e1",
+    "lesson_id": "i14",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Appel vers la balle, pivot back-door et bounce pass",
+    "resume": "Les joueurs répètent la séquence technique du back-door : deux pas vers le porteur, pivot explosif yeux sur la balle et passe à terre sous le bras.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, installe deux ateliers symétriques (aile gauche et aile droite). Place un passeur au sommet avec ballon, un joueur passif avec un bras tendu devant la ligne de passe de l'aile, et une file de coupeurs à l'aile derrière un plot d'appel. Le coupeur avance jusqu'au plot devant le bras tendu, plante son pied intérieur, coupe au cercle en gardant les yeux sur le passeur et reçoit une bounce pass. Après la finition, il récupère son ballon et change de côté.",
+    "deroulement": [
+      {"etape": "Mise en place du geste sans ballon", "duree_min": 2, "description": "À blanc, les joueurs enchaînent deux pas vers le sommet puis un pivot sec et un sprint au cercle en regardant le passeur."},
+      {"etape": "Bounce pass sous le bras tendu", "duree_min": 4, "description": "Le passeur feinte une passe haute puis claque une passe à terre ferme sous le bras du défenseur passif dans la foulée du coupeur."},
+      {"etape": "Option finition ou sortie côté faible", "duree_min": 3, "description": "Au signal visuel (passeur qui garde la balle), le coupeur traverse sous le cercle et sprinte vers le coin opposé."},
+      {"etape": "Bilan express", "duree_min": 1, "description": "Valide la fermeté du rebond de la passe à terre et la continuité du contact visuel."}
+    ],
+    "consignes_coach": [
+      "Vends toujours deux pas vers le passeur avant de planter et plonger.",
+      "Garde la tête tournée vers la balle pendant toute ta course au cercle.",
+      "Passeur, feinte en haut et claque une bounce pass ferme aux deux tiers vers le coupeur.",
+      "Si la balle ne part pas, ne t'arrête pas sous le panier : sors au coin opposé."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le coupeur marque deux pas francs vers le sommet avant le pivot dans 9 passages sur 10.",
+      "La bounce pass passe sous le bras tendu et arrive devant le coupeur dans 8 passages sur 10.",
+      "Le coupeur conserve les yeux sur le passeur sans perdre sa vitesse dans 8 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le passeur lance la balle à hauteur de poitrine droit sur le bras du mannequin.",
+      "La bounce pass rebondit trop près du passeur et arrive trop haute et molle.",
+      "Le coupeur court tête baissée et attrape la balle en retard sous le cercle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "N'utilise qu'un seul atelier sur une aile avec 4 joueurs qui tournent passeur, mannequin et coupeur.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle pour multiplier les répétitions."
+    },
+    "variante_plus_facile": "Supprime la feinte haute du passeur et demande de passer dès que le coupeur pivote.",
+    "variante_plus_difficile": "Place un second joueur passif au milieu de la raquette pour obliger le coupeur à ajuster sa course ou finir en tir rapide.",
+    "progression": "Dans l'exercice 2, tu places deux vrais défenseurs à l'aile et au sommet pour déclencher le back-door contre une vraie pression."
+  },
+  {
+    "id": "i14-e2",
+    "lesson_id": "i14",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2 contre 2 : punir le denial bras tendu à l'aile",
+    "resume": "Un jeu réduit 2 contre 2 où le défenseur à l'aile commence en contestation agressive et où l'attaque doit lire entre réception extérieure et back-door.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 2 attaquants (passeur au sommet, ailier à droite ou à gauche) face à 2 défenseurs. Au départ de chaque action, le défenseur de l'ailier se place en contestation serrée (un pied au niveau du cercle à 3 points, bras tendu dans la ligne de passe). L'ailier doit soit recevoir à l'aile si le défenseur recule, soit punir par un back-door ou un dribble-at du porteur. Inverse les équipes toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Deux possessions pour caler la lecture des talons du défenseur et le dribble-at du passeur."},
+      {"etape": "Opposition réelle", "duree_min": 6, "description": "Le défenseur du coupeur peut tenir le denial ou reculer au dernier moment : l'attaque lit et joue en 8 secondes maximum."},
+      {"etape": "Retour collectif", "duree_min": 2, "description": "Fais observer comment les back-doors réussis ont forcé le défenseur à reculer ensuite."}
+    ],
+    "consignes_coach": [
+      "Ailier, dès que tu vois ses talons vers le panier et son bras devant toi : pas vers la balle puis back-door.",
+      "S'il recule pour couper le back-door, reçois à l'aile et menace le tir.",
+      "Passeur, si la passe est bloquée, dribble vers l'aile (dribble-at) pour déclencher la coupe.",
+      "Privilégie toujours la passe à terre sous son bras tendu."
+    ],
+    "regles_et_score": "Chaque possession dure 8 secondes maximum. Panier marqué sur coupe back-door directe (bounce pass ou lob) : 3 points. Tir extérieur ouvert ou drive marqué après que le défenseur a reculé pour craindre le back-door : 2 points. Passe interceptée sur passe poitrine forcée : 1 point pour la défense. L'équipe qui marque le plus de points sur deux passages gagne.",
+    "criteres_reussite": [
+      "L'ailier vend un pas vers la balle avant au moins 3 coupes back-door sur 4.",
+      "Le passeur utilise la bounce pass sur back-door et jamais de passe poitrine dans le bras tendu.",
+      "Le duo déclenche le dribble-at dès que l'aile reste verrouillée plus de 3 secondes."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier reste collé au même endroit à lever la main au lieu de couper.",
+      "Le passeur dribble vers l'aile mais l'ailier ne part pas en back-door, bloquant tout l'espace.",
+      "Le passeur perd son dribble avant d'avoir ouvert un angle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 2 attaquants contre 1 seul défenseur sur l'ailier.",
+      "plus_de_joueurs": "Ouvre deux demi-terrains en parallèle (un à gauche, un à droite)."
+    },
+    "variante_plus_facile": "Interdis au défenseur de l'ailier de reculer avant que l'ailier ait fait un pas vers le sommet.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur passif dans la peinture qui impose une finition en tir rapide ou une feinte avant de marquer.",
+    "progression": "Dans l'exercice 3, tu ajoutes le côté faible et le troisième attaquant pour travailler aussi le ball-watching."
+  },
+  {
+    "id": "i14-e3",
+    "lesson_id": "i14",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Trois signaux en 3 contre 3 : denial, ball-watching et dribble-at",
+    "resume": "Une situation à 3 contre 3 où l'attaque doit identifier les trois déclencheurs du back-door des deux côtés du terrain.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 3 attaquants (meneur au sommet, arrière à l'aile droite, ailier à l'aile gauche ou dans le coin) contre 3 défenseurs. Avant chaque action, tu désignes discrètement le déclencheur : soit D2 fait un denial strict à droite, soit D3 fait du ball-watching côté faible (yeux fixés sur le ballon en tournant le dos au 3), soit le meneur reçoit la consigne de déclencher un dribble-at. Inverse les rôles toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Identification des trois signaux", "duree_min": 2, "description": "Rappelle visuellement denial côté fort, ball-watching côté faible et dribble-at du meneur."},
+      {"etape": "Déclencheurs guidés", "duree_min": 5, "description": "Chaque équipe joue 4 possessions en devant lire lequel des trois signaux apparaît pour envoyer le back-door."},
+      {"etape": "Lecture libre + dégagement", "duree_min": 4, "description": "Si la passe back-door est coupée par l'aide, le coupeur sort côté opposé pendant que l'autre aile équilibre."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Demande aux joueurs quel signal était le plus rapide à voir (denial, ball-watching ou dribble-at)."}
+    ],
+    "consignes_coach": [
+      "Côté faible, dès que ton défenseur regarde seulement le ballon et oublie où tu es : coupe dans son dos.",
+      "Côté fort, si le porteur dribble vers toi, libère le couloir en plongeant back-door.",
+      "Porteur, garde la tête haute pour voir aussi la coupe venue du côté faible.",
+      "Coupeur non servi, ne reste jamais planté dans la peinture : traverse vite vers l'autre coin."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'équipe repère et joue le bon signal (denial, ball-watching ou dribble-at) dans 7 possessions sur 10.",
+      "Le porteur trouve la bounce pass ou l'espace ouvert par le dribble-at sans interception.",
+      "Le coupeur non servi libère la raquette en moins de 2 secondes dans 8 cas sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur côté faible reste immobile à regarder le 1 contre 1 alors que son défenseur a la tête tournée vers la balle.",
+      "Les deux ailiers coupent simultanément dans la raquette.",
+      "Le porteur ne regarde pas côté opposé au dribble."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 2 côté faible en utilisant le coach comme porteur fixe au sommet.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 : l'équipe en attente annonce à voix haute quel signal a été puni."
+    },
+    "variante_plus_facile": "Annonce toi-même à voix haute « regarde côté faible ! » pendant les premières actions.",
+    "variante_plus_difficile": "Autorise le défenseur côté faible à se retourner au dernier moment pour obliger le coupeur à ressortir en coin.",
+    "progression": "Dans l'exercice 4, tu ajoutes un relais au poste haut pour enchaîner passe d'entrée, back-door et ressortie en 3 contre 3."
+  },
+  {
+    "id": "i14-e4",
+    "lesson_id": "i14",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 + relais au coude : back-door et ressortie",
+    "resume": "Un jeu réduit 3 contre 3 avec attaque placée autour d'un relais au poste haut pour multiplier les angles de passe back-door.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, forme deux équipes de 3 (un joueur au coude ou poste haut qui joue en relais, deux extérieurs aux ailes ou aux coins) contre 3 défenseurs. L'attaque démarre avec le ballon au poste haut (après une passe d'entrée ou directement dans les mains du joueur au coude). Dès que la balle monte au poste haut, les deux extérieurs lisent leurs défenseurs pour couper back-door ou recevoir derrière l'arc. Inverse toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place du relais haut", "duree_min": 2, "description": "Montre comment une passe au poste haut attire les regards des défenseurs des ailes et ouvre le back-door."},
+      {"etape": "Manche 1 : coupes depuis les ailes", "duree_min": 4, "description": "Dès que le ballon touche le joueur au coude, les ailes attaquent les dos des défenseurs par des appels extérieurs puis back-doors."},
+      {"etape": "Manche 2 : jeu libre après coupe", "duree_min": 5, "description": "Si le back-door ne reçoit pas, le joueur traverse vers l'autre aile pendant que le relais attaque ou renverse."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Fais le point sur l'angle des passes à terre depuis le poste haut."}
+    ],
+    "consignes_coach": [
+      "Dès que le ballon arrive au coude, regarde les talons et la tête de ton défenseur.",
+      "Relais au poste haut, pivote face au panier pour voir les deux ailes en même temps.",
+      "Si un défenseur tourne la tête vers toi, claque la bounce pass devant ton coupeur.",
+      "Si personne ne coupe ou si la raquette est fermée, attaque ton défenseur ou ressort à l'arc."
+    ],
+    "regles_et_score": "La possession commence obligatoirement par une passe au joueur du poste haut/coude. Panier marqué sur coupe back-door servie depuis le poste haut : 3 points. Tir à 3 points ouvert marqué après une coupe back-door qui a attiré l'aide et ouvert l'autre côté : 3 points. Autre panier après enchaînement : 2 points. Passe interceptée sur jeu à l'aveugle : 1 point pour la défense. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Le joueur au coude pivote face au cercle dès la réception dans 8 possessions sur 10.",
+      "Au moins 4 coupes back-door franches déclenchées depuis les ailes sur une manche de 4 minutes.",
+      "Les coupeurs non servis sortent côté opposé sans gêner le couloir du relais."
+    ],
+    "erreurs_frequentes": [
+      "Le relais reste dos au panier et ne voit pas la coupe back-door dans son champ visuel.",
+      "Les deux extérieurs coupent ensemble au lieu d'alterner côté fort et côté faible.",
+      "Le relais garde la balle trop longtemps sans attaquer ni passer."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 2 avec le coach en relais fixe au poste haut.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 sur le demi-terrain."
+    },
+    "variante_plus_facile": "Le défenseur du relais au coude reste à un mètre en retrait pour lui laisser voir les ailes.",
+    "variante_plus_difficile": "Impose au relais de lâcher la balle ou d'attaquer en moins de 3 secondes.",
+    "progression": "Dans l'exercice 5, tu fais vivre un jeu continu en 4-out (4 contre 4) avec règle automatique de dribble-at et rotation d'espacement."
+  },
+  {
+    "id": "i14-e5",
+    "lesson_id": "i14",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 en 4-out : dribble-at et coupes back-door continues",
+    "resume": "Un jeu réduit 4 contre 4 très dynamique où tout dribble vers un coéquipier déclenche automatiquement un back-door et une rotation collective de l'espace.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4 contre 4 sur demi-terrain avec les 4 attaquants placés autour de l'arc à 3 points (deux en pointe/haut, deux aux ailes/coins) et la raquette entièrement vide. Dès que la défense sur-joue une ligne de passe ou dès que le porteur dribble directement vers un partenaire (dribble-at), ce dernier doit couper back-door vers le cercle pendant que les autres coulissent pour occuper les espaces libres. Inverse toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place du 4-out", "duree_min": 2, "description": "Rappelle la règle d'or : dribble vers un partenaire = coupe back-door immédiate et coulissement des autres."},
+      {"etape": "Manche 1 : dribble-at et denial", "duree_min": 5, "description": "4 contre 4 où la défense met une grosse pression sur les lignes de passe ; l'attaque vit uniquement par passes, drives et back-doors."},
+      {"etape": "Manche 2 : lecture de l'aide sur back-door", "duree_min": 5, "description": "Même jeu mais avec bonus quand la coupe back-door attire l'aide du coin et libère un tir à 3 points ouvert."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Évalue la fluidité du coulissement collectif après chaque coupe vers le cercle."}
+    ],
+    "consignes_coach": [
+      "Raquette vide : n'entrez dedans que pour attaquer en dribble ou couper back-door à pleine vitesse.",
+      "Si le ballon dribble vers toi, pars back-door sans te poser de question.",
+      "Les deux autres joueurs sans ballon, montez d'un spot pour conserver les quatre angles autour de l'arc.",
+      "Porteur, garde la tête levée : passe à terre sur la coupe ou attaque l'espace laissé libre."
+    ],
+    "regles_et_score": "Aucun écran autorisé. Chaque possession dure 14 secondes maximum. Panier marqué directement sur coupe back-door (sur denial, ball-watching ou dribble-at) : 4 points. Panier à 3 points ouvert après ressortie suite à un back-door : 3 points. Autre panier après drive dans l'espace libéré : 2 points. Un joueur qui reste statique quand son porteur dribble vers lui : 0 point et perte de balle. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Zéro blocage sur dribble-at : 100 % des joueurs coupés libèrent leur aile par un back-door net.",
+      "La raquette reste dégagée grâce au retour rapide côté faible des coupeurs non servis.",
+      "Au moins 5 paniers ou tirs ouverts générés par back-door ou drive dans l'espace libéré par manche."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur visé par le dribble-at reste immobile à demander un main-à-main au lieu de plonger.",
+      "Les partenaires ne coulissent pas pour libérer ou remplacer les spots vacants.",
+      "Le coupeur revient en arrière au lieu de traverser vers l'autre côté."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 (3-out) avec la même règle de dribble-at et coulissement.",
+      "plus_de_joueurs": "Ajoute un cinquième joueur dans le coin opposé (5-out) pour jouer à 5 contre 5."
+    },
+    "variante_plus_facile": "Supprime le chronomètre de 14 secondes et autorise une pause d'une seconde sur le dribble-at.",
+    "variante_plus_difficile": "Interdis de marquer à 2 points en tir extérieur : seules les finitions au cercle ou tirs à 3 points ouverts comptent.",
+    "progression": "Dans l'exercice 6, tu mets le back-door dans un match à thème complet à 5 contre 5 avec attaque placée et transitions."
+  },
+  {
+    "id": "i14-e6",
+    "lesson_id": "i14",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir toute ligne de passe fermée",
+    "resume": "Un 5 contre 5 sur demi-terrain où la coupe back-door sur denial, ball-watching et dribble-at est valorisée pour ouvrir à la fois le cercle et le tir à 3 points.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain entre deux équipes de 5 (ou trois équipes qui tournent toutes les 3 minutes ou après 2 paniers). Les deux équipes peuvent jouer leur attaque habituelle (4-out 1-in ou 5-out) avec consigne défensive de pression sur les ailes. Les remplaçants comptent les points bonifiés sur back-door et vérifient la sortie rapide côté faible des coupeurs non servis.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Rappelle les trois signaux (denial, ball-watching, dribble-at) et le barème qui récompense autant le back-door que le tir ouvert qu'il libère."},
+      {"etape": "Première période", "duree_min": 6, "description": "Match à 5 contre 5 avec pression haute encouragée en défense pour créer des opportunités de back-door."},
+      {"etape": "Pause tactique", "duree_min": 2, "description": "Analyse avec les capitaines comment les back-doors ont fait reculer les défenseurs ou comment mieux protéger son dos."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "Reprise du match : liberté d'alterner coupes back-door, tirs ouverts et écrans dès que la défense recule."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce le score et souligne le lien collectif entre attaque au cercle et tirs extérieurs ouverts."}
+    ],
+    "consignes_coach": [
+      "Ne luttez jamais à l'arrêt contre un défenseur collant : un pas vers la balle puis back-door.",
+      "Passeurs, la bounce pass sèche sous les bras est votre meilleure amie.",
+      "Intérieurs, gardez l'espace du côté faible quand une coupe back-door part à l'aile.",
+      "Défenseurs, voyez à la fois votre joueur et la balle pour ne jamais subir de back-door."
+    ],
+    "regles_et_score": "Panier ordinaire : 1 point. Panier marqué directement sur coupe back-door (denial, ball-watching ou dribble-at) : 4 points. Tir à 3 points ouvert marqué après qu'un back-door ou une menace de back-door a fait reculer ou aider la défense : 3 points. Passe directe interceptée sur tentative de passe haute face au denial : 1 point pour la défense. L'équipe ayant le score le plus élevé sur les deux périodes gagne.",
+    "criteres_reussite": [
+      "Chaque équipe réussit au moins 3 paniers directs ou fautes provoquées sur back-door.",
+      "Au moins 75 % des coupes back-door sont précédées d'un pas d'appel vers le ballon ou d'un dribble-at.",
+      "Les coupeurs non servis traversent la peinture et libèrent l'espace sans encombrer."
+    ],
+    "erreurs_frequentes": [
+      "Les coupeurs oublient le pas vers la balle sous la pression du match.",
+      "Les intérieurs s'avancent au milieu de la peinture et bouchent la trajectoire du back-door.",
+      "Les passeurs hésitent trop longtemps et ratent la fenêtre de bounce pass."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant le pivot.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par tranches de 3 minutes."
+    },
+    "variante_plus_facile": "Accorde un bonus de 2 points même si le coupeur s'arrête d'un dribble avant de marquer au cercle.",
+    "variante_plus_difficile": "Interdis les écrans dans les 8 premières secondes de chaque possession pour forcer la création par le mouvement sans ballon.",
+    "progression": "La dernière leçon du bloc (i15) rassemble curl, fade et flare pour comparer et enchaîner les trois grandes coupes sur écran."
+  }
+]

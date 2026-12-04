@@ -1,0 +1,257 @@
+[
+  {
+    "id": "i22-e1",
+    "lesson_id": "i22",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Deux gardes hauts, coin profond et relais au coude",
+    "resume": "Sans opposition active, l'équipe automatise l'installation à deux gardes en tête et les passes rapides vers les coins profonds et le coude opposé.",
+    "duree_min": 8,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Pose cinq plots en zone 1-3-1 (un en pointe, trois sur la ligne des lancers francs et un devant le cercle) puis place cinq attaquants : deux gardes aux pointes gauche et droite, deux joueurs dans les coins profonds et un intérieur au coude opposé. Place aussi une bande de plots à un mètre le long des touches aux ailes pour signaler la zone interdite de trappe. Les cinq joueurs suivants entrent tous ensemble toutes les quatre séquences.",
+    "deroulement": [
+      {"etape": "Renversement entre les deux gardes", "duree_min": 2, "description": "Les deux gardes s'échangent deux passes tendues de pointe à pointe en attaquant d'un pas l'intervalle pour habituer au placement face à un front impair."},
+      {"etape": "Séquence 3-2 : surcharge dans le coin", "duree_min": 3, "description": "Le garde droit passe au coin droit pendant que l'intérieur plonge au coin court droit pour créer un surnombre bas puis finition."},
+      {"etape": "Séquence 1-3-1 : relais au coude et coin opposé", "duree_min": 3, "description": "Le garde droit touche l'aile puis enchaîne en moins d'une demi-seconde vers l'intérieur au coude opposé ou en passe sautée au coin gauche."}
+    ],
+    "consignes_coach": [
+      "Deux en haut dès que le plot de pointe est seul : écartez-vous aux pointes.",
+      "Ne posez jamais un pied ou un dribble dans la bande rouge près de la touche à l'aile.",
+      "Sur la séquence 1-3-1, dès que la balle touche l'aile, elle repart vite au coude ou au coin opposé.",
+      "Intérieur, pivote toujours face au cercle au coude pour voir les deux coins."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les deux gardes se placent à bonne distance en tête de raquette dans 9 séquences sur 10.",
+      "Aucun joueur ne s'arrête plus d'une seconde près de la bande de touche sur l'aile.",
+      "Les passes vers le coin opposé et le coude sont tendues et précises dans 8 séquences sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Les deux gardes se rapprochent trop du milieu de terrain au lieu d'étirer les pointes.",
+      "Les joueurs des coins remontent trop haut à l'aile et s'alignent avec le rideau intermédiaire.",
+      "Envoyer une passe lente en cloche vers le coin opposé au lieu d'une passe claquée."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à cinq ou six joueurs en faisant tourner le joueur au coude toutes les deux séquences.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq sur un demi-terrain avec enchaînement fluide dès le rebond."
+    },
+    "variante_plus_facile": "Supprime les déplacements vers le coin court et garde uniquement le circuit pointe-pointe-coin profond.",
+    "variante_plus_difficile": "Place trois joueurs semi-actifs sur le rideau intermédiaire bras levés pour forcer de vrais angles de passe tendue.",
+    "progression": "L'exercice suivant oppose trois attaquants à un chasseur et un défenseur bas pour travailler l'étirement du front impair."
+  },
+  {
+    "id": "i22-e2",
+    "lesson_id": "i22",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 côté fort : étirer le chasseur et punir en bas",
+    "resume": "Deux gardes hauts et un joueur au coin affrontent un défenseur de pointe et un défenseur bas pour apprendre à épuiser le chasseur et libérer la ligne de fond.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise le demi-terrain avec trois attaquants (deux gardes aux pointes gauche et droite, et un joueur dans le coin droit qui peut glisser le long de la ligne de fond) face à deux défenseurs (un chasseur en pointe qui couvre les deux gardes, et un défenseur bas côté droit). Les trios attendent au milieu du terrain. L'attaque a dix secondes pour ouvrir le tir au coin, la passe ligne de fond ou une percée entre les deux pointes. Rotation toutes les trois possessions.",
+    "deroulement": [
+      {"etape": "Mise en place du travail du chasseur", "duree_min": 2, "description": "Montre aux deux gardes comment menacer l'intervalle central après chaque renversement pour forcer le chasseur à courir."},
+      {"etape": "Série avec passe rapide au coin", "duree_min": 4, "description": "Dès que le chasseur arrive en retard sur le garde droit, celui-ci fixe et sert vite le coin ou attaque la ligne de fond."},
+      {"etape": "Série avec rebond offensif actif", "duree_min": 4, "description": "Si le tir part de l'aile ou du coin, le deuxième garde et le joueur bas plongent au rebond offensif face à une défense en sous-nombre."}
+    ],
+    "consignes_coach": [
+      "Gardes hauts : menacez le cercle à chaque réception pour obliger le chasseur à revenir devant vous.",
+      "Coin droit : reste caché derrière le défenseur bas ou glisse jusqu'au coin court s'il monte.",
+      "Si le chasseur ferme trop une pointe, renverse vite à ton partenaire en tête.",
+      "Chasseur en défense : sprinte d'une pointe à l'autre pour gêner les angles de passe."
+    ],
+    "regles_et_score": "Chaque trio joue six possessions de dix secondes. Panier au coin profond ou sur la ligne de fond : 3 points. Tir à trois points ouvert en tête lorsque le chasseur est en retard : 3 points. Rebond offensif converti : +1 point bonus. Perte de balle sur passe lente interceptée par le chasseur : 0 point et 1 point pour la défense. Le trio avec le meilleur total gagne.",
+    "criteres_reussite": [
+      "Au moins 4 possessions sur 6 créent un décalage clair grâce au mouvement du chasseur.",
+      "Les deux gardes utilisent des passes tendues rapides entre les pointes.",
+      "Au moins 2 rebonds offensifs sont captés par série sur les tirs manqués."
+    ],
+    "erreurs_frequentes": [
+      "Un garde dribble sur place face au chasseur au lieu de renverser à son partenaire.",
+      "Le joueur du coin reste collé au défenseur bas sans glisser dans son dos.",
+      "Les passes de pointe à pointe sont trop molles et permettent au chasseur d'anticiper."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à cinq ou six joueurs en tournant uniquement les deux défenseurs toutes les trois actions.",
+      "plus_de_joueurs": "Fais tourner quatre trios toutes les deux possessions en comptant les points par équipe."
+    },
+    "variante_plus_facile": "Limite le chasseur à trottiner sans sprinter ou élargis les deux pointes pour lui allonger la course.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur sur l'aile droite (pour simuler la couverture complète d'un côté de la 3-2) et réduis la possession à huit secondes.",
+    "progression": "L'exercice suivant reproduit précisément la situation de trappe sur l'aile contre une zone 1-3-1."
+  },
+  {
+    "id": "i22-e3",
+    "lesson_id": "i22",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c4 contre 1-3-1 : zéro trappe sur l'aile",
+    "resume": "Quatre attaquants apprennent à enchaîner sans s'arrêter sur l'aile contre les déplacements de trappe de la 1-3-1, en utilisant le coude opposé et le coin profond.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place quatre défenseurs en 1-3-1 réduite (un chasseur en pointe, deux ailiers sur les ailes de la ligne des lancers francs, et un défenseur bas sous le cercle) face à quatre attaquants (deux gardes en tête, un joueur au coude opposé et un joueur dans le coin opposé qui peut glisser d'un coin à l'autre). Délimite avec des plots une bande d'un mètre près des deux touches. Rotation toutes les trois possessions avec le groupe en attente.",
+    "deroulement": [
+      {"etape": "Identification du piège à l'aile", "duree_min": 3, "description": "Montre comment le chasseur et l'ailier défensif ferment sur le porteur s'il s'arrête ou dribble vers la touche après la passe pointe-aile."},
+      {"etape": "Série avec passe obligatoire à l'aile", "duree_min": 5, "description": "Un garde descend sur l'aile pour recevoir : il doit décider en moins d'une seconde (tir, percée centrale ou passe au coude/coin opposé)."},
+      {"etape": "Série avec attaque libre du rideau", "duree_min": 4, "description": "L'attaque varie entre appel au coude opposé, passe sautée directe au coin opposé et percée entre le chasseur et l'ailier."}
+    ],
+    "consignes_coach": [
+      "Ne t'arrête jamais ballon en main près de la touche : lâche la balle avant que les deux défenseurs n'arrivent.",
+      "Intérieur au coude opposé : offre toujours une cible dans le dos du défenseur central ou au coude libre.",
+      "Coin profond opposé : reste tout au fond derrière le dernier défenseur, prêt à tirer.",
+      "Défenseurs : sprintez fermer la trappe dès que le ballon va à l'aile ; le bas glisse vers le côté ballon."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Aucune trappe fermée sur l'aile dans au moins 8 possessions sur 10.",
+      "Le joueur au coude opposé ou au coin opposé reçoit la balle dans l'espace ouvert sur 7 séquences sur 10.",
+      "Aucun dribbleur ne s'enferme dans la bande de touche matérialisée par les plots."
+    ],
+    "erreurs_frequentes": [
+      "Dribbler vers la touche à la réception de la passe sur l'aile.",
+      "L'intérieur reste immobile côté ballon au lieu de couper au coude opposé.",
+      "Envoyer une passe lente en cloche vers le coin opposé que le défenseur bas intercepte."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à huit joueurs en tournant simplement un quatuor toutes les quatre possessions sans équipe d'attente.",
+      "plus_de_joueurs": "Ajoute le défenseur central de la 1-3-1 et le deuxième attaquant de coin pour passer à dix joueurs (5c5)."
+    },
+    "variante_plus_facile": "Interdis au chasseur de courir traper l'aile avant que l'ailier ne touche la balle, laissant plus de lecture.",
+    "variante_plus_difficile": "Autorise la trappe immédiate dès que le ballon est en l'air vers l'aile, exigeant que le receveur lise avant la réception.",
+    "progression": "L'exercice suivant travaille spécifiquement le surnombre bas contre la 3-2 avec points de match."
+  },
+  {
+    "id": "i22-e4",
+    "lesson_id": "i22",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "5c4 surcharge ligne de fond contre front impair 3-1",
+    "resume": "Cinq attaquants exploitent deux gardes hauts et trois joueurs bas face à quatre défenseurs en 3-1 pour automatiser le surnombre au coin et le rebond offensif.",
+    "duree_min": 12,
+    "effectif": {"min": 9, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, quatre défenseurs forment un dispositif 3-1 (trois hauts comme dans une 3-2 et un seul pivot bas devant le cercle) contre cinq attaquants (deux gardes aux pointes, deux joueurs dans les coins profonds et un intérieur qui glisse le long de la ligne de fond). Les joueurs supplémentaires entrent en rotation toutes les trois possessions ou remplacent la défense après chaque stop. L'attaque cherche à déplacer les trois hauts puis à punir l'unique défenseur bas.",
+    "deroulement": [
+      {"etape": "Mise en place de la surcharge basse", "duree_min": 2, "description": "Montre comment les trois joueurs près de la ligne de fond (deux coins plus l'intérieur) créent un surnombre permanent contre la 3-2."},
+      {"etape": "Manche 1 : touche obligatoire au coin", "duree_min": 5, "description": "Chaque possession doit envoyer la balle dans un coin profond avant de conclure ; la défense tourne en rotation."},
+      {"etape": "Manche 2 : jeu libre et rebond offensif", "duree_min": 5, "description": "L'attaque enchaîne renversements hauts, passes aux coins et rebonds offensifs agressifs."}
+    ],
+    "consignes_coach": [
+      "Deux gardes : renversez vite jusqu'à ce que l'ailier défensif soit obligé de sortir haut.",
+      "Dès que la balle file au coin droit, l'intérieur plonge côté ballon au coin court droit.",
+      "Coin gauche, dès que le tir part à droite, fonce au rebond offensif dans le dos de la défense.",
+      "Défenseur bas : parle fort pour guider tes trois partenaires hauts et protège le cercle."
+    ],
+    "regles_et_score": "Possession de quinze secondes. Panier au cercle sur passe de surcharge ligne de fond ou tir ouvert au coin profond : 3 points. Rebond offensif converti : +2 points bonus. Panier après dribble forcé en haut sans avoir sollicité un coin : 1 point seulement. Premier à 14 points gagne (ou score comparé après cinq possessions par équipe).",
+    "criteres_reussite": [
+      "Au moins 80 % des possessions sollicitent un coin profond ou la ligne de fond.",
+      "Au moins 3 paniers par manche viennent d'une surcharge deux contre un près du cercle.",
+      "Au moins 2 rebonds offensifs captés côté opposé sur les tirs extérieurs."
+    ],
+    "erreurs_frequentes": [
+      "L'intérieur reste bloqué en haut de la raquette au milieu des trois défenseurs hauts.",
+      "Le joueur au coin opposé reste immobile après le tir au lieu d'aller au rebond.",
+      "Les deux gardes prennent des tirs contestés de loin sans faire coulisser la défense."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c3 en retirant le coin gauche et en gardant un défenseur haut en moins.",
+      "plus_de_joueurs": "Ajoute le deuxième défenseur bas pour passer en vrai 5c5 contre 3-2 et fais tourner les remplaçants toutes les trois actions."
+    },
+    "variante_plus_facile": "Interdis aux défenseurs hauts de descendre jusqu'aux coins profonds, laissant des tirs plus longs à lire.",
+    "variante_plus_difficile": "Ajoute le cinquième défenseur bas pour défendre en vraie zone 3-2 complète.",
+    "progression": "L'exercice suivant passe en 5c5 contre les deux zones à front impair (3-2 et 1-3-1) choisies en secret par la défense."
+  },
+  {
+    "id": "i22-e5",
+    "lesson_id": "i22",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 lecture du front impair : 3-2 ou 1-3-1 masquée",
+    "resume": "En 5c5 demi-terrain, la défense choisit en secret entre zone 3-2 et zone 1-3-1 ; l'attaque l'identifie en trois secondes et applique le plan adapté.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Organise un 5c5 sur demi-terrain avec deux équipes (ou trois équipes de cinq en rotation toutes les trois possessions). Avant chaque série de trois attaques, la défense se regroupe et choisit discrètement d'appliquer soit une 3-2, soit une 1-3-1. Dès que l'attaque franchit la ligne médiane, elle doit annoncer à voix haute le dispositif reconnu (« deux en haut ! », « 3-2 » ou « 1-3-1 ») et appliquer les principes vus dans la leçon.",
+    "deroulement": [
+      {"etape": "Rappel des deux clés d'identification", "duree_min": 2, "description": "Rappelle comment distinguer une 3-2 (trois hauts, deux bas) d'une 1-3-1 (un chasseur, trois sur les lancers francs, un seul au fond)."},
+      {"etape": "Série 1 : équipe A attaque, équipe B défend", "duree_min": 5, "description": "Six possessions avec alternance secrète de 3-2 et 1-3-1 par la défense et décompte des bonus."},
+      {"etape": "Ajustement coach", "duree_min": 2, "description": "Tu corriges le temps de réaction des deux gardes et les choix sur l'aile contre la 1-3-1."},
+      {"etape": "Série 2 : inversion des rôles", "duree_min": 5, "description": "L'équipe B passe en attaque sur six possessions face à la 3-2 ou 1-3-1 masquée de l'équipe A."}
+    ],
+    "consignes_coach": [
+      "Meneur, lève la tête dès la ligne médiane et annonce le front : « un en pointe, deux en haut ! ».",
+      "Contre la 3-2 : surchargez les coins et la ligne de fond et foncez au rebond offensif.",
+      "Contre la 1-3-1 : pas d'arrêt près de la touche à l'aile, cherchez le coude opposé et le coin profond opposé.",
+      "Défenseurs : soyez disciplinés dans la forme choisie, chasseur agressif en 1-3-1, couverture haute en 3-2."
+    ],
+    "regles_et_score": "Possession de vingt secondes. Panier à deux points vaut 2 points, tir à trois points vaut 3 points. Bonus de 2 points si l'équipe s'installe à deux gardes en moins de quatre secondes et conclut par la faille adaptée (surcharge coin/ligne de fond ou rebond offensif sur 3-2 ; coude opposé ou passe sautée au coin opposé sur 1-3-1). Malus de 1 point pour toute trappe subie sur l'aile contre la 1-3-1 ou tir forcé en tête sans avoir touché un coin contre la 3-2.",
+    "criteres_reussite": [
+      "L'attaque identifie le front et place deux gardes hauts en moins de quatre secondes sur 5 possessions sur 6.",
+      "Moins de 1 trappe subie près de la touche contre la 1-3-1.",
+      "Au moins 3 paniers bonifiés par série sur attaque adaptée à la zone défendue."
+    ],
+    "erreurs_frequentes": [
+      "Rester avec un seul meneur en tête et subir la pression du chasseur.",
+      "Confondre les déplacements de l'intérieur entre ligne de fond (3-2) et coude opposé (1-3-1).",
+      "Prendre trop de temps pour décider à l'aile face à la 1-3-1."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 contre une 3-1 ou une 1-2-1 avec deux gardes hauts et les mêmes règles de lecture.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les trois possessions avec score cumulé."
+    },
+    "variante_plus_facile": "Annonce toi-même à l'attaque s'il s'agit d'une 3-2 ou d'une 1-3-1 juste avant la remise en jeu.",
+    "variante_plus_difficile": "Autorise la défense à changer de zone (passer de 3-2 à 1-3-1 ou inversement) après le premier renversement.",
+    "progression": "Le match à thème final met ces automatismes à l'épreuve dans un match complet avec enchaînement des possessions."
+  },
+  {
+    "id": "i22-e6",
+    "lesson_id": "i22",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : maîtriser 3-2 et 1-3-1",
+    "resume": "Match 5c5 en demi-terrain où chaque équipe défend une mi-temps en 3-2 et une mi-temps en 1-3-1 (ou alterne par séries), avec bonus récompensant la lecture collective.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 en demi-terrain entre deux équipes (ou trois équipes de cinq en rotation toutes les quatre minutes). En première mi-temps, la défense applique la zone 3-2 ; en seconde mi-temps, elle passe en zone 1-3-1 (avec inversion entre attaque et défense toutes les deux possessions pour que chacun pratique les deux côtés). Les remplaçants notent avec toi les bonus et les pertes de balle sur trappe.",
+    "deroulement": [
+      {"etape": "Briefing des deux zones", "duree_min": 2, "description": "Rappelle le principe commun (deux gardes en tête) et les cibles spécifiques de la 3-2 et de la 1-3-1, ainsi que le barème."},
+      {"etape": "Mi-temps 1 : contre la zone 3-2", "duree_min": 6, "description": "Les équipes alternent attaque et défense contre une 3-2 en cherchant les coins, la ligne de fond et le rebond offensif."},
+      {"etape": "Ajustement coach", "duree_min": 2, "description": "Tu fais le bilan de la 3-2 et annonces le passage en 1-3-1 en rappelant la zone interdite près de la touche."},
+      {"etape": "Mi-temps 2 : contre la zone 1-3-1", "duree_min": 6, "description": "Même rythme contre une 1-3-1 agressive sur les ailes, avec valorisation du coude opposé et des passes sautées au coin profond."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Fais le point sur les trappes évitées, les tirs dans les coins et annonce l'équipe gagnante."}
+    ],
+    "consignes_coach": [
+      "Dès que vous voyez un chasseur seul en pointe, installez deux gardes en tête sans attendre.",
+      "Contre la 3-2, frappez la ligne de fond et attaquez le rebond côté faible.",
+      "Contre la 1-3-1, la balle ne dort jamais sur l'aile : tire, perce le centre ou saute au coin opposé.",
+      "En défense, gardez la cohésion de la zone : parlez dès que le ballon traverse ou touche le coude."
+    ],
+    "regles_et_score": "Deux mi-temps de six minutes, possession de vingt secondes. Panier intérieur : 2 points, tir à trois points : 3 points. Bonus thème : +2 points pour un panier au coin profond, sur surcharge ligne de fond ou sur rebond offensif converti contre la 3-2 ; +2 points pour un panier après relais au coude opposé ou passe sautée au coin profond opposé contre la 1-3-1. Malus : -1 point par trappe subie près de la touche en 1-3-1 ou par tir forcé avec un seul meneur isolé en tête. L'équipe au score cumulé le plus élevé gagne.",
+    "criteres_reussite": [
+      "Au moins 4 paniers bonifiés par mi-temps issus d'une attaque structurée à deux gardes hauts.",
+      "Moins de 2 trappes concédées à l'aile sur l'ensemble de la mi-temps contre la 1-3-1.",
+      "Au moins 3 rebonds offensifs ou finitions ligne de fond réussis contre la 3-2."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de monter le deuxième garde haut lors des possessions de fin de mi-temps.",
+      "Dribbler vers la touche par réflexe sous la pression du chasseur de la 1-3-1.",
+      "Envoyer des passes lentes en cloche qui permettent au défenseur bas unique de revenir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain contre 3-1 puis 1-2-1 avec les mêmes consignes et le même barème.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les quatre minutes avec score conservé."
+    },
+    "variante_plus_facile": "Retire les malus et impose aux défenseurs en 1-3-1 de déclencher la trappe uniquement après un dribble vers la touche.",
+    "variante_plus_difficile": "Permets à la défense de mélanger librement 3-2, 1-3-1 et 2-3 à chaque possession en seconde mi-temps.",
+    "progression": "Bilan de la leçon i22 : après les défenses de zone demi-terrain, la leçon suivante aborde la sortie de presse tout-terrain."
+  }
+]

@@ -1,0 +1,304 @@
+{
+  "d17-e1": [
+    {
+      "legende": "Quatre passeurs fixes occupent le sommet, les deux ailes et le coin droit devant quatre défenseurs, avec deux plots centraux sur la ligne panier-panier dans la raquette. Sur la passe vers l'aile droite, les défenseurs côté faible posent un pied dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [38, 32] },
+          { "id": "D4", "pos": [78, 17] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [45, 31] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 20], "texte": "plot ligne aide" },
+          { "pos": [50, 32], "texte": "plot ligne aide" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe transversale de l'aile droite vers l'aile gauche, le défenseur côté faible déclenche son sprint dès le départ du ballon pendant que les autres basculent ensemble vers la nouvelle ligne d'aide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 42] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [45, 31] },
+          { "id": "D4", "pos": [78, 17] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [26, 38] },
+          { "type": "coupe", "de": "D2", "vers": [54, 32] },
+          { "type": "coupe", "de": "D4", "vers": [54, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [35, 42], "texte": "sprint au départ" }
+        ]
+      }
+    }
+  ],
+  "d17-e2": [
+    {
+      "legende": "Un passeur fixe au sommet sert l'attaquant sur l'aile gauche ; immédiatement, le défenseur côté faible recule poser un pied dans la raquette sur la ligne d'aide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D2", "pos": [28, 37] },
+          { "id": "D3", "pos": [74, 17] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [54, 18] }
+        ],
+        "etiquettes": [
+          { "pos": "sommet", "texte": "passeur fixe" },
+          { "pos": [54, 24], "texte": "pied dans raquette" }
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque l'ailier gauche envoie une passe transversale directe vers le coin droit, le défenseur côté faible sprinte en sortie pour arriver bas pendant que son coéquipier replonge en aide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D2", "pos": [24, 39] },
+          { "id": "D3", "pos": [54, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [80, 16] },
+          { "type": "coupe", "de": "D2", "vers": [44, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [70, 22], "texte": "sortie rapide" }
+        ]
+      }
+    }
+  ],
+  "d17-e3": [
+    {
+      "legende": "Trois attaquants surchargent le côté gauche (sommet décalé, aile et coin) face à trois défenseurs qui serrent les passes ; le quatrième défenseur protège seul la raquette côté faible.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 56], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [39, 46] },
+          { "id": "D2", "pos": [26, 37] },
+          { "id": "D3", "pos": [20, 16] },
+          { "id": "D4", "pos": [50, 25] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 19], "texte": "seul en aide" }
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier gauche envoie une passe transversale vers le joueur isolé à droite : le défenseur côté faible sprinte pour contester son tir tandis que le défenseur haut côté fort descend fermer la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 56] },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [42, 42] },
+          { "id": "D2", "pos": [23, 39] },
+          { "id": "D3", "pos": [24, 17] },
+          { "id": "D4", "pos": [50, 25] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "4" },
+          { "type": "coupe", "de": "D4", "vers": [74, 37] },
+          { "type": "coupe", "de": "D1", "vers": [49, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [62, 32], "texte": "bascule collective" }
+        ]
+      }
+    }
+  ],
+  "d17-e4": [
+    {
+      "legende": "En 3 contre 3, sur la passe du sommet vers l'aile droite, le défenseur à une passe conteste la ligne de passe tandis que le défenseur côté faible place un pied dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [32, 36] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [44, 29] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 23], "texte": "aide côté faible" }
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque l'ailier droit tente de pénétrer vers le cercle, le défenseur côté faible déjà placé dans la peinture ferme l'accès à la raquette et stoppe l'attaque.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 43] },
+          { "id": "D2", "pos": [76, 38] },
+          { "id": "D3", "pos": [44, 29] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [62, 23] },
+          { "type": "coupe", "de": "D3", "vers": [54, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [56, 16], "texte": "raquette fermée" }
+        ]
+      }
+    }
+  ],
+  "d17-e5": [
+    {
+      "legende": "Quatre attaquants s'écartent sur le périmètre ; sur la passe du sommet vers l'aile gauche, le défenseur opposé à deux passes recule poser un pied dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [28, 37] },
+          { "id": "D3", "pos": [22, 16] },
+          { "id": "D4", "pos": [68, 36] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D4", "vers": [54, 30] }
+        ],
+        "etiquettes": [
+          { "pos": [54, 24], "texte": "2 passes = raquette" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe transversale de l'aile gauche vers l'aile droite, les quatre défenseurs basculent ensemble : sortie rapide sur le tireur et repli des défenseurs désormais côté faible dans la peinture.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 42] },
+          { "id": "D2", "pos": [24, 39] },
+          { "id": "D3", "pos": [25, 17] },
+          { "id": "D4", "pos": [54, 30] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "4" },
+          { "type": "coupe", "de": "D4", "vers": [74, 37] },
+          { "type": "coupe", "de": "D1", "vers": [50, 34] },
+          { "type": "coupe", "de": "D3", "vers": [44, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 42], "texte": "tir contesté" }
+        ]
+      }
+    }
+  ],
+  "d17-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur la passe vers l'aile droite, les défenseurs côté fort serrent à une passe pendant que les deux défenseurs côté faible posent un pied dans la peinture.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [38, 32] },
+          { "id": "D4", "pos": [40, 18] },
+          { "id": "D5", "pos": [78, 17] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [46, 30] },
+          { "type": "coupe", "de": "D4", "vers": [46, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [46, 24], "texte": "ligne d'aide" }
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier droit attaque vers le panier mais le défenseur côté faible ferme la raquette et force l'arrêt du porteur loin du cercle pour obtenir le bonus défensif.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [56, 42] },
+          { "id": "D2", "pos": [75, 38] },
+          { "id": "D3", "pos": [46, 30] },
+          { "id": "D4", "pos": [46, 18] },
+          { "id": "D5", "pos": [79, 17] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [68, 22] },
+          { "type": "coupe", "de": "D4", "vers": [57, 19] }
+        ],
+        "etiquettes": [
+          { "pos": [57, 12], "texte": "bonus raquette" }
+        ]
+      }
+    }
+  ]
+}

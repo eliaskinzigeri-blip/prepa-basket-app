@@ -1,0 +1,257 @@
+[
+  {
+    "id": "p12-e1",
+    "lesson_id": "p12",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Saut à la balle, arc pack-line et close-out no-middle",
+    "resume": "Quatre défenseurs réagissent aux passes rapides entre quatre passeurs pour verrouiller l'arc d'aide puis sprinter en close-out en fermant le milieu.",
+    "duree_min": 8,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec quatre plots disposés à l'intérieur de l'arc à 3 points (environ 1 mètre sous la ligne) pour matérialiser la pack-line, et quatre attaquants placés au périmètre (sommet, deux ailes, un coin). Quatre défenseurs se placent face à eux ; les autres joueurs attendent derrière la ligne médiane et entrent toutes les quatre passes. Les attaquants font circuler la balle autour de l'arc à vitesse modérée puis rapide sans dribbler. À chaque passe, chaque défenseur doit sauter vers la nouvelle position d'aide ou fermer le close-out en no-middle.",
+    "deroulement": [
+      {"etape": "Repères de l'arc pack-line", "duree_min": 2, "description": "Montre les deux règles : seul le défenseur du porteur sort de l'arc ; les trois autres ont deux pieds dans la ligne d'aide."},
+      {"etape": "Circulations sur passes courtes", "duree_min": 3, "description": "Passes entre sommet et ailes : sprint en close-out contrôlé, freinage à petits pas et fermeture de l'épaule côté axe."},
+      {"etape": "Circulations avec skip passes", "duree_min": 3, "description": "Passes longues d'une aile à l'autre : les défenseurs traversent l'arc en parlant fort (« j'ai la balle ! », « je ferme l'axe ! »)."}
+    ],
+    "consignes_coach": [
+      "Loin du ballon : deux pieds dans la pack-line, sous la ligne de la balle !",
+      "Sur la passe vers ton joueur : sprint fort sur les deux premiers pas, puis freine à petits pas main haute !",
+      "Ferme toujours l'épaule côté milieu pour orienter le porteur vers la touche !",
+      "Parlez à chaque passe : annoncez « balle ! », « aide ! » et « milieu fermé ! »."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 passes sur 10, les trois défenseurs sans ballon ont bien les deux pieds dans la pack-line.",
+      "Le close-out s'arrête sans glissade ni saut dans le vide devant le tireur.",
+      "L'orientation du corps du défenseur sur le porteur ferme clairement l'axe central."
+    ],
+    "erreurs_frequentes": [
+      "Rester collé à son attaquant à une passe au lieu de rentrer dans l'arc.",
+      "Courir tout droit en close-out sans freiner et se faire déborder facilement.",
+      "Oublier de communiquer lors des longues passes transversales."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à 3 contre 3 (sommet, aile droite, aile gauche) avec un plot pour fermer l'axe.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec huit joueurs sur chaque moitié."
+    },
+    "variante_plus_facile": "Annonce « passe ! » une fraction de seconde avant la passe pour aider à synchroniser le saut à la balle.",
+    "variante_plus_difficile": "Autorise l'attaquant qui reçoit le ballon à faire une feinte de tir pour tester l'équilibre du close-out.",
+    "progression": "L'exercice suivant passe en 3c3 réel où l'attaque tente de punir les close-outs par le tir rapide ou la feinte suivie d'une pénétration."
+  },
+  {
+    "id": "p12-e2",
+    "lesson_id": "p12",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 no-middle et close-out : contenir l'axe ou punir la sortie",
+    "resume": "En 3c3 sur un côté de terrain, la défense applique pack-line et no-middle tandis que l'attaque punit les close-outs longs par tir ou feinte.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 3c3 avec trois attaquants placés au sommet, à l'aile droite et dans le coin droit (ou gauche), face à trois défenseurs en pack-line. Les autres trios attendent derrière le sommet et entrent toutes les deux possessions. Le jeu commence au sommet face à D1 pendant que D2 et D3 restent dans l'arc pack-line. Dès que le ballon passe à l'aile ou est renversé, le défenseur ferme en close-out no-middle et l'attaque joue jusqu'à obtenir un tir ouvert ou un stop.",
+    "deroulement": [
+      {"etape": "Rappel des priorités des deux camps", "duree_min": 2, "description": "Rappelle la fermeture de l'axe en défense et la règle tir ou feinte sur close-out en attaque."},
+      {"etape": "Manche 1 : côté droit", "duree_min": 4, "description": "Les trios enchaînent les possessions de 10 secondes côté droit avec rotations attaque-défense."},
+      {"etape": "Manche 2 : côté gauche", "duree_min": 4, "description": "Inverse à gauche pour travailler les deux épaules no-middle et les deux côtés de passe."}
+    ],
+    "consignes_coach": [
+      "Défense : interdiction de laisser le ballon rentrer vers le milieu de la raquette !",
+      "Aides : restez dans la pack-line puis fermez l'intervalle sans abandonner la ligne de fond.",
+      "Attaque : sur close-out loin, tire tout de suite ; s'il saute, feinte et attaque son pied avancé !",
+      "Ne forcez pas en ligne droite dans le gap help : renversez entre aile, coin et sommet."
+    ],
+    "regles_et_score": "Possession de 10 secondes maximum. En défense : +2 points pour un stop sans pénétration dans l'axe central, +1 point si le tir pris est contesté contre la ligne de touche. En attaque : +2 points pour un panier marqué après feinte de tir ou dans l'axe, +3 points pour un tir ouvert à 3 points après renversement rapide. Le trio qui totalise le plus de points (attaque + défense) sur 4 passages gagne.",
+    "criteres_reussite": [
+      "La défense empêche toute pénétration dans le couloir central dans au moins 7 actions sur 10.",
+      "Les défenseurs sur close-out ne concèdent pas de faute sur feinte de tir.",
+      "L'attaque obtient des tirs ouverts grâce aux feintes et renversements rapides plutôt qu'en forçant."
+    ],
+    "erreurs_frequentes": [
+      "Se faire battre côté milieu en oubliant d'orienter son épaule haute.",
+      "Attaquer tout droit dans l'aide d'intervalle de D1.",
+      "Sauter à deux mains sur une feinte de tir à 3 points."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 entre sommet et aile droite avec deux plots dans l'arc.",
+      "plus_de_joueurs": "Ouvre un second atelier 3c3 sur l'autre demi-terrain avec deux groupes de six."
+    },
+    "variante_plus_facile": "Limite les attaquants à deux dribbles maximum après réception pour favoriser la prise de décision nette.",
+    "variante_plus_difficile": "Autorise un attaquant à poser un flare screen pour le partenaire sans ballon afin de compliquer la reprise défensive.",
+    "progression": "L'exercice suivant aborde spécifiquement la couverture ice sur écran porteur latéral et sa contre-mesure offensive."
+  },
+  {
+    "id": "p12-e3",
+    "lesson_id": "p12",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 écran latéral et couverture ice : verrouiller ou rejeter vers le fond",
+    "resume": "À trois contre trois sur un côté, le porteur et le poseur affrontent la couverture ice pour lire rejet vers le fond, floater ou skip pass.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit avec trois attaquants (2 à l'aile droite avec ballon, 5 qui vient poser un écran porteur latéral, 3 dans le coin opposé) face à trois défenseurs (D2, D5 et D3 côté faible). Les autres trios attendent derrière le sommet. D2 applique la couverture ice en montant son épaule haute côté axe pour refuser l'écran pendant que D5 recule dans la raquette et que D3 contrôle le rouleur. Tu donnes la consigne de varier la hauteur de D2 afin de tester la lecture du rejet d'écran.",
+    "deroulement": [
+      {"etape": "Mise en place de l'ice défensif", "duree_min": 3, "description": "Montre le placement exact de D2 (« Ice ! Ice ! »), le recul de D5 et l'aide basse de D3."},
+      {"etape": "Travail des contre-mesures offensives", "duree_min": 6, "description": "Si D2 monte trop haut, 2 rejette l'écran vers la ligne de fond pour un floater ; si D3 s'enfonce trop, skip pass au 3."},
+      {"etape": "Séquence alternée droite et gauche", "duree_min": 3, "description": "Inverse le dispositif à gauche pour travailler les deux côtés du terrain."}
+    ],
+    "consignes_coach": [
+      "Défense : annoncez « Ice ! » tôt ! D2 ferme l'axe, D5 recule face au porteur, D3 tient le rouleur.",
+      "Attaque : si D2 verrouille trop haut devant toi, rejette tout de suite l'écran vers la ligne de fond !",
+      "Si tu prends le couloir vers la touche, ne t'enferme pas : lève le floater avant D5 ou cherche le coin opposé !",
+      "Poseur d'écran : si le porteur rejette vers le fond, ouvre-toi en pop ou coupe en espace libre."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "En défense, aucun porteur ne passe au-dessus de l'écran vers l'axe central.",
+      "D5 contient l'attaque côté touche tout en gardant un œil sur le rouleur et le rejet.",
+      "En attaque, le porteur repère et exploite le rejet vers le fond ou la skip pass dès que D2/D3 surcompensent."
+    ],
+    "erreurs_frequentes": [
+      "D2 laisse de l'espace au-dessus de lui et le porteur prend l'écran vers le sommet.",
+      "Le porteur dribble tête baissée contre la ligne de touche sans voir la passe sautée au 3.",
+      "D3 oublie de venir contrôler le rouleur pendant que D5 gère le dribbleur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en 2c2 (aile + poseur contre D2 + D5) avec un plot côté opposé pour la cible de skip pass.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle ou fais tourner quatre trios toutes les deux actions."
+    },
+    "variante_plus_facile": "D5 reste à hauteur du cercle et ne sort qu'à partir du deuxième dribble pour laisser la lecture du floater claire.",
+    "variante_plus_difficile": "Autorise le 5 à faire un re-écran inversé (flip screen) si le porteur s'arrête face au mur ice.",
+    "progression": "L'exercice suivant passe à quatre contre quatre pour travailler l'attaque complète de la pack-line par renversements et flare screens."
+  },
+  {
+    "id": "p12-e4",
+    "lesson_id": "p12",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 contre pack-line : renverser, skip pass et flare screen côté faible",
+    "resume": "En 4c4 sur demi-terrain, l'attaque doit renverser la balle ou poser un flare screen avant d'attaquer la pack-line compacte.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 (1, 2, 3 et 4 autour de l'arc) face à quatre défenseurs en pack-line stricte (un sur le ballon, trois dans l'arc d'aide). Une troisième équipe de quatre attend sur le côté. L'attaque a l'interdiction de pénétrer dans la raquette avant d'avoir effectué soit une skip pass, soit au moins deux renversements d'un côté à l'autre, avec flare screen ou DHO encouragés. Rotation après chaque panier ou deux stops.",
+    "deroulement": [
+      {"etape": "Mise en place de la contrainte", "duree_min": 2, "description": "Montre comment un flare screen côté opposé au ballon crée un tir ouvert sur skip pass face à une pack-line enfoncée."},
+      {"etape": "Manche 1 : patience et skip pass", "duree_min": 5, "description": "Les équipes jouent avec la contrainte des deux renversements ou de la skip pass avant toute pénétration."},
+      {"etape": "Manche 2 : flare screen et attaque du close-out", "duree_min": 5, "description": "Les attaquants combinent DHO, flare screen et feinte de tir pour punir les sorties longues."}
+    ],
+    "consignes_coach": [
+      "Ne foncez pas dans le mur de la pack-line : faites voyager la balle vite d'une touche à l'autre !",
+      "Côté faible : posez des flare screens pendant que les défenseurs regardent le ballon dans la raquette.",
+      "À la réception de la skip pass : tire en rythme ou feinte pour attaquer le pied avancé du close-out !",
+      "Défenseurs : sautez à la balle ensemble à chaque renversement, restez compacts !"
+    ],
+    "regles_et_score": "Possession de 16 secondes. Tout tir pris sans avoir renversé deux fois ou réussi une skip pass est refusé (0 point). Panier après flare screen, skip pass ou drive sur close-out déséquilibré : 3 points (ou 4 si tir à 3 points ouvert). Défense : +1 point pour un stop, +1 point bonus si aucune pénétration n'entre dans la peinture. La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "La balle traverse au moins deux fois l'axe central sur 7 possessions sur 10.",
+      "Les flare screens libèrent régulièrement un tireur ouvert derrière l'arc côté opposé.",
+      "La défense pack-line maintient ses aides dans l'arc tout en contestant les tirs."
+    ],
+    "erreurs_frequentes": [
+      "Faire des passes lentes en cloche qui permettent au défenseur d'arriver avant le tir.",
+      "Oublier de bouger côté faible pendant que le ballon est à l'aile opposée.",
+      "En défense, sortir trop loin sur un joueur à deux passes et casser le bloc pack-line."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec deux renversements obligatoires et un DHO entre sommet et aile.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Limite à un seul renversement obligatoire avant d'autoriser la pénétration.",
+    "variante_plus_difficile": "Ajoute le 5 en dunker spot et le cinquième défenseur dans l'arc pack-line.",
+    "progression": "L'exercice suivant passe en 5c5 complet où défense pack-line/ice et contre-mesures offensives s'affrontent à armes égales."
+  },
+  {
+    "id": "p12-e5",
+    "lesson_id": "p12",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 pack-line & ice contre attaque collective",
+    "resume": "En 5c5 sur demi-terrain, la défense applique pack-line et ice tandis que l'attaque enchaîne flare screens, skip passes et rejets d'écran.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des plots posés à un mètre à l'intérieur de l'arc pour servir de repère visuel à la pack-line. Des remplaçants éventuels tournent toutes les deux possessions. La défense doit respecter strictement la règle pack-line, le no-middle et la couverture ice sur tout écran latéral. L'attaque cherche à casser ce dispositif sans isolation forcée : skip pass, DHO, flare screen ou rejet d'écran vers la ligne de fond.",
+    "deroulement": [
+      {"etape": "Briefing des règles des deux équipes", "duree_min": 2, "description": "Rappelle le contrat défensif (pack-line + ice) et le contrat offensif (circulation + lecture)."},
+      {"etape": "Manche 1 : priorité à la défense pack-line", "duree_min": 5, "description": "Les points récompensent fortement les stops sans pénétration axiale ni tir ouvert."},
+      {"etape": "Pause régulation", "duree_min": 2, "description": "Analyse une action où l'aide pack-line a été en retard et une action où l'attaque a forcé dans le mur."},
+      {"etape": "Manche 2 : alternance des rôles", "duree_min": 5, "description": "Les équipes inversent les rôles et rejouent pour battre le score de la première manche."}
+    ],
+    "consignes_coach": [
+      "Défense : un sur la balle qui ferme le milieu, quatre dans la pack-line sous le ballon !",
+      "Sur écran latéral : criez « Ice ! » et canalisez vers le fond !",
+      "Attaque : si la raquette est fermée, renversez par skip pass et posez des flare screens !",
+      "Sur ice trop haut : rejetez l'écran vers la ligne de fond avant le repli du 5 !"
+    ],
+    "regles_et_score": "Possession de 18 secondes. En attaque : panier à 2 ou 3 points normal, plus 1 point bonus si marqué après skip pass, flare screen ou rejet d'écran contre l'ice. Malus offensif : -1 point si un porteur force un un-contre-un direct dans trois aides pack-line sans passe préalable. En défense : +2 points par stop sans faute ni pénétration dans l'axe central, +1 point si l'attaque est bloquée contre la touche sur ice. L'équipe au meilleur bilan sur les deux manches gagne.",
+    "criteres_reussite": [
+      "En défense, les quatre non-porteurs respectent le placement dans l'arc pack-line et parlent sur chaque écran.",
+      "Les close-outs restent équilibrés sans concéder de faute sur tir.",
+      "En attaque, plus de la moitié des paniers proviennent de renversements, flare screens ou rejets d'écran."
+    ],
+    "erreurs_frequentes": [
+      "En défense, laisser le porteur rentrer dans le couloir central après un seul dribble.",
+      "En attaque, dribbler sur place 5 secondes en regardant le mur défensif.",
+      "Oublier le rebond défensif après un bon stop pack-line parce que tout le monde est en aide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les mêmes règles de pack-line, no-middle et renversement.",
+      "plus_de_joueurs": "Organise trois équipes de cinq qui tournent toutes les trois possessions."
+    },
+    "variante_plus_facile": "Autorise un seul écran latéral par possession pour concentrer la lecture sur la couverture ice.",
+    "variante_plus_difficile": "Impose à la défense d'enchaîner un box-out collectif obligatoire sous peine d'annuler les points du stop.",
+    "progression": "Le dernier exercice transpose pack-line, no-middle et contre-mesures dans un match 5c5 tout terrain incluant la transition."
+  },
+  {
+    "id": "p12-e6",
+    "lesson_id": "p12",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : transition contre pack-line et bataille du milieu",
+    "resume": "Match 5c5 tout terrain où les équipes frappent en transition avant la pack-line, défendent no-middle sur demi-terrain et punissent l'ice.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les 2 à 3 minutes. En défense, l'équipe doit replier vite pour installer la pack-line et appliquer no-middle et ice sur tout le match. En attaque, elle cherche d'abord la transition rapide avant le regroupement du bloc, puis utilise renversements, skip passes, DHO, flare screens et rejets d'écran. Un adjoint note les bonus défensifs et offensifs au tableau.",
+    "deroulement": [
+      {"etape": "Briefing du double objectif", "duree_min": 2, "description": "Explique comment gagner des points autant par la discipline pack-line que par les contre-mesures offensives."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match continu tout terrain avec remise en jeu rapide et application stricte du no-middle."},
+      {"etape": "Ajustement mi-temps", "duree_min": 3, "description": "Fais le point sur les pénétrations concédées dans l'axe et sur les solutions qui ont brisé la pack-line."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les équipes ajustent repli défensif, close-outs et passes sautées sur la deuxième mi-temps."},
+      {"etape": "Bilan final", "duree_min": 3, "description": "Compare les indicateurs défensifs et offensifs et souligne les meilleures séquences collectives."}
+    ],
+    "consignes_coach": [
+      "En transition offensive : attaquez avant que la pack-line ait posé les deux pieds dans la raquette !",
+      "En repli défensif : fermez la raquette d'abord, puis sortez sur la balle en no-middle !",
+      "Sur jeu placé, ne forcez jamais dans le mur : renversez, posez des flare screens et feintez sur les close-outs !",
+      "Sur écran latéral : « Ice ! » en défense, ou rejet vers la ligne de fond et skip pass en attaque !"
+    ],
+    "regles_et_score": "Match 5c5 en deux mi-temps de 6 minutes avec possession de 24 secondes. Paniers comptés normalement (2 points ou 3 points). Bonus thème : +1 point offensif pour un panier en transition avant la mise en place de la pack-line, ou après skip pass, flare screen ou rejet d'écran contre l'ice ; +1 point défensif pour chaque possession stoppée sans aucune pénétration dans l'axe central ni tir ouvert concédé, plus 1 point si l'équipe gagne le rebond défensif après un tir contesté. L'équipe au score cumulé le plus élevé gagne.",
+    "criteres_reussite": [
+      "Les équipes replient vite en protection de raquette et ferment le milieu sur jeu placé.",
+      "Les attaques refusent les isolations contre quatre aides et créent des tirs via la transition ou les renversements.",
+      "La qualité des close-outs évite les fautes inutiles en fin de possession."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de replier en pack-line et concéder des lay-ups dans l'axe.",
+      "Forcer des tirs difficiles à mi-distance devant la couverture ice.",
+      "Sauter sur les feintes de tir après une longue passe transversale."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout terrain avec le même barème mixte attaque et défense.",
+      "plus_de_joueurs": "Organise trois équipes de cinq qui tournent toutes les 3 minutes pendant que la troisième arbitre les pénétrations axiales et compte les bonus."
+    },
+    "variante_plus_facile": "Concentre le barème uniquement sur le no-middle en défense et la skip pass en attaque.",
+    "variante_plus_difficile": "Réduis à 18 secondes de possession pour forcer une lecture encore plus rapide contre la pack-line.",
+    "progression": "La dernière leçon de cette série aborde une autre défense collective piégeuse et ses contre-mesures : la zone matchup."
+  }
+]

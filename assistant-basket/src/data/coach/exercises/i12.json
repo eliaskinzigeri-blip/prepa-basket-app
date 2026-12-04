@@ -1,0 +1,259 @@
+[
+  {
+    "id": "i12-e1",
+    "lesson_id": "i12",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Les trois temps sans défense : setup, rub et arrêt de lecture",
+    "resume": "Les joueurs automatisent la séquence lente vers la raquette, le frottement explosif sur l'épaule du poseur et la posture d'observation avant la sortie.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, installe deux ateliers symétriques (gauche et droit). Dans chaque atelier : un passeur en pointe avec ballon, un poseur immobile au bloc ou mi-distance avec un plot à ses pieds, et une file de coupeurs sous le panier. Le coupeur marche deux appuis vers l'intérieur jusqu'à un plot d'appel, puis accélère pour frôler l'épaule du poseur. À chaque passage, le coupeur devient passeur, le passeur devient poseur et le poseur rejoint la file.",
+    "deroulement": [
+      {"etape": "Contraste de vitesse", "duree_min": 2, "description": "À vide, les joueurs enchaînent deux pas lents de setup vers le plot d'appel puis un sprint franc sur l'épaule du poseur."},
+      {"etape": "Annonce visuelle du poseur", "duree_min": 4, "description": "Au moment du rub, un joueur placé en défenseur passif lève le bras pour montrer trail, dessous ou overplay ; le coupeur sort en curl, fade ou back-door et reçoit du passeur."},
+      {"etape": "Finition en rythme", "duree_min": 3, "description": "Même rythme avec tir immédiat en catch-and-shoot sur fade ou finition en course sur curl et back-door."},
+      {"etape": "Bilan express", "duree_min": 1, "description": "Vérifie la qualité du setup lent-rapide et l'absence de couloir au niveau du poseur."}
+    ],
+    "consignes_coach": [
+      "Marche deux pas francs vers le cercle avant d'exploser sur le poseur.",
+      "Frôle l'épaule du poseur avec ton épaule extérieure : aucun espace entre vous deux.",
+      "Montre les mains dès que tu arrives sur l'écran pour que le passeur voie ta cible.",
+      "Passeur, ne lance la balle qu'au moment où le coupeur confirme sa sortie."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le changement de vitesse entre le setup et le rub est visible dans 8 passages sur 10.",
+      "Aucun couloir de plus de 20 cm n'est laissé entre le coupeur et le poseur dans 9 passages sur 10.",
+      "Le coupeur choisit la sortie cohérente avec le signal passif dans 8 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur sprinte dès le premier pas sans fixer son point de départ.",
+      "Le coupeur contourne large autour du poseur par peur du contact.",
+      "Le passeur lance la balle vers l'aile alors que le signal demandait un back-door."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "N'utilise qu'un seul atelier sur le côté droit puis inverse à droite et à gauche à mi-temps.",
+      "plus_de_joueurs": "Ouvre le second demi-terrain pour faire tourner quatre ateliers simultanés."
+    },
+    "variante_plus_facile": "Annonce toi-même à voix haute « curl », « fade » ou « back-door » avant le départ pour isoler la mécanique.",
+    "variante_plus_difficile": "Demande au défenseur passif d'attendre que le coupeur soit à un mètre du poseur avant de montrer sa position.",
+    "progression": "Dans l'exercice 2, tu mets un vrai défenseur mobile en jeu réduit 3 contre 2 pour lire les hanches en mouvement."
+  },
+  {
+    "id": "i12-e2",
+    "lesson_id": "i12",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 attaquants contre 2 : lecture guidée des hanches",
+    "resume": "Un passeur libre alimente un coupeur et un poseur face à deux défenseurs qui choisissent leur passage pour forcer la lecture des hanches.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 3 attaquants (passeur fixe en pointe gauche, coupeur au bloc droit, poseur au coude droit) contre 2 défenseurs sur le coupeur et le poseur. Le passeur n'est pas défendu mais ne peut ni dribbler vers le cercle ni tirer. Le poseur peut utiliser un pin-down, un flare ou un écran horizontal selon ton signal. Les joueurs tournent toutes les 4 possessions ; les défenseurs deviennent coupeur et poseur.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Deux possessions guidées pour montrer comment les hanches du défenseur révèlent son choix avant même la fin de l'écran."},
+      {"etape": "Jeu en opposition réelle", "duree_min": 6, "description": "Les défenseurs choisissent librement entre trail, passage dessous, overplay ou switch. L'attaque lit et répond."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Fais nommer aux coupeurs quelle réaction défensive ils ont rencontrée et quelle réponse a fonctionné."}
+    ],
+    "consignes_coach": [
+      "Avant de partir, regarde les pieds de ton défenseur et prépare-le à l'opposé.",
+      "Frôle le poseur immobile puis lis immédiatement ses hanches.",
+      "S'il te suit dans le dos : curl ; s'il passe dessous : fade ; s'il coupe devant : back-door.",
+      "Passeur, suis le défenseur du coupeur autant que le coupeur lui-même."
+    ],
+    "regles_et_score": "Chaque possession commence par un écran sans ballon. Panier marqué sur une lecture adaptée (fade à 3 points, curl, back-door ou slip du poseur sur switch) : 3 points. Tir forcé contre la couverture défensive ou écran en mouvement : 0 point et perte de balle. La paire défensive qui marque le plus de points lors de son tour en attaque gagne.",
+    "criteres_reussite": [
+      "Le coupeur applique la bonne sortie face au choix de D2 dans 3 possessions sur 4.",
+      "Aucune faute d'écran mobile commise par le poseur sur la séquence.",
+      "Le passeur délivre la balle en moins d'une seconde après la décision du coupeur."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur baisse les yeux vers le sol au moment de contourner le poseur et rate la position de D2.",
+      "Le poseur recule après le contact sans voir si la défense a changé.",
+      "Le passeur fait une passe en cloche trop lente sur un fade."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 3 attaquants contre 1 seul défenseur sur le coupeur.",
+      "plus_de_joueurs": "Ouvre deux demi-terrains en parallèle avec 5 ou 6 joueurs sur chacun."
+    },
+    "variante_plus_facile": "Limite les défenseurs à deux options seulement (trail ou dessous) sans changement défensif.",
+    "variante_plus_difficile": "Donne seulement 6 secondes entre la mise en place de l'écran et le tir.",
+    "progression": "Dans l'exercice 3, tu ajoutes un système d'arrêt-lecture en 4 contre 4 avec défense sur le porteur."
+  },
+  {
+    "id": "i12-e3",
+    "lesson_id": "i12",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Stop-lecture à l'épaule du poseur en 4 contre 4",
+    "resume": "Une situation à 4 contre 4 avec arrêts sur image ponctuels puis jeu continu pour corriger en direct les décisions des coupeurs et passeurs.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 4 attaquants : meneur en pointe gauche, arrière au bloc droit, pivot au coude droit et ailier dans le coin gauche pour préserver l'espace, face à 4 défenseurs. Sur les deux premières séries, tu peux siffler un « stop ! » exactement quand le coupeur arrive à l'épaule du poseur pour vérifier la position des hanches de D2 et demander au groupe quelle sortie jouer, avant de relancer en temps réel. Inverse les rôles toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Arrêt sur image au contact", "duree_min": 4, "description": "Sur chaque écran, fige le jeu au moment du rub : le coupeur et le meneur annoncent leur lecture puis exécutent la fin d'action à pleine vitesse."},
+      {"etape": "Enchaînement sans arrêt", "duree_min": 6, "description": "Jeu réel sans sifflet : les défenseurs varient librement (trail, dessous, overplay, switch) et l'attaque répond sans pause."},
+      {"etape": "Débriefing collectif", "duree_min": 2, "description": "Identifie avec l'ailier opposé et le pivot comment leurs placements ont aidé ou gêné la lecture."}
+    ],
+    "consignes_coach": [
+      "Au moment où ton épaule frôle le poseur, jette un coup d'œil aux hanches de ton défenseur.",
+      "Sur switch, coupeur écarte-toi et poseur pivote aussitôt vers le cercle.",
+      "Ailier dans le coin gauche, reste large pour que ton défenseur ne ferme pas le curl.",
+      "Meneur, décale d'un dribble si le défenseur du porteur ferme ton angle de passe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Lors des arrêts sur image, le coupeur et le passeur identifient la même lecture dans 8 cas sur 10.",
+      "En jeu continu, l'attaque obtient un tir ouvert ou une attaque de raquette dans 7 possessions sur 10.",
+      "L'ailier du coin gauche reste en dehors de la raquette sur 100 % des actions."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur répond juste à l'arrêt sur image mais revient à une sortie automatique dès que le jeu accélère.",
+      "Le pivot reste statique après un switch au lieu de plonger au cercle.",
+      "L'ailier coupe dans la raquette en même temps que le curl de l'arrière."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 sans l'ailier du coin opposé.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 4 : les joueurs sur le côté valident à voix haute les annonces pendant les arrêts sur image."
+    },
+    "variante_plus_facile": "Supprime la pression sur le meneur pour qu'il puisse observer tranquillement l'écran.",
+    "variante_plus_difficile": "Oblige le passeur à dribbler puis à changer d'aile avant de déclencher l'écran pour obliger les joueurs à lire en mouvement.",
+    "progression": "Dans l'exercice 4, tu lances un jeu réduit 3 contre 3 qui récompense la variété des sorties sur écran."
+  },
+  {
+    "id": "i12-e4",
+    "lesson_id": "i12",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 à lectures libres avec points par variété",
+    "resume": "Un jeu réduit 3 contre 3 où chaque attaque débute par un écran sans ballon librement choisi et où la variété des lectures rapporte des points bonus.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 3 contre 3 sur demi-terrain avec trois joueurs (meneur, poseur, coupeur) contre trois défenseurs. L'équipe en attaque choisit librement le type d'écran sans ballon au début de la possession (pin-down, flare ou back screen) après une passe d'entrée. Un joueur remplaçant note les lectures réussies sur une fiche simple : fade/tir, curl, back-door, roll sur switch. Change les rôles toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place des règles", "duree_min": 2, "description": "Rappelle la grille des points et l'obligation de varier les écrans et les sorties."},
+      {"etape": "Manche 1 : lectures variées", "duree_min": 4, "description": "3 contre 3 avec obligation d'utiliser au moins deux sorties différentes par série de 3 possessions."},
+      {"etape": "Manche 2 : attaque de l'aide", "duree_min": 5, "description": "Même jeu en permettant d'enchaîner passe-et-ressortie si le premier avantage attire une aide défensive."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Compare les fiches de variété entre les équipes."}
+    ],
+    "consignes_coach": [
+      "Ne refais pas deux fois le même écran ni la même sortie si la défense s'adapte.",
+      "Prépare toujours ton défenseur par deux pas à l'opposé avant de frôler l'écran.",
+      "Passeur, garde une attitude menaçante pour fixer ton propre défenseur.",
+      "Défenseurs, changez vos couvertures d'une action à l'autre pour piéger l'attaque."
+    ],
+    "regles_et_score": "Chaque possession dure 12 secondes maximum et doit débuter par un écran sans ballon. Panier marqué sur une lecture directe (fade à 3 points, curl, back-door ou roll du poseur sur switch) : 3 points. Autre panier après enchaînement : 2 points. Bonus collectif de 3 points à la fin d'une série de 3 possessions si l'équipe a réussi au moins deux types de lectures différents. Faute d'écran mobile : 0 point et 1 point pour la défense. L'équipe à 15 points en premier gagne.",
+    "criteres_reussite": [
+      "Chaque équipe débloque le bonus de variété sur au moins deux séries.",
+      "Moins de 2 fautes d'écran mobile ou de passes télégraphiées par manche.",
+      "Le coupeur garde ses mains prêtes dès la sortie dans au moins 75 % des actions."
+    ],
+    "erreurs_frequentes": [
+      "L'équipe se contente toujours d'un tir extérieur en fade même quand le défenseur suit dans le dos.",
+      "Le poseur ne roule pas vers le panier après un switch.",
+      "Le coupeur ralentit au contact au lieu d'accélérer après le setup."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 2 avec un passeur neutre fixe en pointe.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 sur le demi-terrain."
+    },
+    "variante_plus_facile": "Retire la limite des 12 secondes par possession.",
+    "variante_plus_difficile": "Interdis de marquer deux fois de suite sur la même lecture (un deuxième tir identique ne vaut que 1 point).",
+    "progression": "Dans l'exercice 5, tu passes à 4 contre 4 en obligeant l'attaque à enchaîner deux écrans sans ballon sur la même possession."
+  },
+  {
+    "id": "i12-e5",
+    "lesson_id": "i12",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : enchaîner deux écrans sans ballon différents",
+    "resume": "Un jeu réduit 4 contre 4 où la défense ferme la première option et où l'équipe enchaîne un second écran sans ballon avec lecture immédiate.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4 contre 4 sur demi-terrain (meneur, arrière, ailier et pivot face à 4 défenseurs). L'attaque déclenche un premier écran sans ballon (par exemple pin-down ou cross screen) ; si la défense le couvre bien sans ouvrir de tir clair, le joueur qui vient de couper ou de poser enchaîne immédiatement sur un second écran (flare, stagger ou back screen) côté opposé ou après renversement. Inverse les rôles toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Rappelle la transition fluide entre un premier écran bloqué et un second écran sans temps mort."},
+      {"etape": "Manche 1 : double écran en continuité", "duree_min": 5, "description": "4 contre 4 avec chrono de 16 secondes et obligation de lire chaque écran sans forcer la première passe."},
+      {"etape": "Manche 2 : attaque des aides et close-out", "duree_min": 5, "description": "Liberté totale de punir tout retard défensif dès le premier ou le second écran."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Analyse comment la patience sur la première couverture défensive a libéré la seconde action."}
+    ],
+    "consignes_coach": [
+      "Si le premier écran est bien défendu, ne force pas la passe : enchaîne tout de suite sur le deuxième.",
+      "Garde la méthode en trois temps sur le second écran aussi : setup, rub, lecture des hanches.",
+      "Maintenez l'espace : jamais deux coupeurs dans le même couloir.",
+      "Défenseurs, gardez les yeux sur votre joueur et la balle sans relâcher sur le deuxième écran."
+    ],
+    "regles_et_score": "Chaque possession dure 16 secondes maximum. Panier marqué directement après une lecture propre sur le premier écran : 2 points. Panier marqué après un enchaînement vers un second écran sans ballon (tir ouvert, curl, back-door ou roll) : 4 points. Tir forcé face à un défenseur déjà en place : 0 point. La première équipe à 16 points gagne la manche.",
+    "criteres_reussite": [
+      "L'équipe renonce aux passes risquées sur premier écran bien défendu dans au moins 70 % des cas.",
+      "Le second écran déclenche un avantage franc (tir ouvert ou pénétration) dans au moins 5 possessions sur 8.",
+      "L'espacement collectif reste propre tout au long des 16 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs s'arrêtent et se regardent dès que la première option est coupée.",
+      "Deux poseurs se gênent ou enchaînent sans regarder où est le ballon.",
+      "Le porteur dribble inutilement au centre et ferme les angles de coupe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 avec un seul ailier et les deux autres qui alternent poseur et coupeur.",
+      "plus_de_joueurs": "Ajoute le cinquième joueur dans le coin pour passer en 5 contre 5."
+    },
+    "variante_plus_facile": "Retire la limite de 16 secondes et valide à 3 points tout panier issu d'une deuxième passe.",
+    "variante_plus_difficile": "Interdis de tirer sur le premier écran pour forcer systématiquement la continuité vers le second écran.",
+    "progression": "Dans l'exercice 6, tu mets la lecture universelle des écrans sans ballon au cœur d'un match à 5 contre 5 complet."
+  },
+  {
+    "id": "i12-e6",
+    "lesson_id": "i12",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : lire tous les écrans sans ballon",
+    "resume": "Un 5 contre 5 sur demi-terrain où les équipes utilisent librement pin-down, flare, back screen, cross screen et stagger avec points bonifiés sur les bonnes lectures.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain entre deux équipes de 5 (ou trois équipes en rotation toutes les 3 minutes ou après 2 paniers). Les joueurs ont toute liberté pour choisir les écrans sans ballon vus dans le module, à condition d'appliquer la méthode setup-rub-lecture. Les remplaçants notent les paniers issus d'une vraie lecture (curl, fade, back-door, flare, switch-roll) et les fautes d'écran.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Rappelle la grille des points et encourage la variété des écrans sans ballon."},
+      {"etape": "Première période", "duree_min": 6, "description": "Match en 5 contre 5 : chaque attaque placée doit inclure au moins un écran sans ballon avant de tirer."},
+      {"etape": "Temps-mort coaching", "duree_min": 2, "description": "Réajustements avec les équipes sur le rythme de préparation (setup) et la qualité des lectures."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "Reprise du match : liberté d'enchaîner plusieurs écrans ou d'attaquer les aides provoquées."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce les résultats et fais ressortir les trois meilleures lectures collectives observées."}
+    ],
+    "consignes_coach": [
+      "Ne partez jamais tout droit : setup lent, rub serré, lecture des hanches.",
+      "Passeurs, ne décidez pas à la place du coupeur : lisez son défenseur en même temps que lui.",
+      "Poseurs, soyez des rocs immobiles puis roulez ou écartez-vous selon le switch.",
+      "Défenseurs, adaptez vos choix pour ne pas devenir prévisibles."
+    ],
+    "regles_et_score": "Panier ordinaire : 1 point. Tir à 3 points ouvert marqué après lecture d'un fade ou d'un flare : 4 points. Panier marqué dans la raquette directement sur curl, back-door ou roll du poseur après switch : 3 points. Panier après passe extra sur aide déclenchée par un écran sans ballon : 3 points. Faute d'écran mobile ou tir pris sans aucun écran sans ballon en attaque placée : 0 point et balle à la défense. L'équipe avec le plus de points sur les deux périodes gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des possessions placées intègrent un écran sans ballon avec vrai changement de rythme.",
+      "Chaque équipe marque avec au moins trois types de lectures différents sur le match.",
+      "Maximum 2 écrans en mouvement par équipe."
+    ],
+    "erreurs_frequentes": [
+      "Sous la fatigue, les coupeurs reviennent à des courses droites sans setup préalable.",
+      "Les passeurs oublient de regarder le poseur qui roule après changement défensif.",
+      "Les joueurs non concernés par l'écran se rapprochent de la balle et ferment l'espace."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant un ailier.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par séquences de 3 minutes."
+    },
+    "variante_plus_facile": "Autorise un panier normal à 2 points même sans écran si la défense sur-joue partout.",
+    "variante_plus_difficile": "Impose deux écrans sans ballon différents avant de pouvoir tirer à 3 points.",
+    "progression": "Cette synthèse clôt les lectures d'écrans sans ballon ; la leçon suivante (i13) perfectionne les démarquages individuels avancés (L-cut et V-cut) sans écran."
+  }
+]

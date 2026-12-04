@@ -1,0 +1,131 @@
+{
+  "id": "p28",
+  "level": "pro",
+  "theme": "Gestion de match",
+  "title": "Observation et lecture vidéo : préparer l'équipe et s'adapter en direct",
+  "resume": "Tu utilises l'analyse vidéo et un rapport de préparation simplifié à trois priorités pour donner un temps d'avance collectif tout en apprenant aux joueurs à s'adapter en temps réel.",
+  "objectif_equipe": "Avant un match, l'équipe retient et applique trois repères simples (main forte, profil tir ou dribble, couverture d'écran et aides), juge ses propres séquences vidéo sur la qualité de décision avant le tir, et ajuste collectivement sa réponse dès que l'adversaire change de plan en direct.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "À niveau technique égal, l'intelligence collective de jeu fait souvent la différence : reconnaître les habitudes adverses et décider une demi-seconde plus vite que l'autre équipe. Pour toi, coach, préparer un adversaire et exploiter la vidéo ne veut pas dire assommer tes jeunes joueurs avec un dossier de vingt pages. Ton objectif est de traduire l'observation en trois repères simples et actionnables : la main forte des joueurs clés, leur profil de jeu — tireur en réception ou dribbleur — et la manière dont l'équipe adverse défend les écrans porteurs et les aides côté faible. Tout aussi précieux, le retour vidéo sur ta propre équipe apprend aux joueurs à juger la qualité de leurs décisions plutôt que le seul résultat du tir."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place une séance courte de quinze minutes autour d'extraits vidéo ou d'une simulation sur demi-terrain avec trois priorités claires. D'abord, pratique la pause avant la décision : coupe l'image juste avant qu'un joueur tire ou passe, puis demande à l'équipe si l'espacement et la lecture étaient bons, sans leur montrer si le ballon est rentré. Ensuite, travaille trois adaptations simples en 5c5 : fermer la main forte d'un attaquant ciblé, adapter la sortie défensive entre un tireur pur et un dribbleur, et attaquer une couverture d'écran précise. Termine en changeant soudainement la défense adverse à la mi-manche pour obliger tes cinq joueurs à s'adapter en direct."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, vérifie d'abord que tes joueurs appliquent les trois repères annoncés dès les premières possessions : orientent-ils bien le porteur sur sa main faible ? Laissent-ils de l'espace au dribbleur faible au tir tout en serrant le shooteur pur ? En attaque, regarde s'ils savent punir l'aide annoncée du coin faible et utiliser l'écran pour attaquer un duel favorable. Mais le point le plus révélateur apparaît quand l'adversaire change de tactique en cours de match : tes joueurs restent-ils figés sur le plan de départ, ou communiquent-ils aussitôt entre eux pour ajuster leur réponse face à une nouvelle couverture défensive ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne à tes jeunes une méthode très simple pour regarder du basket : « mets pause avant le tir, regarde les quatre autres joueurs ». Explique-leur que la vidéo n'est pas faite pour se juger sur un panier réussi ou raté, mais pour vérifier si l'espace et la passe étaient justes. Avant un match, limite toujours ton discours à trois clés faciles à retenir : « ferme telle main », « serre tel tireur », « sur écran, lis telle couverture ». Insiste enfin sur une règle d'or avec une phrase claire : « la préparation te donne une demi-seconde d'avance, mais sur le terrain, crois toujours ce que voient tes yeux »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Dès la première possession, 2 appelle 4 — gardé par le maillon faible D4 — pour poser un écran en tête afin de provoquer un changement défensif favorable. 1, 3 et 5 gardent les ailes et les coins étirés.",
+      "defense": "D2 et D4 hésitent ou changent sur l'écran de 4 ; D3 se prépare déjà à quitter le coin gauche pour aider dans la peinture comme observé en préparation.",
+      "regard_du_coach": "Les joueurs appliquent le plan d'avant-match sans temps de doute et préparent l'espacement autour du duel ciblé."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 attaque D4 dans l'axe en sachant par l'observation vidéo que D3 abandonne vite le coin gauche. 3 reste prêt au coin gauche, mains hautes.",
+      "defense": "D3 quitte effectivement 3 pour fermer l'accès à l'anneau devant 2, pendant que D5 contrôle la ligne de fond.",
+      "regard_du_coach": "2 garde la tête haute et anticipe la passe transversale vers 3 avant même que D3 ait fini son déplacement."
+    },
+    {
+      "temps": "3",
+      "attaque": "En miroir défensif, l'adversaire change ensuite de couverture sur l'écran suivant (prise à deux agressive au lieu d'un recul du pivot) : 2 recule d'un dribble pour sortir de la trappe, sert le rouleur 4 et prévient l'équipe.",
+      "defense": "En défense, D2 oriente l'arrière adverse sur sa main faible annoncée et serre le shooteur pur sans jamais passer sous ses écrans.",
+      "regard_du_coach": "Personne ne reste bloqué sur la feuille de préparation : les yeux décident en temps réel et les joueurs communiquent le changement adverse."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'utiliser les trois priorités de préparation pour orienter les lancements : appeler l'écran du joueur ciblé, anticiper la couverture adverse et annoncer tôt tout changement défensif observé en direct.",
+    "arriere": "Demande au 2 de mémoriser les habitudes des tireurs adverses (main forte, côté préférentiel sur écran) pour couper leurs sorties, et en attaque d'analyser ses choix en vidéo indépendamment de la réussite au tir.",
+    "ailier": "Demande au 3 d'anticiper les aides côté faible en défense comme en attaque : repérer quel défenseur abandonne son coin et où se libèrent les coupes dans le dos ou les tirs ouverts.",
+    "ailier_fort": "Demande au 4 de poser les écrans qui ciblent un maillon faible ou déclenchent les changements voulus, et de communiquer les tendances des intérieurs adverses (recul, sortie haute ou changement).",
+    "pivot": "Demande au 5 de connaître la main forte et les mouvements préférentiels du pivot adverse, et en attaque de lire immédiatement si l'aide côté faible le laisse seul ou libère le périmètre."
+  },
+  "points_observation": [
+    "En analyse vidéo, l'équipe met en pause avant la décision pour juger l'espacement et les options, pas seulement le résultat du tir.",
+    "Avant le match, les joueurs sont capables de citer les trois priorités retenues (main forte, profil tir ou dribble, couverture d'écran).",
+    "En défense, les joueurs orientent les porteurs ciblés sur leur main faible et adaptent leur sortie défensive au profil.",
+    "En attaque, l'équipe exploite dès le début de match les tendances d'aide ou le maillon faible repérés.",
+    "Dès que l'adversaire modifie sa couverture en cours de partie, les porteurs réagissent à ce qu'ils voient plutôt qu'au rapport figé.",
+    "Les joueurs communiquent entre eux sur le terrain ou lors des temps-morts pour signaler les ajustements adverses."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Lors d'une séance vidéo, les joueurs ne commentent que les paniers réussis ou les actions spectaculaires.",
+      "cause": "Ils jugent uniquement le résultat final sans analyser la prise de décision qui précède.",
+      "correction_coach": "Coupe systématiquement la vidéo juste avant le tir ou la passe et demande aux joueurs ce qu'ils voient avant de lancer la suite."
+    },
+    {
+      "erreur": "Le coach donne trop d'informations d'avant-match et les joueurs hésitent sur le terrain.",
+      "cause": "Le rapport contient dix détails secondaires au lieu de trois priorités simples.",
+      "correction_coach": "Limite strictement la fiche d'avant-match à trois repères écrits au tableau : un sur le porteur clé, un sur le shooteur, un sur les écrans."
+    },
+    {
+      "erreur": "L'équipe continue à attaquer comme prévu alors que l'adversaire a changé sa défense sur écran.",
+      "cause": "Les joueurs récitent le plan d'avant-match sans lever la tête pour observer le terrain.",
+      "correction_coach": "À l'entraînement, fais changer discrètement de couverture l'équipe en défense au bout de deux minutes et récompense les premiers joueurs qui l'annoncent."
+    },
+    {
+      "erreur": "Un défenseur serre de trop près un dribbleur faible au tir et se fait déborder à chaque action.",
+      "cause": "Il défend tous les adversaires à la même distance sans tenir compte du profil repéré.",
+      "correction_coach": "Attribue des consignes de distance claires pendant les jeux : un pas de recul sur le dribbleur pur, contact collé et passage au-dessus sur le tireur."
+    }
+  ],
+  "retenir": [
+    "En vidéo, mets en pause avant l'action pour juger la décision et l'espacement, pas le résultat du tir.",
+    "Limite la préparation d'un match à trois clés : main forte, profil de tir et couverture d'écran.",
+    "Utilise l'auto-vidéo pour corriger le jeu sans ballon et la sélection de tir de ton équipe.",
+    "La préparation donne une demi-seconde d'avance, mais les yeux sur le terrain décident toujours en direct.",
+    "Annonce immédiatement à tes partenaires quand l'adversaire change sa défense."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant une séance d'analyse vidéo avec tes joueurs, l'équipe revoit un tir très contesté qui est finalement rentré. Quelle réaction enseignes-tu ?",
+      "options": [
+        "Valider le choix automatiquement puisque le ballon est entré dans le panier",
+        "Ne montrer que des séquences où tous les tirs rentrent pour garder confiance",
+        "Mettre l'image en pause juste avant le tir pour évaluer l'espacement, les aides et les partenaires démarqués",
+        "Compter seulement le nombre total de points marqués sur la vidéo"
+      ],
+      "bonne": 2,
+      "explication": "Juger la décision indépendamment du résultat est la base d'une vraie lecture vidéo : un mauvais tir qui rentre peut masquer un coéquipier totalement ouvert."
+    },
+    {
+      "question": "Ton rapport d'avant-match indiquait que l'équipe adverse recule toujours sur écran porteur, mais dès le deuxième quart-temps elle sort fort en prise à deux. Que dois-tu attendre de tes joueurs ?",
+      "options": [
+        "Qu'ils continuent à jouer pour le tir après dribble prévu avant le match",
+        "Qu'ils fassent confiance à leurs yeux en direct, reculent d'un dribble pour ouvrir la passe au rouleur et préviennent l'équipe",
+        "Qu'ils arrêtent complètement de poser des écrans jusqu'à la fin du match",
+        "Qu'ils forcent le passage entre les deux défenseurs"
+      ],
+      "bonne": 1,
+      "explication": "La préparation sert de point de départ, jamais de règle aveugle : dès que l'adversaire ajuste sa défense, l'adaptation en temps réel prime."
+    },
+    {
+      "question": "Tu veux préparer efficacement une équipe U15 à un adversaire à partir de deux vidéos courtes. Combien d'informations prioritaires leur donnes-tu avant le match ?",
+      "options": [
+        "Une fiche complète avec vingt statistiques et dix systèmes adverses détaillés",
+        "Aucune information pour éviter de les faire réfléchir",
+        "Trois repères clairs et concrets : la main forte clé, le profil tir ou dribble des extérieurs et la couverture d'écran",
+        "Uniquement le classement de l'équipe adverse"
+      ],
+      "bonne": 2,
+      "explication": "Trois priorités concrètes donnent un vrai temps d'avance sans surcharger la mémoire des jeunes joueurs ni freiner leur spontanéité."
+    }
+  ],
+  "indicateurs_match": [
+    "Respect collectif des trois repères de préparation dès le premier quart-temps (main forte fermée, distances adaptées aux profils).",
+    "Vitesse de détection et de communication des joueurs lorsque l'adversaire modifie sa défense en cours de match.",
+    "Qualité des décisions offensives (tirs ouverts après fixation plutôt que tirs forcés), évaluée indépendamment de l'adresse du jour."
+  ],
+  "duree_presentation_min": 12
+}

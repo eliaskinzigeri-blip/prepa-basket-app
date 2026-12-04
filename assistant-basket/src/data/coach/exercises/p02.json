@@ -1,0 +1,366 @@
+[
+  {
+    "id": "p02-e1",
+    "lesson_id": "p02",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Enchaînement de la série Chin sans opposition et passe à rebond",
+    "resume": "À cinq sans défenseur, l'équipe automatise le placement du Princeton, la passe slot-to-slot, l'écran Chin au coude et la passe à rebond.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 5,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, matérialise avec des plots les deux couloirs hauts (slots), les deux ailes, un coin faible et le coude droit. Forme deux groupes de cinq joueurs : un cinq exécute pendant que l'autre observe depuis la ligne médiane. Chaque cinq réalise trois passages sur l'option coupe dans le dos puis trois passages sur l'option sortie à trois points ou main-à-main, avant de tourner et d'échanger avec le groupe en attente.",
+    "deroulement": [
+      {
+        "etape": "Passe slot-to-slot et transmission à l'aile",
+        "duree_min": 3,
+        "description": "1 passe à 2 dans l'autre couloir haut, qui transmet sans dribbler à 3 à l'aile droite pendant que 5 monte du coude."
+      },
+      {
+        "etape": "Écran Chin et passe à rebond au cercle",
+        "duree_min": 4,
+        "description": "2 fait un pas d'appel vers l'extérieur, utilise l'écran dans le dos de 5 et plonge au cercle recevoir une passe à rebond tendue de 3."
+      },
+      {
+        "etape": "Enchaînement DHO au coude (curl et flare)",
+        "duree_min": 3,
+        "description": "Si la coupe est fermée au signal du coach, 3 renverse vers 5 au coude qui vient en main-à-main pour libérer le curl ou le tir en flare."
+      }
+    ],
+    "consignes_coach": [
+      "Zéro dribble entre le couloir haut et l'aile : la passe doit arriver vite et tendue !",
+      "Avant de couper au cercle, plante un vrai pas dehors pour fixer ton défenseur imaginaire.",
+      "Ailier, garde ton dribble intact et claque une passe à rebond ferme vers la main extérieure.",
+      "Coin opposé, reste collé à ta ligne à trois points pour garder la raquette vide !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le ballon circule de 1 à 2 puis à 3 sans aucun dribble intermédiaire.",
+      "L'écran Chin de 5 est posé immobile au bon moment, juste quand 2 lâche la balle.",
+      "La passe à rebond arrive dans la course du coupeur sans le faire ralentir."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur au couloir haut pose un dribble avant de passer à l'aile.",
+      "Le passeur à l'aile envoie une passe lobée au lieu d'une passe à rebond tendue."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 5 à 7 joueurs, garde un cinq sur le terrain et fais tourner les remplaçants à chaque série de deux répétitions.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, forme trois groupes de quatre ou cinq et passe un groupe toutes les deux répétitions."
+    },
+    "variante_plus_facile": "Supprime l'enchaînement DHO final sur les premières séries pour bien ancrer la passe à rebond.",
+    "variante_plus_difficile": "Alterne droite et gauche à chaque passage pour travailler les passes à rebond des deux mains.",
+    "progression": "Une fois le timing maîtrisé à vide, on ajoute deux défenseurs sur le côté du ballon pour déclencher de vraies coupes dans le dos."
+  },
+  {
+    "id": "p02-e2",
+    "lesson_id": "p02",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Fixer dehors et punir dans le dos en 2 contre 2 + passeur",
+    "resume": "Sur un côté du demi-terrain, les binômes lisent le sur-marquage défensif pour attaquer en coupe dans le dos ou s'ouvrir au tir.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, joue sur le côté droit avec un passeur fixe (ou tournant) à l'aile ou au sommet et deux attaquants placés au couloir haut et au coude, opposés à deux défenseurs très actifs sur les lignes de passe. Les autres binômes attendent derrière la ligne médiane et entrent après deux possessions. Zéro dribble autorisé au couloir haut avant la première coupe.",
+    "deroulement": [
+      {
+        "etape": "Fixation et coupe dans le dos sur sur-marquage",
+        "duree_min": 6,
+        "description": "Le défenseur du haut monte couper la ligne de passe : l'attaquant plante un appui vers l'arc puis coupe sèchement dans le dos vers le cercle."
+      },
+      {
+        "etape": "Lecture libre sur défense haute ou basse",
+        "duree_min": 6,
+        "description": "Le défenseur choisit librement de surjouer l'aile (coupe backdoor) ou de protéger la raquette (réception ouverte et tir ou passe au coude)."
+      }
+    ],
+    "consignes_coach": [
+      "Ne pars pas au panier sans avoir d'abord trompé ton défenseur par un appui vers l'extérieur !",
+      "Passeur, ne dribble pas sur place : garde ton ballon vivant et sers la passe à rebond sous le bras !",
+      "Si ton défenseur recule à deux mètres, demande la balle dehors et prends le tir ouvert !"
+    ],
+    "regles_et_score": "Aucun dribble autorisé pour recevoir ou passer (un seul dribble toléré uniquement pour finir au cercle si besoin). Attaque : +2 points pour un panier sur coupe dans le dos servie par passe à rebond, +1 point pour tout autre panier sur tir ouvert. Défense : +2 points pour une interception ou un arrêt défensif.",
+    "criteres_reussite": [
+      "Chaque coupe dans le dos est précédée d'un pas d'appel net vers le périmètre.",
+      "100 % des passes dans le dos sont des passes à rebond tendues.",
+      "Les attaquants ne demandent jamais la balle en reculant vers le milieu du terrain."
+    ],
+    "erreurs_frequentes": [
+      "L'attaquant court en rond derrière son défenseur au lieu de couper en ligne droite vers le cercle.",
+      "Le passeur lance une passe haute par-dessus le bras du défenseur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, joue en 2 contre 2 avec un passeur fixe et une rotation sur l'aile toutes les deux actions.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, ouvre les deux côtés du demi-terrain simultanément (un côté droit, un côté gauche)."
+    },
+    "variante_plus_facile": "Demande aux défenseurs de toujours surjouer la ligne de passe sur les trois premières minutes.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur en aide faible qui force le passeur et le coupeur à trouver le timing exact avant la rotation.",
+    "progression": "On réintègre maintenant l'écran Chin du poste haut dans une situation collective guidée."
+  },
+  {
+    "id": "p02-e3",
+    "lesson_id": "p02",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lecture complète de l'écran Chin face à trois réactions défensives",
+    "resume": "L'équipe s'entraîne à lire l'écran dans le dos au coude selon trois comportements défensifs : poursuite haute, passage dessous ou changement.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, oppose cinq attaquants alignés en Princeton (deux couloirs hauts, aile droite, coin gauche, coude droit) à cinq défenseurs (ou quatre contre quatre sans le coin opposé). Avant chaque série de trois possessions, tu annonces discrètement à la défense du joueur au couloir haut droit sa réaction sur l'écran Chin : passer par-dessus, passer loin dessous ou changer avec le défenseur du pivot. Rotation des rôles toutes les trois actions.",
+    "deroulement": [
+      {
+        "etape": "Réponse au sur-jeu haut : coupe au cercle",
+        "duree_min": 4,
+        "description": "D2 monte fort ou heurte l'écran : 2 coupe droit au cercle pour la passe à rebond de 3."
+      },
+      {
+        "etape": "Réponse au passage dessous : retrait derrière l'arc",
+        "duree_min": 4,
+        "description": "D2 passe sous l'écran de 5 pour protéger la peinture : 2 s'arrête derrière la ligne à 3 points ou part en flare pour recevoir."
+      },
+      {
+        "etape": "Réponse au changement : jeu vers le pivot ou DHO",
+        "duree_min": 4,
+        "description": "D2 et D5 changent sur l'écran : 5 s'ouvre vers le cercle si D2 est plus petit, ou reprend le ballon au coude pour un DHO."
+      }
+    ],
+    "consignes_coach": [
+      "Ne décide pas avant de voir les épaules de ton défenseur : lis sa trajectoire sur l'écran Chin !",
+      "S'il passe dessous, arrête-toi derrière l'arc mains prêtes pour punir au tir !",
+      "Si les deux défenseurs changent sur l'écran, pivot, ouvre vite ta poitrine vers le passeur !",
+      "Ailier, garde ton dribble intact jusqu'à ce que la lecture soit claire !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le coupeur choisit la bonne option (cercle, arc ou ouverture du poseur) dans 4 cas sur 5.",
+      "L'ailier ne pose pas de dribble inutile pendant le développement de l'écran Chin.",
+      "Le joueur au coin faible maintient son écartement pendant toute la séquence."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur plonge quand même dans la raquette alors que son défenseur l'attendait déjà dessous.",
+      "Le poseur d'écran reste statique après un changement défensif au lieu de s'ouvrir vers le ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, supprime le poste du coin gauche et joue en 4 contre 4 côté ballon.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner les remplaçants poste pour poste toutes les trois répétitions."
+    },
+    "variante_plus_facile": "Annonce à voix haute la réaction défensive choisie pour aider l'attaque à anticiper.",
+    "variante_plus_difficile": "Donne liberté totale à la défense de varier sa couverture à chaque action sans prévenir.",
+    "progression": "On passe maintenant à un jeu réduit avec limite stricte de dribbles pour forcer la fluidité Princeton."
+  },
+  {
+    "id": "p02-e4",
+    "lesson_id": "p02",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 Princeton : maximum 1 dribble à la réception",
+    "resume": "En 4 contre 4 demi-terrain, la contrainte de dribble oblige l'équipe à créer ses paniers par passes tendues, coupes dans le dos et DHO.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, forme des équipes de quatre (deux couloirs hauts, une aile, un pivot au coude) qui jouent en quatre contre quatre (si dix joueurs ou plus, les deux ou quatre joueurs suivants forment une troisième équipe qui entre à chaque stop ou panier encaissé). Chaque joueur extérieur est limité à un seul dribble maximum par réception (sauf finition directe vers le cercle) et le pivot dispose du DHO au coude.",
+    "deroulement": [
+      {
+        "etape": "Manche 1 : série Chin et coupes dans le dos",
+        "duree_min": 7,
+        "description": "Chaque possession démarre par slot-to-slot vers l'aile puis l'écran Chin, avec une horloge de 16 secondes."
+      },
+      {
+        "etape": "Manche 2 : enchaînement libre avec DHO et flare",
+        "duree_min": 7,
+        "description": "Si la première coupe est fermée, la balle revient au coude pour un main-à-main en dribble ou un écran d'écartement côté faible."
+      }
+    ],
+    "consignes_coach": [
+      "Un dribble maximum dehors : dès que tu reçois, regarde d'abord les coupes devant toi !",
+      "Si la défense te refuse la passe à l'aile, ne reste pas figé : coupe dans le dos tout de suite !",
+      "Pivot au coude, dès que personne n'a pu couper, viens jouer le main-à-main avec ton arrière !"
+    ],
+    "regles_et_score": "Maximum 1 dribble par réception extérieure et horloge à 16 secondes. Attaque : +2 points pour un panier sur coupe dans le dos servie à rebond ou sur tir ouvert après écran flare/DHO, +1 point pour tout autre panier marqué, perte de balle immédiate au 2e dribble extérieur. Défense : +2 points par interception, violation forcée ou arrêt défensif.",
+    "criteres_reussite": [
+      "Zéro violation de la règle du dribble maximum durant la seconde moitié de l'exercice.",
+      "Le ballon change de côté ou passe par le coude sur la majorité des possessions.",
+      "Les joueurs sans ballon bougent dès que la balle quitte les mains du passeur."
+    ],
+    "erreurs_frequentes": [
+      "Un joueur pose deux dribbles par automatisme dès qu'il reçoit au couloir haut.",
+      "Après un écran Chin bloqué, les quatre joueurs s'arrêtent de bouger au lieu d'enchaîner vers le coude."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 continu en inversant attaque et défense toutes les trois possessions.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner trois équipes de quatre par séries de deux possessions gagnantes."
+    },
+    "variante_plus_facile": "Autorise deux dribbles sur réception pour les U13 lors de la première manche.",
+    "variante_plus_difficile": "Interdis tout dribble extérieur (0 dribble, passes et coupes uniquement sauf pour le DHO du pivot).",
+    "progression": "On retrouve maintenant le 5 contre 5 complet avec les deux coins occupés face à une défense agressive."
+  },
+  {
+    "id": "p02-e5",
+    "lesson_id": "p02",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 Princeton face à une défense qui ferme les lignes de passe",
+    "resume": "En 5 contre 5 demi-terrain, l'attaque punit une défense agressive sur les lignes de passe grâce à la série Chin et aux enchaînements au coude.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq s'opposent par blocs de quatre possessions offensives chacune (rotations des remplaçants toutes les deux possessions si plus de dix joueurs). La défense a pour consigne d'être très agressive en fermant les passes vers les ailes et les couloirs hauts. L'attaque démarre chaque possession dans l'alignement Princeton 4-out / 1-in avec une horloge de 18 secondes.",
+    "deroulement": [
+      {
+        "etape": "Mise en jeu du bloc offensif sur série Chin",
+        "duree_min": 8,
+        "description": "L'attaque doit ouvrir la possession soit par la passe vers l'aile et l'écran Chin, soit directement par la coupe backdoor si l'aile est fermée."
+      },
+      {
+        "etape": "Enchaînement libre jusqu'au tir en fin de possession",
+        "duree_min": 8,
+        "description": "Si la série Chin est bien contenue, les cinq enchaînent DHO au coude, flare côté opposé et rebond offensif."
+      }
+    ],
+    "consignes_coach": [
+      "Si la passe à l'aile est fermée, n'insistez pas : l'ailier coupe dans le dos sur-le-champ !",
+      "Gardez la raquette vide : celui qui coupe et ne reçoit pas sort tout de suite vers le coin opposé !",
+      "Moins de dribbles, faites voyager le ballon d'un côté à l'autre pour fatiguer leur agressivité !"
+    ],
+    "regles_et_score": "Horloge à 18 secondes ; un joueur extérieur ne peut pas dribbler plus de 2 fois de suite sans passer ou attaquer le cercle. Attaque : +2 points pour un panier sur coupe dans le dos servie à rebond ou sur écran Chin/flare, +1 point pour tout autre panier. Défense : +2 points pour une interception ou un stop défensif.",
+    "criteres_reussite": [
+      "Lorsque la passe à l'aile est contestée, l'ailier coupe dans le dos dans la seconde sans forcer la réception au large.",
+      "Le joueur ayant coupé sans recevoir libère immédiatement la raquette vers le coin faible.",
+      "Au moins 70 % des possessions produisent un tir dans la raquette ou un tir extérieur équilibré."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur qui n'a pas reçu reste planté dans la raquette et bloque l'espace pour le suivant.",
+      "Le meneur force un un-contre-un au sommet quand l'aile est fermée au lieu d'attendre la coupe backdoor."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en supprimant le poste du coin faible.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants par vagues toutes les deux possessions."
+    },
+    "variante_plus_facile": "Accorde 24 secondes à l'horloge des tirs et autorise le porteur au sommet à appeler vocalement le déclenchement.",
+    "variante_plus_difficile": "Impose qu'aucun panier à l'extérieur de la raquette ne compte s'il n'est pas précédé d'au moins trois passes ou d'un DHO.",
+    "progression": "On transfère maintenant tout le système Princeton dans un match à thème 5 contre 5 tout terrain."
+  },
+  {
+    "id": "p02-e6",
+    "lesson_id": "p02",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir l'agressivité façon Princeton",
+    "resume": "En match 5 contre 5 tout terrain, les équipes jouent l'attaque placée en alignement Princeton et sont bonifiées pour chaque coupe dans le dos et lecture Chin.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq s'affrontent sur deux mi-temps de dix minutes (rotations toutes les trois minutes si l'effectif dépasse dix joueurs). Si une équipe ne marque pas en transition directe, elle doit se placer en alignement Princeton (deux couloirs hauts, deux ailes/coins, un poste au coude). La défense est encouragée à contester fortement les lignes de passe en zone avant pour multiplier les lectures de coupes dans le dos.",
+    "deroulement": [
+      {
+        "etape": "Première mi-temps : installation systématique en attaque placée",
+        "duree_min": 10,
+        "description": "Chaque attaque placée démarre par la passe slot-to-slot ou une entrée au coude, avec bonus sur les coupes backdoor et écrans Chin."
+      },
+      {
+        "etape": "Deuxième mi-temps : lecture libre et pression de fin de match",
+        "duree_min": 10,
+        "description": "Les équipes enchaînent transition et Princeton placé à pleine vitesse en conservant la discipline de dribble et d'espacement."
+      }
+    ],
+    "consignes_coach": [
+      "Sur attaque placée, tout le monde dans ses cinq repères en deux secondes : deux slots, deux coins/ailes, un coude !",
+      "Plus ils montent sur vous, plus vous les battez dans le dos avec la passe à rebond !",
+      "Pas de dribbles sur place : passe, fixe et coupe !",
+      "Dès le tir, équilibrez le repli et le rebond !"
+    ],
+    "regles_et_score": "Score normal de match (2 points / 3 points / lancers francs). Bonus liés au thème : +2 points bonus pour chaque panier marqué directement sur une coupe dans le dos servie par passe à rebond, ou sur une lecture réussie de l'écran Chin (coupe au cercle ou tir après flare/DHO) ; -1 point si un attaquant pose plus de quatre dribbles statiques sur le périmètre sans passe ni attaque du cercle.",
+    "criteres_reussite": [
+      "Les joueurs se mettent en place rapidement dans l'alignement 4-out / 1-in sur chaque attaque placée.",
+      "Au moins quatre paniers dans le match proviennent de coupes dans le dos ou de lectures Chin/DHO.",
+      "La circulation de balle reste fluide sans phase d'isolation prolongée."
+    ],
+    "erreurs_frequentes": [
+      "Dans la fatigue du match, les joueurs oublient de dégager la raquette et restent dans les couloirs de coupe.",
+      "Les passeurs hésitent à tenter la passe à rebond tendue alors que le coupeur est déjà passé dans le dos."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 tout terrain en gardant les deux couloirs hauts, une aile et le poste au coude.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les trois minutes et demande au banc de repérer les défenseurs qui surjouent."
+    },
+    "variante_plus_facile": "Supprime la pénalité de -1 point sur le dribble et autorise la transition libre sans pause.",
+    "variante_plus_difficile": "Impose en attaque placée que le ballon passe au moins une fois par le coude ou par l'aile avant tout tir extérieur.",
+    "progression": "En match officiel, utilise la série Chin dès que tu repères une équipe adverse qui conteste agressivement toutes les lignes de passe."
+  }
+]

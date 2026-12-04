@@ -1,0 +1,131 @@
+{
+  "id": "p27",
+  "level": "pro",
+  "theme": "Gestion de match",
+  "title": "Fin de match : gérer les deux dernières minutes avec l'équipe",
+  "resume": "Tu prépares toute l'équipe à lire l'écart, le chronomètre et les règles de fin de match pour exécuter le deux pour un, les remises en jeu après temps-mort et les fautes tactiques.",
+  "objectif_equipe": "Sur 5c5 chronométré avec score imposé dans les deux dernières minutes, l'équipe adapte son tempo (deux pour un, attaque rapide ou protection de balle), exécute des remises en jeu ligne de fond et ligne de touche sans violation des 5 secondes, et applique la consigne défensive liée à l'écart sans faute antisportive ni faute sur tir à trois points.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Les deux dernières minutes d'un match serré se gagnent souvent par la lucidité collective plutôt que par l'exploit individuel. Pour toi, coach, l'enjeu est de préparer toute l'équipe à lire ensemble le tableau d'affichage : écart au score, chronomètre de match, horloge des vingt-quatre secondes, fautes d'équipe et temps-morts restants. Tu dois d'abord maîtriser les règles des deux dernières minutes : deux temps-morts maximum au quatrième quart-temps, un seul par prolongation, et la possibilité d'avancer la remise en jeu en zone avant après temps-mort avec quatorze secondes si l'horloge en affichait quatorze ou plus. Ensuite, tes cinq joueurs doivent connaître les scénarios types — deux pour un, remise en jeu avec leurre, faute tactique propre — pour décider sans paniquer."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe des mises en situation chronométrées en 5c5 demi-terrain ou tout-terrain où tu annonces avant chaque possession le score et le temps restant. Commence à trente-deux secondes de la fin pour travailler le deux pour un : l'équipe doit déclencher un bon tir avant vingt-cinq secondes afin d'obtenir une dernière possession. Travaille ensuite deux remises en jeu simples après temps-mort — une ligne de touche en zone avant et une ligne de fond — en utilisant un tireur comme leurre pour libérer un partenaire sous le cercle. Termine par des fins à trois secondes ou moins avec tir direct en réception, et par la gestion défensive à plus trois ou plus un."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, observe d'abord si tes joueurs lèvent les yeux vers le tableau ou s'ils jouent comme en milieu de premier quart-temps. En avance au score, vérifie qu'ils protègent le ballon, évitent les tirs forcés trop tôt et verrouillent chaque écran de retard au rebond. Sur les remises en jeu après temps-mort, contrôle le décompte des cinq secondes et la sincérité de la course du leurre : s'il trottine, la défense ne le suit pas. En défense à plus trois sous six secondes, si tu as ordonné de faire faute au sol, vérifie que le joueur joue clairement le ballon sur le dribble sans toucher un geste de tir."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Répète ces situations à l'entraînement pour qu'elles deviennent familières avant le premier match serré. Donne des repères simples à retenir selon l'écart : « à plus trois, jamais de faute sur un tir » ; « à trente-deux secondes, tire tôt pour rejouer deux fois » ; « sous trois secondes, pas de dribble, tir direct ». Pour les remises en jeu, responsabilise tout le monde avec une phrase courte : « même si tu es le leurre, ton sprint offre le panier de la gagne ». Rappelle enfin la règle de sécurité en défense : pas de faute par derrière en transition, et toujours un écran de retard avant de célébrer."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "À 32 secondes de la fin, 1 pousse vite en tête pour jouer le deux pour un et trouve 2 à l'aile droite qui déclenche un bon tir autour de 25 secondes pendant que 3, 4 et 5 assurent l'équilibre.",
+      "defense": "D1 et D2 tentent de contenir la montée rapide sans faire de faute ; D3, D4 et D5 ferment la raquette et se préparent au rebond défensif.",
+      "regard_du_coach": "La prise de tir intervient avant 24 secondes restantes pour garantir une ultime possession après celle de l'adversaire, sans tir forcé déséquilibré."
+    },
+    {
+      "temps": "2",
+      "attaque": "Après temps-mort en zone avant (14 secondes à l'horloge des tirs), 3 remet en touche ou ligne de fond. 2 court vite en leurre vers l'aile opposée pour attirer les aides pendant que 5 coupe au cercle derrière l'écran de 4.",
+      "defense": "D2 suit la course vive de 2, D5 accroche l'écran de 4 et D3 gêne la passe de remise en jeu.",
+      "regard_du_coach": "La course de 2 est à pleine vitesse pour tromper D2 et D5, et 3 passe avant la limite des cinq secondes."
+    },
+    {
+      "temps": "3",
+      "attaque": "En situation inverse à -3 à 6 secondes de la fin, l'attaque remet en jeu en zone avant avec 2 et 1 prêts à déclencher vite à trois points.",
+      "defense": "Menant de +3 sous consigne de faute au sol, D2 attend l'entrée de la balle et commet une faute simple sur le premier dribble en jouant clairement le ballon, jamais avant la remise ni pendant un geste de tir.",
+      "regard_du_coach": "Aucun contact dans le dos ni sur les bras d'un tireur : la faute est sifflée faute personnelle simple au sol, puis les cinq défenseurs préparent l'écran de retard sur les lancers."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de garder les yeux sur le chrono de match et les 24 secondes, de déclencher le deux pour un entre 30 et 35 secondes, de protéger la balle en avance au score et de réussir ses remises en jeu sous pression.",
+    "arriere": "Demande au 2 de jouer avec sang-froid les sorties d'écrans sur remise en jeu ou de servir de leurre à pleine vitesse, d'être prêt à tirer aux lancers francs et, à +3 sur consigne, de faire faute au sol en jouant le ballon.",
+    "ailier": "Demande au 3 de poser des écrans décisifs sur les remises en jeu ligne de fond ou ligne de touche, d'être souvent le passeur fiable des remises et de verrouiller son écran de retard final.",
+    "ailier_fort": "Demande au 4 de communiquer les écrans et changements défensifs dans les dernières secondes, d'aider au démarquage sur remise en jeu sous pression et de sécuriser le rebond défensif sans faute.",
+    "pivot": "Demande au 5 de profiter des courses de leurre pour plonger fort au cercle sur remise en jeu, de poser des écrans solides pour libérer les tireurs et de protéger l'anneau verticalement à +1 ou +2."
+  },
+  "points_observation": [
+    "Les cinq joueurs connaissent l'écart exact, le temps restant et la situation de pénalité d'équipe.",
+    "Entre 30 et 35 secondes restantes, le porteur déclenche tôt une attaque propre pour sécuriser le deux pour un.",
+    "Sur remise en jeu après temps-mort, le ballon entre en moins de 5 secondes avec un leurre crédible.",
+    "Sous 3 secondes restantes, l'équipe cherche un tir en réception direct sans système long ni dribble inutile.",
+    "À +3 sous consigne de faute au sol, la faute est commise sur le premier dribble en jouant le ballon, jamais sur geste de tir.",
+    "À +1 ou +2, les défenseurs contestent sans faute et verrouillent tous les cinq le rebond défensif."
+  ],
+  "erreurs": [
+    {
+      "erreur": "À +3 points, un défenseur hésite puis touche les bras du tireur pendant son tir à trois points.",
+      "cause": "Il n'a pas suivi clairement la consigne du temps-mort ou a attendu trop tard avant d'intervenir.",
+      "correction_coach": "Clarifie une seule consigne avant chaque fin à +3 (« on conteste sans faute » ou « faute au premier dribble ») et répète le geste propre au sol."
+    },
+    {
+      "erreur": "En menant au score dans la dernière minute, un attaquant prend un tir précipité à dix secondes de la fin des 24 secondes.",
+      "cause": "Il ne lit pas le chronomètre et offre une possession gratuite à l'adversaire.",
+      "correction_coach": "Fais annoncer à voix haute par le banc et le meneur « on mène, on joue jusqu'à cinq secondes ! » lors des exercices chronométrés."
+    },
+    {
+      "erreur": "Un défenseur coupe une contre-attaque par derrière sans jouer le ballon, provoquant une faute antisportive.",
+      "cause": "Il veut arrêter le chrono par réflexe au lieu de rester face au porteur.",
+      "correction_coach": "Rappelle la règle : toute faute par derrière sans action vers le ballon coûte deux lancers et la possession ; apprends à couper devant et à viser la balle."
+    },
+    {
+      "erreur": "Sous trois secondes restantes, le receveur pose un dribble ou hésite et laisse sonner le buzzer.",
+      "cause": "Il veut se créer un meilleur tir au lieu de déclencher directement en réception.",
+      "correction_coach": "Mets en place des séquences chronométrées à 2,5 secondes où tout dribble après réception annule automatiquement le panier."
+    }
+  ],
+  "retenir": [
+    "En FIBA, deux temps-morts maximum dans les deux dernières minutes du 4e quart-temps et un par prolongation.",
+    "Après temps-mort à deux minutes ou moins, choisis la remise en jeu en zone avant (14 s si >= 14 s au chrono).",
+    "Cherche le deux pour un entre 30 et 35 secondes pour garder la dernière possession.",
+    "Sous trois secondes, joue un tir en réception direct sans système long.",
+    "À +3, suis la consigne coach : jamais de faute sur un geste de tir ni de faute par derrière."
+  ],
+  "quiz": [
+    {
+      "question": "À 1 minute 30 de la fin du 4e quart-temps, ton équipe encaisse un panier et tu demandes un temps-mort (ton premier des deux dernières minutes). Tu choisis la remise en jeu en zone avant alors qu'il restait 24 secondes à l'horloge des tirs. Combien de secondes auras-tu pour tirer ?",
+      "options": [
+        "24 secondes complètes",
+        "14 secondes",
+        "8 secondes",
+        "10 secondes"
+      ],
+      "bonne": 1,
+      "explication": "En règle FIBA dans les deux dernières minutes, lorsque l'entraîneur choisit la remise en jeu en zone avant après un temps-mort alors qu'il restait 14 secondes ou plus, l'horloge des tirs repart à 14 secondes."
+    },
+    {
+      "question": "Il reste 33 secondes au chronomètre de match et ton équipe est à égalité avec une horloge de 24 secondes. Quel objectif collectif fixes-tu à ton meneur ?",
+      "options": [
+        "Attendre les 5 dernières secondes des 24 secondes pour tirer",
+        "Chercher un bon tir tôt autour de 25-26 secondes restantes pour garantir une dernière possession ensuite (deux pour un)",
+        "Rendre volontairement la balle à l'adversaire",
+        "Prendre un tir du milieu de terrain au bout de deux secondes"
+      ],
+      "bonne": 1,
+      "explication": "En prenant un tir propre et rapide vers 25-26 secondes restantes, même si l'adversaire utilise toute son horloge de 24 secondes, il restera du temps pour une ultime possession."
+    },
+    {
+      "question": "À +3 points et 5 secondes restantes, tu demandes à tes joueurs de faire faute au sol avant le tir à trois points. Quelle faute doit être absolument évitée ?",
+      "options": [
+        "Une faute personnelle sur le premier dribble en visant le ballon",
+        "Une faute sur un début de geste de tir à trois points ou une faute par derrière sans jouer le ballon",
+        "Une faute commise deux secondes après la remise en jeu",
+        "Une faute commise par l'arrière sur le porteur face à lui"
+      ],
+      "bonne": 1,
+      "explication": "Toucher un tireur pendant son geste offre trois lancers francs (et un risque de jeu à 4 points), et une faute sans jouer le ballon ou par derrière expose à une faute antisportive avec lancers plus possession."
+    }
+  ],
+  "indicateurs_match": [
+    "Respect des consignes liées à l'écart et au chrono lors des deux dernières minutes (deux pour un, gestion de l'avance, tir sous 3 secondes).",
+    "Absence de violation des 5 secondes et qualité des démarquages sur remises en jeu après temps-mort.",
+    "Zéro faute sur tir à trois points ou faute antisportive tactique lors des séquences défensives finales."
+  ],
+  "duree_presentation_min": 12
+}

@@ -1,0 +1,393 @@
+[
+  {
+    "id": "p19-e1",
+    "lesson_id": "p19",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Vendre l'écran puis fuir sans contact : ghost screen et slip",
+    "resume": "Automatiser l'approche réaliste vers le porteur puis le changement brutal de direction vers l'arc ou vers le cercle sans commettre d'écran mobile.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme des groupes de trois ou quatre joueurs sur l'aile droite et l'aile gauche (ou en file depuis les deux ailes vers le sommet). Place un plot jaune au sommet pour matérialiser l'épaule du défenseur sur porteur à ne jamais heurter. Un porteur tient le ballon en pointe, un poseur démarre de l'aile et un défenseur passif puis semi-actif se place devant le porteur. Rotation des rôles toutes les trois répétitions.",
+    "deroulement": [
+      {
+        "etape": "Approche réaliste et arrêt avant plot",
+        "duree_min": 3,
+        "description": "Le poseur sprinte avec la posture d'un vrai écran jusqu'à un demi-mètre du plot puis explose à l'opposé vers l'arc en ghost screen sans toucher le plot."
+      },
+      {
+        "etape": "Décrochage anticipé vers le cercle",
+        "duree_min": 4,
+        "description": "Le poseur approche à pleine vitesse, pivote tôt les épaules vers le porteur avant le plot et plonge en slip dans la raquette pour finir."
+      },
+      {
+        "etape": "Lecture du signal du coach",
+        "duree_min": 3,
+        "description": "Au dernier mètre avant le plot, le défenseur du poseur monte haut (signal du slip) ou reste bas (signal du ghost screen), et le duo exécute la réponse juste."
+      }
+    ],
+    "consignes_coach": [
+      "« Approche avec la vraie posture d'écran : ne freine pas à deux mètres ! »",
+      "« Zéro contact en mouvement avec le plot ou le défenseur : fuis juste avant ! »",
+      "« Sur le ghost screen, ressors mains prêtes face au ballon derrière la ligne à 3 points ! »",
+      "« Porteur, pousse ton dribble de deux pas vers l'axe pour menacer le panier pendant qu'il fuit ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Huit approches sur dix atteignent la zone d'un mètre autour du plot à vitesse réaliste.",
+      "Zéro contact en mouvement sifflé comme écran mobile.",
+      "Le porteur délivre la passe tendue dans le tempo de la sortie ou du slip quatre fois sur cinq."
+    ],
+    "erreurs_frequentes": [
+      "Trottiner mollement et fuir trop loin du porteur.",
+      "Toucher le plot ou le défenseur en tournant déjà les épaules vers l'aile."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, un seul groupe alterne côté droit et côté gauche en continu.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, utilise les deux demi-terrains simultanément."
+    },
+    "variante_plus_facile": "Annonce le choix (ghost ou slip) avant le départ pour isoler uniquement la qualité des appuis.",
+    "variante_plus_difficile": "Ajoute le défenseur actif du poseur qui sprinte sur le fantôme pour obliger le porteur à attaquer l'axe s'ils suivent.",
+    "progression": "Passe à l'opposition réelle à deux contre deux sur les défenses qui changent."
+  },
+  {
+    "id": "p19-e2",
+    "lesson_id": "p19",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2 contre 2 : piéger le changement défensif au sommet",
+    "resume": "Exploiter en deux contre deux les défenses qui changent ou sortent haut sur les écrans porteurs en choisissant entre ghost screen, slip et attaque directe.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme des paires qui jouent en deux contre deux dans l'axe et sur les ailes (les autres paires attendent derrière la ligne médiane et entrent après chaque séquence). Les deux défenseurs doivent défendre activement chaque écran porteur soit en changeant tôt (switch), soit en sortant fort à deux sur le porteur (hedge). Le poseur n'a le droit ni de rester immobile pour un écran classique, ni de bousculer : il joue uniquement en ghost screen ou en slip.",
+    "deroulement": [
+      {
+        "etape": "Calage sur changement défensif annoncé",
+        "duree_min": 4,
+        "description": "Les défenseurs doivent annoncer « Switch ! » dès l'approche : le poseur lit l'échange et déclenche un ghost screen à 3 points ou un slip au cercle."
+      },
+      {
+        "etape": "Lecture libre switch ou sortie haute",
+        "duree_min": 4,
+        "description": "Les défenseurs choisissent librement entre changer, sortir haut sur le porteur ou le suivre ; le porteur garde son dribble menaçant."
+      },
+      {
+        "etape": "Sanction de la reprise défensive",
+        "duree_min": 4,
+        "description": "Si le fantôme reçoit à 3 points et que son défenseur sprinte pour récupérer, il attaque aussitôt la sortie défensive en un dribble."
+      }
+    ],
+    "consignes_coach": [
+      "« Si le défenseur monte anticiper le changement, pivote tôt en slip vers le cercle ! »",
+      "« Si les deux défenseurs hésitent ou restent sur le porteur, fuis vite derrière l'arc ! »",
+      "« Porteur, si les deux suivent le fantôme, plonge tout droit vers la raquette ! »",
+      "« Aucun contact en course sur l'écran : reste propre pour éviter la faute offensive ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +1 point bonus si le panier vient d'un ghost screen ouvert à 3 points, d'un slip servi directement dans la raquette ou d'une pénétration dans l'axe après hésitation des deux défenseurs. 1 point pour la défense sur arrêt défensif ou écran mobile provoqué. Manche en 8 points.",
+    "criteres_reussite": [
+      "Aucune faute offensive d'écran mobile sur l'ensemble de la manche.",
+      "Le duo lit correctement la réaction défensive trois fois sur quatre.",
+      "Le porteur attaque l'espace si les deux défenseurs suivent le poseur fantôme."
+    ],
+    "erreurs_frequentes": [
+      "Arrêter le dribble au sommet avant que le poseur ait fini son mouvement.",
+      "Faire le même choix (toujours ghost ou toujours slip) sans regarder la hauteur du défenseur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, trois paires tournent en gagnant-reste-sur-le-terrain pendant toute la durée de l'exercice.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, utilise les deux demi-terrains avec deux jeux parallèles."
+    },
+    "variante_plus_facile": "Limite le jeu à une approche depuis l'aile droite avec un porteur fixe au sommet pour répéter les mêmes repères.",
+    "variante_plus_difficile": "Autorise un maximum de quatre dribbles au total pour le duo afin de forcer une exécution rapide.",
+    "progression": "Ajoute un défenseur d'aide et un tireur dans le coin pour traiter la lecture à trois contre trois."
+  },
+  {
+    "id": "p19-e3",
+    "lesson_id": "p19",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3 contre 3 : ghost, slip et lecture de l'aide au coin",
+    "resume": "Coordonner le porteur, le poseur fantôme et le troisième joueur au coin pour punir toute rotation défensive après un slip ou un ghost screen.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 9,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place trois attaquants : un porteur au sommet, un poseur à l'aile droite et un tireur immobile dans le coin droit (ou gauche). Les trois défenseurs jouent activement : les deux du haut tentent un pré-changement ou une sortie haute sur l'écran, tandis que le défenseur du coin doit venir protéger le cercle si le slip plonge. Les trios tournent toutes les deux actions.",
+    "deroulement": [
+      {
+        "etape": "Lecture du slip et aide du coin",
+        "duree_min": 4,
+        "description": "Le poseur vend l'écran puis déclenche un slip vers le cercle : s'il reçoit, il finit si le coin reste collé, ou ressort dans le coin si le troisième défenseur aide."
+      },
+      {
+        "etape": "Lecture du ghost screen et pénétration",
+        "duree_min": 4,
+        "description": "Si les deux défenseurs s'échangent trop bas, le poseur fuit en ghost screen à l'aile opposée et le porteur lit entre tir ouvert du fantôme ou pénétration dans l'axe."
+      },
+      {
+        "etape": "Enchaînement avec sortie sur le coin",
+        "duree_min": 4,
+        "description": "Si la balle ressort dans le coin, le trio continue à jouer librement jusqu'au tir."
+      }
+    ],
+    "consignes_coach": [
+      "« Joueur dans le coin, reste scotché derrière l'arc pour obliger le troisième défenseur à faire un long trajet ! »",
+      "« Poseur sur le slip, attrape la passe dans la raquette en regardant tout de suite le défenseur du coin ! »",
+      "« Porteur, si les deux défenseurs du haut partent avec le fantôme, fonce dans la peinture et fixe le coin ! »",
+      "« Zéro contact en mouvement sur la fuite ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le joueur du coin maintient son écart derrière la ligne à 3 points pendant toute la séquence d'écran.",
+      "Le slip reçoit la balle ou libère le porteur quatre fois sur cinq lorsque la défense sort haut.",
+      "La passe ressortie vers le coin est effectuée dès que l'aide défensive ferme la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur du coin coupe vers la raquette au moment du slip et amène son défenseur sur le coupeur.",
+      "Le coupeur sur le slip force son tir contre le défenseur d'aide au lieu de servir le coin grand ouvert."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, inverse attaque et défense toutes les trois séquences.",
+      "plus_de_joueurs": "Avec neuf à quinze joueurs, fais tourner des trios en continu sur un ou deux paniers."
+    },
+    "variante_plus_facile": "Annonce avant l'action si le poseur doit jouer ghost screen ou slip afin de concentrer l'attention sur la passe suivante.",
+    "variante_plus_difficile": "Place le troisième attaquant à l'aile opposée pour allonger les passes et imposer une lecture en mouvement.",
+    "progression": "Passe à quatre contre quatre contre une défense agressive qui alterne sortie haute et changement défensif."
+  },
+  {
+    "id": "p19-e4",
+    "lesson_id": "p19",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : sanctionner la sortie haute (hedge) et le pre-switch",
+    "resume": "Enchaîner à quatre contre quatre les faux écrans entre extérieurs et les décrochages intérieurs pour punir les défenses agressives sur écran.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, quatre attaquants (meneur, arrière, ailier et pivot) affrontent quatre défenseurs (si plus de huit joueurs, rotation d'un joueur ou d'une équipe toutes les deux actions). Les défenseurs ont pour consigne stricte de défendre tous les écrans porteurs par une sortie haute agressive (hedge) ou un changement anticipé (pre-switch). L'attaque exploite l'espacement à trois tireurs autour du porteur pour punir par ghost screen ou slip.",
+    "deroulement": [
+      {
+        "etape": "Mise en place des cibles d'attaque",
+        "duree_min": 2,
+        "description": "L'attaque installe deux joueurs aux coins et deux joueurs au large prêts à déclencher le premier écran ou faux écran."
+      },
+      {
+        "etape": "Jeu contraint sur le premier écran",
+        "duree_min": 6,
+        "description": "L'attaque lance dans les cinq premières secondes un écran arrière-meneur en ghost screen ou un écran du pivot en slip."
+      },
+      {
+        "etape": "Enchaînement sur deuxième action",
+        "duree_min": 6,
+        "description": "Si le premier faux écran n'ouvre pas le tir, le porteur renverse et le deuxième côté enchaîne immédiatement un nouvel écran ou décrochage."
+      }
+    ],
+    "consignes_coach": [
+      "« Dès que l'intérieur adverse sort haut en hedge, pivot, pivote en slip droit vers le cercle ! »",
+      "« Arrière, si tu vois qu'ils veulent changer avant l'écran, fuis à 3 points au dernier dixième de seconde ! »",
+      "« Gardez les deux coins occupés pendant toute l'action pour étirer les aides ! »",
+      "« Porteur, ne recule pas de quatre mètres : reste menaçant vers le panier ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si le tir ou la passe décisive vient directement d'un ghost screen (fuite à 3 points avant contact) ou d'un slip (plongée vers la raquette sur sortie haute ou pré-changement). 2 points pour la défense si elle stoppe l'action ou provoque une faute d'écran mobile. Manche en 12 points.",
+    "criteres_reussite": [
+      "L'attaque produit au moins un avantage clair (tir ouvert à 3 points ou passe dans la raquette) sur trois possessions sur quatre.",
+      "Les poseurs distinguent clairement la fuite extérieure sur hésitation et le slip sur sortie haute.",
+      "Les coins restent écartés sur chaque action."
+    ],
+    "erreurs_frequentes": [
+      "Poser systématiquement un vrai écran solide et subir la prise à deux haute au lieu de décrocher avant contact.",
+      "Oublier de renverser quand la défense a réussi à contenir le premier faux écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, inverse attaque et défense toutes les quatre séquences.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner trois groupes de quatre joueurs toutes les deux actions."
+    },
+    "variante_plus_facile": "Annonce aux défenseurs d'utiliser uniquement le changement défensif pendant les six premières minutes.",
+    "variante_plus_difficile": "Impose un maximum de douze secondes par possession pour accélérer le premier déclenchement.",
+    "progression": "Passe au cinq contre cinq avec liberté tactique entre vrai écran, ghost screen et slip."
+  },
+  {
+    "id": "p19-e5",
+    "lesson_id": "p19",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : alternance vrai écran, ghost et slip contre switch",
+    "resume": "Décider à cinq contre cinq entre poser un vrai écran ou déclencher un faux écran fantôme ou un slip selon la défense rencontrée.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq joueurs s'affrontent sur des séries de cinq possessions (avec deux à cinq remplaçants qui entrent à chaque changement de série). Sur chaque série, la défense reçoit du coach une consigne secrète parmi deux options : tout changer sur les écrans (switch all), ou défendre haut avec sortie agressive (hedge). L'attaque lit la défense sur le premier écran et enchaîne vrai écran, ghost screen et slip.",
+    "deroulement": [
+      {
+        "etape": "Lecture sur la première action",
+        "duree_min": 2,
+        "description": "Le coach rappelle comment reconnaître dès le premier écran si la défense change tout ou sort haut."
+      },
+      {
+        "etape": "Séries à défense secrète",
+        "duree_min": 8,
+        "description": "Les attaquants déclenchent un écran garde-à-garde ou intérieur-meneur et adaptent leur réponse sans perdre de temps à l'horloge."
+      },
+      {
+        "etape": "Enchaînement continu après écran fantôme",
+        "duree_min": 6,
+        "description": "Si le ghost screen ouvre un tir contesté, le receveur attaque la reprise défensive et joue un nouveau slip avec le poste bas."
+      }
+    ],
+    "consignes_coach": [
+      "« Arrière ou ailier, vends l'écran jusqu'à l'épaule du défenseur puis fuis selon leur annonce ! »",
+      "« S'ils changent tout, punissez par le slip dans le dos ou par l'attaque du mismatch après le fantôme ! »",
+      "« Les trois joueurs qui ne participent pas à l'écran gardent les couloirs propres aux coins et à l'aile ! »",
+      "« Porteur, reste menaçant en dribble au moins deux pas après la fuite ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si l'équipe marque directement sur ghost screen, slip ou pénétration dans l'axe créée par le faux écran sans aucune faute offensive. 2 points pour la défense si elle stoppe la possession ou force une faute d'écran mobile. Manche en 14 points.",
+    "criteres_reussite": [
+      "L'équipe identifie le système défensif (switch ou hedge) dès la première possession de la série.",
+      "Aucun joueur ne commet de faute offensive sur les faux écrans.",
+      "Au moins la moitié des paniers proviennent d'un avantage pris sur ghost screen ou slip."
+    ],
+    "erreurs_frequentes": [
+      "Déclencher un ghost screen quand la défense reste très bas en retrait au lieu de profiter d'un vrai écran ou d'un tir ouvert.",
+      "Laisser le porteur s'arrêter en tête de raquette sans attaquer l'espace laissé libre."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, garde deux cinq fixes et inverse les rôles toutes les cinq possessions.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais entrer deux à trois remplaçants à la fin de chaque série."
+    },
+    "variante_plus_facile": "Annonce le choix défensif (switch ou hedge) avant la série pour aider l'attaque à anticiper.",
+    "variante_plus_difficile": "Autorise la défense à changer de stratégie d'une possession à l'autre dans la même série.",
+    "progression": "Prépare le match complet tout-terrain avec validation en situation réelle."
+  },
+  {
+    "id": "p19-e6",
+    "lesson_id": "p19",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : piéger les écrans en 5 contre 5",
+    "resume": "Appliquer en match tout-terrain les faux écrans fantômes et les décrochages avant contact face à des défenses qui changent ou sortent haut.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier (ou demi-terrain si besoin), deux équipes de cinq joueurs s'affrontent sur deux périodes de huit minutes (rotations libres toutes les deux minutes si douze à quinze joueurs). En défense, chaque équipe doit changer sur au moins la moitié des écrans entre extérieurs ou sortir haut sur les écrans porteurs afin de créer de vraies situations de lecture pour l'attaque.",
+    "deroulement": [
+      {
+        "etape": "Briefing tactique",
+        "duree_min": 2,
+        "description": "Chaque équipe fixe ses situations favorites de ghost screen (en transition ou entre arrières) et de slip (sur sortie haute)."
+      },
+      {
+        "etape": "Première mi-temps dirigée",
+        "duree_min": 8,
+        "description": "Jeu complet tout-terrain avec valorisation des avantages créés avant le contact de l'écran."
+      },
+      {
+        "etape": "Ajustements et deuxième mi-temps",
+        "duree_min": 8,
+        "description": "Les équipes ajustent leurs défenses (pré-changement ou prise à deux) et l'attaque répond en lisant les orientations."
+      },
+      {
+        "etape": "Bilan de fin de match",
+        "duree_min": 2,
+        "description": "Retour sur l'efficacité des approches, la propreté sans faute offensive et les paniers ouverts obtenus."
+      }
+    ],
+    "consignes_coach": [
+      "« En transition, venez vendre l'écran au meneur puis fuyez à 3 points si les deux défenseurs suivent le ballon ! »",
+      "« Si la défense sort haut ou pré-change, je veux voir un slip tranchant vers le cercle ! »",
+      "« Restez propres dans vos courses : pas d'écran mobile ! »",
+      "« Porteurs, attaquez l'intervalle dès que les défenseurs hésitent sur l'échange ! »"
+    ],
+    "regles_et_score": "Score officiel (2 points intérieur, 3 points derrière l'arc, 1 point par lancer franc) PLUS bonus thématiques : +2 points à l'équipe attaquante pour tout panier marqué directement après un ghost screen (tir du fantôme ou pénétration dans l'espace libéré) ou après un slip servi dans la raquette ; +1 point si une passe ressortie après un slip donne un tir ouvert au coin. Toute faute d'écran mobile commise sur une tentative de faux écran retire 1 point à l'équipe.",
+    "criteres_reussite": [
+      "Au moins quatre paniers du match naissent directement d'un ghost screen ou d'un slip.",
+      "Moins de deux fautes d'écran mobile sur toute la durée de la rencontre.",
+      "Les joueurs sans ballon respectent l'espacement aux coins lors des déclenchements."
+    ],
+    "erreurs_frequentes": [
+      "Retomber dans des écrans lents et prévisibles sans jamais changer de rythme.",
+      "Oublier de suivre le rebond offensif après un tir à 3 points issu d'un ghost screen."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, accorde une pause de deux minutes entre les deux périodes.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais tourner les joueurs par paires toutes les deux minutes et confie le décompte des bonus aux remplaçants."
+    },
+    "variante_plus_facile": "Impose à la défense de tout changer sur chaque écran en première mi-temps pour multiplier les opportunités de lecture.",
+    "variante_plus_difficile": "Accorde un maximum de quatorze secondes d'attaque sur jeu placé après le franchissement de la ligne médiane.",
+    "progression": "Enchaîne avec les doubles écrans sur le poseur d'écran (screen the screener) de la leçon suivante."
+  }
+]

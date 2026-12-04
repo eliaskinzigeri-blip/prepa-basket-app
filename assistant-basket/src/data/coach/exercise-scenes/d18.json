@@ -1,0 +1,298 @@
+{
+  "d18-e1": [
+    {
+      "legende": "Trois attaquants fixes occupent le sommet, l'aile droite et le coin droit face à deux défenseurs. Le porteur effectue deux dribbles vers le coude gauche ; le défenseur côté aide vient fermer au plot central en criant « Aide ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D3", "pos": [54, 22] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": "coude_g" },
+          { "type": "coupe", "de": "D3", "vers": [46, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 22], "texte": "plot aide" },
+          { "pos": [44, 19], "texte": "Aide !" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur ressort la balle dans le coin droit ; le défenseur qui a aidé déclenche aussitôt son sprint de récupération pour arriver devant le receveur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "coude_g", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [44, 36] },
+          { "id": "D3", "pos": [46, 26] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [79, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 22], "texte": "sprint récupération" }
+        ]
+      }
+    }
+  ],
+  "d18-e2": [
+    {
+      "legende": "Départ décalé en 2 contre 2 : D1 touche le plot un mètre derrière l'attaquant du sommet puis poursuit pendant que le porteur attaque la raquette et que D2 vient stopper tôt avant la zone réservée.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 64] },
+          { "id": "D2", "pos": [55, 22] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [51, 27] },
+          { "type": "coupe", "de": "D1", "vers": [50, 38] },
+          { "type": "coupe", "de": "D2", "vers": [51, 21] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 70], "texte": "plot retard" },
+          { "pos": [58, 17], "texte": "Aide !" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe ressortie vers le coin droit, le défenseur d'aide sprinte contester le tir extérieur pendant que le premier défenseur reprend l'attaquant dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [51, 27], "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 36] },
+          { "id": "D2", "pos": [51, 21] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [80, 16] },
+          { "type": "coupe", "de": "D1", "vers": [51, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [70, 22], "texte": "récupération" }
+        ]
+      }
+    }
+  ],
+  "d18-e3": [
+    {
+      "legende": "En 3 contre 3, le meneur déborde son défenseur vers le milieu : l'ailier défenseur à une passe réalise une feinte d'aide courte pendant que le défenseur du coin exécute l'aide franche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [60, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [53, 25] },
+          { "type": "coupe", "de": "D2", "vers": [65, 34] },
+          { "type": "coupe", "de": "D3", "vers": [54, 19] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 42], "texte": "feinte d'aide" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe ressortie vers le coin puis l'extra pass vers l'aile droite, les défenseurs glissent et sprintent en rotation pour contester le tir à moins d'un bras.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [53, 25], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 34] },
+          { "id": "D2", "pos": [70, 36] },
+          { "id": "D3", "pos": [54, 19] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "passe", "de": "3", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [79, 16] },
+          { "type": "coupe", "de": "D2", "vers": [74, 37] },
+          { "type": "coupe", "de": "D1", "vers": [52, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [75, 28], "texte": "rotation extra pass" }
+        ]
+      }
+    }
+  ],
+  "d18-e4": [
+    {
+      "legende": "En 3 contre 3 avec pénétration obligatoire dans les 6 secondes, le porteur attaque depuis le sommet ; le défenseur du coin opposé ferme tôt devant la zone réservée en criant « Aide ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [42, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 26] },
+          { "type": "coupe", "de": "D3", "vers": [50, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 14], "texte": "mur avant cercle" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur ressort la balle dans le coin gauche ; le défenseur d'aide explose sur ses deux premiers pas pour arriver en close-out équilibré main haute sans sauter.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 26], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 34] },
+          { "id": "D2", "pos": [62, 31] },
+          { "id": "D3", "pos": [50, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [21, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [26, 22], "texte": "close-out main haute" }
+        ]
+      }
+    }
+  ],
+  "d18-e5": [
+    {
+      "legende": "En 4 contre 4, le porteur pénètre depuis le sommet : le défenseur du coin droit déclenche l'aide franche tandis que l'ailier défenseur du même côté glisse entre l'aile et le coin.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [40, 32] },
+          { "id": "D3", "pos": [68, 35] },
+          { "id": "D4", "pos": [58, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [52, 24] },
+          { "type": "coupe", "de": "D4", "vers": [53, 19] },
+          { "type": "coupe", "de": "D3", "vers": [72, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [64, 29], "texte": "glissement aile" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe ressortie vers le coin puis l'extra pass vers l'aile droite, l'ailier défenseur couvre le coin pendant que le premier défenseur battu sprinte reprendre l'aile libre.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [52, 24], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 35] },
+          { "id": "D2", "pos": [42, 30] },
+          { "id": "D3", "pos": [72, 26] },
+          { "id": "D4", "pos": [53, 19] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "passe", "de": "4", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [80, 16] },
+          { "type": "coupe", "de": "D1", "vers": [73, 37] },
+          { "type": "coupe", "de": "D4", "vers": [52, 21] }
+        ],
+        "etiquettes": [
+          { "pos": [63, 41], "texte": "sprint récupération" }
+        ]
+      }
+    }
+  ],
+  "d18-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur une pénétration depuis l'aile gauche, le défenseur au sommet fait une feinte d'aide courte pendant que le défenseur du coin opposé ferme tôt dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [26, 38] },
+          { "id": "D3", "pos": [60, 32] },
+          { "id": "D4", "pos": [22, 16] },
+          { "id": "D5", "pos": [56, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [38, 22] },
+          { "type": "coupe", "de": "D1", "vers": [42, 39] },
+          { "type": "coupe", "de": "D5", "vers": [44, 19] }
+        ],
+        "etiquettes": [
+          { "pos": [46, 13], "texte": "aide précoce" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe ressortie vers le coin droit, l'ailier défenseur côté faible glisse contester le tir et le défenseur du sommet couvre l'aile pendant que le reste forme l'écran de retard.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [38, 22], "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 42] },
+          { "id": "D2", "pos": [36, 29] },
+          { "id": "D3", "pos": [64, 28] },
+          { "id": "D4", "pos": [26, 17] },
+          { "id": "D5", "pos": [44, 19] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "5" },
+          { "type": "coupe", "de": "D3", "vers": [80, 16] },
+          { "type": "coupe", "de": "D1", "vers": [72, 37] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 25], "texte": "rotation payante" }
+        ]
+      }
+    }
+  ]
+}

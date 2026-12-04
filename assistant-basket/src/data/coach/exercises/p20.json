@@ -1,0 +1,393 @@
+[
+  {
+    "id": "p20-e1",
+    "lesson_id": "p20",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Timing à quatre du double écran : cross screen puis down-screen",
+    "resume": "Synchroniser les appuis et les courses du passeur, du coupeur intérieur, du premier poseur et du second poseur sans faute d'écran mobile.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme des quatuors avec un ballon par groupe : un passeur à l'aile droite, un coupeur au bloc gauche, un premier poseur dans la raquette et un second poseur en pointe gauche. Place deux plots dans la peinture (un près du bloc gauche pour le cross screen, un sous le coude pour le down-screen). Les groupes tournent toutes les trois répétitions et inversent les côtés à mi-exercice.",
+    "deroulement": [
+      {
+        "etape": "Enchaînement à vide sur plots",
+        "duree_min": 3,
+        "description": "Le premier poseur bloque une seconde pleine au plot du bas pour libérer le coupeur vers le bloc droit, puis attend l'arrêt du second poseur au coude avant de sprinter en haut."
+      },
+      {
+        "etape": "Feinte de passe intérieure puis sortie",
+        "duree_min": 4,
+        "description": "Le passeur à l'aile feinte la passe au poste bas pour fixer la défense fictive, puis sert dans le tempo exact le premier poseur sorti derrière l'arc."
+      },
+      {
+        "etape": "Introduction d'un défenseur semi-actif",
+        "duree_min": 3,
+        "description": "Un seul défenseur suit le premier poseur pour lui apprendre à frotter l'épaule du second écran sans laisser d'espace."
+      }
+    ],
+    "consignes_coach": [
+      "« Premier poseur, compte mille-et-un immobile sur ton cross screen avant même de regarder le haut ! »",
+      "« Second poseur, arrive tôt et plante tes deux pieds avant qu'il ne frôle ton épaule ! »",
+      "« Passeur, regarde d'abord le bloc bas pendant une seconde pour vendre la passe intérieure ! »",
+      "« Passe épaule contre épaule sur le deuxième écran : zéro espace pour le défenseur ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le premier poseur maintient une seconde d'immobilité sur le cross screen neuf fois sur dix.",
+      "Le second poseur est déjà arrêté avant la coupe de sortie huit fois sur dix.",
+      "La passe arrive dans les mains du tireur au moment précis où il pose les appuis derrière l'arc."
+    ],
+    "erreurs_frequentes": [
+      "Partir vers le haut avant que le second poseur soit arrêté.",
+      "Contournement trop large du second écran laissant un mètre d'écart."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, utilise trois joueurs fixes qui tournent les postes et deux joueurs en attente qui assurent les rebonds et les passes.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, fais tourner trois groupes de quatre sur un panier ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Supprime le défenseur et fais claquer des mains le second poseur dès qu'il est immobile pour donner le signal de départ.",
+    "variante_plus_difficile": "Ajoute un second défenseur sur le coupeur intérieur pour obliger le passeur à choisir entre le bloc bas et le haut.",
+    "progression": "Met l'enchaînement en opposition réelle à trois contre trois avec passeur à l'aile."
+  },
+  {
+    "id": "p20-e2",
+    "lesson_id": "p20",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 + passeur : punir le cross screen ou sortir au tir",
+    "resume": "Lire à trois contre trois si le premier écran crée un mismatch au poste bas ou si le second écran libère le premier poseur derrière l'arc.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 7,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place un passeur fixe à l'aile droite (qui ne défend pas et ne peut pas tirer), trois attaquants (coupeur intérieur, premier poseur et second poseur) face à trois défenseurs. Dès le signal, l'action screen the screener démarre ; les défenseurs choisissent librement de changer ou de suivre sur chacun des deux écrans. Les trios tournent toutes les deux séquences et le passeur change toutes les quatre actions.",
+    "deroulement": [
+      {
+        "etape": "Lecture du changement sur le premier écran",
+        "duree_min": 4,
+        "description": "Si les défenseurs changent sur le cross screen, l'intérieur verrouille son nouveau défenseur au bloc droit et reçoit immédiatement du passeur."
+      },
+      {
+        "etape": "Lecture du second écran descendant",
+        "duree_min": 4,
+        "description": "S'il n'y a pas de changement au bloc bas, l'action continue vers le down-screen : le premier poseur sort tirer à 3 points ou enroule vers le cercle."
+      },
+      {
+        "etape": "Jeu libre jusqu'au panier",
+        "duree_min": 4,
+        "description": "Si le tir n'est pas ouvert dès la sortie, le porteur et les deux partenaires jouent librement pendant cinq secondes maximum."
+      }
+    ],
+    "consignes_coach": [
+      "« Passeur, regarde le bloc droit en premier : s'ils ont changé, sers tout de suite dedans ! »",
+      "« Premier poseur, si ton défenseur s'accroche et passe au-dessus du deuxième écran, enroule vers le cercle ! »",
+      "« Second poseur, si les défenseurs changent sur ton down-screen, glisse aussitôt vers l'anneau ! »",
+      "« Gardez le calme et les appuis immobiles sur les deux écrans ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si le panier provient directement d'une passe au poste bas après switch sur le premier écran, d'un tir ouvert en sortie du second écran ou d'un glissement au cercle du second poseur. 1 point pour la défense sur arrêt défensif ou faute d'écran mobile provoquée. Manche en 10 points.",
+    "criteres_reussite": [
+      "Le passeur repère et sert le poste bas sur changement défensif au moins quatre fois sur cinq.",
+      "Aucune faute d'écran mobile sur le second écran.",
+      "L'action aboutit à un tir propre dans les huit secondes sur trois séquences sur quatre."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de regarder le coupeur intérieur au poste bas parce qu'on attend le tir extérieur.",
+      "Rester collé en haut après avoir posé le deuxième écran au lieu de glisser si la défense change."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec sept joueurs, tourne en continu en faisant entrer le passeur dans la rotation après deux minutes.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, organise deux ateliers identiques sur chaque panier."
+    },
+    "variante_plus_facile": "Demande à la défense de changer obligatoirement sur le premier écran pendant trois minutes, puis de suivre sur les trois minutes suivantes.",
+    "variante_plus_difficile": "Intègre le passeur dans un vrai quatre contre quatre avec son propre défenseur qui peut couper la passe au poste bas.",
+    "progression": "Travaille la variante en pré-écran (ram screen) avant un écran porteur."
+  },
+  {
+    "id": "p20-e3",
+    "lesson_id": "p20",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3 contre 3 : pré-écran (ram screen) avant écran porteur",
+    "resume": "Utiliser un premier écran sur le défenseur du pivot (ram screen) pour retarder son arrivée sur l'écran porteur et créer un décalage instantané.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 9,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place trois attaquants (un meneur au sommet avec ballon, un arrière près du coude gauche et un pivot au bloc gauche) face à trois défenseurs. L'arrière commence par poser un pré-écran sur le défenseur du pivot aux lancers francs juste avant que ce dernier monte poser l'écran porteur au meneur. Si plus de six joueurs sont présents, les trios tournent toutes les deux actions.",
+    "deroulement": [
+      {
+        "etape": "Pose du pré-écran et montée du pivot",
+        "duree_min": 4,
+        "description": "L'arrière bloque le défenseur du pivot aux lancers francs puis s'écarte à l'aile gauche pendant que le pivot sprinte vers le sommet."
+      },
+      {
+        "etape": "Exploitation de l'écran porteur sans aide",
+        "duree_min": 4,
+        "description": "Retardé par le pré-écran, le défenseur du pivot ne peut ni sortir haut ni contenir : le meneur attaque le couloir ou sert le pivot au cercle."
+      },
+      {
+        "etape": "Lecture si la défense change sur le pré-écran",
+        "duree_min": 4,
+        "description": "Si la défense échange sur le pré-écran, l'arrière glisse ou profite de la confusion pour recevoir ouvert à l'aile."
+      }
+    ],
+    "consignes_coach": [
+      "« Arrière, pose un vrai écran sur le grand aux lancers francs puis file vite à l'aile gauche ! »",
+      "« Pivot, ne perds pas de temps : dès que ton défenseur accroche l'arrière, sprinte vers le porteur ! »",
+      "« Meneur, attaque dès que le pivot arrive, n'attends pas que son défenseur revienne ! »",
+      "« Si la défense change sur le pré-écran, garde les yeux sur l'arrière qui sort à l'aile ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le pré-écran retarde réellement le défenseur du pivot au moins quatre fois sur cinq.",
+      "Le meneur attaque l'écran porteur avant que le défenseur intérieur n'ait rejoint le sommet.",
+      "L'arrière s'écarte proprement derrière l'arc après le pré-écran pour ouvrir la ligne de passe."
+    ],
+    "erreurs_frequentes": [
+      "Le pivot démarre sa montée avant que l'arrière ne soit arrivé sur son défenseur.",
+      "Le meneur attend trois secondes avec la balle au lieu d'attaquer dès l'arrivée du pivot."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, inverse attaque et défense toutes les trois séquences.",
+      "plus_de_joueurs": "Avec neuf à quinze joueurs, fais tourner des équipes de trois joueurs en continu sur un ou deux paniers."
+    },
+    "variante_plus_facile": "Le défenseur du pivot contourne obligatoirement par le bas du pré-écran pendant les premières répétitions.",
+    "variante_plus_difficile": "Ajoute un quatrième défenseur dans le coin droit qui peut venir aider sur la plongée du pivot.",
+    "progression": "Enchaîne sur la lecture complète de l'action STS à quatre contre quatre."
+  },
+  {
+    "id": "p20-e4",
+    "lesson_id": "p20",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : double lecture sur screen the screener",
+    "resume": "Sanctionner en quatre contre quatre toutes les réactions défensives sur l'enchaînement cross screen plus down-screen : poste bas, tir ouvert ou glissement.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, quatre attaquants (meneur à l'aile droite, arrière en raquette, ailier en pointe gauche et pivot au bloc gauche) affrontent quatre défenseurs (rotation des joueurs ou d'une troisième équipe toutes les deux actions si plus de huit joueurs). La possession doit obligatoirement démarrer par l'action screen the screener entre l'arrière, le pivot et l'ailier avant de jouer librement si aucun tir direct n'est pris.",
+    "deroulement": [
+      {
+        "etape": "Exécution du premier écran et lecture du poste bas",
+        "duree_min": 4,
+        "description": "Le meneur observe l'échange éventuel sur le cross screen : si un petit défenseur se retrouve derrière le pivot, la passe part tout de suite au bloc droit."
+      },
+      {
+        "etape": "Sortie sur le second écran ou glissement",
+        "duree_min": 5,
+        "description": "Si la défense ne change pas en bas, l'ailier pose le down-screen pour l'arrière : tir ouvert, enroulé vers le cercle ou glissement de l'ailier sur changement."
+      },
+      {
+        "etape": "Enchaînement avec deuxième chance ou continuité",
+        "duree_min": 5,
+        "description": "Si la défense bloque toutes les sorties directes, le meneur ou l'arrière attaque le décalage restant en pénétration et passe."
+      }
+    ],
+    "consignes_coach": [
+      "« Meneur, si tu vois un petit sur notre pivot au bloc droit, interdiction de rater cette passe ! »",
+      "« Arrière, vends un écran dur en bas avant de frotter l'épaule de l'ailier en haut ! »",
+      "« Ailier, dès qu'ils crient Switch sur ton down-screen, tourne et pique droit vers l'anneau ! »",
+      "« Pas de faute offensive : plantez les appuis sur les deux écrans ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si le panier vient directement du premier écran (mismatch au bloc bas), du tir en sortie du second écran ou du glissement au cercle du second poseur. 2 points pour la défense si elle stoppe l'attaque ou provoque une faute d'écran mobile. Manche en 12 points.",
+    "criteres_reussite": [
+      "Au moins une des trois options (poste bas, tir extérieur ou glissement) est ouverte sur trois possessions sur quatre.",
+      "Les deux poseurs sont immobiles lors des contacts.",
+      "Le meneur garde un angle de passe propre sans dribbler dans le trafic."
+    ],
+    "erreurs_frequentes": [
+      "Précipiter la remontée de l'arrière avant que l'ailier ait posé les appuis.",
+      "Laisser le pivot remonter dans le couloir de l'écran descendant et boucher l'espace."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, inverse attaque et défense toutes les quatre séquences.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner trois groupes de quatre joueurs toutes les deux actions."
+    },
+    "variante_plus_facile": "Annonce la stratégie défensive (changement en bas ou changement en haut) pour guider la prise d'information du meneur.",
+    "variante_plus_difficile": "Démarre par une passe d'entrée du sommet vers l'aile sous pression défensive avant de lancer le STS.",
+    "progression": "Intègre le cinquième joueur dans le coin opposé en cinq contre cinq complet."
+  },
+  {
+    "id": "p20-e5",
+    "lesson_id": "p20",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : chasser le mismatch par STS et ram screen",
+    "resume": "Alterner en cinq contre cinq les doubles écrans en raquette et les pré-écrans hauts pour provoquer et punir des duels déséquilibrés.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq joueurs s'affrontent sur séries de cinq possessions (avec deux à cinq remplaçants qui tournent à chaque série). L'équipe en attaque alterne deux lancements tactiques annoncés par le meneur : soit l'action STS classique (écran transversal puis écran descendant), soit un pré-écran aux lancers francs suivi d'un écran porteur. Le cinquième joueur tient le coin opposé pour empêcher l'aide sur le poste bas.",
+    "deroulement": [
+      {
+        "etape": "Mise en place des deux annonces",
+        "duree_min": 2,
+        "description": "Le meneur annonce le choix de lancement à la montée de balle pendant que les partenaires rejoignent leurs repères."
+      },
+      {
+        "etape": "Séries dirigées en cinq contre cinq",
+        "duree_min": 8,
+        "description": "Les équipes enchaînent les possessions de vingt secondes avec priorité à la punition rapide des duels favorables créés."
+      },
+      {
+        "etape": "Lecture des aides côté faible",
+        "duree_min": 6,
+        "description": "Dès que le pivot reçoit un avantage au bloc bas après switch et que le cinquième défenseur aide, il ressort vers le coin opposé."
+      }
+    ],
+    "consignes_coach": [
+      "« Joueur dans le coin opposé, reste large pour fixer le cinquième défenseur et protéger la passe au bloc bas ! »",
+      "« Si le premier écran ne donne rien, enchaînez sans vous arrêter sur le second ! »",
+      "« Pivot, si l'aide vient sur ton duel favorable au poste bas, ressorte vite au coin ouvert ! »",
+      "« Défense, parlez fort sur les changements pour ne pas laisser un petit tout seul dessous ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si l'attaque marque grâce à un mismatch obtenu par STS ou pré-écran, ou grâce à un tir ouvert en sortie du second écran. 2 points pour la défense sur arrêt défensif sans faute ou sur écran mobile provoqué. Manche en 14 points.",
+    "criteres_reussite": [
+      "Le cinquième joueur maintient l'espace au coin opposé sur toutes les séquences.",
+      "L'équipe génère un tir ouvert ou un avantage au poste bas dans les dix premières secondes de possession.",
+      "Moins de deux fautes d'écran mobile sur l'ensemble des séries."
+    ],
+    "erreurs_frequentes": [
+      "Oublier la présence du cinquième défenseur côté faible lorsque le ballon entre au poste bas.",
+      "Jouer trop lentement la transition entre le premier et le second écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, garde deux cinq fixes et inverse attaque et défense toutes les cinq possessions.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais tourner deux à trois remplaçants à la fin de chaque série."
+    },
+    "variante_plus_facile": "Limite l'attaque au STS classique pendant la première série puis passe au pré-écran sur la deuxième.",
+    "variante_plus_difficile": "Autorise la défense à faire prise à deux immédiate au poste bas pour travailler la passe ressortie.",
+    "progression": "Transfère ces enchaînements dans un match tout-terrain complet."
+  },
+  {
+    "id": "p20-e6",
+    "lesson_id": "p20",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : doubles écrans et punition des mismatches en 5 contre 5",
+    "resume": "Utiliser en match réel les enchaînements d'écrans sur le poseur d'écran et les pré-écrans pour créer des tirs ouverts et des duels favorables.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier (ou demi-terrain si besoin), deux équipes de cinq joueurs disputent deux mi-temps de huit minutes (rotations libres toutes les deux minutes si l'effectif compte douze à quinze joueurs). En attaque placée, chaque équipe doit chercher régulièrement à enchaîner deux écrans (STS ou pré-écran avant écran porteur) pour exploiter les réactions défensives.",
+    "deroulement": [
+      {
+        "etape": "Préparation des lancements d'équipe",
+        "duree_min": 2,
+        "description": "Chaque équipe choisit son annonce verbale pour le STS et son annonce pour le pré-écran avant la mise en jeu."
+      },
+      {
+        "etape": "Première mi-temps dirigée",
+        "duree_min": 8,
+        "description": "Match en continu avec encouragement sur la solidité du premier écran et la lecture du poste bas."
+      },
+      {
+        "etape": "Deuxième mi-temps et ajustements",
+        "duree_min": 8,
+        "description": "Les équipes ajustent leurs défenses (changement ou aide anticipée) et l'attaque punit par le glissement ou la sortie au large."
+      },
+      {
+        "etape": "Bilan de fin de match",
+        "duree_min": 2,
+        "description": "Analyse des mismatches créés, des paniers obtenus sur le second écran et de la qualité de pose des écrans."
+      }
+    ],
+    "consignes_coach": [
+      "« Soignez le premier écran : c'est lui qui ouvre tout le reste de la possession ! »",
+      "« Passeurs, punissez tout de suite le petit défenseur au poste bas avant que la défense ne récupère ! »",
+      "« Second poseur, attends l'arrêt complet avant la coupe, puis glisse au cercle s'ils changent ! »",
+      "« Défense, communiquez tôt pour éviter les écrans dans le dos ! »"
+    ],
+    "regles_et_score": "Décompte officiel (2 points intérieur, 3 points derrière l'arc, 1 point par lancer franc) PLUS bonus thématiques : +2 points à l'attaque pour tout panier marqué directement après un enchaînement STS ou pré-écran (poste bas sur switch, tir du premier poseur après le second écran ou glissement au cercle du second poseur) ; +1 point supplémentaire si la passe vient d'une lecture d'aide côté faible. Toute faute d'écran mobile sur l'enchaînement retire 1 point à l'équipe.",
+    "criteres_reussite": [
+      "Au moins quatre paniers du match découlent directement d'un enchaînement STS ou pré-écran.",
+      "Moins de deux fautes d'écran mobile sur l'ensemble du match.",
+      "Les duels favorables créés au poste bas sont repérés et servis dans les deux secondes."
+    ],
+    "erreurs_frequentes": [
+      "Abandonner les doubles écrans dès que l'adversaire monte la pression et revenir au jeu individuel.",
+      "Laisser le poseur partir au rebond offensif avant même que le tir soit pris, oubliant l'équilibre défensif."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, accorde une pause de deux minutes entre les deux périodes.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, effectue des rotations toutes les deux minutes et charge les remplaçants de compter les bonus STS."
+    },
+    "variante_plus_facile": "Accorde une annonce obligatoire d'écran STS au moins une fois toutes les deux possessions en première mi-temps.",
+    "variante_plus_difficile": "Impose que chaque panier en attaque placée soit précédé d'au moins deux écrans coordonnés ou d'un renversement.",
+    "progression": "Prépare l'étape ultime de manipulation : chasser volontairement le maillon faible adverse de la leçon suivante."
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "id": "i14",
+  "level": "intermediaire",
+  "theme": "Coupes et mouvement",
+  "title": "La coupe back-door : punir la contestation haute et le ball-watching",
+  "resume": "Tu apprends à ton équipe à reconnaître les signaux du sur-jeu défensif et à punir le denial ou le ball-watching par des coupes back-door tranchantes et des passes à terre précises.",
+  "objectif_equipe": "Face au denial, au ball-watching ou sur dribble-at, le coupeur vend un appel extérieur puis plonge à pleine vitesse vers le cercle yeux sur le ballon, le porteur délivre une bounce pass ferme, et les partenaires gardent la peinture ouverte.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Plus ton équipe devient dangereuse derrière l'arc, plus les défenses adverses vont fermer les lignes de passe en sur-jouant l'extérieur (denial ou overplay). La coupe back-door (ou backcut) est la punition collective la plus efficace contre cette agressivité. Au lieu de lutter loin du panier pour arracher une passe risquée, le joueur attaqué retourne la pression contre son défenseur en plongeant vers l'anneau dans son dos. Cette action implique tout le cinq : un porteur lucide prêt à envoyer une passe à terre ou à déclencher par un dribble-at, un coupeur qui vend un appel extérieur avant de plonger, et trois partenaires qui libèrent l'axe de la raquette."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place le meneur (1) au sommet avec le ballon, l'arrière (2) à l'aile droite, l'ailier (3) dans le coin gauche, l'ailier fort (4) au coude gauche et le pivot (5) au poste bas opposé pour garder la raquette dégagée côté droit. Demande à D2 de contester agressivement la ligne de passe bras tendu. Au signal, le 2 fait un ou deux pas convaincants vers le 1 pour pousser D2 encore plus haut, plante fermement son pied intérieur et coupe en sprint vers le cercle, yeux sur la balle. Commence sans aide pour calibrer la bounce pass du 1, puis ajoute D4 et D5 et ouvre au 5 contre 5 avec déclenchement sur dribble-at."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Vérifie d'abord la qualité de l'appel préalable : si le 2 plonge depuis l'arrêt sans faire un pas vers la balle, D2 ne mord pas et reste entre lui et le cercle. Observe ensuite les trois signaux collectifs que les joueurs doivent repérer : défenseur talons vers le panier, bras barrant la ligne de passe, ou tête tournée vers la balle côté faible (ball-watching), sans oublier le dribble-at du porteur vers l'aile. Regarde enfin la passe du 1 : une passe directe à hauteur de poitrine touche le bras tendu de D2 ; il faut une passe à terre ferme (bounce pass) sous ses mains. Si la passe ne vient pas, le 2 dégage vite côté opposé."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne aux joueurs une règle très claire : « Si tu vois les talons ou le dos du défenseur, ou son bras tendu devant toi, son dos est à toi ! » Montre ensuite pourquoi deux coupes back-door franches dès le début du match rendent service à toute l'équipe : elles obligent les défenseurs adverses à reculer d'un pas et rouvrent les tirs extérieurs. Insiste auprès des coupeurs sur deux gestes : toujours vendre un pas vers le ballon, et toujours garder les yeux sur le passeur. Explique enfin aux passeurs que la bounce pass sèche sous le bras tendu du défenseur est la clé."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 tient la balle au sommet. Le 2 se place à l'aile droite. Le 4 est au coude gauche, le 3 dans le coin gauche et le 5 au bloc gauche afin de laisser tout le côté droit de la raquette vide.",
+      "defense": "D1 contrôle le ballon. D2 sur-joue la ligne de passe à l'aile droite, talons orientés vers le panier et bras tendu. D3, D4 et D5 restent côté gauche.",
+      "regard_du_coach": "La moitié droite de la raquette est-elle totalement dégagée avant la coupe ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 2 fait deux pas francs vers le 1 pour pousser D2 encore plus haut dans la ligne de passe, puis plante son pied intérieur et pivote pour sprinter vers le cercle. Ou le 1 déclenche un dribble-at vers l'aile.",
+      "defense": "D2 mord sur l'appel extérieur et se fait piéger au-dessus de la ligne des lancers francs. D4 et D5 surveillent le ballon sans voir encore la coupe.",
+      "regard_du_coach": "Le 2 vend-il bien son pas vers la balle avant de plonger, et garde-t-il les yeux sur le 1 ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 2 prend deux mètres d'avance vers l'anneau et montre des mains basses en cible. Le 1 claque une bounce pass sèche sous le bras tendu de D2 et devant l'aide de D4.",
+      "defense": "D2 court en retard dans le dos du 2. D4 hésite à fermer le cercle ; D5 tente de couvrir la peinture mais risque une passe vers le poste bas.",
+      "regard_du_coach": "Le 1 utilise-t-il bien une bounce pass ferme sous les mains plutôt qu'une passe directe à hauteur de poitrine ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Le 2 finit au cercle ou sert le 5/3 si l'aide ferme totalement. Si la passe ne vient pas, le 2 traverse la raquette sans ralentir et sort dans le coin gauche pendant que le 4 et le 3 rééquilibrent.",
+      "defense": "D4 ou D5 viennent en aide tardive sur la coupe. D3 doit choisir entre aider et protéger son coin.",
+      "regard_du_coach": "Le 2 libère-t-il immédiatement la raquette côté opposé lorsque la passe n'est pas déclenchée ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur de lire les talons et le bras du défenseur sur les ailes, et d'utiliser soit la feinte de passe puis bounce pass ferme, soit le dribble-at vers son ailier pour déclencher automatiquement la coupe back-door.",
+    "arriere": "Demande à l'arrière de ne jamais accepter d'être muselé à deux mètres derrière l'arc : il vend deux pas convaincants vers la balle puis plonge en sprint vers le cercle, yeux sur le passeur. S'il ne reçoit pas, il sort vite côté faible.",
+    "ailier": "Demande à l'ailier à l'aile ou dans le coin de guetter le ball-watching de son défenseur côté faible ou la montée du ballon au poste haut pour couper back-door. Lorsqu'il est relais au coude ou à l'aile, il sait délivrer la passe à terre dans la course.",
+    "ailier_fort": "Demande à l'ailier fort au poste haut ou au coude d'offrir un angle de passe propre pour les coupes back-door depuis les ailes, ou de libérer l'axe dès qu'un extérieur déclenche son appel.",
+    "pivot": "Demande au pivot de rester positionné du côté opposé à la coupe back-door pour fixer le protecteur de cercle loin de la trajectoire d'attaque, tout en restant prêt à recevoir une passe courte si son défenseur quitte la zone pour aider."
+  },
+  "points_observation": [
+    "Le coupeur vend un ou deux pas convaincants vers le ballon avant de plonger back-door.",
+    "Les joueurs repèrent les trois signaux : talons vers le cercle, bras dans la ligne de passe, ou ball-watching.",
+    "Sur dribble-at du porteur vers l'aile, l'extérieur coupe automatiquement back-door.",
+    "Le coupeur sprinte droit au cercle en gardant le contact visuel avec le passeur et des mains cibles basses.",
+    "Le passeur envoie une passe à terre (bounce pass) sèche sous les bras levés du défenseur.",
+    "Si la passe ne part pas, le coupeur dégage vite vers le coin opposé sans camper dans la peinture."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le coupeur plonge en back-door depuis l'arrêt sans appel préalable vers le ballon.",
+      "cause": "Il espère surprendre directement son défenseur mais laisse ses appuis libres.",
+      "correction_coach": "Exige un pas franc et fléchi vers le porteur pour engager le défenseur vers la ligne de touche avant tout pivot vers le cercle."
+    },
+    {
+      "erreur": "Le coupeur ralentit ou détourne le regard du passeur pendant la course.",
+      "cause": "Il court tête baissée vers le panier et rate le moment de la passe.",
+      "correction_coach": "Place le passeur avec un repère visuel (doigt levé) que le coupeur doit annoncer pendant sa course vers l'anneau."
+    },
+    {
+      "erreur": "Le passeur tente une passe directe à hauteur de poitrine dans le bras tendu du défenseur.",
+      "cause": "Il ne tient pas compte du bras de contestation déjà placé sur la trajectoire haute.",
+      "correction_coach": "Interdis toute passe directe sur denial : impose une bounce pass sèche qui rebondit aux deux tiers de la distance."
+    },
+    {
+      "erreur": "Le coupeur non servi reste arrêté sous le panier et bouche la raquette.",
+      "cause": "Il attend une passe tardive et oublie l'équilibre collectif.",
+      "correction_coach": "Applique la règle « coupe et sors » : dès les deux pieds passés sous le cercle sans ballon, sortie immédiate vers le coin opposé."
+    }
+  ],
+  "retenir": [
+    "Vends toujours un appel vers la balle avant de plonger en back-door.",
+    "Trois feux verts : denial bras tendu, ball-watching ou dribble-at vers toi.",
+    "Délivre une bounce pass sèche sous les bras du défenseur, jamais en poitrine.",
+    "Coupe non servie : traverse et sors vite côté faible pour garder la raquette propre."
+  ],
+  "quiz": [
+    {
+      "question": "Sur l'aile droite, ton arrière est coupé de la balle par D2 bras tendu, talons vers le panier. Que doit-il faire avant de plonger en back-door ?",
+      "options": [
+        "Rester immobile trois secondes puis partir en trottinant",
+        "Faire un ou deux pas convaincants vers le ballon pour engager D2 encore plus haut avant de pivoter",
+        "Demander au pivot de venir lui poser un écran dans la raquette",
+        "Reculer vers le milieu de terrain"
+      ],
+      "bonne": 1,
+      "explication": "L'appel vers la balle verrouille les appuis du défenseur vers l'extérieur et lui fait perdre le contrôle de son dos au moment où le coupeur plante son pied."
+    },
+    {
+      "question": "Le meneur au sommet voit l'ailier plonger en back-door avec deux mètres d'avance, mais D3 garde un bras levé sur la ligne directe. Quel type de passe demandes-tu ?",
+      "options": [
+        "Une passe directe forte à hauteur d'épaule",
+        "Une passe en cloche très haute vers le corner",
+        "Une bounce pass (passe à terre) sèche sous les bras levés dans la course du coupeur",
+        "Une passe en arrière vers l'autre ailier sans regarder le cercle"
+      ],
+      "bonne": 2,
+      "explication": "La bounce pass passe sous les mains tendues des défenseurs en denial et rebondit directement dans la foulée du coupeur face au panier."
+    },
+    {
+      "question": "Pendant le jeu, ton meneur dribble directement vers l'aile droite occupée par l'arrière dont le défenseur reste collé. Que doit faire l'arrière sans attendre de consigne ?",
+      "options": [
+        "Rester planté à l'aile et attendre la balle",
+        "Déclencher aussitôt une coupe back-door vers le cercle pour libérer le couloir (dribble-at)",
+        "Courir vers le sommet juste devant le meneur",
+        "Lever la main pour demander un écran du meneur"
+      ],
+      "bonne": 1,
+      "explication": "Le dribble-at est un signal collectif clair : il déclenche automatiquement le back-door pour ouvrir le couloir de dribble et punir le défenseur qui reste collé à l'aile."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de coupes back-door déclenchées dès qu'un défenseur sur-joue la ligne de passe ou regarde la balle.",
+    "Taux de réussite des bounce pass délivrées dans la course sans toucher les mains du défenseur.",
+    "Recul progressif de la défense adverse sur les ailes après deux back-doors réussis, rouvrant les tirs à 3 points."
+  ],
+  "duree_presentation_min": 10
+}

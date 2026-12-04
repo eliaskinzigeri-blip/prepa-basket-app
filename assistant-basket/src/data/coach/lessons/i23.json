@@ -1,0 +1,136 @@
+{
+  "id": "i23",
+  "level": "intermediaire",
+  "theme": "Contre les zones",
+  "title": "Casser un press tout-terrain en équipe",
+  "resume": "Tu organises la sortie de presse collective pour offrir trois solutions autour du ballon, garder son calme à chaque réception, éviter les coins pièges et transformer le press en surnombre.",
+  "objectif_equipe": "Face à une pression tout-terrain (homme à homme, 1-2-1-1 ou 2-2-1), l'équipe remet en jeu en sécurité, maintient une soupape arrière et une cible centrale, protège le ballon une demi-seconde avant de dribbler et franchit la médiane en surnombre en moins de huit secondes.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un press tout-terrain ou trois-quarts de terrain cherche à provoquer la panique, à enfermer le porteur dans une prise à deux (trap) contre les lignes ou à faire perdre les huit secondes de zone arrière. Pourtant, un press comporte un énorme risque pour la défense : dès que ton équipe garde son calme et casse le premier rideau, elle se retrouve immédiatement en supériorité numérique à quatre contre trois ou trois contre deux vers le panier adverse. L'objectif du coaching est donc double : sécuriser les passes par une structure claire autour du porteur, puis punir immédiatement ce risque défensif sans ralentir après la ligne médiane."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe une sortie de presse simple à lire (dispositif en un-quatre ou en losange) où chaque porteur dispose toujours de trois solutions : une passe dans le couloir de touche, un partenaire qui flashe agressivement dans l'axe central derrière la première ligne et une soupape de sécurité (safety valve) en retrait. Travaille d'abord le démarquage en V vers le ballon dès la remise en jeu, puis impose le réflexe à chaque réception : attraper, protéger sous le menton et prendre une demi-seconde pour lire avant de poser le premier dribble. Matérialise avec des plots les coins pièges (coffin corners) interdits aux dribbleurs."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Surveille le terrain dans sa longueur dès le panier encaissé. Vérifie d'abord la réaction immédiate : tes joueurs courent-ils en fuyant le ballon ou font-ils un démarquage franc vers le porteur ? Observe ensuite la première réception : le joueur pose-t-il un dribble réflexe vers la touche ou protège-t-il le ballon une demi-seconde pour regarder le centre et la soupape arrière ? Contrôle l'angle des passes : aucune longue passe lobée transversale aveugle ne doit être envoyée. Enfin, regarde ce qui suit la passe au milieu : les deux couloirs latéraux sprintent-ils vite pour punir le surnombre ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Dédramatise le press avec une idée forte : s'ils envoient deux défenseurs sur le porteur, cela veut dire qu'un coéquipier est forcément tout seul quelque part, et que le panier adverse est ouvert derrière eux. Fais mémoriser la règle des trois cibles autour du ballon : « Devant sur la touche, au centre, et derrière en sécurité ». Insiste sur la discipline individuelle au service du groupe : « Attrape, protège au menton, lis une demi-seconde avant de dribbler », « Fuis les coins entre fond et touche comme du feu » et « Dès que la balle touche le centre, on sprinte punir devant »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Sortie contre press 1-2-1-1 : 3 remet en jeu depuis la ligne de fond (mobile après panier). 1 et 2 font un démarquage en V côté balle et opposé ; 4 se prépare au milieu, 5 part loin en profondeur.",
+      "defense": "D1 gêne la remise ou protège l'axe bas, D2 et D3 ferment les couloirs latéraux, D4 surveille le centre et D5 protège le panier adverse.",
+      "regard_du_coach": "1 et 2 viennent vers le ballon au lieu de reculer ; le remettant 3 rentre aussitôt sur le terrain après sa passe comme soupape arrière."
+    },
+    {
+      "temps": "2",
+      "attaque": "3 passe à 1 côté droit puis entre immédiatement en retrait derrière le ballon (safety valve). D1 et D2 referment une trappe sur 1 ; 1 reste calme et passe en retrait à 3.",
+      "defense": "D1 et D2 piègent 1 près de la touche droite, D3 surveille l'opposé et D4 reste haut dans le couloir central.",
+      "regard_du_coach": "1 ne jette pas une balle lobée en travers et ne dribble pas dans le coin piège : il protège et utilise sa soupape arrière."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 renverse vite vers 2 sur l'aile droite ou gauche. 2 attrape, protège la balle sous le menton une demi-seconde sans dribbler vers la touche, lit par-dessus D2 et sert 4 qui flashe au milieu.",
+      "defense": "D2 et D3 glissent vers l'aile de 2 ; D4 hésite entre couvrir l'intervalle central et sortir vers le côté.",
+      "regard_du_coach": "2 applique la demi-seconde de calme avant de passer : la passe vers 4 est tendue et attaque l'axe du terrain."
+    },
+    {
+      "temps": "4",
+      "attaque": "4 reçoit au centre et se retourne face au panier adverse. Le premier rideau est battu : 2 et 5 sprintent dans les couloirs latéraux larges pendant que 4 pousse le ballon pour punir le surnombre.",
+      "defense": "D1, D2 et D3 sont dans le dos de l'action ; seuls D4 et D5 tentent de ralentir la montée devant le cercle.",
+      "regard_du_coach": "L'équipe ne ralentit pas après la médiane : elle attaque l'avantage numérique à trois contre deux ou quatre contre trois."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'offrir une cible claire par un démarquage en V dès la remise en jeu et de garder le contrôle du chrono des huit secondes. S'il attire deux défenseurs, il fixe la trappe sans s'enfermer contre la touche et sert le centre ou la soupape arrière.",
+    "arriere": "Demande au 2 de se démarquer franchement vers le ballon, de protéger sous le menton une demi-seconde à la réception sans dribbler vers la touche, puis de servir l'axe central ou de sprinter dans son couloir latéral dès que le premier rideau est cassé.",
+    "ailier": "Demande au 3 de maîtriser à la fois le rôle de remettant mobile qui rentre vite en soupape de sécurité et celui d'attaquant qui coupe agressivement dans l'intervalle central ou file large en transition.",
+    "ailier_fort": "Demande au 4 d'être le point d'ancrage au milieu du terrain : il lit le placement des défenseurs du deuxième rideau, flashe dans l'intervalle ouvert face au porteur puis pivote tout de suite face au cercle pour attaquer le surnombre.",
+    "pivot": "Demande au 5 de servir soit de cible longue qui étire le dernier défenseur vers l'anneau adverse, soit de remettant calme et solide capable de rentrer sur le terrain en soupape arrière sécurisée après panier encaissé."
+  },
+  "points_observation": [
+    "Les receveurs font un démarquage en V vers la balle et ne reculent jamais en fuyant la passe.",
+    "À chaque réception sous pression, le joueur protège la balle sous le menton une demi-seconde avant de dribbler.",
+    "Aucun porteur ne dribble dans les coins pièges (fond-touche ou touche-médiane).",
+    "Le porteur dispose toujours de trois solutions : touche, flash au milieu et soupape arrière.",
+    "Aucune longue passe lobée transversale aveugle n'est envoyée par-dessus la zone arrière.",
+    "Une fois le premier rideau franchi, l'équipe attaque vite le surnombre sans freiner à la médiane."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur dribble tête baissée directement contre la ligne de touche ou dans un coin piège.",
+      "cause": "Il pose un dribble réflexe dès la réception avant d'avoir lu où se trouvent les défenseurs.",
+      "correction_coach": "Impose de compter « un » ballon protégé sous le menton après chaque réception et place des plots dans les coins interdits."
+    },
+    {
+      "erreur": "Les joueurs attendent la passe immobiles ou reculent en fuyant le ballon.",
+      "cause": "Ils cherchent à s'éloigner du défenseur mais facilitent l'interception sur la ligne de passe.",
+      "correction_coach": "Exige un pas franc à l'opposé suivi d'un sprint vers le ballon (démarquage en V) à chaque remise en jeu."
+    },
+    {
+      "erreur": "Un joueur envoie une longue passe lobée transversale d'une touche à l'autre.",
+      "cause": "Il panique face à la trappe et veut envoyer le ballon le plus loin possible sans regarder les intercepteurs.",
+      "correction_coach": "Rends obligatoire la passe en retrait vers la soupape arrière dès qu'une prise à deux arrive ; toute passe lobée transversale en zone arrière redonne la balle."
+    },
+    {
+      "erreur": "Après avoir cassé la première ligne, l'équipe ralentit et laisse le press se replacer.",
+      "cause": "Les joueurs sont soulagés d'avoir passé la médiane et oublient d'attaquer l'avantage numérique.",
+      "correction_coach": "Annonce un chrono bonus de quatre secondes pour atteindre le cercle adverse dès que la balle touche le joueur central."
+    }
+  ],
+  "retenir": [
+    "Attrape, protège la balle au menton et lis une demi-seconde avant de dribbler.",
+    "Fuis les coins pièges près des lignes et attaque l'axe central du terrain.",
+    "Offre toujours trois cibles au porteur : couloir de touche, milieu et soupape arrière.",
+    "Une fois le premier rideau battu, sprinte punir le surnombre sans ralentir."
+  ],
+  "quiz": [
+    {
+      "question": "Contre un press tout-terrain, ton arrière vient de recevoir la remise en jeu près de la touche droite et deux défenseurs foncent vers lui pour fermer la trappe. Que doit-il éviter à tout prix ?",
+      "options": [
+        "Protéger la balle sous le menton pour lire les appuis autour de lui",
+        "Passer en retrait à la soupape de sécurité placée au centre derrière lui",
+        "Dribbler vers le coin ligne de fond-touche ou envoyer une passe lobée transversale aveugle",
+        "Servir le coéquipier qui flashe dans l'intervalle central"
+      ],
+      "bonne": 2,
+      "explication": "Le coin piège supprime toute échappatoire et la passe lobée transversale est la cible favorite des défenseurs en zone ; la soupape arrière et le milieu ouvrent au contraire la sortie."
+    },
+    {
+      "question": "Lors d'une sortie de presse, tu vois tes deux extérieurs reculer en courant vers la ligne médiane dès que le remettant lève la balle. Quelle correction donnes-tu ?",
+      "options": [
+        "Leur demander de courir encore plus vite vers l'autre panier",
+        "Leur demander un démarquage en V net vers le ballon pour raccourcir la passe",
+        "Imposer au remettant de dribbler lui-même sur le terrain",
+        "Regrouper les quatre joueurs sur la même ligne de touche"
+      ],
+      "bonne": 1,
+      "explication": "Fuir le ballon allonge la passe et facilite l'interception. Un démarquage en V franc vers le porteur sécurise la réception et casse la première ligne."
+    },
+    {
+      "question": "Quel est l'objectif collectif immédiat dès que le ballon arrive dans les mains du joueur qui a flashé au milieu du terrain ?",
+      "options": [
+        "Poser le ballon, reculer en zone arrière et attendre les huit secondes",
+        "Pivoter face au panier adverse et attaquer sans ralentir le surnombre avec les couloirs qui sprintent",
+        "Renvoyer systématiquement la balle au remettant sous le panier propre",
+        "Dribbler sur place dix secondes au rond central pour calmer le jeu"
+      ],
+      "bonne": 1,
+      "explication": "Casser un press crée aussitôt un avantage à quatre contre trois ou trois contre deux : il faut le punir en transition avant que la défense ne revienne."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pertes de balle en zone arrière ou violations des huit secondes face au press adverse.",
+    "Utilisation efficace de la soupape arrière et du flash au milieu lors des prises à deux (sans passe lobée transversale).",
+    "Nombre de paniers faciles ou tirs ouverts obtenus dans les cinq secondes suivant le franchissement du press."
+  ],
+  "duree_presentation_min": 10
+}

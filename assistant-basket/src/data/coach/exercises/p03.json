@@ -1,0 +1,364 @@
+[
+  {
+    "id": "p03-e1",
+    "lesson_id": "p03",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Boucle du Flex à cinq sans défenseur en miroir",
+    "resume": "Les cinq joueurs automatisent l'enchaînement écran horizontal puis écran descendant des deux côtés du terrain.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 5,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, place cinq plots aux repères du Flex : les deux ailes, les deux pointes et un bloc bas (un sixième plot sur l'autre bloc pour le miroir). Forme deux groupes de cinq joueurs : un groupe exécute sur le terrain pendant que l'autre observe les écrans depuis la médiane. Chaque cinq réalise trois cycles complets droite-gauche sans tir avant de finir sur le quatrième cycle, puis échange avec le groupe en attente.",
+    "deroulement": [
+      {
+        "etape": "Premier temps : passe à l'aile et coupe Flex",
+        "duree_min": 3,
+        "description": "1 passe à 3 à l'aile droite ; 5 s'ancre immobile au bloc gauche pendant que 2 prépare vers la ligne de fond et frotte l'écran vers le bloc droit."
+      },
+      {
+        "etape": "Deuxième temps : écran descendant et renversement",
+        "duree_min": 3,
+        "description": "4 descend poser l'écran vertical pour 5 qui remonte à la pointe gauche ; 3 renverse par 5 vers 1 passé à l'aile gauche."
+      },
+      {
+        "etape": "Boucle continue droite puis gauche avec finition",
+        "duree_min": 4,
+        "description": "L'équipe répète exactement en miroir avec 2 posant l'écran pour 4 (ou 3), puis conclut au signal du coach sur la passe intérieure ou le tir en haut."
+      }
+    ],
+    "consignes_coach": [
+      "Fais d'abord un pas vers la ligne de fond avant de frotter l'écran horizontal !",
+      "Poseur en bas, immobilise tes pieds avant que le coupeur passe, puis remonte aussitôt !",
+      "Ailier, protège ta balle en triple menace et ne dribble pas pour renverser !",
+      "Annoncez le cri de rythme ensemble : « Pose en bas, monte en haut ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les cinq joueurs passent sans hésitation d'un côté à l'autre sur au moins deux cycles complets.",
+      "Chaque écran horizontal et descendant est posé avec les appuis immobiles.",
+      "Le coupeur du coin frôle réellement l'épaule du poseur à chaque passage."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur d'écran horizontal oublie de remonter sur l'écran descendant et bloque le bloc bas.",
+      "Les joueurs coupent en ligne droite sans appel préparatoire vers la ligne de fond."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 5 à 7 joueurs, garde un cinq actif et fais tourner les remplaçants à chaque fin de cycle complet.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, crée trois groupes de quatre ou cinq qui tournent toutes les trois minutes."
+    },
+    "variante_plus_facile": "Marque une pause d'une seconde au sifflet après chaque écran pour valider les placements.",
+    "variante_plus_difficile": "Exécute trois cycles complets en continu en moins de 18 secondes avec finition à grande vitesse.",
+    "progression": "Une fois la mécanique des deux écrans automatisée à vide, on passe à une opposition réelle à trois contre trois sur demi-terrain."
+  },
+  {
+    "id": "p03-e2",
+    "lesson_id": "p03",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Demi-Flex à 3 contre 3 avec passeur fixe à l'aile",
+    "resume": "En 3 contre 3 plus un passeur fixe, les attaquants jouent la vraie lecture entre la coupe Flex au cercle et la remontée sur l'écran descendant.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 7,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place un passeur fixe (ou tournant toutes les quatre actions) à l'aile droite avec ballon, puis trois attaquants (au coin gauche, au bloc bas gauche et en pointe gauche) face à trois défenseurs. Le reste du groupe forme une troisième équipe de trois derrière la ligne médiane qui entre à la place de l'équipe battue après chaque mini-série de deux possessions.",
+    "deroulement": [
+      {
+        "etape": "Mise en place du demi-Flex sans dribble du passeur",
+        "duree_min": 4,
+        "description": "Au signal du passeur, le bloc pose l'écran horizontal pour le coin puis remonte sur l'écran descendant du joueur en pointe."
+      },
+      {
+        "etape": "Jeu libre jusqu'au panier ou stop",
+        "duree_min": 8,
+        "description": "Le passeur à l'aile sert la cible la plus dangereuse (coupe au cercle ou remontée en haut), puis les trois attaquants jouent la suite en 3 contre 3."
+      }
+    ],
+    "consignes_coach": [
+      "Coupeur du coin, regarde ton défenseur : s'il passe par-dessus, file au cercle ; s'il glisse dessous, arrête-toi derrière l'écran !",
+      "Poseur en bas, si la passe ne part pas dessous, utilise vite l'écran descendant de ton partenaire !",
+      "Passeur à l'aile, garde ton ballon vivant pour servir en un éclair la coupe libre !"
+    ],
+    "regles_et_score": "Le passeur à l'aile n'a pas le droit de tirer ni de dribbler avant la première passe ; la possession dure 14 secondes maximum. Attaque : +2 points si le panier est marqué directement sur la coupe horizontale (flex cut) ou sur le tir immédiat après l'écran descendant, +1 point pour un autre panier. Défense : +2 points par interception ou arrêt défensif.",
+    "criteres_reussite": [
+      "Le timing entre le poseur au bloc et le coupeur du coin oblige les défenseurs à communiquer.",
+      "Le joueur ayant posé l'écran horizontal remonte systématiquement via l'écran descendant.",
+      "Le passeur lit en priorité la coupe près du cercle avant de regarder en haut."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur et le poseur se gênent au milieu de la raquette faute d'appel préparatoire.",
+      "Le passeur à l'aile attend trop longtemps et laisse la défense récupérer son placement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 7 ou 8 joueurs, joue en 3 contre 3 avec un passeur fixe (ou le coach si 6 joueurs).",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner quatre trios toutes les deux possessions."
+    },
+    "variante_plus_facile": "Interdis aux défenseurs de changer sur les écrans pendant les quatre premières minutes.",
+    "variante_plus_difficile": "Intègre le passeur à l'aile comme quatrième attaquant actif face à un quatrième défenseur dès la passe délivrée.",
+    "progression": "On passe maintenant à une situation complète à 5 contre 5 pour maîtriser les trois réactions défensives sur les deux écrans."
+  },
+  {
+    "id": "p03-e3",
+    "lesson_id": "p03",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lire trois défenses sur l'écran horizontal et l'écran descendant",
+    "resume": "L'équipe apprend à reconnaître si la défense passe par-dessus, glisse dessous ou change sur les écrans du Flex, et à exploiter chaque réponse.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, oppose cinq attaquants en alignement Flex à cinq défenseurs (ou quatre contre quatre sans l'aile opposée). Avant chaque bloc de trois répétitions, tu donnes une consigne précise aux défenseurs : soit suivre par-dessus, soit glisser sous l'écran horizontal et surjouer la remontée, soit changer sur tous les écrans. Les deux équipes inversent les rôles après six actions.",
+    "deroulement": [
+      {
+        "etape": "Lecture 1 : défense qui glisse sous l'écran horizontal",
+        "duree_min": 4,
+        "description": "Le coupeur du coin freine derrière l'écran pour prendre le tir court ou se placer au poste bas, ou relance la boucle."
+      },
+      {
+        "etape": "Lecture 2 : sur-marquage sur la remontée du down-screen",
+        "duree_min": 4,
+        "description": "Voyant le défenseur passer haut pour couper la passe en pointe, le joueur qui remonte coupe sèchement dans le dos vers la raquette."
+      },
+      {
+        "etape": "Lecture 3 : changement défensif et duel au poste bas",
+        "duree_min": 4,
+        "description": "Les défenseurs changent sur l'écran : le plus grand verrouille son petit défenseur au bloc bas côté fort pour recevoir du passeur à l'aile."
+      }
+    ],
+    "consignes_coach": [
+      "Si ton défenseur glisse dessous l'écran horizontal, ne cours pas dans son dos : arrête-toi derrière l'écran !",
+      "Sur le down-screen, si on te ferme la sortie à trois points, plonge vite dans le dos vers le panier !",
+      "Quand ils changent, poseur, ouvre-toi et réclame la balle au poste bas contre le plus petit !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le coupeur adapte sa trajectoire (devant ou derrière l'écran) selon le choix du défenseur.",
+      "Sur un sur-jeu haut au down-screen, la coupe dans le dos est immédiate.",
+      "Après un changement défensif, le passeur à l'aile fixe et sert l'avantage de taille au poste bas."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur qui remonte sur le down-screen force la réception à 8 mètres au lieu de plonger dans le dos.",
+      "Après un changement défensif, le joueur au bloc reste face à l'aile sans verrouiller son défenseur dans son dos."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 côté ballon en supprimant la deuxième pointe.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner les remplaçants poste pour poste toutes les trois actions."
+    },
+    "variante_plus_facile": "Annonce vocalement l'option défensive choisie au début de l'action pour aider à lire.",
+    "variante_plus_difficile": "La défense choisit librement sa couverture sans prévenir à chaque nouvelle possession.",
+    "progression": "On passe maintenant à un jeu réduit à 4 contre 4 imposant la patience des renversements."
+  },
+  {
+    "id": "p03-e4",
+    "lesson_id": "p03",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 Flex patient : user la défense sur deux cycles",
+    "resume": "En 4 contre 4 demi-terrain avec règle de patience, l'équipe doit enchaîner deux renversements complets si la coupe au cercle n'est pas ouverte.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, forme des équipes de quatre qui s'opposent en quatre contre quatre (si dix joueurs ou plus, les autres forment une troisième équipe qui attend derrière la médiane et entre à la place de l'équipe qui perd la manche). L'attaque démarre chaque possession avec une horloge de 24 secondes et la règle de patience : aucun tir extérieur autorisé avant d'avoir exécuté au moins un cycle droite puis gauche (sauf lay-up grand ouvert sur coupe Flex).",
+    "deroulement": [
+      {
+        "etape": "Manche 1 : deux renversements obligatoires",
+        "duree_min": 7,
+        "description": "Les quatre joueurs enchaînent deux fois écran horizontal + écran descendant avant de pouvoir tirer à mi-distance ou à trois points."
+      },
+      {
+        "etape": "Manche 2 : cycle libre avec récompense sur la patience",
+        "duree_min": 7,
+        "description": "Les lay-ups sur coupe Flex sont autorisés dès le premier cycle, tandis que les tirs extérieurs restent bonifiés après un renversement complet."
+      }
+    ],
+    "consignes_coach": [
+      "Soyez patients : faites-les courir à travers deux écrans de chaque côté avant de tirer !",
+      "Si le lay-up sur coupe Flex est là, prenez-le ; sinon, renversez tout de suite à l'autre aile !",
+      "Ne dribblez pas vers l'autre aile : faites voyager la balle par une passe en haut !"
+    ],
+    "regles_et_score": "Horloge de 24 secondes, un seul dribble maximum pour renverser le ballon en haut. Attaque : +2 points pour un panier après au moins deux cycles complets droite-gauche ou sur une coupe Flex directe au cercle, +1 point pour tout autre panier valide ; ballon perdu si tir extérieur forcé avant le premier renversement. Défense : +2 points par stop ou interception.",
+    "criteres_reussite": [
+      "L'équipe reste disciplinée sans tir précipité durant les huit premières secondes.",
+      "Les quatre joueurs conservent le rythme des rotations même lorsque la défense essaie de casser les écrans.",
+      "Les passes de renversement en haut sont tendues et précises."
+    ],
+    "erreurs_frequentes": [
+      "À partir de la 10e seconde, les joueurs oublient la rotation et passent en un-contre-un isolé.",
+      "Le joueur au haut de raquette attend la balle à l'arrêt au lieu d'utiliser l'écran descendant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 continu en changeant attaque et défense toutes les trois possessions.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner trois équipes de quatre toutes les deux possessions."
+    },
+    "variante_plus_facile": "Limite à un seul renversement complet avant d'ouvrir tous les tirs pour les U13.",
+    "variante_plus_difficile": "Interdis tout dribble en dehors de la raquette pour forcer une circulation pure par passes.",
+    "progression": "On passe au 5 contre 5 complet face à une défense qui change systématiquement sur tous les écrans."
+  },
+  {
+    "id": "p03-e5",
+    "lesson_id": "p03",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 Flex contre défense en changement systématique",
+    "resume": "En 5 contre 5 demi-terrain, l'équipe punit une défense qui change partout en fixant les duels favorables au poste bas et en glissant tôt.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq jouent des séries de quatre possessions offensives chacune (rotations des remplaçants toutes les deux actions si plus de dix joueurs). La défense applique un changement systématique (switch) sur tous les écrans horizontaux et descendants. L'attaque joue la continuité Flex avec pour consigne prioritaire de repérer le décalage créé après le changement.",
+    "deroulement": [
+      {
+        "etape": "Manche 1 : punir au poste bas après le switch",
+        "duree_min": 8,
+        "description": "Dès que le défenseur plus petit change sur le pivot lors du flex screen ou du down-screen, le grand verrouille au bloc et reçoit de l'aile."
+      },
+      {
+        "etape": "Manche 2 : punir le switch anticipé (slip)",
+        "duree_min": 8,
+        "description": "Si la défense échange avant même le contact de l'écran, le poseur glisse aussitôt vers le cercle ou vers l'arc libre."
+      }
+    ],
+    "consignes_coach": [
+      "Quand ils changent en bas, poseur, plante ton dos sur le petit défenseur et réclame la balle !",
+      "Ailier avec la balle, descends d'un pas vers la ligne de fond pour avoir l'angle de passe au poste bas !",
+      "Dès qu'un grand se retrouve loin du cercle sur un meneur après un switch en haut, attaquez-le ou faites une passe de plus !"
+    ],
+    "regles_et_score": "Horloge à 20 secondes. Attaque : +2 points pour un panier marqué sur un avantage exploité juste après un changement défensif (passe au poste bas sur petit défenseur, slip du poseur ou attaque du grand au périmètre), +1 point pour tout autre panier. Défense : +2 points pour un arrêt défensif, un passage en force provoqué ou une perte de balle sur la passe intérieure.",
+    "criteres_reussite": [
+      "Les attaquants repèrent immédiatement les changements défensifs au lieu de continuer aveuglément la boucle.",
+      "Le poseur d'écran verrouille son avantage d'emplacement pendant 2 secondes au bloc côté fort.",
+      "Les partenaires hors du ballon s'écartent à l'opposé dès que le poste bas reçoit."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier passe au poste bas depuis le haut de l'arc dans les mains de l'aide au lieu de descendre l'angle de passe.",
+      "Les quatre autres joueurs regardent le poste bas sans vider le côté ou offrir une ressortie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en supprimant un poste extérieur côté faible.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les deux possessions poste pour poste."
+    },
+    "variante_plus_facile": "Limite les défenseurs à changer uniquement sur l'écran horizontal en bas.",
+    "variante_plus_difficile": "Autorise la défense à faire une prise à deux immédiate sur le poste bas dès la réception pour travailler la ressortie.",
+    "progression": "L'équipe transfère maintenant toute la continuité Flex et ses lectures en match à thème 5 contre 5 tout terrain."
+  },
+  {
+    "id": "p03-e6",
+    "lesson_id": "p03",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : continuité Flex et usure défensive",
+    "resume": "En match 5 contre 5 tout terrain, les attaques placées se jouent en système Flex avec bonification pour la patience, les coupes et les lectures de changement.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq s'affrontent sur deux mi-temps de dix minutes (remplacements toutes les trois minutes si l'effectif dépasse dix joueurs). La contre-attaque directe reste autorisée en moins de six secondes ; dès que la défense est repliée, l'attaque s'organise immédiatement en continuité Flex des deux côtés sans isolations prolongées.",
+    "deroulement": [
+      {
+        "etape": "Première mi-temps : lancement automatique en Flex placé",
+        "duree_min": 10,
+        "description": "Sur chaque attaque placée, le meneur appelle le Flex, lance vers l'aile et les cinq font tourner la boucle au moins une fois avant le tir extérieur."
+      },
+      {
+        "etape": "Deuxième mi-temps : lecture libre et adaptation défensive",
+        "duree_min": 10,
+        "description": "Les défenses peuvent alterner homme à homme, changement ou pression sur les lignes de passe ; les attaques répondent par les lectures Flex."
+      }
+    ],
+    "consignes_coach": [
+      "Si la contre-attaque ne donne pas un lay-up direct, placez tout de suite votre Flex !",
+      "Soyez patients : faites les écrans solides en bas et remontez forts sur l'écran descendant !",
+      "Lisez les changements défensifs pour punir au poste bas et gardez l'espacement à l'opposé !",
+      "Après le tir, deux joueurs au rebond et trois en sécurité de repli !"
+    ],
+    "regles_et_score": "Score normal de match (2 points / 3 points / lancers francs). Bonus liés au thème : +2 points bonus pour chaque panier marqué directement sur une coupe horizontale (flex cut), sur une remontée après écran descendant ou sur un avantage exploité au poste bas après changement ; +1 point bonus si l'équipe enchaîne deux renversements complets avant de marquer ; -1 point pour un tir contesté pris avant toute coupe ou écran sur attaque placée.",
+    "criteres_reussite": [
+      "Transition fluide entre la course de contre-attaque et la mise en place du Flex sans temps mort.",
+      "Au moins quatre paniers du match issus directement d'une coupe Flex, d'un down-screen ou d'un duel au poste bas après switch.",
+      "Tous les joueurs participent aux deux rôles (poseur et coupeur) sans rester statiques."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de lancer le Flex en fin de match sous la fatigue et revenir à du un-contre-un statique.",
+      "Couper trop tôt au bloc bas avant que l'écran horizontal soit posé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 tout terrain en maintenant le cycle à quatre joueurs.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les trois minutes et demande au banc de repérer la meilleure lecture Flex."
+    },
+    "variante_plus_facile": "Supprime la pénalité de -1 point et autorise un appel vocal du coach sur les premiers lancements en mi-temps 1.",
+    "variante_plus_difficile": "Interdis tout un-contre-un en isolement sur attaque placée avant la 16e seconde de possession.",
+    "progression": "En match officiel, sers-toi du Flex pour fatiguer les défenses physiques et forcer des erreurs de communication en 2e mi-temps."
+  }
+]

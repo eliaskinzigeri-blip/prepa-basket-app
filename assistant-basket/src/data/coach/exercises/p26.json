@@ -1,0 +1,255 @@
+[
+  {
+    "id": "p26-e1",
+    "lesson_id": "p26",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Transition à cinq couloirs selon l'ordre d'arrivée",
+    "resume": "Quel que soit le joueur qui capte le rebond, il pousse la balle dans l'axe pendant que ses quatre partenaires remplissent ailes et coins selon leur ordre d'arrivée.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise tout le terrain avec cinq plots au panier opposé marquant les cinq postes au large : sommet, deux ailes et deux coins. Cinq joueurs se placent en cercle dans la raquette de départ pendant que les autres attendent en vague derrière la ligne de fond. Tu lances le ballon contre la planche ; le joueur qui prend le rebond — grand ou petit — part en dribble dans l'axe, et les quatre autres sprintent vers le plot libre le plus proche de leur couloir. Ils enchaînent deux passes rapides avant de tirer. Tu observes depuis le rond central.",
+    "deroulement": [
+      {"etape": "Départs variés après rebond", "duree_min": 4, "description": "Chaque vague prend le rebond et pousse sans aucune passe en arrière : les deux premiers sortis prennent les deux coins, les suivants les deux ailes."},
+      {"etape": "Passe, coupe et remplacement", "duree_min": 3, "description": "Une fois les cinq plots occupés, le porteur passe à une aile et coupe vers le cercle pendant que les autres décalent d'un plot pour finir en lay-up."},
+      {"etape": "Alternance rapide avec retour", "duree_min": 3, "description": "Les groupes reviennent dans l'autre sens à un rythme soutenu en changeant à chaque fois de porteur initial."}
+    ],
+    "consignes_coach": [
+      "Qui prend le rebond pousse dans l'axe : ne ralentis pas pour chercher le meneur !",
+      "Les quatre autres : sprintez d'abord dans les coins pour élargir au maximum le terrain.",
+      "Ne venez jamais couper la route du porteur dans le couloir central.",
+      "Parlez pour annoncer quel plot vous prenez : « coin droit ! », « aile gauche ! »."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les cinq plots au large sont occupés en moins de 4 secondes après le rebond.",
+      "Aucun joueur ne vient demander la balle dans l'axe derrière ou devant le rebondeur.",
+      "8 enchaînements passe et coupe sur 10 se concluent sans hésitation ni passe forcée."
+    ],
+    "erreurs_frequentes": [
+      "Le grand s'arrête sous son panier pour chercher le meneur après le rebond.",
+      "Les arrières trottinent au centre en gênant le couloir de remontée.",
+      "Deux joueurs courent vers le même coin faute de communication."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à quatre (axe, deux ailes et un coin) avec quatre plots en attaque.",
+      "plus_de_joueurs": "Fais partir trois vagues de cinq joueurs enchaînées toutes les 20 secondes."
+    },
+    "variante_plus_facile": "Désigne avant le lancer contre la planche quel joueur va capter le rebond et remonter la balle.",
+    "variante_plus_difficile": "Place deux défenseurs en repli dans la moitié adverse pour obliger le porteur à lire s'il tire, passe au coin ou attaque la raquette vide.",
+    "progression": "L'exercice suivant ajoute trois défenseurs en demi-terrain pour travailler passe, coupe et écran hors ballon."
+  },
+  {
+    "id": "p26-e2",
+    "lesson_id": "p26",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 au large : passe, coupe ou écran inversé",
+    "resume": "En 3c3 avec la raquette vide, chaque joueur sans poste fixe enchaîne après sa passe soit une coupe dans le dos, soit un écran pour son partenaire.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 3c3 en demi-terrain avec trois joueurs placés au large sur le sommet et les deux ailes, laissant la raquette totalement vide. Les trios en attente restent derrière la ligne médiane. Aucun joueur n'a de numéro attribué : après chaque passe, le passeur doit obligatoirement agir en coupant fort vers le cercle ou en allant poser un écran hors ballon au troisième joueur, tandis que les autres ajustent leur espacement. Rotation toutes les trois possessions. Tu restes au coin pour juger le rythme.",
+    "deroulement": [
+      {"etape": "Règle « passe et coupe » obligatoire", "duree_min": 3, "description": "Sur les trois premières minutes, chaque passeur coupe aussitôt dans la peinture vide puis ressort à l'arc s'il ne reçoit pas."},
+      {"etape": "Choix entre coupe et écran", "duree_min": 4, "description": "Le passeur choisit soit de couper dans le dos de son défenseur, soit de poser un écran au partenaire sans ballon côté opposé."},
+      {"etape": "Enchaînement libre avec écrans porteurs", "duree_min": 3, "description": "Autorise aussi un passeur à enchaîner main-à-main ou écran porteur pour varier toutes les fonctions."}
+    ],
+    "consignes_coach": [
+      "Ne reste jamais planté après ta passe : coupe vers le cercle ou pose un écran !",
+      "Profitez de la raquette vide dès qu'un défenseur tourne la tête.",
+      "Petits comme grands, posez des écrans solides puis ressortez au large.",
+      "Si tu reçois et que ton défenseur est en retard, attaque droit dans l'espace libre."
+    ],
+    "regles_et_score": "Possessions de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour un panier marqué sur coupe dans la raquette libre après passe, ou juste après un écran posé par un joueur extérieur. Malus -1 point si un passeur reste immobile plus de deux secondes après avoir lâché la balle. Le premier trio à 12 points gagne.",
+    "criteres_reussite": [
+      "Au moins 80 % des passes sont immédiatement suivies d'une coupe ou d'un écran.",
+      "La raquette reste libérée dès que la coupe est terminée sans encombrement.",
+      "Les trois joueurs touchent tous les rôles (porteur, coupeur, écranneur) au fil des possessions."
+    ],
+    "erreurs_frequentes": [
+      "Regarder sa passe en restant figé derrière l'arc.",
+      "Couper à moitié sans menacer le cercle.",
+      "Oublier de se replacer à l'espace libre laissé par le coupeur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner trois trios sur un demi-terrain avec changements rapides.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec deux trios sur chaque panier."
+    },
+    "variante_plus_facile": "Les défenseurs n'ont pas le droit de changer sur les écrans hors ballon pendant la première manche.",
+    "variante_plus_difficile": "Limite chaque joueur à deux dribbles maximum par réception pour forcer le jeu sans ballon.",
+    "progression": "L'exercice suivant travaille le versant défensif : communiquer et tenir les changements sur écrans."
+  },
+  {
+    "id": "p26-e3",
+    "lesson_id": "p26",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 : annoncer le changement et résister sur le duel",
+    "resume": "En 3c3 avec écran entre extérieur et intérieur, la défense communique tôt son changement, protège la ligne de passe au poste bas et ferme le rebond.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place trois attaquants : un extérieur porteur en tête, un grand poseur d'écran au coude et un troisième joueur au coin opposé. Trois défenseurs ont pour consigne d'appliquer un changement systématique sur l'écran entre le petit et le grand. Dès le changement effectué, l'intérieur attaquant essaie d'exploiter le petit défenseur au poste bas pendant que le troisième défenseur prépare l'aide côté faible. Rotation toutes les trois actions. Tu te tiens sous le panier pour vérifier la voix et les appuis.",
+    "deroulement": [
+      {"etape": "Communication avant le contact", "duree_min": 3, "description": "Répétition ciblée : le défenseur du poseur annonce « change ! » deux mètres avant l'écran pour que les deux défenseurs échangent sans collision."},
+      {"etape": "Résistance trois quarts devant au poste bas", "duree_min": 5, "description": "Le petit défenseur passé sur le grand défend trois quarts côté balle pour gêner l'entrée pendant que le troisième défenseur se rapproche de la raquette en aide."},
+      {"etape": "Aide et écran de retard final", "duree_min": 4, "description": "Si la balle entre au poste bas ou part à l'opposé sur l'aide, les trois défenseurs tournent en rythme puis verrouillent tous le rebond."}
+    ],
+    "consignes_coach": [
+      "Parlez deux mètres avant l'écran : « change ! » fort et clair.",
+      "Petit défenseur face au grand : place un bras devant lui côté balle et empêche la passe facile.",
+      "Troisième défenseur : viens en aide dans la raquette dès que la balle regarde le poste bas.",
+      "Au tir, tout le monde touche son joueur et fait écran de retard, même les extérieurs !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le cri « change ! » est audible avant le contact sur 9 écrans sur 10.",
+      "Le petit défenseur retarde l'entrée de balle au poste bas pendant au moins 3 secondes.",
+      "Chaque tir est suivi de trois écrans de retard clairs des défenseurs."
+    ],
+    "erreurs_frequentes": [
+      "Annoncer le changement trop tard et laisser deux défenseurs suivre le porteur.",
+      "Se placer juste derrière le grand attaquant au poste bas et subir un panier facile.",
+      "Regarder voler le ballon au rebond sans bloquer l'intérieur adversaire."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 au sommet et au poste bas avec un passeur fixe à l'aile.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un terrain ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Le passeur doit attendre deux secondes après le changement avant d'envoyer la balle au poste bas.",
+    "variante_plus_difficile": "Autorise l'attaque à feinter l'écran pour punir un changement anticipé.",
+    "progression": "L'exercice suivant réunit attaque et défense sans poste en 4c4 avec bonus de polyvalence."
+  },
+  {
+    "id": "p26-e4",
+    "lesson_id": "p26",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : toutes les casquettes valorisées",
+    "resume": "En 4c4 demi-terrain avec changements défensifs autorisés, les équipes marquent des points bonus lorsque extérieurs et intérieurs inversent leurs fonctions habituelles.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Installe un 4c4 en demi-terrain en mélangeant grands et petits dans chaque quatuor. L'attaque démarre toujours à quatre joueurs au large autour de l'arc pour garder la raquette libre. Un troisième quatuor attend en bord de terrain et remplace l'équipe sortante toutes les trois possessions. Chaque joueur doit oser remplir des fonctions inhabituelles : écrans posés par les petits, créations ou tirs à trois points des grands, coupes opportunistes et changements défensifs communiqués. Tu arbitres et comptes les bonus à voix haute.",
+    "deroulement": [
+      {"etape": "Briefing sur la polyvalence", "duree_min": 2, "description": "Explique les actions bonifiées pour encourager les petits à poser des écrans et les grands à créer au large."},
+      {"etape": "Manche 1 : attaque à quatre au large", "duree_min": 5, "description": "Les équipes enchaînent passes, coupes et écrans libres avec la peinture vide."},
+      {"etape": "Manche 2 : lecture des changements défensifs", "duree_min": 5, "description": "La défense change systématiquement sur les écrans ; l'attaque cherche le décalage par la coupe ou le jeu au large."}
+    ],
+    "consignes_coach": [
+      "Petits : allez poser de vrais écrans pour vos grands ou coupez dans la raquette libre !",
+      "Grands : écartez la défense au large, jouez le main-à-main ou osez le tir ouvert !",
+      "En défense, communiquez « change ! » et tenez le duel avec solidarité côté faible.",
+      "Pas d'attente immobile : remplissez toujours l'espace laissé libre."
+    ],
+    "regles_et_score": "Possessions de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point si le panier fait suite à un écran posé par un joueur extérieur, à une passe décisive ou un tir à trois points d'un joueur intérieur, ou à une coupe dans une raquette vidée. +1 point pour la défense sur un stop obtenu après changement défensif suivi d'un rebond contrôlé. Premier quatuor à 14 points.",
+    "criteres_reussite": [
+      "Au moins 4 actions bonifiées de polyvalence par manche.",
+      "Les quatre joueurs d'une même équipe participent au jeu au large et aux coupes.",
+      "Les changements défensifs restent fluides sans laisser de couloir ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Les grands retournent automatiquement camper sous le cercle dès le début de l'action.",
+      "Les petits refusent de poser des écrans ou restent spectateurs à trois points.",
+      "Oublier de punir un changement défensif par une passe ou une coupe rapide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes bonus de polyvalence.",
+      "plus_de_joueurs": "Fais tourner quatre équipes de quatre sur deux demi-terrains."
+    },
+    "variante_plus_facile": "Accorde le bonus dès qu'un petit pose un écran ou coupe dans la peinture, même sans panier immédiat.",
+    "variante_plus_difficile": "Interdis au même joueur de prendre deux tirs consécutifs ou de remonter deux fois de suite la balle.",
+    "progression": "L'exercice suivant passe au 5c5 tout-terrain en liant transition libre et attaque à cinq au large."
+  },
+  {
+    "id": "p26-e5",
+    "lesson_id": "p26",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 tout-terrain : transition libre et cinq au large",
+    "resume": "En 5c5 tout-terrain, n'importe quel rebondeur pousse la transition pendant que ses coéquipiers remplissent les espaces au large et enchaînent sans poste fixe.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Organise un 5c5 sur tout le terrain avec deux ou trois remplaçants qui tournent toutes les 3 minutes. Après chaque rebond défensif ou panier encaissé, aucun joueur n'a le droit d'attendre le meneur : le joueur le plus proche pousse ou relance vite tandis que les quatre autres courent occuper les ailes et les coins. Arrivée en demi-terrain, l'équipe enchaîne en attaque à cinq au large contre une défense autorisée à changer sur tous les écrans. Tu arbitres et comptes les points bonus.",
+    "deroulement": [
+      {"etape": "Mise en route et rappel des couloirs", "duree_min": 2, "description": "Rappelle la règle de l'ordre d'arrivée en transition et la défense par changements communiqués."},
+      {"etape": "Manche 1 : relance libre après rebond", "duree_min": 6, "description": "Jeu continu avec priorité à la remontée immédiate par le rebondeur et à l'écartement dans les coins."},
+      {"etape": "Manche 2 : attaque placée et changements", "duree_min": 7, "description": "Si la transition est contenue, les cinq joueurs enchaînent écrans, coupes et faux écrans dans une raquette ouverte."}
+    ],
+    "consignes_coach": [
+      "Premier réflexe au rebond : lève la tête et pousse ou passe devant, sans chercher un numéro précis !",
+      "Les quatre sans ballon : sprintez dans les coins avant de remonter aux ailes si besoin.",
+      "En attaque placée, enchaînez passe, coupe et écran quel que soit votre poste habituel.",
+      "En défense, annoncez les changements tôt et fermez ensemble le rebond défensif."
+    ],
+    "regles_et_score": "Possessions de 20 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour un panier marqué en moins de 8 secondes quand un ailier ou un intérieur a remonté le ballon en transition avec les coins étirés, ou après un écran posé par un extérieur sur demi-terrain. Malus -1 point si un joueur coupe la route au rebondeur en réclamant la balle dans l'axe. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des transitions remplissent les deux coins avant le milieu de terrain.",
+      "Au moins 4 transitions ou paniers bonifiés par la polyvalence des fonctions.",
+      "Moins de 2 malentendus défensifs sur les changements sur écrans."
+    ],
+    "erreurs_frequentes": [
+      "Ralentir la remontée pour attendre le meneur habituel.",
+      "Se regrouper à trois au sommet dès que la transition s'arrête.",
+      "Oublier de bloquer au rebond après un changement défensif."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain avec les mêmes règles de transition libre et d'écartement.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq en manches de 4 minutes chacune."
+    },
+    "variante_plus_facile": "Interdis les changements défensifs en transition pour laisser l'attaque lire plus calmement.",
+    "variante_plus_difficile": "Oblige au moins un écran inversé ou un faux écran avant tout tir sur attaque placée.",
+    "progression": "Le match à thème final met l'ensemble de l'équipe en situation réelle de jeu sans poste fixe."
+  },
+  {
+    "id": "p26-e6",
+    "lesson_id": "p26",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : fonctions libres et polyvalence totale",
+    "resume": "Match 5c5 complet sans numéros assignés où le barème valorise la transition selon l'ordre d'arrivée, l'enchaînement des fonctions et les changements défensifs.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 sur tout le terrain en deux mi-temps de 7 minutes, en composant volontairement deux équipes équilibrées sans attribuer de postes fixes. Les remplaçants tournent toutes les 3 minutes et tiennent le décompte des actions polyvalentes au tableau. Chaque équipe alterne attaque rapide selon l'ordre d'arrivée, jeu à cinq au large et changements défensifs communiqués sur les écrans. Tu arbitres et commentes à voix haute les points bonus accordés.",
+    "deroulement": [
+      {"etape": "Briefing du match", "duree_min": 2, "description": "Rappelle le principe central : jouer sa fonction du moment plutôt que son numéro, en attaque comme en défense."},
+      {"etape": "Première mi-temps", "duree_min": 7, "description": "Match libre avec bonus pour transitions poussées par tout joueur, coupes en raquette vide et stops après changements."},
+      {"etape": "Mi-temps coaching", "duree_min": 3, "description": "Souligne les joueurs qui ont su remplir plusieurs casquettes et ajuste les réactions après changement défensif."},
+      {"etape": "Seconde mi-temps et bilan", "duree_min": 8, "description": "Sept minutes finales disputées suivies d'une minute de retour collectif sur les progrès de polyvalence."}
+    ],
+    "consignes_coach": [
+      "Ne demandez pas « quel est mon poste ? », demandez-vous « quelle est ma fonction sur cette action ? ».",
+      "En transition, remplissez d'abord les deux coins pour garder l'axe et la raquette libres.",
+      "En attaque placée : portez, étirez, posez des écrans et coupez avec la même intensité.",
+      "En défense, annoncez les changements tôt, tenez les duels temporaires et verrouillez tous le rebond."
+    ],
+    "regles_et_score": "Deux mi-temps de 7 minutes, chronomètre continu sauf temps mort. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour un panier marqué en transition poussée par un autre joueur que le meneur habituel avec coins étirés ; +1 point pour un panier issu d'une coupe opportuniste dans une raquette vidée ou d'un écran posé par un extérieur ; +1 point pour un stop défensif après changement communiqué et rebond verrouillé. Malus -1 point si un joueur gêne la remontée d'un partenaire dans le même couloir. L'équipe totalisant le plus de points gagne.",
+    "criteres_reussite": [
+      "Chaque joueur présent sur le terrain valide au moins deux fonctions différentes par mi-temps.",
+      "Au moins 5 bonus collectifs de polyvalence obtenus par équipe.",
+      "Communication défensive constante sur les écrans et participation des cinq joueurs au rebond."
+    ],
+    "erreurs_frequentes": [
+      "Revenir aux réflexes figés en fin de match en donnant toujours la balle au même meneur.",
+      "Rester statique au large quand un grand libère la raquette.",
+      "Subir un changement défensif sans aide côté faible."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain avec les mêmes règles de bonus et de changements défensifs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq par manches de 4 minutes chacune."
+    },
+    "variante_plus_facile": "Retire les malus et attribue les bonus à toute action collective impliquant au moins trois joueurs.",
+    "variante_plus_difficile": "Impose qu'un joueur différent du meneur remonte au moins une possession sur deux.",
+    "progression": "Ce match ancre la polyvalence moderne de l'effectif ; la leçon suivante aborde la lecture de la fin de possession et de l'horloge des 24 secondes."
+  }
+]

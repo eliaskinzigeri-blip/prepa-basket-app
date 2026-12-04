@@ -1,0 +1,137 @@
+{
+  "id": "p12",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "La défense pack-line et no-middle : appliquer le mur et le briser",
+  "resume": "Tu fais travailler à toute l'équipe les principes de la pack-line et du no-middle en défense (aides d'intervalle, close-outs et ice) ainsi que les contre-mesures offensives collectives.",
+  "objectif_equipe": "En 5c5 sur demi-terrain, la défense ferme l'axe central, tient quatre joueurs sous la ligne du ballon en gap help et réalise des close-outs contrôlés ; en attaque, l'équipe punit ce mur par la transition, les renversements en skip pass, les flare screens et le rejet d'écran contre l'ice.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "La défense pack-line, créée par Dick Bennett et popularisée par Tony Bennett, est une homme à homme très regroupée : seul le défenseur du porteur met une forte pression sur le ballon, tandis que les quatre autres restent dans un arc imaginaire autour de la raquette pour fermer tous les intervalles (gap help). La règle no-middle poursuit un objectif voisin : interdire toute pénétration dans l'axe central en orientant l'attaquant vers la touche ou la ligne de fond (couverture ice sur écran latéral). Pour toi, coach, l'enjeu est double : savoir appliquer ce mur collectif en défense et apprendre à ton attaque à le fissurer sans forcer dans le trafic."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un arc de plots à environ un mètre à l'intérieur de la ligne à 3 points (ou utilise des repères visuels sur le demi-terrain). Travaille d'abord le positionnement défensif à 4 contre 4 : le défenseur du porteur verrouille l'épaule côté axe (no-middle), pendant que ses trois partenaires restent deux pieds dans la pack-line sous la ligne du ballon, puis sprintent en close-out contrôlé à chaque passe. Passe ensuite côté attaque contre une pack-line compacte et une couverture ice : fais travailler la transition rapide, les renversements avec skip passes, les écrans d'écartement (flare) et le rejet d'écran vers la ligne de fond."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans le prolongement du sommet ou de l'aile pour évaluer les deux camps. Côté défensif, surveille les joueurs à une passe du ballon : s'ils collent leur attaquant à 3 points au lieu de fermer l'intervalle dans la pack-line, les pénétrations traversent tout le milieu. Vérifie aussi que les close-outs sont freinés, main haute, sans faute bête ni saut sur feinte. Côté offensif, observe la patience de tes joueurs : s'ils foncent en 1c1 dans un mur de quatre défenseurs, ils perdent le ballon ; s'ils renversent vite par skip pass ou rejettent l'écran sur ice, les brèches s'ouvrent immédiatement."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne aux joueurs deux règles très visuelles pour la défense et deux solutions simples pour l'attaque. En défense, dis : « Un joueur presse le ballon en fermant le milieu, les quatre autres ont les deux pieds dans la ligne d'aide — dès que la balle voyage, on sprinte en close-out puis on verrouille l'axe ». En attaque, répète : « On ne traverse jamais un mur en dribble : on frappe vite en transition, ou on fait voyager la balle d'un côté à l'autre par renversements, feintes de tir et écrans d'écartement ; et si on te refuse l'écran en ice, rejette vers la ligne de fond ! »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 est au sommet avec ballon, 2 à l'aile droite, 3 à l'aile gauche, 4 dans le coin gauche et 5 près du bloc gauche. L'attaque cherche la faille dans le dispositif pack-line.",
+      "defense": "D1 presse fort le porteur au sommet pour gêner sa vision. D2, D3, D4 et D5 sont tous regroupés à l'intérieur de l'arc imaginaire autour de la raquette pour fermer chaque intervalle (gap help).",
+      "regard_du_coach": "Quatre défenseurs ont bien les deux pieds dans la pack-line sous la ligne du ballon, sans coller les attaquants à une passe."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe à 2 à l'aile droite. En attaque, 2 menace par une feinte de tir puis observe l'orientation de D2 et D1.",
+      "defense": "D2 sprinte en close-out contrôlé sur 2 et verrouille son épaule haute côté axe (no-middle) pour lui interdire le milieu ; D1 recule aussitôt dans l'intervalle en gap help entre 1 et 2.",
+      "regard_du_coach": "D2 freine à petits pas avant le contact en fermant l'axe, et D1 a déjà sauté à la balle vers le couloir central."
+    },
+    {
+      "temps": "3",
+      "attaque": "5 monte poser un écran porteur latéral à 2. Voyant D2 verrouiller très haut son épaule côté axe (ice), 2 choisit soit de rejeter l'écran vers la ligne de fond pour un floater avant D5, soit d'envoyer une skip pass tendue vers 3 ou 4 côté opposé.",
+      "defense": "D2 applique la couverture ice en refusant l'écran vers le sommet et en orientant vers D5 reculé ; D3 et D4 protègent le rouleur dans la peinture.",
+      "regard_du_coach": "En attaque, 2 ne force jamais contre la touche : il rejette l'écran ou renverse vite côté faible où D3/D4 sont très enfoncés."
+    },
+    {
+      "temps": "4",
+      "attaque": "Contre-mesure pack-line : après le renversement, 3 et 4 enchaînent un flare screen ou un DHO pendant que 2 coupe ou se place à 3 points. Une feinte de tir fait sauter le close-out et ouvre enfin une pénétration propre.",
+      "defense": "D3 et D4 doivent courir loin en close-out sur la passe sautée et communiquer sur le flare screen sans ouvrir l'axe central.",
+      "regard_du_coach": "Plus l'attaque multiplie les renversements et skip passes, plus les close-outs adverses s'allongent et perdent leur équilibre."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1, en défense, de presser fort au sommet ou de fermer le gap help dès la passe à l'aile ; en attaque, de frapper en transition avant le regroupement puis d'enchaîner renversements et DHO sans forcer l'isolation.",
+    "arriere": "Demande au 2, en défense, de rester dans l'arc pack-line loin du ballon et de verrouiller le no-middle sur l'aile ; en attaque, d'utiliser les flare screens, les feintes de tir sur close-out et le rejet d'écran face à l'ice.",
+    "ailier": "Demande au 3, en défense, de protéger les intervalles côté faible et de couvrir les coupes ; en attaque, d'étirer le côté opposé pour punir les aides profondes sur skip pass ou poser des flare screens pour le 2.",
+    "ailier_fort": "Demande au 4, en défense, de communiquer et de fermer l'aide sur le rouleur en couverture ice ; en attaque, de tenir le coin opposé pour allonger les close-outs ou d'enchaîner des main-à-mains rapides.",
+    "pivot": "Demande au 5, en défense, de tenir la raquette en couverture drop/ice derrière les extérieurs ; en attaque, de poser des écrans latéraux solides prêts à se retourner en re-écran ou en plongée si le porteur rejette l'écran."
+  },
+  "points_observation": [
+    "En pack-line, un seul défenseur presse fort la balle ; les quatre autres restent dans l'arc d'aide sous la ligne du ballon.",
+    "Sur chaque passe, le défenseur du receveur sprinte en close-out contrôlé, freine avant l'attaquant et ferme l'axe (no-middle).",
+    "Sur un écran latéral, la couverture ice refuse l'axe et canalise vers le grand reculé pendant que le côté faible tient le rouleur.",
+    "En attaque contre pack-line, l'équipe refuse le 1c1 dans le mur et multiplie renversements et skip passes.",
+    "Une feinte de tir ou un flare screen déséquilibre les close-outs longs de la pack-line.",
+    "Face à l'ice, le porteur rejette l'écran vers la ligne de fond si le défenseur monte trop haut, ou renverse à l'opposé."
+  ],
+  "erreurs": [
+    {
+      "erreur": "En défense pack-line, les joueurs à une passe collent leur attaquant derrière l'arc.",
+      "cause": "Ils ont peur du tir à 3 points immédiat et oublient que l'aide d'intervalle doit stopper les pénétrations.",
+      "correction_coach": "Trace ou pose une ligne de plots à un mètre sous l'arc et exige que tout défenseur sans ballon garde les deux pieds dedans jusqu'à ce que la balle arrive à son joueur."
+    },
+    {
+      "erreur": "Le close-out arrive hors de contrôle et saute sur la moindre feinte de tir.",
+      "cause": "Le défenseur sprinte à plein régime sans freiner à petits pas sur les deux derniers mètres.",
+      "correction_coach": "Fais répéter les close-outs « sprint puis petits pas rapides, mains hautes, fesses basses » et sanctionne chaque saut dans le vide."
+    },
+    {
+      "erreur": "En attaque contre pack-line, l'ailier tente un 1c1 direct en ligne droite contre quatre aides.",
+      "cause": "Il ignore le mur regroupé et cherche à forcer au lieu de faire circuler le ballon.",
+      "correction_coach": "Ajoute un bonus ou une règle : interdiction d'attaquer la raquette sur demi-terrain avant au moins une skip pass ou deux renversements rapides."
+    },
+    {
+      "erreur": "Face au no-middle ou à l'ice, le porteur s'enferme contre la touche et perd le ballon.",
+      "cause": "Il accepte la direction imposée sans lire la hauteur de la hanche du défenseur ni le coin opposé.",
+      "correction_coach": "Travaille la lecture à deux options : si le défenseur verrouille trop haut, rejette vers la ligne de fond pour un floater ; s'il ferme le fond, arrête-toi et envoie la skip pass."
+    }
+  ],
+  "retenir": [
+    "En pack-line, un défenseur presse le ballon pendant que quatre ferment les intervalles dans l'arc d'aide.",
+    "Le no-middle verrouille l'axe central et l'ice refuse l'écran porteur latéral vers le haut.",
+    "On bat la pack-line par la vitesse de transition, les renversements, les skip passes et les flare screens.",
+    "À la réception face au close-out : feinte de tir ou tir rapide avant que le mur se reforme.",
+    "Contre l'ice, rejette l'écran vers la ligne de fond ou renverse vers le côté faible."
+  ],
+  "quiz": [
+    {
+      "question": "En défense pack-line, tu vois que D2 colle son ailier à 3 points pendant que le meneur attaque D1 en tête de raquette. Quelle correction donnes-tu à D2 ?",
+      "options": [
+        "Continuer à coller encore plus fort son joueur",
+        "Reculer deux pieds dans l'arc imaginaire sous la ligne du ballon pour fermer l'intervalle (gap help) puis sprinter en close-out sur la passe",
+        "Aller doubler systématiquement sous le panier opposé",
+        "Se retourner dos au ballon"
+      ],
+      "bonne": 1,
+      "explication": "En pack-line, seuls les défenseurs dans l'arc d'aide sous la ligne du ballon peuvent freiner les pénétrations avant le cercle, tout en restant prêts à sprinter en close-out si le ballon arrive à leur joueur."
+    },
+    {
+      "question": "Ton équipe attaque une pack-line très compacte déjà en place. Quel enchaînement collectif conseilles-tu à tes joueurs ?",
+      "options": [
+        "Enchaîner les isolations directes en dribble au milieu de la raquette",
+        "Multiplier les renversements, passes sautées côté faible, DHO et flare screens pour allonger les close-outs",
+        "Attendre 15 secondes sans passer la balle",
+        "Mettre quatre joueurs dans la raquette"
+      ],
+      "bonne": 1,
+      "explication": "La pack-line craint le mouvement rapide du ballon d'un côté à l'autre et les écrans sans ballon côté faible, qui forcent des close-outs longs faciles à punir au tir ou sur feinte."
+    },
+    {
+      "question": "Sur un écran porteur latéral, la défense applique la couverture ice en verrouillant très haut l'épaule côté axe. Quelle lecture demandes-tu au porteur ?",
+      "options": [
+        "Foncer par-dessus l'écran en provoquant une faute offensive",
+        "Rejeter l'écran vers l'espace libre de la ligne de fond pour un tir ou un floater, ou renverser à l'opposé",
+        "Rester bloqué contre la ligne de touche en dribblant sur place",
+        "Reculer jusqu'au milieu de terrain"
+      ],
+      "bonne": 1,
+      "explication": "En verrouillant haut pour refuser l'écran côté axe, le défenseur ouvre lui-même l'espace vers la ligne de fond : rejeter l'écran ou renverser côté faible punit immédiatement l'ice."
+    }
+  ],
+  "indicateurs_match": [
+    "En défense : nombre de pénétrations contenues hors de la raquette grâce au gap help et au no-middle sans faute sur close-out.",
+    "En attaque : nombre de renversements et de skip passes ouvrant des tirs à 3 points ou des drives sur close-outs longs.",
+    "Efficacité sur écrans porteurs latéraux face à l'ice : rejets vers la ligne de fond ou renversements propres sans perte de balle contre la touche."
+  ],
+  "duree_presentation_min": 12
+}

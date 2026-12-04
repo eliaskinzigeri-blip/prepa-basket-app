@@ -1,0 +1,315 @@
+{
+  "d03-e1": [
+    {
+      "legende": "Cinq joueurs se placent sur les cinq plots des postes (1 au sommet avec la balle, 2 aile droite, 3 aile gauche, 4 coude gauche, 5 bloc bas droit), sans défenseur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "1 meneur"},
+          {"pos": "bloc_d", "texte": "5 pivot"}
+        ]
+      }
+    },
+    {
+      "legende": "4 s'écarte dans le coin gauche pour ouvrir la raquette ; 2 sert 5 au bloc bas puis descend au coin droit pendant que 3 coupe au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": "coin_g"},
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "4 écarte"},
+          {"pos": "coin_d", "texte": "2 libère"}
+        ]
+      }
+    },
+    {
+      "legende": "5 reçoit au bloc bas et ressort la balle vers 2 replacé dans le coin droit pour le tir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": [45, 16]},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir de 2"}
+        ]
+      }
+    }
+  ],
+  "d03-e2": [
+    {
+      "legende": "Trois attaquants (1 au sommet, 2 à l'aile droite, 5 au bloc bas droit) font face à deux défenseurs (D2 et D5) ; 1 lance l'action vers 2.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "5 scelle D5"}
+        ]
+      }
+    },
+    {
+      "legende": "2 passe à 5 au bloc bas puis descend dans le coin droit ; 5 attaque D5 ou ressort vers 2 si D2 vient aider.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [67, 25]},
+          {"id": "D5", "pos": [56, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "sortie de 5"}
+        ]
+      }
+    }
+  ],
+  "d03-e3": [
+    {
+      "legende": "Sur l'annonce « Dedans ! », 5 s'ancre au bloc bas droit tandis que 1, 2 et 3 écartent les trois défenseurs pour ouvrir la passe intérieure.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [68, 28]},
+          {"id": "D3", "pos": [38, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "Dedans : ancrage"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur « Dehors ! », 5 s'écarte dans le coin droit et libère la raquette : 3 coupe aussitôt au cercle sur la passe de 1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [76, 22]},
+          {"id": "D3", "pos": [32, 34]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "raquette libre"},
+          {"pos": "coin_d", "texte": "Dehors : stretch"}
+        ]
+      }
+    }
+  ],
+  "d03-e4": [
+    {
+      "legende": "Après le contournement du plot au milieu, les quatre attaquants se répartissent vite les quatre fonctions : sommet, deux ailes et un intérieur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 62], "balle": true},
+          {"id": "2", "pos": [64, 58]},
+          {"id": "3", "pos": [36, 58]},
+          {"id": "4", "pos": [55, 50]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 45]},
+          {"id": "D2", "pos": [70, 36]},
+          {"id": "D3", "pos": [30, 36]},
+          {"id": "D4", "pos": [56, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "4", "vers": "bloc_d"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 74], "texte": "plot milieu"},
+          {"pos": "sommet", "texte": "4 zones en 3 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Quand le défenseur presse fort le porteur au sommet, un extérieur monte offrir une passe de relais sans laisser le haut vide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 49]},
+          {"id": "D2", "pos": [73, 39]},
+          {"id": "D3", "pos": [29, 37]},
+          {"id": "D4", "pos": [57, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "pointe_d"},
+          {"type": "passe", "de": "1", "vers": "pointe_d"}
+        ],
+        "etiquettes": [
+          {"pos": "pointe_d", "texte": "passe de relais"}
+        ]
+      }
+    }
+  ],
+  "d03-e5": [
+    {
+      "legende": "En 5c5 avec numéros de poste 1 à 5, l'attaque se place en 4 extérieurs (sommet, deux ailes, coin gauche) et 1 intérieur au bloc bas droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "rotation 1 à 5"}
+        ]
+      }
+    },
+    {
+      "legende": "Chaque joueur applique la mission de son numéro : 1 organise et sert 3 en coupe au cercle pendant que 5 tient le bloc opposé et 4 garde l'écartement.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [31, 35]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "mission du poste"}
+        ]
+      }
+    }
+  ],
+  "d03-e6": [
+    {
+      "legende": "Match à thème 5c5 : sous presse sur le porteur 1 en haut du demi-terrain, 2 remonte immédiatement offrir une passe de relais courte.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [48, 70], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [49, 63]},
+          {"id": "D2", "pos": [70, 45]},
+          {"id": "D3", "pos": [30, 42]},
+          {"id": "D4", "pos": [22, 20]},
+          {"id": "D5", "pos": [57, 19]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [66, 62]},
+          {"type": "passe", "de": "1", "vers": [66, 62]}
+        ],
+        "etiquettes": [
+          {"pos": [66, 67], "texte": "relais sur presse"}
+        ]
+      }
+    },
+    {
+      "legende": "En demi-terrain, un seul intérieur occupe la zone ou s'écarte dans le coin droit pour ouvrir une coupe de 3 dans la raquette sur passe de 1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [30, 35]},
+          {"id": "D4", "pos": [21, 18]},
+          {"id": "D5", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "sécurité arrière"},
+          {"pos": "raquette", "texte": "coupe raquette +1"}
+        ]
+      }
+    }
+  ]
+}

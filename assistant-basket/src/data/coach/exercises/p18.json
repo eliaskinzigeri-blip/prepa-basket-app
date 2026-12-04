@@ -1,0 +1,393 @@
+[
+  {
+    "id": "p18-e1",
+    "lesson_id": "p18",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Rythme lent-rapide, hésitation et step-back équilibré",
+    "resume": "Maîtriser le changement de vitesse sans porter le ballon et l'ancrage du pied avant pour reculer verticalement en pas arrière.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, place deux colonnes derrière la ligne médiane avec un ballon par joueur (ou un ballon pour deux si le matériel est limité) : une colonne côté droit, une côté gauche. Pose un premier plot deux mètres devant l'arc pour marquer la zone de décélération en hésitation, et un deuxième plot au niveau du coude pour déclencher le recul en pas arrière vers l'arc. Chaque joueur passe alternativement à droite puis à gauche.",
+    "deroulement": [
+      {
+        "etape": "Hésitation puis explosion au cercle",
+        "duree_min": 3,
+        "description": "Le joueur avance à vitesse moyenne jusqu'au premier plot, ralentit une seconde en levant les yeux vers le cercle sans passer la main sous la balle, puis explose jusqu'au double pas."
+      },
+      {
+        "etape": "Attaque du coude puis pas arrière",
+        "duree_min": 4,
+        "description": "Le joueur attaque fort vers le plot du coude, plante vivement son pied avant, ramasse le ballon dans le recul derrière l'arc et arme un tir vertical bien équilibré."
+      },
+      {
+        "etape": "Enchaînement sur signal visuel du coach",
+        "duree_min": 3,
+        "description": "Au niveau du plot du coude, le coach lève un ou deux doigts : main ouverte égale double pas tout droit, poing fermé égale pas arrière à 3 points."
+      }
+    ],
+    "consignes_coach": [
+      "« Main au-dessus du ballon pendant ton hésitation : pas de porter de balle ! »",
+      "« Lève vraiment les yeux et le buste vers l'anneau pour vendre le tir sur ton freinage ! »",
+      "« Plante fort le pied avant au coude pour te propulser en arrière derrière l'arc ! »",
+      "« Monte droit comme un ascenseur sur ton step-back : interdiction de tomber en arrière ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Huit hésitations sur dix se font sans porter le ballon et avec un vrai changement de vitesse.",
+      "Sur le pas arrière, le joueur retombe en équilibre vertical près de son point d'appel quatre fois sur cinq.",
+      "Zéro marcher au moment du ramassage sur le pas arrière."
+    ],
+    "erreurs_frequentes": [
+      "Glisser la main sous le ballon pendant l'hésitation.",
+      "Déclencher un pas arrière mou qui laisse le pied sur la ligne à 3 points et le buste penché en arrière."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, travaille sur deux colonnes rapides à un ballon chacun avec un rebond suivi d'une passe au suivant.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, organise une troisième colonne dans l'axe ou utilise les deux paniers."
+    },
+    "variante_plus_facile": "Réalise le pas arrière à mi-distance depuis l'intérieur de la raquette avant d'allonger derrière la ligne à 3 points.",
+    "variante_plus_difficile": "Place un défenseur semi-actif avec un bras levé au niveau du coude pour obliger le porteur à protéger le ballon lors du ramassage.",
+    "progression": "Met en opposition réelle la lecture entre pénétration et pas arrière dans le jeu réduit suivant."
+  },
+  {
+    "id": "p18-e2",
+    "lesson_id": "p18",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "1 contre 1 + deux appuis : lire le recul du défenseur",
+    "resume": "Décider en duel sur l'aile ou dans l'axe entre attaquer le cercle sur hésitation et reculer en pas arrière selon la distance du défenseur.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, un attaquant au sommet ou à l'aile affronte un défenseur actif, avec deux coéquipiers relais immobiles dans les deux coins (qui peuvent recevoir la passe si le porteur préfère fixer et ressortir). Le duel démarre après une passe d'un joueur du coin vers l'attaquant et se joue en cinq dribbles maximum. Les joueurs en attente derrière la ligne médiane entrent à chaque action (le défenseur passe attaquant puis sort).",
+    "deroulement": [
+      {
+        "etape": "Duel sur départ lancé",
+        "duree_min": 4,
+        "description": "Le défenseur touche la ligne des lancers francs puis sort défendre : l'attaquant lance une hésitation et choisit entre plonger au cercle ou tirer."
+      },
+      {
+        "etape": "Lecture de protection du cercle",
+        "duree_min": 4,
+        "description": "Le défenseur recule fort pour fermer la peinture : l'attaquant plante son pied avant et déclenche un pas arrière propre derrière l'arc."
+      },
+      {
+        "etape": "Option passe aux coins si blocage",
+        "duree_min": 4,
+        "description": "Si le défenseur reste collé sans céder ni l'avant ni l'arrière, le porteur utilise un changement de rythme pour le fixer ou passe dans un coin avant de couper."
+      }
+    ],
+    "consignes_coach": [
+      "« Ne cours pas à la même vitesse tout le duel : freine une fois pour lire ses hanches ! »",
+      "« S'il se redresse sur ton hésitation, passe-le plein gaz jusqu'au cercle ! »",
+      "« S'il recule vite vers la raquette, plante ton pied avant et tire ton pas arrière en équilibre ! »",
+      "« Défenseur, conteste les mains hautes sans sauter avant le tir. »"
+    ],
+    "regles_et_score": "1 point par panier marqué en pénétration ; 2 points si le panier est inscrit après une hésitation nette ou un pas arrière équilibré derrière la ligne à 3 points (ou sur une passe au coin après prise d'avantage). 1 point pour le défenseur sur tout arrêt défensif, tir contré ou marcher provoqué. Le premier à 10 points change de groupe.",
+    "criteres_reussite": [
+      "L'attaquant réalise au moins un changement de vitesse net dans chaque duel.",
+      "Le pas arrière n'est utilisé que lorsque le défenseur recule dans la raquette.",
+      "Aucun tir déséquilibré en reculant ne touche uniquement la planche."
+    ],
+    "erreurs_frequentes": [
+      "Décider à l'avance de faire un pas arrière même si le défenseur est collé haut sur les hanches.",
+      "Dépasser les cinq dribbles en tournant en rond loin de l'arc."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, un groupe de trois tourne au milieu pendant que deux joueurs tiennent les coins et échangent toutes les trois minutes.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, joue sur les deux paniers avec deux groupes indépendants."
+    },
+    "variante_plus_facile": "Accorde sept dribbles et demande au défenseur de partir avec une main dans le dos sur les deux premières secondes.",
+    "variante_plus_difficile": "Réduis la limite à trois dribbles maximum pour obliger le joueur à décider très vite entre exploser ou reculer.",
+    "progression": "Ajoute un défenseur d'aide et des coéquipiers mobiles dans une situation à trois contre trois."
+  },
+  {
+    "id": "p18-e3",
+    "lesson_id": "p18",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3 contre 3 : hésitation, pas arrière et lecture de l'aide au coin",
+    "resume": "Enchaîner un changement de rythme en dribble avec la lecture de l'aide défensive côté faible pour conclure ou ressortir au coin.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 9,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, trois attaquants (un créateur en tête de raquette ou à l'aile droite, un tireur dans le coin droit et un ailier dans le coin gauche) affrontent trois défenseurs en place. Le défenseur côté faible a pour mission d'aider dans la raquette dès que le créateur dépasse son défenseur direct. Les équipes de trois tournent toutes les deux actions.",
+    "deroulement": [
+      {
+        "etape": "Rappel des trois fenêtres",
+        "duree_min": 2,
+        "description": "Le coach rappelle les trois issues : pas arrière si D1 recule, finition au cercle si D1 est dépassé sans aide, passe au coin si l'aide ferme la peinture."
+      },
+      {
+        "etape": "Séquences à droite puis à gauche",
+        "duree_min": 5,
+        "description": "Le porteur lance son attaque par une hésitation ou un piétinement vif, puis lit simultanément son défenseur direct et le défenseur du coin fort."
+      },
+      {
+        "etape": "Enchaînement sur reprise défensive",
+        "duree_min": 5,
+        "description": "Si le coin reçoit la passe ressortie et que le défenseur court fort sur lui, ce receveur attaque à son tour en changement de rythme."
+      }
+    ],
+    "consignes_coach": [
+      "« Pénétrateur, lève la tête dès que tu passes ton joueur pour voir si l'aide quitte le coin ! »",
+      "« Joueurs dans les coins, ne montez pas vers l'aile pendant son dribble : gardez l'espace grand ouvert ! »",
+      "« Si le défenseur du coin reste chez lui et que le tien recule, punis en pas arrière ! »",
+      "« Sur passe ressortie, si le défenseur sort lancé sur toi, hésitation et plonge vers l'anneau ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le porteur effectue un changement de rythme net avant d'entrer dans la raquette sur quatre actions sur cinq.",
+      "La passe au coin ouvert est délivrée dès que l'aide met les deux pieds dans la raquette.",
+      "Aucun attaquant du coin ne vient encombrer l'espace du dribbleur."
+    ],
+    "erreurs_frequentes": [
+      "Forcer un tir difficile contre deux défenseurs alors que le coin est complètement libre.",
+      "Se rapprocher du dribbleur au lieu de s'écarter dans le coin."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, inverse attaque et défense toutes les trois possessions.",
+      "plus_de_joueurs": "Avec neuf à quinze joueurs, organise une rotation continue de trois ou quatre trios sur un ou deux paniers."
+    },
+    "variante_plus_facile": "Le défenseur du coin n'a le droit d'aider qu'après le passage du dribbleur sous la ligne des lancers francs.",
+    "variante_plus_difficile": "Ajoute un chrono vocal de sept secondes par possession pour obliger la lecture immédiate.",
+    "progression": "Passe à la chasse d'un avantage en fin d'horloge à quatre contre quatre après changement défensif."
+  },
+  {
+    "id": "p18-e4",
+    "lesson_id": "p18",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : huit secondes pour punir un switch par le rythme",
+    "resume": "Exploiter un changement défensif en fin de possession grâce au changement de rythme, à l'hésitation ou au pas arrière équilibré.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, quatre attaquants affrontent quatre défenseurs. Chaque possession commence par un écran porteur haut suivi d'un changement défensif imposé entre les deux défenseurs, avec seulement huit secondes restantes à l'horloge fictive. Les trois partenaires sans ballon libèrent le haut du terrain et s'écartent aux deux coins et à l'aile opposée pendant que le porteur attaque le défenseur grand en un-contre-un.",
+    "deroulement": [
+      {
+        "etape": "Déclenchement du switch initial",
+        "duree_min": 2,
+        "description": "Le porteur et le poseur exécutent l'écran haut ; les deux défenseurs annoncent « Switch ! » et échangent, puis le chrono de huit secondes démarre."
+      },
+      {
+        "etape": "Attaque du duel par le rythme",
+        "duree_min": 6,
+        "description": "Le porteur enchaîne hésitation ou piétinement pour lire les appuis du grand : débordement s'il monte haut, pas arrière derrière l'arc s'il recule."
+      },
+      {
+        "etape": "Sanction des aides dans l'espace libre",
+        "duree_min": 6,
+        "description": "Si la défense envoie une aide pour sauver le duel, le porteur ressort vite vers le coin ouvert pour un tir en rythme avant la sirène."
+      }
+    ],
+    "consignes_coach": [
+      "« Partenaires, videz tout de suite la tête de raquette vers les coins dès l'écran posé ! »",
+      "« Attaqueur, ne dribble pas dix secondes sur place : hésitation, attaque ses appuis et prends ta décision ! »",
+      "« Si le grand recule de deux mètres pour protéger le cercle, plante ton appui et step-back à 3 points ! »",
+      "« Dès qu'un deuxième défenseur bouge vers toi, lâche la balle au tireur ouvert ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué dans les huit secondes ; +2 points bonus si le panier vient d'une hésitation suivie d'une finition au cercle, d'un pas arrière équilibré à 3 points ou d'une passe décisive sur aide. 2 points pour la défense si elle stoppe l'attaque ou force un tir déséquilibré hors délai. Manche en 12 points.",
+    "criteres_reussite": [
+      "Les trois partenaires libèrent l'espace vers les coins en moins de deux secondes après le changement.",
+      "Le porteur conclut ou passe avant la fin des huit secondes sur au moins trois actions sur four.",
+      "Le pas arrière est déclenché uniquement face à un défenseur en recul."
+    ],
+    "erreurs_frequentes": [
+      "Rester collé à l'aile haute et empêcher l'isolation du porteur.",
+      "Tenter de forcer un duel contre le grand au ralenti sans aucune accélération."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, inverse attaque et défense toutes les quatre séquences.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner des groupes de quatre joueurs toutes les deux actions."
+    },
+    "variante_plus_facile": "Accorde douze secondes au lieu de huit après le changement défensif.",
+    "variante_plus_difficile": "Autorise le défenseur du poste bas à venir en prise à deux surprise après deux dribbles du porteur.",
+    "progression": "Intègre le changement de rythme et le pas arrière dans un jeu continu à cinq contre cinq."
+  },
+  {
+    "id": "p18-e5",
+    "lesson_id": "p18",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : jeu en rythme lent-rapide sans dribbles plats",
+    "resume": "Appliquer à cinq contre cinq le contraste lent-rapide après chaque passe ressortie et sur chaque duel d'isolation en maintenant l'espacement.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq joueurs s'opposent en cinq contre cinq continu (si douze à quinze joueurs, les remplaçants tournent toutes les deux minutes). L'attaque joue avec un seul intérieur au dunker spot opposé et quatre extérieurs très larges. Règle clé : aucun dribbleur ne peut enchaîner plus de trois dribbles à vitesse constante sans placer une hésitation, un piétinement ou une passe de renversement.",
+    "deroulement": [
+      {
+        "etape": "Mise en route de la contrainte de rythme",
+        "duree_min": 2,
+        "description": "Le coach explique le barème qui sanctionne le dribble uniforme et récompense la rupture lent-rapide et l'équilibre."
+      },
+      {
+        "etape": "Séquences en cinq contre cinq dirigé",
+        "duree_min": 8,
+        "description": "Les équipes enchaînent les possessions de vingt secondes maximum en exploitant hésitations, pas arrière équilibrés et passes aux coins."
+      },
+      {
+        "etape": "Enchaînement avec sortie de balle sur transition",
+        "duree_min": 6,
+        "description": "Après chaque arrêt défensif, l'équipe remonte jusqu'au milieu puis réattaque immédiatement le demi-terrain pour travailler le changement de vitesse."
+      }
+    ],
+    "consignes_coach": [
+      "« Dès que tu poses le ballon au sol, casse ton rythme ou lâche la passe : zéro dribble inutile ! »",
+      "« Intérieur, glisse au dunker spot opposé dès que le porteur attaque pour ne pas boucher la peinture ! »",
+      "« Sur chaque hésitation réussie, finis fort ou sers le coin si l'aide s'avance ! »",
+      "« Pas arrière autorisé uniquement si le défenseur a reculé ses appuis et que tu tires droit ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si le panier est inscrit après une hésitation ayant dépassé un défenseur, un pas arrière propre à 3 points ou une passe décisive vers un coin après rupture de rythme. Une perte de balle pour marcher, porter de balle ou tir en pas arrière totalement contesté en déséquilibre rapporte 1 point à la défense. Manche en 15 points.",
+    "criteres_reussite": [
+      "Zéro porter de balle ou marcher sifflé lors des hésitations et pas arrière.",
+      "Le dunker spot et les coins restent systématiquement ouverts pendant les attaques en dribble.",
+      "Au moins la moitié des paniers découlent d'une variation de rythme ou d'un renversement."
+    ],
+    "erreurs_frequentes": [
+      "Multiplier les dribbles sur place au sommet sans jamais créer d'avantage.",
+      "Laisser le pivot stationner au milieu de la raquette pendant l'isolation d'un arrière."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, joue en deux équipes fixes avec une pause coaching d'une minute au bout de huit minutes.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais tourner deux ou trois joueurs par équipe toutes les deux minutes."
+    },
+    "variante_plus_facile": "Autorise quatre dribbles continus avant d'imposer l'hésitation ou la passe.",
+    "variante_plus_difficile": "Impose qu'au moins trois joueurs touchent la raquette ou renversent la balle avant tout pas arrière à 3 points.",
+    "progression": "Prépare le match complet tout-terrain pour transférer ces armes en conditions réelles."
+  },
+  {
+    "id": "p18-e6",
+    "lesson_id": "p18",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : création par le rythme et le step-back en 5 contre 5",
+    "resume": "Valider en match tout-terrain l'usage intelligent du contraste lent-rapide, du pas arrière équilibré et de l'espacement collectif.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier (ou demi-terrain si besoin), deux équipes de cinq joueurs disputent deux mi-temps de huit minutes (rotations libres toutes les deux minutes si l'effectif compte douze à quinze joueurs). Toutes les règles officielles s'appliquent avec un barème thématique valorisant les créations propres par changement de rythme et pas arrière équilibrés, ainsi que les passes ressorties générées par ces attaques.",
+    "deroulement": [
+      {
+        "etape": "Présentation des repères du match",
+        "duree_min": 2,
+        "description": "Rappel des critères récompensés et des fautes sanctionnées (tirs déséquilibrés en reculant, dribbles à vitesse uniforme sans lecture)."
+      },
+      {
+        "etape": "Première mi-temps dirigée",
+        "duree_min": 8,
+        "description": "Jeu réel tout-terrain avec encouragement vocal du coach sur les changements de rythme en transition et en attaque placée."
+      },
+      {
+        "etape": "Ajustements et deuxième mi-temps",
+        "duree_min": 8,
+        "description": "Focus sur l'attaque des fins de possession et des changements défensifs grâce à l'hésitation et au pas arrière."
+      },
+      {
+        "etape": "Bilan statistique simple",
+        "duree_min": 2,
+        "description": "Retour sur la sélection des tirs, l'équilibre des appuis et les paniers générés pour les partenaires."
+      }
+    ],
+    "consignes_coach": [
+      "« En transition comme sur demi-terrain, casse ta vitesse avant de dépasser ton défenseur ! »",
+      "« Garde le pas arrière pour punir un défenseur qui recule ou une fin d'horloge, jamais contre deux défenseurs ! »",
+      "« Si tu attires l'aide après ton hésitation, récompense ton tireur dans le coin ! »",
+      "« Gardez les yeux levés pendant vos changements de rythme pour voir les coupes ! »"
+    ],
+    "regles_et_score": "Décompte match officiel (2 points intérieur, 3 points derrière l'arc, 1 point par lancer franc) PLUS bonus thématiques : +2 points pour tout panier marqué au cercle directement après une hésitation ou un changement de rythme lent-rapide ; +2 points pour tout pas arrière réussi en équilibre derrière l'arc face à un défenseur en recul ; +1 point si une pénétration née d'un changement de rythme aboutit à une passe décisive au coin ou au dunker spot. Un tir en pas arrière déséquilibré et manqué tôt dans l'horloge (avant huit secondes de possession) retire 1 point à l'équipe.",
+    "criteres_reussite": [
+      "Au moins quatre paniers ou passes décisives proviennent d'une rupture nette de rythme lent-rapide.",
+      "Plus de quatre-vingts pour cent des pas arrière sont tentés en équilibre vertical sur des situations pertinentes.",
+      "L'espacement aux coins reste respecté sur l'ensemble du match."
+    ],
+    "erreurs_frequentes": [
+      "Abuser des tirs en pas arrière dès les premières secondes de la possession par jeu individuel.",
+      "Oublier de replier en défense après un tir manqué derrière l'arc."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, accorde deux minutes de pause entre les deux mi-temps.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, organise des rotations toutes les deux minutes et confie aux remplaçants l'observation des bonus."
+    },
+    "variante_plus_facile": "Supprime la pénalité sur tir en pas arrière précoce en première mi-temps pour libérer l'initiative des jeunes joueurs.",
+    "variante_plus_difficile": "Impose qu'aucun panier en jeu placé ne compte sans au moins un changement de rythme ou un renversement préalable.",
+    "progression": "Enchaîne avec les feintes d'écrans (ghost screen et slip) de la leçon suivante."
+  }
+]

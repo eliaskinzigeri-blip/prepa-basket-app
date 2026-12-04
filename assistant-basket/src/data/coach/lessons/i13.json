@@ -1,0 +1,136 @@
+{
+  "id": "i13",
+  "level": "intermediaire",
+  "theme": "Coupes et mouvement",
+  "title": "Le L-cut et le V-cut avancés : casser la contestation par le rythme",
+  "resume": "Tu perfectionnes les démarquages en V et en L de ton équipe en travaillant l'engagement physique de la feinte, les angles nets sans arrondi, le timing avec le passeur et l'enchaînement triple menace ou back-door.",
+  "objectif_equipe": "Face à une contestation serrée, les joueurs déclenchent au regard du passeur, engagent fort leur défenseur avec un changement de rythme lent-explosif sur des angles nets, reçoivent en triple menace ou punissent l'overplay en back-door.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "En niveau intermédiaire, les défenseurs contestent beaucoup plus fermement les lignes de passe et un simple aller-retour mou ne permet plus de recevoir le ballon à l'aile. Les démarquages avancés en V (V-cut) et en L (L-cut) règlent ce problème sans même avoir besoin d'écran : ils reposent sur l'engagement physique de la feinte, la netteté de l'angle de rupture et le timing avec le passeur. Collectivement, tu entraînes tout le cinq : des extérieurs capables de recevoir en triple menace ou d'enchaîner en back-door, un passeur qui ajuste son angle et synchronise sa passe sur la sortie, et des intérieurs qui maintiennent les couloirs ouverts."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place le meneur (1) au sommet avec le ballon, l'arrière (2) à l'aile droite ou au bloc droit, l'ailier (3) à l'aile gauche, l'ailier fort (4) au coin gauche et le pivot (5) au bloc opposé. Pour le V-cut, le 2 engage deux appuis appuyés vers la raquette (allure calme), plante son pied intérieur et explose droit vers l'arc. Pour le L-cut depuis le bloc droit, il monte droit jusqu'au coude comme pour poser un écran, plante un angle net à 90 degrés et sprinte vers l'aile. Commence à vide sur plots pour fixer les angles droits, ajoute un défenseur en contestation puis joue à 5 contre 5."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord trois points chez le coupeur : l'engagement réel du premier temps (sans baisser le centre de gravité, D2 ne suit pas), l'absence totale d'arrondi en banane à l'angle de rupture, et le contraste lent-explosif. Vérifie ensuite la synchronisation avec le 1 : si le coupeur démarre alors que le porteur a la tête baissée, sa fenêtre est perdue. À la réception, attends une posture basse en triple menace suivie soit du tir, soit d'un rip-through agressif si D2 revient trop fort. Si D2 verrouille la ligne de passe bras tendu à la sortie, exige une coupe immédiate en back-door. Enfin, le 3 et les intérieurs gardent l'espace."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne aux joueurs une consigne imagée : « Ne faites pas une banane, faites un angle pointu comme la pointe d'un crayon ! » Pose des plots au sol au coude et dans la peinture pour qu'ils sentent le changement net à 90 degrés sur le L-cut et le retour droit sur le V-cut. Insiste sur le rythme : « Marche ton défenseur pour l'endormir, plante le pied fort, explose mains prêtes ! » Montre ensuite comment le rip-through protège le ballon sous les bras du défenseur dès l'atterrissage. Termine en expliquant au passeur qu'un simple dribble latéral ouvre la fenêtre quand D2 conteste."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 tient le ballon au sommet en position de passe. Le 2 est prêt à l'aile droite (V-cut) ou au bloc droit (L-cut). Le 3 écarte à l'aile gauche, le 4 dans le coin gauche et le 5 au bloc gauche.",
+      "defense": "D1 met une pression modérée sur le porteur. D2 colle le 2 bras actif dans la ligne de passe. D3, D4 et D5 gardent leurs repères côté opposé.",
+      "regard_du_coach": "Le 2 vérifie-t-il que le 1 le regarde et est prêt à passer avant de déclencher ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Sur V-cut, le 2 engage deux pas appuyés et fléchis vers la raquette. Sur L-cut, il monte droit du bloc jusqu'au coude droit à allure contrôlée. Il attire D2 avec lui.",
+      "defense": "D2 suit le 2 vers l'intérieur ou vers le coude pour éviter d'être bloqué. D5 reste au poste bas opposé sans quitter son joueur.",
+      "regard_du_coach": "Le premier temps est-il suffisamment appuyé et bas pour déplacer réellement D2 ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 2 plante fermement son pied intérieur, casse sa trajectoire à angle net sans arrondir et explose vers l'aile droite, main extérieure tendue en cible. Le 1 ajuste d'un dribble si besoin et passe.",
+      "defense": "D2 perd un appui dans le changement de rythme ou conteste fort avec le bras tendu sur l'aile. D1 tente de gêner l'angle de passe.",
+      "regard_du_coach": "L'angle est-il tranchant sans banane, et la main cible est-elle clairement visible ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Si la balle arrive, le 2 attrape bas en triple menace : il tire ou enchaîne un rip-through sous le bras de D2 vers le cercle. Si D2 verrouille l'aile, le 2 plonge en back-door et les autres gardent l'espace.",
+      "defense": "D2 revient en sprint sur la réception ou coupe la ligne extérieure en ouvrant son dos. D5 ou D4 doivent décider s'ils aident sur le drive.",
+      "regard_du_coach": "Le 2 protège-t-il la balle par un rip-through bas ou enchaîne-t-il vite en back-door si l'aile est fermée ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur au sommet de garder les yeux actifs pour synchroniser sa passe avec la sortie du coupeur. S'il est sous pression ou si la ligne de passe est gênée, il fait un dribble latéral pour ouvrir l'angle, et sait lui-même utiliser le V-cut pour recevoir une remise en jeu.",
+    "arriere": "Demande à l'arrière d'engager fort ses appuis vers la raquette ou le coude avant de casser à angle net, sans jamais arrondir sa course. Il montre sa main extérieure en cible, attrape bas en triple menace et attaque vite par un rip-through ou plonge en back-door si l'aile est verrouillée.",
+    "ailier": "Demande à l'ailier à l'opposé d'appliquer les mêmes V-cut et L-cut pour casser la contestation ou lancer un système, tout en dégageant vite vers un autre spot si la passe ne vient pas afin de ne jamais bloquer le jeu collectif.",
+    "ailier_fort": "Demande à l'ailier fort d'écarter dans le coin opposé pour garder les couloirs de pénétration ouverts lors du rip-through. Lorsqu'il est appelé à remonter vers le haut de la raquette ou l'aile, il utilise un V-cut net pour offrir un relais sûr.",
+    "pivot": "Demande au pivot de maintenir sa position au bloc opposé pour fixer son défenseur loin de l'aile travaillée, sans encombrer le coude lors du L-cut. S'il remonte recevoir face au cercle, il emploie un pas d'engagement ferme avant d'ouvrir une main cible."
+  },
+  "points_observation": [
+    "Le coupeur attend le contact visuel avec le passeur avant de déclencher sa sortie.",
+    "Le premier temps est engagé physiquement avec un centre de gravité bas pour emmener le défenseur.",
+    "Le changement de direction se fait sur un angle net (jamais arrondi en banane).",
+    "Le contraste de vitesse entre le temps lent et l'explosion de sortie est franc.",
+    "La réception se fait bas en triple menace, prête pour le tir ou un rip-through.",
+    "Si le défenseur verrouille la sortie extérieure, le coupeur enchaîne aussitôt en back-door."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le coupeur court à vitesse uniforme du début à la fin.",
+      "cause": "Il ne marque pas de temps d'engagement lent et ne surprend jamais son défenseur.",
+      "correction_coach": "Impose deux appuis lents et fléchis jusqu'au plot avant l'explosion, en faisant claquer le pied d'appui au changement de direction."
+    },
+    {
+      "erreur": "Le coupeur arrondit sa trajectoire en banane.",
+      "cause": "Il ne plante pas son pied d'appui extérieur ou intérieur pour casser sa course à angle droit.",
+      "correction_coach": "Place un plot au sommet du V ou au coude sur le L-cut et oblige le joueur à le contourner à angle serré en ligne droite."
+    },
+    {
+      "erreur": "Le démarquage part alors que le porteur de balle n'est pas en position de passer.",
+      "cause": "Le joueur exécute son V-cut ou L-cut mécaniquement sans regarder le meneur.",
+      "correction_coach": "Interdis tout démarrage tant que le passeur n'a pas attrapé le ballon à deux mains et établi le contact visuel."
+    },
+    {
+      "erreur": "Le joueur reste immobile à lutter à l'aile quand la passe est verrouillée.",
+      "cause": "Il oublie que l'overplay ouvre son dos vers le panier.",
+      "correction_coach": "Donne une consigne automatique : si tu es au-dessus de la ligne des lancers francs sans recevoir en 2 secondes, coupe back-door au cercle."
+    }
+  ],
+  "retenir": [
+    "Engage fort ton premier pas pour déplacer ton défenseur avant de ressortir.",
+    "Plante ton appui et casse à angle net, jamais en banane.",
+    "Contraste lent-rapide, synchronisé avec le regard du passeur.",
+    "Reçois bas en triple menace pour tirer, attaquer en rip-through ou couper back-door."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant le jeu, ton arrière réalise un L-cut depuis le bloc droit mais D2 reste sans effort sur la ligne de passe. Quelle erreur observes-tu le plus souvent ?",
+      "options": [
+        "L'arrière a montré sa main extérieure en cible",
+        "L'arrière a couru à vitesse uniforme en arrondissant sa trajectoire en banane au lieu de planter un angle net",
+        "Le meneur a fait un dribble latéral pour améliorer l'angle de passe",
+        "Le pivot est resté au bloc opposé"
+      ],
+      "bonne": 1,
+      "explication": "Une course arrondie et uniforme ne déséquilibre jamais le défenseur. Planter l'appui au coude à angle droit et changer brutalement de rythme crée la séparation."
+    },
+    {
+      "question": "Au moment où le coupeur plante son pied pour sortir vers l'aile sur un V-cut, D2 tend le bras et verrouille la ligne de passe extérieure. Que dois-tu voir immédiatement ?",
+      "options": [
+        "Le coupeur s'arrête et reste trois secondes collé à la ligne de touche",
+        "Le meneur envoie une passe lente par-dessus le bras de D2",
+        "Le coupeur enchaîne sans pause par une coupe back-door dans le dos de D2 vers le cercle",
+        "Le coupeur revient marcher vers le milieu de terrain"
+      ],
+      "bonne": 2,
+      "explication": "Lorsque D2 verrouille l'extérieur avec le bras tendu, tout l'espace dans son dos est ouvert : le back-door immédiat transforme sa pression en panier facile."
+    },
+    {
+      "question": "Une fois la balle reçue à l'aile après un V-cut, D2 revient en sprint et avance trop son pied avant pour contester. Quel geste technique demandes-tu pour démarrer vite en dribble ?",
+      "options": [
+        "Un dribble sur place en regardant ses pieds",
+        "Un passage de balle bas (rip-through) sous les bras du défenseur pour attaquer le pied avant",
+        "Une passe en arrière immédiate sans regarder le cercle",
+        "Un pas en arrière vers la ligne médiane"
+      ],
+      "bonne": 1,
+      "explication": "Le rip-through bas balaie le ballon loin des mains du défenseur tout en gardant le centre de gravité bas pour attaquer son pied avant déséquilibré."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de réceptions propres à l'aile face à une défense en contestation, sans perte de balle sur la passe.",
+    "Qualité des angles et du rythme des V-cut et L-cut (pas de trajets en banane).",
+    "Capacité à enchaîner en triple menace (tir ou rip-through) ou en back-door dès que la ligne de passe reste fermée."
+  ],
+  "duree_presentation_min": 10
+}

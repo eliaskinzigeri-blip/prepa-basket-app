@@ -1,0 +1,257 @@
+[
+  {
+    "id": "i21-e1",
+    "lesson_id": "i21",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Passes claquées, flash au poste haut et relation haut-bas",
+    "resume": "Sans opposition active, les cinq postes automatisent le placement dans les intervalles face à une zone 2-3 matérialisée par des plots, les passes tendues et l'entrée au poste haut.",
+    "duree_min": 8,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Pose cinq plots aux emplacements d'une zone 2-3 (deux aux coudes hauts, trois devant le cercle et les blocs bas). Place cinq attaquants en dispositif 1-3-1 : meneur au sommet, deux ailiers entre les défenseurs hauts et bas, un ailier fort qui part du bloc gauche pour flasher au poste haut et un pivot au coin court droit. Les cinq joueurs suivants attendent hors du terrain et entrent tous ensemble après quatre séquences. Tu te places derrière la ligne de fond pour vérifier la tension des passes.",
+    "deroulement": [
+      {"etape": "Deux renversements tendus et flash", "duree_min": 3, "description": "Le ballon va du sommet à l'aile gauche puis revient vite à l'aile droite par deux passes claquées tandis que le 4 flashe face au panier aux lancers francs."},
+      {"etape": "Relation poste haut-poste bas (high-low)", "duree_min": 3, "description": "L'aile droite sert 4 au poste haut ; 5 coupe derrière le plot central et reçoit la passe courte de 4 pour finir sous le cercle."},
+      {"etape": "Fente d'intervalle et tir sans baisser la balle", "duree_min": 2, "description": "Variante : après un renversement, l'aile droite fend droit entre les deux plots de droite puis ressort vers l'aile gauche qui tire sans baisser le ballon."}
+    ],
+    "consignes_coach": [
+      "Claquez les passes de poitrine à poitrine : aucune balle haute en cloche.",
+      "Placez-vous toujours entre deux plots, jamais alignés derrière un plot.",
+      "Au poste haut, attrape face au cercle et regarde d'abord ton pivot dessous.",
+      "À la réception à trois points, attrape fléchi et déclenche sans baisser la balle vers les hanches."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les cinq joueurs restent dans les intervalles entre plots sur 8 séquences sur 10.",
+      "Aucune passe lente en cloche n'est envoyée pendant le travail de circulation.",
+      "Le tir extérieur à la fin de la séquence part sans baisser le ballon dans 8 tirs sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le poste haut reste dos au panier au lieu de pivoter face au cercle.",
+      "Les ailiers montent trop haut près du sommet et se retrouvent alignés derrière les plots hauts.",
+      "Le pivot au coin court oublie de glisser derrière le plot central quand le ballon entre au poste haut."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à cinq ou six joueurs en changeant uniquement les deux passeurs extérieurs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les trois séquences avec un départ rapide dès le rebond."
+    },
+    "variante_plus_facile": "Supprime le dernier enchaînement de fente d'intervalle pour te concentrer uniquement sur les passes tendues et la relation haut-bas.",
+    "variante_plus_difficile": "Place deux joueurs passifs sur la ligne basse qui lèvent les bras ou font un pas vers le poste haut pour forcer la lecture entre tir, passe dessous et ressortie.",
+    "progression": "L'exercice suivant oppose trois attaquants à deux défenseurs de zone sur un demi-côté pour travailler le rythme réel du coulissement."
+  },
+  {
+    "id": "i21-e2",
+    "lesson_id": "i21",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 côté droit : intervalle et coin court contre la 2-3",
+    "resume": "En 3c2 sur un demi-côté, trois attaquants (sommet, aile, coin court) exploitent le coulissement de deux défenseurs de zone par la fente d'intervalle ou le tir immédiat.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise le côté droit d'un demi-terrain avec trois attaquants (1 au sommet, 2 à l'aile droite, 5 au coin court droit) face à deux défenseurs de zone (un haut au coude droit et un bas devant le bloc droit). Les autres joueurs attendent au milieu en trios ou duos. L'attaque démarre au sommet avec douze secondes pour marquer en utilisant des passes tendues, la fente dans l'intervalle entre les deux défenseurs ou la passe au coin court. Change de trio après chaque série de trois possessions.",
+    "deroulement": [
+      {"etape": "Mise en place du coulissement", "duree_min": 2, "description": "Montre aux deux défenseurs comment coulisser du sommet vers l'aile et le coin court, et à l'attaque comment se placer entre eux."},
+      {"etape": "Série sans dribble en périphérie", "duree_min": 4, "description": "L'aile ne peut dribbler que pour fendre l'intervalle tout droit vers le cercle ; sinon elle tire vite ou sert le coin court."},
+      {"etape": "Série avec passe de retour au sommet", "duree_min": 4, "description": "Jeu libre en 3c2 sur huit secondes : oblige les deux défenseurs à s'étirer puis punis l'ouverture."}
+    ],
+    "consignes_coach": [
+      "Sommet : attire le défenseur haut vers l'axe puis claque la passe vers l'aile.",
+      "Aile : dès que le défenseur bas sort sur toi, fends entre les deux ou sers le coin court.",
+      "Coin court : glisse derrière le défenseur bas dès que le ballon perce l'intervalle.",
+      "Pas de dribble en reculant ou vers le milieu : attaque droit vers le cercle."
+    ],
+    "regles_et_score": "Chaque trio joue six possessions de dix secondes. Panier au cercle sur passe au coin court ou après fente de l'intervalle : 3 points. Tir extérieur ouvert sans baisser la balle : 3 points. Panier après dribble latéral : 1 point seulement. Perte de balle sur passe en cloche : 0 point et 1 point donné aux défenseurs. Le trio avec le meilleur total gagne.",
+    "criteres_reussite": [
+      "Au moins 4 attaques sur 6 frappent soit le coin court soit l'intervalle entre les deux défenseurs.",
+      "Moins de 1 passe en cloche sur les six possessions.",
+      "Les tireurs prennent la balle prêts à déclencher avant l'arrivée du défenseur."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier dribble vers le sommet au lieu de fendre l'intervalle ou passer au coin court.",
+      "Le joueur au coin court monte trop haut dans le couloir de l'ailier.",
+      "La passe au coin court est trop lente et interceptée par le défenseur bas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec cinq ou six joueurs en tournant les deux défenseurs toutes les trois actions.",
+      "plus_de_joueurs": "Installe un deuxième atelier identique côté gauche en alternant les départs sur le même panier."
+    },
+    "variante_plus_facile": "Limite les déplacements du défenseur bas à l'intérieur d'un couloir matérialisé par deux plots pour ralentir sa sortie.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur au milieu sous le panier qui vient fermer les pénétrations et les passes au coin court.",
+    "progression": "L'exercice suivant passe en 4c3 sur tout le demi-terrain avec l'entrée du poste haut."
+  },
+  {
+    "id": "i21-e3",
+    "lesson_id": "i21",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c3 : faire s'effondrer le triangle par le poste haut",
+    "resume": "Quatre attaquants face à trois défenseurs en zone travaillent les renversements rapides, le flash au poste haut et le tir ou la passe ressortie.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 11, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur demi-terrain, place trois défenseurs en triangle de zone (un en haut aux lancers francs et deux en bas devant les blocs) face à quatre attaquants (sommet, deux ailes, et un intérieur qui alterne entre poste haut et poste bas). Les joueurs en attente patientent derrière la ligne médiane. L'attaque doit réaliser deux passes tendues rapides avant de chercher l'entrée au poste haut ou la percée nord-sud. Après trois possessions, les défenseurs sortent et quatre nouveaux joueurs entrent.",
+    "deroulement": [
+      {"etape": "Mise en place du surnombre périphérique", "duree_min": 3, "description": "Montre comment les passes rapides sommet-aile obligent le défenseur haut à couvrir trop de terrain."},
+      {"etape": "Entrée au poste haut obligatoire", "duree_min": 5, "description": "Dès que la zone coulisse sur une aile, l'intérieur flashe au poste haut pour recevoir, aspirer les deux défenseurs bas et ressortir à l'opposé."},
+      {"etape": "Lecture libre poste haut ou intervalle", "duree_min": 4, "description": "Si la passe au poste haut est fermée, l'aile fend l'intervalle entre le haut et le bas puis ressort vers le côté opposé."}
+    ],
+    "consignes_coach": [
+      "Intérieur, attends que le ballon arrive sur une aile avant de flasher vers les lancers francs.",
+      "Dès que le poste haut attrape la balle, les deux ailiers s'écartent ou coupent dans le dos de la zone.",
+      "Passes tendues et claquées : le ballon doit voyager deux fois plus vite que les défenseurs.",
+      "Défenseurs : parlez constamment pour annoncer qui prend le porteur et qui couvre le poste haut."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le poste haut reçoit face au panier sur au moins 7 possessions sur 10.",
+      "Lorsque les défenseurs bas montent sur le poste haut, la ressortie vers le shooteur opposé part dans les deux secondes.",
+      "Aucun dribble latéral inutile autour de l'arc pendant les séquences."
+    ],
+    "erreurs_frequentes": [
+      "L'intérieur reste planté aux lancers francs dès le début au lieu de flasher au bon moment.",
+      "Les extérieurs se rapprochent du poste haut au lieu de lui ouvrir des cibles larges.",
+      "Le passeur force une passe au poste haut alors que le défenseur haut est pile dans la ligne."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Reste à sept ou huit joueurs en changeant uniquement un défenseur toutes les deux actions.",
+      "plus_de_joueurs": "Ajoute un cinquième attaquant au coin court et un quatrième défenseur pour travailler à neuf sur le terrain."
+    },
+    "variante_plus_facile": "Interdis au défenseur haut de suivre l'intérieur dans la raquette une fois que la balle est sur l'aile.",
+    "variante_plus_difficile": "Ajoute un quatrième défenseur en bas pour former une vraie boîte 2-2 et réduire encore les espaces.",
+    "progression": "L'exercice suivant passe en 4c4 compté avec interdiction de dribbler en travers et bonus sur passes sautées."
+  },
+  {
+    "id": "i21-e4",
+    "lesson_id": "i21",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 contre boîte de zone : vitesse de passe et tirs en rythme",
+    "resume": "En 4c4 contre une zone 2-2, l'attaque s'interdit tout dribble latéral et cherche à punir par passes tendues, passes sautées et attaque du poste haut.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4c4 sur demi-terrain avec trois équipes en rotation toutes les trois possessions. La défense forme une zone 2-2 compacte autour de la raquette (deux joueurs aux coudes, deux joueurs aux blocs bas). L'attaque s'organise avec un joueur au sommet, deux aux ailes et un mobile entre poste haut et ligne de fond. Interdiction absolue de dribbler latéralement sur l'arc : seul le dribble droit dans un intervalle ou vers le cercle est autorisé. L'équipe en attente compte les infractions.",
+    "deroulement": [
+      {"etape": "Briefing et placement en intervalles", "duree_min": 2, "description": "Installe la zone 2-2 et montre comment les quatre attaquants se placent dans les espaces entre défenseurs."},
+      {"etape": "Manche 1 : deux renversements minimum", "duree_min": 5, "description": "Chaque possession demande au moins deux renversements tendus ou une touche au poste haut avant tout tir extérieur."},
+      {"etape": "Manche 2 : attaque libre des trois failles", "duree_min": 5, "description": "L'attaque joue librement contre la 2-2 en privilégiant passes sautées, poste haut et percées nord-sud."}
+    ],
+    "consignes_coach": [
+      "Pas de dribble de côté ! Si tu dribbles, c'est tout droit dans un intervalle entre deux joueurs.",
+      "Faites voyager la zone d'un côté à l'autre pour ouvrir la passe sautée ou le poste haut.",
+      "Attrape la balle fléchi sans la baisser si la zone est encore en retard.",
+      "Défenseurs : mains hautes sur les lignes de passe, coulissez tous ensemble dès que la balle part."
+    ],
+    "regles_et_score": "Possession de seize secondes. Panier à deux points vaut 2 points, tir à trois points vaut 3 points. Bonus de 2 points pour un panier après passe au poste haut ou percée nord-sud dans l'intervalle ; bonus de 1 point pour un tir ouvert en réception directe (sans baisser la balle) après une passe sautée d'aile à aile. Malus de 1 point pour toute passe lente en cloche ou dribble latéral. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 dribbles latéraux ou passes en cloche par manche et par équipe.",
+      "Au moins 3 tirs ouverts obtenus par manche après renversement rapide ou passage au poste haut.",
+      "Les défenseurs en zone sont forcés à de vrais déplacements collectifs sur chaque attaque."
+    ],
+    "erreurs_frequentes": [
+      "Tirer dès la première passe avant d'avoir fait bouger la boîte 2-2.",
+      "Laisser le joueur intérieur caché derrière les deux défenseurs bas sans flasher.",
+      "Prendre la balle trop haut sans fléchir et perdre une demi-seconde à armer le tir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 3c3 contre un triangle défensif 1-2 sur les mêmes règles de dribble et de passe.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre ou passe en 5c4 avec un joueur de plus en attaque dans le coin opposé."
+    },
+    "variante_plus_facile": "Autorise un seul dribble d'ajustement à l'aile et impose aux défenseurs de rester dans la largeur de la raquette au départ.",
+    "variante_plus_difficile": "Réduis le temps d'attaque à douze secondes et interdis de redonner la balle au joueur qui vient de te passer (pas de passe de retour directe).",
+    "progression": "L'exercice suivant réunit dix joueurs en 5c5 contre une véritable zone 2-3 complète."
+  },
+  {
+    "id": "i21-e5",
+    "lesson_id": "i21",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 contre zone 2-3 : frapper les trois points faibles",
+    "resume": "En 5c5 demi-terrain contre une vraie zone 2-3, l'attaque doit activer au moins une des trois failles (poste haut, intervalle ou coin court) pour valider chaque tir.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Organise un 5c5 sur demi-terrain avec une équipe qui défend exclusivement en zone 2-3 et une équipe qui attaque en dispositif impair 1-3-1 (sommet, deux ailes, poste haut et coin court/ligne de fond) ou 1-2-2. S'il y a des remplaçants, ils observent avec toi les touches dans les trois failles. L'attaque a cinq possessions consécutives avant d'inverser les rôles (ou rotation par équipe de cinq si vous êtes quinze).",
+    "deroulement": [
+      {"etape": "Mise en place 1-3-1 contre 2-3", "duree_min": 2, "description": "Rappelle la position des cinq attaquants dans les intervalles face au front pair et les trois cibles prioritaires."},
+      {"etape": "Série 1 : équipe A en attaque", "duree_min": 5, "description": "Cinq minutes pour accumuler un maximum de points face à la 2-3 de l'équipe B en validant au moins une faille par possession."},
+      {"etape": "Retour tactique", "duree_min": 2, "description": "Tu ajustes les appels au poste haut et la discipline du coin court avant l'inversion."},
+      {"etape": "Série 2 : équipe B en attaque", "duree_min": 5, "description": "Inversion complète des rôles : l'équipe B attaque la zone 2-3 de l'équipe A sur les mêmes règles."}
+    ],
+    "consignes_coach": [
+      "Meneur en tête : écarte les deux défenseurs hauts et passe vite d'une aile à l'autre.",
+      "Poste haut : montre-toi dès que la balle touche l'aile, attrape face au jeu et cherche dessous.",
+      "Si la zone bloque le poste haut, fendez l'intervalle à l'aile tout droit puis servez le coin court ou le shooteur opposé.",
+      "Zone 2-3 : communiquez sans cesse sur les déplacements du ballon et du joueur au poste haut."
+    ],
+    "regles_et_score": "Possession de vingt secondes. Un panier ne compte que si le ballon a d'abord touché le poste haut, le coin court, ou suivi une percée nord-sud dans un intervalle de la 2-3. Panier à deux points vaut 2 points, tir à trois points vaut 3 points. Bonus de 2 points pour une passe high-low réussie du poste haut vers le bas ou un tir ouvert sans baisser la balle après deux renversements rapides. Malus de 1 point pour toute passe en cloche interceptée ou tir forcé avant d'avoir touché une des trois failles.",
+    "criteres_reussite": [
+      "Au moins 75 % des attaques trouvent le poste haut, un intervalle ou le coin court.",
+      "Au moins 3 paniers par série proviennent directement du jeu haut-bas ou du coin court.",
+      "L'équipe attaquante maintient son espacement impair pendant toute la possession."
+    ],
+    "erreurs_frequentes": [
+      "Laisser le joueur du coin court immobile du mauvais côté quand le ballon change de côté.",
+      "Précipiter un tir à trois points contesté à la deuxième passe.",
+      "Oublier de charger le rebond offensif côté faible sur les tirs extérieurs contre la zone."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 contre une zone 2-2 ou 1-3 en retirant un joueur côté faible et en gardant l'obligation des trois failles.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les quatre minutes avec un score cumulé attaque plus stops défensifs."
+    },
+    "variante_plus_facile": "Demande à la zone 2-3 de ne pas sortir plus haut que la ligne à trois points sur les ailiers pour faciliter les passes au poste haut.",
+    "variante_plus_difficile": "Autorise la zone 2-3 à sortir agressivement sur les ailes et réduis le temps de possession à quatorze secondes.",
+    "progression": "Le match à thème final met l'attaque de la zone 2-3 en condition de match avec gestion du score et des rebonds."
+  },
+  {
+    "id": "i21-e6",
+    "lesson_id": "i21",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : casser la zone 2-3",
+    "resume": "Match 5c5 où chaque équipe attaque et défend en zone 2-3 à tour de rôle, avec des bonus récompensant la circulation rapide et la frappe des trois failles.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 en demi-terrain (ou grand terrain avec repli immédiat en zone 2-3 si tu disposes de douze à quinze joueurs). L'équipe en défense applique une zone 2-3 rigoureuse pendant que l'attaque la démonte selon les principes de la leçon. Inverse les défenses si vous jouez sur demi-terrain (par exemple deux mi-temps de six minutes où chacun joue une mi-temps en attaque ou alterne toutes les deux possessions). Les remplaçants relèvent les bonus avec toi.",
+    "deroulement": [
+      {"etape": "Briefing tactique", "duree_min": 2, "description": "Rappelle le dispositif impair contre le front pair, les passes tendues, les trois failles et le barème."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match 5c5 face à la zone 2-3 avec décompte en direct des points bonus et malus."},
+      {"etape": "Temps mort coach", "duree_min": 2, "description": "Tu corriges le rythme des renversements et le placement au coin court ou au poste haut selon ce que la zone ferme."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Seconde mi-temps à haute intensité avec ajustements offensifs et défensifs."},
+      {"etape": "Bilan et analyse", "duree_min": 2, "description": "Fais le bilan des touches au poste haut et des tirs ouverts obtenus puis annonce l'équipe gagnante."}
+    ],
+    "consignes_coach": [
+      "Placez-vous entre deux défenseurs et faites coulisser le bloc par des passes tendues.",
+      "Dès que la balle touche l'aile, poste haut actif et coin court prêt côté ballon.",
+      "Aucun tir forcé tant que la zone n'a pas été déplacée d'un côté à l'autre.",
+      "En zone 2-3, contestez les tirs bras hauts et verrouillez le rebond défensif."
+    ],
+    "regles_et_score": "Deux mi-temps de six minutes, possession de vingt secondes. Panier intérieur : 2 points, tir à trois points : 3 points. Bonus thème : +2 points pour un panier marqué sur relation high-low depuis le poste haut ou sur passe au coin court après fente d'intervalle ; +1 point supplémentaire pour un tir ouvert marqué sans baisser la balle après au moins deux renversements rapides. Malus : -1 point par passe en cloche perdue ou dribble latéral sans attaque d'intervalle sanctionné par l'arbitre du banc. L'équipe avec le plus haut total gagne.",
+    "criteres_reussite": [
+      "Au moins 4 paniers bonifiés par mi-temps issus du poste haut, d'un intervalle ou du coin court.",
+      "Moins de 2 pertes de balle sur passes lentes en cloche par équipe.",
+      "Au moins 60 % des tirs à trois points contre la zone sont pris en rythme après renversement."
+    ],
+    "erreurs_frequentes": [
+      "Retomber dans un jeu statique autour de l'arc dès que la zone ferme bien une première passe.",
+      "Négliger le rebond offensif alors que les défenseurs de zone oublient souvent de bloquer un tireur.",
+      "Oublier de faire face au panier lors de la réception au poste haut."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 contre une zone 2-2 en demi-terrain en conservant exactement le même barème.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les quatre minutes avec score cumulé individuel."
+    },
+    "variante_plus_facile": "Retire les malus et accorde +1 point dès que le poste haut touche la balle face au panier.",
+    "variante_plus_difficile": "Autorise la défense à alterner entre zone 2-3 et homme à homme en cours de mi-temps, obligeant l'attaque à identifier le front dès la montée de balle.",
+    "progression": "Bilan de la leçon i21 : la lecture des fronts pairs prépare directement la leçon suivante face aux zones à front impair 3-2 et 1-3-1."
+  }
+]

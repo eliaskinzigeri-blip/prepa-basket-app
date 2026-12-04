@@ -1,0 +1,283 @@
+{
+  "d06-e1": [
+    {
+      "legende": "Le receveur part du coin droit en pas contrôlés vers le plot du coude, plante son pied intérieur et explose vers le plot de l'aile pour recevoir la passe du sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[62, 30]]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "plot coude"},
+          {"pos": "aile_d", "texte": "plot aile"}
+        ]
+      }
+    },
+    {
+      "legende": "Au signal du coach quand il touche l'aile, le receveur plante son pied haut et plonge en coupe dans le dos vers le cercle sur une passe à terre du sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe dos"}
+        ]
+      }
+    }
+  ],
+  "d06-e2": [
+    {
+      "legende": "En 1c1 avec passeur au sommet, si le défenseur reste en retrait sous la ligne, l'attaquant fixe vers le coude puis sort en V sur l'aile pour recevoir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [84, 24]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [70, 28]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[64, 30]]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "démarquage en V"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur coupe la ligne de passe avec bras et pied avancés, l'attaquant plonge directement dans son dos vers le cercle sur la passe de 1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 41]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "porte de derrière"}
+        ]
+      }
+    }
+  ],
+  "d06-e3": [
+    {
+      "legende": "En 3c2 face à un refus de passe agressif sur les deux ailes, 2 plonge dans le dos de D2 vers le cercle sur le regard du passeur au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [74, 41]},
+          {"id": "D3", "pos": [26, 41]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [74, 46], "texte": "refus de passe"}
+        ]
+      }
+    },
+    {
+      "legende": "Si 2 n'est pas servi, il libère aussitôt la raquette vers le coin opposé pendant que 3 enchaîne un V-cut sur l'aile gauche pour recevoir de 1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [48, 17]},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [54, 21]},
+          {"id": "D3", "pos": [27, 39]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "coin_g"},
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [[36, 30]]},
+          {"type": "passe", "de": "1", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "libère l'espace"}
+        ]
+      }
+    }
+  ],
+  "d06-e4": [
+    {
+      "legende": "En 4c4 avec lignes fermées sur les ailes, l'ailier droit amène son défenseur vers le coude puis explose en V-cut vers l'aile pour recevoir sans interception.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [84, 28]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 34]},
+          {"id": "D3", "pos": [26, 41]},
+          {"id": "D4", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[64, 30]]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "V-cut propre"}
+        ]
+      }
+    },
+    {
+      "legende": "Si D3 continue de barrer l'aile gauche de trop près, 3 plante son pied et coupe dans le dos vers le cercle pour le bonus à +2 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [74, 38]},
+          {"id": "D3", "pos": [25, 42]},
+          {"id": "D4", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe dos +2"}
+        ]
+      }
+    }
+  ],
+  "d06-e5": [
+    {
+      "legende": "En 5c5 contre presse des lignes de passe pendant 6 secondes, l'aile droite se démarque par un V-cut en alternance pour déclencher l'attaque en moins de 5 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [84, 28]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 48]},
+          {"id": "D2", "pos": [72, 34]},
+          {"id": "D3", "pos": [27, 40]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[64, 30]]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "entrée < 5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois la balle à l'aile droite, l'ailier gauche punissant la fermeture de D3 coupe dans son dos pendant que le coin gauche garde l'écartement ou se replace.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [25, 42]},
+          {"id": "D4", "pos": [78, 18]},
+          {"id": "D5", "pos": [23, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "passe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "backdoor +2"}
+        ]
+      }
+    }
+  ],
+  "d06-e6": [
+    {
+      "legende": "Match à thème 5c5 : sur une remise en jeu en touche, le receveur fixe son défenseur vers l'intérieur puis sort en V-cut vers le ballon pour sécuriser l'entrée (+1).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 58], "balle": true},
+          {"id": "2", "pos": [70, 48]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [84, 54]},
+          {"id": "D2", "pos": [66, 52]},
+          {"id": "D3", "pos": [30, 42]},
+          {"id": "D4", "pos": [78, 22]},
+          {"id": "D5", "pos": [22, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "sommet", "via": [[62, 36]]},
+          {"type": "passe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [94, 53], "texte": "remise en jeu"},
+          {"pos": "sommet", "texte": "V-cut +1"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur demi-terrain, si le défenseur ferme l'aile, l'attaquant plonge dans son dos vers le cercle et reçoit la passe directe du sommet (+2 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [74, 41]},
+          {"id": "D3", "pos": [27, 39]},
+          {"id": "D4", "pos": [78, 18]},
+          {"id": "D5", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "backdoor +2"}
+        ]
+      }
+    }
+  ]
+}

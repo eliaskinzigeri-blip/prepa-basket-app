@@ -1,0 +1,136 @@
+{
+  "id": "i15",
+  "level": "intermediaire",
+  "theme": "Coupes et mouvement",
+  "title": "Le curl, le fade et le flare : maîtriser les trois coupes sur écran",
+  "resume": "Tu apprends à ton équipe à distinguer, préparer de manière identique et enchaîner le curl, le fade et le flare en fonction des hanches du défenseur et des aides collectives.",
+  "objectif_equipe": "À partir d'une préparation identique sans télégraphier le choix, le coupeur lit son défenseur pour exécuter curl, fade ou flare avec des appuis propres, pendant que le passeur et les partenaires lisent l'aide intérieure ou extérieure.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "L'enroulé (curl), l'écartement en recul (fade) et la fuite à l'opposé (flare) forment le trio central du jeu sans ballon sur écran. Chez les jeunes, l'erreur fréquente est de confondre ces trois coupes ou de toujours exécuter la même par automatisme. En réalité, chaque coupe répond à une réaction précise du défenseur : le curl attaque la raquette lorsque le défenseur poursuit dans le dos (trail), le fade recule derrière l'arc s'il glisse dessous (under), et le flare fuit à l'opposé du ballon s'il aide ou triche côté balle. Tu entraînes ainsi tout le cinq à garder la même préparation puis lire collectivement."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un système simple sur demi-terrain : le meneur (1) au sommet ou à l'aile gauche, l'arrière (2) au bloc bas, l'ailier fort (4) au coude pour poser l'écran, l'ailier (3) dans le coin opposé et le pivot (5) au bloc opposé pour maintenir l'espace. Au signal, le 2 prépare toujours de la même façon : un pas vers la raquette puis un frôlement épaule contre épaule sur le 4. Selon la position de D2, il choisit curl vers la peinture, fade derrière l'arc ou flare côté faible sur écran dans le dos. Commence sans opposition pour différencier les trois appuis, ajoute D2 et D3 pour lire l'aide, puis joue à 5 contre 5."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Vérifie d'abord que le coupeur démarre avec exactement la même préparation, sans télégraphier sa sortie à l'avance. Observe ensuite les trois réponses : sur curl, le 2 plante son pied intérieur pour enrouler serré, puis lit l'aide de D3 entre floater, tir à mi-distance ou passe vers le coin faible. Sur fade, il freine en équilibre derrière la ligne à 3 points au lieu de tirer en reculant déséquilibré. Sur flare, il fuit franchement à l'opposé du ballon au lieu de se rapprocher du 1 et d'écraser l'espace. Surveille enfin que le 1 adapte la trajectoire de passe à chaque coupe."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Résume le trio avec trois images simples : « S'il est dans ton dos, tu tournes serré en curl. S'il passe dessous, tu recules en équilibre en fade. S'il regarde la balle côté fort, tu fuis loin en flare. » Montre d'abord les trois trajectoires à partir du même départ pour prouver qu'on ne choisit jamais avant d'arriver sur l'épaule du poseur. Insiste auprès du coupeur en curl pour qu'il lève la tête face au protecteur ou au défenseur du coin : il doit passer si l'aide vient. Termine en rappelant au fadeur de stabiliser ses deux pieds avant de tirer."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 tient la balle au sommet ou à l'aile gauche. Le 2 est au bloc, le 4 au coude prêt à descendre, le 3 écarte dans le coin opposé et le 5 tient le côté faible. Le 2 fait la même préparation intérieure sans trahir son choix.",
+      "defense": "D1 contrôle le porteur. D2 réagit selon la consigne ou la situation : il suit dans le dos (trail), glisse sous l'écran (under) ou regarde la balle côté fort.",
+      "regard_du_coach": "La préparation du 2 est-elle identique au départ, sans révéler la coupe choisie ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Sur trail, le 2 frôle le 4 et plante son pied intérieur pour enrouler serré en curl vers la raquette. Sur passage dessous, il freine et recule en équilibre en fade derrière la ligne à 3 points.",
+      "defense": "D2 est piégé derrière le curl ou bloqué sous l'écran loin de l'arc. D3 et D5 se préparent à intervenir si le 2 pénètre.",
+      "regard_du_coach": "Sur curl, le 2 serre-t-il l'épaule du 4 ? Sur fade, stabilise-t-il ses appuis derrière l'arc ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Lorsque le 1 attaque à gauche et que D2 aide ou triche côté balle, le 4 glisse dans l'angle mort de D2 et le 2 sprinte à l'opposé en flare pour recevoir une skip pass tendue du 1.",
+      "defense": "D2 regarde le ballon et se heurte au flare screen. D4 hésite à sortir jusqu'à l'aile opposée.",
+      "regard_du_coach": "Le 2 s'écarte-t-il largement côté faible au lieu de se rapprocher du 1 ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "En fin de curl, le 2 lit l'aide de D3 ou D5 : si l'aide ferme la peinture, il passe au 3 dans le coin ou au 5 ; sinon il finit en floater ou lay-up. Après un fade ou flare, les autres assurent le rebond et l'équilibre.",
+      "defense": "D3 quitte son coin pour arrêter le curl ou reste collé au 3, laissant un duel dans la raquette.",
+      "regard_du_coach": "Le coupeur en curl lève-t-il les yeux pour trouver la passe au coin si l'aide sort sur lui ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur de lire la coupe en même temps que l'arrière pour adapter immédiatement sa passe : dans la course du curl, rapide dans la poche de tir sur le fade, ou en skip pass haute et tendue sur le flare. Lorsqu'il joue sans ballon, il applique exactement les mêmes trois lectures.",
+    "arriere": "Demande à l'arrière de garder un départ identique avant de laisser son défenseur choisir entre curl, fade et flare. Sur curl, il lève les yeux devant l'aide pour passer vers le coin faible ; sur fade, il stabilise ses deux pieds ; sur flare, il élargit franchement sa fenêtre derrière l'arc.",
+    "ailier": "Demande à l'ailier d'alterner ces trois coupes sur son aile et de poser efficacement l'écran de flare dans l'angle mort côté faible. Quand il occupe le coin opposé, il reste prêt à sanctionner à 3 points si son défenseur quitte sa zone pour aider sur un curl.",
+    "ailier_fort": "Demande à l'ailier fort au coude de poser des écrans immobiles pour les trois situations (descendant pour curl/fade, dos à la touche pour flare) et de rouler ou s'ouvrir vite selon le choix défensif.",
+    "pivot": "Demande au pivot de maintenir l'espacement côté opposé au curl pour ne pas amener le protecteur de cercle sur la trajectoire du coupeur, tout en restant disponible pour recevoir une passe courte si l'aide s'avance."
+  },
+  "points_observation": [
+    "Le départ (préparation) est identique pour ne pas télégraphier curl, fade ou flare.",
+    "Sur curl (défenseur en trail), le coupeur enroule serré et lit l'aide du coin avant de tirer ou passer.",
+    "Sur fade (défenseur dessous), le coupeur stabilise ses deux appuis derrière l'arc sans reculer pendant le tir.",
+    "Sur flare (défenseur côté ballon), le coupeur s'écarte franchement à l'opposé sans se rapprocher du porteur.",
+    "Le poseur reste immobile au contact puis s'ajuste (pop ou roll) selon le choix défensif.",
+    "Le passeur adapte la nature de sa passe à la coupe (course, poche de tir ou skip pass tendue)."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le coupeur force un curl dans le trafic alors que son défenseur passe dessous.",
+      "cause": "Il décide d'attaquer la raquette avant même d'arriver sur l'épaule du poseur.",
+      "correction_coach": "Arrête l'action au niveau du poseur : si les hanches du défenseur sont déjà sous l'écran, oblige le coupeur à reculer en fade."
+    },
+    {
+      "erreur": "Le coupeur tire en déséquilibre arrière sur son fade.",
+      "cause": "Il recule encore pendant son saut au lieu de planter ses deux pieds face au cercle.",
+      "correction_coach": "Travaille le freinage à deux temps derrière la ligne à 3 points avec un temps d'équilibre complet avant le déclenchement."
+    },
+    {
+      "erreur": "Le coupeur se rapproche du ballon sur un flare au lieu de s'écarter côté faible.",
+      "cause": "Il veut raccourcir la passe et écrase l'espace avec le défenseur entre eux.",
+      "correction_coach": "Place des plots derrière l'arc côté faible et oblige le coupeur à passer derrière ce repère avant de recevoir la skip pass."
+    },
+    {
+      "erreur": "Le joueur en curl fonce tête baissée sur le défenseur d'aide du coin.",
+      "cause": "Il cherche uniquement à finir au cercle sans lire la rotation défensive.",
+      "correction_coach": "Ajoute un défenseur dans le coin qui peut soit rester, soit aider dans la peinture pour forcer le choix floater ou passe extra."
+    }
+  ],
+  "retenir": [
+    "Même préparation au départ pour ne jamais télégraphier ta coupe.",
+    "Défenseur dans le dos : curl serré et lecture de l'aide dans la raquette.",
+    "Défenseur sous l'écran : freine équilibré en fade derrière l'arc.",
+    "Défenseur qui regarde la balle : fuis large à l'opposé en flare."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un écran descendant au coude, D2 glisse sous l'écran pour fermer la raquette. Que doit exécuter ton arrière ?",
+      "options": [
+        "Forcer le curl dans la peinture face à D2 déjà placé",
+        "Freiner et reculer en fade derrière la ligne à 3 points avec des appuis stables pour tirer",
+        "Courir vers le meneur pour demander un main-à-main",
+        "S'arrêter au bloc bas dos au panier"
+      ],
+      "bonne": 1,
+      "explication": "Lorsque D2 passe dessous, il ferme le couloir intérieur mais abandonne l'extérieur : le fade en équilibre sanctionne immédiatement cette couverture."
+    },
+    {
+      "question": "Ton arrière enroule en curl autour de l'écran et pénètre dans la raquette, mais D3 quitte le coin faible pour l'arrêter devant le cercle. Quelle est la lecture juste ?",
+      "options": [
+        "Forcer un tir en déséquilibre contre deux bras levés",
+        "Ressortir aussitôt la balle vers le 3 laissé seul dans le coin faible",
+        "Revenir en dribble vers le milieu de terrain",
+        "Poser le ballon à terre pour le poseur"
+      ],
+      "bonne": 1,
+      "explication": "L'aide de D3 ferme la peinture mais laisse le 3 grand ouvert à 3 points dans le coin. Lire cette aide et passer évite un tir contesté ou une perte de balle."
+    },
+    {
+      "question": "Lors d'un flare côté faible, ton coupeur se rapproche du porteur au lieu de fuir loin derrière l'arc. Quel problème collectif cela crée-t-il ?",
+      "options": [
+        "Cela facilite le tir ouvert dans le coin opposé",
+        "Cela réduit l'espacement et permet au défenseur de couper facilement la skip pass",
+        "Cela oblige l'intérieur adverse à sortir à 3 points",
+        "Cela garantit un curl sans opposition"
+      ],
+      "bonne": 1,
+      "explication": "Se rapprocher du ballon comprime la défense dans la même zone et ferme la fenêtre de skip pass. Il faut s'écarter largement derrière l'arc côté faible."
+    }
+  ],
+  "indicateurs_match": [
+    "Équilibre des tirs et finitions entre curl (avec lecture de l'aide au coin), fade stabilisé et flare côté faible.",
+    "Absence de tirs forcés en déséquilibre sur fade ou de percussions dans le trafic sur curl.",
+    "Qualité de l'espacement sur flare (réceptions larges derrière l'arc plutôt que rapprochées du porteur)."
+  ],
+  "duree_presentation_min": 10
+}

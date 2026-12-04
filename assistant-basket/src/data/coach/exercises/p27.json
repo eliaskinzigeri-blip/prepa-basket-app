@@ -1,0 +1,256 @@
+[
+  {
+    "id": "p27-e1",
+    "lesson_id": "p27",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Remise en jeu express et tir direct sous trois secondes",
+    "resume": "Les joueurs automatisent la remise en jeu rapide avec course de leurre et déclenchent un tir en réception direct en moins de 2,5 secondes.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers alternés : une remise ligne de touche en zone avant à droite et une remise ligne de fond à gauche. Par vagues de quatre, un joueur est passeur hors du terrain, un joueur pose un écran fixe près d'un plot, un joueur joue le leurre et un receveur conclut. Tu lances le chrono au moment où le receveur touche le ballon et comptes à voix haute « un, deux, bip ! » pour imposer un tir sans dribble avant 2,5 secondes. Rotation des rôles à chaque passage.",
+    "deroulement": [
+      {"etape": "Coordination passeur et leurre", "duree_min": 3, "description": "Répétition sans chrono : le leurre sprinte à pleine vitesse vers l'aile opposée pendant que le passeur garde les yeux sur l'écran et le cercle."},
+      {"etape": "Ligne de touche sous 2,5 secondes", "duree_min": 4, "description": "Le tireur frotte l'écran au coude, reçoit en mouvement face au cercle et déclenche un tir direct en réception avant ton signal à 2,5 secondes."},
+      {"etape": "Ligne de fond avec coupe au cercle", "duree_min": 3, "description": "Le leurre attire deux plots-défenseurs vers le large et le poseur plonge directement sous le panier pour une finition rapide sans dribble."}
+    ],
+    "consignes_coach": [
+      "Leurre : ne trottine jamais ! Ta course rapide doit faire bouger la défense.",
+      "Passeur : annonce visuellement le départ et lâche la balle avant cinq secondes.",
+      "Receveur : interdiction de dribbler à la réception — attrape et tire ou finis dans la foulée !",
+      "Poseur : tiens ton écran immobile une seconde avant de rouler au cercle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "100 % des remises en jeu effectuées en moins de 5 secondes.",
+      "8 tirs sur 10 déclenchés avant le signal des 2,5 secondes sans dribble inutile.",
+      "La course de leurre démarre à pleine intensité sur chaque passage."
+    ],
+    "erreurs_frequentes": [
+      "Poser un dribble réflexe alors qu'il ne reste que deux secondes.",
+      "Courir au ralenti dans le rôle du leurre.",
+      "Se placer trop près du passeur et réduire l'angle de passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille uniquement sur la remise ligne de touche avec trois joueurs (passeur, poseur, receveur).",
+      "plus_de_joueurs": "Utilise les deux demi-terrains ou fais tourner trois vagues de quatre joueurs."
+    },
+    "variante_plus_facile": "Accorde 3,5 secondes et autorise un seul dribble d'ajustement après réception.",
+    "variante_plus_difficile": "Place deux défenseurs semi-actifs qui choisissent de suivre le leurre ou le tireur pour obliger le passeur à lire la meilleure option.",
+    "progression": "L'exercice suivant passe en 3c3 avec vraie opposition défensive et chronomètre des 5 secondes."
+  },
+  {
+    "id": "p27-e2",
+    "lesson_id": "p27",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 : déjouer la défense sur remise en jeu (ligne de fond et touche)",
+    "resume": "En 3c3 après temps-mort, l'attaque utilise un écran et un leurre pour libérer un tir ou un lay-up avant la limite des 5 secondes à la remise.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Installe un 3c3 en demi-terrain : un passeur en touche en zone avant (ou ligne de fond à la deuxième manche) et deux attaquants dans la raquette face à trois défenseurs qui peuvent changer ou chasser. Dès que tu tends la balle au passeur, tu comptes « un, deux, trois, quatre, cinq ! » à voix haute pour les 5 secondes de remise en jeu, puis l'attaque a 14 secondes maximum pour marquer. Rotation toutes les trois possessions. Tu restes près du passeur pour juger les appuis et les écrans.",
+    "deroulement": [
+      {"etape": "Remise ligne de touche en zone avant", "duree_min": 4, "description": "Un attaquant pose un écran pour l'autre ou part en leurre vers l'arc ; l'attaque doit entrer la balle proprement et conclure dans les 14 secondes."},
+      {"etape": "Remise ligne de fond", "duree_min": 4, "description": "Passage ligne de fond : le leurre traverse vers l'aile pendant que le poseur plonge au cercle ou ressort au coin."},
+      {"etape": "Défi sous 4 secondes restantes", "duree_min": 2, "description": "Dernière série rapide : une fois la balle en jeu, l'attaque n'a plus que 4 secondes pour déclencher son tir."}
+    ],
+    "consignes_coach": [
+      "Passeur : regarde d'abord le cercle pour un panier facile avant de regarder le périmètre.",
+      "Défenseurs : parlez sur l'écran — « je passe » ou « change ! » — et gardez un joueur entre la balle et l'anneau.",
+      "Si ton premier démarquage est coupé, enchaîne tout de suite dans le dos du défenseur !",
+      "Pas de passe lobée molle devant le cercle : passe tendue ou à rebond protégée."
+    ],
+    "regles_et_score": "Chaque trio joue 4 remises en jeu offensives. 2 points par panier marqué (3 points derrière l'arc), +1 point bonus si la remise en jeu se fait en moins de 3 secondes et conduit à un tir ouvert ou un lay-up direct sur la course du leurre. +1 point pour la défense sur chaque violation des 5 secondes provoquée ou tir forcé raté. Le trio avec le meilleur cumul gagne.",
+    "criteres_reussite": [
+      "Aucune violation des 5 secondes sur l'ensemble des remises en jeu.",
+      "Au moins 50 % des remises trouvent une cible démarquée dès la première option ou le contre-appel.",
+      "Les défenseurs communiquent clairement avant chaque écran sur remise."
+    ],
+    "erreurs_frequentes": [
+      "Rester statique en attendant la balle au lieu de poser l'écran ou couper franchement.",
+      "Envoyer une passe lobée lente au-dessus de la raquette.",
+      "Laisser le passeur sans solution de sécurité s'il arrive à 4 secondes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 avec un passeur fixe neutre hors du terrain qui lance les actions.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un demi-terrain ou deux groupes sur les deux paniers."
+    },
+    "variante_plus_facile": "Le défenseur du passeur reste à deux mètres de la ligne de touche sans sauter sur le ballon.",
+    "variante_plus_difficile": "Autorise le défenseur du passeur à sauter devant la ligne de touche bras levés pour couper les angles courts.",
+    "progression": "L'exercice suivant travaille la lecture défensive à +3 points et la faute tactique propre au sol."
+  },
+  {
+    "id": "p27-e3",
+    "lesson_id": "p27",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c4 : gérer +3 à six secondes de la fin sans faute sur tir",
+    "resume": "En 4c4 à +3 points, la défense applique exactement la consigne annoncée — contester sans faute ou faute propre au sol sur le premier dribble — puis verrouille le rebond.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Sur un demi-terrain en 4c4, l'attaque remet en jeu en touche en zone avant avec 6 secondes au chronomètre et 3 points de retard. Avant la remise en jeu, tu annonces discrètement à la défense l'une des deux consignes : « pas de 3 points, on conteste » ou « faute au premier dribble ». En cas de faute sifflée au sol sur le dribble, l'attaquant tire deux lancers francs puis les deux équipes jouent le rebond du second lancer. Rotation toutes les 3 séquences.",
+    "deroulement": [
+      {"etape": "Option A : défendre sans donner de 3 points", "duree_min": 4, "description": "Les défenseurs changent sur tous les écrans derrière l'arc, restent devant les tireurs et laissent au besoin une pénétration à deux points sans faute."},
+      {"etape": "Option B : faute au sol sur le premier dribble", "duree_min": 4, "description": "Dès que la balle entre et qu'un attaquant pose son dribble, le défenseur le plus proche commet une faute personnelle nette en jouant le ballon."},
+      {"etape": "Lancers francs et rebond final", "duree_min": 4, "description": "Enchaînement réel aux lancers francs pour travailler l'écran de retard sur un lancer volontairement manqué."}
+    ],
+    "consignes_coach": [
+      "Si la consigne est faute au sol : jamais avant la remise, jamais pendant un geste de tir !",
+      "Joue clairement le ballon avec la main au premier dribble pour éviter toute faute antisportive.",
+      "Si la consigne est de contester : reste les bras hauts à trois points, refuse tout contact sur le tireur !",
+      "Sur les deux lancers francs, verrouille ton écran de retard même si l'adversaire tente de rater exprès."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Zéro faute commise sur un geste de tir à trois points pendant toute la séance.",
+      "Zéro faute sifflée antisportive ou commise avant la remise en jeu.",
+      "Sur l'option faute au sol, le contact a lieu sur le premier ou deuxième dribble avant que le joueur se lève pour tirer."
+    ],
+    "erreurs_frequentes": [
+      "Hésiter puis toucher le bras du tireur alors qu'il a déjà amorcé son saut.",
+      "Tirer le maillot par derrière sans action vers le ballon.",
+      "Oublier de faire écran de retard sur le second lancer franc manqué."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en 3c3 avec un passeur en touche et deux défenseurs sur le périmètre.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre sur le même demi-terrain."
+    },
+    "variante_plus_facile": "Annonce à l'avance quelle option est jouée sans changer de consigne pendant trois répétitions.",
+    "variante_plus_difficile": "Réduis à 4,5 secondes au chrono pour forcer une décision défensive encore plus rapide dès l'entrée de balle.",
+    "progression": "L'exercice suivant travaille la gestion offensive du deux pour un entre 30 et 35 secondes restantes."
+  },
+  {
+    "id": "p27-e4",
+    "lesson_id": "p27",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 tout-terrain : réussir le deux pour un à 33 secondes",
+    "resume": "En 4c4 tout-terrain démarrant à 33 secondes de la fin, l'attaque gère le tempo pour déclencher un tir propre avant 25 secondes et récupérer l'ultime possession.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Organise un 4c4 sur tout le terrain où chaque manche dure exactement 33 secondes avec une horloge de 24 secondes gérée au sifflet ou sur le tableau. L'équipe A démarre à égalité en zone arrière et doit chercher un tir propre avant qu'il reste 24 secondes au chrono de match, sans tirer n'importe comment. L'équipe B joue ensuite sa possession de 24 secondes, laissant à l'équipe A la toute dernière balle. Un troisième quatuor chronomètre et arbitre depuis le banc avant de remplacer une équipe.",
+    "deroulement": [
+      {"etape": "Comprendre la fenêtre des 25 secondes", "duree_min": 2, "description": "Explique le calcul simple aux joueurs : tirer vers 25 secondes restantes oblige l'adversaire à vous rendre une dernière possession."},
+      {"etape": "Manche 1 : égalité à 33 secondes", "duree_min": 5, "description": "Les équipes enchaînent deux séquences complètes de 33 secondes en inversant l'équipe qui démarre en attaque."},
+      {"etape": "Manche 2 : mené de -1 à 33 secondes", "duree_min": 5, "description": "Même format mais avec l'équipe attaquante à -1 : elle cherche soit un panier rapide à 25 s, soit la pression après le tir pour récupérer."}
+    ],
+    "consignes_coach": [
+      "Meneur : regarde l'horloge en passant la médiane et annonce « deux pour un, on attaque tôt ! ».",
+      "Tirer tôt ne veut pas dire tirer mal : cherche une pénétration franche ou un tir ouvert en rythme.",
+      "Défense sur la deuxième possession : aucune faute bête, faites-leur utiliser les 24 secondes puis bloquez au rebond !",
+      "Sur l'ultime possession finale, gardez le dernier tir pour les deux dernières secondes."
+    ],
+    "regles_et_score": "Chaque manche de 33 secondes rapporte des points d'exercice : +2 points si l'équipe A déclenche un bon tir (ouvert ou au cercle) avant 24 secondes restantes ET récupère une ultime possession finale ; +2 points supplémentaires pour l'équipe qui remporte le score réel sur les 33 secondes. 0 point bonus si le premier tir est pris après 22 secondes restantes (perdant le deux pour un) ou est un tir forcé à dix mètres. Le meilleur cumul gagne.",
+    "criteres_reussite": [
+      "Au moins 3 séquences sur 4 où le premier tir part entre 28 et 24 secondes restantes.",
+      "Moins de 1 tir déséquilibré pris à la hâte pour respecter le chrono.",
+      "L'équipe défensive parvient à verrouiller le rebond avant la dernière possession."
+    ],
+    "erreurs_frequentes": [
+      "Jouer lentement au sommet et tirer à 19 secondes restantes, laissant le dernier tir à l'adversaire.",
+      "Prendre un tir forcé à trois points à 30 secondes sans aucune attaque de l'intervalle.",
+      "Oublier de se replier vite en défense après le premier tir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 tout-terrain avec les mêmes temps de 33 secondes et 24 secondes.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre sur tout le terrain toutes les manches."
+    },
+    "variante_plus_facile": "Démarre la séquence à 36 secondes restantes pour donner plus de marge au premier tir.",
+    "variante_plus_difficile": "Démarre à 30 secondes restantes avec obligation de passer la ligne médiane sous 5 secondes.",
+    "progression": "L'exercice suivant passe au 5c5 avec des scénarios variés de score et de temps dans les deux dernières minutes."
+  },
+  {
+    "id": "p27-e5",
+    "lesson_id": "p27",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : scénarios chronométrés des deux dernières minutes",
+    "resume": "En 5c5, les équipes enchaînent des scénarios réels de fin de match (-2 à 12 s, +1 à 18 s, -3 à 7 s) en gérant temps-morts, remises avancées et fautes d'équipe.",
+    "duree_min": 16,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un 5c5 sur tout le terrain en divisant la séance en quatre situations courtes de fin de match avec un temps-mort autorisé par scénario. Avant chaque situation, tu affiches le score fictif, le temps restant, les fautes d'équipe (pénalité atteinte ou non) et la position de la remise en jeu. Les deux équipes disposent de 30 secondes pour s'organiser lors d'un mini temps-mort avant de jouer l'action jusqu'au buzzer. Les remplaçants tiennent le chrono et les lancers francs.",
+    "deroulement": [
+      {"etape": "Scénario 1 : +1 à 18 secondes de la fin", "duree_min": 4, "description": "L'équipe qui mène gère la remise en jeu sous pression puis les lancers francs ; l'équipe menée presse sans faute antisportive."},
+      {"etape": "Scénario 2 : -2 à 10 secondes avec temps-mort", "duree_min": 4, "description": "Le coach choisit la remise en jeu avancée en zone avant (10 s) : l'attaque arbitre entre attaque du cercle pour égaliser et tir à trois points."},
+      {"etape": "Scénario 3 : -3 à 6 secondes en zone avant", "duree_min": 4, "description": "L'attaque cherche un trois points ouvert ou un deux points très rapide ; la défense applique la consigne fixée sans faute sur tir."},
+      {"etape": "Scénario 4 : égalité à 3,5 secondes en ligne de fond", "duree_min": 4, "description": "Remise ligne de fond avec leurre rapide pour marquer avant le buzzer sans laisser de temps à l'adversaire."}
+    ],
+    "consignes_coach": [
+      "Lisez le tableau avant de jouer : combien de fautes, combien de temps, quel écart ?",
+      "À +1 en attaque : protège la balle, garde deux mains dessus et reste prêt pour les lancers francs.",
+      "À -2 avec dix secondes : attaque fort le cercle pour marquer ou provoquer la faute, ou tire ouvert !",
+      "Sur toutes les remises en jeu, parlez-vous pour éviter les cinq secondes."
+    ],
+    "regles_et_score": "Chaque scénario gagné sur le terrain rapporte 3 points de match. Bonus +1 point si la gestion tactique correspond exactement à la règle du scénario (pas de tir précipité en menant au score, aucune faute antisportive en pressant, bonne remise en jeu sous 5 secondes, bonne lecture de faute ou non à +3). L'équipe qui remporte le plus de points sur les quatre scénarios gagne.",
+    "criteres_reussite": [
+      "Au moins 3 scénarios sur 4 exécutés sans erreur majeure de chronomètre ou de règle.",
+      "Aucune faute antisportive ni violation des 5 secondes.",
+      "Les cinq joueurs communiquent clairement l'objectif dès la sortie du temps-mort."
+    ],
+    "erreurs_frequentes": [
+      "Prendre un tir inutile quand on mène à 10 secondes de la fin des 24 secondes.",
+      "Oublier qu'on est en pénalité à la cinquième faute d'équipe.",
+      "S'emmêler sur le positionnement de sortie de temps-mort en zone avant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue les mêmes scénarios en 4c4 sur demi-terrain (ou zone avant uniquement).",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : deux équipes jouent deux scénarios pendant que la troisième observe et arbitre, puis rotation."
+    },
+    "variante_plus_facile": "Laisse une minute complète de briefing avant chaque scénario pour bien installer les placements.",
+    "variante_plus_difficile": "Enchaîne deux scénarios de suite avec un seul temps-mort autorisé pour l'ensemble des deux séquences.",
+    "progression": "Le match à thème final met les deux équipes face à de véritables deux dernières minutes en continu."
+  },
+  {
+    "id": "p27-e6",
+    "lesson_id": "p27",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : money-time en boucle",
+    "resume": "Match 5c5 composé de quatre fins de match réelles de deux minutes avec gestion authentique des temps-morts FIBA, horloges, pénalités et lancers francs.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 sur tout le terrain divisé en quatre séquences de deux minutes réelles (chronomètre arrêté aux coups de sifflet et paniers des deux dernières minutes). Chaque équipe démarre chaque séquence avec deux temps-morts maximum utilisables, un score de départ serré que tu annonces (ex. 60-60, 62-60, 58-61, 61-60) et quatre fautes d'équipe déjà au compteur. Les remplaçants gèrent le tableau, les 24 secondes et les temps-morts. Tu joues le rôle d'arbitre et de superviseur des règles FIBA.",
+    "deroulement": [
+      {"etape": "Briefing des règles FIBA", "duree_min": 2, "description": "Rappelle la limite des deux temps-morts, l'option de remise en zone avant à 14 secondes et la gestion de la pénalité dès la cinquième faute."},
+      {"etape": "Séquences 1 et 2 (égalité et +2)", "duree_min": 7, "description": "Deux fins de match de deux minutes avec lancers francs réels et choix tactiques de deux pour un autour de 32 secondes."},
+      {"etape": "Débriefing intermédiaire", "duree_min": 2, "description": "Retours précis sur l'utilisation des temps-morts, la qualité des remises en jeu et la propreté des fautes tactiques."},
+      {"etape": "Séquences 3 et 4 (-3 et +1) et bilan", "duree_min": 9, "description": "Deux dernières fins de match tendues avec application immédiate des corrections, suivies d'une minute de bilan collectif."}
+    ],
+    "consignes_coach": [
+      "Gérez vos deux temps-morts intelligemment : après panier encaissé, seule l'équipe qui encaisse peut le demander.",
+      "Entre 30 et 35 secondes à égalité ou menés : cherchez le deux pour un !",
+      "En avance dans la dernière minute, protégez le ballon et verrouillez chaque écran de retard.",
+      "À +3, respectez la consigne décidée au temps-mort : contestation propre ou faute au sol en jouant la balle."
+    ],
+    "regles_et_score": "Quatre mini-matchs de 2 minutes chronométrées selon les règles FIBA des deux dernières minutes (2 temps-morts max par équipe, choix zone avant à 14 s après temps-mort sur remise en zone arrière, 5e faute d'équipe = 2 lancers francs). Chaque mini-match remporté rapporte 3 points de classement (1 point en cas d'égalité après 2 minutes). Bonus +1 point par séquence pour une équipe qui réussit un deux pour un propre, une remise en jeu avec leurre décisive ou une défense finale sans faute inutile. Le meilleur classement sur les quatre séquences l'emporte.",
+    "criteres_reussite": [
+      "Maîtrise visible des règles FIBA (remise en zone avant à 14 s, gestion des 2 temps-morts, pénalité).",
+      "Moins de 2 pertes de balle sur remise en jeu sur l'ensemble des quatre séquences.",
+      "Zéro faute antisportive ou faute sur tir à trois points dans les dernières secondes."
+    ],
+    "erreurs_frequentes": [
+      "Perdre le fil du chronomètre et rater le deux pour un ou tirer à contre-temps.",
+      "Paniquer sur une presse tout-terrain après panier marqué faute de repères.",
+      "Oublier de bloquer au rebond sur les lancers francs décisifs."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain avec les mêmes quatre séquences de deux minutes.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : chaque équipe joue deux séquences en alternance pendant que la troisième tient la table."
+    },
+    "variante_plus_facile": "Supprime le chrono arrêté sur les paniers marqués pendant la première minute de chaque séquence.",
+    "variante_plus_difficile": "Impose que les joueurs gèrent eux-mêmes le choix des remises en jeu après temps-mort sans aide du banc sur la dernière séquence.",
+    "progression": "Ce match conclut la gestion collective des fins de match ; la leçon suivante aborde la préparation mentale et physique du match complet."
+  }
+]

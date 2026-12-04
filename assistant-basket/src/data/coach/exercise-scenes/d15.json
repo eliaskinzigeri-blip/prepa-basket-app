@@ -1,0 +1,299 @@
+{
+  "d15-e1": [
+    {
+      "legende": "Trois binômes se font face sur la ligne de fond, la ligne des lancers francs et à trois points, chacun entre deux plots écartés de trois mètres.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [25, 14] },
+          { "id": "2", "pos": [50, 34] },
+          { "id": "3", "pos": [50, 58] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [25, 21] },
+          { "id": "D2", "pos": [50, 41] },
+          { "id": "D3", "pos": [50, 65] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [15, 14], "texte": "plot" },
+          { "pos": [35, 14], "texte": "plot" },
+          { "pos": [38, 34], "texte": "plot" },
+          { "pos": [62, 34], "texte": "plot" },
+          { "pos": [38, 58], "texte": "plot" },
+          { "pos": [62, 58], "texte": "plot" }
+        ]
+      }
+    },
+    {
+      "legende": "Le guide se déplace latéralement entre ses plots avec feintes de ballon ; le défenseur reste bas et glisse en miroir sans croiser les pieds.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [25, 14] },
+          { "id": "2", "pos": [50, 34] },
+          { "id": "3", "pos": [50, 58], "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [25, 21] },
+          { "id": "D2", "pos": [50, 41] },
+          { "id": "D3", "pos": [50, 65] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "1", "vers": [33, 14] },
+          { "type": "coupe", "de": "D1", "vers": [33, 21] },
+          { "type": "coupe", "de": "2", "vers": [40, 34] },
+          { "type": "coupe", "de": "D2", "vers": [40, 41] },
+          { "type": "coupe", "de": "3", "vers": [60, 58] },
+          { "type": "coupe", "de": "D3", "vers": [60, 65] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 72], "texte": "pas glissés miroir" }
+        ]
+      }
+    }
+  ],
+  "d15-e2": [
+    {
+      "legende": "Deux couloirs latéraux de quatre mètres sont balisés par des plots sur les ailes : l'attaquant démarre à 6,75 m face au défenseur à distance d'un bras.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 36] },
+          { "id": "D2", "pos": [24, 36] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [68, 30], "texte": "plot couloir" },
+          { "pos": [92, 30], "texte": "plot couloir" },
+          { "pos": [32, 30], "texte": "plot couloir" },
+          { "pos": [8, 30], "texte": "plot couloir" }
+        ]
+      }
+    },
+    {
+      "legende": "L'attaquant attaque la ligne de fond dans le couloir en 3 à 4 dribbles ; le défenseur glisse sans faute de main en coupant l'angle vers l'intérieur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 36] },
+          { "id": "D2", "pos": [24, 36] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [83, 18] },
+          { "type": "coupe", "de": "D1", "vers": [74, 18] },
+          { "type": "coupe", "de": "2", "vers": [17, 18] },
+          { "type": "coupe", "de": "D2", "vers": [26, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [72, 24], "texte": "zéro faute main" }
+        ]
+      }
+    }
+  ],
+  "d15-e3": [
+    {
+      "legende": "Trois attaquants occupent le sommet et les deux ailes face à leurs défenseurs, avec un plot sur chaque coude de la raquette. Sur la passe vers l'aile, le défenseur s'ajuste déjà bas.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 36] },
+          { "id": "D3", "pos": [28, 36] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [74, 39] }
+        ],
+        "etiquettes": [
+          { "pos": "coude_g", "texte": "plot coude" },
+          { "pos": "coude_d", "texte": "plot coude" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la deuxième passe vers l'aile opposée, le défenseur ferme l'axe central devant le coude et oriente le dribbleur vers la touche pendant que les deux autres restent bas en soutien.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [68, 35] },
+          { "id": "D3", "pos": [24, 39] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [13, 22] },
+          { "type": "coupe", "de": "D3", "vers": [21, 24] }
+        ],
+        "etiquettes": [
+          { "pos": "coude_g", "texte": "axe fermé" },
+          { "pos": [14, 30], "texte": "vers la touche" }
+        ]
+      }
+    }
+  ],
+  "d15-e4": [
+    {
+      "legende": "En 3 contre 3, trois plots posés au sommet et aux deux coudes matérialisent la zone centrale interdite au dribble ; la défense se place basse avant la première passe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 58], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [28, 37] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": "sommet", "texte": "plot axe" },
+          { "pos": "coude_g", "texte": "plot axe" },
+          { "pos": "coude_d", "texte": "plot axe" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur l'aile, le défenseur repousse le dribbleur vers la touche hors de la zone centrale pendant que ses deux coéquipiers suivent la coupe et restent fléchis prêts à aider.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 58] },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 45] },
+          { "id": "D2", "pos": [75, 38] },
+          { "id": "D3", "pos": [34, 32] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [86, 22] },
+          { "type": "coupe", "de": "D2", "vers": [78, 22] },
+          { "type": "coupe", "de": "1", "vers": "coin_g" },
+          { "type": "coupe", "de": "D1", "vers": [42, 26] }
+        ],
+        "etiquettes": [
+          { "pos": "coude_d", "texte": "zone interdite" }
+        ]
+      }
+    }
+  ],
+  "d15-e5": [
+    {
+      "legende": "Jeu en 4 contre 4 avec un meneur, deux ailiers et un intérieur : la défense s'installe en posture basse, mains visibles devant le buste ou levées.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [26, 38] },
+          { "id": "D4", "pos": [42, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 41], "texte": "mains visibles" }
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur sur porteur contient le duel sur l'aile uniquement par ses pas glissés sans faute de main, tandis que les trois aides ferment l'accès à la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 40] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [38, 30] },
+          { "id": "D4", "pos": [44, 19] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [82, 24] },
+          { "type": "coupe", "de": "D2", "vers": [74, 24] }
+        ],
+        "etiquettes": [
+          { "pos": "raquette", "texte": "raquette fermée" },
+          { "pos": [78, 32], "texte": "zéro faute main" }
+        ]
+      }
+    }
+  ],
+  "d15-e6": [
+    {
+      "legende": "Match à thème en 5 contre 5 : sur la passe du meneur vers l'aile droite, la défense s'ajuste déjà basse sans contact de main sur les extérieurs.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [30, 35] },
+          { "id": "D4", "pos": [26, 18] },
+          { "id": "D5", "pos": [56, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [75, 39] }
+        ],
+        "etiquettes": [
+          { "pos": [70, 44], "texte": "posture basse" }
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier tente de pénétrer mais son défenseur ferme l'axe central en pas glissés pour le repousser vers la touche et obtenir un stop propre hors de la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 41] },
+          { "id": "D2", "pos": [75, 39] },
+          { "id": "D3", "pos": [36, 29] },
+          { "id": "D4", "pos": [32, 17] },
+          { "id": "D5", "pos": [54, 19] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [86, 22] },
+          { "type": "coupe", "de": "D2", "vers": [78, 22] }
+        ],
+        "etiquettes": [
+          { "pos": "raquette", "texte": "stop sans faute" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "p20",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Screen the screener : enchaîner deux écrans pour créer un mismatch",
+  "resume": "Apprends à ton équipe à enchaîner un écran transversal et un écran descendant sur le premier poseur pour provoquer des duels déséquilibrés ou des tirs ouverts.",
+  "objectif_equipe": "Coordonner passeur, premier poseur, coupeur intérieur et deuxième poseur sur une action d'écran sur le poseur d'écran, en servant d'abord le mismatch au poste bas puis la sortie extérieure ou le décrochage.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "L'action d'écran sur le poseur d'écran (screen the screener) est l'un des concepts les plus efficaces du basket collectif. Elle exploite un réflexe naturel chez tous les défenseurs : dès qu'un joueur pose un premier écran, son propre défenseur relâche son attention une fraction de seconde pour aider sur le coupeur ou surveiller le ballon. C'est à cet instant précis qu'un troisième attaquant arrive dans son dos pour poser un second écran. Résultat : soit le premier poseur sort complètement libre pour tirer à 3 points, soit la défense est forcée de changer et concède un duel déséquilibré majeur."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise l'enchaînement autour de trois attaquants actifs et de deux joueurs d'espacement. Pendant que le meneur ou l'arrière tient la balle à l'aile côté fort, un premier joueur pose un écran transversal solide dans la raquette pour libérer le pivot vers le bloc bas. Aussitôt après ce contact, un troisième joueur descend du haut pour poser un écran descendant immobile sur le défenseur du premier poseur, qui remonte épaule contre épaule vers l'arc. Décline aussi ce principe en pré-écran aux lancers francs juste avant un écran porteur. Les deux autres coéquipiers gardent l'aile et le coin opposés."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe trois points décisifs pendant l'exécution. D'abord, la qualité du premier écran transversal : si ton joueur l'effleure en pensant déjà à sa propre sortie au tir, son défenseur ne quitte pas des yeux son joueur et le piège échoue. Ensuite, le timing du premier poseur : il doit attendre que le second poseur soit parfaitement arrêté avant d'exploser au ras de son épaule, sous peine de provoquer un choc ou une faute offensive. Enfin, regarde les yeux du passeur : s'il ne lit pas le poste bas en premier, l'équipe rate les paniers faciles sur changement défensif."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique l'action à ton équipe comme une règle à deux temps très claire : « Ton premier écran sert à endormir ton défenseur ; c'est parce que tu bloques vraiment le pivot adverse que ton propre défenseur va regarder ailleurs et tomber dans le deuxième écran. » Apprends ensuite au passeur la priorité de lecture : « Regarde d'abord le poste bas : s'ils changent sur le premier écran, donne la balle au grand sur le petit ! Sinon, attends la sortie de notre tireur en haut de raquette, ou sers le deuxième poseur s'il glisse au panier après un changement. »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le meneur 1 tient la balle à l'aile droite, l'arrière 2 se place dans la raquette face au pivot 5 au bloc gauche, l'ailier 3 est en pointe gauche et l'ailier fort 4 occupe le coin droit (ou l'aile opposée).",
+      "defense": "D1 contrôle 1 à l'aile droite, D5 suit 5 au bloc gauche, D2 surveille 2 dans la raquette en prêtant attention au poste bas, D3 contrôle le haut gauche et D4 verrouille le coin droit.",
+      "regard_du_coach": "Vérifie que 2 plante des appuis larges et immobiles sur le cross screen pour forcer D2 à aider vers 5."
+    },
+    {
+      "temps": "2",
+      "attaque": "5 coupe sur l'écran de 2 vers le bloc droit pendant que 1 menace la passe au poste bas. Aussitôt après le passage de 5, 3 descend poser un down-screen immobile dans le dos de D2 pendant que 2 attend l'arrêt de 3 puis frotte son épaule vers la pointe gauche.",
+      "defense": "D2 aide d'un pas vers 5 au bloc droit et perd le contact visuel avec 2 ; s'il change avec D5 sur le premier écran, D2 se retrouve au bloc droit face à 5.",
+      "regard_du_coach": "Observe la patience de 2 (il part seulement quand 3 est arrêté) et le regard de 1 qui vérifie d'abord si 5 a un petit défenseur dans son dos."
+    },
+    {
+      "temps": "3",
+      "attaque": "Si D2 et D5 ont changé, 1 sert aussitôt 5 au bloc droit face au petit D2. Sinon, 2 sort grand ouvert en pointe gauche pour recevoir de 1 et tirer en rythme ; si D3 et D2 changent sur le second écran, 3 glisse en slip vers le cercle pour recevoir de 1 ou 2.",
+      "defense": "D2 est accroché dans le down-screen de 3 et arrive en retard au périmètre, ou D3 est pris de vitesse dans la raquette lors du glissement.",
+      "regard_du_coach": "Contrôle la précision du tempo de passe de 1 et le maintien de 4 dans le coin ou à l'opposé pour empêcher D4 d'aider sur les deux options."
+    }
+  ],
+  "roles": {
+    "meneur": "Chef d'orchestre à l'aile ou en tête de raquette, menace d'abord la passe au poste bas pour fixer toute la défense, sers le grand sans attendre s'il y a changement, sinon renverse dans le tempo sur la sortie extérieure.",
+    "arriere": "Soigne ton premier écran transversal pour forcer ton défenseur à s'occuper du poste bas, attends l'immobilité du second poseur puis frotte son épaule pour sanctionner à 3 points ou attaquer la sortie tardive.",
+    "ailier": "Alterne entre premier poseur et second poseur sur l'écran descendant : arrive tôt, bloque tes deux pieds avant l'arrivée de l'arrière et reste prêt à glisser au cercle si la défense change sur ce second écran.",
+    "ailier_fort": "Assure l'espacement à l'opposé ou au coin fort pour interdire l'aide sur le poste bas, et joue à l'occasion le rôle du second poseur ou du pré-écranneur aux lancers francs avant un écran porteur.",
+    "pivot": "Utilise le premier écran transversal pour gagner une position profonde au bloc bas : si la défense change, verrouille immédiatement le petit défenseur dans ton dos avec les mains cibles pour recevoir et punir près du cercle."
+  },
+  "points_observation": [
+    "Le premier poseur réalise un écran transversal solide et immobile qui attire l'attention de son défenseur.",
+    "Le passeur regarde d'abord le coupeur intérieur au poste bas avant de chercher la sortie à 3 points.",
+    "Le second poseur est complètement arrêté avant que le premier poseur n'exploite son épaule.",
+    "Le premier poseur frotte épaule contre épaule sur le second écran sans laisser d'espace au défenseur.",
+    "Si la défense change sur le second écran, le second poseur glisse aussitôt vers le cercle.",
+    "Les joueurs d'espacement restent larges et prêts à tirer ou à attaquer le rebond offensif."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Bâcler le premier écran transversal en voulant déjà sprinter vers l'arc pour recevoir le ballon.",
+      "cause": "Envie individuelle de tirer au détriment du travail collectif qui prépare le piège.",
+      "correction_coach": "Exige un arrêt net d'une seconde pleine sur le premier écran et valorise autant la passe au poste bas que le tir à 3 points."
+    },
+    {
+      "erreur": "Couper vers le haut avant que le partenaire sur l'écran descendant soit immobile.",
+      "cause": "Précipitation dans le timing des courses entre les trois joueurs.",
+      "correction_coach": "Installe un repère visuel simple : le premier poseur garde les yeux sur son coéquipier et attend qu'il plante ses deux pieds."
+    },
+    {
+      "erreur": "Le passeur oublie de lire le poste bas et attend uniquement la sortie extérieure à 3 points.",
+      "cause": "Lecture mécanique d'un seul enchaînement au lieu de lire les changements défensifs.",
+      "correction_coach": "Demande au passeur de feinter ou de menacer la passe intérieure à chaque répétition pour prendre l'habitude de sanctionner le switch."
+    },
+    {
+      "erreur": "Contourner le second écran trop au large et laisser le défenseur se glisser devant le tireur.",
+      "cause": "Manque d'agressivité dans la course ou mauvais angle d'approche vers l'écran descendant.",
+      "correction_coach": "Place un plot au ras du poseur et demande de passer épaule contre épaule avant de sortir face au ballon."
+    }
+  ],
+  "retenir": [
+    "Un premier écran solide distrait le défenseur et rend le second écran imparable.",
+    "Lis toujours le poste bas en premier pour punir le changement sur un petit défenseur.",
+    "Attends l'immobilité du second poseur avant d'exploser épaule contre épaule vers l'arc.",
+    "Si la défense change sur le second écran, le poseur glisse aussitôt vers le panier.",
+    "Le pré-écran (ram screen) suit la même logique en retardant l'aide avant un écran porteur."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant l'action screen the screener, tu remarques que le défenseur de ton arrière ne tombe jamais dans le deuxième écran et reste collé à lui. Quelle en est la cause la plus probable ?",
+      "options": [
+        "Le passeur tient la balle trop haut.",
+        "Ton arrière bâcle son premier écran transversal pour le pivot, donc son défenseur n'a pas à aider ni à le quitter des yeux.",
+        "L'ailier fort est trop loin dans le coin opposé.",
+        "Le pivot court trop vite au poste bas."
+      ],
+      "bonne": 1,
+      "explication": "Tout le piège repose sur la crédibilité du premier écran : s'il est mou ou inexistant, le défenseur ne se déconcentre pas sur le poste bas et anticipe facilement la sortie."
+    },
+    {
+      "question": "Sur le premier écran transversal de l'arrière pour le pivot, les deux défenseurs annoncent « Switch ! » et échangent leurs joueurs. Que doit exiger le coach du passeur à l'aile ?",
+      "options": [
+        "Attendre quand même la sortie à 3 points de l'arrière.",
+        "Servir immédiatement le pivot qui verrouille le petit défenseur au poste bas avant l'arrivée des aides.",
+        "Dribbler en reculant vers la ligne médiane.",
+        "Appeler le joueur du coin opposé pour poser un troisième écran."
+      ],
+      "bonne": 1,
+      "explication": "Le switch sur le premier écran crée instantanément un mismatch majeur au poste bas : il faut le punir sur le champ avant que la défense n'organise une prise à deux."
+    },
+    {
+      "question": "Que doit faire le joueur qui vient de poser l'écran descendant si la défense change sur ce deuxième écran pour couper le tir à 3 points ?",
+      "options": [
+        "Rester immobile au milieu de la raquette pendant cinq secondes.",
+        "Enrouler ou glisser (slip) immédiatement vers le cercle pour exploiter son avantage intérieur face au petit défenseur.",
+        "Sortir hors du terrain pour laisser la place.",
+        "Faire un écran mobile pour pousser le défenseur."
+      ],
+      "bonne": 1,
+      "explication": "Lors d'un switch sur l'écran descendant, le poseur a généralement le défenseur du tireur dans son dos ou sur le côté : glisser vers l'anneau punit immédiatement l'échange."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de duels déséquilibrés (mismatches) créés et servis au poste bas dès le premier écran transversal.",
+    "Nombre de tirs ouverts à 3 points ou de glissements au cercle obtenus après le second écran sans faute d'écran mobile.",
+    "Pourcentage d'actions où le premier poseur maintient un arrêt franc avant de sortir sur le second écran."
+  ],
+  "duree_presentation_min": 12
+}

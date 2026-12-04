@@ -1,0 +1,137 @@
+{
+  "id": "p03",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Mettre en place l'attaque en continuité Flex",
+  "resume": "Tu enseignes à ton équipe la boucle continue du système Flex (écran horizontal suivi d'un écran descendant) pour user la défense et libérer des paniers près du cercle ou derrière l'arc.",
+  "objectif_equipe": "L'équipe exécute la continuité Flex des deux côtés avec patience, enchaîne sans arrêt écran horizontal puis écran descendant, lit les réactions défensives et punit les changements.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Créée par Carroll Williams dans les années 1970, l'attaque Flex est une attaque en continuité (continuity) à quatre extérieurs et un intérieur particulièrement efficace pour une équipe jeune. Sa force repose sur une boucle continue simple : les cinq joueurs tournent sur tous les postes et répètent sans fin un double mouvement d'écran horizontal au poste bas suivi d'un écran vertical descendant vers le haut de raquette. Plutôt que de dépendre d'un seul joueur fort en un-contre-un, tu fais travailler les cinq défenseurs pendant dix à quinze secondes jusqu'à provoquer une erreur de communication, un mauvais changement défensif ou un tir ouvert près du cercle."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "À l'entraînement, tu découpes d'abord la mécanique en deux temps avant d'assembler les cinq joueurs. Le cycle débute par une passe du haut vers l'aile pendant que le joueur au poste bas côté faible pose un écran horizontal (flex screen) pour son partenaire du coin, qui coupe à travers la raquette vers le cercle (flex cut). Aussitôt après son écran horizontal, le poseur reçoit un écran vertical descendant (down-screen) d'un coéquipier haut pour remonter derrière l'arc. Si l'aile ne trouve ni la coupe au cercle ni la remontée en haut, la balle est renversée de l'autre côté et le cycle repart exactement en miroir."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, le premier indicateur est la patience : si tes joueurs tirent en première intention sur une défense en place dès la deuxième seconde, le Flex ne sert à rien. Surveille ensuite le timing entre le poseur d'écran horizontal et le coupeur du coin : le coupeur doit préparer son défenseur par un pas vers la ligne de fond et attendre que le poseur soit complètement immobile. Observe enfin l'enchaînement du poseur : s'il reste planté au poste bas après son écran au lieu de remonter sur l'écran descendant, toute la boucle s'arrête. Le passeur à l'aile doit toujours garder la priorité sur la coupe intérieure."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes que le Flex est une machine à deux engrenages où chacun fait les mêmes déplacements de chaque côté du terrain. Résume la boucle en une phrase rythmée : « Je passe à l'aile, je pose en bas, tu coupes au cercle, je remonte en haut ! » Apprends au coupeur du coin à frotter l'épaule du poseur après un appel vers la ligne de fond, et à lire son défenseur : s'il suit par-dessus, on coupe devant au cercle ; s'il glisse dessous, on passe derrière l'écran pour prendre le tir ou s'installer près du panier. Valorise autant l'écran solide que le panier marqué."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Position initiale 4-out / 1-in : 1 passe à 3 à l'aile droite puis glisse vers l'aile gauche (ou prépare le renversement) ; 2 est au coin gauche, 4 en pointe gauche et 5 au bloc bas gauche.",
+      "defense": "D1 à D5 défendent en homme à homme : D3 contrôle l'aile droite, D5 suit 5 au bloc bas gauche, D2 protège l'aide côté faible et D4 tient la pointe gauche.",
+      "regard_du_coach": "Vérifie que 5 se place bien avec les appuis larges au niveau du bloc gauche et que 2 ne démarre pas sa coupe avant la passe vers 3."
+    },
+    {
+      "temps": "2",
+      "attaque": "5 pose un écran horizontal (flex screen) immobile pour 2. 2 fait d'abord un pas vers la ligne de fond pour tromper D2 puis frotte l'épaule de 5 en flex cut vers le cercle et le bloc droit.",
+      "defense": "D2 tente de suivre 2 par-dessus ou glisse sous l'écran de 5 ; D5 hésite à rester avec 5 ou à couvrir la coupe de 2.",
+      "regard_du_coach": "Observe l'immobilité de 5 au moment du contact et la capacité de 3 à garder son dribble pour voir la coupe de 2 sous le cercle."
+    },
+    {
+      "temps": "3",
+      "attaque": "Si 3 ne peut pas servir 2 au cercle, 4 descend immédiatement poser un écran vertical descendant (down-screen) pour 5 qui remonte à la pointe gauche ; 1 occupe l'aile gauche.",
+      "defense": "D4 suit 4 vers le bas puis communique avec D5 sur le down-screen ; si D5 anticipe trop haut, 5 peut couper dans le dos.",
+      "regard_du_coach": "Vérifie que 5 ne reste pas figé en bas après son premier écran et que 4 pose un écran vertical bien orienté."
+    },
+    {
+      "temps": "4",
+      "attaque": "3 renverse la balle par 5 en pointe vers 1 à l'aile gauche : la boucle repart exactement en miroir avec 2 posant maintenant l'écran horizontal pour 4 (ou 3) au coin droit.",
+      "defense": "D1 à D5 doivent changer de côté et communiquer un nouvel écran horizontal puis un nouvel écran descendant alors que la fatigue s'installe.",
+      "regard_du_coach": "Apprécie la continuité fluide : au deuxième ou troisième renversement, repère le retard défensif ou le duel favorable au poste bas après un changement."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1, tu amorces le premier renversement vers l'aile sans forcer dans les cinq premières secondes et tu donnes le tempo patient du système. Tu intègres ensuite pleinement la boucle en coupant au bloc ou en posant l'écran descendant.",
+    "arriere": "En n°2, tu fais preuve de polyvalence sur toute la rotation : depuis le coin tu prépares ta coupe horizontale par un pas vers la ligne de fond, puis lorsque tu poses en bas tu remontes aussitôt sur l'écran descendant prêt à tirer ou renverser.",
+    "ailier": "En n°3 à l'aile passeuse, tu protèges le ballon en triple menace dès la réception pour lire d'abord la coupe au cercle, puis le joueur qui remonte en haut avant de renverser sans sur-dribbler.",
+    "ailier_fort": "En n°4, tu alternes entre l'écran descendant depuis la pointe et le jeu au poste bas. Tes écrans solides et ta capacité à sanctionner un petit défenseur après un changement créent les meilleurs avantages.",
+    "pivot": "En n°5, tu donnes de la dureté légale aux écrans horizontaux au bloc bas puis tu remontes vite sur l'écran descendant pour recevoir en tête, punir un retard ou servir le poste bas côté fort."
+  },
+  "points_observation": [
+    "L'équipe enchaîne avec patience au moins un ou deux cycles complets si la première coupe est fermée.",
+    "Le coupeur du coin fixe son défenseur vers la ligne de fond avant de frotter l'écran horizontal.",
+    "Les écrans horizontaux et descendants sont parfaitement immobiles avant le passage du partenaire.",
+    "Le passeur à l'aile lit en priorité la coupe vers le cercle avant de regarder la remontée en tête.",
+    "Le poseur d'écran horizontal enchaîne immédiatement sur sa remontée via l'écran descendant.",
+    "Si la défense change sur les écrans, l'équipe repère et sert l'avantage de taille au poste bas."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Précipitation d'un tir contesté sur la première ou deuxième passe.",
+      "cause": "Impatience des joueurs qui cherchent à conclure trop vite avant que la défense soit usée.",
+      "correction_coach": "Impose en entraînement un minimum de deux renversements (un cycle droite puis gauche) avant de prendre un tir extérieur."
+    },
+    {
+      "erreur": "Le coupeur du coin part avant que le poseur soit arrêté au bloc bas.",
+      "cause": "Manque d'appel préparatoire vers la ligne de fond et mauvaise lecture du timing.",
+      "correction_coach": "Demande au coupeur d'attendre visuellement que le poseur ait posé les deux pieds au sol et levé les poings sur le buste."
+    },
+    {
+      "erreur": "Le poseur d'écran horizontal reste figé au poste bas après le passage du coupeur.",
+      "cause": "Oubli de la deuxième partie de la boucle ou passivité sans ballon.",
+      "correction_coach": "Fige l'exercice au sifflet dès que le poste bas reste immobile et rappelle le cri « Pose en bas, monte en haut ! »."
+    },
+    {
+      "erreur": "Le passeur à l'aile dribble vers le centre en tournant le dos à la raquette.",
+      "cause": "Pression sur le porteur qui panique au lieu de garder son pivot et sa triple menace.",
+      "correction_coach": "Travaille la protection du ballon à l'aile en triple menace pendant deux secondes face à un défenseur pressant."
+    }
+  ],
+  "retenir": [
+    "Le Flex est une boucle continue : écran horizontal au bloc bas puis écran descendant vers l'arc.",
+    "La patience paie : c'est au 2e ou 3e renversement que la défense craque.",
+    "Prépare toujours ta coupe horizontale vers la ligne de fond et frotte l'épaule du poseur.",
+    "Pose l'écran horizontal immobile puis remonte aussitôt sur l'écran vertical.",
+    "Tous les joueurs tournent sur les cinq postes : personne ne reste spectateur."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant le déclenchement du Flex, ton arrière part du coin faible vers le cercle avant que ton pivot ait arrêté ses pieds au bloc bas. Quelle conséquence observes-tu ?",
+      "options": [
+        "L'arrière prend automatiquement trois points de bonus.",
+        "L'écran horizontal est inutile ou illégal en mouvement, et le défenseur suit facilement la coupe.",
+        "La défense est obligée de passer en zone 2-3.",
+        "L'horloge des tirs repart à 24 secondes."
+      ],
+      "bonne": 1,
+      "explication": "Si le coupeur part trop tôt, le poseur n'est pas arrêté : soit l'écran est manqué et le défenseur suit sans obstacle, soit le poseur bouge pour compenser et commet une faute offensive."
+    },
+    {
+      "question": "Sur la coupe horizontale du Flex, le défenseur du coupeur glisse sous l'écran au poste bas pour l'empêcher de recevoir près du cercle. Quelle réponse attend-on du coupeur ?",
+      "options": [
+        "S'arrêter derrière l'écran pour prendre le tir ouvert ou s'ancrer au poste bas selon l'espace.",
+        "Courir tout droit hors des limites pour remettre le ballon en jeu.",
+        "Venir poser un deuxième écran horizontal sur le meneur.",
+        "Retourner immédiatement dans le coin de départ sans toucher la balle."
+      ],
+      "bonne": 0,
+      "explication": "Si le défenseur passe dessous pour couper la route directe au cercle, il ouvre l'espace derrière l'écran pour un tir court ou un positionnement solide au poste bas."
+    },
+    {
+      "question": "Pourquoi le système Flex est-il particulièrement efficace en U15 et U18 contre des défenses qui aiment changer sur tous les écrans ?",
+      "options": [
+        "Parce qu'il interdit tout écran vertical pendant le match.",
+        "Parce que la répétition continue des écrans crée des décalages de taille près du cercle et provoque tôt ou tard une erreur de communication.",
+        "Parce que le meneur garde la balle 20 secondes au sommet.",
+        "Parce que seuls deux joueurs sur cinq bougent pendant la possession."
+      ],
+      "bonne": 1,
+      "explication": "Enchaîner écrans horizontaux puis verticaux oblige les défenseurs à communiquer et à changer sans répit, ce qui finit par libérer un duel favorable au poste bas ou un retard sur le tireur."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de cycles complets (écran horizontal + écran descendant + renversement) exécutés avec patience sans tir forcé précoce.",
+    "Paniers faciles marqués sur la coupe horizontale (flex cut) ou au poste bas après changement défensif.",
+    "Fluidité de la rotation à cinq joueurs sans arrêt ni confusion sur les deux côtés du terrain."
+  ],
+  "duree_presentation_min": 12
+}

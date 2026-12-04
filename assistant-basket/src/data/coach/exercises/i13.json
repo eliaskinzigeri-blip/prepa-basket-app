@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i13-e1",
+    "lesson_id": "i13",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Angles nets sur plots : V-cut, L-cut et rip-through",
+    "resume": "Les joueurs calibrent leurs appuis bas, le changement de rythme lent-explosif, les angles pointus autour des plots et le départ en rip-through.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, installe deux ateliers de V-cut (à gauche) et L-cut (à droite) avec des plots précis : un plot dans la peinture pour le sommet du V et un plot au coude pour l'angle droit du L. Place un passeur fixe en pointe avec deux ballons et deux files de joueurs à l'aile gauche et au bloc droit. Chaque joueur effectue son démarquage, reçoit, exécute un rip-through et attaque le panier, puis change de file pour passer des deux côtés.",
+    "deroulement": [
+      {"etape": "Gammes sur plots sans ballon", "duree_min": 2, "description": "Chaque joueur marche le premier segment fléchi jusqu'au plot, fait claquer son pied d'appui et explose à angle net vers l'aile."},
+      {"etape": "V-cut + triple menace et tir", "duree_min": 3, "description": "Depuis l'aile gauche, V-cut synchronisé sur le regard du passeur, réception basse en triple menace puis tir à mi-distance ou à 3 points."},
+      {"etape": "L-cut + rip-through au cercle", "duree_min": 4, "description": "Depuis le bloc droit, L-cut au coude puis sortie droite à l'aile, réception face au cercle suivie d'un rip-through bas et finition en lay-up."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Fais le point sur la netteté des angles et la hauteur basse de la réception."}
+    ],
+    "consignes_coach": [
+      "Baisse le bassin sur les deux pas vers le plot, puis explose mains prêtes.",
+      "Angle pointu au plot : interdit d'arrondir en banane.",
+      "Regarde le passeur avant de déclencher ta sortie et montre ta main extérieure en cible.",
+      "À la réception, balaie la balle bas sous le genou en rip-through pour protéger ton départ."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le joueur passe à l'intérieur du repère sans arrondir sa trajectoire dans 9 passages sur 10.",
+      "Le contraste entre la marche engagée et le sprint de sortie est net dans 8 passages sur 10.",
+      "La réception se fait fléchie en triple menace avec rip-through propre dans 8 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur trottine à vitesse constante sans vrai changement de rythme.",
+      "Le joueur lève les épaules et reçoit jambes tendues avant de partir en dribble.",
+      "Le passeur lance la balle alors que le coupeur n'a pas encore montré sa main cible."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "N'utilise qu'un seul atelier à la fois (4 minutes en V-cut puis 4 minutes en L-cut).",
+      "plus_de_joueurs": "Ouvre le second demi-terrain pour travailler V-cut et L-cut simultanément des deux côtés."
+    },
+    "variante_plus_facile": "Autorise un arrêt en deux temps après la réception avant le rip-through.",
+    "variante_plus_difficile": "Place un joueur avec un coussin ou bras tendu sur le plot d'angle pour obliger le coupeur à engager le contact avant de sortir.",
+    "progression": "Dans l'exercice 2, tu introduis un défenseur qui conteste fermement la ligne de passe en 2 contre 2."
+  },
+  {
+    "id": "i13-e2",
+    "lesson_id": "i13",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2 contre 2 à l'aile : casser la contestation en trois secondes",
+    "resume": "Un jeu réduit 2 contre 2 où le receveur doit se démarquer en V-cut ou L-cut face à un défenseur agressif pour recevoir puis jouer le 1 contre 1.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 2 attaquants (un passeur en pointe et un receveur à l'aile ou au bloc) contre 2 défenseurs (pression modérée sur le porteur, contestation agressive sur le receveur). Le receveur dispose de 4 secondes pour obtenir la balle via un V-cut, un L-cut ou une coupe back-door ; une fois la balle reçue, il joue le 1 contre 1 ou un passe-et-va avec son partenaire. Inverse toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place du timing", "duree_min": 2, "description": "Deux répétitions où D2 conteste bras tendu pour caler le dribble d'angle du passeur et la feinte du receveur."},
+      {"etape": "Séquences en V-cut et L-cut", "duree_min": 6, "description": "Alterne les départs à l'aile (V-cut) et au bloc bas (L-cut) contre une vraie contestation. L'attaque joue la suite après réception."},
+      {"etape": "Retour collectif", "duree_min": 2, "description": "Fais analyser par les passeurs et receveurs pourquoi certaines passes étaient faciles et d'autres contestées."}
+    ],
+    "consignes_coach": [
+      "Receveur, emmène vraiment ton défenseur vers la raquette ou le coude avant de casser.",
+      "Passeur, si la ligne est fermée, fais un dribble latéral pour ouvrir l'angle.",
+      "Dès qu'il tend le bras devant toi à la sortie, coupe back-door sans hésiter.",
+      "Une fois la balle reçue, attaque en rip-through ou prends le tir ouvert."
+    ],
+    "regles_et_score": "La passe d'entrée doit réussir en moins de 4 secondes après un V-cut, L-cut ou back-door. Réception propre à l'aile suivie d'un panier : 3 points (4 points si tir en catch-and-shoot ou rip-through direct). Panier sur back-door immédiat : 3 points. Plus de 4 secondes pour entrer la balle ou passe interceptée : 1 point pour la défense et fin de possession. Le duo qui cumule le plus de points sur 2 tours gagne.",
+    "criteres_reussite": [
+      "La passe d'entrée est réalisée en moins de 4 secondes dans au moins 3 possessions sur 4.",
+      "Le receveur montre clairement sa main extérieure en cible sur chaque sortie.",
+      "Le passeur utilise un dribble d'ajustement ou une feinte dès que D1 et D2 ferment l'angle direct."
+    ],
+    "erreurs_frequentes": [
+      "Le receveur déclenche son V-cut pendant que le passeur lutte encore avec son propre dribble.",
+      "Le receveur pousse D2 avec les bras au lieu d'utiliser son changement de rythme et son épaule.",
+      "Le passeur reste planté immobile et lance une balle haute par-dessus D2."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 2 attaquants contre 1 défenseur en contestation sur le receveur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains en parallèle (aile gauche sur l'un, aile droite sur l'autre)."
+    },
+    "variante_plus_facile": "Accorde 6 secondes pour entrer la balle et demande à D1 de rester à un bras de distance.",
+    "variante_plus_difficile": "Interdis tout dribble au receveur s'il n'a pas fait un rip-through bas ou une feinte de tir préalable.",
+    "progression": "Dans l'exercice 3, tu passes en 3 contre 3 pour enchaîner démarquage à l'aile, lecture de l'aide et dégagement rapide."
+  },
+  {
+    "id": "i13-e3",
+    "lesson_id": "i13",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "V-cut, L-cut ou back-door : lecture de la ligne de passe en 3 contre 3",
+    "resume": "Une situation à 3 contre 3 où les défenseurs varient le niveau de contestation pour forcer l'enchaînement V-cut, L-cut, triple menace ou back-door.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 3 attaquants (meneur en pointe, arrière à l'aile ou au bloc droit, ailier à l'aile gauche) contre 3 défenseurs. Avant chaque action, tu indiques discrètement au défenseur de l'arrière de soit défendre à distance (laisser l'extérieur), soit contester dur à la hanche sans overplay total, soit verrouiller complètement la ligne de passe bras tendu. Inverse les équipes toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Calibrage des trois lectures", "duree_min": 2, "description": "Rappelle la réponse à chaque défense : réception et tir si court, V-cut/L-cut explosif si collé, back-door si verrouillé."},
+      {"etape": "Lectures imposées", "duree_min": 4, "description": "La défense exécute la consigne secrète ; l'attaque choisit la bonne option en moins de 5 secondes."},
+      {"etape": "Lectures libres + aide", "duree_min": 5, "description": "Les défenseurs s'adaptent librement. Si le receveur n'est pas servi sur l'aile ou en back-door, l'ailier gauche remonte en V-cut pour recevoir le renversement."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Vérifie le timing entre les deux ailiers : l'un se démarque, l'autre garde l'espace."}
+    ],
+    "consignes_coach": [
+      "Si ton défenseur est court : reçois bas en triple menace et sanctionne.",
+      "S'il te colle sans couper la ligne : angle net sur ton V-cut ou L-cut et attaque son pied avant en rip-through.",
+      "S'il verrouille l'extérieur bras tendu : plante ton pied et plonge en back-door.",
+      "Si la passe ne vient pas, dégage vite au coin opposé pendant que l'autre aile fait son V-cut."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'attaque choisit la lecture juste face à la couverture défensive dans 7 possessions sur 10.",
+      "Aucune interception sur passe à l'aile malgré la contestation agressive.",
+      "Le second attaquant sans ballon enclenche son propre V-cut dès que le premier dégage."
+    ],
+    "erreurs_frequentes": [
+      "Les deux extérieurs font leur V-cut en même temps sans observer la balle.",
+      "L'attaquant lutte à l'arrêt contre le bras tendu du défenseur au lieu de couper dans le dos.",
+      "Le meneur garde la balle au sommet sans se décaler ni renverser vers l'autre aile."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 2 contre 2 en supprimant le deuxième ailier.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 : l'équipe en attente compte les bonnes lectures."
+    },
+    "variante_plus_facile": "Annonce à voix haute si la défense doit contester ou reculer avant chaque séquence.",
+    "variante_plus_difficile": "Impose au meneur d'avoir un défenseur très pressant qui oblige à passer sous 4 secondes.",
+    "progression": "Dans l'exercice 4, tu mets la pression sur toutes les ailes en 3 contre 3 continu sans aucun écran autorisé."
+  },
+  {
+    "id": "i13-e4",
+    "lesson_id": "i13",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 à pression haute : passe d'entrée obligatoire sans écran",
+    "resume": "Un jeu réduit 3 contre 3 sans aucun écran où chaque possession doit débuter par un V-cut ou un L-cut propre pour entrer le ballon à l'aile.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 3 contre 3 sur demi-terrain avec trois joueurs placés au sommet et aux deux ailes (ou un au bloc bas pour varier les L-cut). Aucun écran porteur ou sans ballon n'est autorisé : pour avancer, l'équipe doit casser la contestation uniquement par des V-cut, L-cut, back-door et attaques en rip-through. Change les équipes après chaque stop défensif ou panier (ou toutes les 3 possessions).",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Rappelle l'interdiction des écrans et le rôle essentiel des angles nets pour entrer la balle."},
+      {"etape": "Manche 1 : entrée à l'aile obligatoire", "duree_min": 4, "description": "Le porteur ne peut pas attaquer directement du sommet ; il doit entrer à l'aile par V-cut, L-cut ou back-door."},
+      {"etape": "Manche 2 : jeu continu sans écran", "duree_min": 5, "description": "Liberté de jouer passe-et-va, renversement en V-cut ou rip-through dès l'entrée validée."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Évalue l'efficacité du rip-through et la qualité des démarquages sous fatigue."}
+    ],
+    "consignes_coach": [
+      "Pas d'écran : battez la contestation par la qualité de vos appuis et de vos angles.",
+      "Porteur, garde la tête levée et décale d'un dribble si ton ailier casse sa trajectoire.",
+      "Receveur, montre une cible ferme loin du défenseur, puis attaque son pied avant en rip-through.",
+      "Défenseurs, contestez fort chaque ligne de passe mais protégez votre dos."
+    ],
+    "regles_et_score": "Aucun écran autorisé. Chaque possession débute par une passe d'entrée vers l'aile (sur V-cut ou L-cut) ou une passe sur back-door. Panier marqué après réception en triple menace (tir ou rip-through direct) : 3 points. Panier sur back-door issu d'un démarquage : 3 points. Autre panier après jeu collectif : 2 points. Violation des 5 secondes au porteur ou passe interceptée : 1 point pour la défense. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des possessions réussissent l'entrée à l'aile ou le back-door sans perte de balle.",
+      "Les coupeurs enchaînent réception basse et rip-through ou tir dans au moins 6 actions sur 10.",
+      "Aucune course arrondie en banane observée sur les retours de l'aile."
+    ],
+    "erreurs_frequentes": [
+      "L'équipe reste bloquée en haut de la raquette faute d'engagement vers le cercle avant la ressortie.",
+      "Le receveur attrape haut et se fait arracher le ballon ou recule loin du panier.",
+      "Le passeur fait une passe en cloche au-dessus d'un défenseur en denial."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 2 avec un passeur neutre au sommet.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 en format roi du terrain."
+    },
+    "variante_plus_facile": "Limite la contestation défensive à une distance d'un avant-bras au début de l'action.",
+    "variante_plus_difficile": "Impose un chrono de 10 secondes par possession pour accélérer la prise d'information.",
+    "progression": "Dans l'exercice 5, tu passes à 4 contre 4 avec jeu autour d'un poste bas ou haut et renversements rapides."
+  },
+  {
+    "id": "i13-e5",
+    "lesson_id": "i13",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 en contestation agressive sur toutes les lignes de passe",
+    "resume": "Un jeu réduit 4 contre 4 où la défense met une forte pression sur toutes les lignes de passe et où l'attaque casse ce denial par V-cut, L-cut et back-door.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4 contre 4 sur demi-terrain avec quatre joueurs répartis en 4-out (deux en pointe/haut, deux aux ailes ou coins). La défense a pour mission de couper agressivement toutes les lignes de passe à une passe du ballon (denial strict). L'attaque joue sans écran dans les 6 premières secondes pour forcer l'utilisation des V-cut, L-cut, back-door et rip-through, puis peut jouer librement. Inverse toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Rappelle aux défenseurs la consigne de denial sur les ailes et aux attaquants le calme sous pression."},
+      {"etape": "Manche 1 : casser le denial sans écran", "duree_min": 5, "description": "4 contre 4 sans écran sur les 6 premières secondes : entrée propre ou back-door obligatoire."},
+      {"etape": "Manche 2 : enchaînement libre", "duree_min": 5, "description": "Même départ avec droit d'enchaîner passe-et-va, drive et ressorties ou écrans en seconde intention."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Analyse comment la qualité des premiers démarquages a fait reculer la pression défensive."}
+    ],
+    "consignes_coach": [
+      "Ne reculez pas vers le milieu de terrain : engagez vers le panier puis cassez à angle net.",
+      "Synchronisez vos départs avec le regard du porteur, jamais deux joueurs en même temps.",
+      "Si toutes les ailes sont fermées haut, punissez par le back-door vers le cercle.",
+      "À la réception, triple menace immédiate : menacez le tir ou partez en rip-through."
+    ],
+    "regles_et_score": "Chaque possession dure 15 secondes maximum. Panier marqué après un V-cut ou L-cut ayant cassé le denial dans les 6 premières secondes : 3 points. Panier sur back-door immédiat : 4 points. Autre panier collectif : 2 points. Perte de balle sur passe forcée ou violation de 5 secondes : 1 point pour la défense. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "L'attaque entre la balle proprement ou trouve un back-door dans au moins 6 possessions sur 8.",
+      "Moins de 2 interceptions subies sur l'ensemble d'une manche.",
+      "Les quatre joueurs maintiennent des distances d'espacement d'au moins 4 mètres entre eux."
+    ],
+    "erreurs_frequentes": [
+      "Les attaquants paniquent et montent tous à 9 mètres du panier pour demander la balle.",
+      "Le porteur consomme son dribble inutilement avant de trouver un angle de passe.",
+      "Le coupeur back-door reste planté sous le panier s'il ne reçoit pas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en gardant les deux ailes et une pointe.",
+      "plus_de_joueurs": "Ajoute le cinquième joueur dans la peinture ou dans le coin pour jouer en 5 contre 5."
+    },
+    "variante_plus_facile": "Supprime le chrono de 15 secondes et autorise un dribble de remise en jeu.",
+    "variante_plus_difficile": "Interdis tout écran pendant toute la possession et donne seulement 12 secondes pour tirer.",
+    "progression": "Dans l'exercice 6, tu mets le V-cut, le L-cut et le rip-through dans un match à thème complet à 5 contre 5."
+  },
+  {
+    "id": "i13-e6",
+    "lesson_id": "i13",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : attaque propre malgré le denial",
+    "resume": "Un 5 contre 5 sur demi-terrain où la défense conteste les lignes de passe et où l'équipe en attaque est récompensée pour ses démarquages nets et ses réceptions agressives.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain entre deux équipes de 5 (ou trois équipes en rotation toutes les 3 minutes ou après 2 paniers). L'attaque commence soit en jeu placé au sommet, soit sur remise en jeu ligne de touche ou ligne de fond. Les défenseurs sont encouragés à contester à une passe du ballon. Les remplaçants comptent les points et relèvent les démarquages nets suivis d'un avantage.",
+    "deroulement": [
+      {"etape": "Briefing de match", "duree_min": 2, "description": "Rappelle le décompte des points et l'importance de lancer chaque système ou attaque par un vrai V-cut ou L-cut."},
+      {"etape": "Première période", "duree_min": 6, "description": "Match 5 contre 5 avec engagement en attaque placée. Les écrans ne sont autorisés qu'après une première passe d'entrée propre."},
+      {"etape": "Pause tactique", "duree_min": 2, "description": "Corrige avec les deux équipes la netteté des angles de démarquage, le timing avec le passeur et l'attitude en triple menace."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "Reprise du match en intégrant aussi des remises en jeu ligne de touche/fond où V-cut et L-cut lancent la possession."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce les scores et fais identifier par les joueurs les gestes qui ont ouvert le plus de tirs propres."}
+    ],
+    "consignes_coach": [
+      "Avant chaque système, engage fort ton défenseur et casse à angle net pour recevoir.",
+      "Passeurs, ne lâchez pas la balle trop tôt et ajustez votre angle par un pas ou un dribble.",
+      "À la réception, posture basse en triple menace : tirez vite ou attaquez en rip-through.",
+      "Défenseurs, contestez sans faire de faute et gardez la vision sur le coupeur."
+    ],
+    "regles_et_score": "Panier ordinaire : 1 point. Panier marqué directement après réception sur un V-cut ou L-cut propre (tir en triple menace ou rip-through vers le cercle) : 3 points. Panier sur coupe back-door en punition d'un denial sur l'aile : 4 points. Remise en jeu ou entrée à l'aile interceptée par la défense : 2 points pour la défense. L'équipe totalisant le plus de points sur les deux périodes gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des entrées en attaque et remises en jeu sont assurées sans ballon perdu.",
+      "Chaque équipe réussit au moins 3 avantages directs en triple menace ou back-door issus d'un V-cut ou L-cut.",
+      "Zéro démarrage simultané de deux ailiers sur la même fenêtre de passe."
+    ],
+    "erreurs_frequentes": [
+      "Sous pression, les extérieurs montent toujours vers le milieu de terrain au lieu d'aller vers l'intérieur puis ressortir.",
+      "Les réceptions se font dos au panier au lieu de s'orienter face au cercle en triple menace.",
+      "Les coupeurs oublient de dégager vite si la balle ne vient pas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en retirant le pivot au poste bas.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par séquences de 3 minutes."
+    },
+    "variante_plus_facile": "Autorise un écran simple dès le début si l'équipe reste bloquée 5 secondes au sommet.",
+    "variante_plus_difficile": "Impose qu'aucun dribble ne soit fait au sommet avant la première passe d'entrée vers l'aile.",
+    "progression": "Une fois que tes joueurs cassent le denial par le L-cut et le V-cut, la leçon suivante (i14) approfondit spécifiquement toutes les situations et signaux de la coupe back-door."
+  }
+]

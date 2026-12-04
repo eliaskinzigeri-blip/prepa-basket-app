@@ -1,0 +1,309 @@
+{
+  "d16-e1": [
+    {
+      "legende": "Trois attaquants sur le périmètre font face à trois défenseurs ; des plots marquent les zones du triangle dans la raquette. Sur la passe lente vers l'aile, les défenseurs sans ballon pointent leurs deux pistolets.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [70, 36] },
+          { "id": "D3", "pos": [38, 32] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": "raquette", "texte": "plot triangle" },
+          { "pos": [38, 26], "texte": "deux pistolets" }
+        ]
+      }
+    },
+    {
+      "legende": "Au départ de la passe suivante vers l'aile gauche, les trois défenseurs sautent ensemble vers le ballon ; lorsque le passeur amorce une coupe devant lui, son défenseur lui barre la trajectoire.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 42] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [36, 33] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "2", "vers": [60, 28] },
+          { "type": "coupe", "de": "D2", "vers": [64, 34] },
+          { "type": "coupe", "de": "D1", "vers": [46, 38] },
+          { "type": "coupe", "de": "D3", "vers": [26, 39] }
+        ],
+        "etiquettes": [
+          { "pos": [62, 39], "texte": "coupe barrée" }
+        ]
+      }
+    }
+  ],
+  "d16-e2": [
+    {
+      "legende": "En 3 contre 3 sans dribble, le porteur au sommet passe sur l'aile droite puis coupe vers le cercle ; son défenseur saute vers la balle pour fermer la porte devant lui.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [38, 32] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "1", "vers": [52, 20] },
+          { "type": "coupe", "de": "D1", "vers": [56, 35] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 56], "texte": "zéro dribble" }
+        ]
+      }
+    },
+    {
+      "legende": "À l'opposé du ballon, l'attaquant tente une coupe dans le dos vers la raquette ; son défenseur, placé en triangle dans la peinture, accompagne et ferme l'accès au panier.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [48, 22] },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 24] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [42, 30] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": [38, 16] },
+          { "type": "coupe", "de": "D3", "vers": [44, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [34, 22], "texte": "backdoor bloqué" }
+        ]
+      }
+    }
+  ],
+  "d16-e3": [
+    {
+      "legende": "Quatre attaquants s'installent au sommet, sur les deux ailes et dans le coin gauche. Pendant le vol de la passe vers l'aile droite, les défenseurs sans ballon resserrent leur triangle vers la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [30, 36] },
+          { "id": "D4", "pos": [24, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [40, 31] },
+          { "type": "coupe", "de": "D4", "vers": [42, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [42, 24], "texte": "pied dans raquette" }
+        ]
+      }
+    },
+    {
+      "legende": "Le joueur du coin gauche déclenche une coupe dans le dos pendant que l'ailier droit attaque en deux dribbles maximum ; le défenseur côté faible ouvre les hanches pour couper la ligne de passe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 42] },
+          { "id": "D2", "pos": [75, 38] },
+          { "id": "D3", "pos": [40, 31] },
+          { "id": "D4", "pos": [42, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [70, 28] },
+          { "type": "coupe", "de": "4", "vers": [34, 15] },
+          { "type": "coupe", "de": "D4", "vers": [38, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [30, 12], "texte": "backdoor coupé" }
+        ]
+      }
+    }
+  ],
+  "d16-e4": [
+    {
+      "legende": "En 4 contre 4, dès la passe du sommet vers l'aile droite, les quatre défenseurs glissent ensemble pour maintenir la pression sur le porteur et des triangles ouverts côté faible.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [30, 36] },
+          { "id": "D4", "pos": [24, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D1", "vers": [54, 41] },
+          { "type": "coupe", "de": "D3", "vers": [41, 31] },
+          { "type": "coupe", "de": "D4", "vers": [43, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 44], "texte": "pression porteur" }
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier gauche coupe vers le cercle mais le défenseur côté faible ferme sa ligne de passe et l'oblige à ressortir sans ballon, rapportant un point bonus à la défense.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 41] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [41, 31] },
+          { "id": "D4", "pos": [43, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": [46, 20], "via": [[34, 28]] },
+          { "type": "coupe", "de": "D3", "vers": [46, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [48, 27], "texte": "coupe avortée" }
+        ]
+      }
+    }
+  ],
+  "d16-e5": [
+    {
+      "legende": "En 5 contre 5 (quatre extérieurs et un pivot), dès que le meneur passe à l'ailier droit, les quatre défenseurs sans ballon se placent simultanément pendant le temps de passe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [30, 36] },
+          { "id": "D4", "pos": [24, 16] },
+          { "id": "D5", "pos": [57, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D1", "vers": [54, 41] },
+          { "type": "coupe", "de": "D3", "vers": [41, 31] },
+          { "type": "coupe", "de": "D4", "vers": [42, 18] }
+        ],
+        "etiquettes": []
+      }
+    },
+    {
+      "legende": "Au sifflet « Gel ! Pistolets ! » du coach, chaque défenseur sans ballon montre aussitôt qu'il voit la balle et son attaquant dans un triangle ouvert sans tourner le dos.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 41] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [41, 31] },
+          { "id": "D4", "pos": [42, 18] },
+          { "id": "D5", "pos": [58, 22] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [42, 24], "texte": "Gel ! Pistolets !" }
+        ]
+      }
+    }
+  ],
+  "d16-e6": [
+    {
+      "legende": "Match à thème en 5 contre 5 : sur la passe du sommet vers l'aile droite suivie d'une coupe du passeur, son défenseur saute vers la balle pour fermer la coupe devant lui.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [39, 31] },
+          { "id": "D4", "pos": [40, 18] },
+          { "id": "D5", "pos": [57, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "1", "vers": [54, 24] },
+          { "type": "coupe", "de": "D1", "vers": [57, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [57, 42], "texte": "saut vers balle" }
+        ]
+      }
+    },
+    {
+      "legende": "Quand l'attaque tente un backdoor depuis le coin opposé, le défenseur resté en triangle dans la raquette anticipe sur la passe pour intercepter et marquer le bonus.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 22] },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [55, 25] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [40, 32] },
+          { "id": "D4", "pos": [42, 18] },
+          { "id": "D5", "pos": [58, 21] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "4", "vers": [30, 14] },
+          { "type": "passe", "de": "2", "vers": [36, 15] },
+          { "type": "coupe", "de": "D4", "vers": [36, 15] }
+        ],
+        "etiquettes": [
+          { "pos": [36, 10], "texte": "interception" }
+        ]
+      }
+    }
+  ]
+}

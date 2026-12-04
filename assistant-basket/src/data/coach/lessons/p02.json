@@ -1,0 +1,137 @@
+{
+  "id": "p02",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Installer le système Princeton et la série Chin",
+  "resume": "Tu mets en place la circulation de balle du système Princeton et la série Chin pour punir l'agressivité défensive par des coupes dans le dos, des passes à rebond et des tirs ouverts.",
+  "objectif_equipe": "L'équipe limite les dribbles superflus, enchaîne les passes entre couloirs hauts et ailes, lit collectivement l'écran Chin au coude (coupe dans le dos, enroulé ou sortie à 3 points) et sert les coupes par des passes à rebond précises.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le système Princeton, conçu par l'entraîneur Pete Carril, te donne une arme collective pour punir les défenses agressives qui montent fort sur les lignes de passe. Son principe de base est simple : remplacer l'excès de dribbles par des passes tendues, une raquette dégagée et des coupes tranchantes dans le dos. Tu disposes quatre joueurs extérieurs autour de l'arc — deux dans les couloirs hauts et deux aux ailes ou dans les coins — pendant qu'un grand s'installe au coude de la raquette. Dès qu'un défenseur surjoue, il est battu vers le cercle par une passe à rebond ; s'il recule pour protéger la peinture, l'attaque bascule vers des tirs ouverts après écran d'écartement ou main-à-main."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "À l'entraînement, tu installes la structure de base de la série Chin : une passe rapide d'un couloir haut à l'autre entre le meneur et l'arrière, suivie d'une passe vers l'ailier qui garde son dribble intact. Dès que la balle part à l'aile, le grand placé au coude pose un écran dans le dos (écran Chin) pour l'un des extérieurs du haut. Tu fais ensuite répéter les trois lectures clés sans ajouter dix variantes : la coupe au cercle servie par une passe à rebond si le défenseur surjoue, le retrait derrière l'arc s'il passe sous l'écran, et l'enchaînement en main-à-main ou écran d'écartement si la première coupe est fermée."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, surveille d'abord la quantité de dribbles : si tes extérieurs posent trois ou quatre dribbles dès la réception, ils laissent le temps à la défense de se replacer et le Princeton perd tout son tranchant. Regarde ensuite la préparation des coupes : un joueur qui plonge au cercle sans avoir fixé son défenseur vers l'extérieur se fait couper la trajectoire. Observe l'ailier avec le ballon : il doit garder les deux mains prêtes et son dribble vivant pour délivrer une passe à rebond tendue, jamais une passe lobée au-dessus des bras. Enfin, contrôle la qualité et l'immobilité de l'écran du poste haut."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes que le système Princeton fonctionne comme un jeu de miroir avec leur défenseur : tout ce qu'il essaie d'enlever vous donne autre chose de meilleur. Utilise des repères courts à mémoriser : « Moins de dribbles, plus de passes ! » et « Fixe dehors avant de plonger dedans ! » Pour la lecture de l'écran au coude, donne la règle binaire : « S'il monte ou heurte l'écran, coupe au cercle ; s'il recule dessous, ressors pour tirer. » Insiste auprès des passeurs sur la passe à rebond tendue vers la main éloignée du défenseur, clé de réussite de toutes les coupes dans le dos."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Alignement 4 extérieurs / 1 intérieur au poste haut : 1 et 2 occupent les deux couloirs hauts (slots), 3 est à l'aile droite, 4 dans le coin gauche et 5 au coude droit (elbow). 1 amorce par une passe horizontale vers 2.",
+      "defense": "D1 à D5 défendent en homme à homme agressif ; D2 monte proche de 2, D3 surveille l'aile droite, D4 tient le coin opposé et D5 surveille 5 au coude.",
+      "regard_du_coach": "Vérifie la largeur entre 1 et 2 en haut et assure-toi que la raquette reste complètement vide pour ouvrir les futures coupes."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 transmet aussitôt à 3 à l'aile droite sans poser de dribble inutile. Pendant le trajet de la balle, 5 monte du coude pour poser un écran dans le dos (écran Chin) sur D2.",
+      "defense": "D3 conteste la réception de 3 ; D2 tente de suivre la passe et se retrouve face à l'écran dans le dos posé par 5.",
+      "regard_du_coach": "Observe la vitesse de déclenchement de 5 : il doit arriver immobile dans le dos de D2 juste au moment où 2 vient de lâcher le ballon."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 garde son dribble intact à l'aile et lit D2 : comme D2 monte fort ou heurte l'écran Chin, 2 plante un appui puis coupe sèchement au cercle recevoir une passe à rebond de 3 (4 reste large au coin gauche).",
+      "defense": "D2 est piégé haut derrière l'écran Chin ; D5 hésite à quitter le milieu tandis que D4 reste collé au coin gauche sur 4.",
+      "regard_du_coach": "Vérifie que 2 fixe D2 d'un pas vers l'extérieur avant de plonger et que 3 donne une passe à rebond tendue, jamais une passe lobée."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si la coupe au cercle est fermée, 3 renverse vers 5 remonté au coude ; 2 et 1 enchaînent sur un main-à-main en dribble (DHO) avec 5 pour enrouler (curl) ou sortir en écran d'écartement (flare) vers l'arc.",
+      "defense": "D5 recule dans la raquette pour protéger le panier, laissant de l'espace au périmètre pour 2 et 1 autour du DHO.",
+      "regard_du_coach": "Assure-toi que l'équipe garde sa fluidité de passes et punit immédiatement le recul de la défense par un curl ou un tir extérieur."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1 dans un couloir haut, tu amorces le renversement rapide vers ton partenaire de l'autre slot puis tu lis les coupes ou l'écran suivant sans garder le ballon plus de deux secondes.",
+    "arriere": "En n°2 dans l'autre couloir haut, tu transmets vite à l'aile et tu fixes ton défenseur vers l'extérieur avant de lire l'écran Chin : plonge au cercle sur la passe à rebond s'il monte fort, ou ressors tirer s'il passe dessous.",
+    "ailier": "En n°3 à l'aile, tu reçois en gardant ton dribble vivant et tu deviens le passeur clé : sers les coupes dans le dos par une passe à rebond tendue ou renverse proprement au coude.",
+    "ailier_fort": "En n°4 dans le coin opposé, tu maintiens la raquette ouverte en restant large à trois points pour fixer ton défenseur. Si ton défenseur aide sur la coupe dans le dos, tu te replaces dans la ligne de passe pour le tir ouvert.",
+    "pivot": "En n°5 au coude de la raquette, tu es le chef d'orchestre intérieur : tu poses un écran Chin parfaitement immobile, tu distribués vers les coupes dans le dos et tu proposes des mains-à-main en dribble si la défense protège la peinture."
+  },
+  "points_observation": [
+    "Les joueurs évitent les dribbles superflus : la balle circule vite de couloir haut à couloir haut puis vers l'aile.",
+    "La raquette reste dégagée jusqu'au déclenchement réel de la coupe dans le dos.",
+    "Chaque coupeur fixe son défenseur d'un pas vers l'extérieur avant de plonger vers le cercle.",
+    "Le passeur à l'aile garde son dribble intact et utilise la passe à rebond tendue pour servir le coupeur.",
+    "L'écran Chin du poste haut est immobile et placé au bon angle dans le dos du défenseur.",
+    "Quand la défense protège la raquette, les extérieurs ressortent derrière l'arc ou enchaînent sur un DHO."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les extérieurs posent plusieurs dribbles dès la réception au lieu de passer et couper.",
+      "cause": "Habitude de jouer en un-contre-un isolé et manque de confiance dans le déplacement sans ballon.",
+      "correction_coach": "Impose un jeu réduit avec zéro ou un dribble maximum à la réception pour faire ressentir la vitesse de la circulation de balle."
+    },
+    {
+      "erreur": "Le coupeur plonge vers le panier sans avoir fixé son défenseur vers l'extérieur.",
+      "cause": "Précipitation sur la lecture et départ trop précoce vers la raquette.",
+      "correction_coach": "Demande un pas franc d'appel vers le ballon (ou vers l'arc) avant de planter le pied et couper sèchement dans le dos."
+    },
+    {
+      "erreur": "Le passeur à l'aile envoie une passe poitrine haute facilement interceptée sur la coupe.",
+      "cause": "Manque d'anticipation des mains actives du défenseur entre le ballon et le cercle.",
+      "correction_coach": "Exige uniquement des passes à rebond tendues sous les bras du défenseur vers la main extérieure du coupeur."
+    },
+    {
+      "erreur": "Le joueur dans le coin opposé monte vers la raquette pendant l'action Chin.",
+      "cause": "Envie de participer à l'action près du ballon, ce qui amène son défenseur dans la zone de coupe.",
+      "correction_coach": "Matérialise sa zone au coin avec un plot et interdis-lui de quitter la ligne des trois points tant que la balle n'a pas pénétré."
+    }
+  ],
+  "retenir": [
+    "Le Princeton punit l'agressivité défensive avec des passes tendues, pas du sur-dribble.",
+    "Fixe toujours ton défenseur vers l'extérieur avant de couper dans son dos.",
+    "Sur l'écran Chin : défense haute égale coupe au cercle ; défense dessous égale sortie à trois points.",
+    "Sers toujours les coupes dans le dos par une passe à rebond tendue sous les bras.",
+    "Garde la raquette vide et les coins écartés pour ouvrir les lignes de passe."
+  ],
+  "quiz": [
+    {
+      "question": "Sur la série Chin du système Princeton, ton ailier vient de recevoir la balle à l'aile droite et ton pivot pose l'écran Chin pour ton arrière. Le défenseur de l'arrière passe loin sous l'écran pour protéger le panier. Que doit faire ton arrière ?",
+      "options": [
+        "Forcer quand même la coupe vers le cercle dans la raquette encombrée.",
+        "Ressortir derrière la ligne à trois points (pop ou flare) pour exploiter le tir ouvert.",
+        "Venir coller l'ailier pour lui demander un main-à-main immédiat.",
+        "Rester immobile au milieu de la raquette pendant trois secondes."
+      ],
+      "bonne": 1,
+      "explication": "Si le défenseur passe dessous pour bloquer la coupe au cercle, il laisse de l'espace au large : l'attaquant ressort derrière l'arc pour sanctionner par un tir ouvert."
+    },
+    {
+      "question": "Pourquoi interdis-tu à ton ailier de poser un dribble inutile dès qu'il reçoit la passe à l'aile dans la série Chin ?",
+      "options": [
+        "Parce que le règlement interdit de dribbler après une passe slot-to-slot.",
+        "Parce que garder son dribble intact préserve l'angle et le timing instantané de la passe à rebond vers le coupeur.",
+        "Parce que le pivot au coude doit toujours finir seul dos au panier.",
+        "Parce que cela oblige la défense à passer en zone 2-3."
+      ],
+      "bonne": 1,
+      "explication": "Dribbler à la réception fait perdre une seconde précieuse et referme souvent l'angle de passe à rebond vers le coupeur qui plonge dans le dos de son défenseur."
+    },
+    {
+      "question": "Quelle erreur d'espacement ruine le plus souvent une coupe dans le dos réussie au début d'une possession Princeton ?",
+      "options": [
+        "Le joueur placé dans le coin opposé quitte son coin et rapproche son défenseur de la raquette.",
+        "Le meneur annonce le système avant la passe horizontale.",
+        "Le pivot s'installe exactement au coude de la raquette.",
+        "Le passeur utilise une passe à rebond tendue."
+      ],
+      "bonne": 0,
+      "explication": "Le Princeton fonctionne parce que la raquette est vide : si le joueur du coin opposé monte vers la peinture, son défenseur aide facilement et ferme la passe à rebond."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de paniers faciles marqués sur coupe dans le dos servie par passe à rebond sans sur-dribble préalable.",
+    "Ratio passes / dribbles sur les possessions demi-terrain et maintien d'une raquette dégagée.",
+    "Justesse de lecture sur l'écran Chin et les mains-à-main (coupe au cercle contre défense haute, tir ouvert contre défense dessous)."
+  ],
+  "duree_presentation_min": 12
+}

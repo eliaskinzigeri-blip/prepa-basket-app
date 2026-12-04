@@ -1,0 +1,131 @@
+{
+  "id": "p26",
+  "level": "pro",
+  "theme": "Postes et rôles",
+  "title": "Le basket sans poste fixe : enseigner par fonctions et polyvalence",
+  "resume": "Tu fais évoluer l'équipe vers un jeu sans poste fixe où les cinq joueurs maîtrisent toutes les bases, occupent les espaces selon leur arrivée et assument les changements défensifs.",
+  "objectif_equipe": "Sur 5c5 tout-terrain et demi-terrain, les cinq joueurs occupent les cinq couloirs selon leur ordre d'arrivée en transition, enchaînent les fonctions de créateur, tireur, coupeur et poseur d'écran dans un espacement ouvert, et communiquent sur des changements défensifs polyvalents.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Traditionnellement, le basket enferme chaque jeune dans un numéro fixe : les petits mènent, les grands restent collés sous le panier. Pour toi, coach, adopter un jeu sans poste fixe libère le potentiel de tout l'effectif en raisonnant par fonctions plutôt que par numéros. Sur chaque action, tes cinq joueurs doivent être capables de remplir quatre rôles : créer balle en main, étirer l'espace derrière l'arc, poser un écran solide ou couper dans la raquette libre. Quand un intérieur remonte la balle après un rebond, personne ne lui arrache le ballon : les autres sprintent dans les coins. En défense, cette polyvalence permet des changements fluides sur écrans et limite les retards."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe d'abord une attaque à cinq joueurs au large sur demi-terrain avec une règle claire : aucun poste réservé à un numéro. À chaque rebond défensif, le joueur qui capte la balle — même ton pivot — peut remonter la transition dans l'axe pendant que les quatre autres remplissent les deux ailes et les deux coins selon leur ordre d'arrivée. Travaille ensuite l'enchaînement passe, coupe ou écran : après chaque passe, le passeur coupe vers le cercle ou pose un écran à l'opposé pendant que les autres comblent les espaces. Termine en ajoutant la défense par changements généralisés sur tous les écrans entre extérieurs et intérieurs."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, vérifie d'abord la transition après rebond défensif : tes arrières laissent-ils l'axe libre si un ailier ou un intérieur pousse la balle, ou viennent-ils lui couper la route pour réclamer ? En attaque placée, regarde si tous tes joueurs savent enchaîner les casquettes sans ego : un joueur qui vient de tirer sait-il poser un écran au partenaire suivant ? Observe la raquette quand les intérieurs s'écartent à trois points : un extérieur profite-t-il de l'espace vide pour couper dans le dos ? En défense, contrôle la communication précoce avant les changements et l'engagement physique sur les duels temporaires au poste bas."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes qu'un numéro sur le maillot ne donne ni privilège ni interdiction sur le terrain. Donne une consigne très concrète : « Joue ta fonction du moment, pas ton numéro ». Utilise quatre mots faciles à retenir : « porte, étire, pose, coupe ». Lorsqu'un grand remonte la balle, félicite les petits qui sprintent aux coins pour lui ouvrir l'autoroute. Sur les changements défensifs, rassure les extérieurs qui se retrouvent face à un plus grand : « tiens trois secondes devant lui avec tes appuis, tes partenaires arrivent en aide et tu fermes le rebond »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "En transition, 4 capte le rebond et pousse lui-même la balle dans l'axe. 1, 2, 3 et 5 sprintent pour occuper les deux ailes et les deux coins selon leur ordre d'arrivée.",
+      "defense": "D4 recule face à la poussée de 4 dans l'axe ; D1, D2, D3 et D5 courent retrouver les couloirs sans pouvoir aider facilement.",
+      "regard_du_coach": "Ni 1 ni 2 ne ralentit devant 4 pour réclamer le ballon : les quatre joueurs sans ballon étirent immédiatement le terrain."
+    },
+    {
+      "temps": "2",
+      "attaque": "4 passe à 3 à l'aile droite et s'écarte à trois points en pointe gauche pendant que 5 reste au coin gauche. La raquette est vide : 3 attaque l'intervalle pendant que 2 garde le coin droit.",
+      "defense": "D4 doit suivre 4 derrière l'arc, D5 reste fixé au coin gauche et D2 n'ose pas quitter 2 au coin droit.",
+      "regard_du_coach": "La raquette reste complètement ouverte grâce aux cinq joueurs placés au large, chacun prêt à jouer la fonction suivante."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 ressort au coin droit vers 2 qui joue un écran porteur avec 4, ou 1 coupe dans la raquette libre si D1 tourne la tête. Côté défensif, D2 et D4 communiquent un changement propre.",
+      "defense": "D2 et D4 annoncent « change ! » tôt et assument chacun leur nouveau duel pendant que D1, D3 et D5 protègent les aides et les écrans de retard.",
+      "regard_du_coach": "Les joueurs enchaînent sans hésitation entre porteur, tireur, coupeur et poseur d'écran, et les changements défensifs se font sans confusion."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'accepter de céder la remontée si un autre joueur capte et pousse la balle, en sprintant vers un coin ou une aile pour étirer le jeu et couper dans la raquette libre.",
+    "arriere": "Demande au 2 de bannir l'étiquette de simple tireur : il doit savoir remonter la balle, poser des écrans ou faux écrans, couper dans le dos et défendre plusieurs postes après un changement.",
+    "ailier": "Demande au 3 d'incarner la polyvalence complète : attaquer les intervalles après transition, poser des écrans pour les petits comme pour les grands et verrouiller le rebond défensif.",
+    "ailier_fort": "Demande au 4 d'écarter le jeu derrière l'arc ou au main-à-main pour vider la raquette, de pousser lui-même la transition après rebond et de tenir les changements sur les extérieurs.",
+    "pivot": "Demande au 5 de développer un tir extérieur fiable ou des passes de main-à-main au large afin de libérer le cercle pour les coupes, tout en restant solide au rebond et en protection après changement."
+  },
+  "points_observation": [
+    "En transition, les cinq couloirs (axe, deux ailes, deux coins) sont occupés selon l'ordre d'arrivée et non par numéro fixe.",
+    "Aucun joueur ne vient couper la route ou réclamer la balle quand un coéquipier remonte déjà proprement dans l'axe.",
+    "Chaque joueur maîtrise les quatre fonctions offensives : porteur, tireur qui étire l'espace, coupeur et poseur d'écran.",
+    "Quand un grand s'écarte derrière l'arc, un extérieur exploite la raquette vide par une coupe opportune.",
+    "En défense, les changements sur écrans sont annoncés tôt et assumés physiquement pendant les premières secondes.",
+    "Tous les joueurs participent au blocage au rebond défensif, même les extérieurs après un changement."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un meneur ou arrière vient prendre la balle des mains d'un ailier fort qui remonte déjà en transition.",
+      "cause": "Il pense que seul le poste 1 a le droit de remonter la balle et casse l'espacement.",
+      "correction_coach": "Interdis de demander la balle dans le même couloir en transition : celui qui capte le rebond garde l'axe jusqu'à la médiane pendant que les autres courent aux coins."
+    },
+    {
+      "erreur": "Un joueur refuse de poser un écran ou de couper en disant que ce n'est pas son poste.",
+      "cause": "Il s'enferme dans une étiquette rigide de shooteur ou d'intérieur.",
+      "correction_coach": "Supprime les numéros fixes à l'entraînement et attribue des points bonus dès qu'un petit pose un écran efficace ou qu'un grand lance la contre-attaque."
+    },
+    {
+      "erreur": "La défense subit les changements sur écran en silence et laisse deux joueurs sur le porteur.",
+      "cause": "Les joueurs attendent le dernier moment pour annoncer le changement.",
+      "correction_coach": "Exige le cri « change ! » deux mètres avant le contact de l'écran et arrête l'action dès qu'un changement se fait en silence."
+    },
+    {
+      "erreur": "Un extérieur battu après un changement défensif au poste bas abandonne le duel sans résister.",
+      "cause": "Il pense qu'il ne peut pas défendre un joueur plus grand pendant deux ou trois secondes.",
+      "correction_coach": "Enseigne la défense devant ou trois quarts côté balle pour gêner la passe le temps que l'aide faible arrive, puis le blocage au rebond."
+    }
+  ],
+  "retenir": [
+    "Pense en fonction sur l'action : créateur, tireur, coupeur ou poseur d'écran.",
+    "En transition, occupe les couloirs selon l'ordre d'arrivée, jamais selon ton numéro.",
+    "Tous les joueurs développent les bases : dribble, passe, tir ouvert, écran et coupe.",
+    "Quand un intérieur s'écarte à trois points, la raquette devient libre pour les coupes.",
+    "En défense, communique tôt sur les changements et assume chaque duel avec tes partenaires."
+  ],
+  "quiz": [
+    {
+      "question": "Après un rebond défensif, ton ailier fort pousse rapidement le ballon dans l'axe central en transition. Que dois-tu attendre de ton meneur et de ton arrière ?",
+      "options": [
+        "Qu'ils ralentissent au milieu pour lui reprendre le ballon des mains",
+        "Qu'ils sprintent large vers les ailes et les coins pour étirer la défense et laisser l'axe libre",
+        "Qu'ils courent tous les deux derrière lui au centre du terrain",
+        "Qu'ils restent en défense en attendant qu'il passe la médiane"
+      ],
+      "bonne": 1,
+      "explication": "Dans un jeu sans poste fixe, on occupe les espaces selon l'ordre d'arrivée : laisser l'axe au porteur tout en sprintant vers les coins ouvre le jeu."
+    },
+    {
+      "question": "Dans une attaque à cinq au large, ton pivot s'écarte derrière l'arc et attire son défenseur loin du cercle. Quelle fonction devient immédiatement utile pour un extérieur ?",
+      "options": [
+        "Rester immobile au milieu de la raquette pour demander la balle dos au panier",
+        "Couper dans la raquette vide si son défenseur regarde le ballon ou poser un écran inversé",
+        "Monter à deux au sommet pour se coller au porteur",
+        "Refuser de bouger sous prétexte qu'un arrière ne va pas dans la peinture"
+      ],
+      "bonne": 1,
+      "explication": "Lorsque la peinture est libérée par les intérieurs, un extérieur polyvalent exploite cet espace libre par une coupe tranchante ou un écran."
+    },
+    {
+      "question": "Votre équipe applique des changements défensifs sur écrans et ton arrière se retrouve temporairement face à un pivot adverse près du poste bas. Quelle est la bonne réaction collective ?",
+      "options": [
+        "Faire immédiatement faute avant la passe",
+        "Laisser l'arrière se débrouiller seul sans aide ni rotation",
+        "Annoncer le changement tôt, résister trois quarts devant pour retarder la passe pendant que le côté faible prépare l'aide et le rebond",
+        "Changer de défenseur en plein milieu de l'action sans prévenir"
+      ],
+      "bonne": 2,
+      "explication": "Un changement réussi repose sur une annonce précoce, une résistance active sur la ligne de passe et une solidarité collective côté faible."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de transitions où n'importe quel rebondeur pousse la balle dans l'axe avec des partenaires qui courent aussitôt dans les coins.",
+    "Diversité des fonctions remplies par chaque joueur (écrans posés par les petits, passes de création ou tirs ouverts des grands).",
+    "Propreté des changements défensifs (annonces audibles, résistance sur les duels défavorables et blocages au rebond)."
+  ],
+  "duree_presentation_min": 12
+}

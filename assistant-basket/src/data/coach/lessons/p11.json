@@ -1,0 +1,137 @@
+{
+  "id": "p11",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Les sets Zipper et Floppy : libérer le tireur par le jeu sans ballon",
+  "resume": "Tu fais travailler à toute l'équipe la coordination du Zipper et du Floppy (écran simple et staggered screen) afin d'offrir au tireur des sorties propres et de punir les changements défensifs.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, l'équipe enchaîne proprement la remontée Zipper avec le replacement en Floppy (écran simple d'un côté, double écran étagé de l'autre), le coupeur préparant son défenseur et lisant entre curl, fade et flare.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Zipper et Floppy sont deux grands classiques collectifs dessinés pour libérer un arrière tireur sans ballon, mais dont l'efficacité dépend des quatre autres joueurs. Leur point de départ est souvent identique : le 1 en tête de raquette, le 2 au bloc droit, le 4 au coude droit, le 3 à l'aile gauche et le 5 au bloc gauche. Le set Zipper permet de remonter proprement vers le sommet malgré la pression grâce à un écran descendant. Le set Floppy place ensuite l'arrière sous le panneau face à deux sorties : un écran simple d'un côté et un double écran étagé (staggered screen) de l'autre — ou un écran simple de chaque côté."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain. Sur Zipper, demande au 1 d'ajuster son dribble vers la gauche pour ouvrir l'angle, au 4 de descendre poser un écran immobile au bloc droit sur D2, et au 2 de fixer D2 vers le fond avant de remonter droit le long de la raquette. Dès la réception au sommet, enchaîne sur Floppy : 2 passe au 3 à l'aile gauche et plonge sous le cercle. Place alors le 1 d'un côté pour un écran simple, et 4 et 5 de l'autre pour le double écran étagé (staggered screen). Le 2 choisit sa porte de sortie puis lit les hanches de D2."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans le prolongement de la ligne de fond ou au sommet pour vérifier les trois détails décisifs : la préparation du coupeur, l'immobilité des écrans et le frottement d'épaule. Sur Zipper, vérifie que le 2 ne démarre pas avant l'arrêt complet du 4. Sur Floppy, regarde les pieds du 2 sous le cercle : fait-il un pas franc à l'opposé avant de changer de direction ? Rase-t-il l'épaule du 4 puis du 5 sans laisser d'espace à D2 ? Observe enfin le 3 sur l'aile : garde-t-il son dribble vivant pour trouver le timing de passe exact vers le fade à 3 points ou l'enroulé (curl) ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Rappelle d'abord à l'équipe que Zipper et Floppy ne sont pas des systèmes pour un seul joueur : « Quatre joueurs créent le tir ouvert, un cinquième le prend — et s'ils changent, le grand est récompensé ». Enseigne aux poseurs d'écrans la règle du mur immobile : « Arrêtez-vous large et laissez le coupeur frotter votre épaule ». Au coupeur, donne les trois mots de lecture des hanches de son défenseur sur Floppy : « Derrière toi, tu enroules (curl) ; dessous, tu recules à 3 points (fade) ; s'il triche en avance, tu files au coin (flare) ». Fais répéter à voix haute pour ancrer la décision."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Départ Zipper : 1 au sommet ajuste son dribble vers le couloir haut gauche, 4 descend du coude droit poser un écran descendant immobile au bloc droit pendant que 2 fixe D2 bas puis remonte en ligne droite (zipper cut) vers le sommet. 3 est à l'aile gauche, 5 au bloc gauche.",
+      "defense": "D1 contrôle le porteur, D4 suit la descente de 4, D2 tente de suivre 2 sans passer dans l'écran du 4, D3 et D5 surveillent le côté opposé.",
+      "regard_du_coach": "2 attend que le 4 soit parfaitement arrêté avant de démarrer, puis frotte son épaule pour recevoir au sommet."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 reçoit au sommet, passe au 3 à l'aile gauche et plonge aussitôt sous le cercle pour enclencher Floppy. 1 descend poser l'écran simple à gauche, tandis que 4 et 5 s'étagent à droite en staggered screen.",
+      "defense": "D3 contient le ballon à l'aile gauche, D2 suit 2 sous le panneau, D1, D4 et D5 communiquent pour anticiper le côté de sortie choisi.",
+      "regard_du_coach": "Les trois poseurs d'écrans sont déjà en place et immobiles avant que 2 quitte le dessous du cercle."
+    },
+    {
+      "temps": "3",
+      "attaque": "Sous le cercle, 2 fait un pas franc vers la gauche pour planter D2 puis change sèchement de direction vers le staggered screen de 4 et 5 à droite, en rasant leurs épaules. 3 ajuste l'angle de passe avec son dribble.",
+      "defense": "D2 est fixé par la feinte de départ puis choisit de suivre dans le dos (trail), de passer dessous (under) ou de changer avec D4/D5.",
+      "regard_du_coach": "Aucun espace libre entre 2 et les épaules de 4 et 5 : D2 ne peut pas se faufiler entre les deux."
+    },
+    {
+      "temps": "4",
+      "attaque": "Lecture de sortie Floppy : si D2 suit en trail, 2 enroule serré (curl) vers le cercle ; si D2 passe under, 2 recule derrière l'arc (fade) pour le tir à 3 points ; si D2 triche en avance, 2 s'écarte en flare vers le coin ; si la défense change, 4 ou 5 plonge verrouiller le petit défenseur.",
+      "defense": "D2 et D5 doivent se décider en une fraction de seconde pendant que D3 tente de gêner la passe de 3.",
+      "regard_du_coach": "3 délivre la passe exactement dans la fenêtre ouverte, et 2 ou l'intérieur conclut sans hésitation."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de donner le signal du Zipper par un dribble d'ajustement vers la gauche, puis de descendre poser l'écran simple du Floppy côté opposé (ou de glisser vers le coin si seuls les deux intérieurs posent les écrans).",
+    "arriere": "Demande au 2 de fixer D2 avant de déclencher la coupe Zipper, de frotter les épaules du staggered screen après feinte de départ sous le cercle, et de lire D2 entre curl, fade et flare.",
+    "ailier": "Demande au 3 à l'aile d'être un passeur patient sur Floppy : garder son dribble vivant pour améliorer l'angle de passe et servir le 2 (ou l'intérieur qui plonge après switch) au bon moment.",
+    "ailier_fort": "Demande au 4 de poser un écran descendant solide et immobile sur Zipper, puis de former le staggered screen avec le 5 sur Floppy et de plonger vers le cercle si D4 change sur le tireur.",
+    "pivot": "Demande au 5 de compléter le staggered screen à la bonne distance de la ligne à 3 points (ni trop haut ni trop bas), puis de punir les changements défensifs au poste bas ou au rebond offensif."
+  },
+  "points_observation": [
+    "Le coupeur attend que chaque poseur d'écran soit totalement immobile avant de lancer son sprint.",
+    "Sur Zipper, si D2 ferme le sommet en avance, le 2 coupe immédiatement dans son dos vers le panier.",
+    "Sous le cercle en Floppy, le tireur fixe D2 par un pas franc à l'opposé avant d'attaquer l'écran.",
+    "Le coupeur rase les poseurs épaule contre épaule pour interdire à D2 de passer entre eux.",
+    "La sortie correspond à la lecture des hanches de D2 : curl sur trail, fade sur under, flare s'il triche.",
+    "Le passeur à l'aile garde son dribble vivant pour adapter l'angle de passe, et les intérieurs plongent sur switch."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le coupeur démarre avant que le poseur soit arrêté sur Zipper ou Floppy.",
+      "cause": "Il est pressé de recevoir le ballon et ne laisse pas l'écran se stabiliser.",
+      "correction_coach": "Exige un arrêt d'une seconde complète des poseurs avec les mains devant le buste, et siffle faute offensive dès qu'un coupeur passe trop tôt."
+    },
+    {
+      "erreur": "Le 2 court à un mètre de l'épaule du 4 et du 5 sur le staggered screen.",
+      "cause": "Il regarde déjà le ballon à l'aile au lieu de viser l'épaule du poseur.",
+      "correction_coach": "Demande au coupeur de toucher légèrement la hanche ou l'épaule de chaque poseur en passant, puis place un plot pour fermer le couloir extérieur."
+    },
+    {
+      "erreur": "Le 2 exécute toujours la même sortie à 3 points sans lire D2.",
+      "cause": "Il répète un tracé mécanique appris par cœur au lieu d'observer les hanches de son défenseur.",
+      "correction_coach": "En situation réduite, demande au défenseur de changer librement entre trail, under et tricherie, et annule tout point si le choix du coupeur ne correspond pas."
+    },
+    {
+      "erreur": "Le passeur à l'aile (3) reste figé ou consomme son dribble avant la sortie du Floppy.",
+      "cause": "Il s'ennuie pendant que le 2 descend sous le cercle et perd l'angle de passe.",
+      "correction_coach": "Interdis au 3 de poser un dribble avant que le 2 passe le premier écran, puis autorise un ou deux dribbles d'ajustement pour ouvrir la ligne de passe."
+    }
+  ],
+  "retenir": [
+    "Zipper remonte l'arrière vers le sommet sur écran descendant ; il coupe dans le dos si D2 anticipe.",
+    "Floppy offre le choix sous le cercle entre un écran simple et un staggered screen.",
+    "Prépare toujours ton défenseur à l'opposé, puis frotte chaque poseur épaule contre épaule.",
+    "Lis le poursuivant : dans le dos = curl, dessous = fade à 3 points, en avance = flare.",
+    "Sur un changement défensif, le poseur d'écran glisse tout de suite vers le cercle."
+  ],
+  "quiz": [
+    {
+      "question": "Sur le set Floppy, ton arrière sort du double écran étagé et voit que son défenseur glisse dessous (under) pour empêcher l'enroulé vers la raquette. Quel choix doit-il faire ?",
+      "options": [
+        "Enrouler quand même vers la raquette droit dans les bras de son défenseur",
+        "Ressortir en recul derrière la ligne à 3 points (fade) pour prendre le tir ouvert",
+        "Revenir sous le panier en trottinant",
+        "Poser un écran pour le meneur"
+      ],
+      "bonne": 1,
+      "explication": "En glissant sous l'écran, le défenseur ferme l'accès au cercle mais abandonne la ligne à 3 points. Le fade derrière l'arc récompense immédiatement cette lecture."
+    },
+    {
+      "question": "Pendant l'exécution du Zipper, D2 anticipe en passant devant le 4 pour bloquer la réception au sommet. Quelle adaptation demandes-tu ?",
+      "options": [
+        "Le 2 coupe aussitôt dans le dos de D2 vers le cercle pour recevoir une passe directe ou lobée",
+        "Le 2 s'arrête de courir au milieu de la raquette",
+        "Le 1 dribble jusqu'au coin opposé sans passer",
+        "Le 4 pousse D2 avec ses deux bras"
+      ],
+      "bonne": 0,
+      "explication": "Si le défenseur surjoue l'écran descendant par le haut pour couper la passe au sommet, le dos est grand ouvert pour un backdoor direct au cercle."
+    },
+    {
+      "question": "Tu observes que D2 arrive systématiquement à suivre le 2 entre le 4 et le 5 sur le staggered screen. Quelle en est la cause principale ?",
+      "options": [
+        "Le 3 dribble trop vite à l'aile",
+        "Le 2 ne prépare pas son défenseur à l'opposé et passe trop loin des épaules des poseurs",
+        "Le ballon est trop gonflé",
+        "Les joueurs des coins sont trop loin"
+      ],
+      "bonne": 1,
+      "explication": "Sans feinte préparatoire à l'opposé ni frottement épaule contre épaule avec les poseurs, le défenseur garde de l'espace pour passer devant ou entre les écrans."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de sorties Zipper et Floppy exécutées sans faute offensive d'écran mobile ni coupure prématurée.",
+    "Pourcentage de tirs ouverts à 3 points (fade/flare) ou de paniers près du cercle (curl/backdoor) générés par le système.",
+    "Capacité des intérieurs à plonger et recevoir le ballon lorsqu'une défense change sur le staggered screen."
+  ],
+  "duree_presentation_min": 12
+}

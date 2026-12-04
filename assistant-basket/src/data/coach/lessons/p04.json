@@ -1,0 +1,137 @@
+{
+  "id": "p04",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Construire et lire l'attaque en Triangle",
+  "resume": "Tu organises l'équipe autour du triangle latéral côté fort et du jeu à deux côté faible pour créer des coupes croisées au poste bas et punir les aides par passe transversale.",
+  "objectif_equipe": "L'équipe installe le triangle latéral (coin, aile, poste bas) avec un espacement de 4,5 à 5 mètres, déclenche la coupe croisée après entrée au poste bas et punit les aides côté faible.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Développée par Tex Winter, l'attaque en Triangle est une organisation collective fondée sur la géométrie, l'espacement et la lecture immédiate des aides défensives. Tu divises le demi-terrain en deux secteurs complémentaires : côté fort, trois joueurs forment un triangle latéral entre le coin, l'aile et le poste bas ; côté faible, deux joueurs animent un jeu à deux entre le haut de la raquette et le coude opposé. En maintenant environ quatre mètres cinquante à cinq mètres entre les trois sommets du triangle, tu empêches un défenseur de couvrir deux passes à la fois. Dès que le ballon entre au poste bas ou se renverse, chaque réaction défensive déclenche une réponse collective claire."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Tu installes d'abord la mise en place de base à cinq : le meneur en haut passe à l'aile puis coupe aussitôt dans le coin côté fort pendant que le pivot s'installe au poste bas du même côté, pendant que les deux autres occupent la pointe et le coude opposés. Tu travailles ensuite la séquence clé après la passe au poste bas : la coupe croisée (split cut) des deux extérieurs du triangle devant l'intérieur. Si la passe à l'aile est fermée dès le départ, tu fais travailler la contre-option vers le coude opposé ou la coupe dans le dos le long de la ligne de touche."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, surveille d'abord la distance entre les trois joueurs du triangle : dès que l'ailier se rapproche du poste bas après sa passe au lieu de bouger avec espace, son défenseur déclenche une prise à deux gratuite sur le pivot. Vérifie ensuite l'activité des deux joueurs côté fort après l'entrée intérieure : ils doivent déclencher la coupe croisée sans attendre, en observant si leurs défenseurs suivent derrière l'écran ou changent. Enfin, regarde le côté faible : si le défenseur opposé plonge dans la raquette pour aider sur le poste bas, ton pivot doit sortir une passe transversale immédiate vers l'arc."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Présente le Triangle à tes jeunes comme un plan simple à deux groupes : « Trois en triangle côté ballon, deux en duo côté opposé. » Insiste sur la règle des cinq mètres entre le coin, l'aile et le poste bas pour interdire les aides gratuites. Explique au passeur à l'aile qu'on ne regarde jamais son coéquipier jouer au poste bas les bras ballants : « Tu donnes dedans, puis tu croises tout de suite avec le coin ! » Apprends enfin aux deux joueurs côté faible à toujours menacer le tir ouvert ou la coupe dans le dos dès que leur défenseur regarde la balle."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Mise en place du triangle latéral : 1 au sommet passe à 2 à l'aile droite puis coupe aussitôt vers le coin droit ; 5 s'installe au bloc droit, tandis que 3 et 4 forment le jeu à deux côté faible (aile/pointe gauche et coude gauche).",
+      "defense": "D1 accompagne 1 dans le coin, D2 cadre 2 à l'aile droite, D5 prend position devant ou derrière 5 au bloc droit, D3 et D4 gèrent les aides côté faible.",
+      "regard_du_coach": "Vérifie l'espacement exact de 4,5 à 5 mètres entre 1 (coin), 2 (aile) et 5 (bloc bas) avant que la balle descende."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 reçoit en triple menace, fixe D2 puis passe au 5 au poste bas côté fort. 3 monte en pointe gauche et 4 garde le coude gauche prêt à renverser ou couper.",
+      "defense": "D5 lutte dos à la ligne de fond sur 5 ; D1 et D2 restent côté fort tandis que D4 recule vers la peinture pour surveiller la pénétration intérieure.",
+      "regard_du_coach": "Assure-toi que 2 et 1 ne restent pas immobiles à côté de 5 après la passe, ce qui inviterait une prise à deux."
+    },
+    {
+      "temps": "3",
+      "attaque": "Dès la passe à 5, 2 et 1 déclenchent la coupe croisée (split cut) côté fort : 2 vient poser un écran pour 1 qui remonte vers l'aile droite pendant que 2 lit D2 et D1.",
+      "defense": "D1 et D2 doivent communiquer sous l'écran du split cut : soit ils suivent derrière l'écran (ouvrant l'arc), soit ils changent sur la coupe.",
+      "regard_du_coach": "Observe la réaction sur l'écran croisé : si D1 et D2 changent, 2 doit glisser sec (slip) vers le cercle."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si la coupe croisée est contenue et que D3 ou D4 aide sur 5 dans la raquette, 5 ressort aussitôt par une passe transversale vers 3 en pointe gauche (ou 4 qui coupe dans le dos).",
+      "defense": "D3 et D4 sont aspirés vers la raquette par la présence de 5 au poste bas ; D1 et D2 ferment l'axe du côté fort.",
+      "regard_du_coach": "Vérifie la vision de 5 dos au panier : il doit voir l'aide venir du côté faible et punir par la transversale en moins de deux secondes."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1, tu lances le système par la passe à l'aile puis tu coupes vite vers le coin côté fort pour fermer le triangle. Une fois le pivot servi, tu utilises l'écran de l'ailier sur le split cut pour ressortir tirer ou coulisser en sécurité.",
+    "arriere": "En n°2, tu occupes soit l'aile côté fort (où tu sers le poste bas puis poses l'écran de coupe croisée avec lecture du slip), soit le côté faible prêt à recevoir la passe transversale pour tirer ouvert à trois points.",
+    "ailier": "En n°3, tu animes le jeu à deux côté faible en pointe/aile opposée ou tu sers le poste bas à l'aile forte. Garde l'espacement exact et plonge dans le dos dès que ton défenseur regarde trop le ballon.",
+    "ailier_fort": "En n°4 au coude côté faible, tu offres le renversement de sécurité si l'entrée à l'aile est fermée et tu joues le jeu à deux opposé (écran, main-à-main ou coupe au cercle sur l'aide de ton défenseur).",
+    "pivot": "En n°5 au poste bas côté fort, tu es le pivot d'ancrage du triangle : tu protèges ton ballon face aux aides, tu lis la coupe croisée devant toi et tu renverses vers le côté faible dès qu'une prise à deux arrive."
+  },
+  "points_observation": [
+    "Après la passe du meneur vers l'aile, la coupe vers le coin côté fort forme rapidement le triangle.",
+    "Les trois joueurs du triangle gardent une distance de 4,5 à 5 mètres entre eux avant l'action.",
+    "Dès que le poste bas reçoit, les deux extérieurs du triangle enchaînent immédiatement la coupe croisée.",
+    "Sur changement défensif au split cut, le poseur glisse vers le cercle (slip).",
+    "Le côté faible (pointe et coude opposés) reste actif et punit toute aide par passe transversale.",
+    "Si l'entrée à l'aile est refusée au départ, la balle renverse vite vers le coude opposé."
+  ],
+  "erreurs": [
+    {
+      "erreur": "L'ailier se rapproche du poste bas après sa passe au lieu de bouger à distance.",
+      "cause": "Attente passive du un-contre-un intérieur et oubli du déclenchement de la coupe croisée.",
+      "correction_coach": "Impose le réflexe automatique « Passe dedans = coupe croisée immédiate » en interrompant l'action si le passeur reste immobile."
+    },
+    {
+      "erreur": "Distance trop courte entre le coin, l'aile et le poste bas côté fort.",
+      "cause": "Les extérieurs montent ou rentrent vers la raquette par envie de toucher la balle.",
+      "correction_coach": "Place des repères au sol (plots au coin et à l'aile prolongée) pour garantir l'écartement de cinq mètres."
+    },
+    {
+      "erreur": "Le pivot au poste bas force un tir contre deux défenseurs sans voir le côté faible.",
+      "cause": "Tête baissée en dribble dos au panier et absence d'alerte vocale des partenaires.",
+      "correction_coach": "Apprends aux joueurs côté faible à crier « Aide ! » dès que leur défenseur quitte sa zone et fais travailler les passes ressorties du poste bas."
+    },
+    {
+      "erreur": "Les deux joueurs côté faible restent figés pendant tout le jeu côté fort.",
+      "cause": "Impression que l'action ne les concerne pas tant que la balle est à l'opposé.",
+      "correction_coach": "Donne-leur une règle : dès que le ballon arrive en bas, le jeu à deux côté faible bouge (écran ou remplacement) pour empêcher l'aide."
+    }
+  ],
+  "retenir": [
+    "Trois en triangle côté fort (coin, aile, poste bas) et deux en jeu opposé côté faible.",
+    "Maintiens cinq mètres entre les trois sommets du triangle pour interdire la prise à deux.",
+    "Entrée au poste bas = coupe croisée (split cut) immédiate des deux extérieurs.",
+    "Sur changement au split cut, le poseur glisse au cercle ; si les défenseurs passent derrière, on tire.",
+    "Punis toute aide du côté faible par une passe transversale vers le joueur ouvert."
+  ],
+  "quiz": [
+    {
+      "question": "Dans l'attaque en Triangle, pourquoi exiges-tu un espacement d'environ 4,5 à 5 mètres entre le coin, l'aile et le poste bas côté fort ?",
+      "options": [
+        "Pour empêcher qu'un seul défenseur puisse bloquer deux lignes de passe ou venir prendre le poste bas à deux trop vite.",
+        "Pour obliger le pivot à tirer à trois points depuis le coin.",
+        "Pour éviter la règle des huit secondes en zone avant.",
+        "Pour que le meneur puisse rester assis sur le banc pendant la possession."
+      ],
+      "bonne": 0,
+      "explication": "Cet espacement géométrique précis étire la défense côté fort et rend chaque aide ou prise à deux coûteuse et lisible."
+    },
+    {
+      "question": "Dès que ton ailier passe au pivot au poste bas côté fort, les deux défenseurs côté fort annoncent un changement sur la coupe croisée (split cut). Quelle est la bonne réaction du poseur d'écran ?",
+      "options": [
+        "Rester immobile près de la touche sans bouger.",
+        "Glisser sèchement vers le cercle (slip) dans l'espace ouvert pendant la communication des défenseurs.",
+        "Reculer jusqu'au milieu de terrain pour demander la balle.",
+        "Venir chercher la balle des mains du pivot."
+      ],
+      "bonne": 1,
+      "explication": "Lorsque les deux défenseurs changent sur le split cut, ils sont souvent désorganisés ou en retard : le slip du poseur vers le cercle punit instantanément cet échange."
+    },
+    {
+      "question": "Que doivent faire les deux joueurs du côté faible (pointe et coude opposés) lorsque leur défenseur plonge dans la raquette aider sur le pivot au poste bas ?",
+      "options": [
+        "Plonger tous les deux dans la raquette derrière le pivot.",
+        "Garder un espacement menaçant derrière l'arc ou couper dans le dos pour recevoir la passe transversale.",
+        "Courir se placer dans le même coin que le meneur.",
+        "Ralentir et préparer le repli défensif avant le tir."
+      ],
+      "bonne": 1,
+      "explication": "Le côté faible est la punition naturelle des aides : s'écarter prêt à tirer à 3 points ou couper dans le dos d'un défenseur qui regarde la balle ouvre la passe transversale du pivot."
+    }
+  ],
+  "indicateurs_match": [
+    "Mise en place rapide du triangle latéral avec espacement correct sans tassement autour du poste bas.",
+    "Déclenchement systématique de la coupe croisée (split cut) après l'entrée de balle au poste bas.",
+    "Paniers ou tirs ouverts obtenus côté faible sur passe transversale lorsque la défense aide dans la raquette."
+  ],
+  "duree_presentation_min": 12
+}
