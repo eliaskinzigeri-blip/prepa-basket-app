@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Court } from "../components/Court";
+import { StrategyPlayer } from "../components/StrategyPlayer";
 import { BackButton, Chip, fmtDate, Notice, RichText, Spinner } from "../components/ui";
 import { loadExercises, loadLessons } from "../lib/content";
 import { isoDate } from "../lib/planner";
@@ -44,6 +45,8 @@ export function MatchStrategy() {
   const [chat, setChat] = useState<Msg[]>([]);
   const [schemas, setSchemas] = useState<TacticSchema[]>([]);
   const [live, setLive] = useState(false);
+  const [full, setFull] = useState(false);
+  const [focus, setFocus] = useState<string | undefined>();
   const [scoreUs, setScoreUs] = useState("");
   const [scoreThem, setScoreThem] = useState("");
   const [period, setPeriod] = useState("1er quart-temps");
@@ -81,7 +84,7 @@ export function MatchStrategy() {
       const next = action === "chat" ? [...messages, { role: "assistant" as const, content: data.reply }] : messages;
       const fresh = sanitizeSchemas(data.schemas);
       const allSchemas = action === "chat" ? mergeSchemas(schemas, fresh) : fresh;
-      setStrategy(data.strategy); setChat(next); setSchemas(allSchemas);
+      setStrategy(data.strategy); setChat(next); setSchemas(allSchemas); setFocus(action === "chat" ? fresh[0]?.titre : undefined); setFull(false);
       await supabase.from("ab_strategies").upsert({ team_id: team!.id, match_key: id, opponent: match?.opponent ?? null, strategy: data.strategy, chat: next, schemas: allSchemas, updated_at: new Date().toISOString() }, { onConflict: "team_id,match_key" });
     } catch (e) { setErr((e as Error).message); }
     setBusy(false);
@@ -120,16 +123,22 @@ export function MatchStrategy() {
           <button type="button" className={`pb-btn${live ? " primary" : ""}`} aria-pressed={live} onClick={() => setLive(!live)}>{live ? "Quitter le mode match" : "Mode match en direct"}</button>
         </div>
         {chat.length && chat[chat.length - 1].role === "assistant" ? <div className="pb-glass acc-success" style={{ padding: 14, marginTop: 12 }}><div className="lbl">Ajustement</div><p className="body" style={{ margin: "4px 0 0", whiteSpace: "pre-wrap" }}>{chat[chat.length - 1].content}</p></div> : null}
-        {schemas.length ? <div className="lbl section">Schémas sur le terrain</div> : null}
-        <div className="stack">
-          {schemas.map((sc, i) => (
-            <div key={`${sc.titre}-${i}`} className="pb-glass" style={{ padding: 14 }}>
-              <div className="row between"><h4 style={{ margin: 0, font: "600 16px/22px var(--font-sans)" }}>{sc.titre}</h4><span className="tag">{PHASE_LABEL[sc.phase]}</span></div>
-              <div style={{ margin: "10px 0" }}><Court scene={sc.scene} stepKey={sc.titre} /></div>
-              <p className="body" style={{ margin: 0 }}>{sc.explication}</p>
-            </div>))}
+        <div className="tabs" role="group" aria-label="Affichage de la stratégie" style={{ marginTop: 12 }}>
+          <Chip active={!full} onClick={() => setFull(false)}>Pas à pas</Chip>
+          <Chip active={full} onClick={() => setFull(true)}>Tout voir</Chip>
         </div>
-        <div className="pb-glass" style={{ padding: 16, marginTop: 14 }}><RichText text={strategy} /></div>
+        {!full ? <StrategyPlayer strategy={strategy} schemas={schemas} focusTitle={focus} /> : (<>
+          {schemas.length ? <div className="lbl section">Schémas sur le terrain</div> : null}
+          <div className="stack">
+            {schemas.map((sc, i) => (
+              <div key={`${sc.titre}-${i}`} className="pb-glass" style={{ padding: 14 }}>
+                <div className="row between"><h4 style={{ margin: 0, font: "600 16px/22px var(--font-sans)" }}>{sc.titre}</h4><span className="tag">{PHASE_LABEL[sc.phase]}</span></div>
+                <div style={{ margin: "10px 0" }}><Court scene={sc.scene} stepKey={sc.titre} /></div>
+                <p className="body" style={{ margin: 0 }}>{sc.explication}</p>
+              </div>))}
+          </div>
+          <div className="pb-glass" style={{ padding: 16, marginTop: 14 }}><RichText text={strategy} /></div>
+        </>)}
         <div className="lbl section">Affiner avec l'assistant</div>
         <div className="chat">{chat.map((m, i) => <div key={i} className={`bubble ${m.role === "user" ? "me" : "ai"}`}>{m.content}</div>)}{busy ? <div className="bubble ai">L'assistant réfléchit…</div> : null}<div ref={bottom} /></div>
         <div className="composer">

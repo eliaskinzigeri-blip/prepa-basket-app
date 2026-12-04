@@ -28,3 +28,16 @@ describe("schémas tactiques", () => {
     expect(mergeSchemas([a], [])).toEqual([a]);
   });
 });
+
+import { buildStrategyScreens } from "./tactics";
+describe("buildStrategyScreens", () => {
+  const sc = (phase: "attaque" | "defense", titre: string) => ({ titre, phase, explication: "expl", scene: { attaque: [{ id: "1", pos: "sommet" as const, balle: true }], defense: [], fleches: [], etiquettes: [] } });
+  it("un écran par partie, schéma rattaché à sa phase", () => {
+    const txt = "**Idée de jeu en une phrase**\nCourir.\n**Attaque de base** (placement)\nLes 5 écartés.\n**Défense de base**\nHomme à homme.\n**À ne pas faire**\nRien.";
+    const s = buildStrategyScreens(txt, [sc("attaque", "A1"), sc("attaque", "A2"), sc("defense", "D1")]);
+    expect(s.map((x) => x.title)).toEqual(["Idée de jeu en une phrase", "Attaque de base", "A2", "Défense de base", "À ne pas faire"]);
+    expect(s[1].schema?.titre).toBe("A1");
+    expect(s[3].schema?.titre).toBe("D1");
+  });
+  it("texte sans titres : un seul écran", () => { expect(buildStrategyScreens("Juste du texte", []).length).toBe(1); });
+});

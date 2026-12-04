@@ -67,3 +67,42 @@ export function mergeSchemas(old: TacticSchema[], fresh: TacticSchema[]): Tactic
   const phases = new Set(fresh.map((s) => s.phase));
   return [...fresh, ...old.filter((s) => !phases.has(s.phase))].slice(0, 6);
 }
+
+export interface StrategyScreen { label: string; title: string; text: string; schema?: TacticSchema }
+
+const PHASE_OF = (t: string): TacticSchema["phase"] | null => {
+  const s = t.toLowerCase();
+  if (s.includes("attaque")) return "attaque";
+  if (s.includes("défense") || s.includes("defense")) return "defense";
+  if (s.includes("transition")) return "transition";
+  if (s.includes("situation")) return "special";
+  return null;
+};
+
+/** Découpe la stratégie (titres en **gras**) en écrans ; chaque schéma s'affiche avec la section de sa phase. */
+export function buildStrategyScreens(strategy: string, schemas: TacticSchema[]): StrategyScreen[] {
+  const sections: { title: string; text: string }[] = [];
+  for (const line of strategy.split("\n")) {
+    const m = /^\s*\*\*([^*]+)\*\*\s*:?\s*(.*)$/.exec(line);
+    if (m && (m[2] === "" || /^\(/.test(m[2]) || m[1].length < 60)) sections.push({ title: m[1].replace(/\s*:\s*$/, "").trim(), text: m[2] });
+    else if (sections.length) sections[sections.length - 1].text += `\n${line}`;
+    else if (line.trim()) sections.push({ title: "Plan de jeu", text: line });
+  }
+  if (!sections.length && strategy.trim()) sections.push({ title: "Plan de jeu", text: strategy });
+  const used = new Set<TacticSchema>();
+  const screens: StrategyScreen[] = [];
+  const total = sections.length;
+  sections.forEach((s, i) => {
+    const phase = PHASE_OF(s.title);
+    const mine = phase ? schemas.filter((x) => x.phase === phase && !used.has(x)) : [];
+    mine.forEach((x) => used.add(x));
+    const label = `Partie ${i + 1} sur ${total}`;
+    if (!mine.length) { screens.push({ label, title: s.title, text: s.text.trim() }); return; }
+    screens.push({ label, title: s.title, text: s.text.trim(), schema: mine[0] });
+    for (const x of mine.slice(1)) screens.push({ label, title: x.titre, text: x.explication, schema: x });
+  });
+  // Schémas dont la phase n'a pas de section : écrans en plus, avant la fin
+  const extra = schemas.filter((x) => !used.has(x)).map((x) => ({ label: "Schéma", title: x.titre, text: x.explication, schema: x }));
+  screens.splice(Math.max(0, screens.length - 2), 0, ...extra);
+  return screens;
+}
