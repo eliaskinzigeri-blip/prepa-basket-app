@@ -1,0 +1,305 @@
+{
+  "i19-e1": [
+    {
+      "legende": "Sans défense, le dribbleur du sommet perce en ligne droite jusqu'au plot d'arrêt devant l'aide pendant que l'ailier droit glisse en drift jusqu'au coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": [64, 11]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [55, 22]},
+          {"type": "coupe", "de": "3", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": [55, 22], "texte": "plot arrêt"},
+          {"pos": [64, 11], "texte": "dunker spot"}
+        ]
+      }
+    },
+    {
+      "legende": "Bloqué sur ses deux pieds au sol tête haute, le porteur lit le signal du coach pour exécuter le dump-off au dunker spot ou le kick-out tendu au coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [55, 22], "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [64, 11]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "4"},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [55, 27], "texte": "pieds au sol"},
+          {"pos": [64, 11], "texte": "dump-off"},
+          {"pos": "coin_d", "texte": "kick-out"}
+        ]
+      }
+    }
+  ],
+  "i19-e2": [
+    {
+      "legende": "Côté droit en 2 contre 1+1, le porteur démarre à l'aile avec D1 en retard derrière son épaule et perce vers le cercle face au défenseur d'aide D2.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [79, 44]},
+          {"id": "D2", "pos": [44, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [60, 23]}
+        ],
+        "etiquettes": [
+          {"pos": [79, 49], "texte": "retard épaule"},
+          {"pos": [35, 11], "texte": "dunker spot"}
+        ]
+      }
+    },
+    {
+      "legende": "Dans la série dunker spot, si D2 monte pour bloquer le cercle, le porteur garde les deux pieds au sol et donne le dump-off simple à son coéquipier dessous.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 23], "balle": true},
+          {"id": "2", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [70, 29]},
+          {"id": "D2", "pos": [53, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [35, 11], "texte": "dump-off"}
+        ]
+      }
+    },
+    {
+      "legende": "Dans la série coin opposé, le porteur fixe l'engagement de D2 puis envoie un kick-out tendu vers le shooteur prêt dans le coin gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 23], "balle": true},
+          {"id": "2", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [70, 29]},
+          {"id": "D2", "pos": [51, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "kick-out 3 pts"}
+        ]
+      }
+    }
+  ],
+  "i19-e3": [
+    {
+      "legende": "En 3 contre 3, le meneur perce depuis le sommet vers la droite ; l'ailier droit glisse en drift au coin droit tandis que l'intérieur tient le dunker spot opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [61, 25]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "drift au coin"},
+          {"pos": [35, 11], "texte": "dunker spot"}
+        ]
+      }
+    },
+    {
+      "legende": "Arrêté sur ses deux pieds, le meneur lit quel défenseur vient aider : il sert le kick-out à l'ailier au coin ou le dump-off à l'intérieur dessous.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [61, 25], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 31]},
+          {"id": "D2", "pos": [72, 22]},
+          {"id": "D3", "pos": [46, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "kick-out"},
+          {"pos": [35, 11], "texte": "dump-off"}
+        ]
+      }
+    }
+  ],
+  "i19-e4": [
+    {
+      "legende": "En 3 contre 3 zéro saut, la pénétration dans l'axe déclenche la glissade de l'extérieur au coin et le placement opposé de l'intérieur autour de la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [59, 25]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": [59, 25], "texte": "pieds au sol"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que D3 s'avance de deux pas vers le porteur, celui-ci garde les pieds collés au parquet sans sauter et lâche le dump-off bonus au dunker spot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [59, 25], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [55, 30]},
+          {"id": "D2", "pos": [75, 20]},
+          {"id": "D3", "pos": [49, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [35, 11], "texte": "dump-off bonus"}
+        ]
+      }
+    }
+  ],
+  "i19-e5": [
+    {
+      "legende": "À 4 contre 4, le porteur au sommet perce côté droit : l'aile droite glisse en drift au coin pendant que le coin faible remonte en lift vers l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [60, 26]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "drift"},
+          {"pos": "aile_g", "texte": "lift côté faible"}
+        ]
+      }
+    },
+    {
+      "legende": "Après le kick-out au coin droit, si la défense tourne vite sur le shooteur, celui-ci enchaîne aussitôt une extra-pass vers le partenaire remonté à l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 26]},
+          {"id": "2", "pos": "coin_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [55, 27]},
+          {"id": "D2", "pos": [77, 21]},
+          {"id": "D3", "pos": [38, 25]},
+          {"id": "D4", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "extra-pass +2"}
+        ]
+      }
+    }
+  ],
+  "i19-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur la pénétration depuis le sommet, les partenaires coordonnent drift côté fort, lift côté faible et placement au dunker spot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [60, 25]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "4", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "drift"},
+          {"pos": [35, 11], "texte": "dunker spot"}
+        ]
+      }
+    },
+    {
+      "legende": "Devant le deuxième rideau, le porteur garde les deux pieds au sol pour lire l'aide et délivrer soit le kick-out au coin, soit le dump-off dessous.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 25], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [55, 28]},
+          {"id": "D2", "pos": [71, 22]},
+          {"id": "D3", "pos": [44, 38]},
+          {"id": "D4", "pos": [31, 26]},
+          {"id": "D5", "pos": [49, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "1", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": [60, 30], "texte": "pieds au sol"}
+        ]
+      }
+    }
+  ]
+}

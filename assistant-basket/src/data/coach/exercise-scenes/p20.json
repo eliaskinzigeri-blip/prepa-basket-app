@@ -1,0 +1,306 @@
+{
+  "p20-e1": [
+    {
+      "legende": "Travail analytique à quatre avec deux plots dans la peinture (au bloc gauche pour le cross screen et sous le coude pour le down-screen). Le premier poseur bloque une seconde au plot du bas pour libérer le coupeur, pendant que le second poseur descend se placer au coude.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "bloc_g" },
+          { "id": "3", "pos": [48, 16] },
+          { "id": "4", "pos": "pointe_g" }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "ecran", "de": "3", "vers": [38, 16] },
+          { "type": "coupe", "de": "2", "vers": "bloc_d" },
+          { "type": "ecran", "de": "4", "vers": "coude_g" }
+        ],
+        "etiquettes": [
+          { "pos": [38, 10], "texte": "plot cross screen" },
+          { "pos": "coude_g", "texte": "plot down-screen" }
+        ]
+      }
+    },
+    {
+      "legende": "Le passeur feinte d'abord la passe intérieure au bloc droit, puis sert dans le tempo exact le premier poseur qui frotte l'épaule du second écran devant son défenseur semi-actif pour sortir derrière l'arc.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "bloc_d" },
+          { "id": "3", "pos": [42, 18] },
+          { "id": "4", "pos": "coude_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 22] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "sommet", "via": [[34, 30]] },
+          { "type": "passe", "de": "1", "vers": "sommet" }
+        ],
+        "etiquettes": [
+          { "pos": [32, 36], "texte": "épaule contre épaule" }
+        ]
+      }
+    }
+  ],
+  "p20-e2": [
+    {
+      "legende": "En 3 contre 3 plus un passeur fixe à l'aile droite, l'action STS démarre par le cross screen en bas. Si les défenseurs changent sur ce premier écran, le coupeur intérieur verrouille le nouveau défenseur au bloc droit et reçoit immédiatement.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "bloc_g" },
+          { "id": "3", "pos": [48, 16] },
+          { "id": "4", "pos": "pointe_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 20] },
+          { "id": "D2", "pos": [54, 18] },
+          { "id": "D3", "pos": [36, 44] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "3", "vers": [38, 14] },
+          { "type": "coupe", "de": "2", "vers": "bloc_d" },
+          { "type": "passe", "de": "1", "vers": "bloc_d" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 10], "texte": "switch poste bas" }
+        ]
+      }
+    },
+    {
+      "legende": "Sans changement au bloc bas, le second poseur fixe son down-screen au coude : le premier poseur sort tirer à 3 points ou enroule vers le cercle, et le second poseur glisse à l'anneau si la défense change en haut.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "bloc_d" },
+          { "id": "3", "pos": [42, 18] },
+          { "id": "4", "pos": "coude_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [60, 18] },
+          { "id": "D2", "pos": [48, 24] },
+          { "id": "D3", "pos": [36, 34] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "sommet", "via": [[34, 30]] },
+          { "type": "coupe", "de": "4", "vers": [46, 14] },
+          { "type": "passe", "de": "1", "vers": "sommet" }
+        ],
+        "etiquettes": [
+          { "pos": [34, 42], "texte": "down-screen" }
+        ]
+      }
+    }
+  ],
+  "p20-e3": [
+    {
+      "legende": "En 3 contre 3, l'arrière près du coude gauche pose d'abord un pré-écran (ram screen) sur le défenseur du pivot aux lancers francs puis s'écarte à l'aile gauche pendant que le pivot sprinte poser l'écran porteur au meneur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [32, 34] },
+          { "id": "D3", "pos": [42, 22] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [40, 26] },
+          { "type": "coupe", "de": "2", "vers": "aile_g" },
+          { "type": "ecran", "de": "3", "vers": [54, 48] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 32], "texte": "ram screen" }
+        ]
+      }
+    },
+    {
+      "legende": "Retardé par le pré-écran, le défenseur du pivot arrive en retard au sommet : le meneur attaque aussitôt le couloir ou sert le pivot au cercle (ou l'arrière à l'aile gauche si la défense a changé).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [56, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [48, 34] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [64, 24] },
+          { "type": "coupe", "de": "3", "vers": [48, 16] },
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [54, 38], "texte": "grand en retard" }
+        ]
+      }
+    }
+  ],
+  "p20-e4": [
+    {
+      "legende": "À 4 contre 4, la possession démarre par l'enchaînement STS : le meneur à l'aile droite lit le cross screen entre l'arrière et le pivot. Si un petit défenseur reste derrière le pivot après switch, la passe part au bloc droit.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": [48, 18] },
+          { "id": "3", "pos": "pointe_g" },
+          { "id": "4", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 38] },
+          { "id": "D2", "pos": [52, 22] },
+          { "id": "D3", "pos": [34, 44] },
+          { "id": "D4", "pos": [38, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [38, 14] },
+          { "type": "coupe", "de": "4", "vers": "bloc_d" },
+          { "type": "passe", "de": "1", "vers": "bloc_d" }
+        ],
+        "etiquettes": [
+          { "pos": [66, 12], "texte": "punir mismatch" }
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense ne change pas en bas, l'ailier pose le down-screen pour l'arrière : ce dernier sort tirer à 3 points au sommet ou enroule vers le cercle, tandis que l'ailier pique vers l'anneau sur changement.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": [42, 18] },
+          { "id": "3", "pos": "coude_g" },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 38] },
+          { "id": "D2", "pos": [48, 22] },
+          { "id": "D3", "pos": [36, 34] },
+          { "id": "D4", "pos": [60, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": "sommet", "via": [[32, 30]] },
+          { "type": "coupe", "de": "3", "vers": [46, 14] },
+          { "type": "passe", "de": "1", "vers": "sommet" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 56], "texte": "sortie au tir" }
+        ]
+      }
+    }
+  ],
+  "p20-e5": [
+    {
+      "legende": "À 5 contre 5 sur lancement STS, le cinquième joueur reste large dans le coin gauche pour fixer son défenseur et protéger le duel favorable du pivot au bloc droit après le premier écran.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": [44, 18] },
+          { "id": "3", "pos": "pointe_g" },
+          { "id": "4", "pos": "bloc_d" },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 38] },
+          { "id": "D2", "pos": [60, 16] },
+          { "id": "D3", "pos": [34, 44] },
+          { "id": "D4", "pos": [52, 22] },
+          { "id": "D5", "pos": [22, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "ecran", "de": "3", "vers": "coude_g" }
+        ],
+        "etiquettes": [
+          { "pos": [18, 10], "texte": "fixer l'aide" },
+          { "pos": [66, 22], "texte": "mismatch bas" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le pivot reçoit au poste bas avec un avantage et que le défenseur du coin gauche vient aider, il ressort immédiatement vers le coin opposé grand ouvert.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d" },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "coude_g" },
+          { "id": "4", "pos": "bloc_d", "balle": true },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [72, 36] },
+          { "id": "D2", "pos": [48, 44] },
+          { "id": "D3", "pos": [38, 30] },
+          { "id": "D4", "pos": [60, 16] },
+          { "id": "D5", "pos": [44, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "4", "vers": "5" }
+        ],
+        "etiquettes": [
+          { "pos": [44, 10], "texte": "aide = ressortir" }
+        ]
+      }
+    }
+  ],
+  "p20-e6": [
+    {
+      "legende": "Match à thème à 5 contre 5 : sur annonce STS en attaque placée, le premier poseur verrouille le cross screen pendant que le second poseur se place tôt pour le down-screen, avec le cinquième joueur large dans le coin.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": [48, 16] },
+          { "id": "3", "pos": "pointe_g" },
+          { "id": "4", "pos": "bloc_g" },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 38] },
+          { "id": "D2", "pos": [54, 20] },
+          { "id": "D3", "pos": [34, 44] },
+          { "id": "D4", "pos": [38, 20] },
+          { "id": "D5", "pos": [22, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [38, 14] },
+          { "type": "coupe", "de": "4", "vers": "bloc_d" },
+          { "type": "ecran", "de": "3", "vers": "coude_g" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 26], "texte": "annonce STS" }
+        ]
+      }
+    },
+    {
+      "legende": "À la sortie du second écran, le passeur lit les aides : il sert le tireur au sommet, le glissement du second poseur au cercle ou le duel favorable au bloc bas.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "coude_g" },
+          { "id": "4", "pos": "bloc_d" },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 38] },
+          { "id": "D2", "pos": [44, 42] },
+          { "id": "D3", "pos": [36, 32] },
+          { "id": "D4", "pos": [60, 16] },
+          { "id": "D5", "pos": [26, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "3", "vers": [48, 14] },
+          { "type": "passe", "de": "1", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [54, 48], "texte": "3 cibles STS" }
+        ]
+      }
+    }
+  ]
+}

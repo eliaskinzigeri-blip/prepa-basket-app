@@ -1,0 +1,372 @@
+{
+  "p02-e1": [
+    {
+      "legende": "Alignement Princeton à cinq sans défenseur avec plots aux repères : 1 passe d'un couloir haut à l'autre vers 2, qui transmet à 3 à l'aile droite pendant que 5 monte du coude.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "5", "vers": [63, 41]}
+        ],
+        "etiquettes": [
+          {"pos": [35, 57], "texte": "plot slot"},
+          {"pos": "aile_d", "texte": "zéro dribble"},
+          {"pos": "coin_g", "texte": "plot coin faible"}
+        ]
+      }
+    },
+    {
+      "legende": "2 plante un pas d'appel vers l'extérieur, contourne l'écran Chin de 5 et plonge au cercle pour recevoir la passe à rebond tendue de 3.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [63, 41]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [63, 45]},
+          {"type": "coupe", "de": "2", "vers": "cercle", "via": [[70, 50]]},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [63, 36], "texte": "écran Chin"},
+          {"pos": "cercle", "texte": "passe à rebond"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la coupe est fermée, 3 renverse vers 5 au coude qui vient en main-à-main pour libérer le curl ou le tir en flare côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "5"},
+          {"type": "dribble", "de": "5", "vers": [48, 44]},
+          {"type": "coupe", "de": "1", "vers": "cercle", "via": [[45, 42]]}
+        ],
+        "etiquettes": [
+          {"pos": [48, 39], "texte": "DHO au coude"}
+        ]
+      }
+    }
+  ],
+  "p02-e2": [
+    {
+      "legende": "En 2 contre 2 plus passeur côté droit, le passeur tient le ballon sur l'aile pendant que les deux attaquants au couloir haut et au coude font face à une défense agressive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 52]},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [69, 48]},
+          {"id": "D2", "pos": [57, 27]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [69, 43], "texte": "sur-marquage"},
+          {"pos": "aile_d", "texte": "passeur fixe"}
+        ]
+      }
+    },
+    {
+      "legende": "Quand le défenseur du haut monte fermer la passe, l'attaquant plante un appui vers l'arc puis coupe sèchement dans le dos pour recevoir la passe à rebond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 52]},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [71, 51]},
+          {"id": "D2", "pos": [57, 27]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle", "via": [[72, 56]]},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "backdoor +2 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur recule protéger la raquette, l'attaquant s'ouvre derrière la ligne à trois points pour recevoir la passe et prendre le tir ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 52]},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [60, 35]},
+          {"id": "D2", "pos": [55, 25]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": [65, 57], "texte": "tir ouvert +1"}
+        ]
+      }
+    }
+  ],
+  "p02-e3": [
+    {
+      "legende": "Sur l'écran Chin de 5, le défenseur D2 monte fort ou heurte l'écran : 2 coupe droit au cercle pour recevoir la passe à rebond de 3.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [63, 41]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D2", "pos": [68, 47]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [58, 34]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [65, 45]},
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 52], "texte": "sur-jeu = coupe"}
+        ]
+      }
+    },
+    {
+      "legende": "Si D2 passe sous l'écran de 5 pour protéger la peinture, 2 s'arrête derrière l'arc ou part en flare recevoir la passe pour le tir à trois points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [63, 41]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D2", "pos": [56, 34]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [54, 26]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [50, 56]},
+          {"type": "passe", "de": "3", "vers": [50, 56]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 61], "texte": "dessous = tir"}
+        ]
+      }
+    },
+    {
+      "legende": "Si D2 et D5 changent sur l'écran, 5 s'ouvre vers le cercle sur avantage de taille ou reprend le ballon au coude pour enchaîner un DHO.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [56, 48]},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [63, 41]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D2", "pos": [62, 34]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [54, 43]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [58, 30], "texte": "switch = ouverture"}
+        ]
+      }
+    }
+  ],
+  "p02-e4": [
+    {
+      "legende": "En 4 contre 4 demi-terrain avec 1 dribble maximum par réception extérieure, le slot passe à l'autre slot puis à l'aile pour lancer la série Chin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [37, 43]},
+          {"id": "D2", "pos": [63, 43]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [57, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": [63, 41]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 57], "texte": "max 1 dribble"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la coupe Chin est fermée, 3 renvoie à 4 au coude qui vient en main-à-main (DHO) vers le haut pendant que le coin opposé reste écarté.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [37, 43]},
+          {"id": "D2", "pos": [20, 18]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [56, 34]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "4"},
+          {"type": "dribble", "de": "4", "vers": [46, 45]},
+          {"type": "coupe", "de": "1", "vers": "cercle", "via": [[44, 43]]}
+        ],
+        "etiquettes": [
+          {"pos": [46, 40], "texte": "DHO au coude"}
+        ]
+      }
+    }
+  ],
+  "p02-e5": [
+    {
+      "legende": "En 5 contre 5 Princeton face à une défense qui ferme les lignes de passe, le porteur au couloir haut cherche l'aile pendant que la raquette reste vide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52], "balle": true},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [40, 46]},
+          {"id": "D2", "pos": [63, 44]},
+          {"id": "D3", "pos": [77, 45]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [57, 29]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [77, 50], "texte": "aile fermée"}
+        ]
+      }
+    },
+    {
+      "legende": "Comme D3 conteste la passe à l'aile, 3 coupe aussitôt dans le dos pour recevoir la passe à rebond de 2, puis ressort au coin opposé s'il ne reçoit pas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52], "balle": true},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [40, 46]},
+          {"id": "D2", "pos": [63, 44]},
+          {"id": "D3", "pos": [77, 45]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [57, 29]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "passe", "de": "2", "vers": "cercle"},
+          {"type": "coupe", "de": "4", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe backdoor +2"}
+        ]
+      }
+    }
+  ],
+  "p02-e6": [
+    {
+      "legende": "En match à thème 5 contre 5, l'attaque placée s'installe en deux secondes dans ses cinq repères Princeton : deux slots, deux ailes/coins et un poste au coude.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 44]},
+          {"id": "D2", "pos": [62, 44]},
+          {"id": "D3", "pos": [75, 40]},
+          {"id": "D4", "pos": [22, 20]},
+          {"id": "D5", "pos": [57, 29]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 58], "texte": "alignement Princeton"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la série Chin, l'attaque punit l'agressivité défensive par la coupe dans le dos servie à rebond ou enchaîne un DHO au coude avec flare côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [63, 41]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 44]},
+          {"id": "D2", "pos": [67, 46]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [22, 20]},
+          {"id": "D5", "pos": [58, 35]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [64, 45]},
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "bonus Chin +2"}
+        ]
+      }
+    }
+  ]
+}

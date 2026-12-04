@@ -1,0 +1,303 @@
+{
+  "p16-e1": [
+    {
+      "legende": "Travail en 2 contre 2 au sommet avec plots aux lancers francs pour repérer la zone du roulement court. Sur show haut du défenseur du poseur, le porteur pose un dribble de recul et sert le poseur arrêté entre les plots.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [58, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [56, 40] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [48, 52] },
+          { "type": "dribble", "de": "1", "vers": [38, 62] },
+          { "type": "passe", "de": "1", "vers": [50, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [36, 28], "texte": "plot LF" },
+          { "pos": [64, 28], "texte": "plot LF" },
+          { "pos": [50, 24], "texte": "roulement court" }
+        ]
+      }
+    },
+    {
+      "legende": "Enchaînement sur drop ou ice à l'aile droite : si le grand recule bas dans la raquette, le porteur attaque pour tirer ou rejette rapidement vers la ligne de fond avant la montée du défenseur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": [76, 36] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [78, 46] },
+          { "id": "D2", "pos": [66, 22] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [80, 44] },
+          { "type": "dribble", "de": "1", "vers": [84, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 16], "texte": "recul drop/ice" },
+          { "pos": [86, 18], "texte": "rejet fond" }
+        ]
+      }
+    }
+  ],
+  "p16-e2": [
+    {
+      "legende": "En 3 contre 3, les deux défenseurs du haut sortent en blitz sur le porteur dès l'écran posé au sommet. Le porteur recule d'un dribble pour élargir l'angle et passe au poseur arrêté aux lancers francs.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [58, 48] },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 48] },
+          { "id": "D2", "pos": [54, 46] },
+          { "id": "D3", "pos": [68, 20] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [48, 52] },
+          { "type": "dribble", "de": "1", "vers": [38, 62] },
+          { "type": "coupe", "de": "2", "vers": [50, 28] },
+          { "type": "passe", "de": "1", "vers": [50, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [52, 60], "texte": "blitz imposé" }
+        ]
+      }
+    },
+    {
+      "legende": "Le poseur réceptionne en roulement court aux lancers francs et joue le 2 contre 1 face au troisième défenseur : s'il monte le freiner, il ressort vers le tireur ouvert dans le coin droit.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 62] },
+          { "id": "2", "pos": [50, 28], "balle": true },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [44, 52] },
+          { "id": "D2", "pos": [54, 48] },
+          { "id": "D3", "pos": [60, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "2", "vers": [50, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [60, 14], "texte": "duel 2c1" }
+        ]
+      }
+    }
+  ],
+  "p16-e3": [
+    {
+      "legende": "Mise en place à 4 contre 4 : à la passe vers l'arrière à l'aile droite, le pivot monte poser un écran latéral. Le défenseur du pivot crie Ice pendant que son coéquipier saute côté haut fermer l'axe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [78, 46] },
+          { "id": "D3", "pos": [38, 18] },
+          { "id": "D4", "pos": [64, 22] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "4", "vers": [76, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 34], "texte": "annonce Ice" },
+          { "pos": [38, 12], "texte": "aide côté faible" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur rejette l'écran vers la ligne de fond : le défenseur sur porteur bloque l'épaule haute et le pivot défensif contient à deux mètres du cercle pendant que l'aide côté faible contrôle la plongée.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [86, 32], "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [74, 38] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 44] },
+          { "id": "D2", "pos": [78, 36] },
+          { "id": "D3", "pos": [44, 18] },
+          { "id": "D4", "pos": [68, 16] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [84, 18] },
+          { "type": "coupe", "de": "4", "vers": [58, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [78, 28], "texte": "épaule haute" }
+        ]
+      }
+    }
+  ],
+  "p16-e4": [
+    {
+      "legende": "Jeu à 4 contre 4 avec alternance secrète entre blitz et switch. Ici la défense crie Switch sur l'écran en tête de raquette : le grand défend le porteur au large et le petit passe sur le poseur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [58, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 48] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [54, 40] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "4", "vers": [48, 52] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 36], "texte": "crier Switch" }
+        ]
+      }
+    },
+    {
+      "legende": "L'attaque punit le changement défensif dans les trois secondes : le porteur attaque les appuis du grand au large ou sert immédiatement le pivot qui scelle le petit au poste bas.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [44, 52], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [62, 22] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [56, 20] },
+          { "id": "D2", "pos": [74, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [46, 44] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [36, 30] },
+          { "type": "passe", "de": "1", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [64, 14], "texte": "sceller le petit" }
+        ]
+      }
+    }
+  ],
+  "p16-e5": [
+    {
+      "legende": "À 5 contre 5, le coach impose un code secret parmi les cinq couvertures. Sur ce drop au sommet, le pivot défensif recule dans la raquette et le porteur sanctionne par un tir en suspension ouvert.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [58, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [24, 36] },
+          { "id": "D3", "pos": [20, 16] },
+          { "id": "D4", "pos": [78, 16] },
+          { "id": "D5", "pos": [50, 26] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "5", "vers": [48, 52] },
+          { "type": "dribble", "de": "1", "vers": [42, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 20], "texte": "drop bas" },
+          { "pos": [38, 30], "texte": "tir ouvert" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le premier écran est bien contenu par la défense, l'attaque renverse rapidement vers l'aile opposée pour déclencher un deuxième écran sans forcer.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [36, 44], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" },
+          { "id": "5", "pos": [52, 34] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 36] },
+          { "id": "D2", "pos": [24, 36] },
+          { "id": "D3", "pos": [20, 16] },
+          { "id": "D4", "pos": [74, 36] },
+          { "id": "D5", "pos": [50, 24] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "coupe", "de": "5", "vers": [76, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 42], "texte": "2e écran" }
+        ]
+      }
+    }
+  ],
+  "p16-e6": [
+    {
+      "legende": "Match à thème à 5 contre 5 : chaque attaque placée doit jouer un écran porteur et la défense doit annoncer à haute voix sa couverture avant le contact.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [76, 42] },
+          { "id": "D3", "pos": [80, 16] },
+          { "id": "D4", "pos": [22, 16] },
+          { "id": "D5", "pos": [60, 26] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "5", "vers": [78, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [60, 18], "texte": "annonce vocale" }
+        ]
+      }
+    },
+    {
+      "legende": "Les deux équipes lisent et réagissent en temps réel : les aides protègent d'abord la raquette sur le roulement du pivot avant de fermer vers les tireurs placés aux coins.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [64, 36], "balle": true },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [54, 24] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 42] },
+          { "id": "D2", "pos": [70, 38] },
+          { "id": "D3", "pos": [74, 18] },
+          { "id": "D4", "pos": [38, 18] },
+          { "id": "D5", "pos": [56, 30] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "5" },
+          { "type": "passe", "de": "2", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [44, 12], "texte": "protéger raquette" }
+        ]
+      }
+    }
+  ]
+}

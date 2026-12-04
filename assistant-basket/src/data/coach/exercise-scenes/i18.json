@@ -1,0 +1,278 @@
+{
+  "i18-e1": [
+    {
+      "legende": "Sans défense, le passeur au sommet sert une des files sur les ailes ; sur annonce, l'ailier déclenche en moins d'une demi-seconde depuis la poche haute, tir ou drive au ras du plot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "dribble", "de": "2", "vers": [66, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 36], "texte": "plot pied haut"},
+          {"pos": [27, 36], "texte": "plot pied haut"},
+          {"pos": "coin_d", "texte": "plot coin"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur annonce « coin », l'ailier attaque le plot en ligne droite puis enchaîne dès le premier dribble sur une passe tendue vers le partenaire placé au coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [68, 26]},
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [73, 36], "texte": "plot pied haut"},
+          {"pos": "coin_d", "texte": "cible coin"}
+        ]
+      }
+    }
+  ],
+  "i18-e2": [
+    {
+      "legende": "En 1 contre 1 à l'aile droite, le défenseur démarre un pied dans la raquette, passe à l'attaquant derrière l'arc et sprinte en close-out.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [55, 22], "balle": true}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "D1", "vers": "1"},
+          {"type": "coupe", "de": "D1", "vers": [74, 37]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "lecture < 0,5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur sort vite pied avant avancé, l'attaquant feinte haut sans baisser la balle et attaque son pied haut en deux dribbles maximum vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [76, 39]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [64, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [76, 44], "texte": "attaque pied haut"}
+        ]
+      }
+    }
+  ],
+  "i18-e3": [
+    {
+      "legende": "Côté droit avec un passeur fixe au sommet, D2 démarre un pied dans le cercle sous le panier et sprinte en close-out dès la passe vers l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [52, 16]},
+          {"id": "D3", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [74, 37]}
+        ],
+        "etiquettes": [
+          {"pos": [52, 11], "texte": "départ cercle"}
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier attaque le pied haut de D2 ; lorsque D3 quitte le coin pour fermer le couloir, le porteur lâche l'extra-pass vers le coin prêt à tirer ou attaquer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [71, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [68, 28]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "extra-pass"}
+        ]
+      }
+    }
+  ],
+  "i18-e4": [
+    {
+      "legende": "En 3 contre 3, les trois défenseurs partent un pied dans la raquette ; dès que le sommet passe à l'aile droite, tous sortent en close-out réel.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 23]},
+          {"id": "D2", "pos": [56, 20]},
+          {"id": "D3", "pos": [44, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D1", "vers": [50, 44]},
+          {"type": "coupe", "de": "D2", "vers": [74, 37]},
+          {"type": "coupe", "de": "D3", "vers": [23, 18]}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "départ raquette"}
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier exploite immédiatement le déséquilibre en perçant le pied haut puis en renversant vers le coin opposé pour provoquer un deuxième close-out.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [77, 39]},
+          {"id": "D3", "pos": [34, 19]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 25]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "2e close-out"}
+        ]
+      }
+    }
+  ],
+  "i18-e5": [
+    {
+      "legende": "En 4 contre 4, la première pénétration depuis le sommet fixe la défense et ressort sur l'aile droite pour déclencher le premier close-out.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [71, 35]},
+          {"id": "D3", "pos": [80, 18]},
+          {"id": "D4", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [58, 28]},
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [35, 11], "texte": "dunker spot"},
+          {"pos": "aile_d", "texte": "crée close-out"}
+        ]
+      }
+    },
+    {
+      "legende": "À la réception, l'ailier applique la loi de la demi-seconde : il attaque le pied haut de D2 et lâche aussitôt l'extra-pass au coin si D3 aide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 28]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 25]},
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [71, 22]},
+          {"id": "D4", "pos": [44, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [68, 27]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "extra-pass < 0,5 s"}
+        ]
+      }
+    }
+  ],
+  "i18-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : une première pénétration depuis le sommet attire la défense et ressort sur l'aile droite pour lancer la chaîne de close-outs.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [67, 29]},
+          {"id": "D3", "pos": [78, 18]},
+          {"id": "D4", "pos": [33, 31]},
+          {"id": "D5", "pos": [25, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [56, 28]},
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "loi 0,5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Le receveur attaque immédiatement le pied haut sans dribble latéral et sert l'extra-pass au coin pour un tir bonifié en rythme.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 28]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [53, 25]},
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [71, 22]},
+          {"id": "D4", "pos": [34, 31]},
+          {"id": "D5", "pos": [28, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [68, 27]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "bonus +3 pts"}
+        ]
+      }
+    }
+  ]
+}

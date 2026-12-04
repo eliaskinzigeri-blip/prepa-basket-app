@@ -63,7 +63,7 @@
           { "type": "coupe", "de": "D2", "vers": [75, 37], "via": [[82, 25]] }
         ],
         "etiquettes": [
-          { "pos": [62, 14], "texte": "Écran ! Porte ouverte" }
+          { "pos": [62, 14], "texte": "écran annoncé" }
         ]
       }
     },
@@ -133,7 +133,7 @@
           { "type": "coupe", "de": "D1", "vers": [51, 30] }
         ],
         "etiquettes": [
-          { "pos": [64, 42], "texte": "feinte d'aide + retour" }
+          { "pos": [64, 42], "texte": "stunt et retour" }
         ]
       }
     }
@@ -289,7 +289,7 @@
           { "type": "coupe", "de": "D4", "vers": [52, 20] }
         ],
         "etiquettes": [
-          { "pos": [76, 45], "texte": "zéro faute 3 pts" }
+          { "pos": [76, 45], "texte": "zéro faute tir" }
         ]
       }
     }

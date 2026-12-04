@@ -1,0 +1,292 @@
+{
+  "i02-e1": [
+    {
+      "legende": "Série rejet : le défenseur passif monte sur l'épaule haute du porteur, qui lit l'écran du poseur et attaque aussitôt le couloir libre vers le plot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [68, 36]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 43]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [82, 19]}
+        ],
+        "etiquettes": [
+          {"pos": [74, 48], "texte": "épaule haute"},
+          {"pos": [82, 13], "texte": "plot couloir"}
+        ]
+      }
+    },
+    {
+      "legende": "Série snake : le porteur passe l'écran, garde le défenseur passif dans son dos et croise court vers le plot de la ligne des lancers francs.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [59, 43], "balle": true},
+          {"id": "2", "pos": [68, 36]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [64, 47]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 29], "texte": "plot lancer franc"},
+          {"pos": [65, 52], "texte": "snake dos"}
+        ]
+      }
+    }
+  ],
+  "i02-e2": [
+    {
+      "legende": "En 3c3, le porteur est sur l'aile droite, le poseur au niveau du lancer franc et l'écarteur dans le coin opposé ; le défenseur ferme l'épaule haute.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 43]},
+          {"id": "D2", "pos": [62, 30]},
+          {"id": "D3", "pos": [22, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [74, 48], "texte": "épaule haute"},
+          {"pos": [84, 16], "texte": "plot couloir"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur rejette l'écran sans le toucher pour attaquer le couloir libre côté ligne de fond pendant que l'écarteur remonte pour ouvrir une passe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 43]},
+          {"id": "D2", "pos": [62, 28]},
+          {"id": "D3", "pos": [22, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [81, 18]},
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [84, 12], "texte": "rejet couloir"}
+        ]
+      }
+    }
+  ],
+  "i02-e3": [
+    {
+      "legende": "En 4c4, le porteur utilise l'écran du poseur sur l'aile face à D2 qui passe par-dessus, tandis que D5 recule dans la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [67, 36]},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [73, 41]},
+          {"id": "D3", "pos": [50, 47]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [58, 42], "via": [66, 40]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 16], "texte": "D5 recule"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur croise en snake pour garder D2 dans son dos et ralentit devant D5 qui monte : il sert alors le poseur qui roule, pendant que les écarteurs glissent.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 42], "balle": true},
+          {"id": "2", "pos": [66, 34]},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [64, 46]},
+          {"id": "D3", "pos": [48, 47]},
+          {"id": "D4", "pos": [24, 20]},
+          {"id": "D5", "pos": [50, 27]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [48, 34]},
+          {"type": "coupe", "de": "2", "vers": [57, 18]},
+          {"type": "coupe", "de": "4", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [48, 39], "texte": "snake puis lecture"}
+        ]
+      }
+    }
+  ],
+  "i02-e4": [
+    {
+      "legende": "En 4c4, le porteur attend l'écran sur l'aile droite et lit la position de son défenseur pendant que deux partenaires s'écartent au sommet et au coin opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [73, 41]},
+          {"id": "D2", "pos": [61, 31]},
+          {"id": "D3", "pos": [50, 47]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [71, 37]}
+        ],
+        "etiquettes": [
+          {"pos": [71, 32], "texte": "lire l'épaule"}
+        ]
+      }
+    },
+    {
+      "legende": "La défense passant par-dessus, le porteur franchit l'écran puis serpente vers la ligne des lancers francs pour ouvrir le tir ou la passe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [71, 37]},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [75, 44]},
+          {"id": "D2", "pos": [54, 24]},
+          {"id": "D3", "pos": [47, 47]},
+          {"id": "D4", "pos": [22, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [49, 34], "via": [64, 41]},
+          {"type": "coupe", "de": "4", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 39], "texte": "snake obligatoire"}
+        ]
+      }
+    }
+  ],
+  "i02-e5": [
+    {
+      "legende": "En 5c5, l'attaque démarre sur l'aile droite avec un écran sur le porteur tandis que deux plots marquent l'aile faible côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [73, 41]},
+          {"id": "D2", "pos": [57, 29]},
+          {"id": "D3", "pos": [50, 47]},
+          {"id": "D4", "pos": [27, 37]},
+          {"id": "D5", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [71, 37]}
+        ],
+        "etiquettes": [
+          {"pos": [18, 43], "texte": "plot aile faible"},
+          {"pos": [18, 32], "texte": "plot aile faible"}
+        ]
+      }
+    },
+    {
+      "legende": "Après son snake dribble dans l'axe, le porteur garde la tête levée et renverse le ballon vers l'ailier qui remonte côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 35], "balle": true},
+          {"id": "2", "pos": [65, 25]},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 41]},
+          {"id": "D2", "pos": [54, 24]},
+          {"id": "D3", "pos": [45, 46]},
+          {"id": "D4", "pos": [31, 35]},
+          {"id": "D5", "pos": [26, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": [24, 46]}
+        ],
+        "etiquettes": [
+          {"pos": [38, 46], "texte": "renversement"}
+        ]
+      }
+    }
+  ],
+  "i02-e6": [
+    {
+      "legende": "En match 5c5 à thème, le porteur est sur l'aile gauche face à un écran de son intérieur pendant que les coéquipiers s'espacent à l'opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 43]},
+          {"id": "D2", "pos": [50, 47]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [38, 32]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [29, 37]}
+        ],
+        "etiquettes": [
+          {"pos": [26, 48], "texte": "épaule fermée"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur fermant l'épaule haute, le porteur rejette immédiatement vers la ligne de fond puis renverse la balle vers le côté opposé pour le bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [18, 22], "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [33, 33]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [25, 30]},
+          {"id": "D2", "pos": [48, 44]},
+          {"id": "D3", "pos": [69, 35]},
+          {"id": "D4", "pos": [74, 20]},
+          {"id": "D5", "pos": [36, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [15, 16], "texte": "rejet + passe"},
+          {"pos": [52, 29], "texte": "bonus 3 pts"}
+        ]
+      }
+    }
+  ]
+}

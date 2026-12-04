@@ -1,0 +1,302 @@
+{
+  "p23-e1": [
+    {
+      "legende": "Atelier sans défenseurs avec cinq gros plots figurant une zone 2-3. Les cinq attaquants prennent la parité dans les intervalles entre plots, enchaînent deux passes tendues d'un côté à l'autre et l'intérieur glisse au coin court côté ballon.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [68, 12] }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "1" },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [36, 36], "texte": "plot haut" },
+          { "pos": [64, 36], "texte": "plot haut" },
+          { "pos": [24, 16], "texte": "plot bas" },
+          { "pos": [50, 14], "texte": "plot bas" },
+          { "pos": [76, 16], "texte": "plot bas" }
+        ]
+      }
+    },
+    {
+      "legende": "Après les deux passes tendues, le receveur à l'aile droite entre en mouvement face au panier et fend la couture en ligne droite entre les deux plots de droite pour finir au tir en cloche ou relayer au coin court.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d", "balle": true },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [72, 10] }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [64, 22] },
+          { "type": "passe", "de": "3", "vers": "5" }
+        ],
+        "etiquettes": [
+          { "pos": [64, 36], "texte": "plot haut" },
+          { "pos": [76, 16], "texte": "plot bas" },
+          { "pos": [68, 28], "texte": "fente nord-sud" }
+        ]
+      }
+    }
+  ],
+  "p23-e2": [
+    {
+      "legende": "En 3 contre 3 côté droit contre trois défenseurs en demi-zone 2-3 (coude droit, aile basse droite et milieu de raquette). Après la passe du sommet vers l'aile droite, l'ailier attaque droit dans la couture entre les deux défenseurs côté fort.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": [74, 10] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [60, 32] },
+          { "id": "D2", "pos": [72, 22] },
+          { "id": "D3", "pos": [50, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "dribble", "de": "2", "vers": [64, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [76, 30], "texte": "fendre couture" }
+        ]
+      }
+    },
+    {
+      "legende": "En pénétrant dans l'intervalle, le porteur lit la défense : si le pivot défensif monte, il sert le partenaire au coin court ; si la couture se referme parfaitement, il ressort au sommet.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [64, 26], "balle": true },
+          { "id": "3", "pos": [74, 10] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [64, 34] },
+          { "id": "D2", "pos": [72, 26] },
+          { "id": "D3", "pos": [54, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "passe", "de": "2", "vers": "1" }
+        ],
+        "etiquettes": [
+          { "pos": [82, 10], "texte": "coin court" }
+        ]
+      }
+    }
+  ],
+  "p23-e3": [
+    {
+      "legende": "Situation à 4 contre 4 contre un front pair (zone 2-3 : deux hauts, deux bas). L'attaque prend une parité impaire (un en tête, deux ailes, un poste haut) et cible le poste haut après deux renversements.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d", "balle": true },
+          { "id": "4", "pos": [50, 28] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 36] },
+          { "id": "D2", "pos": [64, 36] },
+          { "id": "D3", "pos": [30, 18] },
+          { "id": "D4", "pos": [70, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "4" },
+          { "type": "dribble", "de": "3", "vers": [64, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 22], "texte": "cible poste haut" }
+        ]
+      }
+    },
+    {
+      "legende": "Contre un front impair (zone 3-2 : trois hauts, un bas), l'attaque passe en parité paire (deux extérieurs en tête, deux joueurs bas) pour percer entre deux défenseurs hauts et punir les coins.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [34, 52] },
+          { "id": "2", "pos": [66, 52], "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 42] },
+          { "id": "D2", "pos": [26, 32] },
+          { "id": "D3", "pos": [74, 32] },
+          { "id": "D4", "pos": [50, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [60, 28] },
+          { "type": "passe", "de": "2", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 56], "texte": "front impair 3-2" }
+        ]
+      }
+    }
+  ],
+  "p23-e4": [
+    {
+      "legende": "En 4 contre 4 face à une zone 1-3-1 réduite (un en tête, deux aux ailes, un au poste haut), l'attaque se place avec deux joueurs en tête (parité contre front impair), un au coin profond et un à l'opposé.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [34, 54], "balle": true },
+          { "id": "2", "pos": [70, 48] },
+          { "id": "3", "pos": [86, 10] },
+          { "id": "4", "pos": [18, 36] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 44] },
+          { "id": "D2", "pos": [28, 34] },
+          { "id": "D3", "pos": [72, 32] },
+          { "id": "D4", "pos": [50, 26] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [84, 4], "texte": "coin profond" }
+        ]
+      }
+    },
+    {
+      "legende": "Dès que la balle touche l'aile droite, la défense déclenche la trappe à deux : le porteur a deux secondes pour tirer, fendre l'intervalle central ou sauter la passe tendue vers le coin profond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [36, 54] },
+          { "id": "2", "pos": [80, 42], "balle": true },
+          { "id": "3", "pos": [86, 10] },
+          { "id": "4", "pos": [20, 32] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [68, 44] },
+          { "id": "D2", "pos": [34, 32] },
+          { "id": "D3", "pos": [76, 34] },
+          { "id": "D4", "pos": [54, 24] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "dribble", "de": "2", "vers": [60, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [80, 50], "texte": "2s sur aile" }
+        ]
+      }
+    }
+  ],
+  "p23-e5": [
+    {
+      "legende": "À 5 contre 5 face à une zone 2-3 complète, l'attaque ajuste sa parité en tête (sommet, deux ailes, poste haut et coin court). Après deux renversements rapides par passes tendues, l'aile droite fend la couture en ligne droite.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d", "balle": true },
+          { "id": "4", "pos": [48, 28] },
+          { "id": "5", "pos": [74, 10] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [40, 36] },
+          { "id": "D2", "pos": [62, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [50, 14] },
+          { "id": "D5", "pos": [74, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [64, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 34], "texte": "fendre l'intervalle" }
+        ]
+      }
+    },
+    {
+      "legende": "La fente oblige deux défenseurs à converger dans la peinture : un tir à 3 points est désormais ouvert après passe ressortie (ou le porteur sert le poste haut ou le coin court).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [62, 24], "balle": true },
+          { "id": "4", "pos": [46, 26] },
+          { "id": "5", "pos": [76, 10] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [44, 34] },
+          { "id": "D2", "pos": [64, 32] },
+          { "id": "D3", "pos": [34, 18] },
+          { "id": "D4", "pos": [54, 16] },
+          { "id": "D5", "pos": [68, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "1" },
+          { "type": "passe", "de": "3", "vers": "5" }
+        ],
+        "etiquettes": [
+          { "pos": [54, 10], "texte": "zone effondrée" }
+        ]
+      }
+    }
+  ],
+  "p23-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 contre défenses de zone variées : dès le passage de la ligne médiane, l'attaque identifie le front (ici 1-2-2), se place entre les défenseurs et fait tourner la balle par passes tendues.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [34, 52], "balle": true },
+          { "id": "2", "pos": [66, 52] },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [50, 26] },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 44] },
+          { "id": "D2", "pos": [26, 32] },
+          { "id": "D3", "pos": [72, 32] },
+          { "id": "D4", "pos": [38, 16] },
+          { "id": "D5", "pos": [62, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "passe", "de": "2", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 56], "texte": "parité + passes" }
+        ]
+      }
+    },
+    {
+      "legende": "Après renversement rapide et fente d'intervalle pour aspirer deux défenseurs dans la peinture, le ballon ressort aussitôt vers le coin court, le poste haut ou le tireur à 3 points grand ouvert.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [34, 50] },
+          { "id": "2", "pos": [62, 32], "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [48, 22] },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [56, 36] },
+          { "id": "D2", "pos": [34, 28] },
+          { "id": "D3", "pos": [68, 24] },
+          { "id": "D4", "pos": [44, 16] },
+          { "id": "D5", "pos": [60, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "5" },
+          { "type": "passe", "de": "2", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [74, 12], "texte": "tir ouvert" }
+        ]
+      }
+    }
+  ]
+}

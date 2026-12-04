@@ -1,0 +1,305 @@
+{
+  "i22-e1": [
+    {
+      "legende": "Sans défense, face aux cinq plots d'une 1-3-1 et aux bandes de trappe près des touches, les deux gardes aux pointes renversent puis attaquent le coin droit avec plongée du 5 en surcharge.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_d", "balle": true},
+          {"id": "2", "pos": "pointe_g"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "5", "vers": [70, 12]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "plots 1-3-1"},
+          {"pos": [93, 35], "texte": "zone trappe"}
+        ]
+      }
+    },
+    {
+      "legende": "Dans la séquence 1-3-1, dès que la balle touche l'aile droite, elle repart en moins d'une demi-seconde vers le relais au coude opposé ou en passe sautée au coin gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "pointe_g"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "relais coude"},
+          {"pos": "coin_g", "texte": "passe sautée"}
+        ]
+      }
+    }
+  ],
+  "i22-e2": [
+    {
+      "legende": "En 3 contre 2, les deux gardes s'écartent aux pointes gauche et droite pour forcer le chasseur en pointe à sprinter d'un côté à l'autre sur chaque passe tendue.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [41, 46]},
+          {"id": "D2", "pos": [67, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D1", "vers": [60, 46]}
+        ],
+        "etiquettes": [
+          {"pos": [41, 40], "texte": "chasseur"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque le chasseur arrive en retard sur la pointe droite, le garde fixe puis sert le coin droit pendant que le deuxième garde plonge au rebond offensif.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g"},
+          {"id": "2", "pos": "pointe_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [57, 46]},
+          {"id": "D2", "pos": [76, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir 3 pts"}
+        ]
+      }
+    }
+  ],
+  "i22-e3": [
+    {
+      "legende": "À 4 contre 4 face à une 1-3-1 réduite, dès qu'un garde descend recevoir sur l'aile droite, le chasseur et l'ailier défensif sprintent fermer la trappe près de la touche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_d", "balle": true},
+          {"id": "2", "pos": "pointe_g"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [69, 31]},
+          {"id": "D3", "pos": [31, 31]},
+          {"id": "D4", "pos": [50, 13]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "aile_d"},
+          {"type": "coupe", "de": "D1", "vers": [72, 42]},
+          {"type": "coupe", "de": "D2", "vers": [78, 36]}
+        ],
+        "etiquettes": [
+          {"pos": [93, 36], "texte": "zone trappe"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans s'arrêter ni dribbler vers la touche, l'ailier lâche la balle avant l'arrivée de la trappe vers le coude opposé ou en passe sautée au coin profond opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "pointe_g"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [72, 42]},
+          {"id": "D2", "pos": [76, 35]},
+          {"id": "D3", "pos": [39, 31]},
+          {"id": "D4", "pos": [55, 14]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "coude opposé"},
+          {"pos": "coin_g", "texte": "coin profond"}
+        ]
+      }
+    }
+  ],
+  "i22-e4": [
+    {
+      "legende": "À 5 contre 4 face au dispositif 3-1, les deux gardes renversent vite puis servent le coin droit pendant que l'intérieur plonge côté ballon pour créer un surnombre bas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [38, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [67, 33]},
+          {"id": "D3", "pos": [33, 33]},
+          {"id": "D4", "pos": [50, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "5", "vers": [67, 11]}
+        ],
+        "etiquettes": [
+          {"pos": [67, 11], "texte": "surcharge 2c1"}
+        ]
+      }
+    },
+    {
+      "legende": "Fixé par le coin droit et l'intérieur, l'unique défenseur bas cède un panier facile dessous ou un tir ouvert au coin pendant que le coin opposé charge au rebond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g"},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "coin_d", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [67, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [57, 36]},
+          {"id": "D2", "pos": [75, 29]},
+          {"id": "D3", "pos": [39, 30]},
+          {"id": "D4", "pos": [60, 15]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "5"},
+          {"type": "coupe", "de": "4", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "rebond opposé"}
+        ]
+      }
+    }
+  ],
+  "i22-e5": [
+    {
+      "legende": "En 5 contre 5, si l'attaque identifie une zone 3-2 masquée, elle s'installe à deux gardes en tête puis surcharge le coin droit et la ligne de fond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_d", "balle": true},
+          {"id": "2", "pos": "pointe_g"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [66, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [68, 33]},
+          {"id": "D3", "pos": [32, 33]},
+          {"id": "D4", "pos": [60, 16]},
+          {"id": "D5", "pos": [40, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "passe", "de": "3", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 47], "texte": "3-2 : 2 gardes"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense révèle une 1-3-1, l'ailier évite la trappe sur l'aile et trouve aussitôt le relais au coude opposé ou la passe sautée au coin profond opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "pointe_g"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [67, 41]},
+          {"id": "D2", "pos": [72, 33]},
+          {"id": "D3", "pos": [50, 29]},
+          {"id": "D4", "pos": [32, 29]},
+          {"id": "D5", "pos": [53, 13]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "1-3-1 : coude"}
+        ]
+      }
+    }
+  ],
+  "i22-e6": [
+    {
+      "legende": "Match à thème 5 contre 5, mi-temps 1 contre la 3-2 : les deux gardes renversent vite en tête pour servir le coin droit pendant que le coin opposé attaque le rebond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [66, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [68, 33]},
+          {"id": "D3", "pos": [32, 33]},
+          {"id": "D4", "pos": [60, 16]},
+          {"id": "D5", "pos": [40, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "3-2 : coin +2"}
+        ]
+      }
+    },
+    {
+      "legende": "En mi-temps 2 contre la 1-3-1, l'aile refuse la trappe près de la touche et déclenche immédiatement le relais au coude opposé ou la passe sautée au coin profond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "pointe_g"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [67, 41]},
+          {"id": "D2", "pos": [72, 33]},
+          {"id": "D3", "pos": [50, 29]},
+          {"id": "D4", "pos": [32, 29]},
+          {"id": "D5", "pos": [53, 13]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "1-3-1 : coin +2"}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "i09-e1": [
+    {
+      "legende": "Sans défenseur, le premier poseur traverse du bloc gauche devant le plot pour bloquer le défenseur virtuel, puis le coupeur feinte ligne de fond et rase son épaule pour recevoir au poste bas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": [14, 43]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [57, 17]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g", "via": [[68, 12], [52, 22]]},
+          {"type": "passe", "de": "1", "vers": "bloc_g"}
+        ],
+        "etiquettes": [
+          {"pos": [61, 12], "texte": "plot défenseur"},
+          {"pos": [14, 49], "texte": "file attente"}
+        ]
+      }
+    },
+    {
+      "legende": "Enchaînement screen-the-screener : le premier poseur quitte aussitôt la raquette derrière l'écran du joueur au coude droit pour sortir à l'aile droite et recevoir le renversement.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [57, 17]},
+          {"id": "3", "pos": "bloc_g"},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": [14, 43]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [65, 28]},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [69, 24]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [69, 32], "texte": "remontée coude"}
+        ]
+      }
+    }
+  ],
+  "i09-e2": [
+    {
+      "legende": "À 3 attaquants contre 2 défenseurs, le passeur à l'aile gauche n'est pas défendu tandis que le poseur traverse pour poser le cross screen immobile sur le défenseur du coupeur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [41, 22]},
+          {"id": "D3", "pos": [59, 17]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 18]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g", "via": [50, 22]}
+        ],
+        "etiquettes": [
+          {"pos": [56, 23], "texte": "écran immobile"}
+        ]
+      }
+    },
+    {
+      "legende": "Le coupeur ancre son défenseur dans son dos en post seal au bloc gauche, le poseur quitte immédiatement la peinture et le passeur se décale en dribble pour servir dedans.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [56, 18]},
+          {"id": "3", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [54, 24]},
+          {"id": "D3", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [21, 30]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 12], "texte": "post seal"}
+        ]
+      }
+    }
+  ],
+  "i09-e3": [
+    {
+      "legende": "En 4 contre 4, l'arrière traverse pour le cross screen sur le défenseur du pivot pendant que l'ailier fort descend du coude droit préparer l'écran au coude.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [41, 22]},
+          {"id": "D3", "pos": [59, 17]},
+          {"id": "D4", "pos": [61, 29]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 18]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g", "via": [50, 22]},
+          {"type": "ecran", "de": "4", "vers": [65, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [67, 34], "texte": "2e écran"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur du premier poseur restant en aide dans la peinture devant le pivot, l'arrière remonte derrière l'écran au coude et reçoit le renversement rapide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [56, 18]},
+          {"id": "3", "pos": "bloc_g"},
+          {"id": "4", "pos": [65, 28]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [46, 24]},
+          {"id": "D3", "pos": [43, 15]},
+          {"id": "D4", "pos": [60, 24]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [69, 25]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [46, 29], "texte": "aide peinture"}
+        ]
+      }
+    }
+  ],
+  "i09-e4": [
+    {
+      "legende": "En 3 contre 3 avec plots repères aux deux coudes, le joueur au bloc gauche traverse pour poser le cross screen sur le défenseur du joueur au bloc droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [41, 22]},
+          {"id": "D3", "pos": [59, 17]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 18]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g", "via": [50, 22]}
+        ],
+        "etiquettes": [
+          {"pos": [35, 39], "texte": "plot coude"},
+          {"pos": [65, 39], "texte": "plot coude"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur switch au contact, le coupeur verrouille le plus petit défenseur au bloc gauche, le poseur remonte au coude opposé et le porteur décale vers le coin pour passer dedans.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [56, 18]},
+          {"id": "3", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [25, 35]},
+          {"id": "D2", "pos": [42, 15]},
+          {"id": "D3", "pos": [56, 24]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "coude_d"},
+          {"type": "dribble", "de": "1", "vers": [17, 22]},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [40, 10], "texte": "mismatch scellé"}
+        ]
+      }
+    }
+  ],
+  "i09-e5": [
+    {
+      "legende": "Cycle 1 en 4 contre 4 : le ballon à l'aile gauche déclenche le cross screen puis la remontée derrière l'écran au coude droit jusqu'au renversement à l'aile opposée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [41, 22]},
+          {"id": "D3", "pos": [59, 17]},
+          {"id": "D4", "pos": [61, 29]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 18]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g"},
+          {"type": "ecran", "de": "4", "vers": [65, 28]},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [69, 25]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 39], "texte": "cycle 1"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans tir ouvert après le renversement, le cycle miroir repart aussitôt : cross screen du bloc droit vers le bloc gauche et remontée vers l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_g"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "bloc_g"},
+          {"id": "4", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [39, 29]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [41, 17]},
+          {"id": "D4", "pos": [59, 22]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [44, 18]},
+          {"type": "coupe", "de": "3", "vers": "bloc_d"},
+          {"type": "ecran", "de": "1", "vers": [35, 28]},
+          {"type": "coupe", "de": "4", "vers": "aile_g", "via": [31, 25]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 39], "texte": "cycle miroir"}
+        ]
+      }
+    }
+  ],
+  "i09-e6": [
+    {
+      "legende": "En match 5 contre 5 à thème, l'attaque installe le passeur à l'aile gauche, un écarteur dans le coin opposé et lance l'enchaînement cross screen plus écran au coude.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [41, 22]},
+          {"id": "D3", "pos": [59, 17]},
+          {"id": "D4", "pos": [61, 29]},
+          {"id": "D5", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 18]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g"},
+          {"type": "ecran", "de": "4", "vers": [65, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [80, 12], "texte": "coin écarté"}
+        ]
+      }
+    },
+    {
+      "legende": "Le pivot verrouillant au poste bas pendant que la défense aide dans la raquette, le passeur renverse vers le premier poseur remonté derrière l'arc pour un tir à quatre points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [56, 18]},
+          {"id": "3", "pos": "bloc_g"},
+          {"id": "4", "pos": [65, 28]},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [46, 24]},
+          {"id": "D3", "pos": [42, 15]},
+          {"id": "D4", "pos": [60, 25]},
+          {"id": "D5", "pos": [76, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [72, 46], "via": [69, 25]},
+          {"type": "passe", "de": "1", "vers": [72, 46]}
+        ],
+        "etiquettes": [
+          {"pos": [72, 51], "texte": "tir 4 pts"}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "p05-e1": [
+    {
+      "legende": "Option 1 en Horns sans défenseur avec plots aux repères : 5 monte poser l'écran pour 1 qui attaque l'axe, 5 roule au cercle, 4 s'écarte et les deux coins restent immobiles derrière leurs plots.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [56, 48]},
+          {"type": "dribble", "de": "1", "vers": [60, 34]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "coupe", "de": "4", "vers": [35, 52]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "ancrage plot"},
+          {"pos": "coin_g", "texte": "ancrage plot"},
+          {"pos": [56, 53], "texte": "pick and roll"}
+        ]
+      }
+    },
+    {
+      "legende": "Option 2 (Horns Twist) : 1 prend l'écran de 5 à droite, freine puis utilise le re-écran de 4 vers la gauche tandis que 5 plonge fort au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 48], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": [54, 44]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [48, 46]},
+          {"type": "dribble", "de": "1", "vers": [38, 34]},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [48, 53], "texte": "Horns Twist"}
+        ]
+      }
+    },
+    {
+      "legende": "Option 3 (jeu au coude) : 1 passe à 5 au coude droit ; 2 feinte de monter vers l'aile puis coupe sec dans le dos le long de la ligne de fond pour finir en lay-up.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "coupe", "de": "2", "vers": "cercle", "via": [[88, 26]]},
+          {"type": "passe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe ligne fond"}
+        ]
+      }
+    }
+  ],
+  "p05-e2": [
+    {
+      "legende": "En 2 contre 2 côté droit avec passeur fixe au sommet, 1 sert 2 au coude ; D2 monte bloquer l'aile et 3 coupe aussitôt dans son dos ligne de fond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [59, 25]},
+          {"id": "D2", "pos": [85, 25]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "passe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [85, 31], "texte": "défense haute"},
+          {"pos": "cercle", "texte": "coupe fond +2"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur du coin reste bas dans la peinture, l'attaquant au coude attaque en dribble vers lui pour jouer un main-à-main (DHO) ou servir le tir ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "coude_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [59, 24]},
+          {"id": "D2", "pos": [74, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [83, 24]},
+          {"type": "coupe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [83, 30], "texte": "DHO au coude"}
+        ]
+      }
+    }
+  ],
+  "p05-e3": [
+    {
+      "legende": "Scénario 1 : sur le pick and roll haut en Horns, D3 quitte le coin gauche pour faire le tag sur le rouleur ; le porteur fixe et ressort vers 3 resté ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": [56, 48]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 46]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [44, 18]},
+          {"id": "D4", "pos": [38, 28]},
+          {"id": "D5", "pos": [54, 38]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [60, 32]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [44, 23], "texte": "tag du coin"},
+          {"pos": "coin_g", "texte": "tir ouvert"}
+        ]
+      }
+    },
+    {
+      "legende": "Scénario 2 : les deux défenseurs des coins restent collés aux shooteurs ; sans aucune aide en bas, le porteur sert directement le rouleur vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": [56, 48]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 46]},
+          {"id": "D2", "pos": [81, 16]},
+          {"id": "D3", "pos": [19, 16]},
+          {"id": "D4", "pos": [38, 28]},
+          {"id": "D5", "pos": [54, 38]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [60, 32]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "rouleur libre"}
+        ]
+      }
+    }
+  ],
+  "p05-e4": [
+    {
+      "legende": "En 4 contre 4 Horns Twist, 2 reste strictement ancré dans le coin délimité par des plots pendant que 5 pose le premier écran haut et que 4 prépare le re-écran.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [40, 27]},
+          {"id": "D4", "pos": [58, 36]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [56, 48]},
+          {"type": "dribble", "de": "1", "vers": [60, 44]},
+          {"type": "ecran", "de": "4", "vers": [47, 45]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "zone plot coin"},
+          {"pos": [47, 51], "texte": "re-écran Twist"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur le re-écran de 4, 5 plonge fort au cercle pour aspirer l'aide ; 1 lit entre la passe au rouleur et la ressortie vers le shooteur ancré au coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 44], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "4", "pos": [47, 45]},
+          {"id": "5", "pos": [55, 36]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 39]},
+          {"id": "D2", "pos": [72, 18]},
+          {"id": "D3", "pos": [45, 38]},
+          {"id": "D4", "pos": [53, 28]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 30]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 25], "texte": "Twist +2 pts"}
+        ]
+      }
+    }
+  ],
+  "p05-e5": [
+    {
+      "legende": "En 5 contre 5 Horns, le défenseur sur porteur ferme le côté droit : le meneur lit ses appuis et appelle l'écran de 4 au coude gauche pour attaquer l'espace libre.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 48]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [42, 30]},
+          {"id": "D5", "pos": [59, 30]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [44, 48]},
+          {"type": "dribble", "de": "1", "vers": [36, 32]},
+          {"type": "coupe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [54, 54], "texte": "lire appuis D1"}
+        ]
+      }
+    },
+    {
+      "legende": "Si les deux coudes sont pressés en haut, le meneur enchaîne sur un Horns Twist ou pique vers un coude pour déclencher la coupe ligne de fond d'un coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [83, 22]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [40, 35]},
+          {"id": "D5", "pos": [61, 35]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "lecture 16 s"}
+        ]
+      }
+    }
+  ],
+  "p05-e6": [
+    {
+      "legende": "En match à thème 5 contre 5, dès que la défense est repliée, l'attaque se place en deux secondes en 1-4 Horns avec deux intérieurs aux coudes et deux coins ancrés.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [40, 29]},
+          {"id": "D5", "pos": [60, 29]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [56, 48]},
+          {"type": "dribble", "de": "1", "vers": [62, 34]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "set 1-4 Horns"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur et ses partenaires enchaînent pick and roll, re-écran Twist ou jeu au coude avec coupe ligne de fond pour décrocher les paniers bonifiés.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 44], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": [54, 38]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [55, 39]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [42, 18]},
+          {"id": "D4", "pos": [44, 35]},
+          {"id": "D5", "pos": [54, 29]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [47, 45]},
+          {"type": "dribble", "de": "1", "vers": [38, 30]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "bonus Horns +2"}
+        ]
+      }
+    }
+  ]
+}

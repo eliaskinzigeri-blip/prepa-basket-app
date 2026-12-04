@@ -148,7 +148,7 @@
           { "type": "coupe", "de": "D4", "vers": [48, 20] }
         ],
         "etiquettes": [
-          { "pos": [46, 14], "texte": "Aide ! Coupe !" }
+          { "pos": [46, 14], "texte": "Aide et coupe" }
         ]
       }
     }
@@ -196,7 +196,7 @@
           { "type": "coupe", "de": "D2", "vers": [73, 37] }
         ],
         "etiquettes": [
-          { "pos": [74, 44], "texte": "Tir ! Rebond !" }
+          { "pos": [74, 44], "texte": "Tir ! Rebond" }
         ]
       }
     }
@@ -310,7 +310,7 @@
           { "type": "coupe", "de": "D4", "vers": [50, 21] }
         ],
         "etiquettes": [
-          { "pos": [50, 15], "texte": "Aide ! Tir !" }
+          { "pos": [50, 15], "texte": "Aide et tir" }
         ]
       }
     }

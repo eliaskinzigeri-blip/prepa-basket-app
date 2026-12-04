@@ -108,7 +108,7 @@
           { "type": "coupe", "de": "3", "vers": [54, 17] }
         ],
         "etiquettes": [
-          { "pos": [20, 47], "texte": "Tir 3 pts !" },
+          { "pos": [20, 47], "texte": "Tir 3 pts" },
           { "pos": [86, 62], "texte": "plot relance" }
         ]
       }
@@ -230,7 +230,7 @@
           { "type": "passe", "de": "D4", "vers": [86, 78] }
         ],
         "etiquettes": [
-          { "pos": [76, 52], "texte": "relance < 3 s" }
+          { "pos": [76, 52], "texte": "relance <3s" }
         ]
       }
     }
@@ -286,7 +286,7 @@
           { "type": "passe", "de": "D5", "vers": [86, 58] }
         ],
         "etiquettes": [
-          { "pos": [74, 40], "texte": "relance < 2 s" }
+          { "pos": [74, 40], "texte": "relance <2s" }
         ]
       }
     }

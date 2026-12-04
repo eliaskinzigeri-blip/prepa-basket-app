@@ -1,0 +1,307 @@
+{
+  "i28-e1": [
+    {
+      "legende": "Sans défense, le porteur feinte vers la touche, se démarque dans l'axe face au terrain puis enchaîne les changements de rythme au plot d'hésitation loin des coins pièges.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 84], "balle": true},
+          {"id": "2", "pos": [42, 76]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [50, 70]},
+          {"type": "passe", "de": "1", "vers": [50, 70]},
+          {"type": "dribble", "de": "2", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [14, 80], "texte": "coin piège"},
+          {"pos": [86, 80], "texte": "coin piège"},
+          {"pos": [50, 62], "texte": "plot hésitation"}
+        ]
+      }
+    },
+    {
+      "legende": "Franchie la ligne médiane sous 6 secondes, le porteur s'arrête au sommet, annonce fort le numéro du système et délivre une passe tendue vers l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 74]},
+          {"id": "2", "pos": "sommet", "balle": true},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "annonce vocale"}
+        ]
+      }
+    }
+  ],
+  "i28-e2": [
+    {
+      "legende": "En 2 contre 2 en zone arrière, le porteur d'intérim se démarque dans l'axe pour recevoir du remettant qui entre aussitôt sur le terrain en soutien.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 16]},
+          {"id": "D2", "pos": [68, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [72, 24]},
+          {"type": "passe", "de": "1", "vers": [72, 24]},
+          {"type": "coupe", "de": "1", "vers": [54, 14]}
+        ],
+        "etiquettes": [
+          {"pos": "bas", "texte": "médiane < 8 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque D2 oriente le porteur vers la touche, celui-ci protège la balle et utilise la passe d'appui en retrait au soutien pour franchir entièrement la médiane.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [52, 24]},
+          {"id": "2", "pos": [75, 34], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 30]},
+          {"id": "D2", "pos": [74, 41]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"},
+          {"type": "dribble", "de": "1", "vers": [50, 78]}
+        ],
+        "etiquettes": [
+          {"pos": "bas", "texte": "2 pieds > ligne"}
+        ]
+      }
+    }
+  ],
+  "i28-e3": [
+    {
+      "legende": "À l'arrivée au sommet en 5 contre 5, le meneur d'intérim repère deux partenaires volontairement collés à droite et les replace aussitôt à la voix avant de lancer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [80, 38]},
+          {"id": "3", "pos": [77, 28]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [71, 25]},
+          {"id": "D4", "pos": [42, 28]},
+          {"id": "D5", "pos": [58, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "coupe", "de": "4", "vers": [50, 29]}
+        ],
+        "etiquettes": [
+          {"pos": [80, 43], "texte": "2 joueurs collés"},
+          {"pos": "sommet", "texte": "replace à la voix"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois l'espacement rétabli (coin opposé ouvert et poste haut en place), le meneur d'intérim déclenche la première passe vers l'aile libérée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [50, 29]},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [50, 22]},
+          {"id": "D5", "pos": [58, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "espace libéré"}
+        ]
+      }
+    }
+  ],
+  "i28-e4": [
+    {
+      "legende": "Sur le scénario A (+6 points), le meneur d'intérim calme le jeu au sommet et impose au moins trois passes sûres d'une aile à l'autre avant la douzième seconde.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "calme : 3 passes"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur le scénario B (adversaire dans la pénalité), le porteur appelle le pivot en écran porteur et attaque droit dans l'axe vers la raquette pour provoquer la faute.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [54, 48]},
+          {"type": "dribble", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "pénalité : contact"}
+        ]
+      }
+    }
+  ],
+  "i28-e5": [
+    {
+      "legende": "En 5 contre 5 sans meneur titulaire, les deux meneurs habituels sprintent directement vers les coins offensifs pendant que les autres joueurs assurent la remise et les 8 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": [84, 52]},
+          {"id": "5", "pos": [16, 52]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 16]},
+          {"id": "D2", "pos": [68, 22]},
+          {"id": "D3", "pos": [32, 22]},
+          {"id": "D4", "pos": [76, 52]},
+          {"id": "D5", "pos": [24, 52]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [52, 16]},
+          {"type": "coupe", "de": "4", "vers": [86, 82]},
+          {"type": "coupe", "de": "5", "vers": [14, 82]}
+        ],
+        "etiquettes": [
+          {"pos": [86, 82], "texte": "meneur au coin"},
+          {"pos": "bas", "texte": "médiane < 8 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Arrivé en zone avant, le porteur d'intérim annonce l'action au sommet et sert l'ancien meneur démarqué dans le coin droit pour un tir ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "sommet", "balle": true},
+          {"id": "3", "pos": [54, 24]},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [30, 35]},
+          {"id": "D2", "pos": [50, 47]},
+          {"id": "D3", "pos": [52, 20]},
+          {"id": "D4", "pos": [72, 21]},
+          {"id": "D5", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "meneur d'intérim"},
+          {"pos": "coin_d", "texte": "tir bonus +2"}
+        ]
+      }
+    }
+  ],
+  "i28-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : avec interdiction de monter la balle deux fois de suite, un nouveau porteur franchit sous 6 secondes, annonce le jeu et lance l'attaque.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "sommet", "balle": true},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [28, 36]},
+          {"id": "D2", "pos": [50, 47]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [54, 42]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "annonce < 6 s"}
+        ]
+      }
+    },
+    {
+      "legende": "En fin de quart-temps sur consigne de tempo calme, le meneur du moment fait vivre le ballon sur trois passes minimum avant de sanctionner au coin ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [31, 34]},
+          {"id": "D2", "pos": [50, 45]},
+          {"id": "D3", "pos": [75, 39]},
+          {"id": "D4", "pos": [25, 19]},
+          {"id": "D5", "pos": [57, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "1"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "tempo maîtrisé"}
+        ]
+      }
+    }
+  ]
+}

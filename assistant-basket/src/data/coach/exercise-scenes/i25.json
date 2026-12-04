@@ -1,0 +1,311 @@
+{
+  "i25-e1": [
+    {
+      "legende": "Sans défense, les quatre joueurs sur le terrain rejoignent les plots du carré Box en moins de cinq secondes ; au signal de 3 en touche, 5 pose l'écran pour 2 (option A) tandis que 4 court en leurre à l'opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_g"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": [94, 30], "balle": true},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [57, 19]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "4", "vers": "aile_g"},
+          {"type": "passe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [94, 35], "texte": "plot touche"},
+          {"pos": "coude_g", "texte": "plots Box"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur l'annonce « Fermé ! » du coach, le poseur 5 renonce à l'option A, plonge aussitôt vers le cercle (option B en slip) et reçoit la passe du remettant 3 qui entre ensuite en jeu.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [78, 34]},
+          {"id": "3", "pos": [94, 30], "balle": true},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": [63, 21]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": [78, 28]}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "option B slip"}
+        ]
+      }
+    }
+  ],
+  "i25-e2": [
+    {
+      "legende": "En 3 contre 3 avec un passeur neutre au sommet, le joueur du coin droit sprinte à fond autour du poseur au coude en rôle de leurre tandis que le partenaire opposé coupe au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [56, 28]},
+          {"id": "D3", "pos": [78, 18]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [74, 24]},
+          {"type": "coupe", "de": "3", "vers": "aile_d"},
+          {"type": "coupe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "leurre 100 %"}
+        ]
+      }
+    },
+    {
+      "legende": "Parce que le leurre a emmené D3 au large à pleine vitesse, le passeur au sommet lit l'espace ouvert et sert directement la coupe intérieure au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "cercle"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [55, 25]},
+          {"id": "D3", "pos": [72, 34]},
+          {"id": "D4", "pos": [35, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe libre +2"}
+        ]
+      }
+    }
+  ],
+  "i25-e3": [
+    {
+      "legende": "Depuis la formation Box avec remise en jeu ligne de touche, 5 pose l'écran pour le shooteur 2 qui sort vers l'aile droite en lisant les réactions de D2 et D5.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_g"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": [94, 30], "balle": true},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [39, 26]},
+          {"id": "D2", "pos": [39, 15]},
+          {"id": "D3", "pos": [88, 30]},
+          {"id": "D4", "pos": [58, 26]},
+          {"id": "D5", "pos": [58, 15]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [57, 19]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "4", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "lecture D2-D5"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque D2 et D5 sautent à deux pour verrouiller le shooteur, celui-ci continue large tandis que le poseur 5 glisse aussitôt en slip au cercle pour recevoir la passe de 3.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [94, 30], "balle": true},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": [63, 21]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [76, 37]},
+          {"id": "D3", "pos": [88, 30]},
+          {"id": "D4", "pos": [28, 34]},
+          {"id": "D5", "pos": [73, 31]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [75, 42], "texte": "2 sur tireur"},
+          {"pos": "cercle", "texte": "slip immédiat"}
+        ]
+      }
+    }
+  ],
+  "i25-e4": [
+    {
+      "legende": "En 4 contre 4 en Horns réduit depuis la touche sous 8 secondes, le remettant passe au coude droit puis entre immédiatement sur le terrain dans le dos de son défenseur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [88, 30]},
+          {"id": "D2", "pos": [56, 28]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [42, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [72, 22]}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "chrono 8 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Si D1 fixe le ballon, le porteur au coude sert en remise-et-va le remettant lancé vers le cercle ou ressort à trois points pour un tir direct sans dribble à 3 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [72, 22]},
+          {"id": "2", "pos": "coude_d", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [82, 29]},
+          {"id": "D2", "pos": [57, 25]},
+          {"id": "D3", "pos": [25, 19]},
+          {"id": "D4", "pos": [44, 27]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "remise-et-va +2"}
+        ]
+      }
+    }
+  ],
+  "i25-e5": [
+    {
+      "legende": "En 5 contre 5 après mini temps mort de 15 secondes, l'attaque se place en Horns en moins de 5 secondes et annonce à voix haute la défense surprise observée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [88, 30]},
+          {"id": "D2", "pos": [76, 18]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [42, 28]},
+          {"id": "D5", "pos": [58, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "coupe", "de": "1", "vers": [72, 24]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "annonce défense"}
+        ]
+      }
+    },
+    {
+      "legende": "Face à une zone 2-3 identifiée, l'équipe renonce aux écrans classiques : le 2 glisse au coin court et le porteur au coude fixe les intervalles pour servir dessous ou au poste haut.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [50, 28]},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [61, 31]},
+          {"id": "D2", "pos": [40, 31]},
+          {"id": "D3", "pos": [50, 14]},
+          {"id": "D4", "pos": [65, 18]},
+          {"id": "D5", "pos": [35, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [70, 12]},
+          {"type": "passe", "de": "5", "vers": [70, 12]},
+          {"type": "passe", "de": "5", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [70, 12], "texte": "coin court 2-3"}
+        ]
+      }
+    }
+  ],
+  "i25-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur temps mort à 14 secondes en zone avant, l'attaque s'installe en Box et déclenche l'option A vers l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_g"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": [94, 30], "balle": true},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [39, 26]},
+          {"id": "D2", "pos": [39, 15]},
+          {"id": "D3", "pos": [88, 30]},
+          {"id": "D4", "pos": [58, 26]},
+          {"id": "D5", "pos": [58, 15]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [57, 19]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "passe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "ATO 14 s"}
+        ]
+      }
+    },
+    {
+      "legende": "En scénario money time à 3 secondes restantes, le receveur à l'aile oriente ses appuis avant la passe et déclenche un tir direct sans aucun dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [94, 30], "balle": true},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": [63, 22]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [70, 34]},
+          {"id": "D3", "pos": [88, 30]},
+          {"id": "D4", "pos": [29, 34]},
+          {"id": "D5", "pos": [59, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "3 s : zéro dribble"}
+        ]
+      }
+    }
+  ]
+}

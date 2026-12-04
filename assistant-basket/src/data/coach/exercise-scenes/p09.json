@@ -1,0 +1,329 @@
+{
+  "p09-e1": [
+    {
+      "legende": "Trio central sans défenseur avec plots aux repères (sommet, coudes et plot D5 en drop) : 5 monte poser l'écran porteur pour 1 puis plonge au cercle en longeant le plot D5.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [55, 49]},
+          {"type": "dribble", "de": "1", "vers": [60, 36]},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 22], "texte": "plot D5 drop"},
+          {"pos": "sommet", "texte": "plot sommet"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que 1 dépasse 5, 2 bloque le dos du plot D5 pendant une seconde puis explose en pop à 3 points ; 1 lit entre le lob au cercle et le pop.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 36], "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "5", "pos": [54, 34]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [50, 27]},
+          {"type": "coupe", "de": "2", "vers": [35, 52]},
+          {"type": "passe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": [35, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 22], "texte": "écran dos D5"},
+          {"pos": [35, 57], "texte": "pop 3 pts"}
+        ]
+      }
+    }
+  ],
+  "p09-e2": [
+    {
+      "legende": "En 3c2 dans l'axe, 1 attaque l'écran du 5 pendant que D5 recule en drop protéger le cercle ; 2 vient bloquer D5 dans son dos puis s'écarte à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D5", "pos": [50, 24]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [55, 49]},
+          {"type": "dribble", "de": "1", "vers": [60, 35]},
+          {"type": "ecran", "de": "2", "vers": [50, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 19], "texte": "D5 en drop"}
+        ]
+      }
+    },
+    {
+      "legende": "Le 5 roule franc vers le cercle et le 2 explose en pop derrière l'arc : 1 lit l'ouverture entre le lob au 5, le tir du 2 ou la finition directe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 35], "balle": true},
+          {"id": "2", "pos": [50, 28]},
+          {"id": "5", "pos": [54, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 39]},
+          {"id": "D5", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": [35, 52]},
+          {"type": "passe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": [35, 52]}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "lob +3 pts"},
+          {"pos": [35, 57], "texte": "pop +3 pts"}
+        ]
+      }
+    }
+  ],
+  "p09-e3": [
+    {
+      "legende": "Lecture 1 (drop) en 3c3 Spain : 2 bloque D5 dans le dos puis explose en pop ; 1 lit D2 pour choisir entre le lob au 5 au cercle et la passe au pop.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 35], "balle": true},
+          {"id": "2", "pos": [50, 28]},
+          {"id": "5", "pos": [54, 35]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 40]},
+          {"id": "D2", "pos": [44, 34]},
+          {"id": "D5", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": [32, 52]},
+          {"type": "passe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": [32, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 39], "texte": "lire D2"}
+        ]
+      }
+    },
+    {
+      "legende": "Lecture 2 (switch) : D2 et D5 échangent sur l'écran dans le dos ; 5 verrouille aussitôt son petit défenseur D2 dans la raquette pour recevoir le ballon.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [62, 34], "balle": true},
+          {"id": "2", "pos": [40, 44]},
+          {"id": "5", "pos": [50, 20]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 39]},
+          {"id": "D2", "pos": [50, 15]},
+          {"id": "D5", "pos": [44, 36]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 10], "texte": "switch = mismatch"}
+        ]
+      }
+    },
+    {
+      "legende": "Lecture 3 (blitz) : la défense piège le porteur haut ; 5 s'arrête aux lancers francs en short roll pour recevoir de 1 et servir 2 ouvert derrière l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [64, 46], "balle": true},
+          {"id": "2", "pos": [32, 52]},
+          {"id": "5", "pos": [55, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [61, 41]},
+          {"id": "D2", "pos": [36, 40]},
+          {"id": "D5", "pos": [66, 41]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "raquette"},
+          {"type": "passe", "de": "1", "vers": "raquette"},
+          {"type": "passe", "de": "5", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "short roll"}
+        ]
+      }
+    }
+  ],
+  "p09-e4": [
+    {
+      "legende": "En 4c4 Spain + 1 coin, le quatrième joueur reste strictement collé au plot du coin droit pendant que le trio central lance l'écran porteur et l'écran dans le dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [40, 32]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [50, 23]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [55, 49]},
+          {"type": "dribble", "de": "1", "vers": [60, 35]},
+          {"type": "ecran", "de": "2", "vers": [50, 28]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "plot coin ancré"}
+        ]
+      }
+    },
+    {
+      "legende": "D4 quitte le coin pour aider sur le rouleur dans la raquette : le porteur ou le 5 en short roll renverse immédiatement vers 4 resté ouvert à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 35], "balle": true},
+          {"id": "2", "pos": [35, 52]},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [52, 26]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 39]},
+          {"id": "D2", "pos": [38, 42]},
+          {"id": "D4", "pos": [62, 18]},
+          {"id": "D5", "pos": [50, 21]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [62, 13], "texte": "aide de D4"},
+          {"pos": "coin_d", "texte": "renversement +4"}
+        ]
+      }
+    }
+  ],
+  "p09-e5": [
+    {
+      "legende": "En 5c5 Spain avec plots dans les deux coins, 3 et 4 restent ancrés pendant que 5 pose l'écran porteur au sommet et que 2 déclenche l'écran dans le dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [40, 32]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [50, 23]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [55, 49]},
+          {"type": "dribble", "de": "1", "vers": [60, 35]},
+          {"type": "ecran", "de": "2", "vers": [50, 28]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "coins ancrés"},
+          {"pos": "coin_d", "texte": "coins ancrés"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur garde son dribble vivant et lit dans l'ordre : finition ou lob au 5 au cercle, pop à 3 points du 2 ou renversement vers un coin si la défense aide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 35], "balle": true},
+          {"id": "2", "pos": [50, 28]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [54, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 39]},
+          {"id": "D2", "pos": [42, 34]},
+          {"id": "D3", "pos": [28, 18]},
+          {"id": "D4", "pos": [66, 18]},
+          {"id": "D5", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": [35, 52]},
+          {"type": "passe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [66, 13], "texte": "lob, pop, coin"}
+        ]
+      }
+    }
+  ],
+  "p09-e6": [
+    {
+      "legende": "En match à thème 5c5, sur attaque placée l'équipe appelle « Spain ! » : les deux coins se verrouillent derrière l'arc pour lancer l'écran porteur et l'écran dans le dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [40, 32]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [50, 23]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [55, 49]},
+          {"type": "dribble", "de": "1", "vers": [60, 35]},
+          {"type": "ecran", "de": "2", "vers": [50, 28]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "appel Spain !"}
+        ]
+      }
+    },
+    {
+      "legende": "Le trio punit la couverture adverse par lob au rouleur, pop à 3 points, short roll ou renversement au coin pendant que le sommet équilibre le repli défensif.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 35], "balle": true},
+          {"id": "2", "pos": [35, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [54, 30]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 39]},
+          {"id": "D2", "pos": [40, 44]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [64, 18]},
+          {"id": "D5", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "bonus Spain +2"},
+          {"pos": [35, 58], "texte": "repli équilibré"}
+        ]
+      }
+    }
+  ]
+}

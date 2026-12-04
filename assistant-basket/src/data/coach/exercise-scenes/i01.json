@@ -1,0 +1,293 @@
+{
+  "i01-e1": [
+    {
+      "legende": "Dans l'atelier, le porteur est en haut avec le ballon entre le plot de départ et le défenseur passif, tandis que le poseur monte à hauteur du lancer franc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [44, 47]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 62], "texte": "plot départ"},
+          {"pos": [54, 42], "texte": "défenseur passif"},
+          {"pos": [36, 18], "texte": "plot arrivée"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur fixe d'un pas opposé, attend l'arrêt complet du poseur, passe épaule contre hanche et accélère vers le panier pour finir en lay-up.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 17], "via": [43, 44]}
+        ],
+        "etiquettes": [
+          {"pos": [41, 51], "texte": "épaule contre hanche"},
+          {"pos": [36, 12], "texte": "plot arrivée"}
+        ]
+      }
+    }
+  ],
+  "i01-e2": [
+    {
+      "legende": "En 3c3, le porteur est au sommet, le poseur arrive pour poser l'écran et l'écarteur reste dans le coin au-delà du plot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [38, 34]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [44, 47]}
+        ],
+        "etiquettes": [
+          {"pos": [82, 26], "texte": "plot écarteur"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur du porteur passe dessus : le porteur lit la défense, prend l'angle vers le cercle en dribble tandis que l'écarteur reste loin du ballon.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 50]},
+          {"id": "D2", "pos": [40, 38]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [41, 18], "via": [43, 43]}
+        ],
+        "etiquettes": [
+          {"pos": [55, 53], "texte": "dessus = attaque"},
+          {"pos": [82, 26], "texte": "plot écarteur"}
+        ]
+      }
+    }
+  ],
+  "i01-e3": [
+    {
+      "legende": "En 4c4, le porteur en haut utilise l'écran du poseur à hauteur du lancer franc pendant que les deux écarteurs occupent les coins.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 42]},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [44, 34]},
+          {"id": "D3", "pos": [75, 20]},
+          {"id": "D4", "pos": [25, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [46, 26], "via": [42, 40]}
+        ],
+        "etiquettes": [
+          {"pos": [40, 46], "texte": "écran porteur"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur du coin droit vient aider dans la raquette : le porteur voit l'aide et ressort immédiatement vers l'écarteur libre prêt à tirer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [46, 26], "balle": true},
+          {"id": "2", "pos": [42, 37]},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [46, 30]},
+          {"id": "D3", "pos": [58, 22]},
+          {"id": "D4", "pos": [27, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [61, 17], "texte": "aide désignée"}
+        ]
+      }
+    }
+  ],
+  "i01-e4": [
+    {
+      "legende": "En 4c4, le poseur vient poser un écran valide sur le porteur en haut pendant que les deux autres attaquants s'écartent sur une aile et le coin opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [38, 34]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [44, 47]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 52], "texte": "écran obligatoire"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur franchit l'écran en attaquant vers la raquette selon le choix de la défense, tandis que les partenaires gardent l'espacement.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 49]},
+          {"id": "D2", "pos": [42, 37]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [42, 24], "via": [42, 43]},
+          {"type": "coupe", "de": "2", "vers": [50, 22]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 44], "texte": "espacement"}
+        ]
+      }
+    }
+  ],
+  "i01-e5": [
+    {
+      "legende": "En 5c5, trois écarteurs se placent au-delà des plots sur les ailes et dans le coin pendant que le poseur monte poser l'écran au porteur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [38, 34]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [44, 47]}
+        ],
+        "etiquettes": [
+          {"pos": [76, 44], "texte": "plot 4 m"},
+          {"pos": [24, 44], "texte": "plot 4 m"},
+          {"pos": [82, 25], "texte": "plot 4 m"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur attaque après l'écran, le poseur roule vers le cercle main cible levée, puis le porteur ressort vers le coin sur l'aide défensive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 28], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [45, 43]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 36]},
+          {"id": "D2", "pos": [71, 35]},
+          {"id": "D3", "pos": [31, 33]},
+          {"id": "D4", "pos": [60, 22]},
+          {"id": "D5", "pos": [48, 25]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": [52, 17]},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [60, 16], "texte": "ressortie 3 pts"}
+        ]
+      }
+    }
+  ],
+  "i01-e6": [
+    {
+      "legende": "En match 5c5 à thème, l'attaque s'espace sur les ailes et les coins pour jouer un pick and roll propre en haut de raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [27, 37]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [62, 34]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [56, 47]}
+        ],
+        "etiquettes": [
+          {"pos": [56, 52], "texte": "écran = bonus"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur lit la défense sur l'écran, fixe la raquette en dribble puis ressort vers le tireur ouvert dans le coin pour maximiser les points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 28], "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [54, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 36]},
+          {"id": "D2", "pos": [30, 34]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [65, 22]},
+          {"id": "D5", "pos": [52, 24]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": [48, 17]},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [65, 16], "texte": "passe bonus"}
+        ]
+      }
+    }
+  ]
+}

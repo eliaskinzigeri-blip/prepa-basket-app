@@ -1,0 +1,303 @@
+{
+  "d28-e1": [
+    {
+      "legende": "Quatre plots sur le périmètre et un au bloc pour le pivot (4). À la montée, un extérieur s'arrête au sommet (rôle 1), un prend l'aile droite (rôle 2) et le troisième le coin gauche opposé (rôle 3).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 74], "balle": true },
+          { "id": "2", "pos": [68, 70] },
+          { "id": "3", "pos": [32, 70] },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": "sommet" },
+          { "type": "coupe", "de": "2", "vers": "aile_d" },
+          { "type": "coupe", "de": "3", "vers": "coin_g" }
+        ],
+        "etiquettes": [
+          { "pos": "sommet", "texte": "plot 1" },
+          { "pos": "aile_d", "texte": "plot 2" },
+          { "pos": "aile_g", "texte": "plot" },
+          { "pos": "coin_g", "texte": "plot 3" }
+        ]
+      }
+    },
+    {
+      "legende": "Au signal « Tournez ! », le poste 1 passe à l'aile droite puis coupe vers le coin opposé tandis que l'ancien poste 3 remonte au sommet pour enchaîner les rôles sans embouteillage.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "1", "vers": "coin_g", "via": [[44, 24]] },
+          { "type": "coupe", "de": "3", "vers": "sommet", "via": [[18, 42]] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "rotation 1-2-3" }
+        ]
+      }
+    }
+  ],
+  "d28-e2": [
+    {
+      "legende": "En 3 contre 3 zéro doublon, le joueur qui reçoit le ballon au départ (2) remonte au sommet en rôle 1 ; ses deux partenaires occupent aussitôt deux zones distinctes (aile droite et coin gauche).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [68, 66] },
+          { "id": "2", "pos": [50, 72], "balle": true },
+          { "id": "3", "pos": [32, 66] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [70, 42] },
+          { "id": "D2", "pos": [50, 48] },
+          { "id": "D3", "pos": [30, 36] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": "sommet" },
+          { "type": "coupe", "de": "1", "vers": "aile_d" },
+          { "type": "coupe", "de": "3", "vers": "coin_g" }
+        ],
+        "etiquettes": [
+          { "pos": "sommet", "texte": "plot zone" },
+          { "pos": "aile_d", "texte": "plot zone" },
+          { "pos": "aile_g", "texte": "plot zone" },
+          { "pos": "coin_g", "texte": "plot zone" }
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le porteur dribble vers l'aile droite, l'attaquant de cette aile coupe au cercle ou glisse au coin pendant que le côté faible remonte vers l'aile gauche pour éviter tout doublon.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d" },
+          { "id": "2", "pos": "sommet", "balle": true },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [72, 37] },
+          { "id": "D2", "pos": [50, 47] },
+          { "id": "D3", "pos": [34, 24] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": "aile_d" },
+          { "type": "coupe", "de": "1", "vers": [60, 18] },
+          { "type": "coupe", "de": "3", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "zéro doublon" }
+        ]
+      }
+    }
+  ],
+  "d28-e3": [
+    {
+      "legende": "Avec un pivot fixe au bloc droit (4), l'extérieur qui prend le sommet en combo guard (2) regarde d'abord son avantage intérieur pour servir le pivot démarqué pendant que les deux autres restent écartés.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d" },
+          { "id": "2", "pos": "sommet", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [72, 37] },
+          { "id": "D2", "pos": [50, 47] },
+          { "id": "D3", "pos": [36, 22] },
+          { "id": "D4", "pos": [56, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "priorité pivot" }
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque le ballon entre au bloc droit et que le défenseur côté faible vient en aide dans la raquette, le poste 3 côté faible coupe au cercle ou se prépare au tir en réception.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d" },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_d", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 37] },
+          { "id": "D2", "pos": [50, 42] },
+          { "id": "D3", "pos": [38, 20] },
+          { "id": "D4", "pos": [56, 20] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D3", "vers": [48, 19] },
+          { "type": "coupe", "de": "3", "vers": [40, 16] },
+          { "type": "passe", "de": "4", "vers": [40, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [34, 12], "texte": "coupe côté faible" }
+        ]
+      }
+    }
+  ],
+  "d28-e4": [
+    {
+      "legende": "En 4 contre 4 rôle 3-and-D, le jeu démarre à gauche pour placer l'ailier (3) côté faible dans le coin droit : dès que son défenseur regarde le ballon et aide, 3 coupe dans son dos le long de la ligne de fond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 45] },
+          { "id": "D2", "pos": [28, 37] },
+          { "id": "D3", "pos": [56, 20] },
+          { "id": "D4", "pos": [44, 21] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "3", "vers": [62, 14] },
+          { "type": "passe", "de": "2", "vers": [62, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [78, 10], "texte": "3-and-D côté faible" }
+        ]
+      }
+    },
+    {
+      "legende": "En phase défensive, lorsque l'attaque pénètre depuis l'aile gauche, le défenseur côté faible (D3) déjà placé un pied dans la raquette ferme tôt le couloir puis verrouille le rebond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 41] },
+          { "id": "D2", "pos": [28, 37] },
+          { "id": "D3", "pos": [54, 21] },
+          { "id": "D4", "pos": [44, 21] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [40, 24] },
+          { "type": "coupe", "de": "D3", "vers": [47, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [54, 14], "texte": "aide + rebond" }
+        ]
+      }
+    }
+  ],
+  "d28-e5": [
+    {
+      "legende": "Cinq à deux meneurs en 4 contre 4 : 1 prend le sommet, le second porteur s'écarte à l'aile droite (2) et le troisième extérieur glisse aussitôt en poste 3 côté faible pour couper ou rebonder.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [38, 22] },
+          { "id": "D4", "pos": [56, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "3", "vers": [38, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [26, 22], "texte": "glissé poste 3" }
+        ]
+      }
+    },
+    {
+      "legende": "Cinq sans meneur pur : un arrière (2) prend les commandes au sommet en combo guard, organise le jeu et délivre la passe décisive sur la coupe du partenaire côté faible.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d" },
+          { "id": "2", "pos": "sommet", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [72, 37] },
+          { "id": "D2", "pos": [50, 47] },
+          { "id": "D3", "pos": [38, 22] },
+          { "id": "D4", "pos": [56, 22] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": [44, 18] },
+          { "type": "passe", "de": "2", "vers": [44, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "combo guard" }
+        ]
+      }
+    }
+  ],
+  "d28-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 sans poste figé : un ailier habituel (3) monte la balle au sommet en poste 1 pendant que ses partenaires s'écartent aussitôt en 2 et en 3 sans doublon.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "coin_g" },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "sommet", "balle": true },
+          { "id": "4", "pos": "aile_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [36, 18] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [50, 47] },
+          { "id": "D4", "pos": [30, 36] },
+          { "id": "D5", "pos": [56, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "2" },
+          { "type": "coupe", "de": "1", "vers": [38, 15] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "postes 1-2-3 interchangeables" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la possession suivante, un autre extérieur (2) organise au sommet, pénètre pour fixer l'aide et sert le coéquipier glissé en poste 3 côté faible pour le tir ouvert ou le rebond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "coin_g" },
+          { "id": "2", "pos": "sommet", "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "aile_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [36, 18] },
+          { "id": "D2", "pos": [50, 47] },
+          { "id": "D3", "pos": [72, 37] },
+          { "id": "D4", "pos": [32, 34] },
+          { "id": "D5", "pos": [56, 22] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [54, 26] },
+          { "type": "passe", "de": "2", "vers": "1", "via": [[54, 26]] }
+        ],
+        "etiquettes": [
+          { "pos": [22, 10], "texte": "bonus poste 3" }
+        ]
+      }
+    }
+  ]
+}

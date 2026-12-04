@@ -1,0 +1,295 @@
+{
+  "p19-e1": [
+    {
+      "legende": "Atelier analytique avec un plot jaune au sommet figurant l'épaule du défenseur. Sur le ghost screen, le poseur sprinte jusqu'à un demi-mètre du plot puis fuit sans contact derrière l'arc pendant que le porteur attaque l'axe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": "aile_g", "via": [[54, 48]] },
+          { "type": "dribble", "de": "1", "vers": [48, 36] },
+          { "type": "passe", "de": "1", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [54, 46], "texte": "plot épaule" },
+          { "pos": [18, 34], "texte": "ghost screen" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur le décrochage en slip, le poseur approche à pleine vitesse, pivote tôt ses épaules avant le plot sans aucun contact et plonge dans la raquette pour recevoir la passe dans le tempo.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [50, 18], "via": [[56, 46]] },
+          { "type": "dribble", "de": "1", "vers": [60, 44] },
+          { "type": "passe", "de": "1", "vers": [50, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 12], "texte": "slip au cercle" }
+        ]
+      }
+    }
+  ],
+  "p19-e2": [
+    {
+      "legende": "En 2 contre 2 au sommet, les défenseurs annoncent Switch ou sortent haut en hedge. Le poseur lit leur hauteur et choisit entre décrocher en slip vers le cercle ou fuir en ghost screen derrière l'arc.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [66, 38] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [52, 20], "via": [[56, 46]] },
+          { "type": "passe", "de": "1", "vers": [52, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 48], "texte": "lire switch/hedge" }
+        ]
+      }
+    },
+    {
+      "legende": "Si les deux défenseurs suivent ou hésitent face au ghost screen à l'aile opposée, le porteur garde son dribble menaçant pour plonger tout droit dans l'axe ou servir le fantôme ouvert.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 52], "balle": true },
+          { "id": "2", "pos": [24, 42] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [42, 42] },
+          { "id": "D2", "pos": [34, 38] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [54, 18] },
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [20, 50], "texte": "fantôme ouvert" }
+        ]
+      }
+    }
+  ],
+  "p19-e3": [
+    {
+      "legende": "Situation à 3 contre 3 avec un tireur scotché dans le coin droit. Le poseur vend l'écran au sommet puis déclenche un slip vers le cercle : si le troisième défenseur aide, il ressort immédiatement vers le coin ouvert.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [62, 38] },
+          { "id": "D3", "pos": [74, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [54, 20], "via": [[56, 46]] },
+          { "type": "passe", "de": "1", "vers": [54, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [72, 26], "texte": "aide du coin" }
+        ]
+      }
+    },
+    {
+      "legende": "Quand les deux défenseurs du haut s'échangent bas, le poseur fuit en ghost screen à l'aile gauche pendant que le porteur fixe la raquette ou sert le fantôme ou le coin.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 50], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 38] },
+          { "id": "D2", "pos": [34, 34] },
+          { "id": "D3", "pos": [72, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [54, 26] },
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [18, 34], "texte": "fuite 3 pts" }
+        ]
+      }
+    }
+  ],
+  "p19-e4": [
+    {
+      "legende": "Jeu réduit à 4 contre 4 : deux joueurs occupent les coins pendant que l'arrière vient poser un faux écran au meneur puis fuit en ghost screen à 3 points face au pré-changement défensif.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [68, 38] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [78, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": "aile_g", "via": [[56, 48]] },
+          { "type": "dribble", "de": "1", "vers": [56, 36] },
+          { "type": "passe", "de": "1", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 32], "texte": "pre-switch" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le premier faux écran est contenu, le porteur renverse et le deuxième côté enchaîne aussitôt un décrochage en slip vers la raquette dès la sortie haute du défenseur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 42] },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [34, 34] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 34] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [38, 28] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "4", "vers": [48, 16], "via": [[28, 38]] },
+          { "type": "passe", "de": "2", "vers": [48, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [42, 22], "texte": "hedge = slip" }
+        ]
+      }
+    }
+  ],
+  "p19-e5": [
+    {
+      "legende": "À 5 contre 5, l'attaque lit dès le premier écran si la défense change tout ou sort haut en hedge. Ici le pivot vend l'écran au sommet puis plonge en slip dans le dos du changement pendant que les autres gardent les coins ouverts.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [60, 44] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [76, 18] },
+          { "id": "D5", "pos": [56, 38] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "5", "vers": [50, 18], "via": [[56, 48]] },
+          { "type": "passe", "de": "1", "vers": [50, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 30], "texte": "slip au dos" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le ghost screen ouvre un tir contesté à l'aile, le receveur attaque la reprise défensive et joue un nouveau slip avec le poste bas pendant que les trois autres étirent l'espace.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [56, 48] },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 40] },
+          { "id": "D2", "pos": [24, 38] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [74, 18] },
+          { "id": "D5", "pos": [38, 16] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [38, 28] },
+          { "type": "coupe", "de": "5", "vers": [50, 14] },
+          { "type": "passe", "de": "2", "vers": [50, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [28, 46], "texte": "attaquer reprise" }
+        ]
+      }
+    }
+  ],
+  "p19-e6": [
+    {
+      "legende": "Match à thème à 5 contre 5 : un extérieur vient vendre un écran au meneur puis fuit en ghost screen à 3 points si les défenseurs suivent le porteur ou hésitent sur l'échange.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [66, 38] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [76, 18] },
+          { "id": "D5", "pos": [38, 16] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": "aile_g", "via": [[56, 48]] },
+          { "type": "dribble", "de": "1", "vers": [56, 32] },
+          { "type": "passe", "de": "1", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [18, 34], "texte": "ghost 3 pts" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur sortie haute ou pré-changement, le poseur déclenche un slip tranchant vers le cercle et ressort la balle vers le coin opposé si l'aide ferme la peinture.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [50, 18], "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 40] },
+          { "id": "D2", "pos": [28, 34] },
+          { "id": "D3", "pos": [32, 18] },
+          { "id": "D4", "pos": [66, 18] },
+          { "id": "D5", "pos": [54, 28] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "5", "vers": "4" },
+          { "type": "passe", "de": "5", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [66, 12], "texte": "coin ouvert" }
+        ]
+      }
+    }
+  ]
+}

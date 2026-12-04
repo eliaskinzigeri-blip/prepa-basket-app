@@ -215,7 +215,7 @@
           { "type": "coupe", "de": "D4", "vers": [54, 30] }
         ],
         "etiquettes": [
-          { "pos": [54, 24], "texte": "2 passes = raquette" }
+          { "pos": [54, 24], "texte": "aide 2 passes" }
         ]
       }
     },

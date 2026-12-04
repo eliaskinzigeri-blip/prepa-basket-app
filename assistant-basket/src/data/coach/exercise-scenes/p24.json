@@ -1,0 +1,291 @@
+{
+  "p24-e1": [
+    {
+      "legende": "Travail analytique par paires : l'arrière au sommet passe au partenaire au coude droit et vient chercher le main-à-main épaule contre épaule en contrôlant sa course.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_d" }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "1", "vers": [66, 34], "via": [[68, 42]] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 36], "texte": "main-à-main" }
+        ]
+      }
+    },
+    {
+      "legende": "Après le main-à-main, le poseur replace un écran : le porteur freine nettement à son épaule pour lire le signal du coach sous le cercle (tir à 3 points ou pénétration plus passe au rouleur).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [68, 36], "balle": true },
+          { "id": "2", "pos": [60, 32] }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [52, 24] },
+          { "type": "coupe", "de": "2", "vers": [50, 14] },
+          { "type": "passe", "de": "1", "vers": [50, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 46], "texte": "freine, lis, punis" }
+        ]
+      }
+    }
+  ],
+  "p24-e2": [
+    {
+      "legende": "En 2 contre 2 en tête de raquette, le défenseur du porteur passe sous l'écran de l'intérieur : l'arrière-meneur ralentit à la sortie, s'équilibre derrière l'arc et punit au tir.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [56, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 38] },
+          { "id": "D2", "pos": [54, 30] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [60, 52] }
+        ],
+        "etiquettes": [
+          { "pos": [46, 30], "texte": "dessous = tir" }
+        ]
+      }
+    },
+    {
+      "legende": "Si les deux défenseurs sortent haut sur le porteur, celui-ci recule d'un dribble d'appui et lâche une passe tendue au rouleur qui plonge vers le cercle (ou attaque son dos s'il anticipe le main-à-main).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [58, 52], "balle": true },
+          { "id": "2", "pos": [52, 42] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 46] },
+          { "id": "D2", "pos": [64, 44] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [46, 62] },
+          { "type": "coupe", "de": "2", "vers": [50, 16] },
+          { "type": "passe", "de": "1", "vers": [50, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 68], "texte": "sortie = rouleur" }
+        ]
+      }
+    }
+  ],
+  "p24-e3": [
+    {
+      "legende": "En 3 contre 3 tout-terrain après panier encaissé (ligne de fond en haut), le défenseur colle le meneur. Le meneur libère l'axe pour que l'arrière-meneur reçoive la remise du pivot et remonte dans l'axe sous huit secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [26, 28] },
+          { "id": "2", "pos": "coude_d" },
+          { "id": "3", "pos": [50, 5], "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [28, 20] },
+          { "id": "D2", "pos": [60, 36] },
+          { "id": "D3", "pos": [50, 48] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "2" },
+          { "type": "dribble", "de": "2", "vers": [50, 76], "via": [[50, 42]] },
+          { "type": "coupe", "de": "3", "vers": [64, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 82], "texte": "traverser sous 8s" }
+        ]
+      }
+    },
+    {
+      "legende": "Une fois la médiane franchie sur le demi-terrain d'attaque, l'arrière-meneur annonce le jeu à deux avec le pivot au coude pendant que le meneur s'écarte à l'aile opposée à plus de quatre mètres.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "sommet", "balle": true },
+          { "id": "3", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [26, 36] },
+          { "id": "D2", "pos": [50, 46] },
+          { "id": "D3", "pos": [58, 24] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "2", "vers": [64, 34] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "jeu à 2" }
+        ]
+      }
+    }
+  ],
+  "p24-e4": [
+    {
+      "legende": "En 4 contre 4 avec quatre plots délimitant un rectangle au-dessus de l'arc : un seul créateur est autorisé dedans à la fois. Dès que le meneur y entre balle en main, l'arrière-meneur s'écarte aussitôt à l'aile droite.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [44, 58], "balle": true },
+          { "id": "2", "pos": [58, 56] },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 46] },
+          { "id": "D2", "pos": [66, 42] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [58, 22] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": [34, 50], "texte": "plot zone" },
+          { "pos": [66, 50], "texte": "plot zone" },
+          { "pos": [50, 70], "texte": "1 seul dedans" }
+        ]
+      }
+    },
+    {
+      "legende": "L'autre créateur peut entrer brièvement dans le rectangle pour poser un écran garde-à-garde puis s'écarter aussitôt à l'opposé pendant que le porteur lance le jeu à deux avec le pivot.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [52, 56], "balle": true },
+          { "id": "2", "pos": [44, 56] },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 46] },
+          { "id": "D2", "pos": [40, 46] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [58, 22] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [46, 50] },
+          { "type": "coupe", "de": "2", "vers": "aile_g" },
+          { "type": "dribble", "de": "1", "vers": [60, 44] }
+        ],
+        "etiquettes": [
+          { "pos": [22, 46], "texte": "écartement rapide" }
+        ]
+      }
+    }
+  ],
+  "p24-e5": [
+    {
+      "legende": "À 5 contre 5 sur commande Calme du coach : le créateur pose le jeu en tête de raquette et fait voyager le ballon sur deux côtés avant d'engager le jeu à deux avec le pivot.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [74, 36] },
+          { "id": "D4", "pos": [22, 18] },
+          { "id": "D5", "pos": [58, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "passe", "de": "2", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "tempo calme" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur commande Accélère, le porteur pousse la balle vite dans l'axe avec deux ailiers qui sprintent dans les couloirs latéraux pour attaquer le cercle en moins de huit secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [30, 64] },
+          { "id": "2", "pos": [50, 52], "balle": true },
+          { "id": "3", "pos": [82, 46] },
+          { "id": "4", "pos": [18, 44] },
+          { "id": "5", "pos": [54, 70] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [36, 48] },
+          { "id": "D2", "pos": [50, 36] },
+          { "id": "D3", "pos": [74, 34] },
+          { "id": "D4", "pos": [26, 30] },
+          { "id": "D5", "pos": [52, 22] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [50, 30] },
+          { "type": "coupe", "de": "3", "vers": [82, 16] },
+          { "type": "coupe", "de": "4", "vers": [18, 16] },
+          { "type": "passe", "de": "2", "vers": [82, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 60], "texte": "tempo accélère" }
+        ]
+      }
+    }
+  ],
+  "p24-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 avec un meneur et un arrière-meneur par équipe. Quand la défense presse le meneur, il libère l'axe pendant que l'arrière-meneur prend les commandes, annonce le système et joue le main-à-main avec le pivot.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "sommet", "balle": true },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [22, 38] },
+          { "id": "D2", "pos": [50, 46] },
+          { "id": "D3", "pos": [76, 18] },
+          { "id": "D4", "pos": [22, 18] },
+          { "id": "D5", "pos": [58, 24] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "5" },
+          { "type": "coupe", "de": "2", "vers": [66, 32] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "relais du 2" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur le jeu à deux entre l'arrière-meneur et le pivot, le porteur freine pour lire la couverture défensive pendant que le meneur devient une menace active de coupe ou de tir côté opposé.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": [66, 36], "balle": true },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [58, 30] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [30, 32] },
+          { "id": "D2", "pos": [66, 44] },
+          { "id": "D3", "pos": [72, 18] },
+          { "id": "D4", "pos": [26, 18] },
+          { "id": "D5", "pos": [56, 22] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [52, 22] },
+          { "type": "coupe", "de": "1", "vers": [40, 14] },
+          { "type": "passe", "de": "2", "vers": [40, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [30, 22], "texte": "coupe côté opposé" }
+        ]
+      }
+    }
+  ]
+}

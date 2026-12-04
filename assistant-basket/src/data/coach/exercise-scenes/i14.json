@@ -1,0 +1,286 @@
+{
+  "i14-e1": [
+    {
+      "legende": "Sans défense active, le coupeur à l'aile droite avance de deux pas jusqu'au plot d'appel devant le bras tendu du joueur passif, plante son pied et coupe au cercle pour recevoir la bounce pass du sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [85, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [69, 44]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [56, 16], "via": [73, 47]},
+          {"type": "passe", "de": "1", "vers": [56, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 52], "texte": "plot d'appel"},
+          {"pos": [85, 48], "texte": "file aile"},
+          {"pos": [63, 35], "texte": "bounce pass"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le passeur garde le ballon au sommet, le coupeur ne s'arrête jamais sous l'anneau et sprinte traverser vers le coin opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [54, 15]},
+          {"id": "3", "pos": [85, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [69, 44]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "coin_g"}
+        ],
+        "etiquettes": [
+          {"pos": [24, 16], "texte": "sortie coin opposé"}
+        ]
+      }
+    }
+  ],
+  "i14-e2": [
+    {
+      "legende": "En 2 contre 2, le défenseur à l'aile droite tend le bras en denial dans la ligne de passe : l'ailier fait un pas vers la balle puis plonge en back-door pour recevoir la bounce pass sous le bras.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 42]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [56, 16], "via": [74, 46]},
+          {"type": "passe", "de": "1", "vers": [56, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 51], "texte": "denial bras tendu"}
+        ]
+      }
+    },
+    {
+      "legende": "Si l'aile reste verrouillée plus de trois secondes, le passeur dribble directement vers son ailier (dribble-at) pour déclencher la coupe back-door.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 47]},
+          {"id": "D2", "pos": [72, 43]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [66, 46]},
+          {"type": "coupe", "de": "2", "vers": [56, 16]},
+          {"type": "passe", "de": "1", "vers": [56, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [61, 52], "texte": "dribble-at"}
+        ]
+      }
+    }
+  ],
+  "i14-e3": [
+    {
+      "legende": "Signal ball-watching en 3 contre 3 : le porteur attaque côté droit pendant que D3 fixe le ballon et tourne le dos au coin gauche, déclenchant le back-door dans son dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [28, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [62, 42]},
+          {"type": "coupe", "de": "3", "vers": [44, 16]},
+          {"type": "passe", "de": "1", "vers": [44, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [28, 28], "texte": "ball-watching"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le coupeur côté faible ne reçoit pas, il dégage vers le coin droit en moins de deux secondes pendant que l'autre aile remonte équilibrer au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [62, 42], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [44, 16]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [59, 38]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [42, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "coin_d"},
+          {"type": "coupe", "de": "2", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [76, 14], "texte": "dégagement 2s"}
+        ]
+      }
+    }
+  ],
+  "i14-e4": [
+    {
+      "legende": "En 3 contre 3 avec relais au coude droit, dès que le relais reçoit et pivote face au cercle, l'ailier droit lit le denial de son défenseur et plonge en back-door.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_d", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 29]},
+          {"id": "D2", "pos": [73, 41]},
+          {"id": "D3", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [56, 16], "via": [75, 45]},
+          {"type": "passe", "de": "1", "vers": [56, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [65, 39], "texte": "relais face cercle"}
+        ]
+      }
+    },
+    {
+      "legende": "La passe vers le back-door étant fermée, le coupeur traverse vers le coin gauche pendant que le relais renverse la balle vers l'ailier opposé démarqué derrière l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_d", "balle": true},
+          {"id": "2", "pos": [52, 16]},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 29]},
+          {"id": "D2", "pos": [58, 21]},
+          {"id": "D3", "pos": [32, 35]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "coin_g"},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [22, 14], "texte": "sortie opposée"}
+        ]
+      }
+    }
+  ],
+  "i14-e5": [
+    {
+      "legende": "En 4 contre 4 en 4-out avec raquette vide, le porteur en pointe gauche dribble vers son ailier (dribble-at), déclenchant immédiatement la coupe back-door de celui-ci.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [34, 44]},
+          {"id": "D2", "pos": [66, 44]},
+          {"id": "D3", "pos": [26, 40]},
+          {"id": "D4", "pos": [73, 37]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [22, 42]},
+          {"type": "coupe", "de": "3", "vers": [45, 16]},
+          {"type": "passe", "de": "1", "vers": [45, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [24, 51], "texte": "dribble-at"}
+        ]
+      }
+    },
+    {
+      "legende": "Le coupeur non servi traverse la raquette vers le coin opposé pendant que les deux partenaires sans ballon coulissent d'un spot pour conserver les quatre angles autour de l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [22, 42], "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": [45, 16]},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 40]},
+          {"id": "D2", "pos": [62, 43]},
+          {"id": "D3", "pos": [44, 21]},
+          {"id": "D4", "pos": [72, 37]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "coin_d"},
+          {"type": "coupe", "de": "2", "vers": "pointe_g"},
+          {"type": "coupe", "de": "4", "vers": "pointe_d"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 56], "texte": "coulissement 4-out"}
+        ]
+      }
+    }
+  ],
+  "i14-e6": [
+    {
+      "legende": "En match 5 contre 5 à thème, face à la pression sur les ailes, l'ailier droit fait un pas d'appel vers le ballon puis plonge en back-door pour recevoir la bounce pass sèche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 41]},
+          {"id": "D3", "pos": [27, 39]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [56, 16], "via": [74, 46]},
+          {"type": "passe", "de": "1", "vers": [56, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [56, 11], "texte": "back-door 4 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "La coupe back-door recevant dans la raquette et attirant l'aide du coin gauche, le coupeur ressort immédiatement vers le tireur ouvert à trois points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [56, 16], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 45]},
+          {"id": "D2", "pos": [62, 23]},
+          {"id": "D3", "pos": [30, 36]},
+          {"id": "D4", "pos": [34, 20]},
+          {"id": "D5", "pos": [76, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [34, 14], "texte": "ressortie 3 pts"}
+        ]
+      }
+    }
+  ]
+}

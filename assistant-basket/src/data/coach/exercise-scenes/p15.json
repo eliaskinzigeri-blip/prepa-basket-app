@@ -1,0 +1,415 @@
+{
+  "p15-e1": [
+    {
+      "legende": "Mise en place avec le passeur ligne de fond, le réceptionneur au coude droit, un coupeur au milieu et un relais à gauche. Les quatre plots rouges délimitent les deux coins pièges près de la ligne de fond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 5], "balle": true },
+          { "id": "2", "pos": [68, 22] },
+          { "id": "3", "pos": [50, 50] },
+          { "id": "4", "pos": [20, 36] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 30] },
+          { "id": "D2", "pos": [56, 38] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": "coude_d" },
+          { "type": "passe", "de": "1", "vers": "coude_d" }
+        ],
+        "etiquettes": [
+          { "pos": [12, 12], "texte": "coin piège" },
+          { "pos": [88, 12], "texte": "coin piège" }
+        ]
+      }
+    },
+    {
+      "legende": "Après son démarquage en V, le réceptionneur serre la balle sous le menton une seconde sans dribbler. Les deux défenseurs ferment la touche : il lit instantanément ses trois cibles (soupape arrière, flash au milieu ou renversement à gauche).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 15] },
+          { "id": "2", "pos": "coude_d", "balle": true },
+          { "id": "3", "pos": [50, 54] },
+          { "id": "4", "pos": [20, 42] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [78, 28] },
+          { "id": "D2", "pos": [74, 38] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": [50, 42] },
+          { "type": "passe", "de": "2", "vers": "1" },
+          { "type": "passe", "de": "2", "vers": [50, 42] },
+          { "type": "passe", "de": "2", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [68, 20], "texte": "balle sous menton" },
+          { "pos": [44, 15], "texte": "soupape arrière" }
+        ]
+      }
+    },
+    {
+      "legende": "La passe trouve le coupeur au milieu du terrain. Le groupe enchaîne aussitôt en passe et va dans l'axe pour franchir la ligne médiane.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 24] },
+          { "id": "2", "pos": "coude_d" },
+          { "id": "3", "pos": [50, 46], "balle": true },
+          { "id": "4", "pos": [24, 52] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 36] },
+          { "id": "D2", "pos": [62, 46] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": [40, 68] },
+          { "type": "coupe", "de": "3", "vers": [50, 82] },
+          { "type": "coupe", "de": "4", "vers": [40, 68] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 86], "texte": "ligne médiane" }
+        ]
+      }
+    }
+  ],
+  "p15-e2": [
+    {
+      "legende": "Installation en 3 contre 3 plus un passeur joker (soupape) sur la moitié arrière du terrain. La remise en jeu lance le ballon vers l'attaquant à l'aile droite.",
+      "scene": {
+        "attaque": [
+          { "id": "4", "pos": [50, 5], "balle": true },
+          { "id": "1", "pos": "aile_d" },
+          { "id": "2", "pos": [34, 36] },
+          { "id": "3", "pos": [22, 60] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 36] },
+          { "id": "D2", "pos": [58, 24] },
+          { "id": "D3", "pos": [38, 48] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "4", "vers": "1" },
+          { "type": "coupe", "de": "4", "vers": [56, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 14], "texte": "joker soupape" }
+        ]
+      }
+    },
+    {
+      "legende": "Deux défenseurs ferment la touche sur le porteur pendant que le troisième coupe la ligne de passe longue. Le porteur ressort sur la soupape en retrait ou sert le partenaire qui coupe au milieu.",
+      "scene": {
+        "attaque": [
+          { "id": "4", "pos": [56, 20] },
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": [34, 38] },
+          { "id": "3", "pos": [22, 62] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [82, 48] },
+          { "id": "D2", "pos": [76, 36] },
+          { "id": "D3", "pos": [36, 52] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [50, 46] },
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "passe", "de": "1", "vers": [50, 46] }
+        ],
+        "etiquettes": [
+          { "pos": [84, 30], "texte": "trappe touche" }
+        ]
+      }
+    },
+    {
+      "legende": "La balle arrive au centre derrière la trappe. Les trois attaquants franchissent la ligne médiane en passe avant la fin des huit secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "4", "pos": [56, 26] },
+          { "id": "1", "pos": [74, 58] },
+          { "id": "2", "pos": [50, 48], "balle": true },
+          { "id": "3", "pos": [24, 68] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [78, 46] },
+          { "id": "D2", "pos": [68, 38] },
+          { "id": "D3", "pos": [40, 62] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "3", "vers": [30, 84] },
+          { "type": "coupe", "de": "1", "vers": [74, 82] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 86], "texte": "ligne médiane" }
+        ]
+      }
+    }
+  ],
+  "p15-e3": [
+    {
+      "legende": "Face à la presse 1-2-1-1 en losange après panier encaissé, l'attaque s'aligne avec deux cibles aux coudes, un relais au milieu et un joueur profond. Le remetteur glisse sur la ligne de fond avant de passer.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [56, 5], "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": "coude_d" },
+          { "id": "4", "pos": [38, 58] },
+          { "id": "5", "pos": [66, 62] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 13] },
+          { "id": "D2", "pos": [22, 34] },
+          { "id": "D3", "pos": [78, 34] },
+          { "id": "D4", "pos": [50, 52] },
+          { "id": "D5", "pos": [50, 82] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "1", "vers": [34, 5] },
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 44], "texte": "presse 1-2-1-1" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la trappe côté gauche, le porteur utilise la soupape entrée en jeu ou le flash au centre pour casser le premier rideau du losange.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [44, 16] },
+          { "id": "2", "pos": [26, 32], "balle": true },
+          { "id": "3", "pos": [76, 36] },
+          { "id": "4", "pos": [46, 54] },
+          { "id": "5", "pos": [70, 68] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 26] },
+          { "id": "D2", "pos": [20, 38] },
+          { "id": "D3", "pos": [70, 40] },
+          { "id": "D4", "pos": [52, 58] },
+          { "id": "D5", "pos": [54, 82] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "4", "vers": [50, 44] },
+          { "type": "passe", "de": "2", "vers": "1" },
+          { "type": "passe", "de": "2", "vers": [50, 44] }
+        ],
+        "etiquettes": [
+          { "pos": [20, 22], "texte": "casser le rideau" }
+        ]
+      }
+    },
+    {
+      "legende": "Dès que la ligne médiane est franchie par le milieu, les quatre coureurs remplissent les couloirs latéraux et le centre pour attaquer le surnombre en zone avant.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [44, 34] },
+          { "id": "2", "pos": [18, 66] },
+          { "id": "3", "pos": [82, 66] },
+          { "id": "4", "pos": [50, 56], "balle": true },
+          { "id": "5", "pos": [58, 78] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 44] },
+          { "id": "D2", "pos": [26, 52] },
+          { "id": "D3", "pos": [70, 48] },
+          { "id": "D4", "pos": [48, 66] },
+          { "id": "D5", "pos": [54, 86] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "4", "vers": [50, 74] },
+          { "type": "coupe", "de": "2", "vers": [16, 84] },
+          { "type": "coupe", "de": "3", "vers": [84, 84] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 80], "texte": "couloirs ouverts" }
+        ]
+      }
+    }
+  ],
+  "p15-e4": [
+    {
+      "legende": "Dispositif à 4 contre 4 face à la presse 2-2. Les plots le long de chaque touche, trois mètres avant la ligne médiane, matérialisent les zones de trappe interdites en dribble.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 5], "balle": true },
+          { "id": "2", "pos": [66, 22] },
+          { "id": "3", "pos": [34, 24] },
+          { "id": "4", "pos": [50, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [34, 32] },
+          { "id": "D2", "pos": [66, 32] },
+          { "id": "D3", "pos": [24, 60] },
+          { "id": "D4", "pos": [76, 60] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [12, 68], "texte": "plot trappe" },
+          { "pos": [88, 68], "texte": "plot trappe" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur refuse d'entrer dans la zone des plots près de la touche : il s'arrête avant la ligne médiane et renverse vers sa soupape ou trouve son partenaire qui remonte dans l'intervalle central.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 24] },
+          { "id": "2", "pos": [66, 46], "balle": true },
+          { "id": "3", "pos": [32, 42] },
+          { "id": "4", "pos": [36, 72] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [36, 34] },
+          { "id": "D2", "pos": [70, 38] },
+          { "id": "D3", "pos": [30, 62] },
+          { "id": "D4", "pos": [74, 56] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": [48, 50] },
+          { "type": "passe", "de": "2", "vers": "1" },
+          { "type": "passe", "de": "2", "vers": [48, 50] }
+        ],
+        "etiquettes": [
+          { "pos": [86, 68], "texte": "zone interdite" },
+          { "pos": [52, 16], "texte": "renversement" }
+        ]
+      }
+    },
+    {
+      "legende": "Une fois la presse 2-2 cassée par le milieu, les attaquants attaquent rapidement vers l'avant en surnombre.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 34] },
+          { "id": "2", "pos": [76, 64] },
+          { "id": "3", "pos": [48, 52], "balle": true },
+          { "id": "4", "pos": [26, 76] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [40, 44] },
+          { "id": "D2", "pos": [68, 46] },
+          { "id": "D3", "pos": [34, 68] },
+          { "id": "D4", "pos": [72, 60] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [50, 74] },
+          { "type": "passe", "de": "3", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 84], "texte": "surnombre rapide" }
+        ]
+      }
+    }
+  ],
+  "p15-e5": [
+    {
+      "legende": "Avant la remise en jeu à 5 contre 5, le meneur lit le placement défensif (ici deux défenseurs à hauteur de 3 points pour une 2-2-1) et annonce la presse à voix haute.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 5], "balle": true },
+          { "id": "2", "pos": [34, 24] },
+          { "id": "3", "pos": [66, 24] },
+          { "id": "4", "pos": [50, 48] },
+          { "id": "5", "pos": [50, 74] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [34, 34] },
+          { "id": "D2", "pos": [66, 34] },
+          { "id": "D3", "pos": [26, 58] },
+          { "id": "D4", "pos": [74, 58] },
+          { "id": "D5", "pos": [50, 84] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 36], "texte": "repère 2-2-1" }
+        ]
+      }
+    },
+    {
+      "legende": "Le ballon touche le joueur au milieu derrière le premier rideau : aussitôt, les ailiers ouvrent les couloirs de touche vers les coins avant pour finir l'attaque.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [44, 26] },
+          { "id": "2", "pos": [26, 38] },
+          { "id": "3", "pos": [76, 42] },
+          { "id": "4", "pos": [50, 50], "balle": true },
+          { "id": "5", "pos": [56, 78] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [34, 36] },
+          { "id": "D2", "pos": [64, 40] },
+          { "id": "D3", "pos": [26, 62] },
+          { "id": "D4", "pos": [74, 62] },
+          { "id": "D5", "pos": [52, 86] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [14, 76] },
+          { "type": "coupe", "de": "3", "vers": [86, 76] },
+          { "type": "passe", "de": "4", "vers": [86, 76] }
+        ],
+        "etiquettes": [
+          { "pos": [14, 82], "texte": "ouvrir les touches" }
+        ]
+      }
+    }
+  ],
+  "p15-e6": [
+    {
+      "legende": "Après un panier encaissé en match à thème, l'équipe sprinte sur ses repères de sortie de presse avant que la défense en 1-2-1-1 ne verrouille la ligne de remise.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [52, 5], "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": "coude_d" },
+          { "id": "4", "pos": [50, 48] },
+          { "id": "5", "pos": [64, 68] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 13] },
+          { "id": "D2", "pos": [24, 34] },
+          { "id": "D3", "pos": [76, 34] },
+          { "id": "D4", "pos": [50, 56] },
+          { "id": "D5", "pos": [52, 84] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "1", "vers": [52, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [22, 14], "texte": "sortie rapide" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur ressort par la soupape et le milieu pour battre la presse, puis l'équipe punit aussitôt en surnombre vers le panier opposé sans ralentir.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [52, 22] },
+          { "id": "2", "pos": [20, 62] },
+          { "id": "3", "pos": [78, 38] },
+          { "id": "4", "pos": [50, 50], "balle": true },
+          { "id": "5", "pos": [62, 76] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [62, 26] },
+          { "id": "D2", "pos": [30, 46] },
+          { "id": "D3", "pos": [74, 46] },
+          { "id": "D4", "pos": [48, 60] },
+          { "id": "D5", "pos": [56, 86] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "4", "vers": "2" },
+          { "type": "coupe", "de": "2", "vers": [22, 84] },
+          { "type": "coupe", "de": "3", "vers": [82, 80] }
+        ],
+        "etiquettes": [
+          { "pos": [30, 86], "texte": "punir surnombre" }
+        ]
+      }
+    }
+  ]
+}

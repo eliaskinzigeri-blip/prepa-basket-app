@@ -245,7 +245,7 @@
         ],
         "fleches": [],
         "etiquettes": [
-          { "pos": [42, 24], "texte": "Gel ! Pistolets !" }
+          { "pos": [42, 24], "texte": "Gel pistolets !" }
         ]
       }
     }

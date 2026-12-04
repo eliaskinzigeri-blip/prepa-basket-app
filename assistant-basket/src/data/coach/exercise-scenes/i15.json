@@ -1,0 +1,341 @@
+{
+  "i15-e1": [
+    {
+      "legende": "Premier atelier curl sans défense : le passeur attend à la pointe gauche pendant que le coupeur part du cercle, contourne le plot d'écran au plus près et reçoit vers la raquette pour un floater.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g", "balle": true},
+          {"id": "2", "pos": [63, 28]},
+          {"id": "3", "pos": [56, 14]},
+          {"id": "4", "pos": [42, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "raquette", "via": [[68, 25]]},
+          {"type": "passe", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": [63, 28], "texte": "plot écran"},
+          {"pos": [42, 12], "texte": "file cercle"}
+        ]
+      }
+    },
+    {
+      "legende": "Deuxième atelier fade : après le même départ jusqu'à l'épaule du poseur, le coupeur freine vers le plot derrière l'arc pour recevoir et tirer en équilibre sans recul.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g", "balle": true},
+          {"id": "2", "pos": [63, 28]},
+          {"id": "3", "pos": [56, 14]},
+          {"id": "4", "pos": [42, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [81, 32], "via": [[68, 25]]},
+          {"type": "passe", "de": "1", "vers": [81, 32]}
+        ],
+        "etiquettes": [
+          {"pos": [81, 32], "texte": "plot fade 3 pts"},
+          {"pos": [63, 28], "texte": "plot écran"}
+        ]
+      }
+    },
+    {
+      "legende": "Troisième atelier flare : le passeur se place à l'aile gauche et le poseur derrière le plot du sommet ; le coupeur feinte vers la balle puis fuit large derrière l'arc côté droit sur skip pass.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": [41, 46]},
+          {"id": "4", "pos": [42, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [76, 46], "via": [[45, 51]]},
+          {"type": "passe", "de": "1", "vers": [76, 46]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "plot flare"},
+          {"pos": [76, 46], "texte": "réception 3 pts"}
+        ]
+      }
+    }
+  ],
+  "i15-e2": [
+    {
+      "legende": "À 3 contre 2, le passeur fixe est au sommet, le poseur au coude droit et le coupeur au bloc droit : si D3 colle dans le dos, le coupeur enroule serré en curl vers la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [56, 28]},
+          {"id": "D3", "pos": [68, 21]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "raquette", "via": [[68, 29]]},
+          {"type": "passe", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 21], "texte": "D3 en trail"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur du coupeur glisse sous l'écran, le coupeur freine en équilibre derrière la ligne à 3 points sur l'aile droite pour punir en fade.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [56, 28]},
+          {"id": "D3", "pos": [57, 19]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "aile_d", "via": [[68, 29]]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [57, 19], "texte": "D3 dessous"},
+          {"pos": "aile_d", "texte": "fade équilibré"}
+        ]
+      }
+    }
+  ],
+  "i15-e3": [
+    {
+      "legende": "En 4 contre 4, le meneur lance l'écran descendant au coude droit ; sur le curl, le coupeur attaque vers la raquette en surveillant D3 placé dans le coin gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [68, 21]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "raquette", "via": [[68, 29]]},
+          {"type": "passe", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "aide à lire"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que D3 quitte le coin gauche pour aider devant le cercle, le coupeur en curl lui envoie la passe extra pour un tir ouvert à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "raquette", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [57, 25]},
+          {"id": "D3", "pos": [39, 18]},
+          {"id": "D4", "pos": [56, 31]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [39, 13], "texte": "aide de D3"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur le deuxième départ côté gauche, le meneur attaque l'aile gauche et fixe la défense : le 4 pose un flare côté faible pour envoyer le 2 derrière l'arc sur skip pass.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [63, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [29, 37]},
+          {"id": "D2", "pos": [56, 44]},
+          {"id": "D3", "pos": [24, 19]},
+          {"id": "D4", "pos": [56, 33]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [61, 45]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "skip pass flare"}
+        ]
+      }
+    }
+  ],
+  "i15-e4": [
+    {
+      "legende": "En 3 contre 3 avec un tireur fixe dans le coin gauche qui ne dribble pas, le jeu démarre par l'écran descendant au coude droit et la lecture curl ou fade.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [68, 21]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [65, 25]},
+          {"type": "coupe", "de": "2", "vers": "raquette", "via": [[68, 29]]},
+          {"type": "passe", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "zéro dribble"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque le curl provoque l'aide du défenseur du coin devant la raquette, le porteur ressort la balle vers le coin gauche pour un tir à 4 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "raquette", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [57, 25]},
+          {"id": "D3", "pos": [38, 18]},
+          {"id": "D4", "pos": [56, 31]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 13], "texte": "aide arrêtée"},
+          {"pos": "coin_g", "texte": "tir 4 pts"}
+        ]
+      }
+    }
+  ],
+  "i15-e5": [
+    {
+      "legende": "En 4 contre 4, la possession s'ouvre par le pin-down côté droit entre l'ailier fort et l'arrière, mais la défense ferme la première coupe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [68, 20]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [65, 25]},
+          {"type": "coupe", "de": "2", "vers": "pointe_d", "via": [[68, 29]]}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "pin-down fermé"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans temps mort, l'ailier fort enchaîne sur un flare screen côté faible pendant que le meneur fixe à gauche et envoie une skip pass tendue vers l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [64, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [28, 37]},
+          {"id": "D2", "pos": [57, 45]},
+          {"id": "D3", "pos": [24, 19]},
+          {"id": "D4", "pos": [56, 33]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [61, 46]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "flare 4 pts"}
+        ]
+      }
+    }
+  ],
+  "i15-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : toute attaque placée doit utiliser un écran sans ballon, ici un pin-down à droite ouvrant le curl vers la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [68, 20]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [56, 28]},
+          {"id": "D5", "pos": [34, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [65, 25]},
+          {"type": "coupe", "de": "2", "vers": "raquette", "via": [[68, 29]]},
+          {"type": "passe", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "écran obligatoire"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense s'adapte sur la première coupe, l'équipe renverse côté gauche et libère un flare côté faible pour sanctionner à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [64, 42]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [28, 37]},
+          {"id": "D2", "pos": [57, 45]},
+          {"id": "D3", "pos": [24, 19]},
+          {"id": "D4", "pos": [56, 33]},
+          {"id": "D5", "pos": [37, 20]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [61, 46]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "tir 4 pts"}
+        ]
+      }
+    }
+  ]
+}

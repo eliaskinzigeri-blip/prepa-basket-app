@@ -1,0 +1,288 @@
+{
+  "i07-e1": [
+    {
+      "legende": "Sans défenseur, le passeur est à l'aile gauche devant la file d'attente, le tireur au sommet devant le plot de feinte et le poseur au coude droit ; le poseur se place dos à la touche pendant la feinte du tireur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coude_d"},
+          {"id": "4", "pos": [14, 42]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "3", "vers": [59, 50]},
+          {"type": "coupe", "de": "2", "vers": [41, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [41, 57], "texte": "plot de feinte"},
+          {"pos": [59, 44], "texte": "plot défenseur"},
+          {"pos": [14, 48], "texte": "file attente"}
+        ]
+      }
+    },
+    {
+      "legende": "Le passeur fixe son plot d'un dribble puis envoie une skip pass haute et tendue dès que le tireur fuit derrière l'écran vers l'arc à trois points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [41, 52]},
+          {"id": "3", "pos": [59, 50]},
+          {"id": "4", "pos": [14, 42]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [26, 37]},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [62, 54]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [52, 40], "texte": "skip pass tendue"}
+        ]
+      }
+    }
+  ],
+  "i07-e2": [
+    {
+      "legende": "À 3 attaquants contre 2 défenseurs, le passeur fixe à l'aile gauche sans opposition, le tireur appelle vers la balle pour aspirer son défenseur tandis que le poseur installe l'écran de fuite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [44, 48]},
+          {"id": "D3", "pos": [61, 32]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "3", "vers": [59, 50]},
+          {"type": "coupe", "de": "2", "vers": [41, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 43], "texte": "œil sur balle"}
+        ]
+      }
+    },
+    {
+      "legende": "Le tireur fuit derrière l'écran jusque derrière l'arc dans l'angle mort de son défenseur bloqué, et reçoit immédiatement la skip pass.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [41, 52]},
+          {"id": "3", "pos": [59, 50]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [54, 47]},
+          {"id": "D3", "pos": [61, 42]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [62, 54]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [55, 42], "texte": "angle mort"}
+        ]
+      }
+    }
+  ],
+  "i07-e3": [
+    {
+      "legende": "En 4 contre 4, le meneur tient le ballon à l'aile gauche, un ailier garde le coin gauche et le poseur monte du coude droit pour poser le flare screen au tireur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coude_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [50, 47]},
+          {"id": "D3", "pos": [61, 32]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "3", "vers": [59, 50]}
+        ],
+        "etiquettes": [
+          {"pos": [22, 12], "texte": "garder l'espace"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur du tireur montant trop haut par-dessus l'écran pour couper la fuite, le tireur lit cette anticipation et plonge aussitôt en back-door vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": [59, 50]},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [57, 56]},
+          {"id": "D3", "pos": [61, 42]},
+          {"id": "D4", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [52, 16]},
+          {"type": "passe", "de": "1", "vers": [52, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [57, 61], "texte": "haut = back-door"}
+        ]
+      }
+    }
+  ],
+  "i07-e4": [
+    {
+      "legende": "En 3 contre 3 avec couloir central délimité par des plots, le meneur est à l'aile gauche et le poseur vient poser le flare screen au tireur du sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [50, 47]},
+          {"id": "D3", "pos": [62, 32]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "3", "vers": [59, 50]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 32], "texte": "plot couloir"},
+          {"pos": [56, 32], "texte": "plot couloir"}
+        ]
+      }
+    },
+    {
+      "legende": "La défense annonçant le switch sur le flare screen, le tireur continue sa fuite pour écarter son nouveau défenseur et le poseur pivote en slip vers le cercle pour recevoir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": [55, 53]},
+          {"id": "3", "pos": [59, 50]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [28, 37]},
+          {"id": "D2", "pos": [52, 47]},
+          {"id": "D3", "pos": [64, 51]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": [51, 18]},
+          {"type": "passe", "de": "1", "vers": [51, 18]}
+        ],
+        "etiquettes": [
+          {"pos": [51, 13], "texte": "switch = slip"}
+        ]
+      }
+    }
+  ],
+  "i07-e5": [
+    {
+      "legende": "En 4 contre 4 avec aide forte dans la raquette, le porteur fixe d'un dribble vers le milieu depuis l'aile gauche pendant que le poseur installe le flare screen côté faible.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coude_d"},
+          {"id": "4", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [50, 32]},
+          {"id": "D3", "pos": [61, 29]},
+          {"id": "D4", "pos": [40, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [32, 34]},
+          {"type": "ecran", "de": "3", "vers": [59, 50]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 26], "texte": "aide raquette"}
+        ]
+      }
+    },
+    {
+      "legende": "Ayant attiré l'aide par sa fixation, le porteur délivre la skip pass transversale vers le tireur qui a feinté puis fui derrière l'arc à trois points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [32, 34], "balle": true},
+          {"id": "2", "pos": [44, 53]},
+          {"id": "3", "pos": [59, 50]},
+          {"id": "4", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [35, 34]},
+          {"id": "D2", "pos": [51, 35]},
+          {"id": "D3", "pos": [59, 43]},
+          {"id": "D4", "pos": [40, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [62, 54]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "skip pass"}
+        ]
+      }
+    }
+  ],
+  "i07-e6": [
+    {
+      "legende": "En match à thème 5 contre 5, l'attaque place le ballon à l'aile gauche et déclenche un flare screen côté faible sur attaque placée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coude_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 37]},
+          {"id": "D2", "pos": [50, 44]},
+          {"id": "D3", "pos": [61, 31]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [40, 17]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "3", "vers": [59, 50]}
+        ],
+        "etiquettes": [
+          {"pos": [62, 55], "texte": "flare côté faible"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur fixe la défense et envoie la skip pass tendue vers le tireur qui fuit derrière l'arc pour un tir ouvert à quatre points bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [31, 35], "balle": true},
+          {"id": "2", "pos": [44, 53]},
+          {"id": "3", "pos": [59, 50]},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [34, 34]},
+          {"id": "D2", "pos": [52, 43]},
+          {"id": "D3", "pos": [60, 42]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [40, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [62, 54]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "tir 4 pts"}
+        ]
+      }
+    }
+  ]
+}

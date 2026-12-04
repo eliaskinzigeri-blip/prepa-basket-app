@@ -1,0 +1,334 @@
+{
+  "p10-e1": [
+    {
+      "legende": "Bloc 1 sans défenseur (1-4 high avec plots aux coudes et coins) : 1 passe à l'aile droite puis exécute une coupe verticale UCLA en rasant le coude opposé vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle", "via": [[43, 30]]},
+          {"type": "passe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "coupe UCLA"},
+          {"pos": "coin_d", "texte": "plot coin"}
+        ]
+      }
+    },
+    {
+      "legende": "Bloc 2 (Elbow) : 1 passe à 5 au coude droit et déclenche aussitôt la split action avec 2 devant le coude pour conclure au tir ou en backdoor.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 52], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "ecran", "de": "1", "vers": [75, 42]},
+          {"type": "coupe", "de": "2", "vers": [65, 52]},
+          {"type": "coupe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "Elbow + split"}
+        ]
+      }
+    },
+    {
+      "legende": "Bloc 3 (Chicago / Zoom) : 5 descend poser le pin-down au coin pendant que 2 sprinte sans ralentir vers le main-à-main de 4 pour conclure à 3 points ou au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [65, 52], "balle": true},
+          {"id": "5", "pos": "aile_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [86, 25]},
+          {"type": "coupe", "de": "2", "vers": [65, 52], "via": [[82, 38]]},
+          {"type": "dribble", "de": "4", "vers": [54, 40]}
+        ],
+        "etiquettes": [
+          {"pos": [65, 57], "texte": "Zoom sans freiner"}
+        ]
+      }
+    }
+  ],
+  "p10-e2": [
+    {
+      "legende": "En 3c3 Chicago/Zoom côté droit, 5 descend poser le pin-down sur D2 pendant que 2 sprinte du coin vers le main-à-main de 4 sans casser sa vitesse.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": "coin_d"},
+          {"id": "4", "pos": [65, 52], "balle": true},
+          {"id": "5", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D4", "pos": [62, 43]},
+          {"id": "D5", "pos": [73, 37]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [85, 24]},
+          {"type": "coupe", "de": "2", "vers": [68, 49], "via": [[82, 36]]}
+        ],
+        "etiquettes": [
+          {"pos": [85, 29], "texte": "pin-down puis DHO"}
+        ]
+      }
+    },
+    {
+      "legende": "En sortie du main-à-main de 4, si D2 passe dessous, 2 tire tout de suite à 3 points ; si D2 le chasse dessus, 2 attaque l'axe ou sert le rouleur.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": [68, 49], "balle": true},
+          {"id": "4", "pos": [63, 47]},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [74, 48]},
+          {"id": "D4", "pos": [59, 41]},
+          {"id": "D5", "pos": [78, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [52, 26]},
+          {"type": "coupe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 56], "texte": "dessous = tir"},
+          {"pos": [52, 21], "texte": "dessus = axe"}
+        ]
+      }
+    }
+  ],
+  "p10-e3": [
+    {
+      "legende": "En 4c4 Elbow, 1 passe à 5 au coude droit et déclenche aussitôt la split action avec 2 pendant que 3 garde la largeur à l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 52], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [63, 44]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D5", "pos": [57, 27]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "ecran", "de": "1", "vers": [76, 36]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "split action"}
+        ]
+      }
+    },
+    {
+      "legende": "Devant 5 qui protège la balle haute au coude, les coupeurs lisent la défense : backdoor au cercle sur sur-marquage, tir à 3 points si dessous, ou main-à-main court (get).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [76, 36]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [70, 32]},
+          {"id": "D2", "pos": [82, 42]},
+          {"id": "D3", "pos": [32, 34]},
+          {"id": "D5", "pos": [55, 26]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "5", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "backdoor ou get"}
+        ]
+      }
+    }
+  ],
+  "p10-e4": [
+    {
+      "legende": "En 4c4 Pistol en transition, 1 envoie la passe pitch-ahead à 2 à l'aile droite et sprinte derrière elle pour le main-à-main pendant que 4 suit dans l'axe et 3 étire le coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 62], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [50, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [50, 32]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [80, 44]},
+          {"type": "coupe", "de": "4", "vers": [68, 44]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "pitch-ahead"},
+          {"pos": [50, 69], "texte": "suiveur Pistol"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans casser la vitesse, 1 prend le main-à-main de 2 puis enchaîne aussitôt avec l'écran porteur du 4 suiveur vers l'axe pendant que 3 tient le coin opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [80, 44], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [70, 44]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [75, 48]},
+          {"id": "D2", "pos": [73, 35]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [64, 34]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [72, 43]},
+          {"type": "dribble", "de": "1", "vers": [56, 26]},
+          {"type": "coupe", "de": "4", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": [56, 21], "texte": "DHO + pick"}
+        ]
+      }
+    }
+  ],
+  "p10-e5": [
+    {
+      "legende": "En 5c5 face à une défense individuelle annoncée, l'attaque s'aligne en 1-4 high (coudes et ailes hautes) et déclenche la coupe UCLA vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [40, 27]},
+          {"id": "D5", "pos": [60, 27]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle", "via": [[44, 29]]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "individuelle = UCLA"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense se replie en zone 2-3, l'équipe casse l'alignement statique en moins de 3 s : 4 flashe au coude côté balle et 5 plonge au coin court pour attaquer le dos de la zone.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 36]},
+          {"id": "D2", "pos": [60, 36]},
+          {"id": "D3", "pos": [32, 18]},
+          {"id": "D4", "pos": [50, 17]},
+          {"id": "D5", "pos": [68, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": "coude_d"},
+          {"type": "coupe", "de": "5", "vers": [70, 12]},
+          {"type": "passe", "de": "2", "vers": "coude_d"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 41], "texte": "zone 2-3"},
+          {"pos": [70, 7], "texte": "coin court +1"}
+        ]
+      }
+    }
+  ],
+  "p10-e6": [
+    {
+      "legende": "En match à thème 5c5, en transition rapide le meneur appelle « Pistol ! » ou « Zoom ! » dès la médiane pour enchaîner passe devant, main-à-main et écran du suiveur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 60], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": [52, 72]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [30, 35]},
+          {"id": "D5", "pos": [54, 30]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [80, 44]},
+          {"type": "ecran", "de": "5", "vers": [70, 44]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 66], "texte": "appel Pistol/Zoom"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur défense placée, le meneur lance « Elbow ! » ou « 1-4 high ! » : 5 reçoit au coude, 1 et 2 déclenchent la split action pendant que le côté opposé reste prêt face à toute zone 2-3.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 52]},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [63, 44]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [57, 27]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "1", "vers": [76, 36]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "passe", "de": "5", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "appel Elbow +1"}
+        ]
+      }
+    }
+  ]
+}

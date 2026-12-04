@@ -1,0 +1,315 @@
+{
+  "p08-e1": [
+    {
+      "legende": "Couche 1 à cinq sans défenseur avec plots en 5-out : 1 passe à l'aile droite et coupe droit au cercle pendant que 3 et 5 glissent en fill and replace vers les spots libres.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": "sommet"},
+          {"type": "coupe", "de": "5", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "Pass & Cut"},
+          {"pos": "sommet", "texte": "fill and replace"}
+        ]
+      }
+    },
+    {
+      "legende": "À l'annonce « finition ! », 2 sert le coupeur au cercle ou renverse vers 3 monté au sommet pendant que 1 sort au coin opposé s'il n'est pas servi.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "cercle"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "aile_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"},
+          {"type": "coupe", "de": "1", "vers": "coin_g"},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "sortie rapide"}
+        ]
+      }
+    }
+  ],
+  "p08-e2": [
+    {
+      "legende": "En 3c3 avec trois plots (sommet, aile droite, coin droit), D2 ferme la ligne de passe : 1 pousse un dribble-at vers l'aile et 2 plonge en backdoor pendant que 3 monte en fill.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [77, 45]},
+          {"id": "D3", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [72, 42]},
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [64, 48], "texte": "dribble-at"},
+          {"pos": "cercle", "texte": "backdoor +3 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur sert le coupeur dans sa course au cercle par une passe à rebond, ou trouve 3 monté en fill à l'aile pour un tir ouvert si l'aide ferme la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [72, 42], "balle": true},
+          {"id": "2", "pos": [60, 20]},
+          {"id": "3", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [64, 38]},
+          {"id": "D2", "pos": [76, 36]},
+          {"id": "D3", "pos": [66, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "tir fill +2"}
+        ]
+      }
+    }
+  ],
+  "p08-e3": [
+    {
+      "legende": "Couche 2 en 4c4 : la balle circule du sommet vers l'aile droite qui entre le ballon au pivot ancré au poste bas droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "entrée poste bas"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès la passe au poste bas, l'ailier déclenche un Laker cut serré épaule contre épaule (devant ou derrière le pivot selon D2) pendant que 1 et 3 ouvrent des ressorties.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [45, 42]},
+          {"id": "D2", "pos": [70, 28]},
+          {"id": "D3", "pos": [27, 34]},
+          {"id": "D4", "pos": [56, 15]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle", "via": [[68, 19]]},
+          {"type": "coupe", "de": "1", "vers": "aile_g"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "passe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 25], "texte": "Laker cut serré"}
+        ]
+      }
+    }
+  ],
+  "p08-e4": [
+    {
+      "legende": "Couche 4 en 4c4 : 2 pénètre de l'aile droite vers la raquette ; les trois partenaires tournent ensemble en circle movement (4 monte en lift, 1 et 3 glissent à l'opposé).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 43]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [76, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [60, 26]},
+          {"type": "coupe", "de": "4", "vers": "aile_d"},
+          {"type": "coupe", "de": "1", "vers": "aile_g"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "lift du coin"},
+          {"pos": [38, 50], "texte": "circle movement"}
+        ]
+      }
+    },
+    {
+      "legende": "L'aide défensive ferme la pénétration : le porteur ressort vers 4 monté en lift dans ses yeux ou vers 1 glissé à l'aile opposée pour un tir ouvert à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": [60, 26], "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [34, 34]},
+          {"id": "D2", "pos": [64, 30]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [62, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"},
+          {"type": "passe", "de": "2", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "tir lift +4"}
+        ]
+      }
+    }
+  ],
+  "p08-e5": [
+    {
+      "legende": "En 5c5 Read & React sans dribble statique, la défense ferme l'aile droite : 1 enchaîne aussitôt un dribble-at pour lancer le backdoor de 2 pendant que 4 remonte en fill.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [77, 45]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [72, 42]},
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "coupe", "de": "4", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [64, 48], "texte": "couche 3 dribble-at"}
+        ]
+      }
+    },
+    {
+      "legende": "Si l'accès au cercle est fermé par l'aide, l'attaque enchaîne sans pause en couche 4 : pénétration, circle movement de l'arc et ressortie pour un tir ouvert à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [66, 30], "balle": true},
+          {"id": "2", "pos": "cercle"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "aile_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [60, 34]},
+          {"id": "D2", "pos": [54, 18]},
+          {"id": "D3", "pos": [30, 35]},
+          {"id": "D4", "pos": [68, 22]},
+          {"id": "D5", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "passe", "de": "1", "vers": "4"},
+          {"type": "coupe", "de": "4", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "enchaîner couches"}
+        ]
+      }
+    }
+  ],
+  "p08-e6": [
+    {
+      "legende": "En match à thème 5c5 Read & React, dès l'arrivée aux cinq spots du 5-out, le ballon commande la couche 1 : passe à l'aile, coupe au cercle et glissement en fill.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": "sommet"},
+          {"type": "coupe", "de": "5", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "couche 1 bonus"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans aucun système annoncé, une pénétration depuis l'aile déclenche la couche 4 (circle movement) pour ouvrir le tir à 3 points en lift avec maintien du repli.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_g"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [22, 18]},
+          {"id": "D2", "pos": [72, 34]},
+          {"id": "D3", "pos": [48, 43]},
+          {"id": "D4", "pos": [72, 18]},
+          {"id": "D5", "pos": [28, 35]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [60, 26]},
+          {"type": "coupe", "de": "4", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "passe", "de": "2", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "circle movement +1"}
+        ]
+      }
+    }
+  ]
+}

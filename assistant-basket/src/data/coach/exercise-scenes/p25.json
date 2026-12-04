@@ -1,0 +1,278 @@
+{
+  "p25-e1": [
+    {
+      "legende": "Atelier par paires à l'aile droite avec un plot à un mètre devant le tireur pour marquer la zone d'atterrissage interdite. Après sa passe, le défenseur sort en sprint puis freine par petits pas devant le plot, tandis que l'attaquant déclenche son tir en moins d'une demi-seconde.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 22] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D1", "vers": [72, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [76, 38], "texte": "plot atterrissage" },
+          { "pos": [86, 48], "texte": "tir 0,5 s" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur arrive lancé trop vite près du plot, l'attaquant attaque en ligne droite son pied avant en un ou deux dribbles vers le cercle sans baisser le ballon à la ceinture.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [78, 39] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [56, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [76, 30], "texte": "attaquer pied avant" }
+        ]
+      }
+    }
+  ],
+  "p25-e2": [
+    {
+      "legende": "En 2 contre 2, le porteur pénètre depuis le sommet vers la raquette. Si le défenseur du coin fait deux pas d'aide en regardant la balle, le partenaire du coin glisse le long de la ligne à 3 points dans son angle mort pour recevoir et tirer.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 44] },
+          { "id": "D2", "pos": [70, 22] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 24] },
+          { "type": "coupe", "de": "2", "vers": "aile_d" },
+          { "type": "passe", "de": "1", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": [84, 34], "texte": "glisser à l'arc" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur du coin s'enfonce profondément dans la peinture dos au coin, le partenaire coupe fort vers l'arceau mains hautes pour recevoir la passe dans le dos.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [48, 28], "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 34] },
+          { "id": "D2", "pos": [58, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [54, 12] },
+          { "type": "passe", "de": "1", "vers": [54, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 12], "texte": "coupe au dos" }
+        ]
+      }
+    }
+  ],
+  "p25-e3": [
+    {
+      "legende": "Situation à 3 contre 3 avec passeur en tête, poseur au coude gauche et tireur au coin gauche. Le défenseur du tireur annonce l'écran tôt, passe au-dessus sur la hanche du shooteur et conteste verticalement sans entrer dans la zone d'atterrissage.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [42, 24] },
+          { "id": "D3", "pos": [22, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_g", "via": [[28, 28]] },
+          { "type": "coupe", "de": "D3", "vers": [26, 36], "via": [[36, 32]] },
+          { "type": "passe", "de": "1", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [38, 38], "texte": "passer au-dessus" }
+        ]
+      }
+    },
+    {
+      "legende": "En lecture libre, si le défenseur colle trop haut pour anticiper le passage au-dessus de l'écran, le tireur lit la course et coupe dans le dos vers le cercle pour recevoir du passeur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": [24, 24] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [42, 24] },
+          { "id": "D3", "pos": [26, 32] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": [46, 12] },
+          { "type": "passe", "de": "1", "vers": [46, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [38, 12], "texte": "backdoor au cercle" }
+        ]
+      }
+    }
+  ],
+  "p25-e4": [
+    {
+      "legende": "Jeu réduit à 3 contre 3 : l'attaque démarre par une pénétration obligatoire vers la raquette pendant que les deux extérieurs appliquent la règle couper ou s'écarter selon la réaction des aides.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [74, 36] },
+          { "id": "D3", "pos": [36, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 26] },
+          { "type": "coupe", "de": "3", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [20, 30], "texte": "couper ou s'écarter" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur passe ressortie vers le tireur, le receveur décide en moins d'une demi-seconde (tir ou attaque du pied avant) pendant que le défenseur freine par petits pas et conteste verticalement hors de la zone d'atterrissage.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 26], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 34] },
+          { "id": "D2", "pos": [72, 34] },
+          { "id": "D3", "pos": [32, 30] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [24, 38] },
+          { "type": "dribble", "de": "3", "vers": [38, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [16, 48], "texte": "décision 0,5 s" }
+        ]
+      }
+    }
+  ],
+  "p25-e5": [
+    {
+      "legende": "À 4 contre 4 avec dribbles limités, le porteur attaque la raquette pendant que ses partenaires gardent leur coin ou glissent le long de l'arc pour préserver les couloirs.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [70, 36] },
+          { "id": "D3", "pos": [36, 18] },
+          { "id": "D4", "pos": [76, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [48, 24] },
+          { "type": "coupe", "de": "3", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [78, 12], "texte": "tenir son coin" }
+        ]
+      }
+    },
+    {
+      "legende": "À la réception sur passe ressortie, le joueur tire sans dribble ou attaque le pied avant en deux dribbles maximum pendant que la défense conteste droit et bloque au rebond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [48, 24] },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g", "balle": true },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 32] },
+          { "id": "D2", "pos": [70, 34] },
+          { "id": "D3", "pos": [26, 36] },
+          { "id": "D4", "pos": [74, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [38, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [18, 46], "texte": "2 dribbles max" }
+        ]
+      }
+    }
+  ],
+  "p25-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur pénétration dans l'axe, les joueurs sans ballon tiennent les coins ou glissent le long de l'arc pour déclencher un tir en moins d'une demi-seconde après passe ressortie (ou coupent dans le dos).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [48, 28], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [38, 14] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 36] },
+          { "id": "D2", "pos": [68, 32] },
+          { "id": "D3", "pos": [34, 18] },
+          { "id": "D4", "pos": [72, 18] },
+          { "id": "D5", "pos": [46, 16] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_g" },
+          { "type": "passe", "de": "1", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [20, 30], "texte": "tir 0,5 s" }
+        ]
+      }
+    },
+    {
+      "legende": "En défense, les extérieurs passent au-dessus des écrans, freinent sur leurs sorties défensives pour contester tout droit hors de la zone d'atterrissage et tous bloquent au rebond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [48, 34] },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g", "balle": true },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [38, 14] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 30] },
+          { "id": "D2", "pos": [70, 32] },
+          { "id": "D3", "pos": [26, 36] },
+          { "id": "D4", "pos": [72, 18] },
+          { "id": "D5", "pos": [44, 14] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D3", "vers": [24, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [30, 44], "texte": "freiner + bloquer" }
+        ]
+      }
+    }
+  ]
+}

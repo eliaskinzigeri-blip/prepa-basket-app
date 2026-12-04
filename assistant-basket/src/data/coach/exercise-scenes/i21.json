@@ -1,0 +1,318 @@
+{
+  "i21-e1": [
+    {
+      "legende": "Sans défense, les cinq attaquants s'installent en 1-3-1 dans les intervalles des cinq plots d'une zone 2-3 ; après deux renversements claqués sommet-aile, le 4 flashe au poste haut.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "bloc_g"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": [50, 29]}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "plots zone 2-3"},
+          {"pos": [70, 12], "texte": "coin court"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la relation haut-bas (high-low), l'aile droite sert le poste haut face au cercle tandis que le pivot plonge derrière le plot central pour finir dessous.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 29]},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 34], "texte": "poste haut"},
+          {"pos": "cercle", "texte": "relation high-low"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la troisième variante, l'aile droite fend l'intervalle entre les deux plots de droite puis ressort vers l'aile gauche qui déclenche sans baisser la balle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 29]},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 25]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "plots zone 2-3"},
+          {"pos": "aile_g", "texte": "tir sans baisser"}
+        ]
+      }
+    }
+  ],
+  "i21-e2": [
+    {
+      "legende": "En 3 contre 2 côté droit, le sommet claque la passe vers l'aile droite pour provoquer le coulissement du défenseur bas vers l'extérieur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 30]},
+          {"id": "D2", "pos": [63, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [73, 25]}
+        ],
+        "etiquettes": [
+          {"pos": [70, 12], "texte": "coin court"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que D2 sort sur elle, l'aile droite choisit selon le placement défensif de fendre tout droit l'intervalle entre D1 et D2 ou de servir le coin court.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [63, 35]},
+          {"id": "D2", "pos": [73, 25]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 27]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [65, 27], "texte": "fente intervalle"}
+        ]
+      }
+    }
+  ],
+  "i21-e3": [
+    {
+      "legende": "À 4 contre 3 face à un triangle défensif, une passe tendue sommet-aile fait coulisser la zone pendant que l'intérieur flashe au poste haut.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 31]},
+          {"id": "D2", "pos": [63, 18]},
+          {"id": "D3", "pos": [37, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "4", "vers": [50, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 36], "texte": "triangle 1-2"}
+        ]
+      }
+    },
+    {
+      "legende": "Servi face au panier aux lancers francs, l'intérieur aspire les deux défenseurs bas puis ressort en moins de deux secondes vers l'aile opposée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 28], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [63, 34]},
+          {"id": "D2", "pos": [58, 22]},
+          {"id": "D3", "pos": [43, 21]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "tir ouvert"}
+        ]
+      }
+    }
+  ],
+  "i21-e4": [
+    {
+      "legende": "En 4 contre 4 contre une boîte 2-2, les extérieurs occupent les intervalles et font circuler par passes claquées tandis que l'intérieur se propose au poste haut.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [68, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [61, 29]},
+          {"id": "D2", "pos": [39, 29]},
+          {"id": "D3", "pos": [62, 17]},
+          {"id": "D4", "pos": [38, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "4", "vers": [50, 28]}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "boîte 2-2"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans dribble latéral, l'aile droite exploite le déplacement collectif de la zone par une passe sautée tendue vers l'aile gauche ou une passe au poste haut.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 28]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 32]},
+          {"id": "D2", "pos": [48, 31]},
+          {"id": "D3", "pos": [67, 20]},
+          {"id": "D4", "pos": [44, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "passe sautée +1"}
+        ]
+      }
+    }
+  ],
+  "i21-e5": [
+    {
+      "legende": "En 5 contre 5 face à une vraie zone 2-3, l'attaque s'installe en 1-3-1 dans les intervalles et cherche l'entrée au poste haut dès le premier décalage sur l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 29]},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [61, 30]},
+          {"id": "D2", "pos": [39, 30]},
+          {"id": "D3", "pos": [50, 14]},
+          {"id": "D4", "pos": [64, 17]},
+          {"id": "D5", "pos": [36, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 35], "texte": "1-3-1 vs 2-3"}
+        ]
+      }
+    },
+    {
+      "legende": "Face au poste haut servi, la zone s'effondre : le 4 trouve soit le pivot en relation high-low au cercle, soit le tireur opposé derrière l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 29], "balle": true},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [66, 33]},
+          {"id": "D2", "pos": [47, 32]},
+          {"id": "D3", "pos": [52, 20]},
+          {"id": "D4", "pos": [63, 18]},
+          {"id": "D5", "pos": [40, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "4", "vers": "cercle"},
+          {"type": "passe", "de": "4", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "high-low +2"}
+        ]
+      }
+    }
+  ],
+  "i21-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : l'attaque déplace la zone 2-3 depuis le sommet puis l'ailier fend l'intervalle nord-sud entre le défenseur haut et le défenseur bas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 29]},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [61, 30]},
+          {"id": "D2", "pos": [39, 30]},
+          {"id": "D3", "pos": [50, 14]},
+          {"id": "D4", "pos": [64, 17]},
+          {"id": "D5", "pos": [36, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "dribble", "de": "2", "vers": [65, 25]}
+        ],
+        "etiquettes": [
+          {"pos": [65, 25], "texte": "fente intervalle"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que la fente fixe la ligne basse, le porteur sert le coin court pour les points bonus ou renverse à l'opposé vers un tir ouvert en rythme.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [65, 25], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 29]},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [66, 31]},
+          {"id": "D2", "pos": [46, 31]},
+          {"id": "D3", "pos": [54, 18]},
+          {"id": "D4", "pos": [62, 18]},
+          {"id": "D5", "pos": [41, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [70, 12], "texte": "coin court +2"}
+        ]
+      }
+    }
+  ]
+}

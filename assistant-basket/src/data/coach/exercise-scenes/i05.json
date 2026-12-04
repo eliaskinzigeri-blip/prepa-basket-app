@@ -1,0 +1,287 @@
+{
+  "i05-e1": [
+    {
+      "legende": "Série passe dedans : après le switch annoncé, le poseur plonge au plot à trois mètres et scelle le petit défenseur dans son dos, main cible levée pour recevoir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [46, 21]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 15]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 21], "texte": "plot scellé"},
+          {"pos": [54, 18], "texte": "main cible"}
+        ]
+      }
+    },
+    {
+      "legende": "Série duel au large : face au grand défenseur qui a changé sur lui, le porteur hésite puis change de rythme pour attaquer l'espace en dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [36, 24]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [49, 46]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 30], "via": [42, 42]}
+        ],
+        "etiquettes": [
+          {"pos": [54, 43], "texte": "switch du grand"}
+        ]
+      }
+    }
+  ],
+  "i05-e2": [
+    {
+      "legende": "En 3c3 avec switch obligatoire, le porteur est au sommet et l'écarteur dans le coin droit pendant que le poseur plonge après l'écran pour sceller le défenseur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [44, 51]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [46, 22]}
+        ],
+        "etiquettes": [
+          {"pos": [40, 55], "texte": "switch annoncé"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur regarde dedans en une demi-seconde et sert le poseur qui a scellé le défenseur dans la raquette pour exploiter le duel en moins de huit secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [46, 22]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 16]},
+          {"id": "D2", "pos": [49, 47]},
+          {"id": "D3", "pos": [76, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [55, 22], "texte": "moins de 8s"}
+        ]
+      }
+    }
+  ],
+  "i05-e3": [
+    {
+      "legende": "En 4c4 après switch, le porteur joue l'isolation sur l'aile droite en variant son rythme, tandis que les trois partenaires restent écartés au sommet et dans les coins.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [65, 25]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 44], "texte": "isolation mismatch"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur du coin droit quitte son joueur pour aider dans la raquette : le porteur ressort immédiatement vers l'écarteur libre prêt à tirer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 25], "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 44]},
+          {"id": "D2", "pos": [69, 31]},
+          {"id": "D3", "pos": [26, 20]},
+          {"id": "D4", "pos": [62, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [62, 14], "texte": "ressortie sur aide"}
+        ]
+      }
+    }
+  ],
+  "i05-e4": [
+    {
+      "legende": "En 4c4, le meneur appelle à voix haute le poseur dont le défenseur est le maillon faible pour l'amener sur l'écran en haut pendant que deux partenaires s'écartent.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 47]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 44], "texte": "maillon faible"}
+        ]
+      }
+    },
+    {
+      "legende": "La défense ayant changé sur l'écran, le porteur exploite immédiatement son avantage face au défenseur plus lent en attaquant vers la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [56, 47]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [57, 42]},
+          {"id": "D2", "pos": [52, 49]},
+          {"id": "D3", "pos": [28, 36]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [62, 26], "via": [58, 43]}
+        ],
+        "etiquettes": [
+          {"pos": [65, 36], "texte": "mismatch exploité"}
+        ]
+      }
+    }
+  ],
+  "i05-e5": [
+    {
+      "legende": "En 5c5, la défense change partout : trois plots marquent l'écartement dans les coins et sur l'aile faible pendant que le poseur monte poser l'écran.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [38, 34]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [44, 47]}
+        ],
+        "etiquettes": [
+          {"pos": [78, 44], "texte": "plot écartement"},
+          {"pos": [18, 25], "texte": "plot écartement"},
+          {"pos": [82, 25], "texte": "plot écartement"}
+        ]
+      }
+    },
+    {
+      "legende": "Après le switch, le porteur attaque le mismatch en moins de huit secondes, fixe l'aide du coin gauche et ressort vers le tireur prêt.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [40, 29], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [44, 45]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 40]},
+          {"id": "D2", "pos": [71, 35]},
+          {"id": "D3", "pos": [32, 21]},
+          {"id": "D4", "pos": [76, 18]},
+          {"id": "D5", "pos": [44, 34]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [32, 15], "texte": "ressortie 3 pts"}
+        ]
+      }
+    }
+  ],
+  "i05-e6": [
+    {
+      "legende": "En match 5c5 à thème, la défense change sur l'écran en haut et le poseur plonge aussitôt pour sceller le petit défenseur près du cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [56, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [27, 37]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [56, 51]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": [52, 22]}
+        ],
+        "etiquettes": [
+          {"pos": [59, 55], "texte": "switch"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur attaque en dribble contre le grand défenseur, attire l'aide du coin droit et ressort immédiatement vers le tireur actif dans le coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [61, 28], "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [48, 22]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 17]},
+          {"id": "D2", "pos": [30, 34]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [68, 22]},
+          {"id": "D5", "pos": [58, 34]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 16], "texte": "ressortie bonus"}
+        ]
+      }
+    }
+  ]
+}

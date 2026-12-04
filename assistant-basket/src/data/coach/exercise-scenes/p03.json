@@ -1,0 +1,372 @@
+{
+  "p03-e1": [
+    {
+      "legende": "Alignement Flex à cinq sans défenseur avec plots aux repères : 1 passe à 3 à l'aile droite puis file à l'aile gauche, tandis que 5 s'ancre au bloc gauche et que 2 coupe du coin vers le bloc droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": [65, 52]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "1", "vers": "aile_g"},
+          {"type": "ecran", "de": "5", "vers": [34, 16]},
+          {"type": "coupe", "de": "2", "vers": "bloc_d", "via": [[15, 10]]}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_g", "texte": "écran horizontal"},
+          {"pos": "aile_d", "texte": "plot aile"},
+          {"pos": [65, 57], "texte": "plot pointe"}
+        ]
+      }
+    },
+    {
+      "legende": "4 descend poser l'écran vertical pour 5 qui remonte à la pointe gauche ; 3 renverse la balle par 5 vers 1 arrivé à l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": [44, 48]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [38, 25]},
+          {"type": "coupe", "de": "5", "vers": [35, 52]},
+          {"type": "passe", "de": "3", "vers": [35, 52]},
+          {"type": "passe", "de": "5", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 34], "texte": "écran descendant"},
+          {"pos": [50, 56], "texte": "renversement"}
+        ]
+      }
+    },
+    {
+      "legende": "La boucle repart en miroir depuis l'aile gauche : 2 ancré au bloc droit pose l'écran horizontal pour 3 descendu au coin, puis remonte sur l'écran descendant de 4.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "bloc_g"},
+          {"id": "5", "pos": [65, 52]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [66, 16]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g", "via": [[85, 10]]},
+          {"type": "ecran", "de": "5", "vers": [62, 25]},
+          {"type": "coupe", "de": "2", "vers": [65, 52]}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "boucle en miroir"}
+        ]
+      }
+    }
+  ],
+  "p03-e2": [
+    {
+      "legende": "En 3 contre 3 avec un passeur fixe à l'aile droite, le bloc gauche pose l'écran horizontal pour l'attaquant du coin puis enchaîne en remontant sur l'écran descendant de la pointe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_g"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [18, 17]},
+          {"id": "D2", "pos": [40, 21]},
+          {"id": "D3", "pos": [38, 43]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [34, 16]},
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "ecran", "de": "3", "vers": [38, 25]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "passeur fixe"},
+          {"pos": "bloc_g", "texte": "flex puis down"}
+        ]
+      }
+    },
+    {
+      "legende": "Le passeur à l'aile lit en priorité la coupe Flex au cercle, ou sert la remontée du poseur vers la pointe gauche après l'écran descendant.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "cercle"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": [38, 26]},
+          {"id": "4", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 14]},
+          {"id": "D2", "pos": [44, 21]},
+          {"id": "D3", "pos": [36, 36]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [35, 52]},
+          {"type": "passe", "de": "4", "vers": "1"},
+          {"type": "passe", "de": "4", "vers": [35, 52]}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "cible 1 (+2)"},
+          {"pos": [35, 57], "texte": "cible 2 (+2)"}
+        ]
+      }
+    }
+  ],
+  "p03-e3": [
+    {
+      "legende": "Lecture 1 : si le défenseur du coin glisse sous l'écran horizontal, le coupeur freine derrière l'écran pour prendre le tir court sur passe de l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": [38, 48]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 36]},
+          {"id": "D2", "pos": [32, 13]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [42, 38]},
+          {"id": "D5", "pos": [42, 20]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [34, 16]},
+          {"type": "coupe", "de": "2", "vers": [46, 20]},
+          {"type": "passe", "de": "3", "vers": [46, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [46, 26], "texte": "arrêt derrière écran"}
+        ]
+      }
+    },
+    {
+      "legende": "Lecture 2 : sur la remontée après l'écran descendant, le défenseur surjoue par le haut : le coupeur plonge aussitôt dans le dos vers la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": [38, 26]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 36]},
+          {"id": "D2", "pos": [58, 17]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [43, 28]},
+          {"id": "D5", "pos": [33, 39]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle", "via": [[31, 34]]},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [33, 45], "texte": "sur-jeu = dos"}
+        ]
+      }
+    },
+    {
+      "legende": "Lecture 3 : quand les défenseurs changent sur l'écran, le plus grand verrouille son petit défenseur au bloc bas côté fort pour recevoir du passeur à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [42, 28]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 36]},
+          {"id": "D2", "pos": [40, 13]},
+          {"id": "D3", "pos": [80, 18]},
+          {"id": "D4", "pos": [44, 21]},
+          {"id": "D5", "pos": [40, 35]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_g", "texte": "duel poste bas"}
+        ]
+      }
+    }
+  ],
+  "p03-e4": [
+    {
+      "legende": "En 4 contre 4 Flex patient, le premier cycle s'enchaîne avec écran horizontal pour le coin puis écran descendant et passe de renversement en haut.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [37, 43]},
+          {"id": "D2", "pos": [18, 17]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [41, 21]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [34, 16]},
+          {"type": "coupe", "de": "2", "vers": "bloc_d"},
+          {"type": "ecran", "de": "1", "vers": [38, 25]},
+          {"type": "passe", "de": "3", "vers": [35, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 57], "texte": "cycle 1 patient"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le lay-up n'est pas ouvert, la balle est renversée vers l'aile gauche pour lancer immédiatement le deuxième cycle en miroir avant de tirer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [65, 52]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 36]},
+          {"id": "D2", "pos": [58, 19]},
+          {"id": "D3", "pos": [80, 18]},
+          {"id": "D4", "pos": [62, 43]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [66, 16]},
+          {"type": "coupe", "de": "3", "vers": "bloc_g"},
+          {"type": "ecran", "de": "4", "vers": [62, 25]},
+          {"type": "coupe", "de": "2", "vers": [65, 52]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "cycle 2 (+2)"}
+        ]
+      }
+    }
+  ],
+  "p03-e5": [
+    {
+      "legende": "Contre une défense qui change systématiquement sur tous les écrans, le grand bloque son petit défenseur au bloc côté fort ; l'ailier descend l'angle de passe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": [38, 26]},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 36]},
+          {"id": "D2", "pos": [62, 21]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [42, 32]},
+          {"id": "D5", "pos": [40, 19]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "3", "vers": [86, 26]},
+          {"type": "passe", "de": "3", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": [86, 20], "texte": "descendre l'angle"},
+          {"pos": "bloc_d", "texte": "verrouiller switch"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense anticipe le changement avant le contact, le poseur d'écran glisse aussitôt (slip) vers le cercle pour recevoir la passe directe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": [35, 52]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 36]},
+          {"id": "D2", "pos": [28, 17]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [37, 43]},
+          {"id": "D5", "pos": [45, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "slip du poseur"}
+        ]
+      }
+    }
+  ],
+  "p03-e6": [
+    {
+      "legende": "En match à thème 5 contre 5, dès que la défense est repliée, le meneur lance le Flex par une passe à l'aile droite et l'attaque déclenche l'écran horizontal.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": [65, 52]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [37, 43]},
+          {"id": "D2", "pos": [18, 17]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [63, 43]},
+          {"id": "D5", "pos": [42, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "1", "vers": "aile_g"},
+          {"type": "ecran", "de": "5", "vers": [34, 16]},
+          {"type": "coupe", "de": "2", "vers": "bloc_d"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_g", "texte": "lancement Flex"}
+        ]
+      }
+    },
+    {
+      "legende": "Les deux équipes enchaînent l'écran descendant et les renversements complets pour user la défense et décrocher les paniers bonifiés.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": [44, 48]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 36]},
+          {"id": "D2", "pos": [58, 19]},
+          {"id": "D3", "pos": [74, 38]},
+          {"id": "D4", "pos": [40, 38]},
+          {"id": "D5", "pos": [43, 21]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [38, 25]},
+          {"type": "coupe", "de": "5", "vers": [35, 52]},
+          {"type": "passe", "de": "3", "vers": [35, 52]},
+          {"type": "passe", "de": "5", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": [35, 57], "texte": "renversement +1"}
+        ]
+      }
+    }
+  ]
+}

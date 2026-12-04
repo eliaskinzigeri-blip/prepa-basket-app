@@ -276,7 +276,7 @@
           { "type": "coupe", "de": "D2", "vers": [26, 38] }
         ],
         "etiquettes": [
-          { "pos": [26, 46], "texte": "zone libre 3 pts" }
+          { "pos": [26, 46], "texte": "zone atterrissage libre" }
         ]
       }
     }

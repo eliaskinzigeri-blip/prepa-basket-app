@@ -1,0 +1,316 @@
+{
+  "p11-e1": [
+    {
+      "legende": "Départ Zipper sans défenseur avec plots aux repères : 1 ajuste son dribble à gauche, 4 descend poser l'écran pour 2 qui remonte au sommet, puis la balle va à 3 à l'aile pendant que 2 plonge sous le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [36, 52]},
+          {"type": "ecran", "de": "4", "vers": [60, 22]},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "cercle", "via": [[50, 32]]}
+        ],
+        "etiquettes": [
+          {"pos": [60, 27], "texte": "écran Zipper"},
+          {"pos": "bloc_d", "texte": "plot bloc"}
+        ]
+      }
+    },
+    {
+      "legende": "Enchaînement Floppy : depuis le dessous du cercle, 2 feinte à gauche puis frotte les épaules du staggered screen (4 et 5) à droite pour sortir en curl, fade ou flare sur passe de 3.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 22]},
+          {"id": "2", "pos": [50, 11]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [66, 33]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[68, 20]]},
+          {"type": "coupe", "de": "2", "vers": "coin_d", "via": [[70, 22]]},
+          {"type": "passe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [66, 38], "texte": "staggered screen"},
+          {"pos": "aile_d", "texte": "curl, fade, flare"}
+        ]
+      }
+    }
+  ],
+  "p11-e2": [
+    {
+      "legende": "En 3c2 Zipper côté droit, 1 dribble vers la gauche pour ouvrir l'angle pendant que 4 descend poser l'écran ; si D2 suit par l'écran, 2 remonte au sommet pour jouer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [64, 17]},
+          {"id": "D4", "pos": [56, 26]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 52]},
+          {"type": "ecran", "de": "4", "vers": [60, 23]},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "remontée Zipper"}
+        ]
+      }
+    },
+    {
+      "legende": "Si D2 anticipe devant 4 pour fermer la remontée au sommet, 2 plonge aussitôt en backdoor vers le cercle (ou 4 roule au cercle en cas de switch).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 52], "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "4", "pos": [60, 23]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [54, 30]},
+          {"id": "D4", "pos": [55, 21]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "backdoor +3 pts"}
+        ]
+      }
+    }
+  ],
+  "p11-e3": [
+    {
+      "legende": "En 3c3 Floppy côté staggered avec passeur fixe à l'aile gauche, 2 feinte à gauche sous le panneau puis attaque le double écran étagé de 4 et 5 en frottant les épaules.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": [50, 11]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [66, 33]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [54, 15]},
+          {"id": "D4", "pos": [58, 20]},
+          {"id": "D5", "pos": [60, 31]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [68, 36], "via": [[45, 13], [67, 20]]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "passeur fixe"},
+          {"pos": [68, 25], "texte": "frotter l'épaule"}
+        ]
+      }
+    },
+    {
+      "legende": "À la sortie du staggered screen, 2 lit les hanches de D2 : curl au cercle s'il suit en trail, fade à 3 points s'il passe dessous, ou flare au coin s'il anticipe par-dessus.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": [70, 36]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [66, 33]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [62, 36]},
+          {"id": "D4", "pos": [56, 20]},
+          {"id": "D5", "pos": [59, 29]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "raquette"},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "passe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "trail = curl"},
+          {"pos": "aile_d", "texte": "under = fade"},
+          {"pos": "coin_d", "texte": "triche = flare"}
+        ]
+      }
+    }
+  ],
+  "p11-e4": [
+    {
+      "legende": "En 4c4 Floppy complet, 2 lit les pieds de D2 sous le panneau pour choisir entre la porte gauche (écran simple de 1) et la porte droite (staggered screen de 4 et 5).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 24]},
+          {"id": "2", "pos": [50, 11]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [66, 33]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 25]},
+          {"id": "D2", "pos": [53, 15]},
+          {"id": "D4", "pos": [58, 20]},
+          {"id": "D5", "pos": [60, 31]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_g", "via": [[34, 24]]},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[68, 28]]}
+        ],
+        "etiquettes": [
+          {"pos": [34, 18], "texte": "porte gauche"},
+          {"pos": [68, 20], "texte": "porte droite"}
+        ]
+      }
+    },
+    {
+      "legende": "Le passeur à l'aile sert la sortie libre du tireur ou punit tout changement défensif en passant aux poseurs qui plongent vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 24]},
+          {"id": "2", "pos": [70, 36]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [66, 33]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 25]},
+          {"id": "D2", "pos": [62, 34]},
+          {"id": "D4", "pos": [56, 20]},
+          {"id": "D5", "pos": [68, 38]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "2"},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "switch = rouleur"}
+        ]
+      }
+    }
+  ],
+  "p11-e5": [
+    {
+      "legende": "En 5c5 Zipper enchaîné Floppy, 4 descend poser l'écran Zipper pour 2 qui remonte au sommet (ou coupe backdoor), reçoit de 1, transmet à 3 à l'aile et plonge sous le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [64, 17]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [56, 26]},
+          {"id": "D5", "pos": [40, 17]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [60, 22]},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "1", "vers": "sommet"},
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "Zipper puis Floppy"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur le Floppy lancé depuis l'aile gauche, 2 choisit sa sortie face aux aides (curl, fade ou flare) tandis que les intérieurs verrouillent tout mismatch sur switch.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 22]},
+          {"id": "2", "pos": [50, 11]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [66, 33]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 25]},
+          {"id": "D2", "pos": [53, 15]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [58, 20]},
+          {"id": "D5", "pos": [60, 31]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[68, 28]]},
+          {"type": "passe", "de": "3", "vers": "aile_d"},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "lecture +1 pt"}
+        ]
+      }
+    }
+  ],
+  "p11-e6": [
+    {
+      "legende": "En match à thème 5c5, sur défense placée le meneur annonce « Zipper ! » : 4 pose l'écran descendant au 2 pendant que 3 et 5 préparent l'enchaînement côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [64, 17]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [56, 26]},
+          {"id": "D5", "pos": [40, 17]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [60, 22]},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "appel Zipper !"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur l'appel « Floppy ! », 2 sort du staggered screen pour prendre le tir ou couper au cercle pendant que 1 et 3 assurent la sécurité du repli défensif.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 48]},
+          {"id": "2", "pos": [50, 11]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [66, 33]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 38]},
+          {"id": "D2", "pos": [54, 16]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [58, 20]},
+          {"id": "D5", "pos": [60, 31]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[68, 28]]},
+          {"type": "passe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "bonus Floppy +2"},
+          {"pos": [44, 54], "texte": "repli sécurité"}
+        ]
+      }
+    }
+  ]
+}

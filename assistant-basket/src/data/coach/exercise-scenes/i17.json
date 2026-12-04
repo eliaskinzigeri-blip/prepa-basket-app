@@ -1,0 +1,301 @@
+{
+  "i17-e1": [
+    {
+      "legende": "Sans défense, l'ailier passe au joueur fixe au poste bas et glisse aussitôt derrière l'arc jusqu'au plot du coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "bloc_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "plot coin"},
+          {"pos": "sommet", "texte": "plot sommet"}
+        ]
+      }
+    },
+    {
+      "legende": "Arrêté en équilibre derrière la ligne à trois points, le passeur reçoit la ressortie tendue du poste bas et tire sans dribbler.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir sans dribble"},
+          {"pos": "sommet", "texte": "plot sommet"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur le geste du coach vers le haut, l'ailier remonte plutôt en soupape vers le plot du sommet pour recevoir la ressortie et tirer en rythme.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d"},
+          {"id": "2", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "sommet"},
+          {"type": "passe", "de": "2", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "soupape 3 pts"},
+          {"pos": "coin_d", "texte": "plot coin"}
+        ]
+      }
+    }
+  ],
+  "i17-e2": [
+    {
+      "legende": "En 2 contre 2 côté droit, l'ailier sert l'intérieur au poste bas puis glisse derrière la ligne à trois points vers le coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [73, 37]},
+          {"id": "D2", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": [61, 27], "texte": "plot d'aide"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que D1 touche le plot d'aide et regarde le ballon, l'intérieur ressort dans l'angle mort vers le coin pour un tir ouvert à trois points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [61, 27]},
+          {"id": "D2", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": [61, 27], "texte": "aide au plot"},
+          {"pos": "coin_d", "texte": "tir ouvert"}
+        ]
+      }
+    }
+  ],
+  "i17-e3": [
+    {
+      "legende": "À 3 contre 3, le porteur perce depuis le sommet côté droit : l'ailier droit glisse au coin et l'attaquant côté opposé remonte en soupape à l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [62, 26]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "glissade coin"},
+          {"pos": "aile_g", "texte": "soupape"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur fixe la défense dans la raquette et dispose de deux solutions claires : servir la glissade au coin ou renverser vers l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [62, 26], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [57, 25]},
+          {"id": "D2", "pos": [72, 22]},
+          {"id": "D3", "pos": [38, 30]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir équilibré"}
+        ]
+      }
+    }
+  ],
+  "i17-e4": [
+    {
+      "legende": "En 3 contre 3 avec un pivot offensif fixe au poste bas, l'ailier passe dedans puis glisse aussitôt au coin sous les deux secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "glissade < 2 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Le pivot fixe l'aide de D2 et ressort vers le tireur glissé au coin tandis que le sommet reste disponible en soupape de sécurité.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 39]},
+          {"id": "D2", "pos": [68, 25]},
+          {"id": "D3", "pos": [34, 29]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "soupape haute"},
+          {"pos": "coin_d", "texte": "tir direct"}
+        ]
+      }
+    }
+  ],
+  "i17-e5": [
+    {
+      "legende": "À 4 contre 4, la première vague s'enclenche sur pénétration depuis le sommet : glissade au coin droit, lift côté faible à l'aile gauche et glissement du pivot au dunker spot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [39, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [62, 30]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "4", "vers": [35, 10]}
+        ],
+        "etiquettes": [
+          {"pos": [35, 10], "texte": "dunker spot"},
+          {"pos": "aile_g", "texte": "lift côté faible"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la deuxième vague, la balle renversée à l'aile gauche attaque de nouveau pendant que le partenaire remonte en soupape au sommet pour un tir en réception.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [62, 30]},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": [35, 10]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 29]},
+          {"id": "D2", "pos": [75, 19]},
+          {"id": "D3", "pos": [34, 33]},
+          {"id": "D4", "pos": [42, 13]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "3", "vers": [37, 25]},
+          {"type": "coupe", "de": "1", "vers": "sommet"},
+          {"type": "passe", "de": "3", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "2e vague tir"}
+        ]
+      }
+    }
+  ],
+  "i17-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : dès la passe de l'aile droite au poste bas, le passeur glisse dans l'angle mort vers le coin tandis que le sommet garde la soupape.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [22, 18]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "soupape haute"}
+        ]
+      }
+    },
+    {
+      "legende": "Le pivot fixe l'aide de D2 et ressort immédiatement vers le coin droit où le tireur, déjà freiné et équilibré sans dribble, prend le tir bonifié.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 39]},
+          {"id": "D2", "pos": [68, 25]},
+          {"id": "D3", "pos": [34, 30]},
+          {"id": "D4", "pos": [28, 19]},
+          {"id": "D5", "pos": [56, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir bonus +2"}
+        ]
+      }
+    }
+  ]
+}

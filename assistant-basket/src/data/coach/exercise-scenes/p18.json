@@ -1,0 +1,284 @@
+{
+  "p18-e1": [
+    {
+      "legende": "Travail analytique sur deux colonnes derrière la ligne médiane avec un plot d'hésitation devant l'arc et un plot au coude. Le porteur avance, ralentit en levant les yeux au premier plot puis explose jusqu'au double pas.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [70, 78], "balle": true },
+          { "id": "2", "pos": [30, 78] }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [54, 14], "via": [[70, 56]] }
+        ],
+        "etiquettes": [
+          { "pos": [70, 56], "texte": "plot hésitation" },
+          { "pos": [30, 56], "texte": "plot hésitation" },
+          { "pos": "coude_d", "texte": "plot coude" },
+          { "pos": "coude_g", "texte": "plot coude" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur le deuxième passage, le joueur attaque fort vers le plot du coude, plante vivement son pied avant et recule en pas arrière équilibré derrière l'arc pour armer un tir vertical.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [64, 30], "balle": true },
+          { "id": "2", "pos": [30, 78] }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [76, 44] }
+        ],
+        "etiquettes": [
+          { "pos": "coude_d", "texte": "planter pied" },
+          { "pos": [78, 52], "texte": "pas arrière 3pts" }
+        ]
+      }
+    }
+  ],
+  "p18-e2": [
+    {
+      "legende": "Duel à 1 contre 1 avec deux partenaires relais immobiles dans les coins. Après la passe d'un coin vers le sommet, le défenseur touche la ligne des lancers francs puis sort défendre.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "coin_g", "balle": true },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 28] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "1" },
+          { "type": "coupe", "de": "D1", "vers": [50, 44] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 22], "texte": "touche LF" }
+        ]
+      }
+    },
+    {
+      "legende": "L'attaquant lance une hésitation et lit les hanches du défenseur en cinq dribbles maximum : si le défenseur recule protéger la raquette, il plante son pied avant pour tirer en pas arrière derrière l'arc (ou passe vers un coin si bloqué).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [52, 46], "balle": true },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 30] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [56, 56] },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 22], "texte": "recul = step-back" }
+        ]
+      }
+    }
+  ],
+  "p18-e3": [
+    {
+      "legende": "En 3 contre 3, le créateur à l'aile droite attaque son vis-à-vis par une hésitation vive pendant que ses deux partenaires gardent les coins ouverts et que le défenseur côté faible prépare son aide dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "coin_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 38] },
+          { "id": "D2", "pos": [74, 18] },
+          { "id": "D3", "pos": [38, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [64, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [76, 48], "texte": "hésitation" }
+        ]
+      }
+    },
+    {
+      "legende": "Une fois le premier défenseur battu, le porteur lit simultanément son vis-à-vis et le défenseur du coin fort : s'il aide dans la peinture, il ressort la passe au coin ouvert pour punir en rythme.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [64, 24], "balle": true },
+          { "id": "2", "pos": "coin_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [72, 32] },
+          { "id": "D2", "pos": [66, 16] },
+          { "id": "D3", "pos": [44, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "dribble", "de": "2", "vers": [72, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [70, 22], "texte": "aide ferme peinture" }
+        ]
+      }
+    }
+  ],
+  "p18-e4": [
+    {
+      "legende": "Jeu réduit à 4 contre 4 avec écran porteur haut suivi d'un switch défensif imposé. Dès l'annonce Switch, les trois partenaires sans ballon vident la tête de raquette vers les coins et l'aile opposée.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [58, 48] },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 48] },
+          { "id": "D2", "pos": [56, 40] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [76, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [48, 52] },
+          { "type": "coupe", "de": "2", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 34], "texte": "switch imposé" }
+        ]
+      }
+    },
+    {
+      "legende": "Avec huit secondes restantes, le porteur attaque le défenseur grand par une hésitation ou un piétinement : débordement s'il monte haut, pas arrière à 3 points s'il recule, ou passe vers le coin si l'aide s'avance.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 52], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [28, 36] },
+          { "id": "D2", "pos": [50, 42] },
+          { "id": "D3", "pos": [30, 18] },
+          { "id": "D4", "pos": [68, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [54, 24] },
+          { "type": "passe", "de": "1", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [56, 32], "texte": "lire le grand" }
+        ]
+      }
+    }
+  ],
+  "p18-e5": [
+    {
+      "legende": "À 5 contre 5, l'attaque s'organise avec quatre extérieurs très larges et un intérieur au dunker spot. Le porteur casse le rythme par une hésitation après trois dribbles max pendant que l'intérieur glisse côté opposé.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [62, 12] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [74, 36] },
+          { "id": "D4", "pos": [22, 18] },
+          { "id": "D5", "pos": [56, 16] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [44, 30] },
+          { "type": "coupe", "de": "5", "vers": [36, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 8], "texte": "dunker spot" }
+        ]
+      }
+    },
+    {
+      "legende": "La rupture de rythme attire l'aide dans la peinture : le porteur sert soit le tireur grand ouvert dans le coin gauche, soit l'intérieur au dunker spot.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [44, 28], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [36, 12] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 36] },
+          { "id": "D2", "pos": [28, 32] },
+          { "id": "D3", "pos": [66, 30] },
+          { "id": "D4", "pos": [32, 18] },
+          { "id": "D5", "pos": [46, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "passe", "de": "1", "vers": "5" }
+        ],
+        "etiquettes": [
+          { "pos": [42, 20], "texte": "aide attirée" }
+        ]
+      }
+    }
+  ],
+  "p18-e6": [
+    {
+      "legende": "Match à thème à 5 contre 5 : en transition comme en attaque placée, le porteur casse sa vitesse par une hésitation pour dépasser son défenseur et pénétrer au cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [56, 48], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [38, 14] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 38] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [76, 18] },
+          { "id": "D4", "pos": [22, 18] },
+          { "id": "D5", "pos": [44, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [52, 16], "via": [[58, 36]] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 36], "texte": "lent puis rapide" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur recule dans la raquette ou en fin d'horloge, le porteur déclenche un pas arrière en équilibre derrière l'arc, ou récompense un partenaire ouvert au coin.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [60, 42], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": [38, 14] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 28] },
+          { "id": "D2", "pos": [28, 36] },
+          { "id": "D3", "pos": [74, 18] },
+          { "id": "D4", "pos": [22, 18] },
+          { "id": "D5", "pos": [44, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [68, 52] },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [76, 56], "texte": "step-back équilibré" }
+        ]
+      }
+    }
+  ]
+}

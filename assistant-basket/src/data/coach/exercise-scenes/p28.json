@@ -1,0 +1,289 @@
+{
+  "p28-e1": [
+    {
+      "legende": "À 3 contre 2, l'attaque passe puis pénètre à vitesse réelle pendant deux secondes avant le coup de sifflet Arrêt sur image. Tout le monde se fige pour que les observateurs analysent l'espacement et les aides avant le choix final.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 36] },
+          { "id": "D2", "pos": [48, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "dribble", "de": "2", "vers": [62, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 32], "texte": "arrêt sur image" }
+        ]
+      }
+    },
+    {
+      "legende": "Au signal de reprise après le vote des observateurs, le porteur applique le choix juste identifié : face au défenseur qui ferme la peinture, il délivre la passe tendue au partenaire démarqué dans le coin gauche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [62, 24], "balle": true },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [70, 32] },
+          { "id": "D2", "pos": [56, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [22, 10], "texte": "option prioritaire" }
+        ]
+      }
+    }
+  ],
+  "p28-e2": [
+    {
+      "legende": "En 2 contre 2 (Profil 1 : shooteur pur à serrer), le défenseur décale ses appuis d'un demi-pas pour fermer la main droite du porteur et garde une main haute proche derrière l'arc sans laisser d'espace.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 42] },
+          { "id": "D2", "pos": [30, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [72, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [82, 50], "texte": "fermer main droite" }
+        ]
+      }
+    },
+    {
+      "legende": "Profil 2 (dribbleur rapide faible au tir) : le défenseur freine à un mètre et demi pour contenir la pénétration tout en orientant l'attaquant vers sa main gauche et l'aide intérieure.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 40] },
+          { "id": "D2", "pos": [36, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [38, 30] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 34], "texte": "recul 1,5 m" }
+        ]
+      }
+    }
+  ],
+  "p28-e3": [
+    {
+      "legende": "En 3 contre 3 avec mini-rapport d'avant-match : l'attaque appelle dès le départ le joueur gardé par le défenseur qui change systématiquement afin d'obtenir le duel favorable au sommet.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [24, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [56, 48] },
+          { "type": "dribble", "de": "1", "vers": [50, 30] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 46], "texte": "cible switch" }
+        ]
+      }
+    },
+    {
+      "legende": "En pénétrant dans la raquette, le porteur lit en direct le défenseur du coin gauche : s'il aide tôt comme prévu par la fiche, il passe avant son arrêt ; s'il reste collé lors de l'inversion surprise, le porteur finit au cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 28], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [68, 34] },
+          { "id": "D2", "pos": [56, 36] },
+          { "id": "D3", "pos": [38, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "dribble", "de": "1", "vers": [50, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [36, 12], "texte": "lire l'aide réelle" }
+        ]
+      }
+    }
+  ],
+  "p28-e4": [
+    {
+      "legende": "À 4 contre 4 sur les deux premières actions, l'attaque punit exactement la fiche de départ (recul du pivot et passage dessous sur l'arrière) par un tir à 3 points ou un tir en cloche en sortie d'écran.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [56, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 38] },
+          { "id": "D2", "pos": [74, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [50, 24] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [60, 50] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 18], "texte": "plan drop" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur le changement tactique surprise (sortie haute agressive à deux sur l'écran), le porteur l'annonce à voix haute à son équipe, recule d'un dribble d'appui et sert le poseur en roulement court.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [58, 52], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [52, 42] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 46] },
+          { "id": "D2", "pos": [74, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [64, 44] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [46, 62] },
+          { "type": "coupe", "de": "4", "vers": [50, 26] },
+          { "type": "passe", "de": "1", "vers": [50, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [64, 58], "texte": "ils sortent haut" }
+        ]
+      }
+    }
+  ],
+  "p28-e5": [
+    {
+      "legende": "À 5 contre 5 avec fiche de préparation à trois clés : la défense ferme la main droite du porteur principal en tête de raquette et reste collée au tireur ciblé dans le coin gauche sans l'abandonner.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "coude_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 48] },
+          { "id": "D2", "pos": [72, 36] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [72, 20] },
+          { "id": "D5", "pos": [44, 24] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [38, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [62, 52], "texte": "main droite fermée" },
+          { "pos": [22, 10], "texte": "serrer le tireur" }
+        ]
+      }
+    },
+    {
+      "legende": "En attaque, l'équipe exploite la troisième clé (couverture d'écran adverse ou ajustement secret de la seconde manche) en décalant rapidement la balle vers le côté ouvert ou le rouleur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [56, 48] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [72, 36] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [72, 20] },
+          { "id": "D5", "pos": [52, 32] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [60, 32] },
+          { "type": "coupe", "de": "5", "vers": [48, 16] },
+          { "type": "passe", "de": "1", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "3e clé offensive" }
+        ]
+      }
+    }
+  ],
+  "p28-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 (QI basket et décisions) : en première mi-temps, le porteur attaque les espaces, fixe l'aide dans la peinture et privilégie la passe ressortie vers le coin droit ouvert avant le résultat du tir.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 28], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [38, 14] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 38] },
+          { "id": "D2", "pos": [28, 34] },
+          { "id": "D3", "pos": [26, 18] },
+          { "id": "D4", "pos": [68, 18] },
+          { "id": "D5", "pos": [44, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [70, 10], "texte": "bon choix collectif" }
+        ]
+      }
+    },
+    {
+      "legende": "En seconde mi-temps, face à l'ajustement surprise en zone 2-3, l'attaque l'annonce tout de suite, ajuste sa parité (sommet, deux ailes, poste haut et coin court) et fend l'intervalle pour punir.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d", "balle": true },
+          { "id": "4", "pos": [74, 10] },
+          { "id": "5", "pos": [48, 28] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [40, 36] },
+          { "id": "D2", "pos": [62, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [50, 14] },
+          { "id": "D5", "pos": [74, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [64, 24] },
+          { "type": "passe", "de": "3", "vers": "5" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 56], "texte": "adaptation zone 2-3" }
+        ]
+      }
+    }
+  ]
+}

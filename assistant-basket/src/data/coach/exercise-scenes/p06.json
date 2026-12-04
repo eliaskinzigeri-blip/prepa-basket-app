@@ -1,0 +1,315 @@
+{
+  "p06-e1": [
+    {
+      "legende": "Vague à cinq sans défenseur avec plots aux 5 spots derrière l'arc : 1 pousse la balle dans l'axe, 2 et 3 contournent les plots de touche vers les coins, 4 file à l'aile gauche et 5 suit en suiveur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 72], "balle": true},
+          {"id": "2", "pos": [86, 74]},
+          {"id": "3", "pos": [14, 74]},
+          {"id": "4", "pos": [20, 62]},
+          {"id": "5", "pos": [48, 84]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d", "via": [[92, 48]]},
+          {"type": "coupe", "de": "3", "vers": "coin_g", "via": [[8, 48]]},
+          {"type": "coupe", "de": "4", "vers": "aile_g"},
+          {"type": "coupe", "de": "5", "vers": [56, 56]}
+        ],
+        "etiquettes": [
+          {"pos": [90, 56], "texte": "plot touche"},
+          {"pos": "coin_d", "texte": "plot 5 spots"},
+          {"pos": "sommet", "texte": "drag screen"}
+        ]
+      }
+    },
+    {
+      "legende": "Arrivé au sommet, 1 utilise le drag screen de 5 pour pénétrer dans une raquette vide, ressort en kick-out vers le coin puis enchaîne passe, coupe au cercle et fill.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": [56, 49]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [56, 53]},
+          {"type": "dribble", "de": "1", "vers": [60, 30]},
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "kick-out en rythme"}
+        ]
+      }
+    }
+  ],
+  "p06-e2": [
+    {
+      "legende": "En 3c2 sur demi-terrain avec trois plots (sommet, aile droite, coin droit), le porteur attaque aussitôt la raquette ouverte pour fixer les deux défenseurs et ressortir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 23]},
+          {"id": "D2", "pos": [58, 19]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [54, 32]},
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "plot sommet"},
+          {"pos": "aile_d", "texte": "kick-out 6 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe de ressortie à l'aile, le receveur lit le close-out de D2 : tir ouvert si le défenseur freine loin, ou attaque du pied avancé vers le cercle s'il arrive lancé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [54, 34]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 22]},
+          {"id": "D2", "pos": [74, 34]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": "cercle"},
+          {"type": "coupe", "de": "1", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [74, 40], "texte": "lire close-out"}
+        ]
+      }
+    }
+  ],
+  "p06-e3": [
+    {
+      "legende": "En 4-out continu avec plots aux deux couloirs hauts et aux deux coins, chaque passe déclenche une coupe au cercle pendant que les trois autres glissent en fill.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D2", "pos": [62, 43]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": [35, 52]}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe + fill"},
+          {"pos": [35, 57], "texte": "plot 4-out"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la coupe au cercle n'est pas servie, le coupeur sort aussitôt vers le coin opposé pour libérer la peinture avant la pénétration et le kick-out.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "cercle"},
+          {"id": "2", "pos": [65, 52], "balle": true},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 16]},
+          {"id": "D2", "pos": [62, 43]},
+          {"id": "D3", "pos": [38, 42]},
+          {"id": "D4", "pos": [74, 19]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "coin_g"},
+          {"type": "dribble", "de": "2", "vers": [60, 28]},
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "libérer peinture"}
+        ]
+      }
+    }
+  ],
+  "p06-e4": [
+    {
+      "legende": "En 4c4 pace and space, 1 pousse la balle en transition devant la défense qui replie ; 2 et 3 sprintent large aux coins pendant que 5 arrive poser le drag screen.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 62], "balle": true},
+          {"id": "2", "pos": [86, 52]},
+          {"id": "3", "pos": [14, 52]},
+          {"id": "5", "pos": [56, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 38]},
+          {"id": "D2", "pos": [64, 24]},
+          {"id": "D3", "pos": [36, 24]},
+          {"id": "D5", "pos": [52, 26]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "ecran", "de": "5", "vers": [56, 50]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "action 7 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Après le drag screen dans une raquette vide, 1 attaque l'intervalle, 5 roule fort au cercle pour attirer l'aide et la balle ressort vers le coin à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 46], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "5", "pos": [53, 38]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [53, 41]},
+          {"id": "D2", "pos": [68, 19]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D5", "pos": [50, 26]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [60, 28]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "kick-out 3 pts"}
+        ]
+      }
+    }
+  ],
+  "p06-e5": [
+    {
+      "legende": "En 5c5 open post avec plots aux cinq postes derrière l'arc, aucun attaquant ne stationne plus de 2 s dans la peinture ; la passe à l'aile lance la coupe et le fill.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "peinture 2 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Avec la raquette vidée, le porteur sur l'aile attaque son duel en 1c1, fixe le deuxième défenseur et claque le kick-out à hauteur de poitrine vers le coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_g"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [20, 18]},
+          {"id": "D2", "pos": [75, 38]},
+          {"id": "D3", "pos": [50, 47]},
+          {"id": "D4", "pos": [67, 20]},
+          {"id": "D5", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [66, 26]},
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "kick-out bonus +1"}
+        ]
+      }
+    }
+  ],
+  "p06-e6": [
+    {
+      "legende": "En match à thème 5c5 tout terrain, les couloirs s'écartent dès la relance pour occuper les coins avant le porteur et poser le drag screen dans les 8 premières secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 62], "balle": true},
+          {"id": "2", "pos": [86, 48]},
+          {"id": "3", "pos": [14, 48]},
+          {"id": "4", "pos": [22, 60]},
+          {"id": "5", "pos": [56, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 38]},
+          {"id": "D2", "pos": [68, 26]},
+          {"id": "D3", "pos": [32, 26]},
+          {"id": "D4", "pos": [38, 36]},
+          {"id": "D5", "pos": [52, 24]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "coupe", "de": "4", "vers": "aile_g"},
+          {"type": "ecran", "de": "5", "vers": [56, 50]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "transition 8 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la transition est freinée, l'équipe bascule sans temps mort en 5-out : pénétration, kick-out à 3 points vers le coin ouvert et un joueur en sécurité de repli.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 45]},
+          {"id": "D2", "pos": [76, 18]},
+          {"id": "D3", "pos": [36, 20]},
+          {"id": "D4", "pos": [27, 37]},
+          {"id": "D5", "pos": [73, 37]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [46, 28]},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "kick-out +1 pt"},
+          {"pos": [50, 64], "texte": "repli sécurité"}
+        ]
+      }
+    }
+  ]
+}

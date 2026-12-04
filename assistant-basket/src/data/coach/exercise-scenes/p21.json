@@ -1,0 +1,307 @@
+{
+  "p21-e1": [
+    {
+      "legende": "Mise en place avec plots aux deux coins et à l'aile opposée. Le porteur au sommet repère le défenseur en chasuble rouge et appelle en moins de deux secondes son partenaire à l'écran pendant que les autres dégagent vers les plots.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": [34, 42] },
+          { "id": "4", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [32, 34] },
+          { "id": "D4", "pos": [60, 26] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [56, 48] },
+          { "type": "coupe", "de": "3", "vers": "coin_g" },
+          { "type": "coupe", "de": "4", "vers": "coin_d" }
+        ],
+        "etiquettes": [
+          { "pos": [74, 46], "texte": "chasuble cible" },
+          { "pos": "coin_g", "texte": "plot espace" },
+          { "pos": "coin_d", "texte": "plot espace" }
+        ]
+      }
+    },
+    {
+      "legende": "Dès que la chasuble rouge échange sur l'écran, tous les partenaires tiennent les plots des coins et de l'aile pendant que le porteur attaque la cible dans les deux secondes (ou sert le slip au cercle si la cible recule).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 52], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [26, 36] },
+          { "id": "D2", "pos": [52, 44] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [76, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [54, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [60, 42], "texte": "switch puni" }
+        ]
+      }
+    }
+  ],
+  "p21-e2": [
+    {
+      "legende": "En 3 contre 3, le porteur au sommet appelle le partenaire gardé par la chasuble cible à l'écran pour forcer le switch avant cinq secondes, puis ce poseur file au coin opposé pour vider toute l'aile.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [24, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [56, 48] },
+          { "type": "coupe", "de": "2", "vers": "coin_d" }
+        ],
+        "etiquettes": [
+          { "pos": [74, 46], "texte": "cible switch" }
+        ]
+      }
+    },
+    {
+      "legende": "Une fois le switch obtenu et l'espace vidé aux coins, le porteur attaque aussitôt la cible sans dribbler sur place (ou sert le slip au cercle si elle recule, ou le tireur si le troisième défenseur aide).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 52], "balle": true },
+          { "id": "2", "pos": "coin_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [72, 18] },
+          { "id": "D2", "pos": [52, 44] },
+          { "id": "D3", "pos": [38, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [48, 22] },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 32], "texte": "attaque immédiate" }
+        ]
+      }
+    }
+  ],
+  "p21-e3": [
+    {
+      "legende": "Situation à 4 contre 4 juste après le switch obtenu en pointe droite : le porteur attaque agressivement son défenseur cible pour obliger l'aide à bouger de son coin ou de son aile.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "pointe_d", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [64, 42] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [76, 20] },
+          { "id": "D4", "pos": [24, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [60, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 42], "texte": "fixation cible" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur lit la provenance de l'aide venue sauver le maillon faible : si le défenseur du coin droit ferme la raquette, la passe part au coin droit ; si l'aide vient de l'autre côté, renversement vers l'aile gauche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [60, 26], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [68, 34] },
+          { "id": "D2", "pos": [30, 32] },
+          { "id": "D3", "pos": [68, 18] },
+          { "id": "D4", "pos": [40, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [74, 12], "texte": "coin ouvert" }
+        ]
+      }
+    }
+  ],
+  "p21-e4": [
+    {
+      "legende": "Jeu réduit à 4 contre 4 en quatorze secondes. Si la cible est le pivot lent, le porteur l'appelle en écran haut puis, après switch et dégagement des partenaires aux coins, l'attaque vite au périmètre.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [26, 20] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [74, 20] },
+          { "id": "D4", "pos": [50, 46] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [54, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 42], "texte": "grand au large" }
+        ]
+      }
+    },
+    {
+      "legende": "Si la cible est le petit défenseur, l'extérieur gardé par ce petit vient poser un écran sur le pivot pour le laisser verrouillé au poste bas, où le pivot reçoit aussitôt la passe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": [46, 20] },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [56, 16] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [46, 28] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [56, 18] },
+          { "type": "passe", "de": "1", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [66, 10], "texte": "petit au poste" }
+        ]
+      }
+    }
+  ],
+  "p21-e5": [
+    {
+      "legende": "À 5 contre 5 sur scénario de scouting (défenseur à quatre fautes), le partenaire gardé par la cible monte poser l'écran dans les sept premières secondes pendant que les autres préparent l'espacement aux coins.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [74, 38] },
+          { "id": "D5", "pos": [76, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "4", "vers": [56, 48] },
+          { "type": "coupe", "de": "4", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": [74, 46], "texte": "cible 4 fautes" }
+        ]
+      }
+    },
+    {
+      "legende": "Une fois le switch obtenu avec les quatre partenaires espacés, le porteur attaque la cible pour provoquer une faute, finir ou servir le coin ouvert dès que l'aide intervient (ou enchaîner sur coupe si la défense esquive).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 50], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [68, 36] },
+          { "id": "D2", "pos": [30, 32] },
+          { "id": "D3", "pos": [32, 18] },
+          { "id": "D4", "pos": [50, 40] },
+          { "id": "D5", "pos": [66, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 22] },
+          { "type": "passe", "de": "1", "vers": "5" },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 12], "texte": "aide = coin" }
+        ]
+      }
+    }
+  ],
+  "p21-e6": [
+    {
+      "legende": "Match à thème à 5 contre 5 : chaque équipe chasse le défenseur cible choisi en début de période en appelant rapidement l'écran porteur et en maintenant les partenaires aux coins.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D4", "pos": [76, 18] },
+          { "id": "D5", "pos": [72, 38] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "5", "vers": [56, 48] },
+          { "type": "dribble", "de": "1", "vers": [50, 32] }
+        ],
+        "etiquettes": [
+          { "pos": [60, 56], "texte": "chasse rapide" }
+        ]
+      }
+    },
+    {
+      "legende": "Dès le switch obtenu, le porteur attaque dans les deux secondes avant que l'aide ne s'organise : si la défense vient couvrir, le ballon file vers le tireur ouvert derrière l'arc.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 28], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [68, 36] },
+          { "id": "D2", "pos": [30, 34] },
+          { "id": "D3", "pos": [36, 18] },
+          { "id": "D4", "pos": [66, 18] },
+          { "id": "D5", "pos": [54, 34] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 10], "texte": "garder la fluidité" }
+        ]
+      }
+    }
+  ]
+}

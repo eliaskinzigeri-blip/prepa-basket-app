@@ -1,0 +1,298 @@
+{
+  "p07-e1": [
+    {
+      "legende": "Atelier sans défenseur avec plots aux couloirs hauts, coins profonds et short corner opposé : 1 attaque le double-gap en ligne droite en deux dribbles pour lire le signal du coach.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [44, 24]}
+        ],
+        "etiquettes": [
+          {"pos": [35, 57], "texte": "plot couloir haut"},
+          {"pos": [70, 7], "texte": "plot short corner"},
+          {"pos": "coin_d", "texte": "plot coin profond"}
+        ]
+      }
+    },
+    {
+      "legende": "Près du coude, selon l'annonce, le porteur termine au cercle, glisse le dump-off au 5 au short corner ou claque la skip pass vers 2 au coin pour un tir ou un drive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 24], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "key or 3"},
+          {"pos": [70, 18], "texte": "dump-off"}
+        ]
+      }
+    }
+  ],
+  "p07-e2": [
+    {
+      "legende": "En 3c2 côté gauche, le porteur au couloir haut perce en ligne droite dans le double-gap entre le coin profond gauche et le short corner opposé pour forcer le choix de D5.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D5", "pos": [58, 16]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [44, 24]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 34], "texte": "double-gap"}
+        ]
+      }
+    },
+    {
+      "legende": "D5 monte stopper la pénétration : 1 glisse le dump-off doux vers 5 au short corner (ou finit en lay-up si D5 reste bas).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 24], "balle": true},
+          {"id": "2", "pos": "coin_g"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [40, 31]},
+          {"id": "D5", "pos": [48, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [62, 16], "texte": "dump-off +2 pts"}
+        ]
+      }
+    }
+  ],
+  "p07-e3": [
+    {
+      "legende": "En 4-out avec plots aux couloirs hauts et aux coins profonds, 1 pénètre en ligne droite dans l'intervalle ; côté opposé, 2 glisse en drift vers l'aile pour ouvrir la ligne de passe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D2", "pos": [60, 38]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [74, 19]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [44, 26]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "drift sur l'arc"}
+        ]
+      }
+    },
+    {
+      "legende": "Les défenseurs aident dans la raquette : le porteur claque une skip pass tendue au-dessus des bras vers le drift ou le coin opposé pour tirer en rythme.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 26], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 32]},
+          {"id": "D2", "pos": [56, 26]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [64, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [62, 34], "texte": "skip pass"}
+        ]
+      }
+    }
+  ],
+  "p07-e4": [
+    {
+      "legende": "En 4c4 « attack, attack, skip », la première percussion de 1 dans l'intervalle est contenue : il renverse vers 2 pendant que 5 traverse vers le short corner opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [42, 30], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 25]},
+          {"id": "D2", "pos": [62, 43]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [58, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "5", "vers": [30, 12]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 40], "texte": "vague 1 contenue"}
+        ]
+      }
+    },
+    {
+      "legende": "2 attaque aussitôt le nouvel intervalle sans arrêter le ballon pour la deuxième vague, avec finition au cercle, dump-off à 5 ou kick-out à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52], "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "5", "pos": [30, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 42]},
+          {"id": "D2", "pos": [62, 43]},
+          {"id": "D3", "pos": [28, 18]},
+          {"id": "D4", "pos": [50, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [58, 24]},
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [58, 30], "texte": "vague 2 bonus"}
+        ]
+      }
+    }
+  ],
+  "p07-e5": [
+    {
+      "legende": "En 5c5 Dribble-Drive avec plots aux couloirs hauts et aux coins profonds, la passe entre les couloirs hauts lance aussitôt l'attaque en ligne droite du double-gap.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D2", "pos": [62, 43]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [78, 18]},
+          {"id": "D5", "pos": [58, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "dribble", "de": "2", "vers": [58, 24]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "coin tenu"}
+        ]
+      }
+    },
+    {
+      "legende": "La pénétration attire l'aide du short corner et du côté faible : 2 choisit en rythme entre le dump-off vers 5 replacé à gauche, la skip pass au coin ou le drift.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [58, 24], "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [30, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [40, 38]},
+          {"id": "D2", "pos": [62, 32]},
+          {"id": "D3", "pos": [34, 18]},
+          {"id": "D4", "pos": [76, 18]},
+          {"id": "D5", "pos": [50, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "1", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "key or 3"}
+        ]
+      }
+    }
+  ],
+  "p07-e6": [
+    {
+      "legende": "En match à thème 5c5, l'équipe remonte en transition vers le 4-out/1-in (deux couloirs hauts, deux coins profonds, un short corner) et perce le double-gap sans pause.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [40, 40]},
+          {"id": "D2", "pos": [62, 36]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [76, 18]},
+          {"id": "D5", "pos": [56, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [44, 24]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 56], "texte": "4-out / 1-in"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur les aides défensives, le porteur sert le dump-off au 5 ou claque la skip pass vers le drift ou le coin opposé pour scorer au cercle ou à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 24], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [40, 31]},
+          {"id": "D2", "pos": [56, 26]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [64, 20]},
+          {"id": "D5", "pos": [50, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "passe", "de": "1", "vers": "4"},
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "3 pts +1"},
+          {"pos": [70, 18], "texte": "bonus dump-off +1"}
+        ]
+      }
+    }
+  ]
+}

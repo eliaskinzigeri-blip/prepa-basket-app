@@ -1,0 +1,315 @@
+{
+  "p12-e1": [
+    {
+      "legende": "Avec quatre plots sous la ligne à 3 points (arc pack-line), 1 passe à 2 à l'aile droite : D2 sprinte en close-out en fermant l'épaule côté milieu pendant que D1, D3 et D4 restent dans l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [64, 30]},
+          {"id": "D3", "pos": [38, 30]},
+          {"id": "D4", "pos": [66, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [75, 40]},
+          {"type": "coupe", "de": "D1", "vers": [52, 36]}
+        ],
+        "etiquettes": [
+          {"pos": [64, 35], "texte": "plot pack-line"},
+          {"pos": [75, 46], "texte": "close-out no-middle"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur une longue skip pass de 2 vers 3 à l'aile gauche, D3 traverse pour fermer le close-out no-middle tandis que les trois autres défenseurs sautent à la balle dans la pack-line.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 36]},
+          {"id": "D2", "pos": [75, 40]},
+          {"id": "D3", "pos": [38, 30]},
+          {"id": "D4", "pos": [64, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "D3", "vers": [25, 40]},
+          {"type": "coupe", "de": "D2", "vers": [62, 30]}
+        ],
+        "etiquettes": [
+          {"pos": [25, 46], "texte": "saut à balle"}
+        ]
+      }
+    }
+  ],
+  "p12-e2": [
+    {
+      "legende": "En 3c3 no-middle côté droit, la balle passe du sommet à l'aile : D2 ferme en close-out épaule haute côté axe tandis que D1 et D3 protègent l'intervalle dans l'arc pack-line.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [53, 47]},
+          {"id": "D2", "pos": [64, 30]},
+          {"id": "D3", "pos": [66, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [76, 41]},
+          {"type": "coupe", "de": "D1", "vers": [54, 36]}
+        ],
+        "etiquettes": [
+          {"pos": [76, 47], "texte": "fermer l'axe"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur à l'aile lit le close-out : tir ou feinte puis attaque si D2 arrive lancé, ou renversement rapide vers le sommet et le coin si le couloir est bloqué.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 36]},
+          {"id": "D2", "pos": [76, 41]},
+          {"id": "D3", "pos": [70, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [84, 28]},
+          {"type": "passe", "de": "2", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": [84, 23], "texte": "tir ou feinte"}
+        ]
+      }
+    }
+  ],
+  "p12-e3": [
+    {
+      "legende": "En 3c3 sur écran porteur latéral, D2 applique la couverture ice (« Ice ! ») en verrouillant l'épaule haute côté axe pendant que D5 recule contenir et que D3 tient le rouleur.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "5", "pos": [74, 34]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [76, 42]},
+          {"id": "D3", "pos": [32, 18]},
+          {"id": "D5", "pos": [62, 24]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [75, 38]},
+          {"type": "dribble", "de": "2", "vers": [86, 26]},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [76, 48], "texte": "Ice !"},
+          {"pos": [32, 13], "texte": "D3 tient rouleur"}
+        ]
+      }
+    },
+    {
+      "legende": "Contre-mesures : si D2 monte trop haut devant le porteur, 2 rejette l'écran vers la ligne de fond pour un floater avant D5, ou claque la skip pass vers 3 au coin opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "5", "pos": [74, 35]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [78, 45]},
+          {"id": "D3", "pos": [44, 18]},
+          {"id": "D5", "pos": [64, 24]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [82, 16]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [82, 11], "texte": "rejet = floater"},
+          {"pos": "coin_g", "texte": "skip pass"}
+        ]
+      }
+    }
+  ],
+  "p12-e4": [
+    {
+      "legende": "En 4c4 contre la pack-line stricte (un sur le ballon, trois dans l'arc d'aide), l'attaque enchaîne deux renversements d'un côté à l'autre pendant que le côté faible prépare un flare screen.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 43]},
+          {"id": "D2", "pos": [54, 36]},
+          {"id": "D3", "pos": [36, 22]},
+          {"id": "D4", "pos": [64, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "4"},
+          {"type": "ecran", "de": "1", "vers": [24, 30]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 57], "texte": "2 renversements"},
+          {"pos": [24, 35], "texte": "flare screen"}
+        ]
+      }
+    },
+    {
+      "legende": "Pendant que les défenseurs regardent le ballon à droite, 3 utilise le flare screen de 1 côté opposé pour recevoir la skip pass tendue et punir en tir ouvert ou attaque de close-out.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [24, 30]},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 32]},
+          {"id": "D2", "pos": [58, 36]},
+          {"id": "D3", "pos": [38, 22]},
+          {"id": "D4", "pos": [73, 37]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "passe", "de": "4", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "skip + tir"}
+        ]
+      }
+    }
+  ],
+  "p12-e5": [
+    {
+      "legende": "En 5c5 avec plots à 1 m sous l'arc, la défense verrouille l'axe en pack-line et crie « Ice ! » sur l'écran porteur latéral pour canaliser le dribbleur vers la ligne de touche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [74, 33]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 36]},
+          {"id": "D2", "pos": [76, 42]},
+          {"id": "D3", "pos": [38, 30]},
+          {"id": "D4", "pos": [36, 18]},
+          {"id": "D5", "pos": [62, 24]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [75, 37]},
+          {"type": "dribble", "de": "2", "vers": [86, 26]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 41], "texte": "pack-line + Ice"}
+        ]
+      }
+    },
+    {
+      "legende": "Pour briser le mur pack-line sans isolation forcée, l'attaque rejette l'écran vers la ligne de fond ou renverse par skip pass vers un flare screen côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [74, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 36]},
+          {"id": "D2", "pos": [78, 44]},
+          {"id": "D3", "pos": [38, 29]},
+          {"id": "D4", "pos": [44, 18]},
+          {"id": "D5", "pos": [64, 24]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [82, 16]},
+          {"type": "ecran", "de": "3", "vers": [22, 26]},
+          {"type": "coupe", "de": "4", "vers": "aile_g"},
+          {"type": "passe", "de": "2", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "skip + flare"}
+        ]
+      }
+    }
+  ],
+  "p12-e6": [
+    {
+      "legende": "En match à thème 5c5 tout terrain, l'attaque cherche à frapper en transition avant que les cinq défenseurs n'aient installé le bloc compact de la pack-line dans la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 62], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [54, 72]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [62, 30]},
+          {"id": "D3", "pos": [38, 30]},
+          {"id": "D4", "pos": [64, 19]},
+          {"id": "D5", "pos": [48, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [46, 26]},
+          {"type": "coupe", "de": "D1", "vers": [50, 48]},
+          {"type": "coupe", "de": "D5", "vers": [50, 18]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 56], "texte": "avant pack-line"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois la pack-line et le no-middle en place, la défense verrouille le couloir central tandis que l'attaque enchaîne skip pass, flare screen ou rejet d'ice.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 36]},
+          {"id": "D2", "pos": [76, 41]},
+          {"id": "D3", "pos": [38, 30]},
+          {"id": "D4", "pos": [36, 18]},
+          {"id": "D5", "pos": [64, 20]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "3", "vers": [22, 26]},
+          {"type": "coupe", "de": "4", "vers": "aile_g"},
+          {"type": "passe", "de": "2", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 26], "texte": "stop axe +1"}
+        ]
+      }
+    }
+  ]
+}

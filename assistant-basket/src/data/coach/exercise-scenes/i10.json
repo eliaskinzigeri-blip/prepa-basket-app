@@ -1,0 +1,293 @@
+{
+  "i10-e1": [
+    {
+      "legende": "Sans défenseur, deux poseurs sont espacés sur les plots du stagger droit ; le coupeur feinte côté opposé puis rase les deux épaules jusqu'à l'aile pour recevoir la passe du sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [50, 12]},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]},
+          {"id": "5", "pos": [42, 7]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[44, 12], [68, 22], [76, 33]]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 26], "texte": "écart 2 m"},
+          {"pos": [42, 3], "texte": "file ligne fond"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur le deuxième passage, au signal du second poseur, le coupeur enroule serré en curl vers le coude et la raquette pour recevoir la passe dans sa course.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [50, 12]},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]},
+          {"id": "5", "pos": [42, 7]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [54, 24], "via": [[44, 12], [68, 22], [75, 34]]},
+          {"type": "passe", "de": "1", "vers": [54, 24]}
+        ],
+        "etiquettes": [
+          {"pos": [54, 19], "texte": "sortie curl"}
+        ]
+      }
+    }
+  ],
+  "i10-e2": [
+    {
+      "legende": "À 4 attaquants contre 2 défenseurs, le passeur au sommet lance le coupeur sous le cercle devant les deux poseurs échelonnés du bloc droit vers l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [50, 12]},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [55, 16]},
+          {"id": "D4", "pos": [66, 30]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [75, 32], "via": [68, 22]}
+        ],
+        "etiquettes": [
+          {"pos": [68, 25], "texte": "stagger espacé"}
+        ]
+      }
+    },
+    {
+      "legende": "Le poursuivant étant freiné par la double barrière tandis que le second défenseur reste bas, le coupeur sort droit à l'aile derrière l'arc et reçoit après le second écran.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [75, 32]},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [68, 24]},
+          {"id": "D4", "pos": [62, 27]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "straight cut"}
+        ]
+      }
+    }
+  ],
+  "i10-e3": [
+    {
+      "legende": "En 4 contre 4 sur le stagger gauche, le meneur garde la balle au sommet pendant que l'arrière sous le cercle s'engage sur le premier écran du pivot puis du second poseur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [50, 12]},
+          {"id": "3", "pos": [36, 20]},
+          {"id": "4", "pos": [28, 30]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [45, 16]},
+          {"id": "D3", "pos": [40, 22]},
+          {"id": "D4", "pos": [34, 30]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [24, 33], "via": [32, 22]}
+        ],
+        "etiquettes": [
+          {"pos": [32, 26], "texte": "double lecture"}
+        ]
+      }
+    },
+    {
+      "legende": "La défense changeant sur le deuxième écran, l'arrière s'écarte en flare, le second poseur roule au panier et le meneur décale d'un dribble pour le servir dedans.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [24, 33]},
+          {"id": "3", "pos": [36, 20]},
+          {"id": "4", "pos": [28, 30]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 46]},
+          {"id": "D2", "pos": [33, 28]},
+          {"id": "D3", "pos": [40, 21]},
+          {"id": "D4", "pos": [24, 38]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_g"},
+          {"type": "coupe", "de": "4", "vers": [46, 18]},
+          {"type": "dribble", "de": "1", "vers": [37, 52]},
+          {"type": "passe", "de": "1", "vers": [46, 18]}
+        ],
+        "etiquettes": [
+          {"pos": [46, 13], "texte": "switch = roll"}
+        ]
+      }
+    }
+  ],
+  "i10-e4": [
+    {
+      "legende": "En 3 contre 3 avec passeur neutre au sommet, le coupeur démarre sous le cercle et franchit le stagger formé par les deux poseurs côté droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [50, 12]},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [55, 16]},
+          {"id": "D3", "pos": [60, 21]},
+          {"id": "D4", "pos": [66, 30]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[68, 22], [75, 32]]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 62], "texte": "passeur neutre"}
+        ]
+      }
+    },
+    {
+      "legende": "Après la passe d'entrée vers le tireur à l'aile, les deux poseurs se répartissent : l'un roule au cercle et l'autre s'ouvre derrière l'arc pour jouer le 3 contre 3.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [58, 22]},
+          {"id": "D4", "pos": [65, 32]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "4", "vers": [53, 18]},
+          {"type": "coupe", "de": "3", "vers": [62, 46]}
+        ],
+        "etiquettes": [
+          {"pos": [53, 13], "texte": "roll et pop"}
+        ]
+      }
+    }
+  ],
+  "i10-e5": [
+    {
+      "legende": "En 4 contre 4 en départ Floppy, le meneur attend au sommet que l'arrière s'engage à travers le stagger des deux poseurs avant de servir la sortie à l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [50, 12]},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [55, 16]},
+          {"id": "D3", "pos": [60, 21]},
+          {"id": "D4", "pos": [66, 30]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[44, 12], [68, 22], [75, 33]]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 26], "texte": "départ Floppy"}
+        ]
+      }
+    },
+    {
+      "legende": "Le tireur reçoit à l'aile : si le tir immédiat est fermé, le deuxième poseur roule au panier pendant que le premier s'écarte pour maintenir l'espace.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 46]},
+          {"id": "D2", "pos": [74, 38]},
+          {"id": "D3", "pos": [58, 21]},
+          {"id": "D4", "pos": [63, 28]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": [54, 17]},
+          {"type": "coupe", "de": "3", "vers": [42, 46]},
+          {"type": "passe", "de": "2", "vers": [54, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [54, 12], "texte": "roll intérieur"}
+        ]
+      }
+    }
+  ],
+  "i10-e6": [
+    {
+      "legende": "En match 5 contre 5 à thème, l'attaque installe un départ Floppy avec stagger à droite et un joueur écarté dans le coin opposé ; le tireur enroule serré sur le second écran.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [50, 12]},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [55, 16]},
+          {"id": "D3", "pos": [60, 21]},
+          {"id": "D4", "pos": [66, 30]},
+          {"id": "D5", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [56, 28], "via": [[68, 22], [75, 33]]},
+          {"type": "passe", "de": "1", "vers": [56, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [56, 22], "texte": "curl stagger"}
+        ]
+      }
+    },
+    {
+      "legende": "Le coupeur reçoit sur son curl dans la peinture, fixe l'aide du défenseur du coin gauche et ressort immédiatement vers le tireur resté large pour le tir bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [56, 28], "balle": true},
+          {"id": "3", "pos": [64, 20]},
+          {"id": "4", "pos": [72, 30]},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 46]},
+          {"id": "D2", "pos": [64, 34]},
+          {"id": "D3", "pos": [58, 20]},
+          {"id": "D4", "pos": [66, 28]},
+          {"id": "D5", "pos": [34, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": [34, 16], "texte": "ressortie sur aide"}
+        ]
+      }
+    }
+  ]
+}

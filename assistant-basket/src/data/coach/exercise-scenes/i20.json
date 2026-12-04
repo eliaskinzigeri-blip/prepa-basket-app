@@ -1,0 +1,297 @@
+{
+  "i20-e1": [
+    {
+      "legende": "Sans défense, l'extérieur passe au partenaire placé sur le plot du coude droit ; l'intérieur pivote face au cercle et tend le ballon pour un main-à-main court.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [52, 23], "via": [[64, 32]]}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "plot coude"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur le signal back-door du coach, l'extérieur qui s'approche du coude plante son pied extérieur et coupe droit vers le cercle pour recevoir la passe de l'intérieur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [72, 33]},
+          {"id": "2", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe back-door"},
+          {"pos": "coude_d", "texte": "plot coude"}
+        ]
+      }
+    },
+    {
+      "legende": "Dans l'enchaînement écran porteur court, l'extérieur feinte le main-à-main, reprend la balle en dribble et contourne l'écran posé en place par l'intérieur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [70, 32], "balle": true},
+          {"id": "2", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [68, 30]},
+          {"type": "dribble", "de": "1", "vers": [53, 24], "via": [[65, 32]]}
+        ],
+        "etiquettes": [
+          {"pos": [68, 30], "texte": "écran porteur"}
+        ]
+      }
+    }
+  ],
+  "i20-e2": [
+    {
+      "legende": "En 2 contre 2 côté droit avec le côté gauche libre, l'extérieur passe au coude droit ; si D1 ferme l'accès au main-à-main, l'extérieur coupe back-door au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 37]},
+          {"id": "D2", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [74, 42], "texte": "sur-jeu = back-door"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur l'option écran porteur à l'aile, si D2 recule en drop dans la raquette, le porteur contourne l'écran et sanctionne à mi-distance.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [72, 38]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [76, 39]},
+          {"id": "D2", "pos": [54, 21]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [74, 39]},
+          {"type": "dribble", "de": "1", "vers": [62, 30]}
+        ],
+        "etiquettes": [
+          {"pos": [54, 16], "texte": "drop de D2"},
+          {"pos": [62, 30], "texte": "tir mi-distance"}
+        ]
+      }
+    }
+  ],
+  "i20-e3": [
+    {
+      "legende": "À 3 contre 3, lorsque le défenseur de l'intérieur sort en hedge devant le porteur sur l'écran, celui-ci recule d'un dribble et sert l'intérieur arrêté en roulement court.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [72, 39]},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [78, 41]},
+          {"id": "D2", "pos": [67, 36]},
+          {"id": "D3", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [74, 48]},
+          {"type": "coupe", "de": "2", "vers": [50, 29]},
+          {"type": "passe", "de": "1", "vers": [50, 29]}
+        ],
+        "etiquettes": [
+          {"pos": [67, 31], "texte": "hedge haut"},
+          {"pos": [50, 29], "texte": "roulement court"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois servi aux lancers francs, l'intérieur lit D3 : s'il quitte son coin pour aider dans la raquette, la balle vole vers le coin gauche opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [74, 48]},
+          {"id": "2", "pos": [50, 29], "balle": true},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 41]},
+          {"id": "D2", "pos": [61, 34]},
+          {"id": "D3", "pos": [38, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "renversement"}
+        ]
+      }
+    }
+  ],
+  "i20-e4": [
+    {
+      "legende": "En 3 contre 3 à tempo, le duo joue à droite tandis que le troisième attaquant reste étiré dans le coin gauche ; la première possession s'ouvre en main-à-main au coude.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 37]},
+          {"id": "D2", "pos": [56, 28]},
+          {"id": "D3", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [65, 32]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "plot étirement"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la possession suivante, le duo alterne avec un écran porteur à l'aile : il lit le roulement court ou renverse aussitôt si D3 ferme la peinture.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [73, 39]},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [77, 40]},
+          {"id": "D2", "pos": [65, 32]},
+          {"id": "D3", "pos": [35, 20]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [75, 40]},
+          {"type": "dribble", "de": "1", "vers": [63, 30]},
+          {"type": "coupe", "de": "2", "vers": [50, 29]},
+          {"type": "passe", "de": "1", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "aide = renverse"}
+        ]
+      }
+    }
+  ],
+  "i20-e5": [
+    {
+      "legende": "À 4 contre 4, le terrain est séparé en deux : le duo joue le 2-man game à droite pendant que les deux étireurs maintiennent la largeur à l'aile et au coin gauches.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 37]},
+          {"id": "D2", "pos": [56, 28]},
+          {"id": "D3", "pos": [32, 34]},
+          {"id": "D4", "pos": [26, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [65, 32]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 48], "texte": "axe séparation"},
+          {"pos": "aile_g", "texte": "étireurs fixes"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque le roulement du grand attire l'aide du défenseur du coin opposé, le porteur renverse aussitôt vers le côté gauche pour un tir bonus ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 35], "balle": true},
+          {"id": "2", "pos": [52, 22]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [64, 37]},
+          {"id": "D2", "pos": [56, 26]},
+          {"id": "D3", "pos": [38, 31]},
+          {"id": "D4", "pos": [38, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "renversement +2"}
+        ]
+      }
+    }
+  ],
+  "i20-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : deux joueurs animent le jeu à deux côté droit tandis que les trois partenaires forment un triangle d'étirement à l'opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "pointe_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 37]},
+          {"id": "D2", "pos": [56, 28]},
+          {"id": "D3", "pos": [39, 44]},
+          {"id": "D4", "pos": [31, 33]},
+          {"id": "D5", "pos": [25, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [65, 32]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "triangle opposé"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le troisième étage défensif s'enfonce aider sur le rouleur, le porteur déclenche le renversement rapide vers les tireurs côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 35], "balle": true},
+          {"id": "2", "pos": [52, 21]},
+          {"id": "3", "pos": "pointe_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [64, 37]},
+          {"id": "D2", "pos": [56, 25]},
+          {"id": "D3", "pos": [42, 42]},
+          {"id": "D4", "pos": [34, 31]},
+          {"id": "D5", "pos": [38, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "tir bonus +2"}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "i26-e1": [
+    {
+      "legende": "Sans défense, l'équipe s'aligne sur les plots du carré Box : 2 pose un écran croisé immobile mains sur le buste pour libérer 5 au cercle tandis que 1 sécurise vers le sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_g"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": [62, 4], "balle": true},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 17]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "coupe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "plots Box"},
+          {"pos": [62, 4], "texte": "plot fond"}
+        ]
+      }
+    },
+    {
+      "legende": "Dans le second temps (pick-the-picker), 4 descend poser un écran immobile pour 2 qui ressort équilibré dans le coin droit recevoir la passe de 3 avant la 5e seconde.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": [62, 4], "balle": true},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "cercle"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [66, 19]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "passe", "de": "3", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "pick-the-picker"}
+        ]
+      }
+    }
+  ],
+  "i26-e2": [
+    {
+      "legende": "En SLOB 3 contre 3 avec bande interdite d'un mètre le long de la touche, le receveur attaque l'espace intérieur puis reçoit face au panier hors de la zone piège.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "pointe_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [67, 29]},
+          {"id": "D3", "pos": [41, 43]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [72, 34]},
+          {"type": "passe", "de": "1", "vers": [72, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [93, 44], "texte": "bande interdite"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense interdit la première passe vers le panier à 3 secondes, le partenaire haut décroche en safety vers l'arrière pour recevoir pendant que le remettant entre en jeu.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30], "balle": true},
+          {"id": "2", "pos": [72, 34]},
+          {"id": "3", "pos": "pointe_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [78, 34]},
+          {"id": "D3", "pos": [43, 42]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [72, 58]},
+          {"type": "passe", "de": "1", "vers": [72, 58]},
+          {"type": "coupe", "de": "1", "vers": [78, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [72, 58], "texte": "safety < 4 s"}
+        ]
+      }
+    }
+  ],
+  "i26-e3": [
+    {
+      "legende": "En BLOB contre une zone 2-3, l'attaque surcharge le côté droit (coin, aile, sommet) et place le pivot au dunker spot gauche ; le remettant sert le coin puis glisse au bloc bas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [62, 4], "balle": true},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [59, 30]},
+          {"id": "D2", "pos": [41, 30]},
+          {"id": "D3", "pos": [50, 14]},
+          {"id": "D4", "pos": [64, 17]},
+          {"id": "D5", "pos": [36, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "4"},
+          {"type": "coupe", "de": "3", "vers": "bloc_d"}
+        ],
+        "etiquettes": [
+          {"pos": [35, 11], "texte": "dunker spot"},
+          {"pos": "aile_d", "texte": "surcharge droite"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que la zone coulisse pour fermer le côté droit, le joueur du coin lit la fenêtre sous le cercle et sert le pivot au dunker spot ou ressort à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": "coin_d", "balle": true},
+          {"id": "5", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [66, 33]},
+          {"id": "D2", "pos": [48, 31]},
+          {"id": "D3", "pos": [57, 15]},
+          {"id": "D4", "pos": [75, 18]},
+          {"id": "D5", "pos": [42, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "5"},
+          {"type": "passe", "de": "4", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [35, 11], "texte": "passe courte"}
+        ]
+      }
+    }
+  ],
+  "i26-e4": [
+    {
+      "legende": "En SLOB à 4 contre 4 sous pression, deux partenaires posent un double écran étagé vers le haut tandis que le safety arrière réagit à la 3e seconde si les ailes sont coupées.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "bas"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [88, 30]},
+          {"id": "D2", "pos": [62, 26]},
+          {"id": "D3", "pos": [43, 26]},
+          {"id": "D4", "pos": [55, 62]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [68, 38]},
+          {"type": "ecran", "de": "3", "vers": [58, 42]},
+          {"type": "coupe", "de": "4", "vers": [72, 56]},
+          {"type": "passe", "de": "1", "vers": [72, 56]}
+        ],
+        "etiquettes": [
+          {"pos": [72, 56], "texte": "safety < 5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès la passe captée, le remettant entre vite sur le terrain et coupe vers le coin droit pendant que le porteur attaque pour conclure en moins de 14 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30]},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [72, 56], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [82, 38]},
+          {"id": "D2", "pos": [65, 29]},
+          {"id": "D3", "pos": [32, 34]},
+          {"id": "D4", "pos": [68, 48]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "coin_d"},
+          {"type": "dribble", "de": "4", "vers": [56, 36]},
+          {"type": "passe", "de": "4", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "coupe remettant"}
+        ]
+      }
+    }
+  ],
+  "i26-e5": [
+    {
+      "legende": "En 5 contre 5 sur coup de sifflet BLOB, l'équipe s'aligne en Box face à la défense individuelle et enchaîne écran croisé puis pick-the-picker avec des écrans immobiles.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_g"},
+          {"id": "2", "pos": "bloc_g"},
+          {"id": "3", "pos": [62, 4], "balle": true},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [39, 26]},
+          {"id": "D2", "pos": [39, 15]},
+          {"id": "D3", "pos": [58, 7]},
+          {"id": "D4", "pos": [58, 26]},
+          {"id": "D5", "pos": [58, 15]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [56, 17]},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "ecran", "de": "4", "vers": [66, 19]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "BLOB < 5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur coup de sifflet SLOB, l'attaque sécurise d'abord la réception face au jeu ou via le safety arrière, puis le remettant rentre en jeu sous 14 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "bas"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [88, 30]},
+          {"id": "D2", "pos": [65, 31]},
+          {"id": "D3", "pos": [78, 18]},
+          {"id": "D4", "pos": [31, 34]},
+          {"id": "D5", "pos": [54, 62]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [72, 38]},
+          {"type": "coupe", "de": "5", "vers": [72, 58]},
+          {"type": "passe", "de": "1", "vers": [72, 58]},
+          {"type": "coupe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [72, 58], "texte": "SLOB safety"}
+        ]
+      }
+    }
+  ],
+  "i26-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur remise ligne de fond (BLOB), le bloc Box libère un tir rapide au coin ou une coupe au cercle dans les 5 secondes pour marquer les +2 points bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": [62, 4], "balle": true},
+          {"id": "4", "pos": "coude_d"},
+          {"id": "5", "pos": "cercle"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [67, 17]},
+          {"id": "D3", "pos": [58, 7]},
+          {"id": "D4", "pos": [58, 28]},
+          {"id": "D5", "pos": [48, 15]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [66, 19]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "passe", "de": "3", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "BLOB +2 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur remise ligne de touche (SLOB), le receveur attrape face au terrain loin de la ligne de touche tandis que le remettant entre aussitôt jouer les 14 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [94, 30], "balle": true},
+          {"id": "2", "pos": [72, 36]},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": [70, 58]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [88, 30]},
+          {"id": "D2", "pos": [75, 39]},
+          {"id": "D3", "pos": [78, 18]},
+          {"id": "D4", "pos": [31, 34]},
+          {"id": "D5", "pos": [63, 52]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [78, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [72, 36], "texte": "SLOB +1 pt"}
+        ]
+      }
+    }
+  ]
+}

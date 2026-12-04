@@ -1,0 +1,310 @@
+{
+  "p26-e1": [
+    {
+      "legende": "Travail à cinq avec plots au large (sommet, ailes et coins) au panier opposé. Le rebondeur pousse immédiatement dans l'axe sans attendre le meneur, tandis que les quatre autres sprintent occuper d'abord les deux coins puis les deux ailes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [28, 70] },
+          { "id": "2", "pos": [18, 56] },
+          { "id": "3", "pos": [82, 56] },
+          { "id": "4", "pos": [70, 70] },
+          { "id": "5", "pos": [50, 72], "balle": true }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "5", "vers": "sommet" },
+          { "type": "coupe", "de": "2", "vers": "coin_g" },
+          { "type": "coupe", "de": "3", "vers": "coin_d" },
+          { "type": "coupe", "de": "1", "vers": "aile_g" },
+          { "type": "coupe", "de": "4", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": "coin_g", "texte": "plot coin" },
+          { "pos": "coin_d", "texte": "plot coin" },
+          { "pos": "sommet", "texte": "plot sommet" }
+        ]
+      }
+    },
+    {
+      "legende": "Une fois les cinq plots occupés, le porteur au sommet passe à une aile et coupe vers le cercle pendant que ses partenaires décalent d'un plot pour garder l'espacement libre.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "aile_d" },
+          { "id": "5", "pos": "sommet", "balle": true }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "passe", "de": "5", "vers": "4" },
+          { "type": "coupe", "de": "5", "vers": [50, 14] },
+          { "type": "coupe", "de": "1", "vers": "sommet" },
+          { "type": "coupe", "de": "2", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 26], "texte": "passe et coupe" }
+        ]
+      }
+    }
+  ],
+  "p26-e2": [
+    {
+      "legende": "Jeu à 3 contre 3 au large (sommet et deux ailes) avec raquette totalement vide. Après sa passe vers l'aile droite, le passeur coupe aussitôt dans la peinture vide vers le cercle pendant que le troisième joueur remonte au sommet.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [74, 36] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "1", "vers": [50, 14] },
+          { "type": "coupe", "de": "2", "vers": "sommet" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 26], "texte": "raquette vide" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur l'enchaînement passe puis écran hors ballon, le passeur enchaîne vers le partenaire opposé pour poser un écran solide et ressortir au large.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [34, 24] },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "aile_d", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [40, 22] },
+          { "id": "D2", "pos": [48, 44] },
+          { "id": "D3", "pos": [74, 36] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "2" },
+          { "type": "ecran", "de": "3", "vers": [34, 32] },
+          { "type": "coupe", "de": "1", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [26, 20], "texte": "écran hors ballon" }
+        ]
+      }
+    }
+  ],
+  "p26-e3": [
+    {
+      "legende": "En 3 contre 3, le défenseur du grand poseur crie Change deux mètres avant l'écran porteur pour permettre aux deux défenseurs d'échanger proprement sans collision.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [42, 34] },
+          { "id": "D3", "pos": [74, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [44, 48] }
+        ],
+        "etiquettes": [
+          { "pos": [38, 40], "texte": "crier change tôt" }
+        ]
+      }
+    },
+    {
+      "legende": "Après le changement, le petit défenseur passe sur le grand au bloc gauche et résiste trois quarts devant côté balle pour gêner la passe, tandis que le troisième défenseur aide dans la raquette avant de verrouiller tous le rebond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g", "balle": true },
+          { "id": "2", "pos": "bloc_g" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [34, 22] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [56, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [48, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [34, 10], "texte": "3/4 devant" },
+          { "pos": [58, 10], "texte": "aide + rebond" }
+        ]
+      }
+    }
+  ],
+  "p26-e4": [
+    {
+      "legende": "En 4 contre 4 avec les quatre joueurs au large pour garder la peinture libre, un extérieur pose un écran pour un partenaire intérieur puis coupe ou s'écarte sans rester immobile.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [74, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [26, 36] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "ecran", "de": "1", "vers": [30, 40] },
+          { "type": "coupe", "de": "4", "vers": "sommet" }
+        ],
+        "etiquettes": [
+          { "pos": [32, 50], "texte": "écran d'extérieur" }
+        ]
+      }
+    },
+    {
+      "legende": "La défense communique Change sur l'écran : le grand au sommet attaque le décalage ou tire à 3 points, ou sert la coupe opportuniste du petit dans la raquette vidée.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "sommet", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 44] },
+          { "id": "D2", "pos": [72, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [28, 36] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "1", "vers": [46, 14] },
+          { "type": "passe", "de": "4", "vers": [46, 14] },
+          { "type": "dribble", "de": "4", "vers": [56, 32] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 22], "texte": "coupe raquette vide" }
+        ]
+      }
+    }
+  ],
+  "p26-e5": [
+    {
+      "legende": "En 5 contre 5 tout-terrain, le rebondeur pousse immédiatement dans l'axe sans attendre le meneur pendant que les quatre partenaires remplissent ailes et coins selon leur ordre d'arrivée.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [26, 56] },
+          { "id": "2", "pos": [18, 38] },
+          { "id": "3", "pos": [82, 38] },
+          { "id": "4", "pos": [74, 56] },
+          { "id": "5", "pos": [50, 62], "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 40] },
+          { "id": "D2", "pos": [28, 24] },
+          { "id": "D3", "pos": [72, 24] },
+          { "id": "D4", "pos": [62, 38] },
+          { "id": "D5", "pos": [50, 28] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "5", "vers": "sommet" },
+          { "type": "coupe", "de": "2", "vers": "coin_g" },
+          { "type": "coupe", "de": "3", "vers": "coin_d" },
+          { "type": "coupe", "de": "1", "vers": "aile_g" },
+          { "type": "coupe", "de": "4", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 70], "texte": "rebondeur pousse" }
+        ]
+      }
+    },
+    {
+      "legende": "Si la transition est contenue en demi-terrain, les cinq joueurs restent au large et enchaînent passe, coupe et écrans sans poste fixe face aux changements défensifs.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "aile_d" },
+          { "id": "5", "pos": "sommet", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [28, 36] },
+          { "id": "D2", "pos": [22, 18] },
+          { "id": "D3", "pos": [76, 18] },
+          { "id": "D4", "pos": [72, 36] },
+          { "id": "D5", "pos": [50, 44] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "5", "vers": "4" },
+          { "type": "ecran", "de": "5", "vers": [30, 38] },
+          { "type": "coupe", "de": "1", "vers": [46, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 26], "texte": "5 au large" }
+        ]
+      }
+    }
+  ],
+  "p26-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 sans postes attribués : tout joueur captant le rebond pousse la transition avec les deux coins étirés pour garder l'axe et la raquette libres.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [26, 48] },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": [50, 56], "balle": true },
+          { "id": "5", "pos": [76, 46] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 36] },
+          { "id": "D2", "pos": [28, 22] },
+          { "id": "D3", "pos": [72, 22] },
+          { "id": "D4", "pos": [50, 34] },
+          { "id": "D5", "pos": [64, 34] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "4", "vers": [50, 26] },
+          { "type": "passe", "de": "4", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [82, 10], "texte": "coins étirés" }
+        ]
+      }
+    },
+    {
+      "legende": "En attaque placée, chaque joueur joue sa fonction du moment (écran d'un extérieur, tir ou coupe dans la raquette vidée) pendant que la défense annonce tôt les changements et verrouille tous le rebond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": "sommet" },
+          { "id": "5", "pos": "aile_d", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [28, 36] },
+          { "id": "D2", "pos": [22, 18] },
+          { "id": "D3", "pos": [74, 18] },
+          { "id": "D4", "pos": [50, 44] },
+          { "id": "D5", "pos": [72, 36] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "1", "vers": [46, 46] },
+          { "type": "coupe", "de": "4", "vers": [46, 16] },
+          { "type": "passe", "de": "5", "vers": [46, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 30], "texte": "polyvalence totale" }
+        ]
+      }
+    }
+  ]
+}

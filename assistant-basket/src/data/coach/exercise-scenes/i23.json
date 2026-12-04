@@ -1,0 +1,335 @@
+{
+  "i23-e1": [
+    {
+      "legende": "Sans défense, le remettant se place hors terrain pendant que les deux extérieurs aux coudes exécutent un V-cut net pour recevoir, protéger la balle sous le menton et éviter les coins pièges.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "sommet"},
+          {"id": "5", "pos": "bas"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [75, 22], "via": [[65, 19]]},
+          {"type": "coupe", "de": "3", "vers": [25, 22], "via": [[35, 19]]},
+          {"type": "passe", "de": "1", "vers": [75, 22]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "coin piège"},
+          {"pos": "coin_g", "texte": "coin piège"},
+          {"pos": "bas", "texte": "vers médiane"}
+        ]
+      }
+    },
+    {
+      "legende": "Le remettant rentre aussitôt derrière le receveur en soupape de sécurité ; sur signal de trappe, le porteur lui passe en retrait puis la soupape sert le joueur qui flashe au milieu.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [61, 11]},
+          {"id": "2", "pos": [75, 23], "balle": true},
+          {"id": "3", "pos": [25, 23]},
+          {"id": "4", "pos": "sommet"},
+          {"id": "5", "pos": "bas"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"},
+          {"type": "coupe", "de": "4", "vers": [50, 42]},
+          {"type": "passe", "de": "1", "vers": [50, 42]}
+        ],
+        "etiquettes": [
+          {"pos": [61, 16], "texte": "soupape arrière"},
+          {"pos": [50, 42], "texte": "flash milieu"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le joueur du milieu attrape face au jeu, les deux extérieurs sprintent large dans les couloirs vers le panier opposé pour recevoir une passe devant.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 22]},
+          {"id": "2", "pos": [75, 28]},
+          {"id": "3", "pos": [25, 28]},
+          {"id": "4", "pos": [50, 44], "balle": true},
+          {"id": "5", "pos": "bas"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [82, 78]},
+          {"type": "coupe", "de": "3", "vers": [18, 78]},
+          {"type": "passe", "de": "4", "vers": [82, 78]}
+        ],
+        "etiquettes": [
+          {"pos": [82, 78], "texte": "couloir lay-up"},
+          {"pos": "bas", "texte": "panier opposé"}
+        ]
+      }
+    }
+  ],
+  "i23-e2": [
+    {
+      "legende": "En 3 contre 2 en zone arrière, le remettant sert le premier receveur démarqué puis rentre aussitôt derrière lui sur le terrain pour offrir une soupape à trois mètres.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "sommet"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [69, 22]},
+          {"id": "D2", "pos": [48, 36]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [75, 24], "via": [[64, 29]]},
+          {"type": "passe", "de": "1", "vers": [75, 24]},
+          {"type": "coupe", "de": "1", "vers": [56, 12]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "coin piège"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque les deux défenseurs trappent le porteur, celui-ci protège la balle et passe en retrait à sa soupape qui lance immédiatement le partenaire flashant dans l'axe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 12]},
+          {"id": "2", "pos": [75, 24], "balle": true},
+          {"id": "3", "pos": [44, 50]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [71, 27]},
+          {"id": "D2", "pos": [66, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"},
+          {"type": "coupe", "de": "3", "vers": [50, 38]},
+          {"type": "passe", "de": "1", "vers": [50, 38]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 38], "texte": "flash milieu"},
+          {"pos": "bas", "texte": "médiane < 6 s"}
+        ]
+      }
+    }
+  ],
+  "i23-e3": [
+    {
+      "legende": "En 4 contre 3 face au press losange réduit, le remettant passe à l'extérieur droit et rentre en soupape pendant que la défense cherche à pousser la balle sur l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "sommet"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 18]},
+          {"id": "D2", "pos": [72, 32]},
+          {"id": "D3", "pos": [28, 32]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [56, 12]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "coin piège"},
+          {"pos": "bas", "texte": "médiane < 8 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Sous la trappe de l'aile, le porteur s'arrête balle au menton et sert le joueur axial qui flashe dans l'espace libre derrière le premier rideau pour filer conclure devant.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 12]},
+          {"id": "2", "pos": [76, 32], "balle": true},
+          {"id": "3", "pos": [26, 36]},
+          {"id": "4", "pos": [50, 49]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [67, 27]},
+          {"id": "D2", "pos": [74, 38]},
+          {"id": "D3", "pos": [38, 34]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": [50, 32]},
+          {"type": "passe", "de": "2", "vers": [50, 32]},
+          {"type": "coupe", "de": "3", "vers": [22, 74]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 32], "texte": "espace milieu"}
+        ]
+      }
+    }
+  ],
+  "i23-e4": [
+    {
+      "legende": "En 4 contre 4 tout-terrain, les trois cibles (deux extérieurs, un relayeur axial et le remettant qui rentre en soupape) assurent la sortie en moins de huit secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "sommet"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 18]},
+          {"id": "D2", "pos": [70, 34]},
+          {"id": "D3", "pos": [30, 34]},
+          {"id": "D4", "pos": [50, 62]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [56, 12]},
+          {"type": "coupe", "de": "4", "vers": [50, 36]}
+        ],
+        "etiquettes": [
+          {"pos": "bas", "texte": "médiane < 8 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Face à un piège 2-2 devant la médiane, le porteur bloqué côté touche redonne à la soupape arrière pour renverser vers l'axe opposé sans passe lobée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 36]},
+          {"id": "2", "pos": [76, 56], "balle": true},
+          {"id": "3", "pos": [24, 58]},
+          {"id": "4", "pos": [50, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 51]},
+          {"id": "D2", "pos": [74, 62]},
+          {"id": "D3", "pos": [34, 58]},
+          {"id": "D4", "pos": [48, 70]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"},
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "dribble", "de": "3", "vers": [24, 82]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 36], "texte": "soupape arrière"},
+          {"pos": [24, 82], "texte": "axe opposé"}
+        ]
+      }
+    }
+  ],
+  "i23-e5": [
+    {
+      "legende": "À 5 contre 5 face au press losange 1-2-1-1, l'attaque identifie le piège haut, entre la soupape et casse le premier rideau par le flash central.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "sommet"},
+          {"id": "5", "pos": "bas"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 15]},
+          {"id": "D2", "pos": [68, 30]},
+          {"id": "D3", "pos": [32, 30]},
+          {"id": "D4", "pos": [50, 48]},
+          {"id": "D5", "pos": [50, 74]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [56, 12]},
+          {"type": "coupe", "de": "4", "vers": [50, 34]},
+          {"type": "passe", "de": "2", "vers": [50, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 34], "texte": "casser 1-2-1-1"}
+        ]
+      }
+    },
+    {
+      "legende": "Contre le press 2-2-1 à la médiane, le porteur évite la trappe côté touche en renversant par la soupape arrière vers le couloir gauche ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 36]},
+          {"id": "2", "pos": [76, 56], "balle": true},
+          {"id": "3", "pos": [24, 58]},
+          {"id": "4", "pos": [52, 74]},
+          {"id": "5", "pos": [34, 82]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [67, 48]},
+          {"id": "D2", "pos": [74, 62]},
+          {"id": "D3", "pos": [36, 48]},
+          {"id": "D4", "pos": [42, 62]},
+          {"id": "D5", "pos": [50, 78]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "1"},
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "3", "vers": [22, 82]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 36], "texte": "renverser 2-2-1"}
+        ]
+      }
+    }
+  ],
+  "i23-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 tout-terrain : après panier encaissé, l'équipe place ses trois cibles autour du ballon, évite les coins pièges et attaque le flash central.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 5], "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "coude_g"},
+          {"id": "4", "pos": "sommet"},
+          {"id": "5", "pos": "bas"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 16]},
+          {"id": "D2", "pos": [68, 31]},
+          {"id": "D3", "pos": [32, 31]},
+          {"id": "D4", "pos": [50, 49]},
+          {"id": "D5", "pos": [50, 74]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [56, 12]},
+          {"type": "coupe", "de": "4", "vers": [50, 34]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "coin piège"},
+          {"pos": [50, 34], "texte": "flash central"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois la première ligne défensive cassée par le milieu, les cinq attaquants sprintent large sans ralentir pour convertir le surnombre dans les huit secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 36]},
+          {"id": "2", "pos": [74, 34]},
+          {"id": "3", "pos": [24, 54]},
+          {"id": "4", "pos": [50, 52], "balle": true},
+          {"id": "5", "pos": [68, 76]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [66, 26]},
+          {"id": "D2", "pos": [70, 38]},
+          {"id": "D3", "pos": [34, 42]},
+          {"id": "D4", "pos": [47, 64]},
+          {"id": "D5", "pos": [58, 76]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [80, 74]},
+          {"type": "coupe", "de": "3", "vers": [20, 78]},
+          {"type": "passe", "de": "4", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": "bas", "texte": "surnombre < 8 s"}
+        ]
+      }
+    }
+  ]
+}

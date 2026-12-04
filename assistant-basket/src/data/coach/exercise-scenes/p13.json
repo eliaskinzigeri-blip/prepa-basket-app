@@ -1,0 +1,322 @@
+{
+  "p13-e1": [
+    {
+      "legende": "Alignement 5-out face à une zone matchup 2-3 : l'attaque enchaîne un renversement à l'aile et un ghost screen de 4 vers 2 pendant que les défenseurs crient leurs relais.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 42]},
+          {"id": "D2", "pos": [60, 42]},
+          {"id": "D3", "pos": [30, 22]},
+          {"id": "D4", "pos": [50, 18]},
+          {"id": "D5", "pos": [70, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "4", "vers": "sommet", "via": [[78, 36]]}
+        ],
+        "etiquettes": [
+          {"pos": [60, 47], "texte": "relais vocal !"},
+          {"pos": [78, 30], "texte": "ghost screen"}
+        ]
+      }
+    },
+    {
+      "legende": "Après trois renversements, 5 flashe au coude pour recevoir et renverser vers le tireur ouvert tandis que 2 coupe vers le short corner.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [34, 38]},
+          {"id": "D2", "pos": [56, 38]},
+          {"id": "D3", "pos": [26, 22]},
+          {"id": "D4", "pos": [48, 18]},
+          {"id": "D5", "pos": [66, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "coude_g"},
+          {"type": "passe", "de": "3", "vers": "coude_g"},
+          {"type": "coupe", "de": "2", "vers": [70, 12]},
+          {"type": "passe", "de": "5", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "flash au coude"},
+          {"pos": [70, 7], "texte": "short corner"}
+        ]
+      }
+    }
+  ],
+  "p13-e2": [
+    {
+      "legende": "En 3c3 avec plots aux repères, 1 passe à 3 à l'aile gauche : D2 côté faible rentre vers la raquette et perd le contact visuel avec 2.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 46]},
+          {"id": "D2", "pos": [64, 30]},
+          {"id": "D3", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "D2", "vers": [54, 24]}
+        ],
+        "etiquettes": [
+          {"pos": [64, 35], "texte": "angle mort D2"}
+        ]
+      }
+    },
+    {
+      "legende": "2 coupe aussitôt dans le dos de D2 vers le short corner droit pour recevoir le renversement de 3 et finir ou tirer en moins d'une seconde.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 42]},
+          {"id": "D2", "pos": [54, 24]},
+          {"id": "D3", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [70, 12]},
+          {"type": "passe", "de": "3", "vers": [70, 12]}
+        ],
+        "etiquettes": [
+          {"pos": [70, 7], "texte": "short corner +3"}
+        ]
+      }
+    }
+  ],
+  "p13-e3": [
+    {
+      "legende": "En 4c4 face à un carré matchup, l'attaque enchaîne deux renversements rapides puis sert 5 qui flashe fort au coude droit les deux mains prêtes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": [44, 16]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 42]},
+          {"id": "D2", "pos": [62, 40]},
+          {"id": "D3", "pos": [32, 22]},
+          {"id": "D5", "pos": [64, 20]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "coude_d"},
+          {"type": "passe", "de": "2", "vers": "coude_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "fixation coude"}
+        ]
+      }
+    },
+    {
+      "legende": "Deux défenseurs compriment le coude : l'ailier opposé plonge au short corner dans le dos de la zone ou 5 ressort pour un tir immédiat sans baisser le ballon.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 39]},
+          {"id": "D2", "pos": [64, 34]},
+          {"id": "D3", "pos": [36, 20]},
+          {"id": "D5", "pos": [58, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [30, 12]},
+          {"type": "passe", "de": "5", "vers": [30, 12]},
+          {"type": "passe", "de": "5", "vers": "1"}
+        ],
+        "etiquettes": [
+          {"pos": [30, 7], "texte": "dos short corner"},
+          {"pos": "sommet", "texte": "tir ballon haut"}
+        ]
+      }
+    }
+  ],
+  "p13-e4": [
+    {
+      "legende": "En 4c4 contre un carré matchup, l'attaque crée une surcharge à droite (1, 2 et 4) pour attirer les défenseurs puis pose un flare ou ghost screen au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 52]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 42]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [44, 34]},
+          {"id": "D4", "pos": [64, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "1", "vers": [44, 46]},
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "surcharge droite"},
+          {"pos": [44, 52], "texte": "flare / ghost"}
+        ]
+      }
+    },
+    {
+      "legende": "Profitant du retard de communication sur le switch, 2 claque la skip pass tendue vers 3 libéré à l'aile gauche pour un tir à 3 points ou un drive en un dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [46, 46]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [70, 12]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 40]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [42, 36]},
+          {"id": "D4", "pos": [64, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "skip pass +4"}
+        ]
+      }
+    }
+  ],
+  "p13-e5": [
+    {
+      "legende": "En 5c5 contre la zone matchup 2-3, l'attaque refuse le premier tir et enchaîne trois renversements latéraux avec écrans sur les ailes en denial.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 42]},
+          {"id": "D2", "pos": [60, 42]},
+          {"id": "D3", "pos": [28, 26]},
+          {"id": "D4", "pos": [50, 18]},
+          {"id": "D5", "pos": [66, 26]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "passe", "de": "3", "vers": "1"},
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "ecran", "de": "5", "vers": [68, 38]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "3 renversements"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois la matchup comprimée d'un côté, l'attaque fixe le coude ou plonge au short corner puis ressort pour un tir immédiat sans baisser la balle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 38]},
+          {"id": "D2", "pos": [68, 38]},
+          {"id": "D3", "pos": [30, 22]},
+          {"id": "D4", "pos": [52, 18]},
+          {"id": "D5", "pos": [60, 24]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": [30, 12]},
+          {"type": "passe", "de": "5", "vers": "3"},
+          {"type": "passe", "de": "5", "vers": [30, 12]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "tir direct +1"},
+          {"pos": [30, 7], "texte": "short corner"}
+        ]
+      }
+    }
+  ],
+  "p13-e6": [
+    {
+      "legende": "En match à thème 5c5 tout terrain, l'attaque pousse en transition rapide pour frapper avant que la zone matchup 2-3 adverse ait installé ses relais.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 60], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [52, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 42]},
+          {"id": "D2", "pos": [58, 42]},
+          {"id": "D3", "pos": [32, 22]},
+          {"id": "D4", "pos": [50, 18]},
+          {"id": "D5", "pos": [68, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 54], "texte": "transition +1"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois la matchup alignée, l'attaque fissure les secteurs par trois renversements, fixation du coude et ghost screen pendant que les défenseurs crient chaque relais.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 42]},
+          {"id": "D2", "pos": [62, 40]},
+          {"id": "D3", "pos": [28, 22]},
+          {"id": "D4", "pos": [50, 18]},
+          {"id": "D5", "pos": [68, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "coupe", "de": "2", "vers": [70, 12]},
+          {"type": "coupe", "de": "4", "vers": "coin_g"},
+          {"type": "passe", "de": "5", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "bonus coude +2"}
+        ]
+      }
+    }
+  ]
+}

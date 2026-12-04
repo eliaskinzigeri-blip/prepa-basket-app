@@ -1,0 +1,315 @@
+{
+  "p01-e1": [
+    {
+      "legende": "Les cinq attaquants sont placés en 5-out sans défenseur, repérés par des plots à 4-5 m d'écart ; le joueur au sommet amorce l'action par une passe à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "plot 5-out"},
+          {"pos": "aile_d", "texte": "plot 4-5 m"},
+          {"pos": "coin_d", "texte": "plot coin"}
+        ]
+      }
+    },
+    {
+      "legende": "Après sa passe, le sommet coupe au cercle puis ressort dans le coin opposé pendant que les autres décalent d'un poste et que la balle est renversée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "coin_g", "via": ["cercle"]},
+          {"type": "coupe", "de": "3", "vers": "sommet"},
+          {"type": "coupe", "de": "5", "vers": "aile_g"},
+          {"type": "passe", "de": "2", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe et ressort"},
+          {"pos": [65, 50], "texte": "renversement"}
+        ]
+      }
+    }
+  ],
+  "p01-e2": [
+    {
+      "legende": "En 3c2, les trois attaquants occupent le sommet, l'aile droite et le coin droit face à deux défenseurs ; le sommet passe à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "3c2 surnombre"}
+        ]
+      }
+    },
+    {
+      "legende": "Le passeur coupe aussitôt vers le cercle pour profiter du surnombre pendant que le receveur sur l'aile cherche la passe décisive sans dribbler.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [55, 41]},
+          {"id": "D2", "pos": [76, 39]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "coupe +2 pts"}
+        ]
+      }
+    }
+  ],
+  "p01-e3": [
+    {
+      "legende": "Le meneur est au sommet avec le ballon, l'attaquant de l'aile droite est pris par son défenseur et le second défenseur se place en aide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [75, 42]},
+          {"id": "D2", "pos": [50, 26]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "lire le défenseur"},
+          {"pos": [50, 21], "texte": "aide défensive"}
+        ]
+      }
+    },
+    {
+      "legende": "Quand le défenseur surjoue la ligne de passe en montant sur lui, l'ailier plonge en backdoor vers le cercle pour recevoir la passe du sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [77, 45]},
+          {"id": "D2", "pos": [50, 26]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [77, 50], "texte": "sur-jeu = backdoor"}
+        ]
+      }
+    },
+    {
+      "legende": "Quand le défenseur recule vers la raquette, l'ailier reste ouvert derrière l'arc pour recevoir la passe et prendre un tir en réception.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [65, 29]},
+          {"id": "D2", "pos": [46, 24]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "recul = tir"}
+        ]
+      }
+    }
+  ],
+  "p01-e4": [
+    {
+      "legende": "En 4c4 en 4-out, les quatre attaquants s'espacent autour de l'arc à quatre mètres d'écart ; la possession démarre au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52], "balle": true},
+          {"id": "2", "pos": [65, 52]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [37, 43]},
+          {"id": "D2", "pos": [63, 43]},
+          {"id": "D3", "pos": [26, 36]},
+          {"id": "D4", "pos": [74, 36]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 56], "texte": "4 passes min"}
+        ]
+      }
+    },
+    {
+      "legende": "Après sa passe, l'attaquant enchaîne coupe ou écran loin du ballon tandis que le ballon est renversé d'un côté à l'autre avant le tir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [35, 52]},
+          {"id": "2", "pos": [65, 52], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 41]},
+          {"id": "D2", "pos": [64, 44]},
+          {"id": "D3", "pos": [28, 34]},
+          {"id": "D4", "pos": [74, 36]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"},
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "ecran", "de": "3", "vers": [35, 52]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "renversement 3 pts"}
+        ]
+      }
+    }
+  ],
+  "p01-e5": [
+    {
+      "legende": "En 5c5 demi-terrain en 5-out, la remise en jeu part du sommet ; tous les joueurs maintiennent l'espacement face à une défense individuelle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "5c5 motion"}
+        ]
+      }
+    },
+    {
+      "legende": "Chaque passe déclenche une coupe et un remplacement, puis un renversement côté opposé vers une coupe dans le dos pour décrocher le bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 42]},
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [30, 36]},
+          {"id": "D4", "pos": [78, 19]},
+          {"id": "D5", "pos": [22, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "2", "vers": "3", "via": ["sommet"]},
+          {"type": "coupe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 58], "texte": "renversement +1"},
+          {"pos": "cercle", "texte": "backdoor +1"}
+        ]
+      }
+    }
+  ],
+  "p01-e6": [
+    {
+      "legende": "Match à thème 5c5 : les cinq attaquants sont écartés en 5-out à 4-5 m les uns des autres ; l'attaque lance le mouvement depuis le sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "écart 4-5 m"}
+        ]
+      }
+    },
+    {
+      "legende": "Après le renversement de balle à l'opposé, un écran loin du ballon libère le coéquipier du coin pour un tir en réception à bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [70, 35]},
+          {"id": "D3", "pos": [28, 38]},
+          {"id": "D4", "pos": [76, 18]},
+          {"id": "D5", "pos": [22, 20]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "3", "vers": [16, 26]},
+          {"type": "coupe", "de": "5", "vers": "aile_g"},
+          {"type": "passe", "de": "1", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "tir après écran"}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "i11-e1": [
+    {
+      "legende": "Sans défenseur, le donneur est au coude avec le ballon et le receveur au coin ; le donneur dribble jusqu'au plot à quatre mètres tandis que le receveur fixe un pas vers le fond puis arrive épaule contre épaule.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_d", "balle": true},
+          {"id": "2", "pos": "coin_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [75, 36]},
+          {"type": "coupe", "de": "2", "vers": [80, 38], "via": [89, 10]}
+        ],
+        "etiquettes": [
+          {"pos": [75, 42], "texte": "plot DHO"},
+          {"pos": [86, 6], "texte": "pas vers fond"}
+        ]
+      }
+    },
+    {
+      "legende": "Le donneur dépose la balle épaule contre épaule en prise nord-sud pendant que le receveur lance sa prise est-ouest et tourne l'angle vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [75, 36]},
+          {"id": "2", "pos": [79, 39], "balle": true}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [58, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [80, 44], "texte": "épaule contre épaule"}
+        ]
+      }
+    }
+  ],
+  "i11-e2": [
+    {
+      "legende": "En 2 contre 2 côté droit, le donneur part du coude avec le ballon vers l'aile pour la remise en dribble face au receveur qui remonte du coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coude_d", "balle": true},
+          {"id": "2", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [61, 28]},
+          {"id": "D2", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [75, 36]},
+          {"type": "coupe", "de": "2", "vers": [80, 38]}
+        ],
+        "etiquettes": [
+          {"pos": [75, 42], "texte": "zone DHO"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur du receveur sautant pour couper la remise, le receveur coupe en back-door vers le cercle et le donneur garde le ballon pour le servir dedans.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [75, 36], "balle": true},
+          {"id": "2", "pos": [80, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [69, 33]},
+          {"id": "D2", "pos": [83, 38]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [58, 17]},
+          {"type": "passe", "de": "1", "vers": [58, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [83, 44], "texte": "saut = back-door"}
+        ]
+      }
+    }
+  ],
+  "i11-e3": [
+    {
+      "legende": "À 5 contre 5, le 5 au coude droit amorce le DHO vers l'aile avec le 2 qui remonte du coin droit, tandis que 1, 4 et 3 restent écartés derrière l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "sommet"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [33, 45]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [50, 47]},
+          {"id": "D5", "pos": [61, 29]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "5", "vers": [75, 36]},
+          {"type": "coupe", "de": "2", "vers": [80, 39]}
+        ],
+        "etiquettes": [
+          {"pos": [28, 54], "texte": "3 écartés"}
+        ]
+      }
+    },
+    {
+      "legende": "Après la remise, le 2 tourne l'angle vers la raquette ; voyant l'aide du défenseur du coin gauche, il ressort aussitôt la balle vers le tireur libre à l'opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g"},
+          {"id": "2", "pos": [79, 39], "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "sommet"},
+          {"id": "5", "pos": [74, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [35, 43]},
+          {"id": "D2", "pos": [76, 44]},
+          {"id": "D3", "pos": [34, 21]},
+          {"id": "D4", "pos": [50, 44]},
+          {"id": "D5", "pos": [68, 28]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [64, 24]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [34, 15], "texte": "ressortie faible"}
+        ]
+      }
+    }
+  ],
+  "i11-e4": [
+    {
+      "legende": "En 3 contre 3, le donneur démarre au sommet avec le ballon et dribble vers l'aile droite pour jouer le DHO avec le receveur pendant que le joueur d'écart reste dans le coin gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [75, 36]},
+          {"type": "coupe", "de": "2", "vers": [80, 39]}
+        ],
+        "etiquettes": [
+          {"pos": [22, 12], "texte": "joueur d'écart"}
+        ]
+      }
+    },
+    {
+      "legende": "Le défenseur du receveur sautant sur la remise, le donneur feinte le dépôt, garde le ballon en keep et attaque tout droit l'axe ouvert vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [75, 36], "balle": true},
+          {"id": "2", "pos": [80, 39]},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [69, 34]},
+          {"id": "D2", "pos": [82, 43]},
+          {"id": "D3", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [54, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [66, 22], "texte": "saut = keep"}
+        ]
+      }
+    }
+  ],
+  "i11-e5": [
+    {
+      "legende": "En 4 contre 4, le ballon part du sommet vers le donneur au coude droit qui dribble aussitôt vers l'aile pour enchaîner le DHO avec le receveur du coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [61, 29]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "4"},
+          {"type": "dribble", "de": "4", "vers": [75, 36]},
+          {"type": "coupe", "de": "2", "vers": [80, 39]}
+        ],
+        "etiquettes": [
+          {"pos": [75, 42], "texte": "DHO sur l'aile"}
+        ]
+      }
+    },
+    {
+      "legende": "La défense changeant sur la remise, le donneur roule immédiatement vers le cercle et le receveur le sert à l'intérieur pour punir le changement.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [79, 39], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [74, 35]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 45]},
+          {"id": "D2", "pos": [70, 32]},
+          {"id": "D3", "pos": [29, 35]},
+          {"id": "D4", "pos": [78, 44]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": [54, 18]},
+          {"type": "passe", "de": "2", "vers": [54, 18]}
+        ],
+        "etiquettes": [
+          {"pos": [54, 13], "texte": "switch = roll"}
+        ]
+      }
+    }
+  ],
+  "i11-e6": [
+    {
+      "legende": "En match 5 contre 5 à thème, l'attaque installe trois joueurs écartés et lance le DHO obligatoire sur l'aile droite entre le donneur et le receveur du coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [61, 29]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "5", "vers": [75, 36]},
+          {"type": "coupe", "de": "2", "vers": [80, 39]}
+        ],
+        "etiquettes": [
+          {"pos": [75, 42], "texte": "DHO obligatoire"}
+        ]
+      }
+    },
+    {
+      "legende": "Voyant le défenseur sauter l'écran en anticipation, le receveur plonge en back-door vers le panier et le donneur garde le ballon pour le servir à quatre points bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [80, 35]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [75, 36], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 45]},
+          {"id": "D2", "pos": [83, 41]},
+          {"id": "D3", "pos": [29, 35]},
+          {"id": "D4", "pos": [24, 18]},
+          {"id": "D5", "pos": [69, 32]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [57, 17]},
+          {"type": "passe", "de": "5", "vers": [57, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [57, 12], "texte": "bonus 4 pts"}
+        ]
+      }
+    }
+  ]
+}

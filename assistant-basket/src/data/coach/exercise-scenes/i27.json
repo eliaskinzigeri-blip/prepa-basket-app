@@ -1,0 +1,293 @@
+{
+  "i27-e1": [
+    {
+      "legende": "En 2 contre 1 guidé, l'ailier contourne le plot de largeur près de la touche pendant que le porteur attaque le plot des lancers francs face à D1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 74], "balle": true},
+          {"id": "2", "pos": [88, 72]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 29]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [86, 40], "texte": "plot largeur"},
+          {"pos": [14, 40], "texte": "plot largeur"},
+          {"pos": [50, 29], "texte": "plot lancers"}
+        ]
+      }
+    },
+    {
+      "legende": "Arrivé au plot des lancers francs, le porteur lit la sortie de D1 : s'il sort sur lui, il donne une passe simple à terre dans la course de l'ailier ; s'il recule, il finit en lay-up.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 29], "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [68, 16]},
+          {"type": "passe", "de": "1", "vers": [68, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [68, 16], "texte": "passe à terre"}
+        ]
+      }
+    }
+  ],
+  "i27-e2": [
+    {
+      "legende": "En 2 contre 1 avec un deuxième défenseur poursuivant deux mètres derrière, le porteur pousse fort dans l'axe tandis que l'ailier sprinte au bord de la touche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 68], "balle": true},
+          {"id": "2", "pos": [88, 66]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 22]},
+          {"id": "D2", "pos": [52, 82]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 29]},
+          {"type": "coupe", "de": "2", "vers": [80, 30]},
+          {"type": "coupe", "de": "D2", "vers": [50, 48]}
+        ],
+        "etiquettes": [
+          {"pos": [52, 82], "texte": "poursuivant"},
+          {"pos": "bas", "texte": "chrono < 5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Avant le retour de D2, le porteur fixe D1 aux lancers francs et donne dans la course de l'ailier (ou finit en lay-up si D1 recule) sous les 5 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 29], "balle": true},
+          {"id": "2", "pos": [80, 30]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 21]},
+          {"id": "D2", "pos": [52, 46]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [68, 15]},
+          {"type": "passe", "de": "1", "vers": [68, 15]}
+        ],
+        "etiquettes": [
+          {"pos": [68, 15], "texte": "finition < 5 s"}
+        ]
+      }
+    }
+  ],
+  "i27-e3": [
+    {
+      "legende": "En 3 contre 2 face au tandem vertical (D1 en haut, D2 bas), les deux ailiers restent près des touches pendant que le meneur fixe D1 et passe à l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 66], "balle": true},
+          {"id": "2", "pos": [88, 62]},
+          {"id": "3", "pos": [12, 62]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 32], "texte": "tandem vertical"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le défenseur bas D2 glisse sortir sur l'aile droite, celle-ci renverse immédiatement vers l'ailier opposé qui plonge au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 38]},
+          {"id": "D2", "pos": [72, 30]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "plongée cercle"}
+        ]
+      }
+    }
+  ],
+  "i27-e4": [
+    {
+      "legende": "En 4 contre 3, les quatre attaquants étirent le triangle défensif (sommet, deux ailes, coin gauche) tandis que D4 part en retard près de la médiane : le porteur déclenche le kick-out.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 32]},
+          {"id": "D2", "pos": [62, 20]},
+          {"id": "D3", "pos": [38, 20]},
+          {"id": "D4", "pos": [54, 68]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [73, 33]},
+          {"type": "coupe", "de": "D4", "vers": [50, 44]}
+        ],
+        "etiquettes": [
+          {"pos": [54, 73], "texte": "D4 en retard"},
+          {"pos": "raquette", "texte": "triangle 3 déf"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans poser de dribble inutile, le ballon circule en extra-pass de l'aile gauche vers le coin gauche ouvert avant le retour de D4 sous les 6 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 30]},
+          {"id": "D2", "pos": [74, 35]},
+          {"id": "D3", "pos": [32, 27]},
+          {"id": "D4", "pos": [50, 44]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "extra-pass +2"}
+        ]
+      }
+    }
+  ],
+  "i27-e5": [
+    {
+      "legende": "Vague aller en 3 contre 2 : le porteur pousse l'axe et les deux ailiers restent collés aux touches pour fixer le tandem défensif et marquer sous les 7 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 66], "balle": true},
+          {"id": "2", "pos": [86, 62]},
+          {"id": "3", "pos": [14, 62]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "bas", "texte": "vague 3c2 < 7 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Vague retour en 4 contre 3 : les deux ex-défenseurs s'associent avec deux entrants sur les touches pour attaquer les coins face aux trois anciens attaquants repliés.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 72], "balle": true},
+          {"id": "2", "pos": [88, 66]},
+          {"id": "3", "pos": [12, 66]},
+          {"id": "4", "pos": [54, 82]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [60, 24]},
+          {"id": "D3", "pos": [40, 24]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "passe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "retour 4c3"}
+        ]
+      }
+    }
+  ],
+  "i27-e6": [
+    {
+      "legende": "Match à thème 5 contre 5, première période : le retard volontaire du tireur D5 crée un 5 contre 4 naturel que l'attaque punit en courant large dans les couloirs.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 68], "balle": true},
+          {"id": "2", "pos": [88, 62]},
+          {"id": "3", "pos": [12, 62]},
+          {"id": "4", "pos": "aile_d"},
+          {"id": "5", "pos": [52, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [70, 32]},
+          {"id": "D3", "pos": [30, 32]},
+          {"id": "D4", "pos": [50, 18]},
+          {"id": "D5", "pos": [52, 85]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [52, 85], "texte": "D5 en retard"}
+        ]
+      }
+    },
+    {
+      "legende": "En seconde période face aux prises à deux défensives, le porteur ressort proprement la balle pour enchaîner sur une extra-pass vers le coin ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 52]},
+          {"id": "D2", "pos": [46, 52]},
+          {"id": "D3", "pos": [70, 22]},
+          {"id": "D4", "pos": [36, 30]},
+          {"id": "D5", "pos": [34, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 58], "texte": "prise à deux"},
+          {"pos": "coin_d", "texte": "extra-pass +2"}
+        ]
+      }
+    }
+  ]
+}

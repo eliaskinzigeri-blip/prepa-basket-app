@@ -1,0 +1,322 @@
+{
+  "i24-e1": [
+    {
+      "legende": "Sans défense, la vague de cinq occupe tous les couloirs : le meneur pousse l'axe, les deux extérieurs sprintent par l'extérieur des plots près des touches, le pivot court au cercle et le suiveur suit derrière.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 74], "balle": true},
+          {"id": "2", "pos": [88, 72]},
+          {"id": "3", "pos": [12, 72]},
+          {"id": "4", "pos": [50, 84]},
+          {"id": "5", "pos": [58, 56]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [86, 48], "texte": "plots largeur"},
+          {"pos": [14, 48], "texte": "plots largeur"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur coup de sifflet « fermé ! », les extérieurs glissent aux coins et le suiveur arrive lancé poser un drag screen sans arrêt du meneur, qui attaque puis sert le rouleur ou le coin opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [56, 62]},
+          {"id": "5", "pos": [35, 11]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [53, 52]},
+          {"type": "dribble", "de": "1", "vers": [62, 34]},
+          {"type": "coupe", "de": "4", "vers": "raquette"},
+          {"type": "passe", "de": "1", "vers": "coin_g"}
+        ],
+        "etiquettes": [
+          {"pos": [53, 56], "texte": "drag screen"},
+          {"pos": "coin_g", "texte": "renversement"}
+        ]
+      }
+    }
+  ],
+  "i24-e2": [
+    {
+      "legende": "En 3 contre 2+1, le meneur pousse l'axe et sert devant l'un des deux extérieurs collés aux touches pendant que deux défenseurs protègent la raquette et que D3 contourne le plot en poursuite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 68], "balle": true},
+          {"id": "2", "pos": [88, 62]},
+          {"id": "3", "pos": [12, 62]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 34]},
+          {"id": "D2", "pos": [44, 24]},
+          {"id": "D3", "pos": [52, 82]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [52, 82], "texte": "plot poursuite"}
+        ]
+      }
+    },
+    {
+      "legende": "Avant que le troisième défenseur ne rétablisse l'équilibre, l'ailier large sanctionne en tir à trois points si la défense recule ou attaque le pied avant en cinq secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [63, 28]},
+          {"id": "D2", "pos": [42, 20]},
+          {"id": "D3", "pos": [52, 47]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 22]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "tir ou pied haut"}
+        ]
+      }
+    }
+  ],
+  "i24-e3": [
+    {
+      "legende": "À 4 contre 4 sur repli désorganisé, les défenseurs reviennent après avoir contourné les plots latéraux : le meneur garde la vitesse pour l'écran en course du suiveur et repère les cross-matches.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 66], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [56, 76]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [32, 34]},
+          {"id": "D4", "pos": [65, 58]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "ecran", "de": "4", "vers": [54, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [88, 66], "texte": "plot décalage"},
+          {"pos": [12, 66], "texte": "plot décalage"}
+        ]
+      }
+    },
+    {
+      "legende": "Sans laisser le temps à la défense de corriger ses duels, le meneur utilise le drag screen pour attaquer un grand au large ou servir le rouleur face à un petit défenseur dessous.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [55, 52]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 48]},
+          {"id": "D2", "pos": [76, 20]},
+          {"id": "D3", "pos": [26, 21]},
+          {"id": "D4", "pos": [57, 42]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [62, 34]},
+          {"type": "coupe", "de": "4", "vers": "raquette"},
+          {"type": "passe", "de": "1", "vers": "raquette"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "rouleur mismatch"}
+        ]
+      }
+    }
+  ],
+  "i24-e4": [
+    {
+      "legende": "En 4 contre 4 lancé depuis la médiane, le meneur garde son dribble vivant sans stopper au sommet pendant que les extérieurs tiennent les coins et que le suiveur arrive sur son épaule.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 70], "balle": true},
+          {"id": "2", "pos": [88, 62]},
+          {"id": "3", "pos": [12, 62]},
+          {"id": "4", "pos": [58, 82]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 34]},
+          {"id": "D2", "pos": [67, 29]},
+          {"id": "D3", "pos": [33, 29]},
+          {"id": "D4", "pos": [50, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [48, 52]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "ecran", "de": "4", "vers": [54, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [48, 57], "texte": "dribble vivant"}
+        ]
+      }
+    },
+    {
+      "legende": "Le meneur attaque l'épaule du suiveur en moins de huit secondes et lit l'aide défensive pour servir le rouleur ou renverser au coin ouvert.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 52], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [55, 52]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [45, 48]},
+          {"id": "D2", "pos": [75, 22]},
+          {"id": "D3", "pos": [33, 21]},
+          {"id": "D4", "pos": [57, 40]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [63, 35]},
+          {"type": "coupe", "de": "4", "vers": "raquette"},
+          {"type": "passe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir bonus +1"}
+        ]
+      }
+    }
+  ],
+  "i24-e5": [
+    {
+      "legende": "En 5 contre 5 sous la règle des huit secondes, les cinq couloirs s'activent sans pause : deux extérieurs collés aux touches, le pivot au cercle et le suiveur lancé pour le drag screen.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 72], "balle": true},
+          {"id": "2", "pos": [88, 65]},
+          {"id": "3", "pos": [12, 65]},
+          {"id": "4", "pos": [57, 82]},
+          {"id": "5", "pos": [52, 42]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 48]},
+          {"id": "D2", "pos": [75, 42]},
+          {"id": "D3", "pos": [25, 42]},
+          {"id": "D4", "pos": [54, 58]},
+          {"id": "D5", "pos": [48, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "coupe", "de": "5", "vers": "cercle"},
+          {"type": "ecran", "de": "4", "vers": [54, 53]}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "pivot au cercle"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le tir direct ou la passe au pivot ne s'ouvre pas, le meneur enchaîne aussitôt avec le drag screen du suiveur pour conclure en moins de huit secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [55, 53]},
+          {"id": "5", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 49]},
+          {"id": "D2", "pos": [76, 20]},
+          {"id": "D3", "pos": [29, 20]},
+          {"id": "D4", "pos": [56, 42]},
+          {"id": "D5", "pos": [44, 15]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [62, 34]},
+          {"type": "coupe", "de": "4", "vers": "raquette"},
+          {"type": "passe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "bas", "texte": "conclusion < 8 s"}
+        ]
+      }
+    }
+  ],
+  "i24-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sans lay-up direct, l'équipe garde sa vitesse et cherche la passe vers l'avant vers l'extérieur large ou le pivot au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 70], "balle": true},
+          {"id": "2", "pos": [88, 62]},
+          {"id": "3", "pos": [12, 62]},
+          {"id": "4", "pos": [57, 80]},
+          {"id": "5", "pos": [47, 36]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 48]},
+          {"id": "D2", "pos": [74, 40]},
+          {"id": "D3", "pos": [26, 40]},
+          {"id": "D4", "pos": [54, 56]},
+          {"id": "D5", "pos": [48, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "5", "vers": [35, 11]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "passe devant"}
+        ]
+      }
+    },
+    {
+      "legende": "Si les ailes sont couvertes, le meneur reste en mouvement et enchaîne immédiatement sur le drag screen du suiveur pour obtenir le bonus d'early offense en moins de huit secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [55, 52]},
+          {"id": "5", "pos": [35, 11]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 48]},
+          {"id": "D2", "pos": [76, 20]},
+          {"id": "D3", "pos": [28, 20]},
+          {"id": "D4", "pos": [56, 41]},
+          {"id": "D5", "pos": [44, 15]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "4", "vers": [53, 52]},
+          {"type": "dribble", "de": "1", "vers": [62, 34]},
+          {"type": "coupe", "de": "4", "vers": "raquette"},
+          {"type": "passe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": [53, 57], "texte": "bonus < 8 s"}
+        ]
+      }
+    }
+  ]
+}

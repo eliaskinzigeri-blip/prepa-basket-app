@@ -1,0 +1,291 @@
+{
+  "p17-e1": [
+    {
+      "legende": "Atelier à l'aile droite avec un passeur au sommet, un attaquant derrière l'arc et un défenseur au coude. Sur passe du sommet, l'attaquant bloque son pied de pivot et lance un jab step franc vers le plot.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": "coude_d" }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "dribble", "de": "2", "vers": [72, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [76, 38], "texte": "plot départ" },
+          { "pos": [86, 48], "texte": "triple menace" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur sortie rapide du défenseur, l'attaquant déclenche une feinte de tir depuis sa poche de tir pour le faire décoller, puis balaie bas et attaque le pied avant en dribble vers le cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [77, 39] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [62, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [84, 34], "texte": "feinte puis sweep" },
+          { "pos": [72, 18], "texte": "balle au sol" }
+        ]
+      }
+    }
+  ],
+  "p17-e2": [
+    {
+      "legende": "En 2 contre 2 plus un passeur neutre au sommet, les deux défenseurs partent avec un pied dans la raquette. À la passe vers l'aile droite, le défenseur sprinte en sortie défensive et l'ailier lit sa course en triple menace.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 24] },
+          { "id": "D2", "pos": [58, 15] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D1", "vers": [76, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 34], "texte": "lecture close-out" }
+        ]
+      }
+    },
+    {
+      "legende": "Après une feinte de tir et un départ croisé pour battre le premier défenseur, le porteur engage une feinte de passe vers son coéquipier au bloc droit pour figer le deuxième défenseur et finir au cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [68, 28], "balle": true },
+          { "id": "3", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [78, 38] },
+          { "id": "D2", "pos": [58, 16] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [54, 14] },
+          { "type": "passe", "de": "2", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [68, 20], "texte": "feinte de passe" }
+        ]
+      }
+    }
+  ],
+  "p17-e3": [
+    {
+      "legende": "Situation à 3 contre 3 : trois attaquants à l'aile droite, au bloc droit et dans le coin gauche face aux trois défenseurs en place. Depuis la triple menace, le porteur engage une feinte de passe franche vers le coin gauche pour faire glisser l'aide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "bloc_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 39] },
+          { "id": "D2", "pos": [60, 16] },
+          { "id": "D3", "pos": [38, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "dribble", "de": "1", "vers": [68, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 24], "texte": "manipuler l'aide" }
+        ]
+      }
+    },
+    {
+      "legende": "En fin de pénétration dans la raquette, le porteur fixe le défenseur du poste bas par une feinte de passe du regard et des épaules : s'il mord, il finit au cercle ; s'il reste, il donne la vraie passe au bloc ou au coin gauche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [64, 24], "balle": true },
+          { "id": "2", "pos": "bloc_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [72, 32] },
+          { "id": "D2", "pos": [56, 16] },
+          { "id": "D3", "pos": [34, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [52, 12] },
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [54, 28], "texte": "lire l'aide" }
+        ]
+      }
+    }
+  ],
+  "p17-e4": [
+    {
+      "legende": "Jeu réduit à 4 contre 4 avec trois extérieurs et un intérieur au dunker spot. À la réception sur l'aile droite, l'attaquant marque une seconde en triple menace avec une feinte crédible pendant que ses partenaires gardent l'espace libre.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [36, 12] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [24, 38] },
+          { "id": "D4", "pos": [42, 16] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [64, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [82, 48], "texte": "pause 1 seconde" },
+          { "pos": [30, 8], "texte": "dunker spot" }
+        ]
+      }
+    },
+    {
+      "legende": "Après sa feinte, le porteur attaque en trois dribbles maximum ou choisit la passe et coupe aussitôt pour maintenir les couloirs ouverts.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [66, 28], "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [36, 12] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 40] },
+          { "id": "D2", "pos": [74, 34] },
+          { "id": "D3", "pos": [32, 30] },
+          { "id": "D4", "pos": [46, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "2", "vers": [84, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 26], "texte": "3 dribbles max" }
+        ]
+      }
+    }
+  ],
+  "p17-e5": [
+    {
+      "legende": "À 5 contre 5 sous pression agressive sur les lignes de passe, les receveurs extérieurs démarquent par un pas vers le panier avant de revenir recevoir en triple menace.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [74, 36] },
+          { "id": "D4", "pos": [20, 18] },
+          { "id": "D5", "pos": [80, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_d", "via": [[68, 28]] },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [68, 44], "texte": "pression passes" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur casse le premier rideau après une feinte de tir, fige l'aide dans la peinture par une feinte de passe puis ressort au coin droit pour attaquer la sortie défensive en retard.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [64, 24], "balle": true },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 40] },
+          { "id": "D2", "pos": [30, 32] },
+          { "id": "D3", "pos": [72, 32] },
+          { "id": "D4", "pos": [38, 16] },
+          { "id": "D5", "pos": [68, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "5" },
+          { "type": "dribble", "de": "5", "vers": [72, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [72, 22], "texte": "aide fixée" }
+        ]
+      }
+    }
+  ],
+  "p17-e6": [
+    {
+      "legende": "Match à thème à 5 contre 5 : tout joueur extérieur qui reçoit face à un défenseur proche s'arrête en posture basse de triple menace et lit son vis-à-vis avant le premier dribble.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 44] },
+          { "id": "D2", "pos": [24, 38] },
+          { "id": "D3", "pos": [70, 34] },
+          { "id": "D4", "pos": [22, 18] },
+          { "id": "D5", "pos": [76, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [36, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [16, 48], "texte": "lire sans dribble" }
+        ]
+      }
+    },
+    {
+      "legende": "Après le débordement provoqué par la feinte, les quatre coéquipiers conservent un espacement propre autour de la raquette pour exploiter la passe côté faible ou la finition au cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [38, 24], "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 36] },
+          { "id": "D2", "pos": [30, 32] },
+          { "id": "D3", "pos": [68, 30] },
+          { "id": "D4", "pos": [36, 16] },
+          { "id": "D5", "pos": [64, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "5" },
+          { "type": "passe", "de": "2", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 12], "texte": "espacement propre" }
+        ]
+      }
+    }
+  ]
+}

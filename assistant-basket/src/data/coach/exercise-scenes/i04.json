@@ -1,0 +1,298 @@
+{
+  "i04-e1": [
+    {
+      "legende": "Couverture drop : le défenseur du poseur reste bas dans la raquette, le porteur utilise l'écran et s'arrête au plot à mi-distance pour tirer dans l'espace libre.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 25]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [41, 35], "via": [43, 43]}
+        ],
+        "etiquettes": [
+          {"pos": [46, 19], "texte": "drop"},
+          {"pos": [38, 30], "texte": "plot mi-distance"}
+        ]
+      }
+    },
+    {
+      "legende": "Couverture hedge ou blitz : le défenseur sort haut devant l'écran, le porteur recule d'un dribble, lève la tête et sert le rouleur court arrêté au plot du lancer franc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 49]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [57, 58]},
+          {"type": "coupe", "de": "2", "vers": [50, 34]},
+          {"type": "passe", "de": "1", "vers": [50, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 29], "texte": "plot lancer franc"},
+          {"pos": [44, 54], "texte": "hedge / blitz"}
+        ]
+      }
+    }
+  ],
+  "i04-e2": [
+    {
+      "legende": "En 3c3, le défenseur du poseur joue un drop profond dans la raquette : le porteur attaque l'écran et s'arrête au plot à mi-distance pour prendre le tir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [46, 24]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [40, 34], "via": [42, 43]}
+        ],
+        "etiquettes": [
+          {"pos": [38, 29], "texte": "plot mi-distance"},
+          {"pos": [52, 20], "texte": "drop = tir"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur un hedge, le défenseur du poseur sort haut sur le porteur : celui-ci recule d'un dribble et passe au poseur arrêté au plot du lancer franc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 48]},
+          {"id": "D2", "pos": [43, 49]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [57, 58]},
+          {"type": "coupe", "de": "2", "vers": [50, 34]},
+          {"type": "passe", "de": "1", "vers": [50, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 29], "texte": "plot lancer franc"},
+          {"pos": [41, 54], "texte": "hedge = recul"}
+        ]
+      }
+    }
+  ],
+  "i04-e3": [
+    {
+      "legende": "Sur blitz en 4c4, deux défenseurs piègent le porteur au niveau de l'écran : il recule d'un pas sans dribbler dans la trappe pendant que le poseur se place au plot du lancer franc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 50]},
+          {"id": "D2", "pos": [46, 51]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [56, 59]},
+          {"type": "coupe", "de": "2", "vers": [50, 34]},
+          {"type": "passe", "de": "1", "vers": [50, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [47, 56], "texte": "blitz trappe"},
+          {"pos": [50, 29], "texte": "rouleur court"}
+        ]
+      }
+    },
+    {
+      "legende": "Le rouleur court reçoit au lancer franc face aux deux défenseurs des coins : l'attaque joue le 4 contre 3 en ressortant vers l'écarteur libre.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 59]},
+          {"id": "2", "pos": [50, 34], "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [53, 52]},
+          {"id": "D2", "pos": [48, 49]},
+          {"id": "D3", "pos": [28, 22]},
+          {"id": "D4", "pos": [66, 24]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [66, 18], "texte": "4 contre 3"}
+        ]
+      }
+    }
+  ],
+  "i04-e4": [
+    {
+      "legende": "En 4c4, la défense choisit une couverture ice sur l'aile droite : le défenseur du porteur ferme le haut et le grand attend en retrait vers la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": "coude_d"},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [73, 44]},
+          {"id": "D2", "pos": [62, 27]},
+          {"id": "D3", "pos": [50, 47]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [70, 36]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 49], "texte": "couverture ice"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur lit l'ice, part tôt vers la ligne de fond ou retourne l'écran tandis que le poseur s'ouvre et que les écarteurs annoncent la couverture.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [70, 36]},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [73, 44]},
+          {"id": "D2", "pos": [63, 25]},
+          {"id": "D3", "pos": [48, 47]},
+          {"id": "D4", "pos": [24, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [79, 20]},
+          {"type": "coupe", "de": "2", "vers": [64, 44]}
+        ],
+        "etiquettes": [
+          {"pos": [82, 14], "texte": "départ ligne fond"}
+        ]
+      }
+    }
+  ],
+  "i04-e5": [
+    {
+      "legende": "En 5c5, la défense joue un hedge imposé sur l'écran en haut : le défenseur du pivot sort haut tandis que trois écarteurs tiennent l'aile et les deux coins.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [44, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 48]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [43, 49]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [56, 59]},
+          {"type": "coupe", "de": "5", "vers": [50, 34]},
+          {"type": "passe", "de": "1", "vers": [50, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [42, 54], "texte": "hedge imposé"}
+        ]
+      }
+    },
+    {
+      "legende": "Après la passe au pivot dans la raquette, l'attaque enchaîne immédiatement la passe suivante vers l'écarteur libre attiré par l'aide défensive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 59]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [50, 34], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [53, 52]},
+          {"id": "D2", "pos": [71, 36]},
+          {"id": "D3", "pos": [26, 20]},
+          {"id": "D4", "pos": [68, 22]},
+          {"id": "D5", "pos": [48, 43]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [68, 16], "texte": "passe suivante"}
+        ]
+      }
+    }
+  ],
+  "i04-e6": [
+    {
+      "legende": "En match 5c5 à thème, l'attaque pose l'écran au sommet et observe les pieds du défenseur du pivot pour identifier la couverture jouée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [44, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [27, 37]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [46, 26]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [40, 36], "via": [42, 43]}
+        ],
+        "etiquettes": [
+          {"pos": [46, 20], "texte": "lire les pieds"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur punit le drop en s'arrêtant à mi-distance ou enchaîne une passe vers les écarteurs prêts à tirer si la défense vient aider.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [40, 36], "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [46, 44]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [47, 41]},
+          {"id": "D2", "pos": [32, 34]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [76, 18]},
+          {"id": "D5", "pos": [48, 25]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 30], "texte": "tir ou passe"}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "p04-e1": [
+    {
+      "legende": "Alignement Triangle sans défenseur avec plots aux repères : 1 passe à 2 à l'aile droite puis sprinte jusqu'au coin droit, 5 s'ancre au bloc droit tandis que 3 et 4 occupent la pointe et le coude gauches.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 52], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "triangle 5 m"},
+          {"pos": "coin_d", "texte": "plot coin"},
+          {"pos": "coude_g", "texte": "plot coude"}
+        ]
+      }
+    },
+    {
+      "legende": "2 sert 5 au poste bas puis déclenche la coupe croisée (split cut) en posant l'écran sur 1 qui remonte à l'aile, ou glisse en slip vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "ecran", "de": "2", "vers": [82, 24]},
+          {"type": "coupe", "de": "1", "vers": "aile_d"},
+          {"type": "coupe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [82, 29], "texte": "split cut"}
+        ]
+      }
+    },
+    {
+      "legende": "Au signal du coach, 5 ressort par une passe transversale tendue vers 3 en pointe gauche pour un tir immédiat ou une coupe de 4.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d"},
+          {"id": "2", "pos": [62, 14]},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [48, 36], "texte": "passe transversale"}
+        ]
+      }
+    }
+  ],
+  "p04-e2": [
+    {
+      "legende": "En 3 contre 3 côté fort (côté gauche fermé par des plots), le triangle s'installe large au coin, à l'aile et au bloc bas ; l'ailier entre le ballon au poste bas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [80, 18]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [42, 42], "texte": "plot limite"},
+          {"pos": "bloc_d", "texte": "entrée poste bas"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le pivot reçoit au bloc, les deux extérieurs croisent devant lui en split cut pour lire entre le tir en sortie d'écran et le slip au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [80, 18]},
+          {"id": "D2", "pos": [73, 33]},
+          {"id": "D3", "pos": [55, 16]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "2", "vers": [82, 24]},
+          {"type": "coupe", "de": "1", "vers": "aile_d"},
+          {"type": "coupe", "de": "2", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "tir / slip"}
+        ]
+      }
+    }
+  ],
+  "p04-e3": [
+    {
+      "legende": "Scénario 1 : D2 ferme la passe à l'aile droite ; soit 2 coupe dans le dos le long de la touche, soit 1 renverse au coude opposé sur 4 pour reformer le triangle à gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [77, 45]},
+          {"id": "D3", "pos": [26, 36]},
+          {"id": "D4", "pos": [42, 26]},
+          {"id": "D5", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "passe", "de": "1", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [77, 50], "texte": "aile fermée"},
+          {"pos": "coude_g", "texte": "renversement"}
+        ]
+      }
+    },
+    {
+      "legende": "Scénario 2 : une fois 5 servi au bloc bas, la défense côté faible plonge en aide dans la raquette ; 5 ressort vite par passe transversale vers le tireur ouvert ou le coupeur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [80, 18]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [38, 28]},
+          {"id": "D4", "pos": [48, 22]},
+          {"id": "D5", "pos": [56, 16]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [48, 17], "texte": "aide côté faible"},
+          {"pos": "aile_g", "texte": "passe transversale"}
+        ]
+      }
+    }
+  ],
+  "p04-e4": [
+    {
+      "legende": "En 4 contre 4 Triangle, les trois joueurs côté fort s'espacent à 5 m ; dès la passe de l'aile au poste bas, les deux extérieurs déclenchent le split cut.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": [35, 52]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [80, 18]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [57, 17]},
+          {"id": "D4", "pos": [42, 36]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "ecran", "de": "2", "vers": [82, 24]},
+          {"type": "coupe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "split cut"}
+        ]
+      }
+    },
+    {
+      "legende": "D4 aide fort dans la raquette sur le pivot : 3 lit entre le split cut devant lui et la passe transversale vers le 4e joueur libre derrière l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "bloc_d", "balle": true},
+          {"id": "4", "pos": [35, 52]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [78, 22]},
+          {"id": "D2", "pos": [72, 34]},
+          {"id": "D3", "pos": [55, 16]},
+          {"id": "D4", "pos": [49, 24]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "4"},
+          {"type": "coupe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [35, 57], "texte": "transversale +2"},
+          {"pos": [49, 29], "texte": "aide en raquette"}
+        ]
+      }
+    }
+  ],
+  "p04-e5": [
+    {
+      "legende": "En 5 contre 5 Triangle, le côté fort installe coin, aile et poste bas pendant que les deux joueurs côté faible restent actifs en pointe et au coude opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [80, 18]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [38, 43]},
+          {"id": "D4", "pos": [42, 26]},
+          {"id": "D5", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "ecran", "de": "2", "vers": [82, 24]},
+          {"type": "coupe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_g", "texte": "duo côté faible"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le côté fort est bloqué, la balle renverse par la pointe et le coude pour recréer immédiatement un nouveau triangle côté gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [80, 18]},
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [38, 43]},
+          {"id": "D4", "pos": [42, 26]},
+          {"id": "D5", "pos": [61, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "passe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "4", "vers": "bloc_g"},
+          {"type": "coupe", "de": "3", "vers": "coin_g"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "nouveau triangle"}
+        ]
+      }
+    }
+  ],
+  "p04-e6": [
+    {
+      "legende": "En match à thème 5 contre 5, dès que la défense est repliée, le meneur passe à l'aile et coupe au coin pour installer la géométrie 3 + 2 en trois secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 52], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 44]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [38, 43]},
+          {"id": "D4", "pos": [42, 26]},
+          {"id": "D5", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "triangle 3+2"}
+        ]
+      }
+    },
+    {
+      "legende": "Le ballon entre au poste bas pour déclencher le split cut devant le pivot ou la passe transversale vers le côté faible sur l'aide défensive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_d"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [35, 52]},
+          {"id": "4", "pos": "coude_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [80, 18]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [38, 43]},
+          {"id": "D4", "pos": [48, 22]},
+          {"id": "D5", "pos": [57, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"},
+          {"type": "ecran", "de": "2", "vers": [82, 24]},
+          {"type": "coupe", "de": "1", "vers": "aile_d"},
+          {"type": "passe", "de": "5", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "lecture bonus +2"}
+        ]
+      }
+    }
+  ]
+}

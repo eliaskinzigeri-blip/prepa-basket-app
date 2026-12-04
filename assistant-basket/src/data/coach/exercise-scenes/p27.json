@@ -1,0 +1,306 @@
+{
+  "p27-e1": [
+    {
+      "legende": "Atelier de remise en jeu express ligne de touche à droite. Le leurre sprinte à pleine vitesse vers l'aile gauche pendant que le receveur frotte l'écran du poseur près du plot au coude pour déclencher un tir direct en moins de 2,5 secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [96, 36], "balle": true },
+          { "id": "2", "pos": "coude_d" },
+          { "id": "3", "pos": [50, 34] },
+          { "id": "4", "pos": [60, 20] }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_g" },
+          { "type": "coupe", "de": "4", "vers": [74, 42], "via": [[68, 28]] },
+          { "type": "passe", "de": "1", "vers": [74, 42] }
+        ],
+        "etiquettes": [
+          { "pos": "coude_d", "texte": "plot écran" },
+          { "pos": [76, 48], "texte": "tir sous 2,5s" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la remise ligne de fond à gauche, le leurre attire deux plots-défenseurs vers l'aile droite et le poseur plonge directement sous le cercle pour recevoir et finir sans dribble.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [36, 4], "balle": true },
+          { "id": "2", "pos": [50, 24] },
+          { "id": "3", "pos": [58, 28] },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_d" },
+          { "type": "coupe", "de": "2", "vers": [46, 12] },
+          { "type": "passe", "de": "1", "vers": [46, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [64, 34], "texte": "plot défense" },
+          { "pos": [52, 16], "texte": "finition directe" }
+        ]
+      }
+    }
+  ],
+  "p27-e2": [
+    {
+      "legende": "En 3 contre 3 sur remise ligne de touche en zone avant, le passeur compte cinq secondes max. Un attaquant pose un écran pour l'autre ou part en leurre vers l'arc pour libérer un tir ou un lay-up dans les 14 secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [96, 36], "balle": true },
+          { "id": "2", "pos": "coude_d" },
+          { "id": "3", "pos": [48, 24] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [86, 36] },
+          { "id": "D2", "pos": [60, 26] },
+          { "id": "D3", "pos": [50, 16] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [54, 20] },
+          { "type": "coupe", "de": "3", "vers": [76, 42] },
+          { "type": "passe", "de": "1", "vers": [76, 42] }
+        ],
+        "etiquettes": [
+          { "pos": [90, 26], "texte": "5 s remise" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la remise ligne de fond, le leurre traverse vers l'aile droite pendant que le poseur plonge au cercle (ou ressort au coin gauche) pour offrir au passeur une cible directe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 4], "balle": true },
+          { "id": "2", "pos": [54, 24] },
+          { "id": "3", "pos": [44, 22] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [40, 12] },
+          { "id": "D2", "pos": [54, 18] },
+          { "id": "D3", "pos": [46, 30] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_d" },
+          { "type": "coupe", "de": "2", "vers": [50, 12] },
+          { "type": "passe", "de": "1", "vers": [50, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [64, 14], "texte": "plongée cercle" }
+        ]
+      }
+    }
+  ],
+  "p27-e3": [
+    {
+      "legende": "À 4 contre 4 avec six secondes et +3 en défense (Option A) : les défenseurs changent sur tous les écrans derrière l'arc et restent bras levés devant les tireurs sans aucune faute sur geste de tir.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [96, 38], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "sommet" },
+          { "id": "4", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [86, 36] },
+          { "id": "D2", "pos": [76, 40] },
+          { "id": "D3", "pos": [50, 48] },
+          { "id": "D4", "pos": [24, 38] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "ecran", "de": "2", "vers": [54, 52] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "zéro 3 pts" }
+        ]
+      }
+    },
+    {
+      "legende": "Option B (+3, faute au sol sur le premier dribble) : dès la réception et le premier dribble de l'attaquant, le défenseur le plus proche commet une faute personnelle nette vers le ballon avant le saut de tir.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [82, 34] },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "sommet", "balle": true },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [76, 34] },
+          { "id": "D2", "pos": [68, 42] },
+          { "id": "D3", "pos": [50, 48] },
+          { "id": "D4", "pos": [24, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [46, 48] },
+          { "type": "coupe", "de": "D3", "vers": [46, 48] }
+        ],
+        "etiquettes": [
+          { "pos": [42, 42], "texte": "faute au sol" }
+        ]
+      }
+    }
+  ],
+  "p27-e4": [
+    {
+      "legende": "En 4 contre 4 tout-terrain à 33 secondes de la fin, l'équipe attaque tôt dès le passage de la médiane pour prendre un bon tir ouvert ou au cercle avant qu'il ne reste 24 secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [72, 36] },
+          { "id": "D3", "pos": [26, 18] },
+          { "id": "D4", "pos": [58, 16] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [48, 24] },
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 62], "texte": "tir avant 24s" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la deuxième possession de 24 secondes, la défense tient sans faute bête, oblige l'adversaire à consommer l'horloge et verrouille le rebond pour garder la toute dernière balle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coin_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [74, 18] },
+          { "id": "D3", "pos": [26, 36] },
+          { "id": "D4", "pos": [40, 16] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D4", "vers": [46, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 26], "texte": "2 pour 1" }
+        ]
+      }
+    }
+  ],
+  "p27-e5": [
+    {
+      "legende": "À 5 contre 5 (scénario -2 à 10 secondes après temps-mort avec remise avancée en touche), le poseur fixe un écran haut pour libérer le tireur ou plonger au cercle et égaliser ou gagner à 3 points.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [96, 38], "balle": true },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_g" },
+          { "id": "5", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [86, 38] },
+          { "id": "D2", "pos": [50, 46] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [26, 36] },
+          { "id": "D5", "pos": [60, 24] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "5", "vers": [54, 48] },
+          { "type": "coupe", "de": "2", "vers": [70, 44] },
+          { "type": "passe", "de": "1", "vers": [70, 44] },
+          { "type": "coupe", "de": "5", "vers": [50, 14] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 52], "texte": "sortie temps-mort" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur remise ligne de fond (égalité à 3,5 secondes), l'équipe déclenche un leurre rapide vers l'arc et une coupe tranchante au cercle ou au coin pour marquer juste avant le buzzer.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 4], "balle": true },
+          { "id": "2", "pos": [52, 24] },
+          { "id": "3", "pos": [44, 24] },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "coude_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [40, 12] },
+          { "id": "D2", "pos": [54, 18] },
+          { "id": "D3", "pos": [44, 30] },
+          { "id": "D4", "pos": [74, 18] },
+          { "id": "D5", "pos": [38, 28] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_g" },
+          { "type": "ecran", "de": "5", "vers": [52, 18] },
+          { "type": "coupe", "de": "2", "vers": [48, 12] },
+          { "type": "passe", "de": "1", "vers": [48, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [54, 10], "texte": "buzzer 3,5 s" }
+        ]
+      }
+    }
+  ],
+  "p27-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 en money-time : sur remise avancée à 14 secondes après temps-mort, l'attaque exécute son lancement avec leurre pour trouver un tir ouvert ou une pénétration rapide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [96, 38], "balle": true },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [86, 38] },
+          { "id": "D2", "pos": [50, 46] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [76, 18] },
+          { "id": "D5", "pos": [60, 24] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "5", "vers": [56, 48] },
+          { "type": "coupe", "de": "2", "vers": [70, 44] },
+          { "type": "passe", "de": "1", "vers": [70, 44] }
+        ],
+        "etiquettes": [
+          { "pos": [78, 52], "texte": "remise 14 s" }
+        ]
+      }
+    },
+    {
+      "legende": "Dans les lancers francs décisifs et les dernières secondes, chaque défenseur verrouille son écran de retard autour de la raquette pour interdire toute seconde chance.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 28], "balle": true },
+          { "id": "2", "pos": [34, 22] },
+          { "id": "3", "pos": [66, 22] },
+          { "id": "4", "pos": "aile_g" },
+          { "id": "5", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 40] },
+          { "id": "D2", "pos": [36, 16] },
+          { "id": "D3", "pos": [64, 16] },
+          { "id": "D4", "pos": [32, 30] },
+          { "id": "D5", "pos": [68, 30] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "D2", "vers": [34, 20] },
+          { "type": "ecran", "de": "D3", "vers": [66, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 12], "texte": "écran de retard" }
+        ]
+      }
+    }
+  ]
+}

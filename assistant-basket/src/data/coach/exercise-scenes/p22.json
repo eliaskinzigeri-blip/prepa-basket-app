@@ -1,0 +1,280 @@
+{
+  "p22-e1": [
+    {
+      "legende": "Atelier analytique autour de plots : un plot en tête de raquette pour le poseur d'écran, un au coude droit et deux à trois mètres du cercle. Sur le dribble en serpent, le porteur contourne le premier plot, croise devant le plot du coude vers l'axe et s'arrête avant la ligne des trois mètres pour un tir en cloche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [48, 24], "via": [[54, 48], [62, 32]] }
+        ],
+        "etiquettes": [
+          { "pos": "sommet", "texte": "plot écran" },
+          { "pos": "coude_d", "texte": "plot aide" },
+          { "pos": [50, 20], "texte": "ligne 3 mètres" }
+        ]
+      }
+    },
+    {
+      "legende": "Au signal Sortie haute, le porteur pousse fort sur son pied avant pour reculer d'un dribble d'appui et adresse une passe tendue au partenaire placé dans le coin droit.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [62, 34], "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [68, 46] },
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [72, 54], "texte": "dribble de recul" }
+        ]
+      }
+    }
+  ],
+  "p22-e2": [
+    {
+      "legende": "En 2 contre 2 côté droit, le porteur déborde son vis-à-vis en retard et entre vers le coude. Si le second défenseur fait une simple feinte d'aide d'un pas puis recule, le porteur garde son dribble vivant et poursuit vers le tir en cloche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [78, 42] },
+          { "id": "D2", "pos": [74, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [58, 22], "via": [[66, 30]] }
+        ],
+        "etiquettes": [
+          { "pos": [70, 26], "texte": "feinte = continuer" }
+        ]
+      }
+    },
+    {
+      "legende": "Si le second défenseur engage ses deux pieds dans la raquette, le porteur lâche aussitôt la passe au partenaire du coin droit qui glisse pour rester dans sa ligne de passe.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [64, 28], "balle": true },
+          { "id": "2", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 34] },
+          { "id": "D2", "pos": [62, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": [88, 24] },
+          { "type": "coupe", "de": "2", "vers": [88, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 12], "texte": "aide engagée" }
+        ]
+      }
+    }
+  ],
+  "p22-e3": [
+    {
+      "legende": "Situation à 3 contre 3 sur écran porteur haut. Face au défenseur du poseur en retrait dans la raquette, le porteur serpente devant son poursuivant pour le bloquer dans son dos et lit le tir en cloche ou la passe au coin gauche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [56, 48] },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 48] },
+          { "id": "D2", "pos": [50, 24] },
+          { "id": "D3", "pos": [26, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [48, 28], "via": [[58, 42]] },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 18], "texte": "retrait = serpent" }
+        ]
+      }
+    },
+    {
+      "legende": "Face à une sortie haute à deux sur le porteur, celui-ci recule d'un dribble d'appui pour ouvrir une passe tendue vers le poseur qui plonge au cercle ou vers l'ailier qui glisse.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [58, 48], "balle": true },
+          { "id": "2", "pos": [52, 42] },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [54, 46] },
+          { "id": "D2", "pos": [64, 42] },
+          { "id": "D3", "pos": [26, 20] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [52, 60] },
+          { "type": "coupe", "de": "2", "vers": [50, 16] },
+          { "type": "coupe", "de": "3", "vers": "aile_g" },
+          { "type": "passe", "de": "1", "vers": [50, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [52, 66], "texte": "dribble de recul" }
+        ]
+      }
+    }
+  ],
+  "p22-e4": [
+    {
+      "legende": "Jeu réduit à 3 contre 3 avec les trois défenseurs au lancer franc qui sortent fort sur la première passe. L'ailier attaque le pied avant du défenseur qui sort pour entrer au coude avec le dribble vivant.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 30] },
+          { "id": "D2", "pos": [60, 28] },
+          { "id": "D3", "pos": [38, 28] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [74, 38] },
+          { "type": "dribble", "de": "2", "vers": [64, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 22], "texte": "plots LF" }
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le dribble entre au coude, les deux non-porteurs changent de position pendant que le porteur lit le second rideau : tir en cloche à trois mètres ou passe ressortie si l'aide s'engage.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [64, 28], "balle": true },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 40] },
+          { "id": "D2", "pos": [72, 34] },
+          { "id": "D3", "pos": [44, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_g" },
+          { "type": "coupe", "de": "1", "vers": [66, 50] },
+          { "type": "passe", "de": "2", "vers": "aile_g" }
+        ],
+        "etiquettes": [
+          { "pos": [58, 18], "texte": "balle vivante" }
+        ]
+      }
+    }
+  ],
+  "p22-e5": [
+    {
+      "legende": "À 4 contre 4 avec trois joueurs au large et un intérieur au bloc opposé, l'ailier pénètre dans la raquette en gardant son dribble vivant face à la première aide pendant que l'intérieur libère le couloir et se place en cible courte.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 46] },
+          { "id": "D2", "pos": [74, 38] },
+          { "id": "D3", "pos": [26, 18] },
+          { "id": "D4", "pos": [44, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [56, 22] },
+          { "type": "coupe", "de": "4", "vers": [36, 12] }
+        ],
+        "etiquettes": [
+          { "pos": [56, 14], "texte": "fixer 2e rideau" }
+        ]
+      }
+    },
+    {
+      "legende": "Dès que le dribble traverse l'axe et force l'aide à mettre deux pieds dans la peinture, le côté faible glisse pour offrir un tir ouvert après passe ressortie (ou le porteur sert l'intérieur derrière l'aide).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [54, 22], "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [36, 12] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 38] },
+          { "id": "D2", "pos": [66, 28] },
+          { "id": "D3", "pos": [34, 18] },
+          { "id": "D4", "pos": [46, 16] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "3", "vers": "aile_g" },
+          { "type": "passe", "de": "2", "vers": "aile_g" },
+          { "type": "passe", "de": "2", "vers": "4" }
+        ],
+        "etiquettes": [
+          { "pos": [22, 30], "texte": "glissement ouvert" }
+        ]
+      }
+    }
+  ],
+  "p22-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : premier dribble pour battre son défenseur, second dribble en serpent pour garder le poursuivant dans le dos et lever un tir en cloche à trois mètres face au pivot en retrait.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 42], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [46, 26] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [60, 46] },
+          { "id": "D2", "pos": [26, 36] },
+          { "id": "D3", "pos": [24, 18] },
+          { "id": "D4", "pos": [76, 18] },
+          { "id": "D5", "pos": [50, 14] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [52, 24], "via": [[48, 34]] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 18], "texte": "tir en cloche" }
+        ]
+      }
+    },
+    {
+      "legende": "Si l'aide met ses deux pieds dans la raquette pour bloquer l'accès au cercle, les partenaires sans ballon glissent dans le champ de vision du dribbleur pour punir sur passe ressortie.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [52, 24], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": [38, 12] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [58, 32] },
+          { "id": "D2", "pos": [32, 32] },
+          { "id": "D3", "pos": [36, 18] },
+          { "id": "D4", "pos": [66, 18] },
+          { "id": "D5", "pos": [50, 14] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "passe", "de": "1", "vers": "5" }
+        ],
+        "etiquettes": [
+          { "pos": [70, 12], "texte": "passe ressortie" }
+        ]
+      }
+    }
+  ]
+}

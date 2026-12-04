@@ -1,0 +1,320 @@
+{
+  "i16-e1": [
+    {
+      "legende": "Sans défense, le coupeur démarre en tête de raquette avec le ballon et passe au partenaire placé à l'aile droite pendant que le poseur se fixe sur le plot du coude droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "plot coude"},
+          {"pos": "bloc_d", "texte": "plot bloc fort"}
+        ]
+      }
+    },
+    {
+      "legende": "Une fois le poseur immobile, le coupeur rase son épaule et plonge au plot du bloc fort pour recevoir la passe de l'aile et finir en lay-up.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coude_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "bloc_d", "via": [[59, 30]]},
+          {"type": "passe", "de": "2", "vers": "bloc_d"}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "lay-up"}
+        ]
+      }
+    }
+  ],
+  "i16-e2": [
+    {
+      "legende": "En 3 contre 2, le porteur au sommet passe à l'aile droite libre puis attend l'arrêt du poseur au coude droit avant de lancer sa plongée UCLA.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D3", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "bloc_d", "via": [[59, 30]]}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "attente arrêt"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le défenseur ferme l'axe de la plongée, le coupeur libère immédiatement la raquette vers le coin droit pour ouvrir une nouvelle ligne de passe.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [59, 21]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 18]},
+          {"id": "D3", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "sortie au coin"}
+        ]
+      }
+    }
+  ],
+  "i16-e3": [
+    {
+      "legende": "À 4 contre 4, la coupe UCLA fermée se prolonge par un dégagement vers le coin droit puis une passe de l'aile droite au pivot placé au coude droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coude_d"},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [56, 28]},
+          {"id": "D4", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "coin_d", "via": [[59, 30], [60, 19]]},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "passe au poste"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque le pivot tient la balle au poste, les deux joueurs côté fort croisent en split cut : si la défense suit derrière l'écran, le receveur sort en flare vers le sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [73, 30]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coude_d", "balle": true},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 25]},
+          {"id": "D2", "pos": [76, 40]},
+          {"id": "D3", "pos": [56, 28]},
+          {"id": "D4", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "1", "vers": [75, 35]},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "3", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "défense suit = flare"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense change sur le split cut, le poseur d'écran glisse aussitôt en slip vers le cercle pour recevoir la passe du pivot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [73, 30]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coude_d", "balle": true},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [72, 42]},
+          {"id": "D2", "pos": [68, 26]},
+          {"id": "D3", "pos": [56, 28]},
+          {"id": "D4", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "change = slip"}
+        ]
+      }
+    }
+  ],
+  "i16-e4": [
+    {
+      "legende": "En 4 contre 4 avec un pivot désigné au coude droit, l'attaque doit enchaîner passe à l'aile et coupe UCLA avant tout tir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coude_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [56, 28]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "bloc_d", "via": [[59, 30]]}
+        ],
+        "etiquettes": [
+          {"pos": "coude_d", "texte": "pivot écran"}
+        ]
+      }
+    },
+    {
+      "legende": "Après la passe au pivot, les deux extérieurs déclenchent le split cut en sens opposés pour scorer en slip à 3 points ou en flare.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [73, 30]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coude_d", "balle": true},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 25]},
+          {"id": "D2", "pos": [73, 39]},
+          {"id": "D3", "pos": [56, 28]},
+          {"id": "D4", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "slip 3 pts"}
+        ]
+      }
+    }
+  ],
+  "i16-e5": [
+    {
+      "legende": "En 5 contre 5, l'attaque s'organise avec les cinq postes en écartant le côté faible et démarre par la coupe UCLA sur l'écran du pivot au coude droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [27, 37]},
+          {"id": "D5", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "bloc_d", "via": [[59, 30]]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "côté faible écarté"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la coupe UCLA est fermée, la balle va au pivot et les deux joueurs côté fort croisent immédiatement en split cut pendant que le côté faible reste large.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [73, 30]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 25]},
+          {"id": "D2", "pos": [74, 39]},
+          {"id": "D3", "pos": [24, 19]},
+          {"id": "D4", "pos": [30, 35]},
+          {"id": "D5", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "5", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "flare 3 pts"}
+        ]
+      }
+    }
+  ],
+  "i16-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : le meneur lance la possession par une passe à l'aile et une coupe UCLA autour du pivot pour chercher les 4 points thématiques.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [27, 37]},
+          {"id": "D5", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "bloc_d", "via": [[59, 30]]}
+        ],
+        "etiquettes": [
+          {"pos": "bloc_d", "texte": "UCLA 4 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque la coupe UCLA est fermée, l'équipe enchaîne aussitôt passe au poste et split cut pour marquer en slip au cercle ou en flare à 3 points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [73, 30]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "aile_g"},
+          {"id": "5", "pos": "coude_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 25]},
+          {"id": "D2", "pos": [74, 39]},
+          {"id": "D3", "pos": [24, 19]},
+          {"id": "D4", "pos": [30, 35]},
+          {"id": "D5", "pos": [56, 28]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "passe", "de": "5", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "slip bonus"}
+        ]
+      }
+    }
+  ]
+}

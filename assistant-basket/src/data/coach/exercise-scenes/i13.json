@@ -1,0 +1,285 @@
+{
+  "i13-e1": [
+    {
+      "legende": "Atelier V-cut à gauche sans défenseur : le joueur de l'aile gauche marche fléchi jusqu'au plot dans la peinture puis casse à angle pointu vers l'aile pour recevoir la passe du sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": [14, 43]},
+          {"id": "5", "pos": [74, 14]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_g", "via": [38, 28]},
+          {"type": "passe", "de": "1", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 23], "texte": "plot sommet V"},
+          {"pos": [14, 49], "texte": "file aile"},
+          {"pos": [76, 10], "texte": "file bloc"}
+        ]
+      }
+    },
+    {
+      "legende": "Atelier L-cut à droite : le joueur du bloc droit monte au plot du coude, marque un angle droit net vers l'aile droite, reçoit face au cercle et balaie en rip-through.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "bloc_d"},
+          {"id": "4", "pos": [14, 43]},
+          {"id": "5", "pos": [74, 14]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "aile_d", "via": [65, 34]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [61, 31], "texte": "plot coude L"},
+          {"pos": "aile_d", "texte": "rip-through"}
+        ]
+      }
+    }
+  ],
+  "i13-e2": [
+    {
+      "legende": "En 2 contre 2 à l'aile, le receveur emmène son défenseur vers la raquette puis casse son V-cut en moins de quatre secondes pendant que le passeur décale son angle d'un dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 39]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [62, 26]},
+          {"type": "dribble", "de": "1", "vers": [62, 52]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [62, 21], "texte": "angle net"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès la réception basse en triple menace à l'aile, le receveur attaque le pied avant du défenseur agressif par un rip-through bas vers la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [62, 52]},
+          {"id": "2", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [59, 46]},
+          {"id": "D2", "pos": [75, 38]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 20]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "rip-through"}
+        ]
+      }
+    }
+  ],
+  "i13-e3": [
+    {
+      "legende": "En 3 contre 3, le défenseur de l'ailier droit verrouillant complètement la ligne de passe bras tendu, le receveur plante son appui et plonge en back-door vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 42]},
+          {"id": "D3", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [57, 17]},
+          {"type": "passe", "de": "1", "vers": [57, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [73, 48], "texte": "verrouillé = back-door"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la passe n'arrive pas sur la coupe, le premier coupeur dégage vite dans le coin droit pendant que l'autre ailier déclenche son V-cut à gauche pour recevoir le renversement.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [57, 17]},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [49, 47]},
+          {"id": "D2", "pos": [56, 22]},
+          {"id": "D3", "pos": [27, 40]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [38, 28]},
+          {"type": "passe", "de": "1", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [38, 23], "texte": "2e aile V-cut"}
+        ]
+      }
+    }
+  ],
+  "i13-e4": [
+    {
+      "legende": "En 3 contre 3 sans aucun écran, l'attaque démarre par un L-cut franc du bloc droit vers le coude puis l'aile pendant que le porteur se décale d'un dribble pour ouvrir l'angle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "bloc_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [61, 18]},
+          {"id": "D3", "pos": [27, 37]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [65, 34]},
+          {"type": "dribble", "de": "1", "vers": [60, 52]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [61, 37], "texte": "L-cut sans écran"}
+        ]
+      }
+    },
+    {
+      "legende": "Après l'entrée validée à l'aile, le receveur s'oriente bas en triple menace et attaque en rip-through direct pendant que le porteur reste disponible en passe-et-va.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 52]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [57, 46]},
+          {"id": "D2", "pos": [74, 38]},
+          {"id": "D3", "pos": [28, 35]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [64, 21]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "triple menace"}
+        ]
+      }
+    }
+  ],
+  "i13-e5": [
+    {
+      "legende": "En 4 contre 4 en 4-out face à un denial strict sur toutes les lignes à une passe, l'ailier gauche engage vers la peinture puis casse son V-cut vers l'aile sans démarrer à deux en même temps.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "pointe_g", "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [34, 44]},
+          {"id": "D2", "pos": [64, 48]},
+          {"id": "D3", "pos": [26, 40]},
+          {"id": "D4", "pos": [72, 41]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [37, 28]},
+          {"type": "dribble", "de": "1", "vers": [28, 48]}
+        ],
+        "etiquettes": [
+          {"pos": [26, 46], "texte": "denial strict"}
+        ]
+      }
+    },
+    {
+      "legende": "Toutes les ailes étant fermées haut par la pression défensive, l'ailier opposé punit le denial en plongeant en back-door vers le cercle pour recevoir la passe à quatre points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [28, 48], "balle": true},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [31, 44]},
+          {"id": "D2", "pos": [64, 50]},
+          {"id": "D3", "pos": [24, 42]},
+          {"id": "D4", "pos": [72, 44]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": [56, 17]},
+          {"type": "passe", "de": "1", "vers": [56, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [56, 12], "texte": "punition back-door"}
+        ]
+      }
+    }
+  ],
+  "i13-e6": [
+    {
+      "legende": "En match 5 contre 5 à thème, l'attaque lance la possession sans écran par un V-cut net à l'aile droite pour casser le denial et recevoir la première passe d'entrée.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 40]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [60, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [64, 28]},
+          {"type": "passe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [64, 23], "texte": "V-cut d'entrée"}
+        ]
+      }
+    },
+    {
+      "legende": "Sitôt la balle reçue en triple menace basse à l'aile droite, l'attaquant attaque le close-out en rip-through vers la raquette pour marquer ou fixer l'aide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 45]},
+          {"id": "D2", "pos": [74, 38]},
+          {"id": "D3", "pos": [29, 35]},
+          {"id": "D4", "pos": [24, 18]},
+          {"id": "D5", "pos": [58, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 24]}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "avantage 3 pts"}
+        ]
+      }
+    }
+  ]
+}
