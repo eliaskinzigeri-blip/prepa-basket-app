@@ -1,5 +1,5 @@
 import type { Experience, Level, Position } from "../lib/types";
-import { FEATURES } from "../lib/edition";
+import { FEATURES, IS_AMI } from "../lib/edition";
 
 export const POSITIONS: { id: Position; label: string }[] = [
   { id: "meneur", label: "Meneur" },
@@ -37,11 +37,12 @@ export const SKILLS: { id: string; label: string; short: string; domain: Domain;
 ];
 export const skill = (id: string) => SKILLS.find((s) => s.id === id);
 
-export const WORKOUT_PLACES = [
+const WORKOUT_PLACES_ALL = [
   { id: "basicfit", label: "Basic-Fit" },
   { id: "salle", label: "Autre salle de sport" },
   { id: "maison", label: "Maison" },
 ];
+export const WORKOUT_PLACES = IS_AMI ? WORKOUT_PLACES_ALL.filter((p) => p.id === "maison") : WORKOUT_PLACES_ALL;
 const HOME_EQUIPMENT_ALL = [
   { id: "halteres", label: "Haltères" },
   { id: "kettlebell", label: "Kettlebell" },
@@ -57,7 +58,8 @@ const HOME_EQUIPMENT_ALL = [
   { id: "swiss_ball", label: "Swiss ball" },
   { id: "rouleau", label: "Rouleau de massage" },
 ];
-export const HOME_EQUIPMENT = FEATURES.rower ? HOME_EQUIPMENT_ALL : HOME_EQUIPMENT_ALL.filter((e) => e.id !== "rameur");
+// Édition ami : aucun matériel à cocher (exercices au poids du corps) ; sans rameur, le reste suit le profil.
+export const HOME_EQUIPMENT = IS_AMI ? [] as typeof HOME_EQUIPMENT_ALL : FEATURES.rower ? HOME_EQUIPMENT_ALL : HOME_EQUIPMENT_ALL.filter((e) => e.id !== "rameur");
 // Matériel standard d'un club Basic-Fit (US17) : machines et poids libres.
 export const GYM_EQUIPMENT = ["machines", "barre", "halteres", "kettlebell", "kettlebell_x2", "elastiques", "barre_traction", "banc", "box", "corde", "medecine_ball", "swiss_ball", "rouleau"];
 

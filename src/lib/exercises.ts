@@ -2,6 +2,7 @@ import data from "../data/exercises.json";
 import { GYM_EQUIPMENT, TEMPLATES, type DoseStyle } from "../data/catalog";
 import type { Exercise, Profile } from "./types";
 import type { Progression } from "./progression";
+import { IS_AMI } from "./edition";
 
 export const EXERCISES = data as Exercise[];
 const BY_ID = new Map(EXERCISES.map((e) => [e.id, e]));
@@ -9,6 +10,7 @@ export const exercise = (id: string) => BY_ID.get(id);
 
 /** Matériel disponible selon le lieu du créneau (US7 / US17). */
 export function equipmentFor(location: string | null | undefined, profile: Pick<Profile, "home_equipment">): Set<string> {
+  if (IS_AMI) return new Set(); // édition ami : aucun matériel, uniquement des exercices au poids du corps
   if (location === "salle") return new Set(GYM_EQUIPMENT);
   if (location === "terrain") return new Set(profile.home_equipment.filter((e) => e === "corde" || e === "plots" || e === "elastiques"));
   return withImplied(new Set(profile.home_equipment));
@@ -35,7 +37,7 @@ const BEGINNER: Level = { stage: 1, step: 0, age: null };
 // Lest possible : exercices au poids du corps (ou sur box, banc, barre de traction), hors mobilité, cardio
 // et sauts en contrebas / unipodaux, où un lest charge trop les tendons à la réception.
 export const NO_LOAD_GEAR = new Set(["box", "plots", "banc", "barre_traction"]);
-export const canLest = (e: Exercise) => e.equipment.every((x) => NO_LOAD_GEAR.has(x)) && !["mobilite", "cardio", "cheville"].includes(e.pattern)
+export const canLest = (e: Exercise) => !IS_AMI && e.equipment.every((x) => NO_LOAD_GEAR.has(x)) && !["mobilite", "cardio", "cheville"].includes(e.pattern)
   && !/Depth|Single|Unipodal|1759|1374/i.test(e.id + " " + e.name);
 
 export function exercisesFor(template: string, location: string | null | undefined, profile: Pick<Profile, "home_equipment">, minutes: number, seed = "", prog: Level = BEGINNER): Exercise[] {
