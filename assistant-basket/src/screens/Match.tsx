@@ -70,7 +70,7 @@ export function MatchStrategy() {
     const lastFb = new Map<string, string>();
     for (const l of [...logs].reverse()) lastFb.set(l.exercise_id, l.feedback);
     return {
-      team: { name: team!.name, category: team!.category, division: team!.division, level_score: team!.level_score, players: team!.players, objectives: team!.objectives, objectives_note: team!.objectives_note },
+      team: { name: team!.name, category: team!.category, division: team!.division, level_score: team!.level_score, players: Math.min(10, team!.players), objectives: team!.objectives, objectives_note: team!.objectives_note },
       match: match ? { opponent: match.opponent, date: match.date, home: match.home } : { opponent: "adversaire non précisé" },
       lessons: lessons.filter((l) => seen.has(l.id)).map((l) => ({ title: l.title, level: l.level, retenir: l.retenir })),
       exercises: [...lastFb].map(([eid, feedback]) => ({ titre: byEx.get(eid)?.titre ?? eid, difficulte: byEx.get(eid)?.difficulte ?? "?", feedback })),
@@ -124,8 +124,9 @@ export function MatchStrategy() {
             <div className="pb-chips chips-wrap">{QUICK.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
           </div>
         ) : null}
-        <div className="row" style={{ margin: "12px 0 0" }}>
+        <div className="row" style={{ margin: "12px 0 0", gap: 8, flexWrap: "wrap" }}>
           <button type="button" className={`pb-btn${live ? " primary" : ""}`} aria-pressed={live} onClick={() => setLive(!live)}>{live ? "Quitter le mode match" : "Mode match en direct"}</button>
+          <button type="button" className="pb-btn" disabled={busy} onClick={() => call("strategy", [])}>{busy ? "Création…" : "Refaire la stratégie"}</button>
         </div>
         {chat.length && chat[chat.length - 1].role === "assistant" ? <div className="pb-glass acc-success" style={{ padding: 14, marginTop: 12 }}><div className="lbl">Ajustement</div><p className="body" style={{ margin: "4px 0 0", whiteSpace: "pre-wrap" }}>{chat[chat.length - 1].content}</p></div> : null}
         <div className="tabs" role="group" aria-label="Affichage de la stratégie" style={{ marginTop: 12 }}>
@@ -138,8 +139,8 @@ export function MatchStrategy() {
             {schemas.map((sc, i) => (
               <div key={`${sc.titre}-${i}`} className="pb-glass" style={{ padding: 14 }}>
                 <div className="row between"><h4 style={{ margin: 0, font: "600 16px/22px var(--font-sans)" }}>{sc.titre}</h4><span className="tag">{PHASE_LABEL[sc.phase]}</span></div>
-                <div style={{ margin: "10px 0" }}><Court scene={sc.scene} stepKey={sc.titre} /></div>
-                <p className="body" style={{ margin: 0 }}>{sc.explication}</p>
+                {(sc.etapes?.length ? sc.etapes : [{ legende: sc.explication, scene: sc.scene }]).map((f, k) => (
+                  <div key={k} style={{ margin: "10px 0" }}><Court scene={f.scene} stepKey={`${sc.titre}-${k}`} /><p className="body" style={{ margin: "6px 0 0" }}>{f.legende}</p></div>))}
               </div>))}
           </div>
           <div className="pb-glass" style={{ padding: 16, marginTop: 14 }}><RichText text={strategy} /></div>

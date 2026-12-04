@@ -41,3 +41,20 @@ describe("buildStrategyScreens", () => {
   });
   it("texte sans titres : un seul écran", () => { expect(buildStrategyScreens("Juste du texte", []).length).toBe(1); });
 });
+
+describe("schémas à images", () => {
+  const scene = (x: number) => ({ attaque: [{ id: "1", pos: [x, 56], balle: true }], defense: [{ id: "D1", pos: [x, 40] }], fleches: [{ type: "passe", de: "1", vers: [80, 40] }] });
+  it("garde les images successives, la dernière devient la scène", () => {
+    const r = sanitizeSchemas([{ titre: "T", phase: "attaque", explication: "e", etapes: [{ legende: "départ", scene: scene(30) }, { legende: "passe", scene: scene(50) }] }]);
+    expect(r[0].etapes).toHaveLength(2);
+    expect(r[0].scene.attaque[0].pos).toEqual([50, 56]);
+    const screens = buildStrategyScreens("**Attaque de base**\nTexte.", r);
+    expect(screens.map((x) => x.text)).toEqual(["Texte.", "départ", "passe"]);
+  });
+  it("jamais plus de 5 joueurs par équipe (10 sur le terrain)", () => {
+    const many = Array.from({ length: 8 }, (_, i) => ({ id: String(i + 1), pos: [10 + i * 8, 50] }));
+    const r = sanitizeSchemas([{ titre: "T", phase: "attaque", explication: "e", scene: { attaque: many, defense: many.map((m) => ({ ...m, id: `D${m.id}` })) } }]);
+    expect(r[0].scene.attaque).toHaveLength(5);
+    expect(r[0].scene.defense).toHaveLength(5);
+  });
+});

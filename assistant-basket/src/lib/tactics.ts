@@ -1,7 +1,9 @@
 // Schémas tactiques renvoyés par l'assistant : on valide tout avant de dessiner (une réponse mal formée ne doit jamais casser l'écran).
 import { SPOTS, type FlecheType, type Pos, type Scene, type SceneUnit } from "./scene";
 
-export interface TacticSchema { titre: string; phase: "attaque" | "defense" | "transition" | "special"; explication: string; scene: Scene }
+export interface TacticFrame { legende: string; scene: Scene }
+/** `etapes` : images successives du schéma (départ, puis chaque déplacement) ; `scene` = la dernière image. */
+export interface TacticSchema { titre: string; phase: "attaque" | "defense" | "transition" | "special"; explication: string; scene: Scene; etapes?: TacticFrame[] }
 
 const PHASES = ["attaque", "defense", "transition", "special"] as const;
 const ARROWS: FlecheType[] = ["passe", "coupe", "dribble", "ecran"];
@@ -28,34 +30,45 @@ function units(raw: unknown, defense: boolean): SceneUnit[] {
   return out;
 }
 
+/** Une scène de l'IA devient une scène valide : 5 joueurs par équipe au maximum (10 sur le terrain, jamais plus). */
+function sanitizeScene(s: any): Scene | null {
+  if (!s || typeof s !== "object") return null;
+  const attaque = units(s.attaque, false), defense = units(s.defense, true);
+  if (!attaque.length && !defense.length) return null;
+  let withBall = false;
+  for (const u of attaque) { if (u.balle) { if (withBall) delete u.balle; withBall = true; } }
+  const ids = new Set([...attaque, ...defense].map((u) => u.id));
+  const ref = (v: unknown): Pos | null => (typeof v === "string" && ids.has(v) ? v : pos(v));
+  const fleches = (Array.isArray(s.fleches) ? s.fleches : []).slice(0, 8).flatMap((f: any) => {
+    const de = ref(f?.de), vers = ref(f?.vers);
+    if (!de || !vers || !ARROWS.includes(f?.type)) return [];
+    const via = (Array.isArray(f.via) ? f.via : []).map(pos).filter((x: Pos | null): x is Pos => x !== null).slice(0, 3);
+    return [{ type: f.type as FlecheType, de, vers, ...(via.length ? { via } : {}) }];
+  });
+  const etiquettes = (Array.isArray(s.etiquettes) ? s.etiquettes : []).slice(0, 3).flatMap((e: any) => {
+    const p = pos(e?.pos);
+    return p && typeof e?.texte === "string" && e.texte.trim() ? [{ pos: p, texte: e.texte.trim().slice(0, 28) }] : [];
+  });
+  return { attaque, defense, fleches, etiquettes };
+}
+
 export function sanitizeSchemas(raw: unknown): TacticSchema[] {
   if (!Array.isArray(raw)) return [];
   const out: TacticSchema[] = [];
   for (const r of raw.slice(0, 4)) {
     const o = r as Record<string, any>;
-    const s = o?.scene;
-    if (!s) continue;
-    const attaque = units(s.attaque, false), defense = units(s.defense, true);
-    if (!attaque.length && !defense.length) continue;
-    let withBall = false;
-    for (const u of attaque) { if (u.balle) { if (withBall) delete u.balle; withBall = true; } }
-    const ids = new Set([...attaque, ...defense].map((u) => u.id));
-    const ref = (v: unknown): Pos | null => (typeof v === "string" && ids.has(v) ? v : pos(v));
-    const fleches = (Array.isArray(s.fleches) ? s.fleches : []).slice(0, 12).flatMap((f: any) => {
-      const de = ref(f?.de), vers = ref(f?.vers);
-      if (!de || !vers || !ARROWS.includes(f?.type)) return [];
-      const via = (Array.isArray(f.via) ? f.via : []).map(pos).filter((x: Pos | null): x is Pos => x !== null).slice(0, 3);
-      return [{ type: f.type as FlecheType, de, vers, ...(via.length ? { via } : {}) }];
+    const frames: TacticFrame[] = (Array.isArray(o?.etapes) ? o.etapes : []).slice(0, 4).flatMap((e: any) => {
+      const sc = sanitizeScene(e?.scene);
+      return sc ? [{ legende: String(e?.legende ?? "").slice(0, 400), scene: sc }] : [];
     });
-    const etiquettes = (Array.isArray(s.etiquettes) ? s.etiquettes : []).slice(0, 4).flatMap((e: any) => {
-      const p = pos(e?.pos);
-      return p && typeof e?.texte === "string" && e.texte.trim() ? [{ pos: p, texte: e.texte.trim().slice(0, 28) }] : [];
-    });
+    const single = sanitizeScene(o?.scene);
+    const scene = frames.length ? frames[frames.length - 1].scene : single;
+    if (!scene) continue;
     out.push({
       titre: String(o.titre ?? "Schéma").slice(0, 80),
       phase: (PHASES as readonly string[]).includes(o.phase) ? o.phase : "attaque",
       explication: String(o.explication ?? "").slice(0, 500),
-      scene: { attaque, defense, fleches, etiquettes },
+      scene, ...(frames.length ? { etapes: frames } : {}),
     });
   }
   return out;
@@ -68,7 +81,7 @@ export function mergeSchemas(old: TacticSchema[], fresh: TacticSchema[]): Tactic
   return [...fresh, ...old.filter((s) => !phases.has(s.phase))].slice(0, 6);
 }
 
-export interface StrategyScreen { label: string; title: string; text: string; schema?: TacticSchema }
+export interface StrategyScreen { label: string; title: string; text: string; schema?: TacticSchema; scene?: Scene }
 
 const PHASE_OF = (t: string): TacticSchema["phase"] | null => {
   const s = t.toLowerCase();
@@ -92,17 +105,25 @@ export function buildStrategyScreens(strategy: string, schemas: TacticSchema[]):
   const used = new Set<TacticSchema>();
   const screens: StrategyScreen[] = [];
   const total = sections.length;
+  /** Un schéma = un écran par image (départ, puis chaque déplacement), chacune avec sa légende. */
+  const framesOf = (x: TacticSchema, label: string): StrategyScreen[] => {
+    const fr = x.etapes?.length ? x.etapes : [{ legende: x.explication, scene: x.scene }];
+    return fr.map((f, k) => ({ label: fr.length > 1 ? `${label} · image ${k + 1} sur ${fr.length}` : label, title: x.titre, text: f.legende, schema: x, scene: f.scene }));
+  };
   sections.forEach((s, i) => {
     const phase = PHASE_OF(s.title);
     const mine = phase ? schemas.filter((x) => x.phase === phase && !used.has(x)) : [];
     mine.forEach((x) => used.add(x));
     const label = `Partie ${i + 1} sur ${total}`;
-    if (!mine.length) { screens.push({ label, title: s.title, text: s.text.trim() }); return; }
-    screens.push({ label, title: s.title, text: s.text.trim(), schema: mine[0] });
-    for (const x of mine.slice(1)) screens.push({ label, title: x.titre, text: x.explication, schema: x });
+    // 1) le texte de la partie (avec le terrain de départ du premier schéma) ; 2) chaque image des schémas
+    screens.push({ label, title: s.title, text: s.text.trim(), ...(mine[0] ? { schema: mine[0], scene: (mine[0].etapes?.[0] ?? mine[0]).scene } : {}) });
+    for (const x of mine) {
+      const fr = framesOf(x, label);
+      screens.push(...(x.etapes?.length ? fr.slice(0) : mine[0] === x ? [] : fr));
+    }
   });
   // Schémas dont la phase n'a pas de section : écrans en plus, avant la fin
-  const extra = schemas.filter((x) => !used.has(x)).map((x) => ({ label: "Schéma", title: x.titre, text: x.explication, schema: x }));
+  const extra = schemas.filter((x) => !used.has(x)).flatMap((x) => framesOf(x, "Schéma"));
   screens.splice(Math.max(0, screens.length - 2), 0, ...extra);
   return screens;
 }

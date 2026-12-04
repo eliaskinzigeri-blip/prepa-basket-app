@@ -122,6 +122,8 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
         <g key={`f${stepKey ?? ""}`} className="court-fade">
           {(scene.fleches ?? []).map((f, i) => {
             const pts = arrowPoints(f, scene, lay);
+            // Trop courte : la pointe se retrouverait sur les ronds des joueurs, on ne la trace pas
+            if (pts.reduce((t, p, k) => (k ? t + dist(pts[k - 1], p) : 0), 0) < 5) return null;
             return (
               <g key={i}>
                 <ArrowStroke type={f.type} pts={pts} uid={uid} />

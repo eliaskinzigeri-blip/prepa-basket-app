@@ -21,7 +21,7 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
       <div className="lp-progress" role="progressbar" aria-valuemin={1} aria-valuemax={screens.length} aria-valuenow={k + 1} aria-label={`Écran ${k + 1} sur ${screens.length}`}>
         {screens.map((_, n) => <span key={n} className={n <= k ? "on" : ""} />)}
       </div>
-      {s.schema ? <Court scene={s.schema.scene} stepKey={`${s.title}-${k}`} /> : null}
+      {s.scene ? <Court scene={s.scene} stepKey={`${s.title}-${k}`} /> : null}
       <div className="pb-glass lp-text" aria-live="polite">
         <small className="lbl">{s.label}</small>
         <h2 className="s" style={{ margin: "0 0 8px" }}>{s.title}</h2>
