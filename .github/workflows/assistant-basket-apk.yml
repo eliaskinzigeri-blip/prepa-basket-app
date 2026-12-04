@@ -59,7 +59,7 @@ jobs:
       - name: Clé de debug fixe (sinon chaque build a une signature différente et Android refuse la mise à jour)
         run: |
           mkdir -p ~/.android
-          cp assistant-basket/signing/debug.keystore ~/.android/debug.keystore
+          cp signing/debug.keystore ~/.android/debug.keystore
 
       - name: Compilation de l'APK (signé avec la clé de debug, installable directement)
         working-directory: assistant-basket/android
