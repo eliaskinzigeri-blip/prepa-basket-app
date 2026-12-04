@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe l'impact d'un profil 3-and-D : ancré au coin droit, 2 crée une forte gravity face à D2, tandis que 3, 4 et 5 occupent D3, D4 et D5 à gauche. D2 n'ose pas quitter le tir de 2, ouvrant à 1 la voie directe vers le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 1 fixe D1 dans la peinture et que D2 tourne la tête vers le ballon, demande à 2 une relocation immédiate le long de l'arc droit. 2 sort ainsi du champ de vision de D2 pour recevoir ouvert à 3 points, pendant que 3, 4 et 5 gardent D3, D4 et D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Fais appliquer le principe cut vs space lorsque 3 pénètre à gauche devant D3, avec 1, 4 et 5 qui retiennent D1, D4 et D5. Si D2 s'enfonce vers le ballon en oubliant 2, exige que 2 coupe sec dans son dos vers le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Côté défense, quand 1 fixe D1 et ressort vers le shooteur 2 au coin droit pendant que D3 et D5 tiennent 3 et 5, demande à D2 de quitter son aide par un close-out contrôlé : sprint rapide sur deux tiers, puis petits pas de freinage et main haute."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à 2 à la réception sur close-out : décider en une demi-seconde pendant que 1, 3 et 5 écartent D1, D3 et D5. Si D2 freine loin, 2 tire en rythme ; s'il arrive lancé hors de contrôle, 2 attaque son pied avancé."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective en défense : voir D2 sauter vers l'avant sous les pieds du tireur 2 et envahir sa zone d'atterrissage, pendant que D1, D3 et D5 attendent le rebond. Depuis le banc, exige une contestation verticale pour éviter trois lancers francs."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : en 3-and-D, la gravity de 2 ouvre la voie à 1, 3, 4 et 5, relocation et cut vs space créent des paniers faciles, 2 lit vite le close-out et D2 conteste toujours sans envahir la zone d'atterrissage."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "3-and-D",
+      "situation": "Même s'il touche peu la balle en début de match, ton joueur 3-and-D pèse sur les deux moitiés du terrain. Demande-lui de coller le meilleur shooteur adverse à travers les écrans et de punir chaque aide par un tir à 3 points."
+    },
+    {
+      "mot": "gravity",
+      "situation": "Ton shooteur reste ancré immobile dans le coin gauche pendant que le meneur joue en tête de raquette. Exploite cette gravity : le défenseur du coin n'ose pas aider dans la peinture et laisse le passage libre vers le cercle."
+    },
+    {
+      "mot": "relocation",
+      "situation": "Ton ailier passe la balle puis voit son défenseur tourner la tête vers une pénétration. Demande-lui une relocation immédiate de deux pas le long de l'arc pour sortir de son champ de vision et recevoir un tir ouvert."
+    },
+    {
+      "mot": "close-out",
+      "situation": "Ton défenseur est en aide près de la raquette quand le ballon ressort vers un shooteur au coin droit. Exige un close-out contrôlé : sprint sur les deux premiers tiers puis petits pas de freinage avec une main haute."
+    },
+    {
+      "mot": "cut vs space",
+      "situation": "Dès que le meneur pénètre dans la raquette, rappelle la règle cut vs space à tes joueurs sans ballon : s'écarter au coin s'il attaque de leur côté, ou couper sec dans le dos du défenseur s'il attaque à l'opposé."
+    },
+    {
+      "mot": "zone d'atterrissage",
+      "situation": "Un défenseur sort contester un tir à 3 points à l'aile alors que le shooteur décolle déjà. Rappelle depuis le banc de sauter verticalement devant lui sans jamais entrer dans sa zone d'atterrissage pour éviter trois lancers francs."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 // Leçons coach et exercices : fichiers JSON chargés à la demande, puis gardés en mémoire.
-import type { CoachLesson, Exercise } from "./types";
+import type { CoachLesson, Exercise, ExoSchemaStep } from "./types";
 
 const lessonFiles = import.meta.glob("../data/coach/lessons/*.json", { import: "default" }) as Record<string, () => Promise<CoachLesson>>;
 const exoFiles = import.meta.glob("../data/coach/exercises/*.json", { import: "default" }) as Record<string, () => Promise<Exercise[]>>;
@@ -32,3 +32,10 @@ export const LEVEL_LABEL = { debutant: "Débutant", intermediaire: "Intermédiai
 export const DIFF_LABEL = { facile: "Facile", normal: "Normal", difficile: "Difficile" } as const;
 export const TYPE_LABEL = { analytique: "Analytique", situation: "Situation", jeu_reduit: "Jeu réduit", match_a_theme: "Match à thème" } as const;
 export const POSTE_LABEL: Record<string, string> = { meneur: "Meneur", arriere: "Arrière", ailier: "Ailier", ailier_fort: "Ailier fort", pivot: "Pivot" };
+
+const sceneFilesEx = import.meta.glob("../data/coach/exercise-scenes/*.json", { import: "default" }) as Record<string, () => Promise<Record<string, ExoSchemaStep[]>>>;
+/** Schémas de terrain des exercices d'une leçon (vide tant qu'ils ne sont pas produits). */
+export async function loadExerciseSchemas(lessonId: string): Promise<Record<string, ExoSchemaStep[]>> {
+  const entry = Object.entries(sceneFilesEx).find(([p]) => idOf(p) === lessonId);
+  return entry ? entry[1]() : {};
+}

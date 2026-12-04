@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Demande à 1, 3 et 4 d'écarter le jeu à gauche pour libérer tout le côté droit au 2-man game entre 2 et 5. 2 passe à 5 au coude droit et court aussitôt jouer un main-à-main get épaule contre épaule."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 reprend la balle en main-à-main et attaque vers l'axe pendant que 1, 3 et 4 maintiennent l'écartement à gauche. Observe D5 : il recule en drop pour fermer le cercle devant la plongée de 5. Demande à 2 d'exploiter l'espace au coude à mi-distance."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D5 sort fort en hedge devant 2, interdis à ton porteur de foncer dans le mur pendant que 1, 3 et 4 fixent à gauche. Fais reculer 2 d'un dribble pour ouvrir l'angle pendant que 5 freine en roulement court aux lancers francs."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 et D5 changent, un double mismatch apparaît aussitôt côté droit pendant que 1, 3 et 4 écartent le côté opposé. Exige que 5 verrouille le petit D2 au poste bas pendant que D5 garde 2 au large : 2 sert 5 ou déborde."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 1, 3 et 4 tiennent le côté faible pendant que 2 lit l'appui de D2 avant de reprendre la balle. Si D2 monte trop haut pour couper le main-à-main get, 2 plonge dans son dos pour recevoir de 5."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 fonce tête baissée dans le hedge de D5 et reste coincé entre D2 et D5, oubliant 5 en roulement court et 4 au coin gauche. Depuis le banc, exige de 2 qu'il recule d'un dribble et lève les yeux."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : en 2-man game avec 1, 3 et 4 écartés à gauche, fais ralentir 2 pour lire puis accélérer. D5 en drop : tir de 2. D5 en hedge : recul de 2 et passe à 5 en roulement court. Changement : punir le mismatch."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "2-man game",
+      "situation": "Tu fais écarter 1, 3 et 4 à gauche pour laisser tout le côté droit à 2 et 5 autour de l'aile et du coude. Demande-leur d'enchaîner passe, main-à-main et écran jusqu'à créer une faille entre D2 et D5."
+    },
+    {
+      "mot": "get",
+      "situation": "Ton ailier 2 passe la balle à 5 au coude droit et sprinte aussitôt lui reprendre dans les mains épaule contre épaule. Exige de 2 qu'il lise le placement de D2 pour couper dans le dos si la remise est fermée."
+    },
+    {
+      "mot": "drop",
+      "situation": "Sur l'écran ou le main-à-main à droite, tu vois D5 reculer bas vers la raquette pour protéger le cercle devant 5. Demande à ton porteur de punir immédiatement cet espace laissé libre à mi-distance."
+    },
+    {
+      "mot": "hedge",
+      "situation": "D5 sort agressivement devant 2 à hauteur de l'écran pour casser le rythme du 2-man game. Crie à ton porteur de ne pas forcer le passage mais de reculer d'un dribble pour ouvrir l'angle de passe."
+    },
+    {
+      "mot": "mismatch",
+      "situation": "Après un changement défensif entre D2 et D5, 5 se retrouve collé au petit D2 au poste bas pendant que 2 affronte D5 au large. Ordonne à l'équipe de figer le côté faible et d'exploiter l'un des deux duels."
+    },
+    {
+      "mot": "roulement court",
+      "situation": "Face au hedge agressif de D5 sur 2, ton pivot ne doit pas s'enfoncer jusqu'au cercle dans le trafic. Demande à 5 de freiner aux lancers francs mains prêtes pour recevoir et renverser vers le côté opposé."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Fais écarter 1 au sommet, 3 et 4 à gauche, et place 5 au dunker spot à gauche du cercle. 2 déborde D2 à droite en dribble-drive vers la raquette. Dès que 2 perce l'intervalle, le second rideau avec D5 doit choisir qui couvrir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D5 quitte le poste pour contrer 2 devant l'arceau pendant que D1, D3 et D4 restent collés à 1, 3 et 4 au large. Interdis à 2 de forcer au contact : exige qu'il fixe D5 et glisse un dump-off court à 5 seul sous le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 attaque à droite pendant que 3 fixe la pointe gauche et que 5 tient le dunker spot. Le coin droit est libre : demande à 2 de glisser en drift le long de l'arc pour recevoir le kick-out, tandis que 4 monte préparer un extra-pass."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 2 a glissé en drift dans le coin droit pour ouvrir l'angle à 1, tandis que 3 et 5 maintiennent leurs repères. Si D5 ou D2 sort en urgence, 2 punit au tir ou enchaîne l'extra-pass vers 4 monté à l'aile."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 coupe dans la raquette quand 1 attaque déjà son côté ou reste masqué derrière D2, tandis que 3, 4 et 5 attendent la passe. 2 s'enfonce dans le trafic. Depuis le banc, crie-lui de glisser en drift au coin."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : exige que le porteur pénètre tête haute avec 3 et 4 bien écartés. Aide de D5 : dump-off à 5 au dunker spot. Aide extérieure : kick-out puis extra-pass. Sans ballon côté balle, demande toujours un drift au coin."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "dribble-drive",
+      "situation": "Ton ailier 2 bat D2 sur son premier pas à droite et perce l'intervalle pendant que ses quatre partenaires gardent leurs distances. Demande-lui d'attaquer avec la tête haute pour forcer le second rideau défensif à choisir."
+    },
+    {
+      "mot": "kick-out",
+      "situation": "Le porteur 1 s'enfonce dans l'axe et aspire le défenseur du coin droit vers la raquette. Exige qu'il claque immédiatement une passe ressortie vers le tireur resté libre derrière l'arc."
+    },
+    {
+      "mot": "dump-off",
+      "situation": "Sur la pénétration de 2 côté droit, D5 sort de sa zone pour venir protéger le cercle. Apprends à ton attaquant à fixer ce grand et à lâcher une petite passe courte à 5 resté seul sous l'anneau."
+    },
+    {
+      "mot": "drift",
+      "situation": "1 attaque le couloir droit en dribble alors que le coin droit est libre devant ton joueur placé à l'aile. Ordonne à 2 de glisser le long de la ligne à trois points jusque dans ce coin pour ouvrir la passe."
+    },
+    {
+      "mot": "dunker spot",
+      "situation": "Pendant que ton attaque joue des pénétrations dans l'axe, place ton pivot 5 le long de la ligne de fond opposé juste hors du couloir. Il devient ainsi la cible directe dès que D5 monte aider."
+    },
+    {
+      "mot": "extra-pass",
+      "situation": "Après un kick-out de 1 vers le coin droit, tu vois la rotation défensive foncer déjà sur 2 pendant que 4 est monté seul à l'aile gauche. Exige de 2 qu'il donne une passe supplémentaire au joueur encore plus démarqué."
+    }
+  ]
+}

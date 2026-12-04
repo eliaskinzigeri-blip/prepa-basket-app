@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe cette presse diamond en 1-2-1-1 après remise en jeu. D3 presse 3 pendant que D1 et D2 ferment les couloirs pour piéger dans les coffin corners, avec D4 dans l'axe et D5 en couverture. Place ton press break : 1 et 2 aux coudes, 4 et 5 en profondeur, et 3 cherche 1."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Exige que 1 applique le pause for poise à la réception : balle serrée sous le menton avant de dribbler vers la gauche. Quand D1 et D3 foncent en trappe sur 1, vérifie que 2 glisse vite en soutien derrière lui, que 4 attaque l'axe devant D4, tandis que 3 et 5 gardent la largeur."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Face à la trappe de D1 et D3 près de la touche, 1 ne doit pas forcer le dribble. Assure-toi que 2 reste derrière la ligne du ballon comme safety valve pour recevoir la passe en retrait, pendant que 3 coupe vers l'aile droite, 4 occupe D4 au centre et 5 étire D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Demande à 2 de renverser aussitôt vers 3 sur l'aile droite avant le replacement de D2. Le premier rideau de la presse diamond est cassé loin de D1 et D3 : 4 fixe D4 au centre, 5 ouvre le couloir droit et 2 sprinte dans l'intervalle vers la zone avant."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à tes joueurs : après avoir servi de safety valve, 2 sprinte devant le rideau battu, reçoit de 3 et attaque l'axe pour fixer D5. Pendant que 1 et 4 accompagnent à distance, 2 sert 5 lancé côté droit pour exploiter le surnombre."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : laisser 2 dribbler tête baissée vers la touche ou les coffin corners face à une presse 2-2-1, où D2 et D4 ferment la trappe sans solution. Depuis le banc, stoppe ce réflexe en exigeant un arrêt avant le piège et deux soutiens proches (3 et 1)."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : impose le pause for poise à chaque réception, maintiens une safety valve derrière le porteur et interdis les coffin corners. Casse la presse via le press break au milieu, avec 1, 3, 4 et 5 en trois cibles pour finir en surnombre."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "diamond",
+      "situation": "Après un lancer franc réussi, l'adversaire installe une presse diamond avec un joueur sur la remise, deux sur les côtés et un intercepteur au milieu. Depuis le banc, demande à ton équipe d'éviter les coins et de viser l'axe central derrière la première ligne."
+    },
+    {
+      "mot": "press break",
+      "situation": "L'adversaire met une forte pression dès la ligne de fond et tu déclenches ton press break avec tes quatre joueurs alignés aux lancers francs. Fais couper un receveur en V vers le ballon, puis demande une attaque rapide en surnombre dès que la passe au centre casse le premier rideau."
+    },
+    {
+      "mot": "pause for poise",
+      "situation": "Ton ailier reçoit la remise en jeu sur le côté droit alors que deux défenseurs foncent sur lui. Exige immédiatement le pause for poise depuis la touche : balle serrée sous le menton, coudes larges et regard haut pour trouver le meneur libre au centre sans dribbler."
+    },
+    {
+      "mot": "safety valve",
+      "situation": "Sur une presse 2-2-1, ton meneur est bloqué près de la touche droite par deux défenseurs agressifs. Rappelle à l'arrière le plus proche de rester derrière la ligne du ballon comme safety valve pour recevoir la passe en retrait et renverser vers le côté opposé."
+    },
+    {
+      "mot": "coffin corners",
+      "situation": "La presse adverse oriente ton dribbleur vers l'un des coffin corners, entre la touche et la ligne médiane. Ordonne à ton porteur de refuser ce couloir, de s'arrêter avant la zone piège et d'utiliser la passe en retrait pour renverser le jeu."
+    },
+    {
+      "mot": "trappe",
+      "situation": "Ton meneur reçoit la remise en jeu dans le coin droit et se retrouve aussitôt pris en trappe par deux défenseurs le long de la ligne. Demande-lui de bloquer son dribble, de pivoter pour protéger la balle et de servir son soutien en retrait afin de casser le rideau."
+    }
+  ]
+}

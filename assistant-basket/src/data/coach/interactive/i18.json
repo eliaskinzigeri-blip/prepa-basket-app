@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "1 perce dans l'axe et attire D2 pendant que 5 fixe au bloc gauche et que 3 tient le coin droit. 1 ressort vers 2 à l'aile droite. Dès que la balle vole, D2 sprinte en close-out sur 2 : ton équipe dispose d'une demi-seconde d'avantage."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 s'est replacé au sommet pendant que 3 et 5 maintiennent l'écartement. Observe la course de D2 : s'il freine loin de 2 ou arrive en retard, interdis tout dribble à 2. Exige qu'il reçoive fléchi, ballon dans la poche de tir, pour un catch-and-shoot immédiat."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 fonce hors de contrôle vers l'aile droite, fais vendre une feinte à 2 depuis la poche de tir : D2 part en fly-by. Exige de 2 qu'il attaque son top foot en ligne droite vers la raquette pendant que 1, 3 et 5 gardent leurs postes."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu exiges du porteur et de ses coéquipiers : dès que 2 attaque le close-out en un ou deux dribbles, il garde la tête haute. 1 et 5 fixent l'autre côté, tandis que D3 quitte le coin droit : 2 lâche l'extra-pass vers 3 seul."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 dribble en travers loin du panier ou baisse le ballon avant de feinter pendant que 1, 3 et 5 attendent en place. D2 retrouve alors ses appuis et annule l'avantage du close-out. Depuis le banc, exige une prise de décision verticale immédiate."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : appuis préparés avant la passe de 1, avec 3 et 5 bien écartés, et décision en une demi-seconde. D2 loin : catch-and-shoot de 2. D2 en fly-by : attaque son top foot en ligne droite. Si D3 ferme le couloir : extra-pass au coin."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "close-out",
+      "situation": "Ton meneur 1 perce l'axe et ressort la balle vers l'aile droite pendant que D2 sprinte depuis l'aide pour contester le tir. Demande à ton tireur d'être déjà fléchi avant la réception pour punir ce retard en une demi-seconde."
+    },
+    {
+      "mot": "top foot",
+      "situation": "À l'aile, 2 reçoit face à D2 qui arrive lancé avec un appui nettement plus avancé que l'autre. Enseigne à ton attaquant de viser en ligne droite ce pied avancé afin de forcer D2 à pivoter en retard."
+    },
+    {
+      "mot": "fly-by",
+      "situation": "Sur une sortie rapide de D2 vers le tireur, ton ailier 2 feinte proprement sans descendre la balle et voit D2 passer dans son dos hors de contrôle. Demande-lui d'attaquer aussitôt le couloir libéré ou de sanctionner en rythme."
+    },
+    {
+      "mot": "extra-pass",
+      "situation": "Dès que 2 déborde le close-out de D2 vers la raquette, tu vois D3 quitter le coin droit pour fermer la porte. Exige de 2 qu'il garde la tête haute et donne une passe de plus au coéquipier grand ouvert."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "D2 freine à distance du tireur pour protéger la pénétration et baisse les bras. Ordonne à ton attaquant 2 de ne poser aucun dribble et de déclencher immédiatement dès la réception sur appuis préparés."
+    },
+    {
+      "mot": "poche de tir",
+      "situation": "En bout de passe à trois points, ton tireur a tendance à descendre le ballon aux hanches avant de lire la défense. Corrige-le depuis le banc pour qu'il attrape haut devant le buste et rende sa feinte instantanée."
+    }
+  ]
+}

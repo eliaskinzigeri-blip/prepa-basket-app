@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "En Dribble-Drive, tu places le 1 et le 2 dans les couloirs hauts, le 3 et le 4 collés aux coins profonds et le 5 au short corner opposé. Regarde l'immense double-gap ouvert devant le 1 pour percuter D1 en ligne droite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 1 attaque l'intervalle en ligne droite selon ta règle key or 3, pendant que le 2, le 3 et le 4 maintiennent l'espace. Dès que D5 quitte le short corner pour protéger l'anneau, le 1 glisse un dump-off doux au 5 démarqué sous le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 s'enfonce dans la raquette pour bloquer la percée du 1 côté opposé, demande au 2 d'effectuer un drift le long de l'arc vers l'aile droite. Le 1 garde la tête haute et envoie une skip pass tendue au 2 pendant que le 3 et le 4 fixent leurs défenseurs."
+    },
+    {
+      "type": "role",
+      "texte": "Quand le 2 reçoit la balle à l'aile droite face au retour tardif de D2, le 4 reste collé au coin pour étirer D4 et le 5 glisse à l'opposé. Demande au 2 de sanctionner ouvert à trois points ou d'attaquer ce nouveau double-gap en dribble."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le porteur stoppe son dribble à mi-distance pour prendre un tir contesté devant D2 au lieu d'aller au cercle ou de ressortir. Depuis le banc, rappelle aussitôt ta règle key or 3 et exige des attaques tranchantes ou une passe ressortie vers les coins."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe en Dribble-Drive : attaque chaque double-gap avec la règle key or 3, fais glisser le partenaire opposé en drift pour ouvrir l'angle de skip pass, et demande au porteur de servir le 5 au short corner en dump-off."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "key or 3",
+      "situation": "Ton porteur perce depuis le couloir haut entre deux défenseurs qui se replient. Applique strictement la règle key or 3 : interdiction de s'arrêter à mi-distance pour un tir contesté, il doit finir au cercle ou ressortir derrière la ligne à trois points."
+    },
+    {
+      "mot": "short corner",
+      "situation": "Un extérieur pénètre fort côté gauche tandis que ton pivot se positionne côté faible dans le short corner, près de la ligne de fond. Si le défenseur du pivot vient contrer sous l'anneau, demande au porteur de trouver son intérieur seul pour deux points faciles."
+    },
+    {
+      "mot": "double-gap",
+      "situation": "Exige que ton ailier reste collé au coin profond pour éloigner son défenseur. Le porteur dispose alors d'un vrai double-gap dans le couloir haut et peut attaquer son duel en ligne droite sans aide latérale."
+    },
+    {
+      "mot": "drift",
+      "situation": "Le meneur attaque le couloir droit depuis la pointe tandis que son ailier est encore à l'aile. Fais effectuer un drift à l'ailier vers le coin droit le long de l'arc afin qu'il reste dans le champ de vision du porteur pour un tir ouvert."
+    },
+    {
+      "mot": "dump-off",
+      "situation": "Ton meneur bat son défenseur et arrive face au cercle, mais le pivot adverse sort en aide pour le contrer. Apprends-lui à garder les yeux sur son propre pivot côté opposé et à glisser un dump-off doux au dernier moment."
+    },
+    {
+      "mot": "skip pass",
+      "situation": "Le porteur perce à gauche et toute la défense se tasse dans la peinture, y compris le défenseur opposé. Demande au dribbleur d'envoyer une skip pass tendue par-dessus la raquette directement au tireur démarqué à l'opposé."
+    }
+  ]
+}

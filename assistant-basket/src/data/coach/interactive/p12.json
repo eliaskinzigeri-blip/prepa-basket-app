@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe cette défense pack-line face à ton équipe : seul D1 presse fort le 1 en tête pendant que D2, D3, D4 et D5 se regroupent autour de la raquette pour fermer les intervalles. Demande au 1 de renverser au 2 tandis que 3, 4 et 5 tiennent l'espace."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand le 2 reçoit à l'aile droite, D2 oriente son corps très haut en no-middle pour lui interdire l'axe central, pendant que D1 glisse en gap help dans l'intervalle. Fais remarquer à tes attaquants que D3, D4 et D5 verrouillent déjà la peinture."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Envoie le 5 poser un écran porteur latéral pour le 2 à l'aile droite, pendant que le 1, le 3 et le 4 restent écartés. Mais D2 applique la couverture ice : il refuse l'écran côté axe et canalise le 2 vers D5 reculé dessous."
+    },
+    {
+      "type": "role",
+      "texte": "Demande au 2 de ne pas s'enfermer contre la touche face à l'ice : si D2 monte trop haut devant lui, il doit rejeter l'écran du 5 vers le fond pour lever un floater devant D5 ou ressortir vers le 1, le 3 ou le 4."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : ton porteur force un un-contre-un en ligne droite contre une pack-line déjà compacte. D2, D1 et D5 referment le mur devant le 2 et provoquent une perte de balle. Depuis le banc, exige des renversements rapides pour étirer la défense."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe face à une pack-line et au no-middle : fais circuler vite la balle face au gap help pour déplacer le bloc, et contre l'ice sur écran latéral, apprends au porteur à rejeter l'écran pour punir par un floater."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pack-line",
+      "situation": "Ton ailier reçoit à droite mais voit quatre défenseurs regroupés autour de la raquette en pack-line pour verrouiller les intervalles. Demande à tes joueurs de refuser le duel forcé contre le mur et de renverser vite la balle à l'opposé pour étirer le bloc."
+    },
+    {
+      "mot": "no-middle",
+      "situation": "À l'aile gauche, le défenseur oriente son corps très haut pour appliquer le no-middle et interdire l'axe central. Apprends à ton attaquant à ne pas s'enfermer contre la touche, mais à fixer l'appui puis à renverser rapidement en haut."
+    },
+    {
+      "mot": "gap help",
+      "situation": "Pendant que ton équipe défend ou attaque sur demi-terrain, un défenseur reste posté un pas dans l'intervalle en gap help entre deux attaquants. En attaque, fais punir ce placement par une passe rapide ; en défense, utilise-le pour freiner le premier dribble."
+    },
+    {
+      "mot": "ice",
+      "situation": "Ton pivot monte poser un écran porteur latéral à l'aile droite, mais le défenseur du porteur fait l'ice en bloquant l'épaule haute pour interdire l'axe. Le grand adverse recule alors dessous pendant que la ligne de touche enferme le dribbleur."
+    },
+    {
+      "mot": "rejeter",
+      "situation": "Le défenseur monte très haut sur l'écran porteur latéral pour couper l'accès au milieu, laissant un couloir libre côté ligne de fond. Demande à ton porteur de rejeter l'écran en accélérant tout de suite vers le coin opposé à l'écran."
+    },
+    {
+      "mot": "floater",
+      "situation": "Après avoir rejeté l'écran vers la ligne de fond, ton porteur dépasse son défenseur mais trouve le pivot adverse en recul près du cercle. Apprends-lui à déclencher un floater haut à une main à trois mètres avant d'aller au contact des bras."
+    }
+  ]
+}

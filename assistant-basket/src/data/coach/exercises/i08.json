@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i08-e1",
+    "lesson_id": "i08",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Discrétion du poseur et angle de passe sans défense",
+    "resume": "Les joueurs calibrent l'arrêt du poseur, l'appel vers la balle, la coupe rasant l'écran et le choix entre passe à terre et lob.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, installe un atelier principal à droite puis alterne à gauche à mi-séance. Place un passeur à l'aile avec un ballon, un coupeur au sommet devant un plot d'appel, un poseur au coude et un joueur passif avec bras levés près du cercle pour simuler le protecteur. Les joueurs en attente forment une file au sommet. À chaque passage, le coupeur devient passeur, le passeur devient poseur et le poseur rejoint la file.",
+    "deroulement": [
+      {"etape": "Échauffement du timing", "duree_min": 2, "description": "À blanc, le poseur arrive en marchant au plot du sommet puis s'immobilise avant que le coupeur fasse son appel et plonge."},
+      {"etape": "Passe à terre en course", "duree_min": 3, "description": "Le passeur feinte une passe haute puis délivre une passe à terre dans la foulée du coupeur qui finit en lay-up."},
+      {"etape": "Passe lobée par-dessus le pivot", "duree_min": 3, "description": "Le joueur près du cercle avance de deux pas : le passeur ajuste son angle et envoie un lob dosé au-dessus de ses mains."},
+      {"etape": "Rotation côté gauche", "duree_min": 2, "description": "Inverse l'atelier sur l'aile gauche pour travailler les deux mains et les deux angles de passe."}
+    ],
+    "consignes_coach": [
+      "Poseur, glisse calmement et bloque tes deux pieds avant le départ du coupeur.",
+      "Coupeur, fais d'abord deux pas vers la balle puis explose en rasant l'épaule du poseur.",
+      "Garde toujours la tête tournée vers le porteur pendant ta course vers l'anneau.",
+      "Passeur, feinte en haut pour passer à terre, ou décale d'un pas pour envoyer le lob."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le poseur est complètement arrêté avant le démarrage de la coupe dans 9 passages sur 10.",
+      "Le coupeur frôle l'écran et garde le contact visuel avec le passeur dans 8 passages sur 10.",
+      "Le duo passeur-coupeur réussit au moins 7 passes propres (à terre ou lob) sur 10 tentatives."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur plonge vers le panier avant l'arrêt du poseur.",
+      "Le coupeur court tête baissée sans regarder le passeur.",
+      "Le passeur lance la balle trop fort ou derrière le coupeur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Supprime le défenseur mannequin sous le cercle et tourne à 3 ou 4 joueurs.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec 6 ou 7 joueurs sur chaque panier."
+    },
+    "variante_plus_facile": "Supprime la feinte de passe et demande uniquement des passes à terre à deux mains.",
+    "variante_plus_difficile": "Demande au mannequin sous le cercle de choisir au dernier moment de reculer ou d'avancer pour imposer la lecture passe à terre ou lob.",
+    "progression": "Dans l'exercice 2, tu introduis deux défenseurs actifs pour travailler le piège dans l'angle mort et l'option pop."
+  },
+  {
+    "id": "i08-e2",
+    "lesson_id": "i08",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 attaquants contre 2 défenseurs : lob, passe à terre ou pop",
+    "resume": "Un passeur à l'aile dirige la lecture d'un duo coupeur-poseur face à deux défenseurs sur un demi-terrain.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 3 attaquants (passeur à l'aile, coupeur au sommet, poseur au coude) face à 2 défenseurs affectés au coupeur et au poseur. Le passeur n'est pas défendu mais ne peut que passer ou faire un pas latéral d'ajustement. Place des plots dans la raquette pour marquer la zone de fin de coupe. Les joueurs tournent toutes les 4 possessions ; les défenseurs deviennent coupeur et poseur, et deux nouveaux défenseurs entrent.",
+    "deroulement": [
+      {"etape": "Mise en place semi-active", "duree_min": 2, "description": "Les défenseurs jouent à 70 % pour permettre au coupeur de sentir le moment où D2 regarde le ballon."},
+      {"etape": "Possessions réelles", "duree_min": 6, "description": "Opposition totale sur 4 possessions par paire défensive : plongée au cercle, pop vers l'arc ou jeu du poseur si changement."},
+      {"etape": "Bilan rapide", "duree_min": 2, "description": "Identifie avec le groupe comment le coupeur a pu ouvrir le panier ou le pop."}
+    ],
+    "consignes_coach": [
+      "Défenseur du coupeur, regarde le porteur comme en match pour défendre côté ballon.",
+      "Poseur, arrive sans bruit dans l'angle mort et reste solide sur tes appuis.",
+      "Coupeur, s'il passe côté panier, freine net et ressors en pop au sommet.",
+      "Si tu plonges sans recevoir, dégage tout de suite vers le coin opposé."
+    ],
+    "regles_et_score": "Chaque action démarre par le back screen au sommet. Lay-up ou réception dans la raquette marquée : 2 points. Tir marqué en pop derrière l'arc si le défenseur passe côté cercle : 3 points. Panier du poseur après changement défensif : 3 points. Écran en mouvement ou coupeur qui stagne plus de 2 secondes dans la peinture : perte de balle et 0 point. L'équipe qui marque le plus sur 2 séries gagne.",
+    "criteres_reussite": [
+      "Le poseur ne télégraphie pas son écran et reste immobile au contact sur au moins 3 actions sur 4.",
+      "Le coupeur choisit le pop dès que son défenseur recule côté cercle.",
+      "Le passeur ne force aucune passe lobée dans une raquette fermée."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur court au sprint derrière le défenseur en criant pour prévenir son coéquipier.",
+      "Le coupeur force sa course au cercle malgré un défenseur déjà placé sous lui.",
+      "Le passeur force la passe au lieu d'attendre l'ouverture ou la ressortie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 3 attaquants contre 1 seul défenseur sur le coupeur (le poseur reste libre).",
+      "plus_de_joueurs": "Ouvre deux demi-terrains en parallèle avec 5 ou 6 joueurs par panier."
+    },
+    "variante_plus_facile": "Interdis aux défenseurs de communiquer ou de changer sur l'écran.",
+    "variante_plus_difficile": "Ajoute un chrono de 6 secondes pour marquer après la mise en place de l'écran.",
+    "progression": "Dans l'exercice 3, tu ajoutes le défenseur sur le porteur et un quatrième joueur en soutien pour travailler toutes les lectures collectives."
+  },
+  {
+    "id": "i08-e3",
+    "lesson_id": "i08",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lecture à 4 contre 4 : plongée au cercle, pop ou seal",
+    "resume": "À 4 contre 4, la défense varie ses réponses au back screen pour entraîner la décision instantanée entre attaque au cercle, pop et jeu du poseur.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 4 attaquants : porteur à l'aile droite, coupeur au sommet, poseur au coude droit et un joueur dans le coin gauche pour maintenir l'espace, face à 4 défenseurs. Avant chaque action, tu indiques discrètement aux défenseurs du sommet et du coude leur consigne : suivre par le haut, glisser côté panier (under) ou changer (switch). Change les rôles toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Calage des trois réponses", "duree_min": 2, "description": "Rappelle visuellement la plongée au cercle, le pop vers l'arc et le verrouillage (seal) du poseur après switch."},
+      {"etape": "Défenses imposées", "duree_min": 4, "description": "Les défenseurs appliquent la réaction que tu as choisie en silence ; l'attaque lit et joue en conséquence."},
+      {"etape": "Défenses libres", "duree_min": 5, "description": "La défense choisit librement sa couverture sur chaque action ; le joueur dans le coin devient une option de ressortie."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Demande aux poseurs et passeurs quelle lecture leur a semblé la plus difficile à exécuter."}
+    ],
+    "consignes_coach": [
+      "S'il passe par le haut : plonge au cercle et garde tes yeux sur le passeur.",
+      "S'il recule côté panier : freine net et ressors en pop derrière la ligne à 3 points.",
+      "S'ils crient switch : poseur, pivote face au ballon et verrouille le plus petit dans ton dos.",
+      "Joueur dans le coin gauche, reste écarté prêt à tirer ou à relancer l'action."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'attaque choisit la réponse adaptée (plongée, pop ou seal) dans 7 possessions sur 10.",
+      "Le passeur ne perd pas la balle sous pression grâce à un pas d'ouverture ou une feinte de passe.",
+      "Lorsque la passe au cercle est fermée, le coupeur libère la peinture vers le coin gauche en moins de 2 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur reste passif après un changement défensif au lieu de verrouiller son adversaire.",
+      "Le joueur du coin monte vers l'aile et attire son défenseur sur l'aide.",
+      "Le passeur télégraphie le lob et se fait intercepter par le défenseur du poste."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en retirant l'attaquant du coin opposé.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 4 : les joueurs en attente observent les lectures et les valident."
+    },
+    "variante_plus_facile": "Supprime la pression agressive sur le porteur pour lui faciliter la lecture et la passe.",
+    "variante_plus_difficile": "Autorise l'aide défensive du coin gauche à venir fermer le cercle, obligeant à ressortir la balle à l'opposé.",
+    "progression": "Dans l'exercice 4, tu places la contrainte de dégagement rapide et de rebond offensif en jeu réduit 3 contre 3."
+  },
+  {
+    "id": "i08-e4",
+    "lesson_id": "i08",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 avec dégagement obligatoire et ressortie",
+    "resume": "Un 3 contre 3 continu où la coupe back screen doit être jouée ou immédiatement dégagée pour préserver l'espacement et punir l'aide.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 3 contre 3 sur un demi-terrain avec trois plots placés aux deux coins et au sommet pour matérialiser les sorties possibles. L'équipe en attaque démarre avec une passe d'entrée du sommet vers l'aile avant de déclencher le back screen. Si le coupeur plonge sans recevoir, il doit sortir dans le coin opposé en moins de deux secondes pendant que le poseur s'écarte. Les équipes inversent les rôles après 3 possessions.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Rappelle la règle des deux secondes dans la peinture et l'enchaînement passe vers l'aile puis back screen."},
+      {"etape": "Manche 1 : vitesse d'exécution", "duree_min": 4, "description": "Les équipes jouent avec 12 secondes par possession et doivent déclencher le back screen dès les 5 premières secondes."},
+      {"etape": "Manche 2 : enchaînement post-coupe", "duree_min": 5, "description": "Si la coupe est fermée, le porteur attaque la raquette libérée ou sert le pop du poseur ou du coupeur ressorti."},
+      {"etape": "Retour collectif", "duree_min": 1, "description": "Compare l'espace disponible quand le coupeur dégage vite versus quand il reste sous l'anneau."}
+    ],
+    "consignes_coach": [
+      "Dès que tu passes de la pointe à l'aile, prépare ton défenseur puis coupe sur le back screen.",
+      "Si la balle n'arrive pas au cercle, sors immédiatement au coin opposé.",
+      "Poseur, dès que ton partenaire passe, ouvre-toi à 3 points ou scelle le switch.",
+      "Porteur, si la raquette se vide après la coupe, attaque le couloir ouvert."
+    ],
+    "regles_et_score": "Chaque possession commence par une passe sommet-aile suivie d'un back screen. Panier direct sur coupe back screen ou sur seal du poseur : 3 points. Panier sur pop ou après ressortie suite à un dégagement rapide : 2 points. Coupeur qui reste plus de 2 secondes dans la raquette sans ballon : coup de sifflet, 0 point et perte de balle. La première équipe à 12 points gagne la manche.",
+    "criteres_reussite": [
+      "Zéro violation de la règle des 2 secondes dans la peinture par série de 3 possessions.",
+      "Le porteur attaque l'espace libéré ou trouve le pop dans au moins 60 % des actions où la coupe est fermée.",
+      "Les défenseurs annoncent le back screen avant le contact dans au moins la moitié des possessions."
+    ],
+    "erreurs_frequentes": [
+      "Le passeur entre au sommet sans déclencher le timing avec le poseur.",
+      "Le coupeur s'arrête près du cercle en attendant une passe impossible.",
+      "Le poseur court au même endroit que le coupeur lors du dégagement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 2 avec toi comme passeur fixe à l'aile.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 sur le demi-terrain ou utilise deux demi-terrains."
+    },
+    "variante_plus_facile": "Élargis la tolérance dans la peinture à 3 secondes et joue sans chrono de 12 secondes.",
+    "variante_plus_difficile": "Interdis tout tir à 3 points sans touche intérieure ou sans action directe issue du back screen.",
+    "progression": "Dans l'exercice 5, tu passes en 4 contre 4 avec renversement de balle obligatoire pour piéger les défenseurs côté faible."
+  },
+  {
+    "id": "i08-e5",
+    "lesson_id": "i08",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : back screen après renversement de balle",
+    "resume": "Un 4 contre 4 sur demi-terrain où l'équipe enchaîne un renversement de balle pour distraire la défense puis pose un back screen décisif.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4 contre 4 sur demi-terrain. L'attaque se place en 4-out : deux joueurs aux ailes, un joueur dans un coin et un joueur au poste haut ou au coude. Le ballon démarre sur une aile et doit être renversé vers l'autre aile (via le joueur haut ou une skip pass) pour faire bouger la défense avant le back screen. Inverse les équipes toutes les 4 possessions ; les remplaçants tiennent les statistiques.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Rappelle comment le renversement oblige le défenseur côté faible à tourner la tête vers le ballon."},
+      {"etape": "Manche 1 : renversement + back screen", "duree_min": 5, "description": "L'attaque joue obligatoirement le back screen sur le joueur du coin ou de l'aile opposée après le renversement."},
+      {"etape": "Manche 2 : double menace", "duree_min": 5, "description": "Même consigne avec liberté pour le porteur d'attaquer si la défense aide trop fort sur le coupeur."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Relève le nombre de paniers faciles obtenus juste après le mouvement de balle."}
+    ],
+    "consignes_coach": [
+      "Fais voyager le ballon vite d'un côté à l'autre pour faire tourner les têtes en défense.",
+      "Poseur, profite de ce déplacement pour te glisser sans bruit dans l'angle mort.",
+      "Coupeur, si tu pars de l'aile, vends d'abord un pas vers la balle puis plonge au cercle.",
+      "Défenseurs, gardez une vision ballon-joueur pour voir arriver l'écran dans le dos."
+    ],
+    "regles_et_score": "Chaque possession doit inclure au moins un renversement de balle suivi d'un back screen avant le tir. Panier marqué dans la raquette suite au back screen : 3 points. Tir à 3 points ouvert marqué sur pop ou ressortie après la coupe : 3 points. Panier du poseur sur seal ou roll : 2 points. Tir pris sans back screen : annulé et balle à la défense. La première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "L'équipe enchaîne le renversement et la pose d'écran en moins de 5 secondes dans 7 possessions sur 10.",
+      "Au moins 4 paniers ou fautes provoquées dans la peinture sur une manche de 5 minutes.",
+      "Les défenseurs maintiennent la communication ballon-écran sur au moins 60 % des actions."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur arrive trop tôt avant le renversement et se fait repérer d'avance.",
+      "Le ballon reste bloqué au poste haut, tuant le rythme du renversement.",
+      "Deux attaquants coupent simultanément dans la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en gardant les deux ailes et le joueur au coude.",
+      "plus_de_joueurs": "Ajoute un cinquième attaquant au poste bas ou dans le second coin pour passer à 5 contre 5."
+    },
+    "variante_plus_facile": "Limite les défenseurs à une pression modérée sur le porteur pour faciliter le renversement.",
+    "variante_plus_difficile": "Impose un chrono de 12 secondes et oblige le coupeur à sortir en sprint si la passe n'arrive pas.",
+    "progression": "Dans l'exercice 6, tu mets le back screen en compétition dans un match complet à 5 contre 5."
+  },
+  {
+    "id": "i08-e6",
+    "lesson_id": "i08",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir l'angle mort dans la raquette",
+    "resume": "Un 5 contre 5 sur demi-terrain où les équipes utilisent le back screen en attaque placée et sur remise en jeu pour créer des paniers faciles.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain avec deux équipes de 5 (ou trois équipes qui tournent toutes les 3 minutes ou après 2 paniers). Les possessions commencent tantôt en attaque placée au sommet, tantôt sur remise en jeu ligne de fond ou ligne de touche pour inclure le back screen dans les deux contextes. Les remplaçants comptent les points bonus et les écrans valides.",
+    "deroulement": [
+      {"etape": "Briefing de match", "duree_min": 2, "description": "Explique le barème et montre comment poser le back screen aussi bien en attaque placée que sur remise en jeu."},
+      {"etape": "Première période", "duree_min": 6, "description": "5 contre 5 avec engagement en attaque placée. Chaque équipe cherche à intégrer le back screen dans sa continuité."},
+      {"etape": "Pause tactique", "duree_min": 2, "description": "Ajuste le spacing côté faible et la communication défensive ballon-écran."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "5 contre 5 alternant attaques placées et remises en jeu ligne de fond avec back screen autorisé et valorisé."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Fais le point sur les lectures réussies, les fautes d'écran évitées et la qualité de la défense dans le dos."}
+    ],
+    "consignes_coach": [
+      "Ne télégraphiez pas vos écrans : glissez quand la défense regarde le ballon.",
+      "Si la coupe au cercle est fermée, ressortez immédiatement pour ne pas boucher la peinture.",
+      "Passeurs, gardez le calme pour lire entre lob, passe à terre et pop.",
+      "Défenseurs, parlez fort sur chaque écran dans le dos et protégez la raquette."
+    ],
+    "regles_et_score": "Panier ordinaire : 1 point. Panier marqué dans la raquette directement sur coupe back screen (passe à terre ou lob) : 3 points. Tir à 3 points ouvert marqué après pop du coupeur ou du poseur suite au back screen : 3 points. Panier du poseur après verrouillage (seal) sur switch : 3 points. Faute d'écran en mouvement ou stagnation de plus de 3 secondes dans la peinture : perte de balle et -1 point. L'équipe ayant le score total le plus élevé sur les deux périodes gagne.",
+    "criteres_reussite": [
+      "Au moins 60 % des possessions placées utilisent un back screen discret et réglementaire.",
+      "Chaque équipe obtient au moins 4 paniers directs dans la raquette ou sur pop grâce au back screen.",
+      "Maximum 2 fautes d'écran mobile par équipe sur l'ensemble du match."
+    ],
+    "erreurs_frequentes": [
+      "Dans l'excitation du match, les joueurs oublient l'appel vers la balle avant de plonger.",
+      "Les intérieurs s'entassent dans la raquette et ferment le couloir de coupe.",
+      "Les défenseurs perdent la vue du joueur côté faible dès que la balle bouge."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant un ailier.",
+      "plus_de_joueurs": "Organise un tournoi à trois équipes de 5 avec rotations toutes les 3 minutes."
+    },
+    "variante_plus_facile": "Supprime les points négatifs sur écran mobile et prolonge les possessions sans chrono.",
+    "variante_plus_difficile": "Impose que tout panier normal compte 0 point si l'équipe n'a pas tenté un back screen dans les 10 premières secondes.",
+    "progression": "Après le back screen vertical au cercle, la leçon suivante aborde le cross screen horizontal à travers la raquette et son enchaînement en screen-the-screener."
+  }
+]

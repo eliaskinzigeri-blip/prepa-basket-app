@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { fmtDate, Notice, Spinner } from "../components/ui";
 import { loadExercises, loadLessons } from "../lib/content";
-import { buildPlan, upcomingSessions } from "../lib/planner";
+import { buildPlan, swapExercise, upcomingSessions } from "../lib/planner";
 import { useStore } from "../lib/store";
 import type { CoachLesson, Exercise, Plan } from "../lib/types";
 
@@ -46,7 +46,17 @@ export function Trainings() {
                 {plan.blocks.map((b, i) => {
                   const inner = (<div className="block-row"><div className="min">{b.duration}<small>min</small></div><div style={{ flex: 1 }}><div className="lbl">{KIND[b.kind]}</div><p className="body-strong" style={{ margin: "2px 0" }}>{b.title}</p>{b.note ? <p className="muted-s" style={{ margin: 0 }}>{b.note}</p> : null}{b.exerciseId && byId.get(b.exerciseId) ? <p className="muted-s" style={{ margin: "4px 0 0" }}>{byId.get(b.exerciseId)!.difficulte} · {byId.get(b.exerciseId)!.type.replace("_", " ")}</p> : null}</div></div>);
                   const to = b.exerciseId ? `/exercice/${b.exerciseId}` : b.lessonId ? `/lecons/${b.lessonId}` : null;
-                  return to ? <Link key={i} to={to} className="pb-glass inset" style={{ display: "block", marginBottom: 8, color: "inherit", textDecoration: "none" }}>{inner}</Link> : <div key={i} className="pb-glass inset" style={{ marginBottom: 8 }}>{inner}</div>;
+                  const swap = (dir: -1 | 1) => { const np = exos ? swapExercise(plan, i, dir, exos, team.players) : null; if (np) void savePlan(np); };
+                  const cur = b.exerciseId ? byId.get(b.exerciseId) : undefined;
+                  const can = (dir: -1 | 1) => Boolean(exos && swapExercise(plan, i, dir, exos, team.players));
+                  return (
+                    <div key={i} style={{ marginBottom: 8 }}>
+                      {to ? <Link to={to} className="pb-glass inset" style={{ display: "block", color: "inherit", textDecoration: "none" }}>{inner}</Link> : <div className="pb-glass inset">{inner}</div>}
+                      {cur ? <div className="grid2" style={{ marginTop: 6 }}>
+                        <button type="button" className="pb-btn" disabled={!can(-1)} onClick={() => swap(-1)}>Plus facile</button>
+                        <button type="button" className="pb-btn" disabled={!can(1)} onClick={() => swap(1)}>Plus difficile</button>
+                      </div> : null}
+                    </div>);
                 })}
                 <div className="grid2" style={{ marginTop: 10 }}>
                   <button type="button" className="pb-btn" onClick={() => generate(date, slot)}>Régénérer</button>

@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Pas de lay-up direct : demande à ton cinq de lancer l'early offense sans ralentir. 1 pousse l'axe pendant que 2 et 3 sprintent large près des touches, 5 fixe devant et 4 arrive lancé en trailer derrière eux."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Exige que 1 garde le rythme et envoie une pass ahead à 2 sur l'aile droite avant que la défense ne se replace, pendant que 3 file au coin gauche, 5 ancre le bloc gauche et 4 suit dans l'axe. D2 recule : tir ouvert pour 2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le tir rapide est fermé : bascule en secondary break sans pause pendant que 3 et 5 occupent le côté gauche. 2 dégage vers le coin droit et 4 arrive en trailer poser un drag screen à 1 face à un cross-match défensif."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : dès le rebond, 2 et 3 sprintent collés aux lignes de touche jusqu'aux coins pendant que 5 occupe le bloc gauche. En étirant le terrain en largeur, 2 punit toute aide sur le drag screen entre 1 et 4."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 court vers l'axe central au lieu de rester large dans son couloir pendant que 1 attaque, et que 3, 4 et 5 se placent. En revenant vers 1, 2 laisse D2 fermer à la fois la percée et la passe. Depuis le banc, crie : touche !"
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : enchaîner l'early offense en secondary break sans temps mort, avec 5 bas et 3 au coin opposé. Fais courir 2 large pour recevoir la pass ahead, puis exploitez le drag screen du trailer 4 et tout cross-match."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "early offense",
+      "situation": "Après un rebond défensif sans contre-attaque directe sous le cercle, ne laisse pas ton équipe marcher jusqu'au demi-terrain. Exige que 1 pousse l'axe et que les ailes sprintent large pour attaquer avant le repli."
+    },
+    {
+      "mot": "secondary break",
+      "situation": "La défense couvre le cercle à l'arrivée de 1, mais reste encore désorganisée en repli. Fais basculer immédiatement vers le coin droit et le jeu d'écran en course sans appeler de système arrêté."
+    },
+    {
+      "mot": "trailer",
+      "situation": "Tes extérieurs 2 et 3 ont déjà pris les ailes pendant que 1 remonte le ballon au sommet. Demande à 4, arrivé en deuxième vague dans l'axe, d'enchaîner directement par un écran porteur ou un tir de loin."
+    },
+    {
+      "mot": "drag screen",
+      "situation": "En transition rapide, dès que 1 atteint l'arc face à D1 en recul, envoie 4 poser un écran en pleine course sans attendre que tout le monde s'installe. Ce rythme cassera la communication défensive."
+    },
+    {
+      "mot": "cross-match",
+      "situation": "Dans la précipitation du repli adverse, un grand défenseur se retrouve à courir sur 2 à l'aile ou un petit reste face à 5. Ordonne au porteur d'identifier et d'attaquer ce mauvais duel avant que la défense ne rééchange."
+    },
+    {
+      "mot": "pass ahead",
+      "situation": "Dès que ton ailier sprinte le long de la ligne de touche avec un pas d'avance sur son défenseur, exige que le meneur lâche une passe tendue vers l'avant plutôt que de tout remonter au dribble."
+    }
+  ]
+}

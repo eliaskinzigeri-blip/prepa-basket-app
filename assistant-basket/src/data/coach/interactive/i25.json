@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Fin de match après temps mort : tu lances un ATO en formation Box avec 14 secondes à l'horloge. Place 1, 2, 4 et 5 aux quatre coins de la raquette et 3 sur la touche. Vérifie la défense avant le sifflet et prépare deux options."
+    },
+    {
+      "type": "mecanique",
+      "texte": "3 et 4 occupent le côté gauche pendant que 2 joue l'option A vers l'aile droite, mais D2 et D5 sautent à deux sur lui. Le mouvement de 2 aspire la défense : demande à 5 d'enchaîner l'option B par un slip au cercle pour 1."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur un ATO en Horns, 1 tient le sommet, 4 et 5 se placent aux coudes et 2 et 3 dans les coins. Fais sprinter 2 à fond autour de l'écran de 5 en decoy pour aspirer D2 et D5 pendant que 3 coupe au cercle."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : après avoir reçu à l'aile droite sur l'ATO pendant que 3, 4 et 5 fixent leurs postes, 2 garde un œil sur 1 qui vient de passer. D1 regarde la balle sans le suivre : 2 sert son give-and-go."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 court mollement dans son rôle de decoy pendant que 1, 4 et 5 préparent l'action. En trottinant sans conviction vers l'aile droite, 2 laisse D2 dans la raquette bloquer facilement la coupe de 3. Depuis le banc, exige un sprint total."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : en ATO, chaque joueur connaît l'option A et l'option B dès le banc. Exige un decoy à cent pour cent, la lecture immédiate du slip de 5 si l'aile est verrouillée et l'attention sur le give-and-go de 1."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "ATO",
+      "situation": "Il reste 14 secondes à l'horloge après un temps mort et ton équipe doit marquer. Sur ta plaquette, tu donnes une option principale et une option de secours précises pour que tes cinq joueurs exécutent sans hésiter dès le sifflet."
+    },
+    {
+      "mot": "decoy",
+      "situation": "Tout le gymnase s'attend à voir ton tireur 2 prendre le dernier tir. Fais-le sprinter à cent pour cent autour d'un écran comme leurre pour attirer D2 et D5 et libérer la coupe de 3 vers le cercle."
+    },
+    {
+      "mot": "give-and-go",
+      "situation": "Sur la remise en jeu ou la passe d'ouverture, ton passeur 1 voit D1 tourner la tête vers le ballon à l'aile droite. Demande-lui de couper aussitôt vers le panier pendant que 2 garde les yeux sur lui pour le servir."
+    },
+    {
+      "mot": "Box",
+      "situation": "Au retour du temps mort, place tes quatre joueurs en carré aux deux coudes et aux deux blocs bas de la raquette. Cette disposition masque le côté de sortie et complique les aides adverses."
+    },
+    {
+      "mot": "Horns",
+      "situation": "Pour ton système après temps mort, aligne 1 au sommet, 4 et 5 aux coudes de la raquette et 2 et 3 dans les coins. Tu ouvres ainsi l'axe central tout en gardant des écrans rapides possibles sur les deux côtés."
+    },
+    {
+      "mot": "slip",
+      "situation": "Quand la défense anticipe votre option A en sautant à deux sur 2 à la sortie de l'écran, demande à ton poseur 5 d'abandonner le bloc sans attendre et de plonger au cercle."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "p22",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Déjouer l'aide défensive avec un second dribble",
+  "resume": "Tu apprends à tes porteurs à garder leur dribble vivant face au second rideau défensif pour effacer les feintes d'aide, fixer la raquette et trouver le partenaire démarqué ou finir au tir en cloche.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, après avoir battu le premier défenseur ou passé un écran porteur, le dribbleur lit le buste de l'aide grâce à un second dribble intentionnel pendant que les quatre coéquipiers se replacent dans son champ de vision pour offrir une solution de passe ou de finition.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Beaucoup de jeunes joueurs gagnent leur premier duel sur une attaque de sortie défensive ou après un écran porteur, puis gâchent cet avantage en ramassant leur dribble dès qu'un défenseur d'aide fait un pas vers eux. Pour toi, coach, l'enjeu est double : apprendre au porteur à garder son dribble vivant avec un second dribble intentionnel, et apprendre aux quatre partenaires sans ballon à rester disponibles autour de lui. Ce dribble supplémentaire permet de traverser devant un poursuivant en serpentant pour le bloquer dans le dos, de reculer d'un appui pour ouvrir un angle de passe face à une sortie haute, ou d'effacer une simple feinte d'aide. Toute l'équipe profite alors d'un vrai surnombre plutôt que de subir le second rideau."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un demi-terrain en 5c5 avec 1 et 4 côté faible, 2 sur l'aile droite, 3 dans le coin et 5 à l'intérieur. Fais d'abord travailler l'attaque d'une sortie défensive sur 2 pendant que D1 ou D3 simule une feinte d'aide en faisant un pas vif avant de reculer. Exige que le porteur protège sa balle, garde la tête haute et pousse un second dribble vers le coude ou la raquette. Passe ensuite à des situations d'écran porteur haut : si le défenseur du poseur sort fort, le porteur recule d'un dribble pour passer au rouleur ; si le poursuivant colle dans le dos, il serpente devant ses hanches. Demande aux non-porteurs de glisser systématiquement dans le champ de vision du dribbleur."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe ou légèrement décalé côté ballon pour voir en même temps les épaules du porteur et le buste des défenseurs d'aide. Observe d'abord la réaction au premier pas d'aide : le dribbleur panique-t-il en ramassant la balle, ou garde-t-il le dribble vivant, épaules basses et regard haut ? Vérifie ensuite s'il lit le buste de l'aide plutôt que ses mains. Contre une feinte qui recule, il doit attaquer jusqu'au tir en cloche avant le contreur ; contre deux pieds engagés dans la raquette, la passe ressortie doit partir nette vers l'aile ou le coin. Enfin, contrôle les quatre joueurs sans ballon : ils doivent bouger dans les espaces ouverts pour offrir une cible claire."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Montre d'abord l'impasse : demande à un attaquant d'arrêter son dribble dès que le voisin fait un pas vers lui, puis laisse le groupe constater qu'il est piégé sans angle de passe. Explique ensuite la règle simple : « Le premier dribble bat ton joueur, le second dribble manipule l'aide ». Donne trois repères faciles à retenir pour des jeunes : « regarde le buste, pas les mains », « sur une feinte, avance encore », « si l'aide entre dans la raquette, ressors ». Pour les joueurs sans ballon, utilise une image claire : « reste toujours dans les phares du porteur ». Valorise autant la passe ressortie après patience que le tir en cloche réussi face à l'intérieur."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 au sommet gauche passe à 2 sur l'aile droite ; 3 est dans le coin droit, 4 sur l'aile gauche et 5 au bloc bas gauche. 2 attaque la sortie défensive avec un premier dribble vers le coude droit.",
+      "defense": "D2 sort fort sur 2 et se fait déborder côté axe ; D1 surveille 1 tout en préparant une feinte d'aide, D3 reste dans le coin droit, D4 et D5 contrôlent le côté faible.",
+      "regard_du_coach": "2 garde les épaules basses et la tête haute dès son premier dribble ; les quatre autres gardent l'écartement sans couper dans son couloir."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 pousse un second dribble vers le cœur de la raquette malgré la feinte de D1, ou serpente devant les hanches de D2 après un écran de 5. 5 reste prêt à plonger au cercle ou à se placer en soutien court.",
+      "defense": "D1 fait une feinte d'aide puis recule vers 1 ; D5 reste en retrait bas dans la raquette pour protéger l'anneau tandis que D3 hésite entre 3 et la pénétration.",
+      "regard_du_coach": "2 ne ramasse pas la balle sur la feinte de D1 et maintient son avantage sans s'enfermer sous les bras de D5."
+    },
+    {
+      "temps": "3",
+      "attaque": "Si D3 entre franchement dans la peinture, 2 décale son angle d'un pas et lâche une passe ressortie vers 3 dans le coin ou 4 qui glisse à l'aile. Si D3 reste collé à 3 et D5 reste bas, 2 s'arrête à trois mètres pour un tir en cloche.",
+      "defense": "D3 engage ses deux pieds dans la raquette pour fermer la pénétration, ou reste collé au tireur en laissant D5 seul face au flotteur de 2.",
+      "regard_du_coach": "La décision correspond exactement au buste de l'aide : passe rapide dès que D3 s'engage, tir en cloche avant le contre si la peinture reste fermée par D5 seul."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de maîtriser le dribble en serpent après un écran porteur haut pour bloquer le poursuivant dans son dos, ou de reculer d'un dribble face à une sortie haute pour ouvrir la passe vers le rouleur.",
+    "arriere": "Demande au 2 d'attaquer les sorties défensives avec un premier dribble franc puis de garder la balle vive sur le second rideau, prêt à déclencher un tir en cloche ou une passe ressortie vers le coin.",
+    "ailier": "Demande au 3 de ne jamais ramasser son dribble sur une feinte d'aide quand il pénètre depuis l'aile, et, sans ballon, de glisser dans le champ de vision du porteur pour offrir une cible de tir propre.",
+    "ailier_fort": "Demande au 4 de libérer l'axe lors des pénétrations et d'ajuster sa position à trois points côté opposé ou en soutien à mi-distance dès que le porteur prolonge son dribble vers la raquette.",
+    "pivot": "Demande au 5 de poser des écrans solides puis de lire le second dribble du porteur : plonger vers le cercle si le défenseur sort haut, ou libérer la raquette vers le bloc opposé pour recevoir la passe courte."
+  },
+  "points_observation": [
+    "Le porteur garde la tête haute et le dribble vivant lors du premier pas d'aide.",
+    "Il distingue une simple feinte d'aide d'un engagement franc des deux pieds dans la raquette.",
+    "Après un écran porteur, il utilise le dribble en serpent pour garder le poursuivant dans son dos ou recule d'un appui face à une sortie haute.",
+    "Face à un intérieur en retrait bas, le tir en cloche ou à mi-distance est pris vers trois mètres avant le contreur.",
+    "Les joueurs sans ballon glissent dans l'axe de vision du porteur pour offrir un angle de passe propre.",
+    "La passe ressortie part de manière tendue dès que l'aide est fixée, sans dribble inutile en trop."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur ramasse son dribble dès la première feinte d'aide.",
+      "cause": "Il regarde les mains du défenseur voisin et panique à l'idée de se faire intercepter.",
+      "correction_coach": "Impose une règle à l'entraînement : interdiction de ramasser la balle tant que l'aide n'a pas mis ses deux pieds dans la raquette."
+    },
+    {
+      "erreur": "Le dribbleur pénètre tête baissée jusque sous le panier et se fait contrer par l'intérieur.",
+      "cause": "Il veut absolument finir au lay-up sans lire le placement en retrait du pivot adverse.",
+      "correction_coach": "Place une ligne de plots à trois mètres du cercle : dès que le pivot reste derrière cette ligne, exige un arrêt et un tir en cloche."
+    },
+    {
+      "erreur": "Après un écran porteur, le meneur se laisse rattraper sur le côté et perd son angle de passe.",
+      "cause": "Il court tout droit au lieu de croiser devant les hanches du poursuivant.",
+      "correction_coach": "Fais répéter le dribble en serpent à vitesse modérée en demandant au porteur de couper la route du défenseur juste après l'épaule du poseur."
+    },
+    {
+      "erreur": "Les coéquipiers restent figés derrière un défenseur et n'offrent aucune cible à la ressortie.",
+      "cause": "Ils regardent le porteur jouer son duel au lieu d'anticiper son second dribble.",
+      "correction_coach": "Donne la consigne sonore « glisse ! » : dès que le porteur entre dans la raquette, les deux ailiers se décalent d'un à deux mètres dans son champ de vision."
+    }
+  ],
+  "retenir": [
+    "Ne ramasse jamais ton dribble sur une simple feinte d'aide.",
+    "Le premier dribble bat le défenseur, le second manipule le second rideau.",
+    "Lis le buste de l'aide : recul égale tir en cloche, engagement franc égale passe ressortie.",
+    "En sortie d'écran, serpente devant le poursuivant ou recule pour ouvrir la passe.",
+    "Sans ballon, glisse toujours dans le champ de vision du dribbleur."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un 5c5, ton arrière bat son défenseur et le voisin fait un pas vif vers lui avant de reculer. Que dois-tu exiger de ton porteur ?",
+      "options": [
+        "Qu'il arrête aussitôt son dribble pour chercher une passe arrière",
+        "Qu'il garde son dribble vivant pour dépasser la feinte et attaquer vers la raquette",
+        "Qu'il saute à deux pieds pour provoquer une faute",
+        "Qu'il recule derrière le milieu de terrain"
+      ],
+      "bonne": 1,
+      "explication": "Une feinte d'aide vise à faire paniquer le porteur pour lui voler son dribble. En gardant la balle vivante, l'attaquant efface la feinte et conserve toutes ses options de tir ou de passe."
+    },
+    {
+      "question": "Ton meneur passe un écran haut, son défenseur le poursuit dans le dos et le pivot adverse recule sous l'anneau. Quel second dribble améliore la situation collective ?",
+      "options": [
+        "Un dribble en serpent devant les hanches du poursuivant pour le garder dans le dos et fixer le pivot",
+        "Un dribble rapide le long de la ligne de touche",
+        "Un arrêt immédiat au milieu de terrain",
+        "Une passe lobée aveugle par-dessus la raquette"
+      ],
+      "bonne": 0,
+      "explication": "En serpentant devant le poursuivant, le porteur le garde en otage derrière lui et crée un vrai deux contre un face au pivot en retrait, ouvrant soit le tir en cloche, soit la passe au rouleur."
+    },
+    {
+      "question": "Tu remarques que ton dribbleur fixe bien l'aide dans la raquette, mais rate ses passes ressorties vers l'aile. Que vérifies-tu en priorité chez ses partenaires ?",
+      "options": [
+        "Qu'ils courent tous vers la raquette pour demander la balle de près",
+        "Qu'ils restent immobiles derrière leur défenseur",
+        "Qu'ils glissent dans le champ de vision du porteur avec les mains prêtes",
+        "Qu'ils partent déjà en repli défensif"
+      ],
+      "bonne": 2,
+      "explication": "Le second dribble ne paie que si les coéquipiers récompensent la patience du porteur en se décalant dans une fenêtre de passe dégagée."
+    }
+  ],
+  "indicateurs_match": [
+    "Part de pénétrations où le porteur garde son dribble vivant face à une feinte d'aide au lieu de s'arrêter.",
+    "Nombre de tirs en cloche ou à mi-distance pris proprement avant le contreur face à un pivot en retrait.",
+    "Nombre de passes ressorties nettes suivies d'un tir ouvert après engagement franc d'un défenseur d'aide."
+  ],
+  "duree_presentation_min": 12
+}

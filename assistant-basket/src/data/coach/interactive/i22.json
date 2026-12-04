@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Contre un front impair comme la zone 3-2, fais monter deux extérieurs 1 et 2 en tête pour étirer D1, pendant que 3 et 4 fixent les coins. Comme la 3-2 n'a que D4 et D5 en bas, fais vite circuler vers 2 et glisser 5 côté ballon."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 renverse à droite pendant que 5 descend côté ballon et que 1 et 3 maintiennent le jeu à gauche. Observe ce surnombre : D5 est seul face à 4 au coin profond et 5 sous le cercle, offrant un tir ouvert ou une passe intérieure."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Face à la zone 1-3-1, D1 joue le chasseur devant le rideau intermédiaire de D2, D3 et D4, pendant que 5 fixe dans la raquette. Dès que 1 fixe à gauche et passe à 2, demande à 2 de sauter ce rideau vers 3 seul au coin profond."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 1 reste en appui haut, 3 et 4 tiennent les coins et 5 fixe au centre. Sur l'aile contre une 1-3-1, interdis à 2 de tenir la balle à l'arrêt : il tire, fend l'axe ou renverse vite."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 garde la balle en main ou dribble contre la touche sur l'aile en 1-3-1 pendant que 1, 3, 4 et 5 attendent à distance. D1 et D3 referment aussitôt le trap sur 2 sans sortie. Depuis le banc, crie de passer tôt."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : attaque un front impair à deux gardes 1 et 2 en tête pour user le chasseur D1, avec 5 actif dessous. Vise le surnombre bas contre la 3-2, et fuis la touche en 1-3-1 en servant 3 ou 4 au coin profond."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "front impair",
+      "situation": "La défense adverse place un seul joueur D1 en pointe haute devant l'arc, comme en 3-2 ou 1-3-1. Ordonne à 1 et 2 de monter tous les deux en haut pour étirer ce défenseur unique par des passes rapides."
+    },
+    {
+      "mot": "rideau intermédiaire",
+      "situation": "En zone 1-3-1, trois défenseurs D2, D3 et D4 forment une ligne à hauteur des lancers francs pour verrouiller les ailes. Demande à tes porteurs de renverser vite par le haut ou par passe sautée pour dépasser ce mur."
+    },
+    {
+      "mot": "trap",
+      "situation": "À l'aile contre une 1-3-1, ton attaquant 2 bloque son dribble près de la ligne de touche et D1 et D3 foncent l'enfermer. Exige qu'il prenne sa décision avant le contact pour ne jamais subir cette prise à deux."
+    },
+    {
+      "mot": "coin profond",
+      "situation": "L'unique défenseur du fond en 1-3-1 court sans cesse d'un côté à l'autre après une circulation rapide entre 1 et 2. Place tes ailiers tout au bout de l'arc dans les coins pour sanctionner ce retard."
+    },
+    {
+      "mot": "surnombre",
+      "situation": "Contre une zone 3-2 qui n'a que deux défenseurs bas, place ton intérieur 5 près du cercle et ton ailier 4 au coin du même côté. D5 ne peut pas couvrir les deux attaquants en même temps."
+    },
+    {
+      "mot": "chasseur",
+      "situation": "D1 harcèle sans relâche les porteurs en pointe haute de la zone 1-3-1 pour orienter vers la touche. Fais enchaîner les passes entre 1 et 2 en haut pour l'épuiser et ouvrir l'intervalle central."
+    }
+  ]
+}

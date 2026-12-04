@@ -1,0 +1,136 @@
+{
+  "id": "i17",
+  "level": "intermediaire",
+  "theme": "Coupes et mouvement",
+  "title": "Se replacer après la passe : la relocation collective",
+  "resume": "Tu fais travailler à toute l'équipe le replacement rapide sans ballon le long de l'arc après une passe ou pendant une pénétration pour ouvrir des tirs équilibrés sans bloquer les couloirs.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, dès qu'un ballon entre au poste ou qu'un porteur pénètre, les joueurs sans ballon choisissent en rythme entre glisser dans l'angle mort du défenseur derrière l'arc, remonter pour remplir l'espace libre ou couper si leur défenseur dort complètement.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Beaucoup de jeunes joueurs admirent leur passe comme des spectateurs au lieu de continuer à jouer. Pour toi, coach, les deux secondes qui suivent une passe au poste bas ou le début d'une pénétration sont un moment décisif : les défenseurs sans ballon tournent la tête vers la balle et font un pas d'aide vers la raquette. La relocation consiste à utiliser cette courte fenêtre pour déplacer les joueurs sans ballon le long de la ligne à trois points, dans l'angle mort de leur défenseur. Collectivement, l'équipe résout deux problèmes à la fois : elle offre une ligne de passe propre au porteur sous pression et maintient la gravité extérieure qui empêche la défense de refermer la peinture."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe ton équipe en demi-terrain avec quatre extérieurs autour de l'arc et un intérieur au poste bas droit : le meneur au sommet, deux joueurs sur les ailes et un joueur dans le coin opposé. Commence à cinq attaquants contre des défenseurs guidés par tes annonces : quand le ballon entre au poste, le défenseur du passeur fait un pas vers la raquette, ce qui déclenche la glissade vers le coin. Sur la séquence suivante, fais pénétrer le meneur depuis le sommet pour travailler le lift depuis le coin et le remplissage d'espace (fill the gap). Exige à chaque arrivée un freinage équilibré derrière l'arc, genoux fléchis et mains prêtes à tirer dès la réception."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe du terrain pour surveiller en même temps la réaction des défenseurs et le déclenchement des joueurs sans ballon. Vérifie d'abord la seconde qui suit la passe au poste : le passeur reste-t-il figé derrière son défenseur ou glisse-t-il tout de suite de deux ou trois mètres dans son angle mort ? Regarde ensuite la qualité de l'arrivée : les pieds doivent être posés derrière la ligne à trois points, écartés et orientés vers le cercle, jamais en train de trottiner à la réception. Enfin, contrôle la discipline sur les pénétrations : aucun joueur ne doit couper dans la raquette déjà attaquée par un partenaire ni bouger trop tôt."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Fais d'abord jouer une possession où le passeur reste immobile après sa passe au poste bas, puis rejoue la même action en lui demandant de glisser vers le coin dès que son défenseur regarde le ballon. Demande à ton intérieur quelle passe était la plus simple à donner. Donne ensuite trois repères courts à répéter à l'entraînement : « Passe et sors de son regard », « Si ton copain pénètre, reste large ou remonte en soutien », « Arrive freiné, genoux fléchis, mains prêtes ». Insiste sur le fait que même sans toucher le ballon, un joueur bien placé derrière l'arc aide son équipe grâce à sa gravité, car il oblige son défenseur à rester loin de la raquette."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 est au sommet, 2 sur l'aile droite avec le ballon, 3 dans le coin gauche, 4 sur l'aile gauche et 5 au poste bas droit. 2 passe à 5 puis glisse immédiatement le long de l'arc vers le coin droit.",
+      "defense": "D1 contrôle le sommet, D2 tourne la tête vers 5 et fait un pas d'aide vers la raquette, D5 défend derrière 5, D3 et D4 restent en aide côté faible.",
+      "regard_du_coach": "2 ne reste pas figé après sa passe : son déplacement démarre dès que le ballon quitte ses mains et que D2 regarde vers le poste."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 s'arrête équilibré derrière la ligne dans le coin droit, mains prêtes. 5 ressort la balle vers 2 ou vers 1 remonté en soupape de sécurité au sommet. 3 et 4 maintiennent la largeur côté opposé.",
+      "defense": "D2 est piégé côté raquette sans voir 2 dans son dos et doit sprinter en retard. D5 protège le cercle, D1 couvre le renversement.",
+      "regard_du_coach": "2 arrive freiné et fléchi avant la passe de 5, prêt à tirer sans temps mort si D2 est en retard."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 ressort vers 1 qui perce l'axe côté droit. 2 remonte du coin vers l'aile droite (lift) pour remplir l'espace libre, tandis que 4 s'ajuste vers le sommet et que 3 tient le coin gauche.",
+      "defense": "D1 est battu sur le premier pas, D5 vient contenir l'accès au cercle, D2 tente de suivre la remontée de 2 sans lâcher complètement la raquette.",
+      "regard_du_coach": "Le lift de 2 suit le rythme du dribble de 1 sans partir trop tôt, offrant une ligne de passe propre en retrait."
+    },
+    {
+      "temps": "4",
+      "attaque": "1 fixe l'aide de D5 ou D3 et choisit : passe ressortie vers 2 remonté à l'aile, passe à 3 dans le coin opposé si D3 aide, ou finition si aucune aide ne vient. 5 reste disponible au cercle opposé.",
+      "defense": "D3 et D4 doivent choisir entre protéger la peinture et sortir sur les shooteurs derrière l'arc.",
+      "regard_du_coach": "Aucun attaquant sans ballon ne coupe dans le couloir de 1 ; les quatre partenaires gardent leurs distances et restent prêts à sanctionner."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de servir de soupape de sécurité en haut de la raquette lorsqu'un ailier alimente le poste bas ou pénètre sur un côté. Il doit rester visible au-dessus de l'arc pour recevoir la passe de retrait et renverser vite côté faible.",
+    "arriere": "Demande au 2 de ne jamais rester statique après une passe intérieure : il glisse aussitôt dans l'angle mort vers le coin ou remonte à l'aile selon l'espace libre. Il doit freiner pieds équilibrés derrière la ligne à trois points pour punir dès la réception.",
+    "ailier": "Demande au 3 côté faible de maintenir sa gravité dans le coin profond pour étirer la défense, de remonter vers l'aile si le haut se vide et de couper franchement à quarante-cinq degrés uniquement si son défenseur l'abandonne complètement.",
+    "ailier_fort": "Demande au 4 de lire le choix couper ou s'écarter pendant les pénétrations : il remplit l'intervalle libéré sur l'arc ou au coude sans amener son défenseur dans la trajectoire du porteur.",
+    "pivot": "Demande au 5 de garder la tête haute dès qu'il reçoit au poste bas ou au dunker spot, afin de repérer la glissade du passeur vers le coin ou la soupape de sécurité en haut avant d'attaquer."
+  },
+  "points_observation": [
+    "Après chaque passe au poste ou renversement, le passeur bouge dans les deux secondes au lieu de rester figé.",
+    "Le déplacement se fait dans l'angle mort du défenseur, en restant derrière l'arc à trois points.",
+    "À l'arrivée, le joueur freine en équilibre, genoux fléchis et mains prêtes à tirer.",
+    "Pendant une pénétration, aucun coéquipier ne coupe devant le porteur dans la raquette.",
+    "Les joueurs sans ballon remplissent les espaces vides (lift ou soupape) en rythme avec le dribble.",
+    "L'équipe maintient des écarts réguliers de trois à quatre mètres sur toute la périphérie."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le passeur reste immobile au même spot après avoir servi le poste bas.",
+      "cause": "Il regarde son action comme un spectateur et oublie que son défenseur vient de tourner la tête vers le ballon.",
+      "correction_coach": "Impose une règle simple à l'entraînement : chaque passe vers l'intérieur déclenche un déplacement obligatoire d'au moins deux mètres le long de l'arc."
+    },
+    {
+      "erreur": "Un ailier coupe dans la raquette alors qu'un partenaire y pénètre déjà.",
+      "cause": "Il veut se rapprocher pour demander la balle au lieu de préserver l'espace du porteur.",
+      "correction_coach": "Arrête l'action, montre où se trouve le défenseur de ce coupeur et place des plots sur l'arc : interdiction d'entrer dans la peinture pendant un drive."
+    },
+    {
+      "erreur": "Le joueur remplit l'espace trop tôt pendant la pénétration d'un coéquipier.",
+      "cause": "Il anticipe la fin du drive avant que le porteur n'ait fixé son défenseur.",
+      "correction_coach": "Demande aux sans-ballon d'attendre que le porteur dépasse la ligne à trois points avant de déclencher leur lift vers l'aile ou le sommet."
+    },
+    {
+      "erreur": "Le tireur reçoit en courant sans rééquilibrer ses appuis derrière l'arc.",
+      "cause": "Il se concentre sur la course mais oublie de préparer ses pieds avant l'arrivée du ballon.",
+      "correction_coach": "Exige un arrêt audible des deux pieds derrière la ligne à trois points et refuse tout tir pris en déséquilibre ou le pied sur la ligne."
+    }
+  ],
+  "retenir": [
+    "Ne reste jamais spectateur après ta passe : bouge dès que ton défenseur regarde le ballon.",
+    "Glisse le long de l'arc dans son angle mort et freine en équilibre, prêt à tirer.",
+    "Pendant une pénétration, garde l'espace ou remonte en rythme sans couper dans le couloir du porteur.",
+    "Une bonne relocation crée des tirs ouverts sans poser un seul dribble."
+  ],
+  "quiz": [
+    {
+      "question": "Ton arrière passe au pivot au poste bas droit, puis reste planté à l'aile tandis que son défenseur recule d'un pas vers la raquette. Quelle consigne lui donnes-tu ?",
+      "options": [
+        "Rester immobile à l'aile pour ne pas gêner le pivot",
+        "Couper tout droit vers le pivot pour jouer un main-à-main serré",
+        "Glisser vivement le long de l'arc vers le coin droit dans l'angle mort du défenseur",
+        "Sortir vers le milieu de terrain pour demander le ballon"
+      ],
+      "bonne": 2,
+      "explication": "Dès que le défenseur tourne la tête vers le poste bas, glisser derrière l'arc vers le coin ouvre une ligne de passe propre et un tir équilibré."
+    },
+    {
+      "question": "Pendant que ton meneur pénètre depuis le sommet vers la droite, ton ailier du même côté coupe immédiatement dans la raquette. Quel problème cela crée-t-il pour l'équipe ?",
+      "options": [
+        "Le meneur se retrouve avec trop d'espace libre autour du cercle",
+        "L'ailier amène son défenseur dans le couloir de pénétration et bouche la raquette",
+        "Les défenseurs côté faible sont forcés de rester loin du panier",
+        "La passe au poste bas devient trop longue"
+      ],
+      "bonne": 1,
+      "explication": "Couper dans la peinture déjà attaquée ramène un défenseur supplémentaire sur le porteur. Il faut au contraire tenir la largeur ou remonter en rythme."
+    },
+    {
+      "question": "Quels sont les deux repères techniques prioritaires que tu vérifies depuis le banc à la fin d'une relocation le long de l'arc ?",
+      "options": [
+        "Dribbler tout de suite à la réception et s'approcher d'un mètre à l'intérieur de l'arc",
+        "Croiser les appuis en courant et sauter vers l'avant avant d'attraper",
+        "Freiner pieds équilibrés derrière la ligne à trois points, genoux fléchis et mains prêtes",
+        "Attendre la passe les mains le long du corps pour surprendre le défenseur"
+      ],
+      "bonne": 2,
+      "explication": "Une relocation n'a d'intérêt que si le joueur arrive stabilisé derrière l'arc, prêt à déclencher le tir dès que le ballon touche ses doigts."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de passes au poste bas ou pénétrations où le passeur et les extérieurs restent figés, comparé aux possessions avec relocation dans l'angle mort.",
+    "Nombre de tirs ouverts obtenus derrière l'arc sur ressortie après une glissade coin-aile ou aile-coin.",
+    "Nombre de pénétrations bouchées par un coéquipier sans ballon qui coupe trop tôt dans la raquette."
+  ],
+  "duree_presentation_min": 10
+}

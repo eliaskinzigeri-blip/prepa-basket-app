@@ -1,0 +1,393 @@
+[
+  {
+    "id": "p17-e1",
+    "lesson_id": "p17",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Triple menace, jab step, pump fake et départ sans marcher",
+    "resume": "Automatiser l'enchaînement réception basse, feinte crédible et départ en dribble en lâchant la balle avant le pied de pivot.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme deux ateliers identiques sur l'aile droite et l'aile gauche avec un ballon pour deux ou trois joueurs : un passeur au sommet, un attaquant derrière l'arc et un défenseur actif au niveau du coude. Place un plot devant chaque attaquant pour matérialiser la ligne d'attaque du pied avant. Après deux passages en attaque puis deux en défense, les joueurs changent d'aile.",
+    "deroulement": [
+      {
+        "etape": "Feinte de départ et lecture de recul",
+        "duree_min": 3,
+        "description": "Sur passe du sommet, l'attaquant bloque son pied de pivot et lance un jab step franc vers le plot. Si le défenseur recule, il prend le tir ; s'il reste bas, il attaque son pied avant."
+      },
+      {
+        "etape": "Feinte de tir sur sortie rapide",
+        "duree_min": 4,
+        "description": "Le défenseur sprinte vers l'attaquant : ce dernier monte la balle depuis la poche de tir sans la baisser, fait décoller le défenseur puis balaie bas et démarre."
+      },
+      {
+        "etape": "Contrôle du pied de pivot au départ",
+        "duree_min": 3,
+        "description": "Les deux coéquipiers en attente surveillent les pieds de l'attaquant : le ballon doit toucher le sol avant que le pied de pivot ne décolle."
+      }
+    ],
+    "consignes_coach": [
+      "« Pied, épaules et regard partent ensemble sur le jab step, pas juste la pointe du pied ! »",
+      "« Sur ta feinte de tir, monte directement depuis la hanche, interdiction de baisser le ballon vers les genoux ! »",
+      "« Lâche la balle au sol avant de bouger ton pied de pivot, sinon c'est marcher immédiat ! »",
+      "« Prends une demi-seconde à la réception pour voir les appuis du défenseur avant de dribbler. »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Aucun marcher au départ en dribble sur huit tentatives sur dix.",
+      "Le ballon monte directement depuis la poche de tir sur chaque feinte de tir.",
+      "L'attaquant choisit la bonne sanction (tir si recul, débordement si saut ou blocage) quatre fois sur cinq."
+    ],
+    "erreurs_frequentes": [
+      "Poser un dribble automatique dès que les mains attrapent la passe.",
+      "Arracher le pied de pivot en arrière avant de lâcher le ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, travaille sur une seule aile avec un passeur, un attaquant et un défenseur en rotation continue.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, ajoute un troisième atelier dans l'axe ou utilise les deux paniers."
+    },
+    "variante_plus_facile": "Le défenseur réagit en choisissant à l'avance entre reculer sur le jab step ou sauter sur la feinte de tir.",
+    "variante_plus_difficile": "Limite la finition à deux dribbles maximum après le départ pour imposer une attaque en ligne droite.",
+    "progression": "Intègre un deuxième défenseur dans la raquette pour travailler la feinte de passe après le débordement."
+  },
+  {
+    "id": "p17-e2",
+    "lesson_id": "p17",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2 contre 2 + passeur : punir le close-out par la feinte",
+    "resume": "Exploiter la sortie défensive lancée à l'aile par une feinte de tir ou de départ, puis lire l'aide du deuxième défenseur.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place un passeur neutre au sommet, deux attaquants (un à l'aile droite, un au bloc droit ou au coin droit selon la séquence) et deux défenseurs qui partent avec un pied dans la raquette. Au signal du coach, le passeur sert l'ailier qui reçoit en triple menace pendant que son défenseur sprinte en sortie défensive et que le deuxième défenseur gère l'aide. Les équipes tournent toutes les deux actions.",
+    "deroulement": [
+      {
+        "etape": "Lecture de la sortie défensive",
+        "duree_min": 4,
+        "description": "Le porteur utilise soit le tir direct si le défenseur arrive tard, soit une feinte de tir suivie d'un départ croisé s'il arrive lancé."
+      },
+      {
+        "etape": "Relation avec l'intérieur ou le coin",
+        "duree_min": 4,
+        "description": "Une fois le premier défenseur battu, le porteur utilise une feinte de passe vers son coéquipier pour figer le deuxième défenseur avant de finir ou de passer."
+      },
+      {
+        "etape": "Alternance côté gauche et côté droit",
+        "duree_min": 4,
+        "description": "Les séquences alternent d'une aile à l'autre pour travailler les deux pieds de pivot et les deux mains de finition."
+      }
+    ],
+    "consignes_coach": [
+      "« Observe le défenseur pendant que la balle est en l'air : s'il court vite sur toi, prépare ta feinte de tir ! »",
+      "« Ne dribble pas tout de suite à la réception : prends ton appui en triple menace ! »",
+      "« Partenaire sans ballon, reste au bloc ou dans le coin pour lui offrir une cible de feinte de passe ! »",
+      "« Dès que l'aide mord sur ta feinte de passe, va tout droit au cercle ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +1 point bonus si le panier vient d'une feinte de tir ou de départ sans aucun marcher ou d'une feinte de passe dans la peinture ; +1 point pour la défense sur arrêt défensif, rebond ou marcher provoqué. Manche en 10 points.",
+    "criteres_reussite": [
+      "L'attaquant enchaîne triple menace et lecture avant le dribble sur chaque réception.",
+      "Le duo provoque un décalage franc (tir ouvert ou pénétration sans aide) trois fois sur quatre.",
+      "Zéro marcher sur le départ après feinte."
+    ],
+    "erreurs_frequentes": [
+      "Déclencher une feinte de tir alors que le défenseur s'est déjà arrêté à deux mètres.",
+      "Oublier de regarder le deuxième défenseur après avoir passé le premier."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, garde un passeur fixe pendant deux minutes puis échange avec un duo.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, travaille sur les deux demi-terrains simultanément."
+    },
+    "variante_plus_facile": "Le défenseur de l'ailier touche le coude avant de sortir sur son joueur afin d'offrir plus de temps de lecture.",
+    "variante_plus_difficile": "Le deuxième défenseur peut envoyer une prise à deux surprise sur le receveur pour forcer la passe rapide.",
+    "progression": "Ajoute un troisième défenseur côté faible pour travailler la feinte de passe sur les aides complètes."
+  },
+  {
+    "id": "p17-e3",
+    "lesson_id": "p17",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3 contre 3 : manipuler l'aide par la feinte de passe",
+    "resume": "Utiliser une feinte de passe crédible avant ou pendant la pénétration pour fixer les aides côté faible et ouvrir le cercle ou le coin.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place trois attaquants (aile droite avec ballon, bloc droit ou dunker spot, et coin gauche) face à trois défenseurs. Les trois défenseurs sont déjà en place : un face au porteur, un sur le poste bas et un en aide dans la raquette côté faible. Si plus de six joueurs sont présents, les trios tournent toutes les deux actions.",
+    "deroulement": [
+      {
+        "etape": "Feinte de passe depuis la triple menace",
+        "duree_min": 4,
+        "description": "Depuis l'aile, le porteur engage une feinte de passe franche à deux mains vers le coin gauche ou le poste bas pour faire bouger l'aide avant d'attaquer l'intervalle libéré."
+      },
+      {
+        "etape": "Feinte de passe en fin de pénétration",
+        "duree_min": 4,
+        "description": "Après un jab step et une pénétration vers la raquette, le porteur fixe le défenseur du poste bas par une feinte de passe avant de finir au cercle."
+      },
+      {
+        "etape": "Lecture libre avec sanction côté faible",
+        "duree_min": 4,
+        "description": "Si le défenseur ne mord pas à la feinte de passe et reste sur le pénétrateur, la vraie passe part vers le bloc bas ou le coin gauche."
+      }
+    ],
+    "consignes_coach": [
+      "« Pour que ta feinte de passe marche, regarde vraiment ton partenaire avec les yeux et les épaules ! »",
+      "« Joueur dans le coin et joueur au bloc, restez prêts mains cibles pour rendre la feinte crédible ! »",
+      "« Si le défenseur saute sur la ligne de passe, attaque aussitôt l'espace qu'il vient d'abandonner ! »",
+      "« S'il reste planté devant toi, lâche la vraie passe sans forcer le tir ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Chaque feinte de passe s'accompagne d'un regard réel et d'un mouvement des deux épaules.",
+      "Le porteur lit correctement si le défenseur mord (finition directe) ou reste (passe réelle) trois fois sur quatre.",
+      "Les attaquants sans ballon gardent une distance d'espacement propre sans rentrer dans la trajectoire du porteur."
+    ],
+    "erreurs_frequentes": [
+      "Faire une petite feinte de passe rapide d'une main sans engager ni le regard ni le haut du corps.",
+      "Couper devant le pénétrateur au moment où il attaque la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, inverse attaque et défense toutes les trois séquences.",
+      "plus_de_joueurs": "Avec neuf à quinze joueurs, fais tourner des équipes de trois joueurs en continu sur un ou deux paniers."
+    },
+    "variante_plus_facile": "Limite le porteur à partir après une seule feinte annoncée à l'avance (feinte vers le bloc ou vers le coin).",
+    "variante_plus_difficile": "Impose un compte de quatre secondes pour conclure l'action dès la réception à l'aile.",
+    "progression": "Passe à un jeu réduit collectif à quatre contre quatre avec temps d'arrêt obligatoire en triple menace."
+  },
+  {
+    "id": "p17-e4",
+    "lesson_id": "p17",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : règle d'une seconde en triple menace",
+    "resume": "Supprimer les dribbles automatiques et obliger chaque receveur à lire la défense et manipuler son vis-à-vis avant d'agir.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de quatre joueurs (trois extérieurs répartis au sommet et aux ailes, plus un intérieur au dunker spot ou dans le coin) s'affrontent en jeu placé (si plus de huit joueurs, rotation d'un joueur ou d'une équipe toutes les deux actions). Règle centrale : à chaque réception extérieure, le joueur doit marquer un temps clair en triple menace (au moins une feinte de départ, de tir ou de passe) avant de poser un dribble.",
+    "deroulement": [
+      {
+        "etape": "Jeu avec pause triple menace imposée",
+        "duree_min": 6,
+        "description": "Chaque receveur extérieur bloque son pied de pivot, effectue une feinte crédible puis choisit entre tir, passe ou départ en trois dribbles maximum."
+      },
+      {
+        "etape": "Enchaînement passe et coupe",
+        "duree_min": 4,
+        "description": "Si le porteur choisit la passe après sa feinte, il coupe ou s'écarte aussitôt pour maintenir les espaces propres pour ses partenaires."
+      },
+      {
+        "etape": "Jeu libre avec valorisation des feintes",
+        "duree_min": 4,
+        "description": "La contrainte d'arrêt est levée sur les contre-attaques ou les tirs immédiats en réception, mais les bonus récompensent toujours la lecture en triple menace."
+      }
+    ],
+    "consignes_coach": [
+      "« Interdiction de poser la balle au sol avant d'avoir fait une vraie lecture ou une feinte ! »",
+      "« Partenaires sans ballon, ne bougez pas vers lui : gardez vos quatre coins ouverts pendant sa feinte ! »",
+      "« Si son jab step fait reculer le défenseur, tire tout de suite ! »",
+      "« Garde un maximum de trois dribbles si tu dépasses ton joueur : attaque vers le cercle ou fixe l'aide ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué après respect de la pause triple menace ; +2 points bonus si le panier ou la passe décisive suit directement une feinte qui a fait bouger un défenseur (saut sur feinte de tir, recul sur jab step ou glissement sur feinte de passe). Perte immédiate de la balle si un joueur dribble dès la réception sans triple menace ou commet un marcher au départ. Premier à 12 points.",
+    "criteres_reussite": [
+      "Moins de deux dribbles réflexes à la réception sur l'ensemble de la manche.",
+      "Les attaquants sans ballon gardent au moins quatre mètres d'écart autour du porteur pendant sa lecture.",
+      "Au moins la moitié des paniers proviennent d'un décalage créé dès la première feinte."
+    ],
+    "erreurs_frequentes": [
+      "Faire une feinte mécanique dans le vide sans observer si le défenseur a réagi.",
+      "Dépasser les trois dribbles et revenir tourner autour de l'arc sans menace vers le cercle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, joue deux manches de six minutes en changeant l'intérieur toutes les trois minutes.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner trois équipes de quatre joueurs (gagnant reste en place ou rotation toutes les deux actions)."
+    },
+    "variante_plus_facile": "Autorise un tir ouvert direct à la réception sans feinte obligatoire si le défenseur est à plus de deux mètres.",
+    "variante_plus_difficile": "Limite toute la possession à quatre passes et deux dribbles maximum par joueur.",
+    "progression": "Intègre la règle à cinq contre cinq sur tout le demi-terrain avec défense agressive sur les lignes de passe."
+  },
+  {
+    "id": "p17-e5",
+    "lesson_id": "p17",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : manipulation collective sous pression défensive",
+    "resume": "Enchaîner à cinq contre cinq triple menace, feintes sur sortie défensive et feintes de passe face à des défenseurs agressifs sur les lignes de passe.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq joueurs s'opposent en attaque placée (avec deux à cinq remplaçants qui tournent toutes les deux possessions). La défense joue très agressive sur les lignes de passe et sur les sorties défensives. Les attaquants disposent de seize secondes par possession pour créer un tir de qualité grâce aux feintes en triple menace et aux feintes de passe dans l'espacement à cinq.",
+    "deroulement": [
+      {
+        "etape": "Installation de la pression défensive",
+        "duree_min": 2,
+        "description": "Le coach demande aux défenseurs de contester chaque passe et de sortir fort sur chaque tireur pour provoquer des réactions exploitables."
+      },
+      {
+        "etape": "Séries de cinq possessions à contrainte",
+        "duree_min": 8,
+        "description": "Aucun porteur ne peut dribbler plus de trois fois ; l'attaque doit utiliser feintes de départ, feintes de tir ou feintes de passe pour dépasser ou fixer l'aide."
+      },
+      {
+        "etape": "Enchaînement avec deuxième action",
+        "duree_min": 6,
+        "description": "Si la première feinte ne libère pas de tir direct, la passe ressortie donne au receveur suivant la priorité d'attaquer la sortie défensive en retard."
+      }
+    ],
+    "consignes_coach": [
+      "« Défense agressive égale avantage pour celui qui feinte : gardez votre calme en triple menace ! »",
+      "« Si le défenseur est dans ta ligne de passe, fais un pas vers le panier avant de revenir recevoir ! »",
+      "« Dès que tu casses le premier rideau par une feinte de tir, utilise une feinte de passe dans la peinture pour figer l'aide ! »",
+      "« Zéro marcher au départ en dribble : balle au sol d'abord ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si l'action décisive (tir ou dernière passe) naît d'une feinte qui fait décoller ou glisser un défenseur ; +1 point supplémentaire si tous les partenaires gardent un espacement propre au moment de la finition. 2 points pour la défense à chaque interception, marcher provoqué ou violation des seize secondes. Manche en 14 points.",
+    "criteres_reussite": [
+      "Zéro marcher sifflé sur les départs en dribble en sortie de feinte sur la deuxième série.",
+      "Au moins trois paniers faciles dans la raquette ou dans les coins sont obtenus suite à une feinte de tir ou de passe.",
+      "Les aides défensives sont régulièrement fixées par le regard et les épaules du porteur."
+    ],
+    "erreurs_frequentes": [
+      "Se précipiter face à la pression défensive et perdre le ballon en dribbles inutiles.",
+      "Oublier de ressortir le ballon quand deux aides ferment la raquette après le débordement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, garde deux cinq fixes et inverse attaque et défense toutes les cinq possessions.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais entrer deux à trois remplaçants frais toutes les deux possessions."
+    },
+    "variante_plus_facile": "Accorde vingt-quatre secondes par possession au lieu de seize.",
+    "variante_plus_difficile": "Interdis tout écran porteur : tous les décalages doivent venir des démarquages, des feintes en triple menace et des coupes.",
+    "progression": "Transfère ces habitudes de manipulation et de propreté des appuis dans un match complet tout-terrain."
+  },
+  {
+    "id": "p17-e6",
+    "lesson_id": "p17",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : triple menace et feintes décisives en 5 contre 5",
+    "resume": "Valoriser en match réel tout-terrain la patience en triple menace, l'efficacité des feintes de départ, tir et passe, et la propreté des appuis sans marcher.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier (ou demi-terrain si besoin), deux équipes de cinq disputent deux périodes de huit minutes (rotations toutes les deux minutes si douze à quinze joueurs). En attaque placée, chaque joueur extérieur qui reçoit le ballon face à un défenseur à moins de deux mètres doit d'abord adopter une posture de triple menace avant de dribbler. Les remplaçants ou le coach valident les points bonus en direct.",
+    "deroulement": [
+      {
+        "etape": "Rappel des critères de match",
+        "duree_min": 2,
+        "description": "Présentation du barème valorisant les feintes efficaces et sanctionnant les dribbles réflexes et les marchers au départ."
+      },
+      {
+        "etape": "Première mi-temps avec contrainte triple menace",
+        "duree_min": 8,
+        "description": "Match en continu avec insistance sur la lecture d'une demi-seconde à la réception et le respect de l'espacement collectif."
+      },
+      {
+        "etape": "Deuxième mi-temps libre à haut tempo",
+        "duree_min": 8,
+        "description": "Les équipes enchaînent transition et jeu placé en conservant le bénéfice des bonus de feintes réussies."
+      },
+      {
+        "etape": "Bilan collectif de fin de match",
+        "duree_min": 2,
+        "description": "Comptage des marchers évités, des feintes ayant créé un tir ouvert et de l'espacement général."
+      }
+    ],
+    "consignes_coach": [
+      "« Reçois bas, pied de pivot fixe, lis le défenseur avant ton premier dribble ! »",
+      "« Si ton défenseur sprinte sur toi, feinte de tir lente puis départ explosif, balle au sol avant le pied ! »",
+      "« Dans la raquette, fais croire à la passe au bloc ou au coin avant de finir ! »",
+      "« Les quatre joueurs sans ballon : gardez les couloirs propres pendant que le porteur travaille ! »"
+    ],
+    "regles_et_score": "Décompte match officiel (2 points intérieur, 3 points derrière l'arc, 1 point par lancer franc) PLUS bonus thématiques : +2 points pour tout panier ou passe décisive déclenché directement après une feinte de départ, feinte de tir ou feinte de passe ayant déséquilibré un défenseur ; +1 point si l'équipe marque sans qu'aucun joueur n'ait posé de dribble réflexe en triple menace sur la possession. Chaque marcher au départ en dribble donne 1 point à l'adversaire.",
+    "criteres_reussite": [
+      "Moins de deux marchers au départ en dribble sur l'ensemble du match pour les deux équipes.",
+      "Au moins cinq paniers décisifs sont créés par une feinte de tir, de départ ou de passe.",
+      "L'espacement collectif reste propre autour du porteur pendant les séquences en triple menace."
+    ],
+    "erreurs_frequentes": [
+      "Abandonner la posture basse de triple menace lorsque la fatigue s'installe en deuxième mi-temps.",
+      "Forcer un tir contesté après une feinte alors que la passe côté faible est grande ouverte."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, prévois deux minutes de pause entre les deux mi-temps pour préserver la qualité des appuis.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais tourner par paires toutes les deux minutes et confie le comptage des feintes réussies aux joueurs en attente."
+    },
+    "variante_plus_facile": "Accorde trois secondes de tolérance sans défense sur le premier receveur pour installer la posture basse.",
+    "variante_plus_difficile": "Interdis à un même joueur de poser plus de quatre dribbles sur toute une possession en jeu placé.",
+    "progression": "Prépare le travail de changement de rythme en dribble et de step-back de la leçon suivante."
+  }
+]

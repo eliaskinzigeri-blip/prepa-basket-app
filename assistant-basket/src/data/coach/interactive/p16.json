@@ -1,0 +1,62 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe cet écran porteur sur l'aile droite entre 2 et 5, pendant que 1 reste en pointe et 3 et 4 occupent les coins. Selon la couverture choisie par D2 et D5 — ice, show, blitz, drop ou switch — exige de ton porteur une lecture en une demi-seconde."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur un ice, D2 verrouille l'épaule haute de 2 pour bloquer l'écran de 5 vers l'axe, tandis que D5 recule en drop. Demande à 2 d'attaquer la ligne de fond et à 5 de couper vers la raquette, pendant que 1, 3 et 4 gardent les appuis ouverts pour renverser."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En tête de raquette, si D2 et D5 sortent fort sur 2 en show haut ou en blitz, interdis-lui de foncer entre eux. Exige un dribble de recul pour ouvrir l'angle de passe vers 5 en short roll aux lancers francs, pendant que 1, 3 et 4 restent prêts à punir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que 5 reçoit en short roll dans la raquette, ton équipe joue un vrai quatre contre trois derrière D2 et D5. Surveille D4 : s'il monte freiner 5, demande à 5 de ressortir aussitôt vers 4 libre dans le coin droit, pendant que 2 s'écarte et 1 et 3 fixent D1 et D3."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes face à un switch : que 2 identifie tout de suite le duel favorable contre D5 au large. Ordonne à 1, 3 et 4 d'écarter D1, D3 et D4 en périphérie pour que 2 attaque les appuis lents de D5 ou serve 5 qui verrouille D2 dessous."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : voir 2 forcer le passage tête baissée entre D2 et D5 sur un show ou un blitz, sans angle de passe, pendant que 1, 3, 4 attendent figés. Depuis le banc, crie à 2 de reculer et à 5 de s'arrêter plus tôt en short roll derrière eux."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : entraîne les cinq joueurs à lire vite chaque couverture — ice, show, blitz, drop ou switch. Exige un dribble de recul face aux prises à deux pour trouver le short roll vers 5, des espaces tenus par 1, 3, 4, et l'attaque immédiate du switch."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "ice",
+      "situation": "Ton arrière tient la balle à l'aile droite et le pivot monte poser un écran vers le milieu, mais le défenseur oriente son corps en ice pour fermer l'axe. Depuis le banc, demande au porteur d'attaquer vers la ligne de fond et au pivot de couper vite vers la raquette."
+    },
+    {
+      "mot": "show",
+      "situation": "En tête de raquette, le grand défenseur adverse sort agressivement à hauteur de ton meneur en show pour ralentir son attaque. Rappelle au porteur de garder le contrôle de son dribble et de servir rapidement le pivot qui roule dans le dos de la sortie."
+    },
+    {
+      "mot": "blitz",
+      "situation": "À la sortie d'un écran sur l'aile gauche, les deux défenseurs fondent en blitz sur ton porteur pour fermer toute pénétration. Exige qu'il recule d'un pas au lieu de foncer dans le piège et qu'il libère aussitôt la balle vers le poseur ouvert dans l'axe."
+    },
+    {
+      "mot": "switch",
+      "situation": "Sur un écran porteur en haut de raquette, les deux défenseurs annoncent et exécutent un switch propre pour fermer l'accès. Demande à ton extérieur d'attaquer aussitôt les appuis lents du grand défenseur au large ou de fixer pour servir son pivot près du cercle."
+    },
+    {
+      "mot": "drop",
+      "situation": "En sortie d'écran en tête de raquette, le défenseur du poseur recule en drop près des lancers francs sans sortir sur le ballon. Indique à ton meneur de profiter de l'espace derrière l'écran pour prendre le tir ouvert ou attaquer en floater."
+    },
+    {
+      "mot": "short roll",
+      "situation": "Face à une sortie haute agressive sur l'écran porteur, ton pivot doit stopper sa course plus tôt en short roll au niveau des lancers francs. Demande au porteur de lui glisser la balle au milieu afin d'exploiter le quatre contre trois vers les coins."
+    },
+    {
+      "mot": "dribble de recul",
+      "situation": "Deux défenseurs sortent fort pour piéger ton porteur à neuf mètres du cercle en sortie d'écran. Exige qu'il pose un dribble de recul maîtrisé plutôt que de forcer entre eux, afin de retrouver l'espace et l'angle de passe vers son pivot."
+    }
+  ]
+}

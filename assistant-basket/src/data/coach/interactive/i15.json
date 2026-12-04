@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Demande à 1 de fixer au sommet pendant que 3 écarte dans le coin gauche pour libérer l'axe. 4 descend du coude droit poser l'écran pour 2 qui démarre du bloc bas droit. Exige le même pas intérieur de 2 pour piéger D2, puis fais-lui lire entre curl, fade et flare."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Observe le choix de D2 : il colle 2 dans le dos en trail pour couper le tir à trois points. 2 doit enrouler serré en curl autour de l'écran de 4 vers la raquette pendant que 3 tient l'aile gauche. 1 sert 2 en course pour lever un floater au-dessus de D4."
+    },
+    {
+      "type": "mecanique",
+      "texte": "À gauche, 1 tient la pointe pendant que 3 stabilise au sommet et que 4 pose l'écran. D2 glisse sous l'écran de 4 pour fermer la raquette devant 2. Interdis à 2 de forcer l'intérieur : fais-le freiner et reculer en fade vers l'arc gauche pour recevoir de 1 à trois points."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 attaque l'aile gauche et 3 fixe dans le coin droit pendant que D2 triche côté ballon. Fais monter 4 dans l'angle mort de D2 pour poser un écran de fuite sur 2. 2 sprinte en flare vers la pointe droite et 1 lui adresse une skip pass haute pour le tir."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 1, 3 et 4 occupent le côté gauche pour laisser de l'espace à droite. Exige de 2 un départ identique sans trahir sa coupe, puis la lecture des hanches de D2. Après sa fuite en flare, 2 réceptionne équilibré et déclenche vite."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : sur le flare, 2 glisse vers le ballon au lieu de s'écarter côté faible pendant que 3 et 4 figent à gauche. D2 reste alors entre 1 et 2 et ferme toute ligne de passe. Depuis le banc, crie à 2 de fuir large pour ouvrir la skip pass."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : exige toujours la même préparation de coupe pour piéger D2 et garder l'espace autour de 1, 3 et 4. Si D2 suit en trail, 2 coupe en curl ; s'il passe dessous, 2 recule en fade ; s'il triche côté ballon, 2 s'écarte vite en flare."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "curl",
+      "situation": "Ton ailier 2 remonte d'un écran de 4 à droite et tu vois D2 le chasser dans le dos pour couper le tir extérieur. Demande immédiatement à 2 d'enrouler serré autour du poseur vers le cœur de la raquette pendant que le porteur déclenche la passe en course."
+    },
+    {
+      "mot": "fade",
+      "situation": "Depuis le banc, tu observes D2 glisser sous l'écran de 4 à gauche pour verrouiller l'accès au cercle. Fais freiner 2 net sur ses appuis et reculer en équilibre derrière la ligne à trois points afin d'offrir une ligne de passe ouverte au meneur."
+    },
+    {
+      "mot": "flare",
+      "situation": "Le ballon est fixé sur l'aile gauche et D2 se tourne vers la balle en oubliant son angle mort. Envoie ton intérieur 4 poser un écran aveugle dans le dos de D2 pour libérer 2 vers l'aile opposée."
+    },
+    {
+      "mot": "skip pass",
+      "situation": "Toute la défense est aspirée côté fort à gauche alors que ton tireur vient de s'écarter côté opposé. Exige du porteur 1 qu'il lève les yeux et arme une passe tendue par-dessus les bras adverses pour sanctionner avant la rotation défensive."
+    },
+    {
+      "mot": "trail",
+      "situation": "Sur une sortie d'écran à gauche, D2 refuse de passer dessous et sprinte sur les talons de ton ailier. Fais aussitôt lire cet appui collé à ton joueur pour qu'il plonge vers le cercle au lieu de s'arrêter derrière l'arc."
+    },
+    {
+      "mot": "floater",
+      "situation": "Après son curl dans l'axe, ton attaquant 2 arrive dans la raquette face au pivot D4 resté bas en protection de cercle. Donne-lui la consigne de ne pas aller au choc et de lever tôt un tir en cloche par-dessus les bras du grand."
+    }
+  ]
+}

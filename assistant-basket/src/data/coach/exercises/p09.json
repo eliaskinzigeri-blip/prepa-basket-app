@@ -1,0 +1,257 @@
+[
+  {
+    "id": "p09-e1",
+    "lesson_id": "p09",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Timing du trio central : écran porteur, écran dans le dos et pop",
+    "resume": "Par groupes de trois sans opposition puis avec un mannequin ou défenseur passif, les joueurs calent le timing du Spain sans collision.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 9, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois plots : au sommet pour le 1, au coude droit pour le 5 et au coude gauche pour le 2, plus un plot dans la raquette représentant D5 en drop. Forme des trios qui passent à tour de rôle, les autres attendant derrière la ligne médiane. Le 5 monte poser l'écran porteur au 1, plonge vers le cercle en longeant le plot de D5, et le 2 attend que le 1 dépasse le 5 avant de se planter derrière le plot puis d'exploser en pop à 3 points. Tu annonces « lob » ou « pop » à la sortie.",
+    "deroulement": [
+      {"etape": "Démonstration au ralenti", "duree_min": 2, "description": "Montre les deux lignes parallèles : celle du rouleur qui plonge au cercle et celle du 2 qui bloque le dos du plot."},
+      {"etape": "Passage au trot puis à vitesse de match", "duree_min": 3, "description": "Les trios enchaînent quatre répétitions en changeant de rôle, en s'arrêtant net 1 seconde sur l'écran dans le dos."},
+      {"etape": "Annonce du coach entre lob, pop et short roll", "duree_min": 3, "description": "Tu annonces la lecture au dernier moment pour obliger le porteur à garder la tête haute et le dribble vivant."}
+    ],
+    "consignes_coach": [
+      "Troisième joueur : pars seulement quand le pied du porteur dépasse l'épaule du 5.",
+      "Plante tes deux appuis bien larges et immobiles derrière le plot, puis explose vers l'arc.",
+      "Rouleur : plonge franc dans l'axe avec les deux mains hautes pour recevoir le lob.",
+      "Porteur : ne dribble pas dans la raquette trop vite, laisse le temps à l'écran dos de se poser."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Aucune collision entre le rouleur et le troisième joueur sur 8 répétitions sur 10.",
+      "Le poseur de l'écran dos est immobile avant d'exploser vers la ligne à 3 points.",
+      "La passe (lob ou pop) part avant que le porteur arrive sous le cercle."
+    ],
+    "erreurs_frequentes": [
+      "Partir poser l'écran dos avant la sortie du porteur.",
+      "Bouger pendant l'écran dans le dos au lieu de planter ses appuis.",
+      "Rester dans la raquette après l'écran dos au lieu d'exploser à 3 points."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec un seul groupe de trois joueurs qui tournent entre porteur, rouleur et troisième joueur.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains avec deux ateliers de trois trios chacun."
+    },
+    "variante_plus_facile": "Supprime le dribble d'approche et fais démarrer le porteur directement au coude après une passe.",
+    "variante_plus_difficile": "Remplace le plot par un défenseur semi-actif qui recule en drop ou fait mine de sortir haut.",
+    "progression": "L'exercice suivant confronte le trio à deux défenseurs mobiles pour valider le blocage réel sur D5."
+  },
+  {
+    "id": "p09-e2",
+    "lesson_id": "p09",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 dans l'axe : piéger le défenseur en drop avec l'écran dos",
+    "resume": "Trois attaquants jouent le Spain pick and roll face à deux défenseurs (D1 et D5) pour obtenir soit la finition au cercle, soit le tir ouvert.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place le trio offensif (1 au sommet, 5 au coude droit, 2 près du coude gauche) face à deux défenseurs : D1 sur le ballon et D5 en couverture drop dans la raquette. Les autres joueurs attendent en colonnes derrière la ligne médiane. Le 1 attaque l'écran du 5 pendant que D5 recule pour protéger le cercle. Le 2 bloque D5 dans son dos puis s'écarte à 3 points. Tu donnes le signal de départ et comptes les points ; après deux actions, les attaquants passent en défense.",
+    "deroulement": [
+      {"etape": "Mise en place de la situation 3c2", "duree_min": 2, "description": "Explique à D5 de varier entre recul profond et sortie à mi-hauteur pour obliger une vraie lecture."},
+      {"etape": "Série avec côté fort à gauche puis à droite", "duree_min": 5, "description": "Chaque trio attaque quatre fois en alternant la sortie d'écran à gauche et à droite."},
+      {"etape": "Série chronométrée", "duree_min": 3, "description": "Les attaquants ont 7 secondes maximum pour déclencher et conclure l'action."}
+    ],
+    "consignes_coach": [
+      "Porteur : fixe D5 en dribblant vers le coude, ne force pas si D5 est encore devant toi.",
+      "Troisième joueur : vise exactement le dos de D5 dans son angle mort, puis explose à 3 points.",
+      "Si D5 arrive quand même à suivre le 5, punis tout de suite le tir ouvert sur le pop.",
+      "Défenseurs : D5, tente de contourner l'écran dos en communiquant avec D1."
+    ],
+    "regles_et_score": "Chaque trio joue 4 attaques de 8 secondes maximum. Panier au cercle sur lob au 5 après écran dans le dos réussi : 3 points. Tir ouvert à 3 points du 2 sur son pop : 3 points. Finition directe du porteur au cercle : 2 points. Faute offensive sur écran mobile ou passe perdue : -1 point. Stop défensif : 1 point. Le trio avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 6 écrans dans le dos sur 8 sont posés proprement sans faute offensive.",
+      "Le porteur lit l'ouverture entre le 5 au cercle et le 2 à 3 points sans forcer dans D5.",
+      "Aucun encombrement dans la raquette après l'écran dos."
+    ],
+    "erreurs_frequentes": [
+      "Le 2 pousse D5 dans le dos avec les bras au lieu de rester immobile.",
+      "Le 1 dribble trop bas sous le niveau des lancers francs avant que l'écran dos soit posé.",
+      "Le 5 roule trop lentement ou s'arrête loin du cercle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner cinq joueurs sur un seul atelier : deux défenseurs et trois attaquants.",
+      "plus_de_joueurs": "Ouvre les deux demi-terrains en parallèle avec deux groupes de cinq à sept joueurs."
+    },
+    "variante_plus_facile": "Demande à D5 de rester dans un cercle marqué sous les lancers francs jusqu'à ce que le porteur passe l'écran.",
+    "variante_plus_difficile": "Autorise D1 à passer sous ou sur l'écran librement et D5 à choisir entre drop et prise à deux.",
+    "progression": "L'exercice suivant ajoute le troisième défenseur (D2) pour travailler les lectures face au switch et au blitz."
+  },
+  {
+    "id": "p09-e3",
+    "lesson_id": "p09",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 Spain : lire drop, switch et short roll face aux trois défenseurs",
+    "resume": "À trois contre trois dans l'axe, l'attaque lit la couverture de D2 et D5 pour choisir entre lob au cercle, pop à 3 points, mismatch ou short roll.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 3c3 dans l'axe (1 au sommet, 5 au coude, 2 à l'opposé) face à trois défenseurs complets (D1, D5, D2). Les équipes suivantes attendent derrière la ligne médiane. Avant chaque séquence de trois actions, tu donnes en secret la consigne défensive aux trois défenseurs : couverture drop, switch sur l'écran dans le dos, ou blitz sur le porteur. L'attaque doit identifier la couverture en direct et choisir la bonne sortie sans aide extérieure.",
+    "deroulement": [
+      {"etape": "Rappel des trois réponses", "duree_min": 2, "description": "Montre les trois lectures : drop = lob ou pop, switch = ballon au mismatch intérieur, blitz = short roll du 5."},
+      {"etape": "Série avec couvertures imposées", "duree_min": 6, "description": "La défense applique successivement drop, switch puis blitz sur deux possessions chacun."},
+      {"etape": "Série avec couverture libre", "duree_min": 4, "description": "Les défenseurs choisissent leur couverture à voix haute ou en silence et l'attaque s'adapte."}
+    ],
+    "consignes_coach": [
+      "Lis D2 ! S'il suit le pop, lobe au 5 ; s'il aide sur le 5, passe au pop.",
+      "Si D2 et D5 échangent, 5 verrouille immédiatement le petit défenseur dans la raquette !",
+      "Si la défense piège le porteur haut, 5 s'arrête aux lancers francs en short roll pour servir 2.",
+      "Défenseurs : parlez fort dès que vous voyez l'écran dans le dos arriver."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'attaque identifie et punit correctement au moins 2 des 3 couvertures dès la première lecture.",
+      "Face au blitz, le 5 s'arrête en short roll entre la ligne des lancers francs et le cercle.",
+      "En cas de switch, le 5 fixe son petit défenseur et reçoit le ballon en moins de 3 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Le 5 plonge jusqu'à la ligne de fond malgré le blitz sur le porteur.",
+      "Le 1 tente un lob malgré un switch propre de D2 sur le rouleur.",
+      "Le 2 s'arrête sur la ligne à 3 points trop près du ballon au lieu d'offrir un angle large."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue avec un seul trio offensif et un seul trio défensif qui inversent les rôles toutes les 3 actions.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur les deux demi-terrains ou un format gagnant reste en 3c3."
+    },
+    "variante_plus_facile": "Annonce à voix haute la couverture défensive avant le départ pour que l'attaque anticipe le choix.",
+    "variante_plus_difficile": "Réduis la possession à 10 secondes pour accélérer la prise de décision après le screen.",
+    "progression": "L'exercice suivant ajoute un quatrième joueur dans le coin pour travailler le verrouillage de l'aide et le renversement."
+  },
+  {
+    "id": "p09-e4",
+    "lesson_id": "p09",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 Spain + 1 coin : punir l'aide côté faible ou verrouiller la raquette",
+    "resume": "En 4c4 (trio central plus un ailier ancré dans le coin), l'équipe punit l'aide du coin ou exploite l'espace ouvert sous le cercle.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 : trois attaquants jouent le Spain dans l'axe pendant que le quatrième attaquant reste ancré sur un plot dans le coin droit (ou gauche), face à quatre défenseurs. Un troisième groupe de quatre attend hors terrain et entre après chaque stop ou panier. Tu places un plot dans le coin : l'attaquant du coin n'a pas le droit de le quitter tant que le ballon est dans l'axe. Si D4 vient aider sur le rouleur, le porteur ou le 5 en short roll renverse vers le coin.",
+    "deroulement": [
+      {"etape": "Consigne du coin ancré", "duree_min": 2, "description": "Explique pourquoi le coin reste immobile derrière l'arc et montre les deux passes vers lui (porteur ou short roll)."},
+      {"etape": "Manche 1 : coin à droite", "duree_min": 5, "description": "Les équipes jouent à 10 points avec obligation de lancer l'attaque par le Spain pick and roll."},
+      {"etape": "Manche 2 : coin à gauche", "duree_min": 5, "description": "Change le coin côté opposé pour travailler la passe de renversement main faible et la rotation."}
+    ],
+    "consignes_coach": [
+      "Coin : reste collé à ton plot ! Tu empêches D4 d'aider sur le rouleur.",
+      "Si D4 met deux pieds dans la raquette, la passe vers le coin doit partir tout de suite !",
+      "Si D4 reste collé au coin, jouez le lob au 5 ou le pop du 2 dans l'axe dégagé.",
+      "À la réception dans le coin, tire ouvert ou attaque le close-out."
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier marqué directement après le Spain (lob au 5, pop du 2 ou renversement vers le coin ancré) : 3 points (ou 4 si tir à 3 points du coin ou du pop). Panier individuel sans avoir posé les deux écrans du Spain : 1 point. Violation si le joueur du coin quitte son plot avant la pénétration ou le renversement : ballon rendu. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Le joueur du coin garde sa position dans au moins 8 actions sur 10.",
+      "Lorsque D4 aide dans la raquette, le coin reçoit la passe ouverte dans les 2 secondes.",
+      "L'attaque produit au moins 60 % de tirs ouverts au cercle ou à 3 points."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur du coin monte vers l'aile pendant le pick and roll.",
+      "Le porteur ne voit pas l'aide qui vient du coin et lance le lob dans le trafic.",
+      "Le 5 en short roll garde la balle trop longtemps au lieu de renverser."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 (porteur, poseur d'écran dos/pivot en alternance, joueur au coin).",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions ou utilise deux demi-terrains."
+    },
+    "variante_plus_facile": "D4 a l'interdiction d'aider avant que le 5 ait dépassé les lancers francs.",
+    "variante_plus_difficile": "Autorise D4 à faire semblant d'aider (stunt) puis à revenir fort pour forcer une vraie lecture de tir ou d'attaque du close-out.",
+    "progression": "L'exercice suivant passe en 5c5 complet avec les deux coins tenus et le Spain lancé depuis le jeu collectif."
+  },
+  {
+    "id": "p09-e5",
+    "lesson_id": "p09",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 demi-terrain : Spain pick and roll et enchaînements",
+    "resume": "En 5c5 sur demi-terrain avec les deux coins ancrés, l'attaque déclenche le Spain après une passe de préparation et lit toute la défense.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des plots dans les deux coins pour le 3 et le 4. Une équipe ou des remplaçants tournent toutes les deux possessions. Chaque attaque démarre par un renversement de balle ou une entrée au sommet, puis les joueurs se placent pour lancer le Spain pick and roll. La défense choisit librement sa stratégie (drop, switch, blitz ou aide des coins) et communique à voix haute. Tu observes depuis le banc pour valider le timing et l'enchaînement si le premier avantage est contenu.",
+    "deroulement": [
+      {"etape": "Mise en place du 5c5", "duree_min": 2, "description": "Rappelle le rôle des 5 postes et comment les deux coins doivent réagir sur le close-out."},
+      {"etape": "Manche 1 : Spain obligatoire", "duree_min": 5, "description": "Chaque possession doit déclencher un Spain pick and roll avant de conclure dans les 16 secondes."},
+      {"etape": "Régulation défensive et offensive", "duree_min": 2, "description": "Tu montres comment exploiter un mismatch après switch ou relancer en drive si les coins sont contestés."},
+      {"etape": "Manche 2 : jeu libre après Spain", "duree_min": 5, "description": "Si le Spain ne crée pas de tir direct, l'équipe enchaîne aussitôt passe-et-coupe ou nouvelle percussion."}
+    ],
+    "consignes_coach": [
+      "Coins ancrés : ne bougez pas tant que l'écran dans le dos se pose !",
+      "Porteur : garde ton dribble vivant et lis dans l'ordre : cercle, lob, pop, coin.",
+      "Si la défense change, fixez tout de suite le mismatch dans la raquette !",
+      "Défenseurs : parlez tôt sur l'écran dans le dos et faites tourner les aides."
+    ],
+    "regles_et_score": "Possession de 16 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus thème : +1 point pour un panier marqué sur lob au 5, short roll ou pop à 3 points du 2 ; +1 point pour un panier issu d'une passe dans un des deux coins après aide ; +1 point si un mismatch créé par un switch est exploité en moins de 4 secondes. Malus : -1 point en cas d'écran mobile sifflé sur l'écran dans le dos. La première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Les deux coins maintiennent leur espacement jusqu'au déclenchement du tir ou du renversement.",
+      "Le porteur trouve la bonne sortie face à au moins deux couvertures défensives différentes.",
+      "Moins de deux fautes offensives ou collisions sur l'ensemble de la séance."
+    ],
+    "erreurs_frequentes": [
+      "Déclencher le Spain alors que les deux coins sont déjà en train de couper.",
+      "Ignorer le mismatch créé par le switch et continuer à dribbler au sommet.",
+      "Rester statique si la défense contient le premier temps du Spain."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec un seul coin ancré et les trois acteurs centraux.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les trois possessions ou place des joueurs en rotation dans les coins."
+    },
+    "variante_plus_facile": "Annonce la couverture défensive à l'oreille de la défense en début de manche pour aider l'attaque à reconnaître chaque schéma.",
+    "variante_plus_difficile": "Interdis à l'attaque de tirer sans avoir d'abord fixé l'aide ou attaqué le mismatch après le Spain.",
+    "progression": "Le dernier exercice intègre le Spain pick and roll dans un match tout terrain où l'équipe choisit le bon moment pour le déclencher."
+  },
+  {
+    "id": "p09-e6",
+    "lesson_id": "p09",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : déclencher et punir avec le Spain pick and roll",
+    "resume": "Match 5c5 tout terrain récompensant l'appel opportun du Spain pick and roll, la discipline des coins et la finition sur les trois lectures.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui entrent toutes les 2 à 3 minutes. Après la montée de balle, si aucune contre-attaque directe ne s'ouvre, l'équipe peut annoncer « Spain ! » ou « Stack ! » pour installer le Spain pick and roll dans l'axe avec les deux coins verrouillés. Un adjoint ou un remplaçant note les bonus obtenus au tableau. Tu régules la communication défensive et la qualité du timing offensif.",
+    "deroulement": [
+      {"etape": "Briefing du barème", "duree_min": 2, "description": "Rappelle le signal d'appel du Spain quand la défense est replacée et détaille les points bonus."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match 5c5 tout terrain : chaque équipe cherche à alterner jeu rapide et déclenchement propre du Spain."},
+      {"etape": "Ajustement mi-temps", "duree_min": 3, "description": "Analyse la couverture adverse utilisée contre le Spain (drop, switch ou blitz) et ajuste les priorités."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les équipes s'adaptent aux ajustements défensifs adverses pendant 6 minutes."},
+      {"etape": "Bilan final", "duree_min": 3, "description": "Compare l'efficacité offensive sur Spain et souligne les progrès sur la communication."}
+    ],
+    "consignes_coach": [
+      "Pas de contre-attaque ? Annoncez « Spain ! » haut et fort, coins ancrés !",
+      "Troisième joueur : attends que le porteur prenne l'écran avant de bloquer D5.",
+      "Défenseurs : parlez très tôt dès que vous entendez ou voyez le Stack se former.",
+      "Sur un tir pris, gardez l'équilibre du repli avec le tireur et le sommet."
+    ],
+    "regles_et_score": "Match 5c5 en deux mi-temps de 6 minutes avec possession de 24 secondes. Paniers comptés normalement (2 points ou 3 points). Bonus thème : +2 points pour tout panier marqué directement sur lob au rouleur, pop à 3 points ou short roll issu d'un Spain pick and roll bien synchronisé ; +1 point pour un panier ou tir ouvert dans un coin après aide sur le Spain ; +1 point défensif pour la défense si elle stoppe un Spain sans concéder de tir ouvert ni de mismatch puni. L'équipe totalisant le plus de points gagne.",
+    "criteres_reussite": [
+      "Chaque équipe déclenche proprement au moins 4 Spain pick and roll par mi-temps sur défense placée.",
+      "Aucun encombrement entre le rouleur et le troisième joueur sur les séquences jouées.",
+      "Les défenses communiquent et adaptent leur couverture au fil du match."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de verrouiller les coins au moment d'appeler le Spain en match.",
+      "Forcer le Spain alors qu'une contre-attaque facile à 2 contre 1 était ouverte.",
+      "Se précipiter sur l'écran dans le dos sous l'effet de la fatigue."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout terrain avec un seul coin verrouillé et le trio du Spain.",
+      "plus_de_joueurs": "Organise trois équipes de cinq qui tournent toutes les 3 minutes pendant que la troisième compte les bonus Spain."
+    },
+    "variante_plus_facile": "Autorise l'annonce préalable du système à mi-terrain et laisse 2 secondes de plus pour installer les cinq joueurs.",
+    "variante_plus_difficile": "Exige que les cinq joueurs enchaînent deux écrans (par exemple un écran porteur latéral puis le Spain central) si le premier est contenu.",
+    "progression": "Après ces systèmes collectifs d'attaque, la leçon suivante aborde la lecture des couvertures défensives du pick and roll."
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "id": "p06-e1",
+    "lesson_id": "p06",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Courses larges et 5 spots : installer le pace and space sans opposition",
+    "resume": "Par vagues de cinq, les joueurs sprintent depuis le rebond vers les cinq postes derrière l'arc avec un drag screen du suiveur.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise tout le terrain avec cinq plots placés au sommet, aux deux ailes et dans les deux coins derrière l'arc. Forme deux groupes de cinq joueurs sous le panier de départ, et place deux autres plots près des lignes de touche à hauteur de la ligne médiane. Au coup de sifflet, le 1 prend le rebond simulé et pousse le ballon dans l'axe, 2 et 3 contournent les plots de touche vers les coins, 4 file vers l'aile gauche et 5 arrive en suiveur. Chaque vague termine par un drag screen, une pénétration et un kick-out, puis revient en trottinant.",
+    "deroulement": [
+      {"etape": "Mise en place des repères", "duree_min": 2, "description": "Montre les 5 spots derrière l'arc et les plots de touche à contourner avant de rentrer."},
+      {"etape": "Vagues à vitesse modérée", "duree_min": 4, "description": "Chaque groupe traverse le terrain en 6 secondes, pose le drag screen et finit au cercle ou sur kick-out."},
+      {"etape": "Enchaînement avec deuxième action", "duree_min": 4, "description": "Même course rapide, mais après le premier tir raté ou ressorti, l'équipe enchaîne passe, coupe au cercle et fill."}
+    ],
+    "consignes_coach": [
+      "Passez à l'extérieur des plots de touche : jamais vers le milieu devant le porteur.",
+      "Le 1 pousse la balle en 3 à 4 dribbles longs dans l'axe central.",
+      "Suiveur : arrive sans freiner et pose le drag screen dans l'axe.",
+      "À la réception dans le coin, fléchis et tire en rythme."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'équipe atteint les 5 spots derrière l'arc en moins de 5 secondes après le départ.",
+      "Aucun extérieur ne coupe dans l'axe devant le porteur sur 8 passages sur 10.",
+      "La raquette reste vide au moment du drag screen."
+    ],
+    "erreurs_frequentes": [
+      "Les ailiers coupent vers le centre avant la ligne médiane.",
+      "Le suiveur s'arrête trop tôt et ne touche pas l'axe du porteur.",
+      "Les receveurs dans les coins restent debout sans préparer leurs appuis."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille par vagues de quatre en 4-out sans le coin opposé, avec un seul groupe qui alterne montée et retour.",
+      "plus_de_joueurs": "Fais trois vagues de cinq en rotation continue : dès qu'une vague arrive à mi-terrain, la suivante démarre."
+    },
+    "variante_plus_facile": "Démarre à hauteur de la ligne médiane pour réduire la distance et fixer les courses dans les coins.",
+    "variante_plus_difficile": "Ajoute un ballon de retour immédiat après le tir pour enchaîner deux transitions aller-retour sans pause.",
+    "progression": "L'exercice suivant garde le même placement 5-out mais ajoute une lecture face à deux défenseurs sur close-out."
+  },
+  {
+    "id": "p06-e2",
+    "lesson_id": "p06",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 en rythme : punir la sortie défensive en close-out",
+    "resume": "Trois attaquants espacés derrière l'arc attaquent deux défenseurs en retard pour lire entre tir ouvert, attaque du pied avancé et kick-out.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois plots au sommet, à l'aile droite et dans le coin droit. Trois attaquants démarrent derrière la ligne médiane face à deux défenseurs placés dans la raquette. Les autres joueurs attendent en colonne derrière la ligne de fond avec un ballon pour la relance suivante. Tu donnes le départ en passant au sommet : le porteur attaque tout de suite la raquette ouverte pour fixer un défenseur, puis ressort vers l'aile ou le coin. Le receveur lit le close-out pour tirer ou attaquer le pied avancé. Rotation toutes les deux actions.",
+    "deroulement": [
+      {"etape": "Explication et démonstration", "duree_min": 2, "description": "Montre les deux réponses sur close-out : tir si le défenseur freine loin, drive sur son pied avancé s'il arrive lancé."},
+      {"etape": "Série droite et gauche", "duree_min": 5, "description": "Les trios enchaînent les vagues en alternant le côté fort à droite puis à gauche."},
+      {"etape": "Défi chronométré", "duree_min": 3, "description": "Les trios disposent de 6 secondes pour marquer après le passage de la ligne médiane."}
+    ],
+    "consignes_coach": [
+      "Garde les couloirs écartés : collez l'arc, n'entrez pas dans la peinture avant la passe.",
+      "Défenseur loin égal tir immédiat ; défenseur lancé égal attaque du pied avancé.",
+      "Si tu passes, coupe au cercle ou écarte-toi pour garder deux options.",
+      "Défenseurs : sprintez fort en close-out pour forcer une vraie lecture."
+    ],
+    "regles_et_score": "Chaque attaque dure au plus 6 secondes et comporte maximum 2 passes. Panier au cercle ou tir ouvert à 3 points après lecture propre : 2 points. Tir contesté ou pris à mi-distance en reculant : 0 point. Si la défense stoppe sans faute, les défenseurs marquent 1 point. Le premier trio à 10 points gagne la rotation.",
+    "criteres_reussite": [
+      "Au moins 7 tirs sur 10 sont pris soit au cercle, soit ouverts derrière l'arc.",
+      "Le receveur décide en moins d'une seconde à la réception du kick-out.",
+      "Aucune coupe inutile ne vient fermer la raquette devant le porteur."
+    ],
+    "erreurs_frequentes": [
+      "Recevoir le ballon en regardant ses pieds au lieu de lire le défenseur qui arrive.",
+      "Prendre un tir à mi-distance après un dribble alors que le cercle est libre.",
+      "Rester immobile au sommet sans offrir d'angle de passe de sécurité."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c1 sur un demi-terrain entre sommet et coin, avec un attaquant et un défenseur en attente.",
+      "plus_de_joueurs": "Ouvre les deux demi-terrains simultanément avec un groupe de cinq par moitié de terrain."
+    },
+    "variante_plus_facile": "Les deux défenseurs démarrent sous le panier pour donner davantage de temps à la première pénétration.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur qui part de la ligne médiane en poursuite avec deux secondes de retard.",
+    "progression": "L'exercice suivant passe sur demi-terrain avec quatre attaquants et le mécanisme complet de coupe et fill."
+  },
+  {
+    "id": "p06-e3",
+    "lesson_id": "p06",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4-out continu : passe, coupe au cercle et fill synchronisé",
+    "resume": "Quatre attaquants face à trois puis quatre défenseurs enchaînent passe, coupe au cercle et remplacement des spots sans bloquer la raquette.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec quatre plots disposés sur le périmètre : deux couloirs hauts et deux coins. Un groupe de quatre attaquants affronte d'abord trois défenseurs, puis quatre défenseurs, pendant qu'un troisième groupe attend derrière la ligne de fond pour entrer à chaque stop ou panier. Tu te places au milieu du terrain avec un chronomètre visuel. Au signal, l'attaque joue en 4-out : chaque passe est suivie d'une coupe au cercle, pendant que les trois autres glissent en fill vers les plots libres jusqu'à obtenir une pénétration ou un tir ouvert.",
+    "deroulement": [
+      {"etape": "Mise en rythme en 4c0 puis 4c3", "duree_min": 4, "description": "Valide trois séquences de passe-coupe-fill sans défense, puis ajoute trois défenseurs pour ouvrir un premier décalage."},
+      {"etape": "Séquence en 4c4 avec contrainte", "duree_min": 6, "description": "L'attaque doit réussir au moins deux cycles de passe-coupe-fill ou une pénétration suivie d'un kick-out avant de tirer."},
+      {"etape": "Correction ciblée", "duree_min": 2, "description": "Fais rejouer au ralenti une action où deux joueurs se sont retrouvés au même spot."}
+    ],
+    "consignes_coach": [
+      "Dès que la balle quitte tes mains, coupe fort vers le cercle, mains prêtes.",
+      "Les trois autres : glissez immédiatement d'un spot pour remplir l'espace vide.",
+      "Si ton défenseur passe derrière toi sur la coupe, demande la balle tout de suite.",
+      "Si la passe ne vient pas, ressors vers le coin opposé sans rester dans la peinture."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "La peinture est toujours libérée en moins de 2 secondes après chaque coupe.",
+      "Les 4 plots du périmètre sont occupés de manière équilibrée tout au long de la possession.",
+      "Au moins 6 possessions sur 8 débouchent sur un lay-up ou un tir à 3 points ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Le passeur regarde sa passe au lieu de couper au panier.",
+      "Le coupeur s'arrête au milieu de la raquette au lieu de sortir à l'opposé.",
+      "Deux joueurs sans ballon remplissent le même spot et se collent."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec trois plots (sommet et deux ailes) en gardant la même règle de coupe et fill.",
+      "plus_de_joueurs": "Organise trois équipes de quatre sur un demi-terrain (gagnant reste) ou deux demi-terrains en parallèle."
+    },
+    "variante_plus_facile": "Annonce « coupe » et « glisse » à voix haute sur les deux premières passes pour synchroniser le groupe.",
+    "variante_plus_difficile": "Interdis tout dribble sur les deux premières passes pour forcer le démarquage par la coupe et le fill.",
+    "progression": "L'exercice suivant réunit les cinq joueurs avec le drag screen de transition enchaîné en 5-out."
+  },
+  {
+    "id": "p06-e4",
+    "lesson_id": "p06",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 pace and space : 7 secondes après le drag screen",
+    "resume": "En 4c4 avec relance rapide depuis la ligne de fond, l'équipe attaque sur drag screen puis punit en 5-out dans une raquette vide.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise tout le terrain ou les trois quarts du terrain en 4c4 (1, 2, 3 et 5) avec une équipe en attente sous l'un des paniers. Tu lances la possession par une passe de relance au 1 après un panier encaissé simulé. Les défenseurs démarrent à hauteur des lancers francs pour simuler un léger repli. 2 et 3 sprintent large vers les coins pendant que 5 arrive en suiveur pour poser le drag screen. L'équipe qui défend devient attaquante après deux stops ou un panier encaissé, et l'équipe en attente prend sa place.",
+    "deroulement": [
+      {"etape": "Mise en place du rythme", "duree_min": 3, "description": "Rappelle la règle des 7 secondes et montre l'angle du drag screen posé sans freiner le porteur."},
+      {"etape": "Manche 1 : prime à la vitesse", "duree_min": 5, "description": "Chaque équipe joue des séquences aller-retour avec décompte à haute voix des 8 secondes."},
+      {"etape": "Manche 2 : lecture et kick-out", "duree_min": 6, "description": "Si le drag screen ne donne rien, l'équipe enchaîne automatiquement coupe, fill et ressortie à 3 points."}
+    ],
+    "consignes_coach": [
+      "Pousse la balle avant que les quatre défenseurs aient mis un pied dans la peinture.",
+      "Coins occupés avant que le porteur franchisse la ligne à 3 points !",
+      "Poseur d'écran : roule fort si ton défenseur aide, écarte-toi s'il reste bas.",
+      "Sur le tir, deux joueurs rentrent au rebond offensif, un recule déjà en sécurité."
+    ],
+    "regles_et_score": "Chaque possession dure maximum 12 secondes. Panier marqué dans les 7 premières secondes après la relance : 3 points (ou 4 si à 3 points). Panier après kick-out à 3 points avec raquette vide : +1 point bonus. Tir contesté à mi-distance avant toute passe ou pénétration : 0 point et perte de balle. Un stop défensif vaut 1 point. La première équipe à 15 points remporte la manche.",
+    "criteres_reussite": [
+      "Au moins 60 % des attaques déclenchent le premier avantage dans les 7 premières secondes.",
+      "Les deux coins sont occupés à l'arrivée du porteur à 3 points.",
+      "Le repli défensif empêche toute contre-attaque facile sur tir manqué."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur attend que le suiveur arrive avant de traverser la ligne médiane.",
+      "Le poseur d'écran reste statique sur la ligne à 3 points après son écran.",
+      "Tous les attaquants sautent au rebond offensif et concèdent une contre-attaque."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 (meneur, ailier dans le coin, suiveur) sur trois quarts de terrain avec un plot dans l'autre coin.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre en continu sur tout le terrain : l'équipe qui marque ou récupère attaque l'autre panier."
+    },
+    "variante_plus_facile": "Laisse les défenseurs toucher la ligne de fond avant de replier pour donner plus de marge à la relance.",
+    "variante_plus_difficile": "Impose le passage en transition même après un panier marqué et ajoute un cinquième défenseur.",
+    "progression": "L'exercice suivant passe en 5c5 complet avec contrainte de raquette ouverte et d'alternance 5-out."
+  },
+  {
+    "id": "p06-e5",
+    "lesson_id": "p06",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 open post : interdiction de stationner dans la peinture",
+    "resume": "En 5c5 sur demi-terrain, les cinq joueurs occupent l'arc et la raquette reste interdite plus de 2 secondes sauf pour couper ou finir.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des équipes en chasubles et d'éventuels remplaçants sur le banc qui entrent toutes les deux possessions. Les cinq attaquants démarrent sur les cinq plots derrière la ligne à 3 points. Tu arbitres la règle de la raquette ouverte depuis la ligne de touche : aucun attaquant sans ballon n'a le droit de rester plus de 2 secondes dans la peinture, et chaque passe au périmètre oblige à couper ou à remplacer. La défense joue en individuel avec aides et rotations.",
+    "deroulement": [
+      {"etape": "Rappel des règles d'espace", "duree_min": 2, "description": "Rappelle la limite des 2 secondes dans la raquette et le rôle des cinq postes derrière l'arc."},
+      {"etape": "Manche 1 : focus espacement et coupes", "duree_min": 5, "description": "Les équipes jouent avec 18 secondes par possession et comptage à voix haute de la raquette."},
+      {"etape": "Régulation tactique", "duree_min": 2, "description": "Tu montres où sont les aides défensives et comment trouver le kick-out opposé."},
+      {"etape": "Manche 2 : liberté de lecture", "duree_min": 5, "description": "Les mêmes règles s'appliquent en ajoutant l'écran porteur ou le main-à-main si la défense ferme."}
+    ],
+    "consignes_coach": [
+      "Cinq derrière l'arc : videz la raquette pour laisser le 1c1 exister.",
+      "Si tu passes, coupe fort ; si ton partenaire pénètre, tiens ton coin.",
+      "Kick-out tendu à hauteur de poitrine dès que le deuxième défenseur aide.",
+      "Défenseurs : aidez sur la pénétration puis sprintez en close-out sur la ressortie."
+    ],
+    "regles_et_score": "Possession de 18 secondes maximum. Stationner plus de 2 secondes dans la raquette sans couper ni finir annule la possession et donne 1 point à la défense. Panier normal : 2 points (3 points derrière l'arc). Bonus de +1 point si le panier fait suite à une pénétration suivie d'un kick-out ou d'une coupe après passe. La première équipe à 14 points gagne la manche.",
+    "criteres_reussite": [
+      "Moins de 2 violations d'encombrement de raquette par manche.",
+      "Au moins 50 % des tirs proviennent soit d'une finition au cercle, soit d'un tir ouvert après kick-out.",
+      "Chaque passe au périmètre déclenche une coupe ou un mouvement coordonné sans pause."
+    ],
+    "erreurs_frequentes": [
+      "Deux joueurs coupent dans la raquette au même moment.",
+      "Le porteur garde la balle plus de 3 secondes sans attaquer ni passer.",
+      "Les tireurs dans les coins remontent vers l'aile pendant la pénétration et se rapprochent de la défense."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les quatre plots hauts et coins, en conservant exactement la règle de raquette vide.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les trois possessions ou place des joueurs en rotation à chaque pause."
+    },
+    "variante_plus_facile": "Autorise un joueur à rester dans le dunker spot (4-out/1-in) si l'équipe n'a pas cinq shooteurs fiables.",
+    "variante_plus_difficile": "Interdis tout tir pris après plus de 3 dribbles sur place : attaque ou passe immédiatement.",
+    "progression": "Le dernier exercice transpose le pace and space et le 5-out dans un vrai match tout terrain avec bonus."
+  },
+  {
+    "id": "p06-e6",
+    "lesson_id": "p06",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : pace and space tout terrain en 5c5",
+    "resume": "Match 5c5 tout terrain récompensant la transition rapide en moins de 8 secondes, les tirs à 3 points sur kick-out et le repli.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les 2 minutes. Un joueur hors terrain ou un adjoint chronomètre les 8 premières secondes de chaque possession et note les points bonus sur le tableau. Le match se joue sur deux mi-temps de 6 minutes avec remise en jeu rapide obligatoire après panier encaissé. Tu restes au milieu du banc pour réguler les couloirs de course, le drag screen et la discipline du repli défensif.",
+    "deroulement": [
+      {"etape": "Briefing du barème", "duree_min": 2, "description": "Explique les bonus vitesse, kick-out et repli défensif avant l'entre-deux."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match continu tout terrain avec remise en jeu rapide et annonce des 8 secondes."},
+      {"etape": "Pause coaching", "duree_min": 3, "description": "Analyse deux séquences clés : écartement en transition et qualité des ressorties."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les équipes ajustent leur espacement et leur repli pour creuser l'écart au score."},
+      {"etape": "Débriefing collectif", "duree_min": 3, "description": "Fais le point sur les indicateurs de match et désigne les actions modèles."}
+    ],
+    "consignes_coach": [
+      "Sprintez large dès que le ballon change de main : ouvrez les coins avant le porteur !",
+      "Si la transition est freinée, passez sans temps mort au 5-out : passe, coupe, fill.",
+      "Lisez le close-out à la réception : tirez ouvert ou attaquez le pied avancé.",
+      "Un joueur au rebond, un en sécurité : ne donnez aucun panier gratuit derrière."
+    ],
+    "regles_et_score": "Match 5c5 avec possession de 20 secondes et remise en jeu rapide après panier encaissé. Panier à 2 points ou 3 points selon les règles habituelles. Bonus thème : +1 point pour un panier marqué dans les 8 premières secondes avec les couloirs larges ; +1 point pour un tir ouvert à 3 points consécutif à un kick-out ; +1 point pour l'équipe qui bloque deux transitions adverses consécutives grâce au repli. Malus : -1 point si deux attaquants coupent dans l'axe et ferment la raquette en transition. L'équipe totalisant le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 50 % des possessions attaquent la raquette ou obtiennent un tir ouvert dans les 8 premières secondes.",
+      "Les tirs à 3 points proviennent majoritairement de kick-out en rythme plutôt que de tirs forcés.",
+      "L'équipe concède moins de 3 paniers faciles en contre-attaque sur tout le match."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs ralentissent après un panier encaissé au lieu de relancer tout de suite.",
+      "En fatigue de fin de manche, les extérieurs se rapprochent du porteur.",
+      "L'équipe force des tirs rapides mal équilibrés au lieu de jouer le 5-out."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout terrain avec les mêmes bonus de vitesse, de kick-out et de repli.",
+      "plus_de_joueurs": "Organise trois équipes de cinq : deux jouent des séquences de 3 minutes pendant que la troisième compte les bonus et entre ensuite."
+    },
+    "variante_plus_facile": "Passe à 10 secondes pour obtenir le bonus de transition et supprime le malus sur la raquette fermée.",
+    "variante_plus_difficile": "Réduis la possession totale à 16 secondes et exige un panier ou un tir ouvert après kick-out sur deux possessions sur trois.",
+    "progression": "Ce match valide la maîtrise du pace and space avant d'aborder l'attaque en Dribble-Drive Motion dans la leçon suivante."
+  }
+]

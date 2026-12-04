@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Regarde la mise en place du système Princeton : le 1 et le 2 occupent les deux couloirs hauts, le 5 s'installe à l'elbow droit, le 3 à l'aile droite et le 4 dans le coin gauche. Le 1 amorce la série par une passe slot-to-slot tendue vers le 2 pour fixer D1 et D2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 reçoit la balle en haut et transmet aussitôt au 3 à l'aile droite, sans poser de dribble inutile. Sans perdre une seconde, demande au 5 de monter de l'elbow poser un back-screen dans le dos de D2 pendant que le 1 et le 4 maintiennent l'espace côté opposé."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 3 garde son dribble intact face à D3 et lit toute la défense. Dès que D2 heurte le back-screen du 5, le 2 plonge droit vers le cercle pour recevoir une passe à rebond, tandis que le 5 glisse vers la peinture et que le 1 et le 4 restent prêts à l'opposé."
+    },
+    {
+      "type": "role",
+      "texte": "Si D5 ferme la coupe au cercle, le 5 reprend la balle à l'elbow et vient en DHO vers le 2 au sommet. Demande au 2 de lire D2 : s'il passe au-dessus, un curl vers la raquette ; s'il passe dessous, un flare vers la pointe gauche, pendant que le 1, le 3 et le 4 écartent le terrain."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 dribble inutilement à la réception au lieu de passer au 3 et de couper sans ballon. Il bloque la mécanique d'équipe et permet à D2 et D5 de fermer la raquette. Depuis le banc, exige zéro dribble à la réception et un jeu immédiat de passes et coupes."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe dans le Princeton : limite les dribbles, fais fixer les défenseurs avant chaque coupe et apprends à tes joueurs à lire l'écran à l'elbow. Le 5 et le 2 enchaînent ainsi back-screen au cercle, curl serré ou flare derrière l'arc avec tout le terrain écarté."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "elbow",
+      "situation": "Pour lancer la série Chin sur demi-terrain, ton pivot s'installe exactement à l'elbow droit, prêt à distribuer le jeu avec une vue complète de la raquette et des ailes. Demande-lui de garder la balle haute et de sanctionner par une passe au cercle dès qu'un défenseur extérieur sur-joue la ligne de passe."
+    },
+    {
+      "mot": "slot-to-slot",
+      "situation": "Tes deux extérieurs hauts sont placés dans les couloirs dans le prolongement des angles de la raquette. Demande au meneur une passe slot-to-slot tendue vers son partenaire pour déplacer la défense d'un demi-mètre et déclencher immédiatement la passe à l'aile."
+    },
+    {
+      "mot": "back-screen",
+      "situation": "Le joueur de pointe vient de passer à l'ailier et son défenseur reste collé devant lui en haut de la raquette. Fais monter ton pivot pour poser un back-screen juste dans le dos de ce défenseur afin de libérer une coupe directe vers le cercle."
+    },
+    {
+      "mot": "flare",
+      "situation": "L'arrière est en haut de la raquette pendant que la balle est à l'aile gauche. Demande au pivot de poser un écran côté extérieur pour ouvrir un flare vers l'aile droite et offrir un tir ouvert derrière la ligne à trois points."
+    },
+    {
+      "mot": "DHO",
+      "situation": "La défense recule dans la raquette et ferme toutes les coupes vers le panier. Demande à ton pivot de recevoir à l'angle de la raquette et de dribbler droit vers l'ailier pour un DHO qui libère un tir rapide ou une attaque du cercle."
+    },
+    {
+      "mot": "curl",
+      "situation": "Un extérieur utilise l'écran du pivot en haut de la raquette pour ressortir au tir, mais son défenseur le colle dans le dos par-dessus l'écran. Exige de l'attaquant un curl serré autour de l'épaule du pivot pour plonger seul vers le panier."
+    }
+  ]
+}

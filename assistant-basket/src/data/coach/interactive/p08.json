@@ -1,0 +1,62 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Le Read & React repose sur des layers simples qui guident tes cinq joueurs sans ballon. En couche 1, appelée Pass & Cut, le 1 passe au 2 à l'aile droite puis coupe au cercle pendant que le 3 et le 4 assurent le fill and replace."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En couche 2, tu fais ancrer le 5 au poste bas droit face à D5. Dès que le 2 lui passe le ballon depuis l'aile droite, le 2 déclenche un Laker cut très serré devant D2 vers le cercle, pendant que le 1, le 3 et le 4 gardent l'écartement."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En couche 3, D2 ferme la ligne de passe du 2 à l'aile droite. Demande au 3 de pousser un dribble-at droit vers le 2 depuis le sommet : c'est le signal pour que le 2 plonge immédiatement dans le dos de D2 pendant que 1, 4 et 5 tiennent leurs espaces."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En couche 4, le 5 pénètre depuis l'aile droite vers la raquette. Les quatre attaquants sans ballon tournent aussitôt ensemble en circle movement : le 2 effectue un lift du coin vers l'aile droite, le 3 glisse à l'aile gauche et le 4 descend au coin gauche."
+    },
+    {
+      "type": "role",
+      "texte": "Quand le 2 arrive appuis équilibrés à l'aile droite sur son lift face à D2 en retard, donne-lui le feu vert pour tirer ouvert. Si D2 conteste, il passe vite au 3 à l'aile gauche et enchaîne aussitôt en Pass & Cut pendant que 1, 4 et 5 réagissent."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 reste planté dans le coin droit pendant que le 5 attaque le cercle. Il oublie le circle movement et reste caché derrière D2 sans aucune ligne de passe. Depuis le banc, crie aussitôt de remonter vers l'aile à l'unisson."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe sur les layers Read & React : Pass & Cut avec fill and replace, Laker cut après chaque passe intérieure au poste, dribble-at égal coupe arrière immédiate, et circle movement synchrone des quatre sans ballon sur chaque pénétration."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "layers",
+      "situation": "Ton équipe utilise un jeu libre construit par layers apprises progressivement à l'entraînement. Sans avoir besoin d'appeler un système depuis le banc, tes cinq joueurs réagissent ensemble : passe égale coupe, dribble vers un partenaire égale coupe arrière, pénétration égale rotation."
+    },
+    {
+      "mot": "Pass & Cut",
+      "situation": "Le meneur transmet la balle en haut vers l'aile droite. Avec la règle du Pass & Cut, exige qu'il ne reste jamais spectateur et qu'il coupe aussitôt à pleine vitesse devant son défenseur vers le cercle."
+    },
+    {
+      "mot": "fill and replace",
+      "situation": "Dès que le meneur passe à l'aile droite et coupe vers le panier, un poste extérieur se libère. Tes autres joueurs doivent aussitôt exécuter le fill and replace en glissant vers les emplacements vacants pour garder cinq espaces équilibrés."
+    },
+    {
+      "mot": "Laker cut",
+      "situation": "L'ailier passe la balle au poste bas devant lui et veut attaquer son défenseur surpris. Demande-lui de déclencher aussitôt un Laker cut très serré devant ou derrière le pivot pour recevoir la remise face au cercle."
+    },
+    {
+      "mot": "dribble-at",
+      "situation": "La défense sur-joue et ferme la ligne de passe à l'aile. Fais pousser un dribble-at du porteur droit vers cet ailier pour déclencher automatiquement la coupe dans le dos du défenseur vers le panier."
+    },
+    {
+      "mot": "circle movement",
+      "situation": "Dès qu'un joueur perce vers la raquette, les quatre partenaires sans ballon ne doivent jamais rester figés. Exige un circle movement synchronisé autour du périmètre dans le sens de la pénétration pour ouvrir des angles de passe nets."
+    },
+    {
+      "mot": "lift",
+      "situation": "Un joueur attaque en dribble près de la ligne de fond et son coéquipier du coin risque de se cacher derrière le panneau ou le défenseur d'aide. Fais-lui effectuer un lift rapide du coin vers l'aile pour offrir une cible de passe propre."
+    }
+  ]
+}

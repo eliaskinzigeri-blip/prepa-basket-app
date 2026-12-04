@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Regarde la mise en place du Triangle : le 1 passe au 2 à l'aile droite puis file aussitôt dans le coin droit. Avec le 5 au poste bas droit, ces trois joueurs forment le sideline triangle côté fort, tandis que le 3 et le 4 s'équilibrent sur le weak side."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Exige un espacement strict de cinq mètres entre le 2 à l'aile, le 1 dans le coin et le 5 au bloc droit, côté fort. Le 2 fixe D2 en triple menace puis descend le ballon au 5 au poste bas, pendant que le 3 et le 4 surveillent D3 et D4 à l'opposé."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que le 5 reçoit dos au panier face à D5, fais déclencher un split cut devant lui entre tes deux extérieurs côté ballon. Le 2 descend poser l'écran sur D1 pendant que le 1 remonte vers l'aile droite, tandis que le 3 et le 4 écartent le côté opposé."
+    },
+    {
+      "type": "role",
+      "texte": "Demande à ton équipe de lire les aides autour du 5 : si D1 et D2 changent sur le split cut, le 2 fait un slip sec vers le cercle pour recevoir. Si D3 ou D4 rentrent depuis le weak side, le 5 punit aussitôt par une passe transversale vers le 3."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 reste figé tout près du 5 après l'entrée de balle au poste bas. Il détruit l'espacement et offre à D2 une prise à deux gratuite avec D5. Depuis le banc, crie au 2 d'enchaîner sa coupe et aux autres de garder leurs cinq mètres."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe dans le Triangle : installe proprement le sideline triangle côté fort, enchaîne aussitôt split cut ou slip dès l'entrée de balle au 5 au poste bas, et garde toujours le 3 et le 4 prêts sur le weak side pour une passe transversale."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "sideline triangle",
+      "situation": "Sur demi-terrain, fais passer ton meneur à l'ailier droit puis fais-le filer dans le coin pendant que le pivot s'ancre au poste bas droit. En formant ce sideline triangle à cinq mètres les uns des autres, tes trois joueurs empêchent la défense d'aider facilement sur l'entrée au poste."
+    },
+    {
+      "mot": "côté fort",
+      "situation": "Dès que le ballon arrive à l'aile droite avec un partenaire dans le coin et le pivot au bloc bas, tout ce secteur devient le côté fort. Profite de l'attention des cinq défenseurs sur cette moitié pour préparer soit le jeu à deux, soit le renversement à l'opposé."
+    },
+    {
+      "mot": "split cut",
+      "situation": "Ton pivot vient de recevoir dos au panier au poste bas droit. Au lieu de laisser tes deux extérieurs statiques, demande au passeur de descendre poser un écran pour celui du coin afin d'exécuter un split cut devant le poste et de créer un décalage derrière l'arc."
+    },
+    {
+      "mot": "slip",
+      "situation": "Tes deux extérieurs amorcent l'écran croisé côté fort, mais les défenseurs annoncent très tôt le changement pour bloquer le tireur. Demande au poseur de ne pas attendre le contact et d'exécuter un slip immédiat vers le cercle pour recevoir la passe du pivot."
+    },
+    {
+      "mot": "weak side",
+      "situation": "Le ballon est au poste bas à droite tandis que deux de tes joueurs patientent à l'opposé, côté weak side. Si leurs défenseurs plongent dans la raquette pour aider sur le pivot, exige que tes joueurs côté faible restent bien écartés et prêts à sanctionner à trois points."
+    },
+    {
+      "mot": "passe transversale",
+      "situation": "Ton côté fort monopolise la défense dans et autour de la raquette, laissant un tireur complètement seul à l'opposé. Apprends à ton pivot à lever la tête et à délivrer une passe transversale tendue par-dessus la peinture pour offrir un tir ouvert."
+    }
+  ]
+}

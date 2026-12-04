@@ -1,0 +1,390 @@
+[
+  {
+    "id": "i25-e1",
+    "lesson_id": "i25",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Mise en place rapide en Box et synchronisation à cinq",
+    "resume": "L'équipe apprend à rejoindre ses repères après un temps mort en moins de cinq secondes et à déclencher le système ensemble.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 5,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "tableau_tactique",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, place quatre plots aux repères du carré Box (deux coudes et deux blocs bas) et un plot en touche au niveau de la ligne des lancers francs. Forme deux équipes de cinq joueurs : une équipe passe sur le terrain pendant que l'autre observe depuis la ligne de fond et chronomètre la mise en place. Chaque groupe enchaîne trois répétitions puis échange avec les observateurs, en tournant les postes toutes les trois passages.",
+    "deroulement": [
+      {
+        "etape": "Briefing au tableau noir",
+        "duree_min": 2,
+        "description": "Montre la formation Box sur le tableau et attribue les numéros 1 à 5 avec l'option A (écran pour 2) et l'option B (slip de 5)."
+      },
+      {
+        "etape": "Course vers les repères au signal",
+        "duree_min": 4,
+        "description": "Au coup de sifflet, les cinq joueurs quittent le banc, rejoignent les plots en moins de cinq secondes, s'immobilisent et attendent le lever du ballon de 3."
+      },
+      {
+        "etape": "Enchaînement option A puis option B",
+        "duree_min": 4,
+        "description": "Le groupe joue à pleine vitesse l'écran de 5 pour 2, puis sur ton annonce « Fermé ! », 5 coupe au cercle pendant que 3 entre en jeu."
+      }
+    ],
+    "consignes_coach": [
+      "Rejoignez vos cinq repères en courant et stoppez tous vos pieds avant de partir !",
+      "Le meneur vérifie que tout le monde est fixe puis lève le bras pour lancer.",
+      "Le leurre à l'opposé court à fond, même sans recevoir la balle.",
+      "Sur mon cri « Fermé ! », le poseur plonge immédiatement vers le cercle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les cinq joueurs sont immobiles à leurs repères en moins de 5 secondes.",
+      "Aucun coupeur ne démarre avant que le remettant ait le ballon en main.",
+      "La passe d'entrée est réalisée en moins de 4 secondes sans hésitation."
+    ],
+    "erreurs_frequentes": [
+      "Un joueur coupe avant que ses quatre partenaires soient arrivés sur leurs plots.",
+      "Le remettant reste figé hors du terrain au lieu d'entrer en jeu après sa passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 5 à 7 joueurs, garde un cinq fixe sur le terrain et fais tourner les un ou deux remplaçants à chaque passage.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, crée trois groupes de quatre ou cinq et passe un groupe toutes les deux répétitions en chronométrant."
+    },
+    "variante_plus_facile": "Annonce à l'avance qui va recevoir le tir final pour automatiser les déplacements.",
+    "variante_plus_difficile": "Ajoute un compte à rebours vocal de 3 secondes sur la fin d'action pour imposer un tir direct sans dribble.",
+    "progression": "Une fois le timing collectif acquis sans opposant, on introduit des défenseurs dans le jeu réduit suivant pour justifier la course du leurre."
+  },
+  {
+    "id": "i25-e2",
+    "lesson_id": "i25",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Leurre à cent pour cent et coupe au cercle en 3 contre 3",
+    "resume": "Les joueurs apprennent à vendre une course de leurre pour ouvrir l'espace du coéquipier face à une défense attentive.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, forme des équipes de trois joueurs avec chasubles de couleur et place un passeur neutre au sommet (ou fais tourner un septième joueur comme passeur fixe). Deux équipes s'affrontent en trois contre trois depuis les deux coins et un coude, tandis qu'une troisième équipe attend derrière la ligne médiane et entre à la place de l'équipe qui encaisse ou perd le ballon. Chaque possession dure huit secondes maximum.",
+    "deroulement": [
+      {
+        "etape": "Mise en route du schéma à trois",
+        "duree_min": 3,
+        "description": "Montre le départ en Horns réduit : le joueur au coin droit sprinte autour du poseur au coude pendant que l'ailier opposé coupe au cercle."
+      },
+      {
+        "etape": "Série avec rôle de leurre annoncé",
+        "duree_min": 5,
+        "description": "L'attaquant désigné leurre doit sprinter à pleine vitesse vers l'aile pour sortir son défenseur de la raquette et ouvrir la coupe au panier."
+      },
+      {
+        "etape": "Série avec inversion libre",
+        "duree_min": 4,
+        "description": "Si le défenseur n'accompagne pas le leurre, le passeur sert le leurre ouvert ; s'il le suit fort, il sert la coupe intérieure."
+      }
+    ],
+    "consignes_coach": [
+      "Vends ta course de leurre : regarde le passeur et appelle la balle comme si tu allais tirer !",
+      "Si ton défenseur reste dans la raquette, demande la balle au large et punis-le.",
+      "Dès que l'écran est passé, le second joueur attaque l'espace libéré sous le cercle."
+    ],
+    "regles_et_score": "Maximum 2 dribbles par joueur et tir obligatoire sous 8 secondes. Attaque : +1 point par panier marqué ; +2 points bonus si le panier vient d'une coupe intérieure rendue libre par le sprint du leurre ou d'un tir direct du leurre oublié. Défense : +1 point par interception ou arrêt défensif.",
+    "criteres_reussite": [
+      "Le leurre franchit la ligne des 3 points à pleine vitesse sur au moins 4 possessions sur 5.",
+      "Le passeur lit correctement le défenseur flottant et choisit la cible ouverte.",
+      "Le panier ou le tir ouvert est pris en moins de 6 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Le leurre trottine en regardant le ballon au lieu de sprinter dans son couloir.",
+      "Les deux coupeurs arrivent au même endroit dans la raquette au lieu de garder de l'espace."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, joue en 3 contre 3 avec le coach comme passeur neutre fixe au sommet.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner quatre équipes de trois par séries de deux possessions."
+    },
+    "variante_plus_facile": "Limite les défenseurs à rester un pied dans la raquette au départ pour rendre la lecture plus lisible.",
+    "variante_plus_difficile": "Interdis tout dribble aux attaquants pour forcer la qualité des courses sans ballon et du timing de passe.",
+    "progression": "Après avoir maîtrisé le rôle du leurre, l'équipe ajoute l'écran réel et la bascule option A / option B en situation collective."
+  },
+  {
+    "id": "i25-e3",
+    "lesson_id": "i25",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Verrouillage du tireur et glissement immédiat (slip)",
+    "resume": "L'équipe s'entraîne à renoncer à l'option A quand la défense saute sur le shooteur et à servir le poseur vers le cercle.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, oppose quatre attaquants et un remettant (cinq joueurs) à quatre défenseurs et un gêneur sur la remise en jeu (cinq défenseurs). Les attaquants démarrent depuis la formation Box avec remise en jeu en touche. Avant chaque bloc de trois répétitions, tu donnes discrètement une consigne aux défenseurs : suivre le shooteur, changer fort ou sauter à deux sur lui. Les équipes échangent attaque et défense toutes les trois actions.",
+    "deroulement": [
+      {
+        "etape": "Mise en place et rappel de la lecture",
+        "duree_min": 2,
+        "description": "Rappelle la règle aux attaquants : regarder les défenseurs D2 et D5 à la sortie de l'écran pour choisir entre passe à l'aile ou slip."
+      },
+      {
+        "etape": "Situation dirigée sur défense connue",
+        "duree_min": 5,
+        "description": "La défense alterne couverture normale et prise à deux sur le shooteur afin que le poseur ressente le moment exact du glissement."
+      },
+      {
+        "etape": "Situation libre avec défense surprise",
+        "duree_min": 5,
+        "description": "La défense choisit librement sa réaction sur l'écran et l'attaque doit identifier la bonne réponse en un seul enchaînement."
+      }
+    ],
+    "consignes_coach": [
+      "Ne force jamais la passe sur un shooteur entouré par deux maillots adverses !",
+      "Poseur, dès que tu sens le deuxième défenseur sortir sur ton tireur, coupe vers l'anneau mains levées.",
+      "Le shooteur verrouillé continue sa course au large pour emmener les deux défenseurs avec lui."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le shooteur ne réclame pas une passe impossible lorsqu'il est pris à deux.",
+      "Le poseur déclenche son slip avant que les défenseurs puissent revenir dans la raquette.",
+      "Le porteur garde le ballon protégé et passe dans l'espace libre sous 2 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur reste planté sur place à regarder le shooteur bloqué au lieu de plonger au cercle.",
+      "Le joueur à l'opposé monte vers la tête de raquette et ramène son défenseur dans la zone du slip."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue à 4 contre 4 sans remettant sur la ligne : le ballon part déjà dans les mains du meneur au sommet.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner les remplaçants poste pour poste après chaque série de trois répétitions."
+    },
+    "variante_plus_facile": "Autorise un seul rebond avant la finition du poseur sous le cercle.",
+    "variante_plus_difficile": "Réduis l'horloge de la situation à 7 secondes pour exiger une lecture instantanée dès la sortie d'écran.",
+    "progression": "On passe maintenant à un jeu réduit rythmé intégrant la remise-et-va du remettant et la contrainte de temps."
+  },
+  {
+    "id": "i25-e4",
+    "lesson_id": "i25",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "Horns sous 8 secondes : remise-et-va et tir direct",
+    "resume": "En 4 contre 4 avec contrainte de temps, les joueurs enchaînent entrée en jeu, remise-et-va et tir direct en fin d'horloge.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, forme deux équipes de quatre (ou cinq si effectif pair à dix) qui s'opposent en quatre contre quatre depuis une remise en jeu ligne de touche. Les quatre défenseurs doivent identifier l'attaque pendant que l'un d'eux gêne le remettant. Les attaquants placent deux joueurs aux coudes et un dans le coin opposé. Un chronométreur au bord du terrain décompte huit secondes à voix haute dès que le ballon touche le terrain.",
+    "deroulement": [
+      {
+        "etape": "Explication de l'enchaînement Horns et remise-et-va",
+        "duree_min": 2,
+        "description": "Montre la passe d'entrée vers le coude puis l'entrée immédiate du remettant dans le dos de son défenseur si celui-ci fixe le ballon."
+      },
+      {
+        "etape": "Manche de 8 secondes par possession",
+        "duree_min": 6,
+        "description": "Chaque équipe joue quatre possessions offensives d'affilée avec 8 secondes maximum pour tirer, puis inverse les rôles."
+      },
+      {
+        "etape": "Manche fin d'horloge à 3 secondes",
+        "duree_min": 6,
+        "description": "Les deux dernières possessions de chaque bloc ne durent que 3 secondes : aucun dribble toléré après la réception, tir direct obligatoire."
+      }
+    ],
+    "consignes_coach": [
+      "Remettant, ne reste pas spectateur dehors : pose le pied dedans et coupe fort !",
+      "Porteur à l'aile ou au coude, garde tes yeux sur le remettant qui arrive dans le dos de la défense.",
+      "Quand j'annonce trois secondes, oriente tes appuis avant de recevoir et tire sans poser la balle."
+    ],
+    "regles_et_score": "Horloge de 8 secondes (puis 3 secondes sur la dernière manche). Attaque : +1 point par panier normal, +2 points si le panier vient d'une remise-et-va du remettant ou d'un tir direct sans dribble sous les 3 secondes. Défense : +1 point par stop, +2 points si l'attaque dépasse le chrono ou commet une violation des 5 secondes.",
+    "criteres_reussite": [
+      "Le remettant entre sur le terrain dans la seconde qui suit sa passe.",
+      "Sur les séquences à 3 secondes, 100 % des tirs sont pris avant le coup de sifflet final sans dribble.",
+      "Aucune perte de balle sur la passe de remise en jeu."
+    ],
+    "erreurs_frequentes": [
+      "Le receveur baisse la tête pour dribbler alors qu'il reste deux secondes.",
+      "Le joueur ayant reçu la remise en jeu tourne le dos au remettant et manque sa coupe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, reste en 4 contre 4 continu sur toute la durée de l'exercice.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, forme trois équipes de quatre et applique la règle du gagnant reste en attaque deux possessions."
+    },
+    "variante_plus_facile": "Accorde 10 secondes sur la première manche et limite la pression sur le remettant à un mètre de distance.",
+    "variante_plus_difficile": "Exige que l'attaque enchaîne un écran entre les deux joueurs aux coudes avant de servir le remettant ou le shooteur.",
+    "progression": "On réunit maintenant les cinq joueurs sur le terrain pour reconnaître la défense adverse après un mini temps mort."
+  },
+  {
+    "id": "i25-e5",
+    "lesson_id": "i25",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "ATO à 5 contre 5 face à une défense caméléon",
+    "resume": "En 5 contre 5, l'équipe sort d'un temps mort de 15 secondes, identifie la défense surprise et exécute l'option adaptée en 14 secondes.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "tableau_tactique",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq s'affrontent (avec éventuels remplaçants qui entrent à chaque série de deux possessions). Avant chaque série offensive, l'équipe en attaque se regroupe quinze secondes autour de ton tableau tactique pendant que tu montres discrètement une carte à la défense : homme à homme, changement systématique (switch) ou zone 2-3. La remise en jeu se fait en zone avant avec quatorze secondes à l'horloge des tirs.",
+    "deroulement": [
+      {
+        "etape": "Temps mort court sur le banc",
+        "duree_min": 4,
+        "description": "Présente les deux systèmes au choix (Box ou Horns), rappelle qui annonce la défense et fixe la règle des 14 secondes."
+      },
+      {
+        "etape": "Séries offensives face à la défense choisie",
+        "duree_min": 8,
+        "description": "Chaque équipe joue deux fois deux possessions en sortie de mini temps mort ; les cinq doivent annoncer la défense avant le coup de sifflet."
+      },
+      {
+        "etape": "Série finale sous pression de score",
+        "duree_min": 4,
+        "description": "Tu donnes un scénario précis avant le temps mort (ex. -2 points, 8 secondes à jouer) et l'équipe ajuste son choix d'ATO."
+      }
+    ],
+    "consignes_coach": [
+      "Parlez avant le sifflet : annoncez tout de suite si c'est homme à homme, changement ou zone 2-3 !",
+      "Si la défense change sur l'écran, attaquez le décalage ou glissez au cercle.",
+      "Contre la zone 2-3, faites glisser l'ailier au coin court et fixez les intervalles."
+    ],
+    "regles_et_score": "Horloge des tirs fixée à 14 secondes, violation des 5 secondes sifflée strictement sur la remise en jeu. Attaque : +2 points pour un panier issu d'une lecture juste du système (option A, slip, remise-et-va ou coin court contre zone), +1 point pour un autre panier marqué, -1 point en cas de remise en jeu ratée ou de tir forcé hors timing. Défense : +2 points par arrêt défensif ou perte de balle provoquée.",
+    "criteres_reussite": [
+      "Un joueur au moins identifie et annonce à voix haute la défense avant l'engagement.",
+      "Les quatre joueurs sur le terrain atteignent leur formation en moins de 5 secondes après la sortie du banc.",
+      "Au moins trois possessions sur quatre produisent un tir ouvert dans les 14 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Les attaquants continuent de poser des écrans classiques contre une zone 2-3 sans attaquer les intervalles.",
+      "Personne ne communique sur le terrain au retour du mini temps mort."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en supprimant le joueur dans le coin faible et en gardant remise en jeu + trois coéquipiers.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais entrer les remplaçants dans l'équipe qui défend puis passe en attaque, avec un rôle attribué dès le mini temps mort."
+    },
+    "variante_plus_facile": "Annonce toi-même à voix haute la défense adoptée pour aider les jeunes à choisir la bonne option.",
+    "variante_plus_difficile": "Raccourcis la dernière série à 5 secondes restantes avec remise en jeu ligne de fond sous le panier.",
+    "progression": "Une fois la lecture collective validée à 5 contre 5 sur demi-terrain, l'équipe transfère le tout en conditions réelles de match à thème."
+  },
+  {
+    "id": "i25-e6",
+    "lesson_id": "i25",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : fin de quart-temps sur temps mort",
+    "resume": "En match 5 contre 5 sur tout le terrain, tu interromps le jeu par de vrais temps morts pour exécuter vos ATO sous contrainte de score et d'horloge.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "tableau_tactique",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq jouent un match continu de vingt minutes avec remplacements libres toutes les trois minutes si l'effectif dépasse dix joueurs. Toutes les deux minutes trente environ, tu siffles un temps mort de vingt secondes pour l'équipe qui attaque (en zone arrière si elle vient de récupérer la balle) et tu lui proposes d'avancer la remise en jeu en zone avant à 14 secondes ou de jouer un scénario de fin de match à 3 secondes.",
+    "deroulement": [
+      {
+        "etape": "Lancement du match et règles de bonification",
+        "duree_min": 2,
+        "description": "Explique le barème des points bonus et la règle du temps mort déclenché périodiquement par le coach."
+      },
+      {
+        "etape": "Séquences de jeu entrecoupées d'ATO à 14 secondes",
+        "duree_min": 12,
+        "description": "Le jeu se déroule normalement ; chaque temps mort donne 20 secondes sur le banc pour choisir Box ou Horns et exécuter l'ATO en zone avant."
+      },
+      {
+        "etape": "Money time à 3 secondes restantes",
+        "duree_min": 6,
+        "description": "Les deux dernières séquences simulent les dernières secondes du match : remise en jeu après temps mort avec seulement 3 secondes pour tirer."
+      }
+    ],
+    "consignes_coach": [
+      "Sur le banc, écoutez votre poste et votre option B avant de parler tous ensemble.",
+      "Prenez cinq secondes pour lire la défense dès que vous posez le pied sur le terrain.",
+      "Sur le money time à 3 secondes, zéro dribble : attrape et tire en rythme !",
+      "Après le tir, tout le monde enchaîne immédiatement sur le rebond ou le repli défensif."
+    ],
+    "regles_et_score": "Match 5 contre 5 avec score normal (2 points / 3 points / lancers francs sur faute de tir). Sur chaque possession après temps mort : +2 points bonus si l'équipe marque sur l'option A annoncée, un slip du poseur, une remise-et-va ou un tir direct sous 3 secondes ; +1 point bonus pour la défense si elle provoque une violation des 5 secondes ou empêche tout tir cadré ; -1 point si un attaquant pose un dribble avec 3 secondes ou moins à jouer.",
+    "criteres_reussite": [
+      "Au moins 75 % des ATO aboutissent à un tir propre dans le temps imparti sans violation.",
+      "Les cinq joueurs appliquent le rôle demandé sur le banc, y compris les leurres.",
+      "Aucun dribble inutile n'est posé lors des séquences à 3 secondes restantes."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs oublient le repli défensif après un ATO raté en se focalisant uniquement sur le tir.",
+      "Panique sur le banc pendant les 20 secondes, empêchant les joueurs d'entendre l'option B."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 tout terrain ou demi-terrain avec engagement depuis la ligne médiane.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, utilise deux ou trois remplaçants par équipe et fais participer ceux du banc à l'observation des défenses adverses."
+    },
+    "variante_plus_facile": "Accorde 30 secondes de temps mort au lieu de 20 et autorise l'équipe à répéter le système si la défense fait faute avant la remise.",
+    "variante_plus_difficile": "Impose le silence total du coach une fois le joueur entré sur le terrain pour obliger le meneur à diriger seul l'identification défensive.",
+    "progression": "Tu peux maintenant observer ces mêmes repères en match officiel lors des temps morts de fin de quart-temps."
+  }
+]

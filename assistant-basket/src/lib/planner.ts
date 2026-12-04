@@ -107,3 +107,22 @@ export function buildPlan({ team, slot, date, lessons, exercises, seen, logs }: 
     focus_lesson_ids: focus.map((f) => f.id), blocks,
   };
 }
+
+/** Remplace l'exercice d'un bloc par un exercice de la même leçon, un cran plus facile ou plus difficile. */
+export function swapExercise(plan: Plan, blockIndex: number, direction: -1 | 1, exercises: Exercise[], players: number): Plan | null {
+  const b = plan.blocks[blockIndex];
+  if (!b || b.kind !== "exercice" || !b.exerciseId || !b.lessonId) return null;
+  const sibs = exercises.filter((e) => e.lesson_id === b.lessonId);
+  const cur = sibs.find((e) => e.id === b.exerciseId);
+  if (!cur) return null;
+  const tier = TIERS.indexOf(cur.difficulte) + direction;
+  if (tier < 0 || tier > 2) return null;
+  const used = new Set(plan.blocks.map((x) => x.exerciseId));
+  const slack = plan.duration_min - plan.blocks.reduce((t, x) => t + x.duration, 0) + b.duration;
+  const cands = sibs.filter((e) => e.difficulte === TIERS[tier] && !used.has(e.id) && e.duree_min <= slack);
+  const next = cands.sort((a, c) => Math.abs(a.duree_min - b.duration) - Math.abs(c.duree_min - b.duration))[0];
+  if (!next) return null;
+  const adapt = players < next.effectif.min ? next.adaptation_effectif.moins_de_joueurs : players > next.effectif.max ? next.adaptation_effectif.plus_de_joueurs : undefined;
+  const blocks = plan.blocks.map((x, i) => (i === blockIndex ? { ...x, title: next.titre, duration: next.duree_min, exerciseId: next.id, note: adapt ? `Avec ${players} joueurs : ${adapt}` : next.resume } : x));
+  return { ...plan, blocks };
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildPlan, targetTier, upcomingSessions } from "./planner";
+import { buildPlan, swapExercise, targetTier, upcomingSessions } from "./planner";
 import type { CoachLesson, Exercise, ExerciseLog, Team } from "./types";
 
 const lesson = (id: string, theme = "Attaque"): CoachLesson => ({ id, level: "debutant", theme, title: `Leçon ${id}`, resume: "r", objectif_equipe: "o", sections: [], vue_terrain: [], roles: {}, points_observation: [], erreurs: [], retenir: [], quiz: [], indicateurs_match: [], duree_presentation_min: 8 });
@@ -48,5 +48,18 @@ describe("planificateur", () => {
   it("liste les prochaines séances", () => {
     const s = upcomingSessions([{ day: 1, start: "18:00", duration: 90 }, { day: 4, start: "19:00", duration: 90 }], new Date(2026, 11, 7, 10), 3);
     expect(s.map((x) => x.date)).toEqual(["2026-12-08", "2026-12-11", "2026-12-15"]);
+  });
+  it("remplace un exercice par un cran plus facile ou plus difficile, sans dépasser le créneau", () => {
+    const p = buildPlan({ team, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d01"]), logs: [] });
+    const i = p.blocks.findIndex((b) => b.kind === "exercice");
+    const cur = exercises.find((e) => e.id === p.blocks[i].exerciseId)!;
+    const harder = swapExercise(p, i, 1, exercises, 10);
+    if (cur.difficulte === "difficile") expect(harder).toBeNull();
+    else {
+      const nb = harder!.blocks[i];
+      expect(exercises.find((e) => e.id === nb.exerciseId)!.difficulte).not.toBe(cur.difficulte);
+      expect(harder!.blocks.reduce((t, b) => t + b.duration, 0)).toBeLessThanOrEqual(90);
+    }
+    expect(swapExercise(p, 0, 1, exercises, 10)).toBeNull();
   });
 });

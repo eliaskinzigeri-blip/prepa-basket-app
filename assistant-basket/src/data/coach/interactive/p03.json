@@ -1,0 +1,50 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Le Flex est une continuity en boucle en 4-out/1-in qui use D1 à D5 par la répétition. Sur ta consigne, le 1 amorce au sommet en passant au 3 à l'aile droite, pendant que le 4 tient la pointe gauche, le 2 reste dans le coin gauche et le 5 se place au bloc gauche."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Avec le 3 balle en main à l'aile droite, demande au 5 de s'ancrer solidement en flex screen au poste bas gauche. Le 2 fait un pas d'appel vers la ligne de fond pour tromper D2 puis lance son flex cut devant le 5 vers le cercle, pendant que le 1 et le 4 maintiennent l'écartement en haut."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 et D5 ferment la passe vers le 2 sous le cercle, enchaîne aussitôt la suite de l'action : le 4 descend poser un down-screen pour le 5 qui remonte en pointe gauche, pendant que le 1 glisse à l'aile gauche pour recevoir la prochaine passe du 3."
+    },
+    {
+      "type": "role",
+      "texte": "En miroir côté opposé, le 1 tient le ballon à l'aile gauche. Demande au 2 de poser un flex screen solide pour libérer la coupe du 3 du coin droit vers le cercle, puis de remonter vite sur le down-screen du 5 pour punir tout changement défensif entre D2 et D5."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 précipite un tir contesté face à D2 dès la première réception, avant que la continuity n'use D1 à D5. Depuis le banc, calme le tempo, demande des renversements patients et exige que tes joueurs enchaînent deux ou trois cycles avant de punir une erreur défensive."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe dans le Flex : reste patient dans la continuity, exige l'arrêt complet du poseur en flex screen avant chaque flex cut au cercle, puis fais remonter le poseur vite sur le down-screen pour punir chaque changement défensif adverse."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "continuity",
+      "situation": "Face à une défense bien en place qui bloque les premières options sur demi-terrain, demande à ton équipe de rester sereine dans la continuity. Après trois cycles patients de passes et d'écrans entre les cinq joueurs, deux défenseurs se trompent sur un relais et libèrent un tir ouvert."
+    },
+    {
+      "mot": "flex screen",
+      "situation": "L'ailier tient la balle à l'aile droite pendant que son partenaire attend dans le coin gauche. Fais venir ton intérieur près de la raquette pour s'arrêter face au coin en flex screen, créant un mur horizontal qui bloque le défenseur sur la coupe vers le panier."
+    },
+    {
+      "mot": "flex cut",
+      "situation": "Dès que le poseur est immobile sur son écran horizontal au poste bas gauche, demande au joueur du coin de feinter vers la ligne de fond puis de lancer son flex cut serré à travers la raquette. Il passe devant l'écran pour recevoir sous le cercle."
+    },
+    {
+      "mot": "down-screen",
+      "situation": "Le joueur qui vient de poser l'écran horizontal près du cercle reste ciblé par son défenseur dans la raquette. Fais descendre le joueur de tête de raquette pour poser un down-screen dans le dos du défenseur afin de libérer le poste bas derrière l'arc."
+    },
+    {
+      "mot": "changement défensif",
+      "situation": "Après l'enchaînement de l'écran horizontal et de l'écran vertical, les deux défenseurs adverses crient pour effectuer un changement défensif. Demande à tes joueurs de lire ce déséquilibre immédiat : ton grand attaque le petit près du cercle ou ton extérieur déborde le pivot au large."
+    }
+  ]
+}

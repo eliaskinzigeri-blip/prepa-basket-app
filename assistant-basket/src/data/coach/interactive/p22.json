@@ -1,0 +1,62 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 2 attaquer le close-out de D2 depuis l'aile droite, pendant que 1 en pointe gauche, 3 au coin gauche et 5 au bloc gauche retiennent D1, D3 et D5. Exige de 2 qu'il garde son dribble vivant après son premier dribble pour dominer le second rideau."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D1 lance un simple stunt pour intimider 2 puis revient sur 1, exige de 2 qu'il ne ramasse surtout pas son dribble. Un second dribble vers la peinture efface cette feinte face à D5 en drop, pendant que 3 et 5 occupent D3 et D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Surveille le buste du helper D3 : s'il quitte 3 et engage ses deux pieds dans la peinture pour fermer le couloir devant D5, demande à 2 de décaler l'angle sur son second dribble et de lâcher le kick-out à 3, pendant que 1 garde D1."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si aucun helper ne quitte 1 ou 3 et que D5 reste bas en drop sous le cercle, interdis à 2 d'aller se heurter à ses bras. Demande-lui un arrêt à trois mètres pour lever un floater en cloche par-dessus D5, avec 5 prêt au rebond."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à 2 après l'écran haut de 5 : si D2 poursuit dans son dos, qu'il utilise un snake dribble devant ses hanches pour le bloquer derrière lui et fixer D5. Pendant ce temps, 1 et 3 écartent D1 et D3 côté gauche."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : voir 2 paniquer sur le simple stunt de D1 et ramasser son dribble à mi-distance, coincé entre D1 et D2 pendant que 1, 3 et 5 attendent figés. Depuis le banc, exige un second dribble patient pour préserver la menace et les angles."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : ne stoppe jamais sur un stunt après un close-out, et utilise le snake dribble si le poursuivant colle. Fais lire le helper avec 1, 3 et 5 bien écartés : s'il aide, kick-out ; si D5 reste en drop, floater."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "close-out",
+      "situation": "Ton ailier reçoit le ballon à droite pendant que son défenseur sprinte en close-out. Demande-lui d'attaquer le pied avancé dès le premier dribble et de conserver son dribble vivant face à la deuxième ligne défensive."
+    },
+    {
+      "mot": "snake dribble",
+      "situation": "À la sortie d'un écran haut, le défenseur essaie de revenir dans la hanche de ton porteur par-derrière. Ordonne au dribbleur un snake dribble en serpentant devant ses appuis pour garder le poursuivant en otage dans son dos et fixer le pivot."
+    },
+    {
+      "mot": "stunt",
+      "situation": "Ton attaquant déborde son vis-à-vis à l'aile gauche et le défenseur voisin fait un stunt d'un pas vers lui avant de revenir sur son shooteur. Rappelle depuis le banc de ne pas ramasser la balle et d'attaquer avec le second dribble."
+    },
+    {
+      "mot": "helper",
+      "situation": "Lorsque ton porteur perce vers l'axe, exige qu'il lise le buste du helper opposé plutôt que ses mains. Dès que ce défenseur engage les deux pieds dans la peinture, le shooteur extérieur devient la priorité."
+    },
+    {
+      "mot": "floater",
+      "situation": "Ton arrière bat la première ligne et atteint les lancers francs alors que le pivot adverse reste bas sous le cercle. Demande-lui de s'arrêter avant ses longs bras et de déclencher un floater en cloche."
+    },
+    {
+      "mot": "kick-out",
+      "situation": "Par un second dribble vers l'axe, ton dribbleur force le défenseur du coin opposé à s'engager dans la peinture. Exige qu'il décale légèrement l'angle et envoie un kick-out tendu vers le tireur grand ouvert derrière l'arc."
+    },
+    {
+      "mot": "drop",
+      "situation": "En sortie d'écran porteur en tête de raquette, le pivot adverse recule en drop très bas sous les lancers francs. Demande au porteur de contrôler sa vitesse sur le second dribble pour sanctionner cet espace par un tir ou une cloche."
+    }
+  ]
+}

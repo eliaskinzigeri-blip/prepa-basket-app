@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "En 1-4 high, tu alignes quatre joueurs au niveau des coudes (le 2, le 3, le 4 et le 5) pour vider la raquette sous D1 à D5. Sur ton appel, le 1 passe au 2 à l'aile droite puis plonge en coupe UCLA sur l'écran du 5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur le set Elbow, le 5 tient la balle au coude droit face à D5 tandis que le 3 et le 4 écartent le côté gauche. Fais enchaîner le 2 et le 1 en split action devant lui pour libérer un tir à l'aile ou une coupe."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En Pistol, le 2 lance l'attaque par une passe pitch-ahead rapide vers le 1 à l'aile droite puis suit sa passe pour le main-à-main. Aussitôt, le 4 monte du sommet poser un écran porteur pendant que le 3 et le 5 gardent les emplacements."
+    },
+    {
+      "type": "role",
+      "texte": "En Chicago, ou Zoom, demande au 5 de descendre poser un pin-down solide sur D2 pendant que le 1 et le 3 écartent à gauche. Le 2 remonte à pleine vitesse du coin droit pour récupérer sans freiner le main-à-main en dribble du 4."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 ralentit entre le pin-down du 5 et le main-à-main du 4, ou le 4 tarde à dribbler vers l'aile. D2 se glisse alors devant le 2 et casse l'action Zoom. Depuis le banc, exige un rythme continu sans temps mort."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe sur ces lancements : le 1-4 high ouvre la coupe UCLA, Elbow déclenche la split action autour du poste haut, Pistol accélère par une passe pitch-ahead, et Zoom enchaîne pin-down puis main-à-main à pleine vitesse."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "1-4 high",
+      "situation": "Fais aligner quatre joueurs sur la ligne des lancers francs prolongée en 1-4 high, les deux intérieurs aux coudes et les deux ailiers sur les côtés. Toute la zone sous le panier devient vide pour les coupes verticales après la première passe."
+    },
+    {
+      "mot": "coupe UCLA",
+      "situation": "Le meneur passe à l'ailier droit en 1-4 high. Demande-lui de plonger aussitôt en ligne droite vers le cercle en coupe UCLA en frôlant l'écran du pivot au coude droit pour recevoir une passe directe près de l'anneau."
+    },
+    {
+      "mot": "split action",
+      "situation": "Ton pivot tient la balle au coude droit face à une défense attentive. Fais déclencher une split action à deux entre tes extérieurs devant lui : l'un pose l'écran pour libérer le tireur vers l'arc ou punir le changement vers le cercle."
+    },
+    {
+      "mot": "pin-down",
+      "situation": "Un tireur attend dans le coin droit pendant que le ballon est haut. Envoie ton intérieur descendre poser un pin-down sur le défenseur du coin pour que le tireur remonte démarqué vers l'aile."
+    },
+    {
+      "mot": "pitch-ahead",
+      "situation": "En transition, ton porteur voit un coéquipier déjà lancé le long de la touche droite. Demande-lui une passe pitch-ahead rapide vers l'aile puis de suivre immédiatement sa passe pour jouer un main-à-main avant le replacement défensif."
+    },
+    {
+      "mot": "Zoom",
+      "situation": "Pour libérer ton meilleur tireur, combine un écran descendant suivi aussitôt d'un main-à-main en dribble avec l'intérieur à l'aile : c'est l'action Zoom. Le défenseur poursuivant heurte deux écrans successifs sans temps d'arrêt."
+    }
+  ]
+}

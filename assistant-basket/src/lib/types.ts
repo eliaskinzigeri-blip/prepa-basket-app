@@ -49,3 +49,6 @@ export interface PlanBlock {
 export interface Plan {
   id?: string; plan_date: string; duration_min: number; title: string; focus_lesson_ids: string[]; blocks: PlanBlock[]; done?: boolean;
 }
+
+/** Schéma de terrain d'un exercice : une ou plusieurs étapes (installation, puis déroulé). */
+export interface ExoSchemaStep { legende: string; scene: import("./scene").Scene }

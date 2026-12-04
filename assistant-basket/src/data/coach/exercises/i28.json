@@ -1,0 +1,363 @@
+[
+  {
+    "id": "i28-e1",
+    "lesson_id": "i28",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Traversée sous 8 secondes et lancement vocal au sommet",
+    "resume": "Chaque joueur apprend à recevoir en zone arrière, utiliser des changements de rythme loin des touches et annoncer un système au sommet.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, place quatre plots rouges dans les deux coins pièges près des touches en zone arrière pour matérialiser les zones à éviter, et un plot central à deux mètres après la ligne médiane. Forme deux colonnes sous le panier de départ (un remettant et un porteur qui changent de rôle au passage suivant) pendant que deux autres joueurs attendent aux ailes en zone avant pour recevoir l'annonce. Tout le monde passe par le rôle de meneur.",
+    "deroulement": [
+      {
+        "etape": "Démarquage et réception face au terrain",
+        "duree_min": 3,
+        "description": "Le porteur feinte vers la touche puis se démarque dans l'axe pour recevoir la remise en jeu avec ses appuis déjà orientés vers l'avant."
+      },
+      {
+        "etape": "Changements de rythme dans l'axe",
+        "duree_min": 4,
+        "description": "Le joueur pousse la balle jusqu'à un plot d'hésitation, marque une pause tête haute puis accélère pour franchir la médiane avec les deux pieds et le ballon sous 6 secondes."
+      },
+      {
+        "etape": "Annonce vocale et première passe",
+        "duree_min": 3,
+        "description": "Arrivé au sommet, le joueur lève un doigt, annonce fort le numéro du système et délivre une passe tendue vers une des deux ailes."
+      }
+    ],
+    "consignes_coach": [
+      "Ne recule jamais dans les plots rouges près des touches : reste dans le couloir central !",
+      "Change de rythme par une vraie hésitation tête haute, pas trois dribbles sur place !",
+      "Franchis la ligne médiane avec tes deux pieds et la balle sous six secondes pour garder de la marge.",
+      "Au sommet, je veux t'entendre annoncer le jeu depuis le banc !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le porteur franchit entièrement la médiane (ballon et deux pieds) en moins de 6 secondes à chaque passage.",
+      "Aucune trajectoire de dribble ne passe dans les coins pièges près des touches.",
+      "L'annonce vocale du porteur au sommet est claire avant la première passe."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur regarde le sol pendant son changement de rythme et rate le partenaire démarqué.",
+      "Annonce timide à voix basse que les partenaires aux ailes n'entendent pas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, utilise un seul ailier en zone avant qui tourne après chaque série de quatre passages.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais partir deux couloirs en parallèle en alternant droite puis gauche."
+    },
+    "variante_plus_facile": "Laisse le porteur traverser sans chronomètre sur les deux premiers passages pour automatiser le regard haut.",
+    "variante_plus_difficile": "Place un défenseur passif puis semi-actif au niveau de la ligne médiane pour forcer un vrai changement de direction ou de rythme.",
+    "progression": "Une fois la montée de balle automatisée, on ajoute une opposition réelle en zone arrière pour travailler la sortie de pression."
+  },
+  {
+    "id": "i28-e2",
+    "lesson_id": "i28",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Sortir de la pression en zone arrière en 2 contre 2 + relais",
+    "resume": "En jeu réduit jusqu'au milieu de terrain, chaque joueur doit franchir les 8 secondes sous pression en utilisant les appuis et sans s'enfermer.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Utilise la moitié arrière du terrain jusqu'à deux mètres après la ligne médiane. Forme des paires ou trios : deux attaquants (un remettant qui entre comme soutien et un porteur d'intérim) affrontent deux défenseurs qui pressent homme à homme dès la remise en jeu. Les autres paires attendent hors de la ligne de fond et entrent à tour de rôle après chaque duel terminé, en changeant obligatoirement de porteur à chaque passage.",
+    "deroulement": [
+      {
+        "etape": "Sortie de presse avec défense contrôlée",
+        "duree_min": 4,
+        "description": "Les défenseurs cadrent le porteur sans prise à deux : le porteur alterne dribble protégé et passe d'appui au remettant entré en soutien."
+      },
+      {
+        "etape": "Sortie de presse libre sous 8 secondes",
+        "duree_min": 8,
+        "description": "La défense peut gêner fort et tenter d'orienter vers la touche ; l'attaque doit franchir la médiane avec le ballon contrôlé en moins de 8 secondes."
+      }
+    ],
+    "consignes_coach": [
+      "Protège la balle avec ton épaule libre, jamais le dos tourné vers les deux touches !",
+      "Soutien, offre toujours un angle de passe en retrait ou en diagonale si le porteur est bloqué !",
+      "Si tu passes la médiane en dribble, vérifie que tes deux pieds ont franchi la ligne avant d'arrêter."
+    ],
+    "regles_et_score": "Horloge stricte de 8 secondes pour franchir entièrement la ligne médiane (ballon et deux pieds). Attaque : +1 point pour toute traversée propre dans l'axe ou après passe d'appui avant 6 secondes ; +2 points si la traversée s'enchaîne avec une passe avant au sommet sans arrêt de dribble. Défense : +2 points pour une interception, une violation des 8 secondes ou un piège forcé contre la touche.",
+    "criteres_reussite": [
+      "Au moins 80 % des montées de balle franchissent la médiane sous les 8 secondes.",
+      "Aucun joueur ne perd la balle en s'enfermant dans les coins de la zone arrière.",
+      "Le partenaire de soutien communique à la voix pour guider le porteur."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur pivote dos au terrain dès la pression et ne voit plus ni la ligne ni son soutien.",
+      "Le partenaire court trop loin en zone avant au lieu d'aider le porteur bloqué en zone arrière."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, joue en 2 contre 2 continu avec une troisième paire qui remplace la paire perdante toutes les deux séquences.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, utilise les deux demi-terrains en simultané avec deux groupes de 2 contre 2 + rotation."
+    },
+    "variante_plus_facile": "Limite les défenseurs à interdire la prise à deux sur le porteur.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur flottant près de la ligne médiane pour transformer l'exercice en 2 contre 3 (ou 3 contre 3 avec un troisième attaquant).",
+    "progression": "Une fois la zone arrière sécurisée, on travaille l'organisation vocale et le replacement des partenaires à l'arrivée en zone avant."
+  },
+  {
+    "id": "i28-e3",
+    "lesson_id": "i28",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Corriger l'espacement à la voix depuis le sommet",
+    "resume": "À l'arrivée en zone avant, le meneur d'intérim repère deux coéquipiers mal placés, les replace vocalement et lance l'attaque collective.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place cinq attaquants contre cinq défenseurs (ou quatre contre quatre avec huit joueurs). Avant chaque possession, tu donnes discrètement une consigne de piège à un ou deux attaquants sans ballon : rester volontairement collés sur la même aile, oublier de s'écarter du sommet ou bloquer un couloir. Le joueur désigné meneur d'intérim remonte du milieu de terrain, doit repérer l'erreur, replacer son équipe à la voix, puis jouer la possession.",
+    "deroulement": [
+      {
+        "etape": "Prise de conscience de l'espacement cassé",
+        "duree_min": 3,
+        "description": "Sur la première action, tu arrêtes au bout de trois secondes pour montrer pourquoi le porteur ne peut pas attaquer si deux partenaires sont collés."
+      },
+      {
+        "etape": "Série avec pièges de placement variés",
+        "duree_min": 9,
+        "description": "À chaque possession, un nouveau joueur prend la mène, repère les coéquipiers mal placés, les envoie dans le coin ou à l'opposé et lance l'action."
+      }
+    ],
+    "consignes_coach": [
+      "Ne lance jamais ton système tant que deux de tes joueurs sont collés au même endroit !",
+      "Parle fort et montre du doigt : « Toi au coin, toi au poste haut ! »",
+      "Partenaires, exécutez l'ordre de votre meneur immédiatement, sans discuter !",
+      "Dès que l'espacement est propre, fais vivre la première passe !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le meneur d'intérim repère l'erreur de placement en moins de 3 secondes avant de dribbler.",
+      "L'ordre donné est clair, audible et suivi immédiatement par le partenaire concerné.",
+      "L'attaque qui suit exploite l'espace libéré sans encombrement."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur baisse la tête et pénètre droit dans le côté où deux coéquipiers sont collés.",
+      "Le porteur fait de grands gestes silencieux au lieu de donner une consigne vocale précise."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en gardant un piège d'espacement entre deux joueurs extérieurs.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner les joueurs par groupes de cinq toutes les trois possessions."
+    },
+    "variante_plus_facile": "La défense reste à 70 % d'intensité pendant les quatre premières secondes pour laisser au meneur le temps de regarder le terrain.",
+    "variante_plus_difficile": "Lance l'horloge à 14 secondes seulement pour forcer un replacement ultra rapide avant l'attaque.",
+    "progression": "Maintenant que le meneur d'intérim sait replacer son équipe, il apprend à adapter le tempo au scénario du match."
+  },
+  {
+    "id": "i28-e4",
+    "lesson_id": "i28",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "Contrôle du tempo selon le scénario affiché par le coach",
+    "resume": "En 4 contre 4 ou 5 contre 5, le porteur adapte la vitesse de la possession au contexte du match annoncé au départ de l'action.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain (ou trois quarts de terrain), forme deux équipes de cinq (ou quatre contre quatre). Avant chaque remise en jeu ligne de fond après panier ou arrêt, tu annonces à voix haute un scénario de match au meneur d'intérim : « Scénario A : +6 points après deux pertes de balle », « Scénario B : adversaire dans la pénalité », ou « Scénario C : -4 points, la défense recule ». Chaque attaque change de porteur principal.",
+    "deroulement": [
+      {
+        "etape": "Présentation des trois scénarios de tempo",
+        "duree_min": 2,
+        "description": "Clarifie la réponse attendue : calmer par 3 passes en A, attaquer la raquette/écran porteur en B, pousser la transition rapide en C."
+      },
+      {
+        "etape": "Séquences alternées par blocs de trois possessions",
+        "duree_min": 12,
+        "description": "Les équipes enchaînent les possessions aller-retour en changeant de meneur à chaque attaque et en appliquant le tempo exigé par le scénario."
+      }
+    ],
+    "consignes_coach": [
+      "Sur le scénario calme, je veux au moins trois passes et zéro tir avant la douzième seconde !",
+      "Sur pénalité, appelle le pivot pour l'écran porteur et attaque l'axe pour chercher le contact !",
+      "Quand on est menés et qu'ils reculent, pousse la balle vite et cherche la première avance !",
+      "Encourage tes partenaires après chaque action, même si le tir est manqué !"
+    ],
+    "regles_et_score": "Horloge des tirs à 24 secondes. Attaque : +2 points bonus si le panier respecte exactement le tempo du scénario annoncé (au moins 3 passes et contrôle >=12 s sur scénario calme ; faute provoquée ou lay-up après fixation sur pénalité ; tir ouvert < 8 s sur retard), +1 point pour un panier hors thème, -1 point pour un tir précipité sur scénario calme. Défense : +2 points par arrêt défensif ou perte de balle provoquée.",
+    "criteres_reussite": [
+      "Le meneur d'intérim ajuste visiblement sa vitesse de montée de balle selon le scénario.",
+      "Sur le scénario calme, l'équipe réalise au moins trois passes sûres sans perte de balle.",
+      "Sur pénalité, le porteur ou un partenaire attaque la raquette au lieu de se contenter d'un tir lointain."
+    ],
+    "erreurs_frequentes": [
+      "Jouer toutes les possessions exactement à la même vitesse sans tenir compte du scénario.",
+      "Oublier de faire participer les partenaires sur le scénario calme en voulant garder le ballon 15 secondes seul."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 sur demi-terrain avec engagement depuis la ligne médiane.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais entrer deux remplaçants par équipe toutes les quatre possessions."
+    },
+    "variante_plus_facile": "Annonce à voix haute en cours d'action le rappel « Calme ! » ou « Pousse ! » pour guider le meneur.",
+    "variante_plus_difficile": "Donne le scénario uniquement au porteur d'intérim pour l'obliger à le transmettre vocalement à ses quatre coéquipiers.",
+    "progression": "On passe maintenant à un 5 contre 5 où le meneur habituel joue sans ballon, confiant toute la responsabilité aux autres extérieurs."
+  },
+  {
+    "id": "i28-e5",
+    "lesson_id": "i28",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 sans meneur titulaire face à la presse",
+    "resume": "En 5 contre 5 tout terrain, les meneurs habituels restent sans ballon dans les coins pour forcer les arrières et ailiers à mener sous pression.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq jouent des séquences de quatre minutes avec rotations si effectif supérieur à dix. Règle centrale : les deux meneurs habituels (ou les deux meilleurs dribbleurs désignés au départ) ont interdiction de recevoir la remise en jeu ou de monter le ballon jusqu'à la ligne médiane ; ils sprintent directement vers un coin offensif. Les autres extérieurs et intérieurs doivent assurer l'entrée de balle, les 8 secondes et le lancement du jeu.",
+    "deroulement": [
+      {
+        "etape": "Manche 1 : presse homme à homme modérée",
+        "duree_min": 6,
+        "description": "La défense presse dès les lancers francs adverses ; les ailiers et arrières organisent la traversée à deux passes maximum ou en dribble protégé."
+      },
+      {
+        "etape": "Manche 2 : presse agressive et lancement sur demi-terrain",
+        "duree_min": 10,
+        "description": "La défense conteste la remise en jeu ; une fois la médiane franchie, le nouveau meneur choisit d'attaquer ou de servir le meneur titulaire au coin."
+      }
+    ],
+    "consignes_coach": [
+      "Meneurs habituels, filez dans le coin et laissez vos partenaires prendre leurs responsabilités !",
+      "Porteurs d'intérim, restez calmes, cherchez les appuis simples et ne dribblez pas dans les coins !",
+      "Arrivé au sommet, regarde ton ancien meneur au coin : s'il a un close-out ou un tir ouvert, sers-le !"
+    ],
+    "regles_et_score": "Horloge des 8 secondes et des 24 secondes strictes ; violation immédiate si le joueur interdit touche le ballon en zone arrière. Attaque : +2 points bonus si la possession franchit la médiane proprement sans l'ancien meneur et conclut par un tir ouvert ou une passe vers le coin ; +1 point pour tout autre panier marqué. Défense : +2 points pour une interception, une violation des 8 secondes ou un arrêt défensif.",
+    "criteres_reussite": [
+      "Les arrières et ailiers s'organisent ensemble pour assurer la remise en jeu et le passage des 8 secondes.",
+      "Aucun sur-dribble paniqué ne provoque une perte de balle contre la touche.",
+      "Le porteur d'intérim annonce clairement un appel offensif dès le passage de la médiane."
+    ],
+    "erreurs_frequentes": [
+      "Par réflexe, tous les joueurs cherchent encore le meneur titulaire dès la remise en jeu.",
+      "Le nouveau porteur veut prouver qu'il sait dribbler et ignore la passe facile vers l'avant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 avec un seul joueur désigné interdit de montée de balle par équipe.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, change les cinq ou fais des remplacements poste pour poste toutes les trois minutes."
+    },
+    "variante_plus_facile": "Autorise la défense à presser seulement à partir du cercle central pour laisser de l'espace sur la remise en jeu.",
+    "variante_plus_difficile": "Impose qu'un joueur différent du meneur habituel touche au moins la balle en tête de raquette pour déclencher chaque système.",
+    "progression": "On réintègre maintenant toute l'équipe en match à thème avec rotation obligatoire du rôle de meneur."
+  },
+  {
+    "id": "i28-e6",
+    "lesson_id": "i28",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : partage de la mène et maîtrise du rythme",
+    "resume": "En match 5 contre 5 tout terrain, les équipes doivent faire tourner le rôle de meneur entre plusieurs joueurs tout en gardant un tempo adapté.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq disputent deux mi-temps de dix minutes (remplacements toutes les trois minutes si l'effectif dépasse dix joueurs). Règle de rotation de la mène : un même joueur ne peut pas recevoir la remise en jeu ni monter le ballon deux possessions consécutives. Lors de la seconde mi-temps, tu annonces en direct les deux derniers chiffres du score fictif ou des contraintes de fautes pour tester leur gestion du tempo.",
+    "deroulement": [
+      {
+        "etape": "Première mi-temps : alternance obligatoire du meneur",
+        "duree_min": 10,
+        "description": "Deux joueurs différents doivent se partager la montée de balle et l'annonce des systèmes à chaque aller-retour."
+      },
+      {
+        "etape": "Deuxième mi-temps : fin de match et gestion du tempo",
+        "duree_min": 10,
+        "description": "Tu crées des situations de fin de quart-temps (+4 points ou -3 points, pénalité d'équipe) où le porteur du moment doit choisir le bon rythme."
+      }
+    ],
+    "consignes_coach": [
+      "Qui vient d'apporter la balle ? Sur celle-ci, c'est un autre joueur qui prend les commandes !",
+      "Gardez la tête haute et l'attitude positive : encouragez le coéquipier qui passe en n°1 !",
+      "Vérifiez l'horloge des 8 secondes et des 24 secondes, et faites d'abord vivre la balle !",
+      "En avance au score, contrôlez le tempo ; en retard, poussez sans paniquer !"
+    ],
+    "regles_et_score": "Score normal de match (2 points / 3 points / lancers francs). Règle spécifique : si le même joueur monte la balle deux fois de suite, ballon rendu à l'adversaire. Bonus liés au thème : +2 points bonus chaque fois qu'un meneur d'intérim franchit la médiane sous 6 secondes, annonce fort le système et délivre une passe décisive (ou crée un panier sur extra-pass) dans la possession ; +1 point bonus pour une séquence calme réussie de 3 passes minimum quand tu l'annonces.",
+    "criteres_reussite": [
+      "Au moins trois joueurs différents par équipe mènent efficacement le jeu durant le match.",
+      "Aucune violation des 8 secondes ni perte de balle par précipitation sur la rotation de mène.",
+      "Les porteurs d'intérim communiquent calmement et gardent une attitude constructive même après une erreur."
+    ],
+    "erreurs_frequentes": [
+      "Un joueur non-meneur se précipite pour tirer dès qu'il passe la médiane au lieu d'organiser ses partenaires.",
+      "Silence complet dès que le meneur titulaire joue sans ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 tout terrain avec la même alternance obligatoire entre deux porteurs.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les trois minutes et demande au banc d'observer la voix et le calme des meneurs."
+    },
+    "variante_plus_facile": "Autorise un joueur à monter la balle deux fois de suite mais pas trois, pour une transition plus progressive en U13.",
+    "variante_plus_difficile": "Impose que quatre joueurs différents par mi-temps assurent au moins deux montées de balle chacun.",
+    "progression": "En match officiel, donne régulièrement des séquences sans meneur principal à tes arrières pour entretenir cette polyvalence."
+  }
+]

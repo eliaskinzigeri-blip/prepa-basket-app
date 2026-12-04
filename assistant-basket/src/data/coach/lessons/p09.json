@@ -1,0 +1,137 @@
+{
+  "id": "p09",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Le Spain pick and roll : coordonner l'écran dans le dos et les coins",
+  "resume": "Tu fais travailler à l'équipe la coordination à trois dans l'axe (écran porteur, roulement, écran dans le dos et pop) avec verrouillage des deux coins pour punir drop, switch et blitz.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, le trio central synchronise l'écran porteur, le roulement, l'écran dans le dos et le pop à 3 points pendant que les deux joueurs des coins verrouillent l'espacement, permettant au porteur de trouver le lob au cercle, le tir ouvert ou le short roll.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le Spain pick and roll, ou Stack pick and roll, est une action à trois joueurs dans l'axe central devenue un classique du jeu moderne. Juste après un écran porteur posé au sommet par l'intérieur (5) pour le porteur (1), un troisième joueur — le plus souvent l'arrière (2) ou l'ailier (3) — vient poser un écran dans le dos (back screen) sur le défenseur du rouleur, avant d'exploser à l'extérieur derrière l'arc (pop). Pour toi, coach, la clé collective est l'immobilité des deux partenaires dans les coins : en restant ancrés derrière la ligne à 3 points, ils empêchent les aides de sauver la raquette et forcent un dilemme entre lob au cercle et tir ouvert."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain. Place le 1 au sommet avec ballon, le 5 près du coude droit prêt à monter poser l'écran porteur, le 2 près du coude opposé prêt pour l'écran dans le dos, et 3 et 4 ancrés dans les deux coins. Travaille d'abord le timing à 3 contre 2 sans les coins, puis à 5 contre 5. Demande au 1 d'être patient en sortie d'écran pendant que le 5 plonge vers le cercle. Enseigne au 2 à attendre l'angle pris par le porteur avant de glisser dans l'angle mort du défenseur du rouleur, de planter ses appuis puis d'exploser vers l'arc mains prêtes."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans le prolongement d'un coude ou derrière le panier pour juger l'alignement vertical des trois acteurs dans l'axe. Observe d'abord le timing du 2 : arrive-t-il trop tôt (la défense parle et change) ou trop tard (collision avec le 5 dans la raquette) ? Vérifie ensuite que 3 et 4 ne bougent pas d'un mètre de leurs coins : s'ils montent vers l'aile, leurs défenseurs ferment le lob. Enfin, observe la lecture du porteur face à la couverture défensive : face au drop, il choisit entre lob au 5 et pop du 2 ; face au blitz, il trouve le 5 en short roll pour relayer."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique le Spain pick and roll comme un piège en deux temps : « Écran devant, écran dans le dos ! » Donne à chacun une mission claire pour éviter les embouteillages. Dis au porteur : « Sois patient et fixe l'axe pour laisser le piège se refermer ». Dis au rouleur : « Plonge droit vers le cercle ou arrête-toi aux lancers francs en short roll si on te piège ». Dis au troisième joueur : « Attends la sortie du dribble, plante-toi dans le dos du grand, puis explose à 3 points ». Rappelle enfin aux deux joueurs des coins qu'en restant immobiles derrière l'arc, ils sont aussi décisifs que ceux qui touchent le ballon."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 est au sommet avec ballon, 5 monte du coude droit pour poser l'écran porteur, 2 attend près du coude gauche pour l'écran dans le dos, et 3 et 4 sont ancrés dans les deux coins.",
+      "defense": "D1 contrôle le ballon au sommet, D5 se prépare en drop devant la raquette, D2 surveille 2 près de la raquette, D3 et D4 collent les coins.",
+      "regard_du_coach": "Les deux coins sont tenus bas et 2 patiente pour ne pas dévoiler l'écran dans le dos trop tôt."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 contourne l'écran du 5 vers l'axe gauche, le 5 plonge franchement en roller vers le cercle. Au moment exact où D5 recule en drop, 2 glisse dans l'angle mort de D5 et plante ses appuis dans son dos.",
+      "defense": "D1 passe au-dessus ou poursuit, D5 est bloqué dans son recul par le dos de 2, et D2 doit suivre ou choisir d'échanger en urgence.",
+      "regard_du_coach": "2 est immobile au contact dans le dos de D5, sans collision avec le 5 qui file au cercle."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 5 arrive libre sous le cercle tandis que 2 explose en pop vers le haut droit derrière l'arc à 3 points. 1 garde son dribble vivant pour lire la réaction de D2 et D5.",
+      "defense": "Si D2 aide sur le rouleur au cercle, 2 est grand ouvert à 3 points ; si D2 suit 2 sur son pop, D5 est toujours bloqué et le 5 est seul sous le panneau.",
+      "regard_du_coach": "1 lit la cible libre : passe lobée au 5 si D2 suit 2, ou passe directe au 2 si D2 reste bas."
+    },
+    {
+      "temps": "4",
+      "attaque": "Variante si la défense fait blitz (prise à deux sur 1) : 5 s'arrête en short roll aux lancers francs pour recevoir la passe de 1, puis sert soit 2 sur son pop à 3 points, soit 3 ou 4 dans le coin si une aide quitte la ligne de fond.",
+      "defense": "D1 et D5 serrent le porteur haut, D2 flotte entre le short roll et le pop, et D3 ou D4 doivent protéger la peinture.",
+      "regard_du_coach": "Le ballon ressort vite du piège vers le short roll, et les coins restent prêts à sanctionner ou attaquer le close-out."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'être patient à la sortie de l'écran porteur pour laisser l'écran dans le dos s'installer, de fixer l'axe en dribble et de lire dans l'ordre : finition directe, lob au 5 ou ressortie vers le 2.",
+    "arriere": "Demande au 2 de maîtriser le timing de l'écran dans le dos : attendre l'angle du porteur, se planter immobile dans l'angle mort de D5 puis exploser à 3 points, mains prêtes à tirer ou attaquer le close-out.",
+    "ailier": "Demande au 3, lorsqu'il est dans le coin, de rester ancré derrière l'arc sans bouger pour interdire l'aide de D3 ; lorsqu'il pose l'écran dans le dos, d'appliquer les mêmes repères que le 2.",
+    "ailier_fort": "Demande au 4 de verrouiller l'autre coin avec la même discipline pour ouvrir la raquette au rouleur, prêt à recevoir la passe de renversement si D4 finit par quitter son coin.",
+    "pivot": "Demande au 5 de poser un écran porteur solide puis de plonger droit vers le cercle pour le lob, de s'arrêter en short roll si la défense piège le 1, et de verrouiller un petit défenseur en cas de switch."
+  },
+  "points_observation": [
+    "Le porteur attend que le 5 pose bien son écran puis garde son dribble vivant pour laisser le 2 agir.",
+    "Le troisième joueur (2) déclenche son écran dans le dos après la sortie du porteur, ni trop tôt ni trop tard.",
+    "Aucun accrochage ni faute offensive : le poseur de l'écran dans le dos est parfaitement immobile au contact.",
+    "Après le blocage sur D5, le 2 explose vite vers l'arc à 3 points, prêt à tirer.",
+    "Les deux joueurs dans les coins restent ancrés derrière la ligne et ne rentrent pas vers l'aile.",
+    "Face à un switch ou un blitz, l'équipe exploite le mismatch intérieur ou le relais en short roll."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le troisième joueur arrive trop tôt pour poser son écran dans le dos.",
+      "cause": "Il court avant même que le porteur ait pris l'écran du pivot.",
+      "correction_coach": "Donne un signal clair au 2 : « Tu démarres seulement quand le pied du porteur dépasse l'épaule du 5 »."
+    },
+    {
+      "erreur": "Collision dans la raquette entre le rouleur et le poseur de l'écran dans le dos.",
+      "cause": "Le 2 arrive en retard sur la trajectoire du 5 au lieu de viser le dos de D5.",
+      "correction_coach": "Travaille d'abord à 3 contre 2 au ralenti avec deux plots montrant le couloir de plongée du 5 et le point d'arrêt dans le dos de D5."
+    },
+    {
+      "erreur": "Un joueur du coin remonte vers l'aile pendant le pick and roll.",
+      "cause": "Il veut se montrer au porteur ou pense aider, mais ramène son défenseur vers la raquette.",
+      "correction_coach": "Place un plot dans chaque coin et impose la règle : « Pied sur le plot jusqu'au tir ou jusqu'à ce que ton défenseur vienne à deux mètres de la raquette »."
+    },
+    {
+      "erreur": "Le porteur envoie une passe lobée trop hâtive dans les bras de D2.",
+      "cause": "Il ne lit pas si D2 a suivi le pop ou est resté bas en couverture sur le rouleur.",
+      "correction_coach": "Demande au porteur de lire d'abord le dos de D2 : « S'il reste bas, c'est pop à 3 points ; s'il suit le pop, c'est lob au 5 »."
+    }
+  ],
+  "retenir": [
+    "Le Spain pick and roll coordonne écran porteur central, écran dans le dos sur D5 et pop à 3 points.",
+    "Le timing du troisième joueur décide de tout : jamais trop tôt, jamais trop tard.",
+    "Les deux coins restent ancrés pour empêcher toute aide sur le rouleur.",
+    "Face au drop : lob au cercle ou tir à 3 points sur pop ; face au switch : punir le mismatch.",
+    "Face au blitz sur le porteur : passe au 5 en short roll pour relayer."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un Spain pick and roll, ton arrière (2) court poser l'écran dans le dos deux secondes avant que le meneur prenne l'écran du pivot. Que se passe-t-il ?",
+      "options": [
+        "La défense a tout le temps de voir l'écran, communiquer et changer proprement",
+        "Le pivot obtient automatiquement trois lancers francs",
+        "Les joueurs des coins doivent couper au milieu",
+        "L'écran dans le dos devient plus difficile à contourner"
+      ],
+      "bonne": 0,
+      "explication": "Poser l'écran dans le dos trop tôt supprime l'effet de surprise : D2 et D5 se parlent à voix haute et échangent ou contournent sans difficulté."
+    },
+    {
+      "question": "En 5c5, le 2 vient de bloquer D5 dans son dos puis explose à 3 points. D2 suit le 2 sur sa sortie à 3 points et les coins restent verrouillés. Que doit lire le porteur ?",
+      "options": [
+        "Forcer la passe sur le 2 malgré le marquage serré",
+        "Envoyer la passe lobée au 5 qui roule seul vers le cercle",
+        "Reculer jusqu'au milieu de terrain",
+        "Prendre un tir contesté derrière le panneau"
+      ],
+      "bonne": 1,
+      "explication": "Puisque D5 est bloqué par l'écran dans le dos et que D2 suit le pop à 3 points pendant que les coins fixent leurs défenseurs, le 5 est complètement libre sous le cercle."
+    },
+    {
+      "question": "Pourquoi interdis-tu aux joueurs dans les coins (3 et 4) de couper ou de remonter pendant le Spain pick and roll ?",
+      "options": [
+        "Pour éviter qu'ils ne se fatiguent",
+        "Pour empêcher leurs défenseurs de venir en aide dans la raquette sur le roulement du 5",
+        "Parce que le règlement interdit de passer dans les coins",
+        "Pour laisser la place aux arbitres"
+      ],
+      "bonne": 1,
+      "explication": "En restant menaçants dans les coins derrière l'arc, 3 et 4 obligent D3 et D4 à rester loin de la raquette, garantissant l'espace pour le rouleur ou un tir ouvert si l'aide arrive."
+    }
+  ],
+  "indicateurs_match": [
+    "Qualité du timing sur l'action Spain : zéro faute offensive d'écran mobile et aucune collision entre le rouleur et le poseur de l'écran dos.",
+    "Nombre de paniers ou fautes provoquées sur lob au 5, short roll ou pop à 3 points après écran dans le dos.",
+    "Discipline des joueurs dans les coins : capacité à rester ancrés puis à sanctionner si leur défenseur aide."
+  ],
+  "duree_presentation_min": 12
+}

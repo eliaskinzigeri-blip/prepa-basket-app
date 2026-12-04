@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 2 monter à pleine vitesse de l'aile droite vers 1 en tête de raquette, pendant que 3 et 4 maintiennent D3 et D4 dans les coins. Exige de 2 qu'il vende un vrai écran pour forcer D1 et D2 à communiquer : c'est la base du ghost screen et du slip."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 sort fort en hedge ou en blitz avec D1 sur 1, demande à 2 de fuir avant contact en ghost screen derrière l'arc à droite, pendant que 1 décale son dribble à gauche. Vérifie aussi que 3 et 4 figent D3 et D4 dans les coins."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D1 et D2 ont hésité entre changer et suivre 1. Exige que 1 trouve aussitôt 2 grand ouvert à l'aile droite pour un tir en rythme ou pour attaquer le retour tardif de D2, pendant que 3 et 4 occupent D3 et D4 aux coins."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Autre lecture : si D1 et D2 anticipent un pre-switch pour couper la sortie de 2 vers l'arc, demande un slip immédiat avant contact. 2 pivote face à 1 et pique dans la raquette vide, tandis que 3 et 4 retiennent D3 et D4 dans les coins."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à 2 après son slip : qu'il adapte sa course à la hauteur de D2 et attaque le cœur de la raquette sur la passe de 1. Une fois servi dessous, il finit au cercle ou fixe D4 pour ressortir vers 4 dans le coin droit."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : laisser 2 arriver trop près de D1 et accrocher le contact en fuyant vers l'aile, ce qui offre un écran mobile à la défense. Depuis le banc, exige que 2 fuie toujours avant le contact ou plante deux appuis immobiles, avec 3 et 4 prêts à écarter."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : fais vendre l'approche de 2 près de 1 puis fuir avant contact — vers l'arc en ghost screen, vers le cercle en slip. Si D1 et D2 font hedge, blitz ou pre-switch, 1 punit l'espace libre avec 3 et 4 en relais."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "ghost screen",
+      "situation": "Ton meneur tient le ballon en tête de raquette pendant qu'un arrière sprinte depuis l'aile comme pour poser un écran. Demande-lui un ghost screen en fuyant derrière l'arc juste avant le contact pour exploiter l'hésitation des deux défenseurs."
+    },
+    {
+      "mot": "slip",
+      "situation": "À l'approche d'un écran sur le porteur à l'aile gauche, les deux défenseurs crient tôt pour changer ou piéger. Ordonne au poseur de faire un slip immédiat sans contact en tournant les épaules vers le ballon pour plonger droit au cercle."
+    },
+    {
+      "mot": "hedge",
+      "situation": "Dès que ton poseur s'approche du meneur en tête de raquette, son défenseur sort fort en hedge sur le porteur. Rappelle au poseur de s'écarter aussitôt vers l'arc ou de couper dans le dos pour punir l'espace laissé libre."
+    },
+    {
+      "mot": "blitz",
+      "situation": "La défense adverse déclenche un blitz sur ton meneur dès que l'écran arrive. Exige du poseur qu'il fuie immédiatement l'écran vers l'arc ou la raquette afin d'offrir une passe courte au meneur avant la fermeture du piège."
+    },
+    {
+      "mot": "pre-switch",
+      "situation": "Avant même que ton poseur n'atteigne la tête de raquette, deux défenseurs communiquent et réalisent un pre-switch. Au lieu de perdre du temps dans un faux écran, demande au coupeur d'enchaîner vers le cercle ou l'arc pour exploiter leur flottement."
+    },
+    {
+      "mot": "écran mobile",
+      "situation": "Ton attaquant veut fuir son faux écran mais touche le défenseur du porteur en pleine course vers l'aile. Corrige aussitôt depuis le banc pour éviter l'écran mobile : il doit soit fuir avant tout contact, soit planter ses deux pieds immobiles."
+    }
+  ]
+}

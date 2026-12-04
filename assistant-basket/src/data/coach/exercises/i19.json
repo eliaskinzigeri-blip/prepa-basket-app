@@ -1,0 +1,257 @@
+[
+  {
+    "id": "i19-e1",
+    "lesson_id": "i19",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Percée tête haute et arrêt pieds au sol avant l'aide",
+    "resume": "Sans opposition, les joueurs travaillent la pénétration en ligne droite jusqu'à un arrêt sur deux appuis puis le choix entre finition, passe ressortie et passe courte.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux files de dribbleurs (une au sommet, une à l'aile gauche), deux cibles fixes (un partenaire au dunker spot droit et un partenaire qui part de l'aile droite vers le coin droit) et deux plots d'arrêt à deux mètres du cercle. Tu te places sous le cercle avec un plot ou un chasuble en main pour simuler l'aide. Le dribbleur perce jusqu'au plot, garde les deux pieds au sol et exécute le geste correspondant à ton signal, puis prend la place d'une cible.",
+    "deroulement": [
+      {"etape": "Échauffement arrêt simultané", "duree_min": 2, "description": "Chaque joueur perce depuis les trois points jusqu'au plot d'arrêt en un ou deux dribbles et bloque les deux pieds au sol tête haute, sans sauter."},
+      {"etape": "Lecture du chasuble du coach", "duree_min": 3, "description": "Si tu restes bas sous le cercle, finition directe au lay-up ; si tu montes devant le porteur, dump-off au dunker spot ; si un partenaire s'écarte au coin, kick-out tendu."},
+      {"etape": "Synchronisation avec le drift au coin", "duree_min": 3, "description": "Dès que le sommet perce à droite, l'ailier droit glisse le long de l'arc vers le coin droit pour recevoir la passe ressortie équilibré."}
+    ],
+    "consignes_coach": [
+      "Tête haute dès le premier dribble : regarde devant toi, jamais le ballon.",
+      "Bloque les deux pieds au sol devant l'aide : celui qui saute en l'air a déjà perdu.",
+      "Partenaire côté balle, glisse jusqu'au coin dès que le porteur dépasse la ligne à trois points.",
+      "Donne des passes tendues dans les mains, jamais en cloche."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 percées sur 10, le joueur s'arrête sur deux pieds sans sauter avant la passe.",
+      "La passe part vers la bonne cible (dunker spot ou coin) selon ton signal dans 8 passages sur 10.",
+      "Le partenaire côté balle glisse derrière l'arc jusqu'au coin sans couper dans la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Sauter à deux pieds avant d'avoir décidé s'il faut tirer ou passer.",
+      "Baisser les yeux pendant le deuxième dribble et voir le signal trop tard.",
+      "Le receveur au coin reste immobile à l'aile ou mord la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec une seule file au sommet et deux cibles fixes qui tournent toutes les trois percées.",
+      "plus_de_joueurs": "Alterne droite et gauche avec quatre cibles permanentes et deux files de dribbleurs."
+    },
+    "variante_plus_facile": "Annonce à voix haute « dunker » ou « coin » dès le départ du dribbleur pour simplifier la prise d'information.",
+    "variante_plus_difficile": "Remplace les signaux visuels par deux joueurs semi-actifs dans la raquette qui choisissent au dernier moment de monter sur le porteur ou de rester collés.",
+    "progression": "L'exercice suivant introduit un vrai défenseur d'aide qui décide librement de protéger le cercle ou le shooteur."
+  },
+  {
+    "id": "i19-e2",
+    "lesson_id": "i19",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c1+1 : lire le deuxième rideau sur le côté",
+    "resume": "Un dribbleur avec un défenseur dans son dos attaque face à un défenseur d'aide et un coéquipier placé soit au coin soit au dunker spot.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille côté droit sur un demi-terrain. L'attaquant porteur démarre à l'aile droite avec un défenseur placé à un mètre derrière son épaule haute pour créer un retard réaliste. Un second attaquant se place alternativement au coin gauche ou au dunker spot gauche face à un unique défenseur d'aide dans la peinture. Au coup de sifflet, le porteur perce vers le cercle : le défenseur d'aide choisit de monter le contrer ou de rester sur le deuxième attaquant. Les joueurs tournent après chaque action.",
+    "deroulement": [
+      {"etape": "Série avec coéquipier au dunker spot", "duree_min": 4, "description": "L'aide choisit entre bloquer le cercle et surveiller le grand : le porteur finit si l'aide reste basse, ou lâche le dump-off."},
+      {"etape": "Série avec coéquipier au coin opposé", "duree_min": 4, "description": "Le deuxième attaquant est derrière l'arc : le porteur fixe le défenseur d'aide jusqu'à son engagement puis envoie un kick-out propre."},
+      {"etape": "Défi rapide par équipes de deux", "duree_min": 2, "description": "Chaque duo joue quatre actions mixtes et compte ses paniers valides."}
+    ],
+    "consignes_coach": [
+      "Fixe le torse du défenseur d'aide : ne passe pas avant qu'il ne s'avance vers toi.",
+      "S'il reste devant ton coéquipier, termine toi-même jusqu'à la planche.",
+      "S'il sort vers toi, garde les deux pieds au sol et donne une passe simple.",
+      "Coéquipier au coin : sois fléchi mains prêtes ; au dunker spot : montre deux mains au niveau du cercle."
+    ],
+    "regles_et_score": "Chaque duo joue six attaques (trois avec dunker spot, trois avec shooteur au coin). Panier marqué par le porteur sans aide : 2 points. Panier après dump-off ou tir à trois points après kick-out lorsque l'aide est venue : 3 points. Si le porteur saute sans cible ou force contre deux défenseurs alors qu'un partenaire est seul : 0 point et 1 point donné à la défense. Le duo avec le plus haut score gagne.",
+    "criteres_reussite": [
+      "Sur au moins 4 attaques sur 6, le porteur fait le bon choix entre finition et passe selon l'aide.",
+      "Aucun saut en l'air pour passer lorsque l'aide arrive devant le cercle.",
+      "Les passes de dump-off et kick-out sont propres et captées sans perte de balle."
+    ],
+    "erreurs_frequentes": [
+      "Lâcher la passe trop tôt alors que l'aide n'a pas encore quitté son joueur.",
+      "Forcer un lay-up impossible contre le défenseur d'aide au lieu de donner le dump-off.",
+      "Oublier le défenseur dans son dos en ralentissant trop tôt."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à quatre ou cinq joueurs sur un seul côté en changeant uniquement les deux défenseurs.",
+      "plus_de_joueurs": "Ouvre deux demi-côtés en alternance ou ajoute une deuxième file de duos derrière le milieu de terrain."
+    },
+    "variante_plus_facile": "Le défenseur dans le dos part avec deux mètres de retard pour laisser au porteur plus de temps devant le deuxième rideau.",
+    "variante_plus_difficile": "Le deuxième défenseur peut feinter l'aide puis revenir vite sur la passe, obligeant le receveur à enchaîner sur un tir rapide ou une attaque de close-out.",
+    "progression": "L'exercice suivant réunit trois attaquants et trois défenseurs pour combiner le mouvement sans ballon (drift et dunker spot)."
+  },
+  {
+    "id": "i19-e3",
+    "lesson_id": "i19",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 vivre avec le ballon : drift, lift et dunker spot",
+    "resume": "Trois attaquants apprennent à coordonner pénétration dans l'axe, glissement au coin côté balle et placement au dunker spot face à trois défenseurs.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 3c3 en demi-terrain : un meneur au sommet, un ailier à droite et un intérieur placé côté gauche près du dunker spot face à trois défenseurs. Un second trio ou quatuor attend au milieu de terrain. Au signal, le meneur perce l'intervalle vers la droite. L'ailier droit glisse aussitôt en drift vers le coin droit et l'intérieur ajuste sa position en restant à l'opposé du ballon. L'équipe qui défend passe ensuite en attaque pendant qu'un nouveau trio entre en défense.",
+    "deroulement": [
+      {"etape": "Mise en place des déplacements sans ballon", "duree_min": 3, "description": "Répète d'abord à vitesse contrôlée : quand 1 perce à droite, 2 glisse au coin droit et 5 tient le dunker spot gauche."},
+      {"etape": "Situation avec aide extérieure ou intérieure", "duree_min": 5, "description": "Les défenseurs choisissent qui vient aider : 1 lit entre finir seul, lâcher le kick-out à 2 au coin ou le dump-off à 5 dessous."},
+      {"etape": "Lecture libre depuis droite ou gauche", "duree_min": 4, "description": "1 peut attaquer à droite ou à gauche ; l'ailier s'ajuste vers le coin ou en soupape haute et 5 passe côté opposé au drive."}
+    ],
+    "consignes_coach": [
+      "Ailier côté balle : ne coupe jamais devant le drive, glisse jusqu'au coin pour ouvrir l'angle.",
+      "Intérieur : reste toujours à l'opposé de la pénétration pour garder ton dunker spot propre.",
+      "Porteur : lis qui s'avance dans la peinture avant de décider.",
+      "Si ton coéquipier a un close-out après ta passe, prépare-toi à couper ou à servir de soupape."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 pénétrations sur 10, l'ailier côté balle glisse en drift sans couper dans la raquette.",
+      "L'intérieur garde une ligne de passe dégagée au dunker spot opposé dans 8 actions sur 10.",
+      "Le porteur garde ses appuis au sol sur chaque passe de dépannage."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier reste planté à l'aile et le défenseur d'aide intercepte facilement la passe.",
+      "L'intérieur court vers le ballon et bloque le couloir de finition du meneur.",
+      "Le meneur force sa pénétration malgré l'arrivée simultanée de deux aides."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 en enlevant le défenseur de l'ailier ou celui de l'intérieur selon la priorité du moment.",
+      "plus_de_joueurs": "Fais tourner quatre équipes de trois toutes les deux possessions avec arbitrage du placement sans ballon."
+    },
+    "variante_plus_facile": "Annonce à l'avance si c'est le défenseur du coin ou celui de l'intérieur qui doit aider sur le drive.",
+    "variante_plus_difficile": "Si le défenseur de l'ailier part aider très tôt, autorise l'ailier à choisir entre glisser au coin ou couper dans le dos si son défenseur l'abandonne.",
+    "progression": "L'exercice suivant passe en jeu compté avec interdiction de sauter pour passer."
+  },
+  {
+    "id": "i19-e4",
+    "lesson_id": "i19",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 zéro saut : drive-and-kick sous contrainte",
+    "resume": "En 3c3 avec deux extérieurs et un intérieur, tout saut avec la balle sans tir entraîne perte de possession ; les passes de dépannage après fixation rapportent des bonus.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Installe un 3c3 sur demi-terrain avec trois équipes en rotation : deux extérieurs sur le périmètre et un intérieur mobile autour de la raquette. Les défenseurs jouent en individuel avec aide autorisée dans la peinture. Dès qu'un extérieur pénètre, il a interdiction de décoller les deux pieds du sol s'il passe la balle. L'équipe en attente arbitre avec toi les sauts sans cible et tient le score. Rotation toutes les trois possessions ou dès que la défense récupère.",
+    "deroulement": [
+      {"etape": "Présentation de la règle zéro saut", "duree_min": 2, "description": "Explique qu'un joueur en l'air qui lâche une passe donne immédiatement le ballon et un point à la défense."},
+      {"etape": "Manche 1 : focus dump-off et kick-out", "duree_min": 5, "description": "Les équipes jouent jusqu'à 10 points en cherchant à fixer l'aide avant de passer."},
+      {"etape": "Manche 2 : contre-aide rapide", "duree_min": 5, "description": "Les défenseurs feintent et tournent plus vite, poussant l'attaque à garder la tête haute et enchaîner."}
+    ],
+    "consignes_coach": [
+      "Pieds collés au parquet si tu veux passer : saute uniquement pour tirer.",
+      "Regarde le torse du défenseur du pivot : s'il fait deux pas vers toi, donne le dump-off.",
+      "Extérieur sans ballon, glisse au coin ou remonte au sommet selon le côté du drive.",
+      "Défenseurs : protégez le cercle et obligez le porteur à faire un choix."
+    ],
+    "regles_et_score": "Possession limitée à quatorze secondes. Panier marqué vaut 2 points (3 points derrière l'arc). Bonus de 2 points pour un panier sur dump-off au dunker spot ou un tir à trois points marqué sur kick-out après pénétration. Si le porteur décolle les deux pieds du sol pour faire une passe (jump pass), siffle perte de balle immédiate et +1 point pour la défense. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 passes sautées sanctionnées par manche et par équipe.",
+      "Au moins 3 paniers bonifiés par manche grâce à une lecture claire de l'aide.",
+      "Les intérieurs libèrent le couloir du dribbleur dans au moins 75 % des pénétrations."
+    ],
+    "erreurs_frequentes": [
+      "Sauter par réflexe dès qu'un grand adverse lève les bras dans la raquette.",
+      "Oublier de fixer le défenseur avant de passer, ce qui laisse la défense récupérée.",
+      "Rester statique à trois points sans ouvrir d'angle de kick-out."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 avec un passeur d'entrée au sommet qui entre ensuite ou reste en soupape fixe.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un demi-terrain avec manches courtes de trois possessions."
+    },
+    "variante_plus_facile": "N'inflige pas de point de pénalité sur un saut involontaire, siffle simplement une reprise de possession sans sanction au score.",
+    "variante_plus_difficile": "Impose qu'au moins une pénétration dans la peinture précède chaque tir extérieur, même en transition.",
+    "progression": "L'exercice suivant passe en 4c4 pour intégrer la deuxième passe après le kick-out (extra-pass) et le lift côté faible."
+  },
+  {
+    "id": "i19-e5",
+    "lesson_id": "i19",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : drive, kick-out, extra-pass et dunker spot",
+    "resume": "En 4c4 demi-terrain, l'attaque combine pénétration dans l'intervalle, déplacement coordonné des trois sans-ballon et passe supplémentaire si la défense tourne.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Organise un 4c4 sur demi-terrain (trois extérieurs au sommet, à l'aile et au coin faible, plus un intérieur au dunker spot opposé) face à quatre défenseurs. Une troisième équipe en attente note les choix réussis. À chaque possession, la première attaque d'intervalle doit provoquer la sortie d'une aide : le joueur côté balle glisse en drift, le côté opposé remonte en lift pour offrir l'extra-pass et l'intérieur se rend disponible dessous. Rotation toutes les trois possessions.",
+    "deroulement": [
+      {"etape": "Mise en place à quatre", "duree_min": 2, "description": "Positionne les quatre postes et rappelle la coordination entre drift côté fort, lift côté faible et dunker spot."},
+      {"etape": "Manche 1 : première passe d'aide obligatoire", "duree_min": 5, "description": "Les équipes jouent jusqu'à 10 points en valorisant particulièrement le kick-out suivi d'une extra-pass vers le lift."},
+      {"etape": "Régulation coach", "duree_min": 2, "description": "Tu stoppes brièvement pour montrer une belle lecture de dump-off et une rotation de lift trop lente à corriger."},
+      {"etape": "Manche 2 : attaque rapide 12 secondes", "duree_min": 5, "description": "Même jeu avec possession limitée à douze secondes pour reproduire la pression de match."}
+    ],
+    "consignes_coach": [
+      "Fixe la première aide et passe ; si le coin est fermé par la rotation, enchaîne sur le lift.",
+      "Côté faible, ne restez pas figés : remontez vers l'aile dès que la balle pénètre côté opposé.",
+      "Intérieur, change de côté si le porteur attaque vers toi : reste toujours derrière l'aide.",
+      "Défenseurs, parlez sur les rotations : « j'ai balle », « je prends le coin », « je récupère le grand »."
+    ],
+    "regles_et_score": "Possession de quinze secondes en manche 1, douze secondes en manche 2. Panier marqué : 2 points (3 points derrière l'arc). Bonus de 1 point pour un panier sur dump-off ou kick-out direct ; bonus de 2 points si le panier suit un kick-out puis une extra-pass vers le joueur qui a fait le lift. Malus de 1 point pour tout saut sans tir ou toute coupe dans le couloir du dribbleur. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des pénétrations s'accompagnent d'un drift ou d'un lift coordonné sans encombrer la raquette.",
+      "Au moins 3 paniers par manche viennent d'un dump-off ou d'une extra-pass après kick-out.",
+      "Moins de 2 pertes de balle sous le cercle liées à un saut sans cible."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur au coin faible oublie de remonter vers l'aile lors d'un drive côté opposé.",
+      "Le porteur force entre deux aides au lieu d'accepter la passe simple.",
+      "Le premier receveur du kick-out tire dans la main du défenseur en rotation au lieu de donner l'extra-pass."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 en supprimant le deuxième extérieur côté opposé et en gardant les règles de drift et dump-off.",
+      "plus_de_joueurs": "Passe en 5c5 avec un cinquième attaquant au coin faible ou fais tourner trois équipes de quatre."
+    },
+    "variante_plus_facile": "Interdis à la défense d'aider depuis le côté faible avant que le dribbleur n'ait atteint la ligne des lancers francs.",
+    "variante_plus_difficile": "Impose qu'un tir extérieur ne soit valable que s'il suit une passe ressortie depuis l'intérieur de la raquette.",
+    "progression": "Le match à thème final rassemble toute l'équipe en 5c5 pour appliquer ces principes face à toutes les rotations défensives."
+  },
+  {
+    "id": "i19-e6",
+    "lesson_id": "i19",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : battre le second rideau",
+    "resume": "Match 5c5 en demi-terrain où la lecture collective de l'aide (finition, dump-off, kick-out et mouvement sans ballon) est récompensée au score.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 en demi-terrain entre deux équipes en chasubles (ou trois équipes de cinq en rotation toutes les quatre minutes si vous êtes quinze). Les remplaçants comptent avec toi les points bonus et les fautes de lecture. L'attaque démarre chaque possession au sommet ou sur une aile ; la défense joue en homme à homme avec aide et rotations libres. Fais un retour collectif clair entre les deux mi-temps.",
+    "deroulement": [
+      {"etape": "Briefing du thème et du barème", "duree_min": 2, "description": "Rappelle les trois réponses sur pénétration (pas d'aide = cercle, aide intérieure = dump-off, aide extérieure = kick-out) et les règles sans ballon."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match 5c5 avec annonce en direct des points bonus et des pénalités sur sauts sans cible."},
+      {"etape": "Ajustement au banc", "duree_min": 2, "description": "Tu soulignes deux bonnes lectures collectives et corriges le placement du dunker spot ou du drift."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Seconde mi-temps à haute intensité avec maintien du score cumulé."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Relevez ensemble le nombre de pertes de balle évitées dans la raquette et annonce l'équipe gagnante."}
+    ],
+    "consignes_coach": [
+      "Percez tête haute pour forcer l'aide à bouger, mais gardez vos appuis au sol pour passer.",
+      "Si la défense n'aide pas, allez finir fort au cercle.",
+      "Sans ballon, faites vivre les angles : drift au coin côté balle, lift côté opposé, dunker spot dessous.",
+      "En défense, fermez la raquette puis sprintez en rotation sur les extra-passes."
+    ],
+    "regles_et_score": "Deux mi-temps de six minutes, possession de seize secondes. Panier à deux points vaut 2 points, tir à trois points vaut 3 points. Bonus thème : +2 points pour un panier marqué sur dump-off au dunker spot après aide intérieure, ou sur kick-out suivi d'un tir ouvert après drift ; +1 point supplémentaire si un tir ouvert vient d'une extra-pass après la première ressortie. Malus : -1 point si un porteur saute en l'air sans cible pour passer dans la raquette, ou si un partenaire coupe dans le couloir du porteur en drive. L'équipe au score cumulé le plus élevé gagne.",
+    "criteres_reussite": [
+      "Au moins 4 paniers bonifiés par mi-temps sur dump-off, kick-out ou extra-pass.",
+      "Moins de 2 pertes de balle par mi-temps causées par un saut sous le cercle.",
+      "Au moins 70 % des pénétrations laissent le couloir dégagé grâce au mouvement des quatre partenaires."
+    ],
+    "erreurs_frequentes": [
+      "Forcer des tirs contestés dans la peinture dès que le score se resserre.",
+      "Rester statique côté opposé pendant les pénétrations en fin de mi-temps.",
+      "Envoyer des passes lobées lentes au lieu de passes claquées dans les fenêtres ouvertes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain en supprimant un poste extérieur côté faible tout en gardant le dunker spot.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les quatre minutes avec score cumulé individuel."
+    },
+    "variante_plus_facile": "Retire le malus sur les sauts et accorde +1 point dès qu'une passe ressortie depuis la peinture crée un tir ouvert, même manqué.",
+    "variante_plus_difficile": "Passe sur tout le terrain en 5c5 réel afin de lier ces lectures d'aide aux situations de jeu rapide.",
+    "progression": "Bilan de la leçon i19 : ces lectures de pénétration-ressortie s'associent parfaitement au jeu à deux arrière/intérieur de la leçon suivante."
+  }
+]

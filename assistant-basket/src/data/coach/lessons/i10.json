@@ -1,0 +1,136 @@
+{
+  "id": "i10",
+  "level": "intermediaire",
+  "theme": "Écrans sans ballon",
+  "title": "Les écrans doubles et décalés (stagger) : double lecture pour le tireur",
+  "resume": "Tu enseignes à ton équipe à organiser deux écrans espacés et échelonnés (stagger) afin de fatiguer le défenseur poursuivant et d'enchaîner deux lectures collectives successives.",
+  "objectif_equipe": "Sur un stagger, les deux poseurs restent nettement espacés et immobiles, le tireur réalise deux lectures successives (straight cut, curl, back-door ou flare sur switch) et le passeur attend la sortie du second écran pour délivrer la balle.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Contre un bon défenseur capable de franchir un écran unique, un seul pin-down ne suffit parfois plus. Le double écran décalé (stagger) aligne deux poseurs espacés à des profondeurs légèrement échelonnées sur la trajectoire d'un coupeur, comme dans le départ Floppy. Ce dispositif oblige le défenseur poursuivant à franchir deux obstacles d'affilée et force toute la défense à communiquer en urgence. Collectivement, tu entraînes cinq joueurs coordonnés : un porteur patient au sommet, deux poseurs qui créent un véritable couloir d'obstacles sans se coller, un tireur qui fait deux lectures successives et un ailier opposé qui maintient l'espace."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un départ Floppy sur demi-terrain : le meneur (1) au sommet avec le ballon, l'arrière (2) sous le cercle, le pivot (5) près du bloc droit, l'ailier fort (4) plus haut vers le coude droit, et l'ailier (3) écarté dans le coin gauche. Veille à laisser un net écart entre le 5 et le 4 pour former deux écrans distincts. Au signal, le 2 marche un pas à gauche pour piéger D2, puis accélère en rasant l'épaule du 5 puis celle du 4. Commence à vide pour régler l'espacement, ajoute D2 puis D4 et D5 pour travailler les quatre lectures, avant d'ouvrir le 5 contre 5."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Le premier repère est l'écartement entre les deux poseurs : s'ils se collent l'un à l'autre, le stagger devient un bloc unique que D2 contourne en une seule foulée. Observe ensuite le coupeur : il doit raser chaque épaule et surtout faire deux lectures successives, une au 5 et une au 4, sans décider sa sortie avant le départ. Si D2 passe dessous, il sort droit derrière l'arc (straight cut). Si D2 colle dans le dos, il enroule en curl autour du 4. Si D2 anticipe trop haut dès le 5, il coupe back-door. Enfin, si la défense change sur le 4, le 2 écarte en flare pendant que le 4 roule."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne cette formule simple à retenir : « Deux écrans, c'est deux lectures, jamais un mur collé ! » Place d'abord les deux poseurs collés puis espacés d'un grand pas pour montrer aux jeunes combien l'écart entre le 5 et le 4 complique la poursuite du défenseur. Demande au coupeur de raconter à voix haute sa lecture après chaque passage : « J'ai vu D2 dessous, je tire » ou « Il me suit, je curl ». Rappelle au passeur qu'il doit garder patience et ne jamais envoyer la balle avant que le receveur ait franchi le deuxième poseur et révélé son choix."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 tient le ballon au sommet. Le 2 démarre sous le cercle pendant que le 5 et le 4 s'alignent en stagger échelonné côté droit avec un espace d'un grand pas entre eux. Le 3 écarte la défense dans le coin gauche.",
+      "defense": "D1 contrôle le porteur. D2 colle le 2 devant le cercle. D5 et D4 se placent côté raquette de leurs attaquants. D3 surveille le coin opposé en aide.",
+      "regard_du_coach": "Les poseurs 5 et 4 laissent-ils bien un espace net entre eux au lieu de se coller ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 2 fait un pas de feinte à gauche pour engager D2, puis accélère en rasant l'épaule du 5 avant d'aborder le 4. Le 1 reste patient au sommet et décale légèrement vers la droite si besoin.",
+      "defense": "D2 franchit le premier obstacle puis doit immédiatement réagir face au second écran du 4. D5 et D4 doivent annoncer les passages ou un éventuel changement.",
+      "regard_du_coach": "Le 2 rase-t-il l'épaule du 5 puis celle du 4 sans laisser de couloir libre à D2 ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Deuxième lecture sur le 4 : si D2 glisse dessous, le 2 sort en straight cut à 3 points à l'aile droite ; si D2 le poursuit dans le dos, le 2 enroule en curl serré vers la raquette.",
+      "defense": "D2 reste bloqué derrière le 4 ou tente de couper par le bas. D4 doit protéger le curl tout en surveillant son propre attaquant.",
+      "regard_du_coach": "Le 2 adapte-t-il réellement sa sortie aux hanches de D2 au deuxième écran ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Si D2 anticipe très haut dès le 5, le 2 rejette en back-door vers le panier. Si D4 change sur le 2, le 2 s'écarte en flare et le 4 roule vers le cercle dans le dos de D2.",
+      "defense": "D2 coupe par le haut ou change avec D4. D3 est obligé de rester collé au coin gauche ou d'aider en retard, libérant une passe extra.",
+      "regard_du_coach": "Le 1 attend-il que la lecture soit claire avant de passer, et le poseur roule-t-il sur le switch ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur au sommet d'être patient et de ne lâcher le ballon qu'au moment où le coupeur franchit le second écran et montre sa lecture. Il surveille également le second poseur qui roule au cercle en cas de changement défensif.",
+    "arriere": "Demande à l'arrière de partir avec patience sous le cercle en attirant son défenseur à l'opposé, puis de frôler successivement les deux épaules sans prédéterminer sa sortie : straight cut, curl, back-door ou flare sur switch.",
+    "ailier": "Demande à l'ailier côté faible d'occuper le coin pour empêcher son défenseur de fermer le curl dans la raquette. Lorsqu'il joue le rôle de premier poseur dans un stagger, il respecte l'écartement avec le second poseur puis s'écarte au tir.",
+    "ailier_fort": "Demande à l'ailier fort d'assurer le second écran près du coude ou de l'aile sans jamais se coller au premier poseur. Après le passage, il s'écarte en pop ou roule fermement au cercle dès que la défense change.",
+    "pivot": "Demande au pivot de planter le premier verrou près du bloc avec des appuis larges et immobiles, tout en laissant un mètre et demi d'espace jusqu'au second poseur. Il reste prêt à verrouiller ou rouler si les défenseurs se gênent."
+  },
+  "points_observation": [
+    "Les deux poseurs maintiennent un espace franc entre eux pour former deux obstacles distincts.",
+    "Le tireur fixe d'abord son défenseur à l'opposé avant d'accélérer vers le premier écran.",
+    "Le tireur rase les épaules des deux poseurs sans laisser de couloir au poursuivant.",
+    "Le tireur réalise deux lectures successives au lieu de décider sa sortie avant de partir.",
+    "Le passeur patiente jusqu'à la sortie du deuxième écran et repère aussi le roulement sur switch.",
+    "L'ailier opposé conserve son espacement dans le coin pour ne pas encombrer la peinture."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les deux poseurs se collent l'un à l'autre.",
+      "cause": "Ils veulent former un gros mur mais suppriment l'intérêt de la double lecture.",
+      "correction_coach": "Place deux plots espacés de deux mètres au sol et impose à chaque poseur de rester sur son propre repère."
+    },
+    {
+      "erreur": "Le tireur décide sa sortie à l'avance et fonce droit dans le défenseur.",
+      "cause": "Il récite un tracé appris par cœur au lieu de lire les hanches de D2 à chaque bloc.",
+      "correction_coach": "Demande au défenseur de changer de réaction au premier ou au deuxième écran et oblige le tireur à annoncer son choix à voix haute."
+    },
+    {
+      "erreur": "Le tireur passe loin des poseurs et laisse un couloir au défenseur.",
+      "cause": "Il accélère en grand virage autour du stagger.",
+      "correction_coach": "Demande-lui de toucher avec son épaule extérieure le bras ou l'épaule du premier puis du second poseur."
+    },
+    {
+      "erreur": "Le passeur envoie la balle trop tôt pendant que le tireur est encore entre les deux écrans.",
+      "cause": "Il anticipe un tir à l'aile alors que le défenseur force un curl ou un back-door.",
+      "correction_coach": "Interdis toute passe avant que le coupeur ait dépassé le niveau du second poseur."
+    }
+  ],
+  "retenir": [
+    "Espace les deux poseurs : deux écrans séparés fatiguent deux fois plus le défenseur.",
+    "Fais deux lectures successives : une au premier écran, une au second.",
+    "Défenseur dans le dos : curl ; dessous : straight cut ; trop haut : back-door.",
+    "Sur changement défensif, le tireur s'écarte et le poseur roule au cercle."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'un stagger, tes deux intérieurs se placent collés épaule contre épaule et le défenseur contourne les deux sans effort. Que corriges-tu immédiatement ?",
+      "options": [
+        "Tu demandes au meneur de passer avant que le coupeur ne démarre",
+        "Tu écartes les deux poseurs d'environ deux mètres pour créer deux obstacles et deux lectures distinctes",
+        "Tu places les deux poseurs dans le coin opposé",
+        "Tu demandes au coupeur de courir deux mètres plus loin des poseurs"
+      ],
+      "bonne": 1,
+      "explication": "Deux poseurs collés ne forment qu'un seul obstacle facile à contourner d'une seule foulée. Les espacer crée deux franchissements successifs et piège le défenseur entre deux décisions."
+    },
+    {
+      "question": "Sur le stagger, le tireur a franchi le premier poseur et arrive sur le second en voyant son défenseur passer en dessous pour couper le curl. Quelle sortie doit-il choisir ?",
+      "options": [
+        "Un curl serré droit dans son défenseur",
+        "Un arrêt entre les deux poseurs",
+        "Un straight cut droit derrière la ligne à 3 points pour tirer en rythme",
+        "Un retour sous le panier"
+      ],
+      "bonne": 2,
+      "explication": "En passant dessous, le défenseur ferme la raquette mais reste loin de l'arc derrière deux obstacles. Sortir droit derrière la ligne à 3 points offre un tir ouvert."
+    },
+    {
+      "question": "Dès le premier écran du stagger, le défenseur anticipe très haut par-dessus pour interdire complètement la sortie vers l'arc. Que doit faire le tireur ?",
+      "options": [
+        "Rejeter le stagger en coupant aussitôt back-door vers le panier",
+        "Insister en sprintant vers la ligne de touche",
+        "Poser un écran sur son propre meneur",
+        "Attendre quatre secondes que D2 redescende"
+      ],
+      "bonne": 0,
+      "explication": "Lorsque le défenseur monte trop haut dès le premier bloc, il ouvre tout l'espace dans son dos. Le rejet back-door vers le cercle punit immédiatement cette sur-anticipation."
+    }
+  ],
+  "indicateurs_match": [
+    "Distance maintenue entre les deux poseurs sur chaque stagger (jamais collés).",
+    "Variété des sorties utilisées en match (straight cut, curl, back-door, flare) en réponse à la défense.",
+    "Nombre d'avantages créés sans perte de balle sur la patience du passeur au sommet."
+  ],
+  "duree_presentation_min": 10
+}

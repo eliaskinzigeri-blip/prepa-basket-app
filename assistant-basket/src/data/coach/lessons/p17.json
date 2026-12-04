@@ -1,0 +1,131 @@
+{
+  "id": "p17",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Les feintes en triple menace : jab, tir et passe au service du collectif",
+  "resume": "Apprends à tes joueurs à déséquilibrer le défenseur direct et à figer les aides grâce aux feintes depuis la triple menace, sans gaspiller leur dribble ni commettre de marcher.",
+  "objectif_equipe": "Enchaîner réception en triple menace, lecture d'une demi-seconde et feinte crédible (départ, tir ou passe) tout en maintenant un espacement à cinq joueurs permettant d'attaquer la réaction défensive sans perte de balle.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Avant de poser un seul dribble, le porteur de balle dispose d'un avantage tactique majeur : la défense ne sait pas s'il va tirer, passer ou pénétrer. Toutes les feintes efficaces partent donc d'une posture basse et équilibrée de triple menace, ballon protégé à la hanche et pied de pivot verrouillé. Leur but n'est jamais de faire du spectacle, mais de déplacer les appuis du défenseur direct et de manipuler le regard des aides défensives. À l'échelle de l'équipe, une feinte réussie sans dribble économise du temps à l'horloge, préserve l'espacement collectif et ouvre des couloirs propres vers le cercle ou vers les tireurs extérieurs."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Tu entraînes trois feintes courtes et réalistes liées à la lecture du terrain entier. D'abord, la feinte de départ (jab step), où le porteur projette vivement son pied libre, ses épaules et son regard vers l'avant, avec option de bascule arrière en feinte de tir. Ensuite, la feinte de tir (pump fake), en montant le ballon directement depuis la poche de tir avec les yeux sur l'anneau sans jamais baisser le cuir avant. Enfin, la feinte de passe vers un coupeur, le poste bas ou le coin, pour figer les aides. Pendant ce temps, les quatre joueurs sans ballon conservent des lignes de passe propres sans s'approcher du porteur."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord si tes joueurs gaspillent leur dribble par réflexe dès la réception au lieu de prendre une demi-seconde en triple menace pour lire la sortie défensive. Sur les feintes de départ, vérifie que les épaules et les hanches accompagnent le pied libre : un simple coup de pied mou ne fait bouger aucun défenseur. Sur les feintes de tir, surveille deux fautes fréquentes : baisser le ballon aux genoux avant de le monter, et décoller le pied de pivot avant que le ballon quitte la main au départ en dribble. Regarde enfin les partenaires sans ballon : s'ils coupent vers le porteur pendant sa feinte, ils ramènent des aides."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne à tes joueurs une règle d'or simple à retenir : « Ne tue pas ta triple menace par un dribble inutile ; lis la défense une demi-seconde. » Explique-leur comment choisir en fonction de la réponse adverse : « Si ton défenseur recule sur ta feinte de départ, prends ton tir ; s'il reste planté, attaque son pied avant ; s'il saute sur ta feinte de tir, balaie bas le ballon et lâche-le au sol avant de bouger ton pied de pivot. » Montre aussi aux quatre coéquipiers que leur immobilité au large ou leur coupe dans le dos donne toute sa puissance à la feinte de passe du porteur."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le meneur 1 vient de passer à l'arrière 2 à l'aile droite qui s'installe bas en triple menace. L'ailier 3 occupe le coin gauche, l'ailier fort 4 tient l'aile gauche et le pivot 5 se place au bloc droit.",
+      "defense": "D2 sort en sortie défensive sur 2. D1 contrôle l'axe haut, D4 et D3 couvrent le côté faible et D5 surveille le bloc droit prêt à aider dans la raquette.",
+      "regard_du_coach": "Vérifie que 2 bloque la balle à la hanche sans poser de dribble réflexe et que 1, 3 et 4 maintiennent des distances d'espacement larges."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 engage une feinte de départ (jab step) franche avec pied, épaule et regard vers l'axe, ou monte une feinte de tir depuis sa poche si D2 arrive lancé.",
+      "defense": "D2 réagit selon sa priorité : soit il recule d'un pas pour protéger la peinture, soit il décolle ses appuis pour contester le tir, tandis que D5 s'avance légèrement pour fermer le couloir.",
+      "regard_du_coach": "Observe l'engagement des épaules de 2 et le maintien de son pied de pivot fixé au sol."
+    },
+    {
+      "temps": "3",
+      "attaque": "Si D2 recule, 2 déclenche le tir en rythme ; si D2 saute, 2 balaie bas le ballon et démarre au dribble vers la peinture avant de réaliser une feinte de passe vers 5 au bloc droit qui fige D5 pour finir au cercle ou ressortir vers 3 et 4.",
+      "defense": "D2 est dépassé dans son élan et D5 hésite entre couper la passe au bloc bas et protéger l'anneau, laissant le côté faible exposé.",
+      "regard_du_coach": "Contrôle que le ballon touche le sol avant le lever du pied de pivot et que 5 reste disponible près du cercle pour recevoir ou libérer l'accès."
+    }
+  ],
+  "roles": {
+    "meneur": "En tête de raquette, utilise la feinte de passe vers le poste haut ou les ailes pour manipuler les aides défensives et teste les appuis de ton défenseur par un jab step avant d'engager l'action.",
+    "arriere": "À l'aile ou dans le coin, résiste au dribble réflexe à la réception, lis la sortie défensive en triple menace et sanctionne par une feinte de tir courte suivie d'un départ explosif ou d'un tir ouvert.",
+    "ailier": "Combine feinte de départ vers la ligne de fond et feinte de passe vers le poste bas pour piéger les défenseurs en sur-anticipation tout en gardant un espacement large quand tu n'as pas la balle.",
+    "ailier_fort": "Maintiens l'espace côté faible pendant la lecture du porteur ou propose une cible crédible dans le coin pour donner du poids à sa feinte de passe avant de couper ligne de fond si son défenseur regarde ailleurs.",
+    "pivot": "Ancre ta position au bloc bas ou au dunker spot pour attirer l'aide défensive sur la feinte de passe du pénétrateur, prêt à finir sur remise courte ou à libérer le couloir du cercle."
+  },
+  "points_observation": [
+    "Le porteur réceptionne bas en triple menace et lit la défense avant de poser un dribble.",
+    "Sur chaque feinte de départ, pied libre, épaules, hanches et regard s'engagent ensemble.",
+    "Sur la feinte de tir, le ballon monte directement de la poche sans être baissé aux genoux.",
+    "Au départ en dribble après feinte, le ballon quitte la main avant le décollement du pied de pivot.",
+    "Les feintes de passe ciblent réellement un partenaire visible pour faire bouger l'aide défensive.",
+    "Les coéquipiers sans ballon préservent les couloirs d'attaque sans tasser le jeu autour du porteur."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Ne bouger que la pointe du pied sur la feinte de départ sans engager ni les épaules ni le regard.",
+      "cause": "Manque d'intention offensive réelle et peur de perdre l'équilibre.",
+      "correction_coach": "Demande d'attaquer visuellement l'espace avec la tête, l'épaule et le pied comme pour partir réellement en un pas."
+    },
+    {
+      "erreur": "Baisser le ballon vers les genoux juste avant de monter une feinte de tir.",
+      "cause": "Geste parasite pour prendre de l'élan qui avertit le défenseur.",
+      "correction_coach": "Fais répéter la montée directe depuis la poche de tir à la hanche, regard planté sur le cercle."
+    },
+    {
+      "erreur": "Décoller le pied de pivot avant que le ballon ne soit lâché au sol en sortie de feinte (marcher Art. 25.2.1 FIBA).",
+      "cause": "Précipitation pour dépasser le défenseur qui vient de sauter sur la feinte.",
+      "correction_coach": "Rappelle la séquence obligatoire : « Balle au sol d'abord, pied arrière ensuite ! » avec des départs lents puis rapides."
+    },
+    {
+      "erreur": "Les quatre partenaires sans ballon coupent en désordre pendant que le porteur travaille en triple menace.",
+      "cause": "Impatience collective et envie d'aider trop près du porteur.",
+      "correction_coach": "Impose deux secondes de stabilité autour du porteur pour lui laisser le temps de lire son un-contre-un et les aides."
+    }
+  ],
+  "retenir": [
+    "Reçois bas en triple menace et lis la défense avant de gaspiller ton premier dribble.",
+    "Engage pied, épaules, hanches et regard ensemble pour rendre chaque feinte crédible.",
+    "Monte la feinte de tir directement depuis la poche sans baisser le ballon.",
+    "Lâche toujours le ballon en dribble avant de lever le pied de pivot.",
+    "Une feinte de passe crédible fige l'aide et libère tout le collectif."
+  ],
+  "quiz": [
+    {
+      "question": "À l'entraînement, tu remarques que tes ailiers lèvent régulièrement le pied de pivot trop tôt après une feinte de tir réussie. Quelle consigne corrige ce problème ?",
+      "options": [
+        "Leur demander de ne plus faire de feintes de tir et de dribbler dès la réception.",
+        "Insister pour qu'ils balayent bas le ballon et le lâchent vers le sol avant de décoller le pied de pivot.",
+        "Leur demander de sauter sur place avant de poser le premier dribble.",
+        "Placer les quatre coéquipiers autour de la raquette pour recevoir une passe directe."
+      ],
+      "bonne": 1,
+      "explication": "Pour éviter le marcher au départ en dribble (Art. 25.2.1 FIBA), le ballon doit quitter la main avant que le pied de pivot ne quitte le parquet, tout en passant bas pour protéger la balle."
+    },
+    {
+      "question": "Lors d'une pénétration dans la raquette après feinte, le défenseur intérieur adverse hésite entre aider sur le porteur et rester sur le pivot au bloc bas. Quelle manipulation collective libère le cercle ?",
+      "options": [
+        "Reculer en dribble vers le milieu de terrain.",
+        "Une feinte de passe franche du regard et des épaules vers le pivot au bloc bas pour faire bouger l'aide avant de finir.",
+        "Un arrêt immédiat suivi d'un tir à trois points en reculant.",
+        "Demander aux trois joueurs côté faible de courir dans la raquette."
+      ],
+      "bonne": 1,
+      "explication": "Une feinte de passe crédible vers le poste bas attire le défenseur intérieur sur la ligne de passe et dégage instantanément le couloir direct vers le panier (ou ouvre la passe s'il reste sur le porteur)."
+    },
+    {
+      "question": "Pourquoi est-il important que les partenaires sans ballon restent bien écartés pendant que le porteur utilise ses feintes en triple menace à l'aile ?",
+      "options": [
+        "Pour éviter de commettre une faute offensive hors ballon.",
+        "Pour garder les aides défensives éloignées et offrir au porteur un couloir libre dès que son défenseur direct réagit à la feinte.",
+        "Pour obliger l'arbitre à compter cinq secondes.",
+        "Pour empêcher le défenseur sur porteur de faire des pas glissés."
+      ],
+      "bonne": 1,
+      "explication": "Une feinte crée un avantage local contre le défenseur direct : si l'espacement est respecté, aucune aide proche ne peut fermer le couloir ou couper la ligne de passe."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de départs en dribble sanctionnés d'un marcher après feinte (objectif proche de zéro).",
+    "Proportion de réceptions à l'aile jouées en triple menace avec lecture avant le premier dribble.",
+    "Nombre de pénétrations ou de tirs ouverts obtenus directement après une feinte de tir, de départ ou de passe."
+  ],
+  "duree_presentation_min": 10
+}

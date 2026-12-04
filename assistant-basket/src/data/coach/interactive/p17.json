@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 2 à l'aile droite face à D2, avec 1 en tête de raquette devant D1, 3 dans le coin gauche devant D3 et 5 au bloc droit face à D5. Exige de 2 une posture basse de triple menace, pied de pivot fixé, pour garder tir, passe et départ."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Demande à 2 un jab step sec vers D2 en engageant pied, épaule et regard vers la raquette, pendant que 1, 3 et 5 tiennent D1, D3 et D5 écartés. Si D2 recule, 2 prend le tir ; si D2 reste bas, il enchaîne en rocker step."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 ferme fort sur le pump fake monté depuis la poche, demande à 2 de balayer bas le ballon et de garder son pied de pivot au sol jusqu'au dribble. 2 déborde D2 vers l'intérieur pendant que 5 occupe D5 au bloc et 1 et 3 écartent D1 et D3."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 2 entre près de la peinture avec D2 battu, demande-lui un pass fake franc du regard et des épaules vers 5 au bloc droit. D5 sursaute pour couper la passe devant 5, ce qui ouvre à 2 le chemin direct au cercle tandis que D1 et D3 surveillent 1 et 3."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à ton ailier 2 : ne jamais gaspiller son premier dribble à la réception pendant que 1, 3 et 5 fixent D1, D3 et D5. Qu'il lise D2 une demi-seconde en triple menace : tir si D2 recule sur le jab step, attaque s'il saute sur le pump fake."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : laisser tes joueurs décoller leur pied de pivot avant que la balle ne touche le sol après un pump fake ou un jab step face à D2. Depuis le banc, corrige ce marcher en imposant de poser le dribble avant de lever l'appui, pendant que 1, 3 et 5 restent disponibles."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : pars bas en triple menace avec un espacement propre de 1, 3 et 5. Exige d'engager pied, épaules et regard ensemble sur chaque jab step, pump fake ou pass fake pour lire D2, sans jamais lever le pied de pivot avant le dribble."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "triple menace",
+      "situation": "Ton ailier reçoit la passe à l'aile droite et résiste à l'envie de dribbler tout de suite. Exige qu'il fléchisse en triple menace, ballon protégé à la hanche, pour forcer son défenseur à hésiter entre monter sur le tir et protéger l'accès au cercle."
+    },
+    {
+      "mot": "jab step",
+      "situation": "À l'aile gauche, un défenseur serre ton joueur de près avant même le dribble. Demande-lui un jab step vif en engageant pied, épaule et regard vers la raquette : dès que le défenseur recule par peur du débordement, qu'il déclenche le tir."
+    },
+    {
+      "mot": "rocker step",
+      "situation": "Sur le premier jab step de ton attaquant vers l'axe, le défenseur recule à peine et reste bas sur ses appuis. Ordonne d'enchaîner en rocker step en basculant vers l'arrière et en levant les yeux au cercle pour punir toute réaction."
+    },
+    {
+      "mot": "pump fake",
+      "situation": "Ton shooteur reçoit la balle dans le coin droit pendant que son défenseur sprinte en retard pour contester. Rappelle-lui de placer un pump fake net depuis la poche sans bouger les pieds afin de faire sauter le défenseur et de le déborder."
+    },
+    {
+      "mot": "pass fake",
+      "situation": "Ton porteur tient le ballon à l'aile droite tandis que le pivot réclame au poste bas. Demande-lui un pass fake franc du regard et des épaules vers l'intérieur pour fixer l'aide et ouvrir la ligne de pénétration ou de tir."
+    },
+    {
+      "mot": "pied de pivot",
+      "situation": "Après avoir fait sauter son défenseur à l'aile gauche sur une feinte, ton attaquant veut démarrer vite vers le cercle. Insiste depuis le banc pour qu'il garde son pied de pivot collé au sol jusqu'au moment exact où la balle touche le parquet."
+    }
+  ]
+}

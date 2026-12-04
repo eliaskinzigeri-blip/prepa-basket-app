@@ -1,0 +1,137 @@
+{
+  "id": "i28",
+  "level": "intermediaire",
+  "theme": "Situations",
+  "title": "Former des joueurs capables de jouer meneur",
+  "resume": "Tu prépares tes joueurs extérieurs à basculer en arrière-meneur (combo guard) pour sécuriser la montée de balle, réguler le tempo et organiser l'équipe à cinq.",
+  "objectif_equipe": "Plusieurs joueurs sont capables de prendre les commandes en poste 1 sous pression : traverser sous 8 secondes, gérer les 24 secondes, ajuster le tempo, replacer les partenaires et lancer le jeu collectif.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Dans le basket actuel, une équipe jeune ne peut pas dépendre d'un seul porteur de balle. Quand ton meneur est fatigué, sanctionné par les fautes ou ciblé par une presse tout-terrain, tes extérieurs doivent savoir basculer en arrière-meneur (combo guard) et prendre les commandes sans perdre leurs repères. Jouer poste un ne signifie pas dribbler davantage ni forcer des tirs : c'est devenir ton relais sur le parquet pour sécuriser les huit secondes, réguler le rythme du match, replacer les partenaires et lancer la possession proprement. En formant plusieurs joueurs capables d'organiser le jeu, tu rends ton collectif beaucoup plus solide face à la pression."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "À l'entraînement, tu retires régulièrement le meneur habituel ou tu interdis à un même joueur de remonter la balle deux fois de suite pour responsabiliser tout le secteur extérieur. Tu travailles d'abord la sécurité en zone arrière : franchir la ligne médiane en moins de huit secondes avec le ballon et les deux pieds, en restant loin des coins pièges près des touches. Tu installes ensuite une routine d'organisation en zone avant : lever la tête, lire l'horloge des vingt-quatre secondes, annoncer fort le système et vérifier que personne ne se marche dessus. Enfin, tu fais travailler l'adaptation du tempo selon des scénarios de score."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord l'attitude du remplaçant à la mène : s'il baisse les yeux pour sur-dribbler sur place contre un défenseur agressif, il perd le fil de l'horloge et oublie ses cibles de passe. Vérifie ensuite s'il parle fort : un bon meneur d'intérim replace immédiatement deux coéquipiers collés sur la même aile avant de lancer l'action. Surveille la gestion des temps faibles : après deux ballons perdus, l'équipe a tendance à accélérer par panique ; ton arrière-meneur doit alors calmer le jeu par une passe sûre. Enfin, observe s'il sait quand même attaquer ou tirer dès que les coéquipiers sont servis."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes arrières et ailiers qu'endosser le rôle de meneur est une promotion collective, pas une corvée de dribble. Donne-leur quatre missions simples à réciter mentalement : « Traverser en huit secondes, parler fort, replacer l'équipe, puis passer avant de forcer. » Montre-leur que changer de rythme avec une hésitation ou un appui protège mieux la balle que trois dribbles spectaculaires sur place. Insiste aussi sur le langage corporel : après une perte de balle, le meneur d'intérim garde la tête haute et encourage ses coéquipiers pour éviter que le doute ne gagne tout le cinq."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Montée de balle en basket polyvalent : 2 prend la mène au sommet avec le ballon après avoir franchi le milieu en 5 secondes ; 1 s'écarte au coin gauche, 3 et 4 aux ailes, 5 au bloc droit.",
+      "defense": "D2 presse haut au niveau de la ligne médiane ; D1, D3, D4 et D5 s'alignent en homme à homme sur les extérieurs et la raquette.",
+      "regard_du_coach": "Vérifie que 2 a bien fait passer ses deux pieds et le ballon en zone avant sous les 8 secondes et qu'il lève la tête avant de lancer."
+    },
+    {
+      "temps": "2",
+      "attaque": "Après deux ballons perdus, 2 calme le tempo : il replace 3 et 1 s'ils sont trop proches, fait monter 5 au coude droit et passe sûrement à 3 à l'aile droite.",
+      "defense": "D2 tient le porteur au sommet ; D5 suit 5 vers le coude et D3 conteste la ligne de passe vers l'aile.",
+      "regard_du_coach": "Écoute la voix de 2 qui annonce le système et regarde si la première passe met les quatre partenaires en mouvement."
+    },
+    {
+      "temps": "3",
+      "attaque": "Lorsque l'adversaire est dans la pénalité (5 fautes d'équipe), 2 accélère le rythme en appelant l'écran porteur de 5 au sommet et attaque droit dans l'axe.",
+      "defense": "D2 passe sous pression et D5 sort pour contenir 2 ; D1 reste en aide dans le coin gauche et D4 ferme le côté opposé.",
+      "regard_du_coach": "Observe si 2 lit le contexte du match : attaquer le cercle pour provoquer une faute ou fixer l'aide avant de ressortir."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 fixe D1 près de la raquette et ressort vers 1 au coin gauche pour attaquer un close-out ou tirer ouvert, pendant que 5 plonge au cercle et 4 équilibre le haut.",
+      "defense": "D1 sprinte en fermeture (close-out) vers 1 dans le coin ; D5 revient sur le pivot et D2 glisse dans la peinture.",
+      "regard_du_coach": "Vérifie que 2 ne cherche pas à tout finir seul et récompense ses partenaires qui se sont écartés pour lui ouvrir la voie."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1 habituel quand tu joues sans ballon à côté d'un combo guard, tu t'écartes franchement dans un coin ou une aile pour libérer le haut de raquette. Tu restes un relais de sécurité s'il est pris à deux et tu punis les reprises défensives.",
+    "arriere": "En n°2 passant à la mène, tu sécurises la traversée en moins de huit secondes loin des touches, tu annonces les systèmes à voix haute et tu règles le tempo. Une fois les partenaires placés et servis, tu gardes ta menace de tir et de pénétration.",
+    "ailier": "En n°3, tu aides ton meneur d'intérim contre la pression en venant offrir une cible franche à 45 degrés ou en soutien arrière. Tu maintiens un grand écartement pour éviter tout embouteillage dans l'axe.",
+    "ailier_fort": "En n°4, tu offres un point d'appui au coude ou au poste haut pour casser la pression et calmer la possession. Tu communiques les écrans et tu assures l'équilibre défensif quand le meneur d'intérim pénètre.",
+    "pivot": "En n°5, tu viens vite poser un écran porteur ou remonter au poste haut lorsque ton équipe a besoin de stabiliser la balle. Tu parles fort sur les aides défensives adverses pour guider le porteur."
+  },
+  "points_observation": [
+    "Le porteur franchit la ligne médiane (ballon et deux pieds) sous les 8 secondes sans s'enfermer près des touches.",
+    "Le meneur d'intérim lève la tête dès l'entrée en zone avant, vérifie les 24 secondes et annonce l'action à voix haute.",
+    "Si deux partenaires se marchent dessus, le meneur les replace vocalement avant d'attaquer.",
+    "L'équipe adapte son tempo au score et aux séries (calmer après des pertes, accélérer sur pénalité).",
+    "Les partenaires viennent offrir des cibles sûres au lieu de laisser le porteur isolé contre la presse.",
+    "Le porteur garde une attitude positive et calme après une erreur ou une faute."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Sur-dribble sur place face à la pression jusqu'à la limite des 8 ou 24 secondes.",
+      "cause": "Volonté de battre le défenseur par des gestes compliqués au lieu d'utiliser une passe d'appui ou un changement de rythme.",
+      "correction_coach": "Impose la règle des 3 dribbles maximum en zone arrière avant une passe ou une accélération franche vers le centre."
+    },
+    {
+      "erreur": "Précipitation et tir forcé dès les cinq premières secondes alors que l'équipe mène ou vient de perdre deux ballons.",
+      "cause": "Confusion entre jouer meneur et vouloir sauver l'équipe par un exploit individuel.",
+      "correction_coach": "Installe une consigne de stabilisation : après deux pertes de balle, deux passes obligatoires avant tout tir."
+    },
+    {
+      "erreur": "Deux joueurs extérieurs occupent la même aile sans que personne ne corrige.",
+      "cause": "Silence sur le terrain et focalisation du porteur sur son dribble.",
+      "correction_coach": "Arrête l'action dès qu'un espacement est cassé et demande au porteur de replacer verbalement ses partenaires avant de jouer."
+    },
+    {
+      "erreur": "Abattement visible du meneur d'intérim après une balle perdue.",
+      "cause": "Pression d'un rôle inhabituel et peur de décevoir sur la montée de balle.",
+      "correction_coach": "Valorise immédiatement la passe simple réussie et rappelle que le leadership se voit surtout dans la réaction après une erreur."
+    }
+  ],
+  "retenir": [
+    "Jouer meneur veut dire sécuriser la balle, organiser et parler fort, pas tout faire seul.",
+    "Franchis la médiane (deux pieds et ballon) sous les 8 secondes loin des coins pièges.",
+    "Calme le tempo quand vous menez ou après des pertes de balle ; accélère sur pénalité.",
+    "Replace tes partenaires à la voix si deux attaquants se gênent dans le même espace.",
+    "Fais toucher la balle à tes coéquipiers pour ouvrir ensuite tes propres tirs."
+  ],
+  "quiz": [
+    {
+      "question": "Votre meneur sort sur blessure et ton arrière prend la mène face à une défense pressante. Que dois-tu vérifier en priorité lors de la montée de balle ?",
+      "options": [
+        "Qu'il reste collé à la ligne de touche pour éviter la raquette.",
+        "Qu'il fasse passer ses deux pieds et le ballon entièrement en zone avant sous les 8 secondes grâce à des changements de rythme et des appuis sûrs.",
+        "Qu'il pose au moins dix dribbles avant la ligne médiane pour user le défenseur.",
+        "Qu'il envoie systématiquement une passe lobée longue depuis la ligne de fond."
+      ],
+      "bonne": 1,
+      "explication": "En règles FIBA, la balle est en zone avant seulement quand les deux pieds du porteur et le ballon ont entièrement franchi la ligne médiane sous 8 secondes. S'enfermer contre la touche expose à la prise à deux."
+    },
+    {
+      "question": "Votre équipe mène de 5 points mais vient d'enchaîner deux pertes de balle rapides. Quel choix de coaching demandes-tu à ton combo guard sur la possession suivante ?",
+      "options": [
+        "Prendre un tir à 3 points en première intention après 4 secondes.",
+        "Ralentir le tempo, parler fort pour placer l'équipe, appeler un système rassurant et faire circuler le ballon.",
+        "Dribbler seul pendant 20 secondes loin du panier sans impliquer personne.",
+        "Laisser l'adversaire récupérer un rebond long pour éviter les contacts."
+      ],
+      "bonne": 1,
+      "explication": "Réguler le tempo après des pertes de balle évite l'enchaînement de mauvais choix : calmer le jeu, annoncer un système clair et faire vivre la passe redonne confiance à tout le cinq."
+    },
+    {
+      "question": "En arrivant au sommet, ton meneur d'intérim voit deux coéquipiers collés sur l'aile gauche pendant que l'horloge indique 18 secondes. Que doit-il faire ?",
+      "options": [
+        "Attaquer tout de suite vers le côté gauche encombré.",
+        "S'arrêter de dribbler à 9 mètres et attendre la fin des 24 secondes.",
+        "Communiquer à voix haute pour envoyer l'un des deux dans le coin ou à l'opposé avant de lancer l'attaque.",
+        "Tirer immédiatement pour éviter les trois secondes."
+      ],
+      "bonne": 2,
+      "explication": "Le meneur est le prolongement du coach : il rétablit d'abord l'espacement à la voix pour ne pas attaquer dans un espace fermé par deux défenseurs."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de montées de balle réussies par des non-meneurs habituels sans violation des 8 secondes ni piège sur la touche.",
+    "Capacité de l'équipe à faire deux ou trois passes propres pour calmer le jeu après une série de pertes de balle.",
+    "Communication audible du porteur en tête de raquette pour annoncer les systèmes et corriger l'espacement."
+  ],
+  "duree_presentation_min": 10
+}

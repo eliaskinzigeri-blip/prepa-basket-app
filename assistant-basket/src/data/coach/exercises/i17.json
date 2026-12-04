@@ -1,0 +1,257 @@
+[
+  {
+    "id": "i17-e1",
+    "lesson_id": "i17",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Passe au poste et freinage dans l'angle mort",
+    "resume": "Sans défenseur, les extérieurs travaillent le déplacement vif le long de l'arc juste après une passe au poste puis le freinage équilibré prêt à tirer.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain divisé en deux ateliers symétriques, à droite et à gauche. Dans chaque atelier, place un joueur fixe au poste bas, un ballon par file à l'aile à six mètres et deux plots au coin et au sommet. L'ailier passe au poste bas, glisse aussitôt derrière l'arc jusqu'au coin (ou remonte vers le sommet selon ton geste), freine en équilibre, reçoit la ressortie et tire sans dribbler. Le tireur prend son rebond, passe au poste suivant et change de file toutes les quatre répétitions.",
+    "deroulement": [
+      {"etape": "Échauffement des appuis", "duree_min": 2, "description": "Sans ballon, chaque joueur court deux fois du plot d'aile au plot de coin en freinant net derrière la ligne à trois points, genoux fléchis et mains prêtes."},
+      {"etape": "Passe au poste et glissade au coin", "duree_min": 3, "description": "L'ailier sert le poste bas puis glisse vivement vers le coin sans regarder ses pieds, freine en équilibre et prend un tir immédiat sur ressortie."},
+      {"etape": "Lecture du geste coach : coin ou soupape", "duree_min": 3, "description": "Au moment où la passe part au poste, tu lèves le bras côté coin ou côté sommet : le passeur glisse dans la direction indiquée et tire en rythme."}
+    ],
+    "consignes_coach": [
+      "Dès que le ballon quitte tes doigts vers le poste, déclenche tes appuis : pas de temps mort.",
+      "Reste derrière la ligne à trois points pendant toute ta glissade.",
+      "Freine sur les deux pieds, genoux fléchis et mains déjà ouvertes avant de recevoir.",
+      "L'intérieur au poste : garde la balle haute au menton et donne une passe tendue dans la poche de tir."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Au moins 8 déplacements sur 10 démarrent dans la seconde qui suit la passe au poste.",
+      "Le tireur freine les deux pieds derrière la ligne à trois points sur 8 tirs sur 10.",
+      "Aucun dribble n'est posé entre la réception de la ressortie et le déclenchement du tir."
+    ],
+    "erreurs_frequentes": [
+      "Rester immobile une seconde à l'aile pour regarder la passe arriver au poste.",
+      "Mordre la ligne à trois points en arrivant trop vite vers le coin.",
+      "Recevoir le ballon en courant encore vers le côté sans avoir bloqué ses appuis."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un seul côté du demi-terrain avec quatre ou cinq joueurs et fais tourner le rôle d'intérieur toutes les trois passes.",
+      "plus_de_joueurs": "Ajoute un troisième groupe en haut de la raquette qui sert le poste haut puis glisse vers une aile libre."
+    },
+    "variante_plus_facile": "Raccourcis la distance en plaçant le plot d'arrivée deux mètres plus près de l'aile pour simplifier le freinage.",
+    "variante_plus_difficile": "Impose un tir en moins d'une demi-seconde après la réception ou enchaîne une feinte de tir suivie d'un dribble en ligne droite.",
+    "progression": "L'exercice suivant conserve exactement la même glissade mais ajoute un défenseur qui tourne la tête pour aider."
+  },
+  {
+    "id": "i17-e2",
+    "lesson_id": "i17",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 poste bas : punir le regard vers la balle",
+    "resume": "En 2c2 sur un côté, le défenseur extérieur doit toucher un plot d'aide dans la raquette dès la passe au poste, offrant une fenêtre de relocation.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille sur un demi-terrain avec deux ateliers identiques, côté droit et côté gauche, ou en alternance droite-gauche si vous êtes peu nombreux. Chaque atelier oppose deux attaquants (un ailier, un intérieur au poste bas) à deux défenseurs, avec un plot posé sur le bord de la raquette côté balle. L'ailier passe au poste : son défenseur doit aussitôt poser un pied près du plot d'aide et tourner la tête vers le ballon avant de revenir défendre. Après l'action, la défense passe en attaque et les attaquants rejoignent la file d'attente.",
+    "deroulement": [
+      {"etape": "Démonstration du repère visuel", "duree_min": 2, "description": "Montre comment le regard du défenseur sur le plot ouvre son angle mort vers le coin ou vers le sommet."},
+      {"etape": "Série avec aide au plot imposée", "duree_min": 4, "description": "À chaque passe au poste, le défenseur extérieur touche le plot d'aide puis sprinte contester la relocation de l'attaquant."},
+      {"etape": "Série choix libre du défenseur", "duree_min": 4, "description": "Le défenseur choisit d'aider au plot ou de rester collé à l'ailier ; le duo d'attaque lit s'il faut glisser au coin ou attaquer le poste."}
+    ],
+    "consignes_coach": [
+      "Passeur : dès que D2 touche le plot et regarde le poste, disparais dans son dos vers le coin.",
+      "Ne coupe pas entre ton défenseur et le pivot : reste large derrière l'arc.",
+      "Intérieur : si ton défenseur reste seul sans aide, joue ton un contre un ; s'ils aident, ressors.",
+      "Défenseurs : annoncez « j'aide » ou « je reste » pour obliger l'attaque à lever la tête."
+    ],
+    "regles_et_score": "Chaque duo joue six possessions offensives. Un panier à trois points après relocation et passe du poste vaut 3 points, un panier à deux points du poste ou sur coupe vaut 2 points. Bonus de 1 point si le passeur a changé d'emplacement derrière l'arc dans les deux secondes suivant sa passe. Le duo avec le plus de points après les deux séries gagne.",
+    "criteres_reussite": [
+      "Sur au moins 4 possessions sur 6, l'ailier glisse dans l'angle mort dès que le défenseur aide.",
+      "Le tireur reçoit pieds équilibrés derrière l'arc avant que le défenseur ne revienne à un bras.",
+      "L'intérieur lit correctement quand attaquer seul et quand ressortir."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier attend la fin de l'action du poste au lieu de glisser pendant l'aide.",
+      "Le passeur coupe droit vers le pivot et amène son défenseur dans la raquette.",
+      "Le joueur au poste force son tir malgré une prise à deux évidente."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue sur un seul côté avec quatre joueurs en roulement continu toutes les deux possessions.",
+      "plus_de_joueurs": "Organise deux ateliers simultanés (un à droite, un à gauche) sur le même demi-terrain en faisant alterner les tirs."
+    },
+    "variante_plus_facile": "Le défenseur extérieur reste un pied sur le plot une seconde entière avant de sortir sur le tireur.",
+    "variante_plus_difficile": "Le défenseur intérieur peut aussi sortir feinter l'aide pendant que le défenseur extérieur choisit de rester collé ou d'aider.",
+    "progression": "L'exercice suivant passe en 3c3 avec pénétration depuis le sommet pour travailler le lift et le choix couper ou s'écarter."
+  },
+  {
+    "id": "i17-e3",
+    "lesson_id": "i17",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 lecture couper ou s'écarter sur pénétration",
+    "resume": "Trois extérieurs en 3c3 apprennent à remplir l'espace ou tenir la gravité lorsqu'un partenaire pénètre dans l'intervalle.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise le demi-terrain côté droit et sommet, avec trois attaquants (1 au sommet, 2 à l'aile droite, 3 dans le coin gauche) face à trois défenseurs. Un groupe en attente patiente sous la ligne médiane. Au signal, 1 attaque l'intervalle vers la gauche ou vers la droite pour forcer les aides. Tu donnes une consigne variable aux défenseurs sans ballon sur chaque passage (rester collé, aider fort dans la raquette ou tourner complètement le dos). L'équipe qui défend passe ensuite en attaque, et la relève entre en défense.",
+    "deroulement": [
+      {"etape": "Mise en place des deux choix", "duree_min": 3, "description": "Montre à vitesse lente la différence entre remplir l'espace (lift vers le sommet ou l'aile) et couper à quarante-cinq degrés si le défenseur tourne le dos."},
+      {"etape": "Pénétration côté fort", "duree_min": 4, "description": "1 perce côté droit : 2 glisse au coin pour ouvrir l'angle ou reste large si le coin est occupé, tandis que 3 remonte en soupape à l'aile gauche."},
+      {"etape": "Pénétration côté opposé et lecture libre", "duree_min": 5, "description": "1 choisit librement son côté de pénétration et les défenseurs réagissent en match réel ; les sans-ballon ajustent leur replacement en rythme."}
+    ],
+    "consignes_coach": [
+      "Si ton coéquipier attaque ton couloir, ne coupe pas devant lui : glisse le long de l'arc.",
+      "Si le haut se vide derrière le porteur, remonte vite en soupape de sécurité.",
+      "Coupe au cercle uniquement si ton défenseur t'a complètement oublié dans son dos.",
+      "Porteur : garde la tête levée jusqu'au deuxième pas pour voir qui est libre."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Aucune coupe ne traverse le couloir d'un partenaire déjà en pénétration sur 8 actions sur 10.",
+      "Le porteur dispose à chaque arrêt d'au moins deux lignes de passe dégagées.",
+      "Les remplacements sur l'arc s'arrêtent pieds équilibrés derrière la ligne à trois points."
+    ],
+    "erreurs_frequentes": [
+      "Bouger trop tôt vers l'aile ou le sommet avant que le porteur n'ait engagé son défenseur.",
+      "Rester figé dans le coin alors que le porteur est bloqué et a besoin d'une soupape.",
+      "Couper vers le panier par habitude alors que le porteur y est déjà."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 en retirant le défenseur du joueur côté faible pour faciliter la lecture.",
+      "plus_de_joueurs": "Fais tourner trois équipes de trois sur un demi-terrain toutes les deux possessions, avec un arbitre-observateur."
+    },
+    "variante_plus_facile": "Annonce avant la possession le côté où 1 doit pénétrer pour que les deux partenaires préparent leur placement.",
+    "variante_plus_difficile": "Limite chaque possession à huit secondes et ajoute un défenseur intérieur fixe dans la raquette pour simuler une aide profonde.",
+    "progression": "L'exercice suivant intègre cette lecture en 3c3 avec un intérieur au poste et un vrai système de score."
+  },
+  {
+    "id": "i17-e4",
+    "lesson_id": "i17",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 avec pivot fixe : zéro spectateur après la passe",
+    "resume": "En 3c3 plus un pivot fixe au poste bas, toute passe intérieure oblige les deux autres extérieurs à relocaliser dans les deux secondes.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 11, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Installe un 3c3 en demi-terrain sur le périmètre (sommet, aile droite, aile gauche) avec un pivot offensif fixe au poste bas qui joue toujours pour l'attaque et change toutes les trois possessions. Les trois joueurs en attente comptent à voix haute « un, deux » après chaque passe au pivot. Dès que le ballon touche le pivot, le passeur et au moins un partenaire doivent changer d'emplacement le long de l'arc avant « deux ». Une équipe joue quatre possessions en attaque puis tourne avec la défense et l'équipe en attente.",
+    "deroulement": [
+      {"etape": "Explication de la règle des 2 secondes", "duree_min": 2, "description": "Rappelle la règle : dès que le pivot reçoit, le passeur glisse dans l'angle mort et le partenaire opposé ajuste en soupape ou en lift."},
+      {"etape": "Manche 1 : passe au pivot obligatoire", "duree_min": 5, "description": "Chaque possession doit passer au moins une fois par le pivot avant de tirer, ce qui déclenche la relocation collective."},
+      {"etape": "Manche 2 : attaque libre (poste ou drive)", "duree_min": 5, "description": "L'attaque choisit entre servir le pivot ou pénétrer ; les deux cas exigent un replacement actif derrière l'arc."}
+    ],
+    "consignes_coach": [
+      "Comptez deux secondes après la passe dedans : si personne n'a bougé, le ballon est perdu.",
+      "Glissez toujours côté opposé au regard du défenseur, jamais dans ses bras.",
+      "Pivot : ne te précipite pas à tirer dans la seconde, attends que tes shooteurs arrivent en équilibre.",
+      "Gardez un joueur haut en soupape de sécurité au sommet pour renverser."
+    ],
+    "regles_et_score": "Possession de quatorze secondes. Panier à deux points vaut 2 points, à trois points vaut 3 points. Bonus de 2 points pour tout panier marqué en réception directe (sans dribble) après une relocation dans les deux secondes. Si le passeur reste immobile plus de deux secondes après une passe au poste, possession annulée et 1 point donné à la défense. L'équipe atteignant 12 points en premier gagne.",
+    "criteres_reussite": [
+      "Moins de 2 infractions aux deux secondes par manche de cinq minutes.",
+      "Au moins 3 tirs ouverts créés par manche sur ressortie du pivot après glissade.",
+      "Un joueur reste constamment disponible au sommet en soupape de sécurité."
+    ],
+    "erreurs_frequentes": [
+      "Les deux extérieurs courent vers le même spot et se gênent dans le coin.",
+      "Le pivot force son mouvement dos au panier avant même que la relocation soit finie.",
+      "Les extérieurs oublient la règle des deux secondes dès que le défenseur presse."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 2c2 avec un pivot neutre au poste bas et six joueurs en tout.",
+      "plus_de_joueurs": "Ajoute un défenseur pour le pivot afin de passer en 4c4 complet ou fais tourner trois équipes de trois."
+    },
+    "variante_plus_facile": "Accorde trois secondes pour relocaliser et interdis au défenseur du passeur d'intercepter la passe vers le pivot.",
+    "variante_plus_difficile": "Ajoute un défenseur sur le pivot qui peut venir doubler ou feinter l'aide sur les pénétrations.",
+    "progression": "L'exercice suivant passe en 4c4 complet sur demi-terrain avec enchaînement de plusieurs relocations sur la même possession."
+  },
+  {
+    "id": "i17-e5",
+    "lesson_id": "i17",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : deux vagues de relocation avant de tirer",
+    "resume": "En 4c4 sur demi-terrain, l'équipe doit enchaîner deux séquences collectives de déplacement sans ballon sur la même possession pour désorganiser les aides.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Organise un 4c4 en demi-terrain (trois extérieurs autour de l'arc et un intérieur dans la zone basse ou au dunker spot). Une troisième équipe attend derrière la ligne médiane et observe les déplacements sans ballon. Sur chaque attaque, les joueurs doivent provoquer deux réactions défensives par une passe intérieure ou une pénétration suivies d'une relocation collective (glissade au coin, lift à l'aile ou coupe back-door si le défenseur sur-joue) avant de valider un tir. Rotation toutes les trois possessions : défense sort, attaque défend.",
+    "deroulement": [
+      {"etape": "Rappel du dispositif à quatre", "duree_min": 2, "description": "Positionne les quatre postes et rappelle le rôle de l'intérieur (poste bas ou dunker spot) et de la soupape haute."},
+      {"etape": "Manche 1 : objectif deux mouvements", "duree_min": 5, "description": "Les équipes jouent jusqu'à 10 points en validant deux séquences de relocation avant le tir."},
+      {"etape": "Régulation coach au tableau", "duree_min": 2, "description": "Tu corriges le timing du lift et l'équilibre des tirs à la réception."},
+      {"etape": "Manche 2 : jeu libre sous contrainte de temps", "duree_min": 5, "description": "Même règle avec possession ramenée à douze secondes pour accélérer les choix."}
+    ],
+    "consignes_coach": [
+      "Ne vous arrêtez pas après le premier renversement : redonnez dedans ou percez pour créer le deuxième décalage.",
+      "Côté faible, ne dormez pas dans le coin : montez à l'aile dès que le haut se vide.",
+      "Vérifie l'équilibre des pieds avant de tirer : pas de tir en courant.",
+      "Défenseurs : communiquez vos rotations pour ne laisser aucun shooteur seul."
+    ],
+    "regles_et_score": "Possession de seize secondes en manche 1, douze secondes en manche 2. Un tir n'est valable qu'après deux séquences de pénétration ou passe au poste suivies d'une relocation d'au moins un joueur sans ballon. Panier normal : 2 points (3 points derrière l'arc). Bonus de 1 point si le tir part sans dribble en équilibre après une passe de ressortie. Une coupe dans le couloir d'un partenaire qui pénètre annule la possession et donne 1 point à la défense. L'équipe qui atteint 12 points gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des tirs tentés proviennent d'une deuxième vague de mouvement collectif.",
+      "Moins de 2 coupes parasites dans le couloir du porteur sur l'ensemble d'une manche.",
+      "Au moins la moitié des tirs extérieurs sont pris pieds posés sans défenseur à moins d'un bras."
+    ],
+    "erreurs_frequentes": [
+      "Prendre un tir forcé dès la première passe sans avoir fait bouger les aides.",
+      "L'intérieur reste dans le chemin du drive au lieu de glisser vers le dunker spot opposé.",
+      "Les extérieurs oublient de replacer la soupape en haut lors des renversements."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec deux vagues obligatoires sur les mêmes règles de score.",
+      "plus_de_joueurs": "Passe en 5c5 avec un joueur en rotation sur le banc qui note les relocations réussies."
+    },
+    "variante_plus_facile": "N'impose qu'une seule séquence de relocation avant le tir et accorde vingt secondes par possession.",
+    "variante_plus_difficile": "Interdis tout tir pris après un dribble en périphérie : seuls les tirs en catch-and-shoot après relocation ou les paniers près du cercle comptent.",
+    "progression": "Le match à thème final met toute l'équipe en 5c5 pour transférer ces automatismes en situation réelle de match."
+  },
+  {
+    "id": "i17-e6",
+    "lesson_id": "i17",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : la relocation paie double",
+    "resume": "Match 5c5 en demi-terrain où les points bonus récompensent les relocations rapides après passe au poste ou pendant une pénétration.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 en demi-terrain (ou sur tout le terrain si tu as douze à quinze joueurs en rotation par équipes de cinq). Deux équipes en chasubles jouent pendant que les remplaçants ou un blessé tiennent la feuille de thème avec toi sur le banc. Chaque possession démarre par une entrée de jeu rapide : la défense doit s'adapter sans consigne particulière pendant que l'attaque cherche à punir chaque aide par la relocation. Tu alternes les équipes toutes les cinq minutes et fais un retour collectif précis entre les deux manches.",
+    "deroulement": [
+      {"etape": "Briefing du barème", "duree_min": 2, "description": "Rappelle les trois principes (glisser dans l'angle mort, remplir l'espace en rythme, freiner prêt à tirer) et le calcul des bonus."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match libre 5c5 avec annonce en direct des points bonus obtenus sur relocation."},
+      {"etape": "Ajustement collectif au banc", "duree_min": 2, "description": "Tu montres deux séquences observées : une belle relocation récompensée et un couloir bouché à corriger."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les équipes rejouent avec maintien du score cumulé et rythme de match réel."},
+      {"etape": "Bilan et indicateurs", "duree_min": 2, "description": "Fais le point sur le nombre de tirs ouverts créés et désigne l'équipe la plus disciplinée."}
+    ],
+    "consignes_coach": [
+      "Ne reste jamais spectateur après avoir servi le poste : bouge dès que ton défenseur tourne la tête.",
+      "Pendant un drive, garde ton espace derrière l'arc ou fais le lift au sommet.",
+      "Freine les deux pieds derrière la ligne et tire sans hésiter si l'aide est en retard.",
+      "Communiquez à voix haute : « reste large », « remonte », « soupape en haut »."
+    ],
+    "regles_et_score": "Match de deux mi-temps de six minutes, possession de dix-huit secondes. Panier intérieur vaut 2 points, tir à trois points vaut 3 points. Bonus thème : +2 points pour un panier marqué directement après une relocation le long de l'arc (glissade au coin ou lift pendant un drive) si le tireur arrive équilibré sans dribble ; +1 point si l'attaque obtient au moins un tir ouvert après passe au poste et glissade même si le tir est manqué. Malus : -1 point si un joueur sans ballon coupe dans la peinture devant un coéquipier déjà en pénétration ou reste immobile plus de trois secondes après avoir passé dedans. L'équipe au score cumulé le plus élevé gagne.",
+    "criteres_reussite": [
+      "Au moins 4 tirs ouverts obtenus par mi-temps grâce à une glissade ou un lift.",
+      "Moins de 2 coupes parasites dans la raquette par équipe sur l'ensemble du match.",
+      "Au moins 60 % des tirs extérieurs déclenchés en équilibre sans dribble préalable."
+    ],
+    "erreurs_frequentes": [
+      "Revenir aux réflexes individuels de dribble dès que le score devient serré.",
+      "Oublier la soupape de sécurité en haut lors des attaques sur l'aile.",
+      "Tirer en déséquilibre en bout de course après un bon déplacement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 en demi-terrain en supprimant le joueur du coin opposé et en gardant les mêmes bonus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les quatre minutes avec score cumulé individuel par équipe."
+    },
+    "variante_plus_facile": "Retire les malus et attribue +1 point dès qu'un joueur réalise un déplacement juste après passe au poste, même sans tir immédiat.",
+    "variante_plus_difficile": "Passe sur tout le terrain en 5c5 réel avec repli défensif et limite le temps d'attaque en demi-terrain à quatorze secondes.",
+    "progression": "Bilan de la leçon i17 : les tirs ouverts obtenus sur relocation préparent directement la leçon suivante sur l'attaque des close-outs."
+  }
+]

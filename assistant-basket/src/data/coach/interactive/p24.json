@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 2 jouer le rôle de combo guard et remonter le ballon dans l'axe face à D2 avant les 8 secondes, pendant que 1 s'écarte à l'aile gauche devant D1. 3 et 4 tiennent les coins devant D3 et D4, et 5 monte haut devant D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Arrivé au sommet, demande à 2 et 5 de lancer un 2-man game côté droit, pendant que 1, 3 et 4 maintiennent D1, D3 et D4 à l'écart. 2 passe à 5 puis vient prendre le DHO épaule contre épaule, en contrôlant sa vitesse pour lire D2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand D2 suit 2 par-dessus le DHO qui enchaîne sur un pick and roll avec 5, exige de 2 la règle « ralentir pour lire, accélérer pour attaquer ». 2 tourne l'angle vers l'axe face à D5 pendant que 5 plonge et que 1, 3, 4 espacent."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 1 reprend la balle en pointe gauche devant D1, demande à 2 de basculer sans ballon et de poser un des écrans garde-à-garde sur D1 pour provoquer un changement avec D2. 2 s'écarte ensuite à l'aile gauche pendant que 3, 4 et 5 tiennent D3, D4, D5."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à ton combo guard 2 : que sa menace de tir oblige D2 à monter haut sur chaque pick and roll avec 5, pendant que 1, 3 et 4 fixent D1, D3 et D4. Si D2 passe sous l'écran, 2 sanctionne à 3 points."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective à deux arrières : laisser 2 rester collé près de 1 dans la même zone du sommet, permettant à D1 et D2 de verrouiller le périmètre et de fermer la raquette avec D5. Depuis le banc, exige un espacement large avec 3, 4 et 5."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : demande à ton combo guard de passer la ligne sous 8 secondes, d'animer le 2-man game par DHO, pick and roll et écrans garde-à-garde avec 5 et 1, et de garder un grand espacement avec 3 et 4."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "combo guard",
+      "situation": "Ton meneur titulaire est pressé dès la remise en jeu et peine à se démarquer. Fais jouer ton arrière en combo guard pour recevoir en sécurité, remonter le ballon dans l'axe et lancer le système depuis la tête de raquette."
+    },
+    {
+      "mot": "2-man game",
+      "situation": "Tes trois autres joueurs s'écartent côté opposé pour libérer un côté du terrain. Ordonne un 2-man game entre ton arrière et ton pivot en tête de raquette, en alternant écran porteur et main-à-main."
+    },
+    {
+      "mot": "DHO",
+      "situation": "Le ballon circule vers l'aile droite et ton intérieur monte avec la balle. Demande à l'arrière d'enchaîner sur un DHO épaule contre épaule en contrôlant sa vitesse pour profiter du corps du passeur et attaquer l'axe."
+    },
+    {
+      "mot": "pick and roll",
+      "situation": "Parce que ton arrière shoote bien, son défenseur doit monter haut sur chaque pick and roll avec le pivot. Rappelle-lui la règle : tirer si le défenseur passe dessous, percer s'il passe dessus."
+    },
+    {
+      "mot": "8 secondes",
+      "situation": "L'adversaire met une forte pression tout-terrain pour ralentir la remontée. Exige de ton porteur qu'il surveille l'horloge pour franchir la ligne médiane avant les 8 secondes par un dribble sûr ou une passe avancée."
+    },
+    {
+      "mot": "écrans garde-à-garde",
+      "situation": "Tu joues avec deux arrières et la défense les suit sans lâcher. Demande à celui sans ballon de monter poser un des écrans garde-à-garde sur le défenseur du meneur pour forcer un échange ou ouvrir un couloir."
+    }
+  ]
+}

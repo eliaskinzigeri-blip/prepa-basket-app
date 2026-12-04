@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Avant le coup d'envoi, le scouting report et la film study donnent un temps d'avance (basketball IQ) à ton cinq. Dès le premier jeu de 2 à l'aile droite avec 5 au coude et 1, 3, 4 écartés, demande-leur de lire D5 bas et l'aide de D3."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Fais exploiter la préparation dès l'entame : demande à 2 au sommet d'appeler 4 — gardé par le maillon faible D4 — pour un écran porteur afin de forcer le switch avec D2, pendant que 1, 3 et 5 fixent D1, D3 et D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 2 perce face à D4 avec 1, 4 et 5 qui retiennent D1, D2 et D5, D3 quitte 3 au coin gauche avant même l'arrêt pour fermer le cercle, comme l'annonçait la film study. Exige que 2 anticipe aussitôt la passe vers 3."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes côté défense à D2 : puisque le scouting report montre que 2 a une main forte à gauche et cherche toujours l'axe, exige que D2 décale ses appuis d'un demi-pas pour fermer la gauche et orienter 2 vers D5, avec D3 sur 3."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : rester figé sur le scouting report sans lire l'ajustement adverse en direct. Quand D5 passe en blitz sur 2 avec D2 alors que 1, 3 et 5 attendent, 2 attaque comme si D5 reculait : depuis le banc, alerte vite tes joueurs."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : appuie-toi sur la film study et l'auto-scouting pour corriger les choix de 1 à 5, coupe la main forte adverse avec D1-D5, cible le maillon faible grâce au basketball IQ, mais adapte toujours ton plan en direct."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "basketball IQ",
+      "situation": "Physiquement les deux équipes se valent, mais tu peux gagner chaque possession grâce au basketball IQ collectif. Entraîne tes joueurs à lire si le défenseur intérieur monte trop haut sur l'écran pour anticiper la coupe du pivot avant même la passe."
+    },
+    {
+      "mot": "scouting report",
+      "situation": "Avant le match de samedi, tu distribues un scouting report précis sur l'adversaire : leur arrière shoote toujours à gauche en sortie d'écran et leur pivot recule bas. Dès l'entre-deux, ton cinq sait exactement quelles aides et lectures privilégier."
+    },
+    {
+      "mot": "film study",
+      "situation": "La veille du match, tu animes une courte film study du dernier match adverse. En mettant la vidéo en pause juste avant chaque passe, montre à tes joueurs comment les défenseurs des coins viennent aider dès que le ballon entre dans la peinture."
+    },
+    {
+      "mot": "auto-scouting",
+      "situation": "Après une défaite serrée, tu réalises un auto-scouting vidéo de ton équipe en ne regardant pas seulement les tirs marqués. Tu montres à un ailier qu'il a oublié de glisser dans le coin sur une pénétration afin de corriger ce placement à l'entraînement."
+    },
+    {
+      "mot": "main forte",
+      "situation": "Ton rapport indique que l'ailier adverse a une main forte à gauche et évite d'aller à droite. Ordonne à son défenseur de décaler ses appuis d'un demi-pas pour lui fermer l'accès à gauche et le forcer sur sa main faible."
+    },
+    {
+      "mot": "maillon faible",
+      "situation": "Dès les premières minutes, tu repères le maillon faible du cinq adverse qui se perd dans les écrans et défend trop bas. Demande à tes porteurs d'appeler systématiquement le joueur qu'il marque pour poser l'écran et attaquer ce duel."
+    }
+  ]
+}

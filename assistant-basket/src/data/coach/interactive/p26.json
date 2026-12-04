@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le positionless basketball en transition : 4 remonte lui-même le ballon dans l'axe face à D4. Interdis à 2 de couper lui prendre la balle : fais-le sprinter au coin droit en spacer face à D2, tandis que 1, 3 et 5 occupent D1, D3 et D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "4 transmet à 3 en mode point forwards à l'aile droite, puis ce stretch 4 s'écarte en pointe gauche avec D4. Demande à 2 de rester spacer au coin droit pour interdire à D2 d'aider dans la raquette, pendant que 1 et 5 retiennent D1 et D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand D2 fait un pas vers la pénétration de 3 et libère le coin, 3 ressort la balle vers 2 pendant que 1, 4 et 5 tiennent D1, D4 et D5. Exige que 2 bascule en une seconde de spacer à tireur ou créateur."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 attaque depuis le coin vers l'aile droite pendant que 4 vient poser l'écran porteur, avec 1, 3 et 5 écartés devant D1, D3 et D5. Face à tes combo guards et joueurs polyvalents, D2 et D4 appliquent des switches généralisés."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à 2 (et à tout le cinq) : bannir l'étiquette « je ne suis que shooteur ». Sur une même action avec 3, 4 et 5 aux espaces contre D3, D4 et D5, 2 relaie 1 en tête, pose l'écran sur D1, coupe et sanctionne."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : laisser 2 courir vers 4 pour réclamer la balle alors que 4 remonte proprement, pendant que 1, 3 et 5 sont déjà placés contre D1, D3 et D5. 2 amène D2 dans le couloir : depuis le banc, protège le positionless basketball."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : en positionless basketball, raisonne en fonctions — spacer, point forwards, combo guards ou stretch 4. Fais occuper les cinq couloirs selon l'ordre d'arrivée par 1, 2, 3, 4, 5 et attaque chaque duel sur les switches."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "positionless basketball",
+      "situation": "En transition, ton ailier fort capte le rebond et remonte lui-même dans l'axe. Pour jouer en positionless basketball, interdis aux arrières de venir lui arracher la balle : envoie-les sprinter large aux coins afin d'étirer la défense."
+    },
+    {
+      "mot": "combo guards",
+      "situation": "Tu alignes deux combo guards ensemble sur le terrain pour multiplier les créateurs. Demande à celui sans ballon de basculer aussitôt dans un rôle de finisseur au large quand son partenaire remonte en tête, puis de relayer sur le renversement."
+    },
+    {
+      "mot": "point forwards",
+      "situation": "Ton ailier de grande taille possède vision et dribble pour lancer le jeu comme les point forwards modernes. Confie-lui l'attaque des intervalles depuis le haut de la raquette pendant que tes arrières exploitent les écrans et les coins."
+    },
+    {
+      "mot": "stretch 4",
+      "situation": "Ton ailier fort est un stretch 4 fiable derrière l'arc dans le coin gauche. Oblige-le à bien tenir sa ligne à 3 points pour forcer le grand défenseur à le suivre au large et ouvrir la raquette aux pénétrations."
+    },
+    {
+      "mot": "spacer",
+      "situation": "Sur cette possession, l'ailier attaque l'axe central et ton arrière n'est pas à la création. Donne-lui la consigne claire de rester spacer au coin droit, prêt à tirer pour interdire toute aide."
+    },
+    {
+      "mot": "switches",
+      "situation": "L'attaque adverse enchaîne les écrans en haut et à l'aile pour provoquer un retard. Grâce à la polyvalence de tes joueurs, commande des switches propres entre extérieurs et intérieurs et demande de tenir ferme quelques secondes."
+    }
+  ]
+}

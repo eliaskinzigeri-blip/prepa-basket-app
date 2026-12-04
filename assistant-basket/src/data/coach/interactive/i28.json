@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Tu bascules 2 en combo guard à la mène dans un basket positionless où 1 s'écarte au coin gauche, 3 et 4 tiennent les ailes et 5 fixe au bloc droit. Exige de 2 qu'il traverse sous huit secondes et annonce le système."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Pour calmer le tempo après deux pertes, demande à 2 de ne pas forcer le premier tir pendant que 1 fixe au coin gauche. Place 4 à l'aile gauche, fais remonter 5 au coude droit et exige la passe de 2 vers 3."
+    },
+    {
+      "type": "mecanique",
+      "texte": "L'adversaire est dans la pénalité : chaque faute donne deux lancers. Fais écarter 1, 3 et 4 pendant que 5 pose l'écran en haut pour 2. Demande à 2 d'accélérer le pace et d'attaquer la raquette pour provoquer le contact."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 2, dans son rôle de meneur, ne cherche pas à finir seul pendant que 3, 4 et 5 gardent l'équilibre. 2 fixe D1 dans la raquette et ressort vite vers 1 pour attaquer le close-out."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 sur-dribble sur place pour vouloir tout faire seul et s'enferme sous pression avec quatre secondes au chrono, pendant que 1, 3, 4 et 5 attendent à l'arrêt. Depuis le banc, exige que la balle circule tôt."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : quand 2 joue combo guard avec 1, 3, 4 et 5 en place, sécurisez les huit secondes et ajustez le tempo. Faites vivre la passe, surveillez la pénalité adverse et créez un close-out pour vos partenaires."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "combo guard",
+      "situation": "Ton meneur 1 sort pour fautes ou fatigue et tu confies la mène à ton arrière 2. Demande-lui de passer du statut de finisseur à celui d'organisateur qui monte la balle proprement et annonce les systèmes."
+    },
+    {
+      "mot": "positionless",
+      "situation": "Ton cinq joue sans poste figé avec des extérieurs interchangeables sur le terrain. Laisse 2 remonter le ballon jusqu'au sommet pendant que 1 s'écarte dans le coin gauche pour maintenir l'espacement."
+    },
+    {
+      "mot": "pace",
+      "situation": "Menée au score face à une défense qui fatigue, ton équipe doit multiplier les possessions. Ordonne au porteur de pousser chaque relance rapidement après rebond pour augmenter la vitesse globale du jeu."
+    },
+    {
+      "mot": "tempo",
+      "situation": "Après deux pertes de balle précipitées, ton équipe s'affole en attaque. Fais signe au porteur de ralentir la possession en haut de la raquette et de faire voyager la balle d'une aile à l'autre pour calmer le jeu."
+    },
+    {
+      "mot": "close-out",
+      "situation": "Quand 2 bascule à la mène, il ne doit plus seulement attaquer ses propres duels mais servir ses partenaires. Fais-le pénétrer pour fixer l'aide et offrir à 1 une reprise défensive avantageuse à attaquer."
+    },
+    {
+      "mot": "pénalité",
+      "situation": "L'adversaire vient d'atteindre son quota de fautes d'équipe dans le quart-temps. Signale-le aussitôt depuis le banc pour que 2 appelle l'écran de 5 et attaque franchement le cercle afin d'obtenir des lancers francs."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "i26",
+  "level": "intermediaire",
+  "theme": "Situations",
+  "title": "Organiser les remises en jeu : SLOB et BLOB",
+  "resume": "Tu structures les remises en jeu ligne de fond (BLOB) et ligne de touche (SLOB) de ton équipe pour marquer vite près du cercle ou sécuriser l'entrée de balle sous les 5 secondes.",
+  "objectif_equipe": "L'équipe exécute ses remises en jeu avec des écrans légaux, une lecture adaptée à la défense (homme à homme ou zone), une sortie de sécurité arrière avant la 4e seconde et une entrée immédiate du remettant.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Les remises en jeu en zone offensive sont des situations répétées plusieurs fois par quart-temps qui doivent rapporter des paniers faciles sans jamais offrir de balle perdue. Tu apprends à ton équipe à distinguer deux familles complémentaires : la remise ligne de fond (BLOB), placée près de l'anneau pour marquer vite sur écran croisé ou passe lobée, et la remise ligne de touche (SLOB), conçue pour sécuriser l'entrée de balle et lancer une attaque organisée. Dans les deux cas, le chronomètre des cinq secondes et les remises à quatorze secondes en règles FIBA exigent une exécution nette. En structurant des repères simples en carré ou en ligne, tu transformes chaque arrêt de jeu en avantage collectif."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Tu installes deux ou trois schémas simples maximum à partir d'alignements lisibles par tous : le carré Box aux deux blocs bas et aux deux coudes, ou la ligne Stack. En BLOB contre homme à homme, tu fais travailler l'écran croisé suivi de l'écran sur le poseur (pick-the-picker) ; contre une défense de zone, tu ajoutes une surcharge du côté du ballon avec un grand placé au dunker spot opposé. En SLOB, tu imposes une règle d'or : désigner systématiquement un joueur de sécurité vers l'arrière (safety) qui décroche avant la quatrième seconde si les coupes vers le panier sont coupées."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Au moment où l'arbitre tend le ballon au remettant, vérifie d'abord la légalité des écrans : un poseur qui bouge ou pousse avant la passe rend immédiatement la possession à l'adversaire. Regarde ensuite le temps écoulé : si tes quatre joueurs courent tous vers le cercle pendant trois secondes sans solution, il manque un décrochage de sécurité vers le haut. Sur les SLOB, surveille l'orientation du receveur : s'il attrape dos au terrain collé contre la ligne, il s'enferme dans un piège à deux. Enfin, vérifie que le remettant entre aussitôt sur le terrain après sa passe pour redevenir dangereux ou couvrir le repli."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes qu'une remise en jeu se gagne autant par la discipline que par la vitesse. Fixe trois consignes mémorisables sur le bout des doigts : « Écrans immobiles, sortie arrière avant la quatrième seconde, et réception face au panier. » Pour le remettant, insiste sur le fait d'utiliser des feintes de passe sans se précipiter dès la première seconde, puis de rentrer sur le terrain dès que la balle quitte ses mains. Pour les receveurs en SLOB, montre-leur concrètement qu'un pas vers l'intérieur ou vers l'arrière ouvre la vision du jeu au lieu de rester collé à la ligne de touche."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "BLOB en carré Box : 3 tient le ballon ligne de fond, 2 et 5 sont aux blocs bas, 1 et 4 aux coudes. 2 vient poser un écran immobile pour croiser avec 5 vers le cercle.",
+      "defense": "D1 à D5 défendent en homme à homme ; D3 gêne la passe de 3 et D2 suit 2 près de la raquette.",
+      "regard_du_coach": "Vérifie que 2 bloque ses appuis avant le contact sur D5 pour éviter la faute offensive immédiate sur remise en jeu."
+    },
+    {
+      "temps": "2",
+      "attaque": "5 coupe fort au panier et aspire la défense ; aussitôt 4 descend poser un écran sur le poseur (pick-the-picker) pour libérer 2 dans le coin droit, servi par 3.",
+      "defense": "D5 et D4 sont attirés près de l'anneau par la coupe de 5 ; D2 se heurte à l'écran de 4 et arrive en retard dans le coin.",
+      "regard_du_coach": "Observe le timing entre la coupe de 5 et le second écran de 4, ainsi que l'écartement de 1 vers le haut en sortie de sécurité."
+    },
+    {
+      "temps": "3",
+      "attaque": "Contre une zone sur BLOB : 1, 2 et 4 surchargent le côté droit (sommet, coin, aile) tandis que 5 reste discret au dunker spot gauche ; 3 passe à 2 qui glisse vers 5.",
+      "defense": "D1 à D5 glissent côté ballon pour fermer l'aile et le coin droits, oubliant parfois 5 derrière la ligne défensive.",
+      "regard_du_coach": "Vérifie que 5 reste bien hors de la zone des trois secondes avant la passe et garde les mains hautes au dunker spot."
+    },
+    {
+      "temps": "4",
+      "attaque": "Sur SLOB en touche : les coupes vers le panier sont bloquées à 3 secondes, alors 2 décroche vers la pointe droite en safety et attrape face au jeu pendant que 3 entre vite sur le terrain.",
+      "defense": "D2 et D3 ferment le côté ballon ; D1 coupe les passes vers le panier mais laisse l'espace arrière ouvert.",
+      "regard_du_coach": "Assure-toi que 2 réagit avant la 4e seconde et reçoit face au panier loin de la ligne de touche, sans jamais se laisser piéger dos au jeu."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1, tu assures la sortie de sécurité arrière (safety) ou tu réceptionnes la remise en jeu en haut de raquette face au terrain. Dès la réception, tu annonces ou lances l'action rapide si l'horloge indique 14 secondes.",
+    "arriere": "En n°2, tu enchaînes souvent un premier écran pour un partenaire avant de recevoir toi-même l'écran de sortie (pick-the-picker). Sur un SLOB, tu reçois toujours face au panier loin de la ligne de touche ou tu décroches en sécurité à trois secondes.",
+    "ailier": "En n°3, tu es souvent le remettant grâce à ta taille et ta vision : tu feintes la passe, surveilles le décompte de l'arbitre et entres aussitôt sur le terrain après ta passe pour offrir un relais ou replier.",
+    "ailier_fort": "En n°4, tu poses le deuxième écran en pick-the-picker ou tu surcharges un côté contre la zone pour ouvrir le dunker spot. Reste immobile sur tes écrans puis enchaîne vers le rebond ou l'intervalle.",
+    "pivot": "En n°5, tu poses les écrans les plus solides en Box ou en Stack et tu plonges au cercle sur la coupe croisée. Contre une défense de zone, tu occupes le dunker spot opposé sans rester bloqué plus de trois secondes dans la raquette."
+  },
+  "points_observation": [
+    "Tous les écrans posés avant et pendant la remise en jeu sont parfaitement immobiles.",
+    "Le remettant utilise des feintes de passe sans précipitation et délivre la balle avant 4 secondes.",
+    "Un joueur assure systématiquement la sortie de sécurité vers l'arrière si les coupes au cercle sont fermées.",
+    "Sur SLOB, le receveur attrape le ballon face au terrain et à distance de la ligne de touche.",
+    "Contre une zone en BLOB, l'attaque surcharge un côté tout en plaçant un joueur au dunker spot.",
+    "Le remettant entre immédiatement sur le parquet après sa passe pour participer au jeu."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un poseur bouge pendant son écran ou tend les bras avant la remise en jeu.",
+      "cause": "Envie de suivre le défenseur qui contourne ou manque d'ancrage au sol avant le départ du coéquipier.",
+      "correction_coach": "Siffle immédiatement faute offensive à l'entraînement et fais tenir la position d'écran mains contre le buste pendant deux secondes après le contact."
+    },
+    {
+      "erreur": "Violation des 5 secondes ou passe lobée risquée vers la raquette.",
+      "cause": "Les quatre joueurs courent vers le panier en oubliant de garder une sortie arrière disponible.",
+      "correction_coach": "Désigne un responsable safety fixe sur chaque système et entraîne le déclenchement automatique au cri « Trois ! »."
+    },
+    {
+      "erreur": "Le receveur en SLOB attrape la balle dos au terrain près de la ligne de touche.",
+      "cause": "Course trop plate le long de la touche et absence d'orientation des appuis avant la réception.",
+      "correction_coach": "Trace un couloir d'interdiction à un mètre de la ligne de touche avec des plots et exige une prise de balle deux pieds face au panier."
+    },
+    {
+      "erreur": "Le remettant reste dehors à regarder l'action après sa passe.",
+      "cause": "Soulagement d'avoir réussi la passe d'entrée et oubli de son rôle actif sur le terrain.",
+      "correction_coach": "Impose au remettant de toucher le terrain dans la seconde suivant la passe et valorise ses paniers sur remise-et-va."
+    }
+  ],
+  "retenir": [
+    "Un BLOB vise un tir rapide près du cercle ; un SLOB sécurise la balle et lance l'attaque.",
+    "Sur remise en jeu, un écran immobile évite la perte de balle gratuite.",
+    "Prévois toujours une sortie de sécurité arrière avant la quatrième seconde.",
+    "Sur SLOB, reçois toujours face au jeu et jamais collé dos à la ligne de touche.",
+    "Après sa passe, le remettant entre aussitôt sur le terrain comme cinquième attaquant."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un BLOB en Box contre une défense individuelle, ton arrière pose un premier écran pour le pivot puis doit ressortir dans le coin grâce au deuxième écran de l'ailier fort. Quelle est la priorité absolue à exiger sur ce double mouvement ?",
+      "options": [
+        "Que l'arrière démarre vers le coin avant même que le pivot ait passé son premier écran.",
+        "Que les poseurs gardent leurs appuis totalement immobiles au contact pour ne pas offrir la balle à l'adversaire.",
+        "Que le meneur reste sous le panier pour récupérer le rebond avant le tir.",
+        "Que le remettant sorte la balle en l'air systématiquement vers le milieu du terrain."
+      ],
+      "bonne": 1,
+      "explication": "Sur une remise en jeu, une faute offensive d'écran en mouvement rend directement la possession à l'adversaire sans même avoir joué l'action. L'immobilité des écrans conditionne la réussite du pick-the-picker."
+    },
+    {
+      "question": "Sur une remise ligne de touche (SLOB) en zone avant, la défense ferme toutes les coupes vers le panier et l'arbitre atteint la 3e seconde du décompte. Que doit faire l'équipe ?",
+      "options": [
+        "Tenter une passe lobée au-dessus de trois défenseurs dans la raquette.",
+        "Attendre collé à la ligne de touche que le défenseur fasse faute.",
+        "Déclencher la sortie de sécurité (safety) vers l'arrière pour recevoir face au terrain et sauver les 5 secondes.",
+        "Demander au pivot de courir hors des limites pour échanger avec le remettant."
+      ],
+      "bonne": 2,
+      "explication": "Une sortie de sécurité arrière déclenchée autour de la troisième seconde garantit une réception propre face au jeu et évite la violation des 5 secondes ou l'interception."
+    },
+    {
+      "question": "Face à une défense de zone sur BLOB, pourquoi places-tu trois joueurs du même côté (surcharge) et ton pivot au dunker spot opposé ?",
+      "options": [
+        "Pour obliger la zone à glisser côté ballon et ouvrir la passe courte vers le pivot seul près du cercle.",
+        "Pour forcer tous les joueurs à tirer uniquement à trois points depuis le même coin.",
+        "Pour empêcher le remettant de rentrer sur le terrain après sa passe.",
+        "Pour obtenir automatiquement 24 secondes à l'horloge des tirs."
+      ],
+      "bonne": 0,
+      "explication": "La surcharge attire les défenseurs de zone du côté du ballon, libérant le joueur placé au dunker spot côté opposé pour un tir court très rentable près du cercle."
+    }
+  ],
+  "indicateurs_match": [
+    "Pourcentage de remises en jeu (BLOB et SLOB) sans perte de balle ni faute offensive d'écran ni violation des 5 secondes.",
+    "Nombre d'occasions franches (tir près du cercle ou tir ouvert) créées sur BLOB en moins de 5 secondes.",
+    "Utilisation efficace de la sortie safety arrière lorsque la défense presse la remise en touche."
+  ],
+  "duree_presentation_min": 10
+}

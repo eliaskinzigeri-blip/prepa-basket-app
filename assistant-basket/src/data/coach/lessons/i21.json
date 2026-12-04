@@ -1,0 +1,136 @@
+{
+  "id": "i21",
+  "level": "intermediaire",
+  "theme": "Contre les zones",
+  "title": "Attaquer une défense de zone 2-3 en équipe",
+  "resume": "Tu organises ton équipe face à une zone 2-3 avec un front impair pour faire coulisser le bloc par des passes tendues et frapper ses trois failles : poste haut, intervalles et coins courts.",
+  "objectif_equipe": "Sur 5c5 contre une zone 2-3, l'équipe s'installe dans les intervalles entre les défenseurs, fait voyager le ballon par des passes tendues sans dribbler en travers et attaque le poste haut, les intervalles nord-sud ou le coin court.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "La défense de zone 2-3 place deux défenseurs en haut pour gêner l'axe et les ailes, et trois joueurs en bas pour fermer la raquette, les coins et le rebond. Les adversaires l'utilisent souvent contre les jeunes équipes pour ralentir le jeu et bloquer les pénétrations individuelles. Pour la battre, un principe domine tout : le ballon circule toujours plus vite que cinq défenseurs qui coulissent. Au lieu de rester figés derrière la ligne à trois points en attendant un tir contesté, tes joueurs doivent se placer dans les intervalles entre deux défenseurs et attaquer ses trois failles : le poste haut, les intervalles en ligne droite et les coins courts."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Face au front pair de deux défenseurs en haut, aligne ton équipe sur un front impair (dispositif 1-3-1 avec un meneur en tête, deux ailes, un joueur au poste haut et un joueur au fond, ou dispositif 1-2-2) pour placer un attaquant dans chaque intervalle. Exige deux ou trois renversements rapides avec des passes claquées et tendues, jamais en cloche. Travaille l'appel tranchant vers le poste haut aux lancers francs pour déclencher le jeu poste haut-poste bas (high-low) ou la ressortie, puis les percées nord-sud dans l'intervalle entre le défenseur haut et l'ailier bas avec le soutien du coin court."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord l'espacement sans ballon : tes joueurs se cachent-ils derrière un défenseur de zone ou glissent-ils dans les intervalles ouverts à chaque passe ? Vérifie ensuite la vitesse et la trajectoire des passes : des passes lentes en cloche laissent tout le temps au bloc défensif de coulisser, tandis que des passes tendues ou sautées prennent la zone de vitesse. Surveille enfin l'utilisation du dribble : dès qu'un joueur dribble latéralement le long de l'arc sans attaquer nord-sud, la zone se repose. Regarde aussi si les tireurs attrapent la balle prêts à tirer sans la baisser."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique simplement que la zone 2-3 protège le panier avec une règle : chaque défenseur couvre une zone, donc les espaces entre deux défenseurs sont toujours fragiles. Montre la différence entre passer en cloche (les cinq défenseurs arrivent avant la balle) et enchaîner deux passes tendues puis fendre l'intervalle entre les deux joueurs de droite. Donne trois consignes faciles à retenir : « Toujours entre deux maillots, jamais derrière un », « Passe tendue, jamais en cloche », « Pas de dribble en travers : tire sans baisser la balle, passe au poste haut ou fends l'intervalle tout droit »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Dispositif impair : 1 au sommet entre les deux défenseurs hauts, 2 à l'aile droite, 3 à l'aile gauche, 4 part du poste bas pour flasher au poste haut et 5 se place côté droit près du coin court.",
+      "defense": "D1 et D2 tiennent le haut de la raquette ; D3, D5 et D4 forment la ligne basse devant le cercle et les couloirs de fond.",
+      "regard_du_coach": "1, 2 et 3 sont placés dans les intervalles entre deux défenseurs, et 4 flashe avec timing au milieu de la zone."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe tendu à 2 qui trouve 4 au poste haut. 4 attrape face au panier : si D5 monte le gêner, 4 sert 5 dessous (high-low) ; sinon il menace le tir ou ressort.",
+      "defense": "Toute la zone 2-3 se resserre autour de 4 aux lancers francs ; D5 s'avance vers 4 en laissant le dessous fragile.",
+      "regard_du_coach": "La passe vers 4 est tendue et 4 fait face au cercle au lieu de se précipiter dos au panier."
+    },
+    {
+      "temps": "3",
+      "attaque": "4 ressort vers 3 à gauche pour aspirer la zone, puis 3 renverse vite vers 2 à l'aile droite par une passe tendue. 5 glisse au coin court droit.",
+      "defense": "D1 et D3 avaient coulissé à gauche ; D4 sort en urgence du bas droit vers 2 sur l'aile droite, D5 ferme la raquette.",
+      "regard_du_coach": "2 reçoit fléchi sans baisser la balle : si D4 arrive en retard, tir immédiat avant la fin du glissement."
+    },
+    {
+      "temps": "4",
+      "attaque": "D4 sort vite sur 2 : 2 ne dribble pas en travers et fend l'intervalle nord-sud entre D2 et D4. Dès que D4 et D5 ferment sur lui, 2 sert 5 au coin court ou renverse à 3 opposé.",
+      "defense": "D2 et D4 sont pris en tenaille dans l'intervalle droit ; D5 doit venir aider et libère 5 au coin court.",
+      "regard_du_coach": "La percée va tout droit vers la ligne de fond ou le bloc, obligeant deux défenseurs à converger et ouvrant la passe simple."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 seul en tête de raquette de fixer les deux défenseurs hauts pour étirer la zone, de renverser vite d'une aile à l'autre par des passes claquées et de chercher en priorité l'entrée au poste haut ou la fente centrale s'ils s'écartent trop.",
+    "arriere": "Demande au 2 à l'aile de glisser sans cesse dans l'intervalle ouvert et de recevoir prêt à tirer sans baisser la balle. Si le défenseur bas sort fort sur lui, il fend en ligne droite l'intervalle entre le haut et le bas puis ressort.",
+    "ailier": "Demande au 3 à l'aile opposée ou au coin de punir immédiatement les passes sautées, et de plonger dans le dos du défenseur bas vers le cercle dès que le ballon entre au poste haut.",
+    "ailier_fort": "Demande au 4 de faire du poste haut autour des lancers francs sa zone principale : il flashe face au ballon, menace le tir à mi-distance puis distribue vers le pivot dessous (high-low) ou vers les shooteurs extérieurs.",
+    "pivot": "Demande au 5 de naviguer le long de la ligne de fond entre le dunker spot et le coin court côté ballon : il verrouille l'intérieur derrière le défenseur du milieu sur ballon au poste haut et offre une cible claire quand l'ailier fend l'intervalle."
+  },
+  "points_observation": [
+    "Les cinq attaquants sont placés dans les intervalles entre défenseurs, jamais alignés derrière eux.",
+    "Les passes sont rapides, tendues et sans cloche pour prendre de vitesse le coulissement de la zone.",
+    "L'équipe utilise le poste haut pour faire s'effondrer la zone et jouer la relation haut-bas.",
+    "Aucun extérieur ne dribble latéralement le long de l'arc à trois points.",
+    "Les percées en dribble attaquent droit nord-sud dans l'intervalle entre le joueur haut et le joueur bas.",
+    "Les receveurs attrapent déjà fléchis, prêts à tirer sans baisser le ballon."
+  ],
+  "erreurs": [
+    {
+      "erreur": "L'équipe enchaîne des passes lentes en cloche autour de l'arc.",
+      "cause": "Les joueurs se contentent de passer de main en main au lieu de fixer puis de claquer des passes tendues.",
+      "correction_coach": "Siffle perte de balle sur toute passe en cloche non justifiée et demande de viser la poitrine du receveur après deux pas de menace."
+    },
+    {
+      "erreur": "Un ailier reste planté face à un défenseur de zone sans chercher l'intervalle.",
+      "cause": "Il croit être en attaque individuelle et attend un duel sur place.",
+      "correction_coach": "Place des plots entre les défenseurs pour montrer les intervalles et demande à chaque sans-ballon d'ajuster sa position d'un mètre à chaque passe."
+    },
+    {
+      "erreur": "Les extérieurs dribbles en travers devant la zone 2-3.",
+      "cause": "Ils cherchent un tir en reculant au lieu de fendre entre deux défenseurs.",
+      "correction_coach": "Interdis tout dribble latéral sur l'arc : un dribble ne peut avancer que tout droit dans un intervalle ou être remplacé par une passe."
+    },
+    {
+      "erreur": "Le ballon reste bloqué à l'extérieur sans jamais entrer au poste haut ni au coin court.",
+      "cause": "Les intérieurs restent collés sous les bras des trois défenseurs bas ou oublient de flasher.",
+      "correction_coach": "Impose que le ballon touche le poste haut ou le coin court au moins une fois sur chaque possession avant tout tir à trois points."
+    }
+  ],
+  "retenir": [
+    "Face à une 2-3, place tes joueurs dans les intervalles entre deux défenseurs.",
+    "Fais voyager le ballon plus vite que la zone par des passes tendues, jamais en cloche.",
+    "Frappe les trois points faibles : poste haut (high-low), intervalles nord-sud et coins courts.",
+    "Ne dribble jamais en travers : fends droit puis ressors dès que deux joueurs convergent."
+  ],
+  "quiz": [
+    {
+      "question": "Contre une zone 2-3, ton meneur et tes ailiers enchaînent des passes lentes autour de l'arc sans jamais entrer dans la raquette. Quelle première correction donnes-tu ?",
+      "options": [
+        "Demander aux ailiers de dribbler latéralement plus longtemps autour des trois points",
+        "Placer un joueur en flash au poste haut et imposer des passes tendues rapides vers l'intervalle ou le coin court",
+        "Faire reculer tout le monde de deux mètres pour tenter des tirs très lointains",
+        "Multiplier les passes en cloche par-dessus les deux défenseurs hauts"
+      ],
+      "bonne": 1,
+      "explication": "Une 2-3 résiste facilement au jeu lent périphérique. C'est en attaquant le poste haut, les intervalles et les coins courts par des passes tendues qu'on oblige la zone à se resserrer."
+    },
+    {
+      "question": "Ton ailier reçoit à droite après un renversement rapide et voit le défenseur bas glisser vers lui. Quelle est l'action collective attendue ?",
+      "options": [
+        "Fendre en ligne droite nord-sud l'intervalle entre le défenseur haut et le défenseur bas pour faire s'effondrer la zone",
+        "Dribbler en travers jusqu'à l'aile gauche pour contourner la défense",
+        "Attendre deux secondes que les cinq défenseurs soient replacés avant de passer",
+        "Tirer systématiquement en déséquilibre même avec la main du défenseur devant les yeux"
+      ],
+      "bonne": 0,
+      "explication": "Fendre l'intervalle entre le rideau haut et le rideau bas force le pivot de la zone à sortir, ce qui libère le coin court ou les shooteurs à l'opposé."
+    },
+    {
+      "question": "Lorsque ton poste 4 reçoit la balle au poste haut face à une zone 2-3, que dois-tu observer autour de lui ?",
+      "options": [
+        "Les trois extérieurs qui se rapprochent tous de la ligne des lancers francs",
+        "Le pivot qui sort au milieu de terrain pour demander le ballon",
+        "La zone qui se resserre sur le poste haut, ouvrant la passe high-low au pivot dessous ou le coin court",
+        "Tout le monde immobile en attendant un duel à un contre trois"
+      ],
+      "bonne": 2,
+      "explication": "Le poste haut attire la défense centrale et le milieu de la ligne basse, ouvrant immédiatement le joueur placé derrière elle ou les extérieurs aux ailes et aux coins."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de touches de balle au poste haut ou au coin court face à une zone 2-3.",
+    "Nombre de tirs ouverts obtenus en réception sans baisser la balle après deux renversements rapides.",
+    "Nombre de pertes de balle sur passes en cloche ou dribbles latéraux inutiles face à la zone."
+  ],
+  "duree_presentation_min": 10
+}

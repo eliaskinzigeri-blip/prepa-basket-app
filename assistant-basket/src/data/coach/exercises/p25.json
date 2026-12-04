@@ -1,0 +1,255 @@
+[
+  {
+    "id": "p25-e1",
+    "lesson_id": "p25",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Sortie défensive contrôlée et tir en une demi-seconde",
+    "resume": "Par paires sur les ailes et dans les coins, un joueur travaille le freinage et la contestation verticale pendant que l'autre prépare ses mains pour décider en une demi-seconde.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise deux ateliers symétriques, aile droite et coin gauche, avec un plot tracé à un mètre devant chaque tireur pour marquer la zone d'atterrissage interdite. Un défenseur démarre dans la raquette avec un ballon, passe au receveur placé derrière l'arc et lance aussitôt sa sortie défensive. Les autres attendent derrière l'arc pour tourner. Le défenseur alterne freinage propre à distance ou arrivée rapide ; l'attaquant décide en une demi-seconde. Ils échangent les rôles après deux passages.",
+    "deroulement": [
+      {"etape": "Mécanique de freinage sans tir", "duree_min": 3, "description": "Cinq répétitions de sortie : sprint sur les deux premiers tiers, petits pas rapides sur le dernier mètre et main haute devant le visage sans dépasser le plot."},
+      {"etape": "Préparation et tir en rythme", "duree_min": 4, "description": "Le receveur fléchit les genoux et prépare ses mains pendant le vol du ballon ; si le défenseur freine loin, il déclenche en moins d'une demi-seconde."},
+      {"etape": "Lecture du défenseur lancé", "duree_min": 3, "description": "Si le défenseur arrive trop vite près du plot, l'attaquant attaque en ligne droite son pied avant en un ou deux dribbles vers le cercle."}
+    ],
+    "consignes_coach": [
+      "Receveur : genoux fléchis et mains prêtes avant même que le ballon touche tes doigts.",
+      "Ne baisse jamais la balle à la ceinture à la réception : lève et tire ou pars !",
+      "Défenseur : cours vite, freine petit, saute tout droit sans franchir le plot.",
+      "Attaque directement le pied avant du défenseur s'il arrive lancé hors de contrôle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "8 réceptions sur 10 avec tir déclenché ou départ amorcé en moins d'une demi-seconde.",
+      "Aucune intrusion du défenseur au-delà du plot de la zone d'atterrissage.",
+      "Le défenseur garde toujours une main levée sur la ligne de tir sans sauter en avant."
+    ],
+    "erreurs_frequentes": [
+      "Recevoir debout et baisser le ballon avant de regarder le panier.",
+      "Sauter vers l'attaquant en fin de sortie défensive.",
+      "Dribbler latéralement au lieu de viser droit le pied avancé du défenseur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille sur un seul poste au coin droit avec rotation continue à trois ou quatre joueurs.",
+      "plus_de_joueurs": "Ouvre quatre postes (deux ailes et deux coins) sur les deux demi-terrains."
+    },
+    "variante_plus_facile": "Le défenseur s'arrête nettement derrière le plot pour laisser travailler la vitesse de déclenchement du tir.",
+    "variante_plus_difficile": "Le défenseur touche d'abord un plot au milieu de la raquette puis choisit lui-même de freiner tôt ou de courir fort.",
+    "progression": "L'exercice suivant place cette lecture dans un jeu à deux contre deux autour du principe couper ou s'écarter."
+  },
+  {
+    "id": "p25-e2",
+    "lesson_id": "p25",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 : couper ou s'écarter selon l'aide",
+    "resume": "Pendant qu'un porteur pénètre depuis le sommet, le partenaire sans ballon lit son défenseur pour tenir son coin, glisser sur l'arc ou couper dans son dos.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille en 2c2 sur la moitié droite ou gauche du demi-terrain : un porteur au sommet et un joueur sans ballon au coin droit, face à deux défenseurs. Les autres paires attendent au rond central. Le porteur attaque son défenseur en dribble vers la raquette. Sur ton signal discret à D2, celui-ci reste collé au coin, fait deux pas vers la raquette en regardant le porteur, ou s'enfonce totalement dans la peinture. Le partenaire sans ballon lit la réaction et agit. Rotation toutes les trois actions.",
+    "deroulement": [
+      {"etape": "Tenir sa gravité au coin", "duree_min": 3, "description": "D2 reste collé : le joueur du coin tient fermement sa position derrière l'arc pour préserver le couloir libre au porteur jusqu'au cercle."},
+      {"etape": "Replacement le long de l'arc", "duree_min": 3, "description": "D2 fait un pas d'aide et regarde le ballon : le joueur du coin glisse à l'aile dans l'angle mort de D2 pour recevoir et tirer."},
+      {"etape": "Coupe dans le dos et jeu libre", "duree_min": 4, "description": "Si D2 s'enfonce profondément dos au coin, l'attaquant coupe au cercle ; sur la dernière série, D2 choisit librement son comportement."}
+    ],
+    "consignes_coach": [
+      "Si ton défenseur ne te lâche pas, reste au coin : ta présence offre un un-contre-un pur à ton partenaire !",
+      "S'il tourne la tête vers la balle, glisse dans son dos le long de la ligne à trois points.",
+      "S'il ferme complètement la raquette, coupe fort vers l'arceau mains hautes.",
+      "À la réception au large, décision en une demi-seconde : tir ou attaque du pied avant."
+    ],
+    "regles_et_score": "Chaque paire joue 6 possessions. 2 points pour un panier réussi. Bonus +1 point si le joueur sans ballon a pris la décision exacte (aucun mouvement inutile quand D2 reste collé, replacement à l'arc sur aide légère, coupe au cercle sur aide profonde). Malus -1 point si le joueur du coin coupe devant le porteur alors que D2 ne l'a pas quitté. La paire avec le meilleur total gagne.",
+    "criteres_reussite": [
+      "Au moins 5 lectures justes sur 6 du joueur sans ballon.",
+      "Zéro coupe encombrant la voie de pénétration quand D2 reste collé.",
+      "Tir pris en rythme en moins d'une demi-seconde après replacement."
+    ],
+    "erreurs_frequentes": [
+      "Couper systématiquement vers le cercle par impatience et boucher le porteur.",
+      "Rester caché derrière D2 quand celui-ci fait deux pas vers la peinture.",
+      "Hésiter après avoir reçu la balle ressortie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner trois paires sur le même côté avec un retour rapide en défense.",
+      "plus_de_joueurs": "Installe un second atelier symétrique côté gauche."
+    },
+    "variante_plus_facile": "Annonce avant l'action si le défenseur du coin va aider ou rester collé.",
+    "variante_plus_difficile": "Autorise D2 à feinter l'aide puis à revenir en sortie défensive rapide sur la passe.",
+    "progression": "L'exercice suivant ajoute la défense sur écrans de sortie et la contestation verticale en 3c3."
+  },
+  {
+    "id": "p25-e3",
+    "lesson_id": "p25",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 : chasser au-dessus de l'écran et contester verticalement",
+    "resume": "En 3c3 avec écran descendant pour un shooteur, le défenseur passe au-dessus sur la hanche puis conteste sans entrer dans la zone d'atterrissage.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place un passeur en tête, un intérieur au coude gauche pour poser un écran descendant et un tireur au coin gauche. Trois défenseurs se placent face à eux, avec pour consigne prioritaire que le défenseur du tireur chasse au-dessus de l'écran sur sa hanche sans jamais passer dessous. Après l'écran, le porteur joue la passe de sortie ou le jeu à deux, et la défense conteste verticalement puis bloque au rebond. Rotation des trios toutes les 3 actions. Tu observes depuis la ligne de fond.",
+    "deroulement": [
+      {"etape": "Passage de l'écran sans ballon", "duree_min": 4, "description": "Répétition guidée : le défenseur annonce « écran ! », se met de profil sur la hanche du tireur et passe au-dessus épaule contre épaule avec le poseur."},
+      {"etape": "Sortie, passe et contestation", "duree_min": 4, "description": "Le passeur sert le tireur en rythme ; le défenseur finit par petits pas et conteste verticalement hors de la zone d'atterrissage puis bloque au rebond."},
+      {"etape": "Lecture attaque-défense libre", "duree_min": 4, "description": "Si le défenseur colle trop haut sur l'écran, le tireur lit et coupe vers le cercle ; sinon il reçoit pour tirer ou attaquer le pied avant."}
+    ],
+    "consignes_coach": [
+      "Défenseur : annonce l'écran tôt, colle la hanche du shooteur et passe au-dessus !",
+      "Poseur et son défenseur : parlez pour garder un demi-pas d'espace sans bloquer ton partenaire.",
+      "Conteste droit vers le plafond, jamais vers les pieds du tireur, puis tourne pour le rebond.",
+      "Attaquant : frotte l'épaule du poseur et prépare tes mains avant la passe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le défenseur passe au-dessus de l'écran sur au moins 8 répétitions sur 10.",
+      "Aucune faute dans la zone d'atterrissage du tireur sur toute la série.",
+      "Les trois défenseurs bloquent au rebond dès que le tir part."
+    ],
+    "erreurs_frequentes": [
+      "Passer sous l'écran et offrir un tir grand ouvert au shooteur.",
+      "Sauter en avant sous les pieds du tireur lors du retour en retard.",
+      "Oublier de bloquer le poseur d'écran qui plonge au rebond offensif."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en 2c2 sans le défenseur du passeur, celui-ci restant fixe au sommet.",
+      "plus_de_joueurs": "Utilise les deux côtés du terrain ou fais tourner quatre trios."
+    },
+    "variante_plus_facile": "Le tireur ne peut pas couper dans le dos de son défenseur, ce qui permet de fixer la mécanique du passage au-dessus.",
+    "variante_plus_difficile": "Autorise un faux écran (le poseur glisse à l'arc au lieu de bloquer) pour tester la communication défensive.",
+    "progression": "L'exercice suivant passe au 3c3 en jeu réduit avec contrainte de décision en 0,5 s et pénalité de zone d'atterrissage."
+  },
+  {
+    "id": "p25-e4",
+    "lesson_id": "p25",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 : décision en 0,5 s et zone d'atterrissage protégée",
+    "resume": "En 3c3 demi-terrain, les extérieurs doivent décider en une demi-seconde sur sortie défensive pendant que la défense sécurise ses freinages et ses contestations.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Installe un 3c3 en demi-terrain : un porteur au sommet et deux extérieurs dans les coins ou sur les ailes. L'attaque démarre par une pénétration obligatoire vers la raquette pendant que les deux autres joueurs appliquent la règle « couper ou s'écarter ». Sur chaque passe ressortie vers un tireur, tu comptes mentalement : si le receveur met plus d'une demi-seconde à tirer, attaquer le pied avant ou repasser, il perd la balle. Trois possessions par équipe avant rotation. Tu arbitres depuis le coin opposé.",
+    "deroulement": [
+      {"etape": "Rappel des deux règles clés", "duree_min": 2, "description": "Rappelle la règle offensive des 0,5 seconde sur sortie défensive et la règle défensive de contestation verticale sans contact sous les pieds."},
+      {"etape": "Manche 1 : sans écrans", "duree_min": 5, "description": "Uniquement pénétrations, gravité au coin, replacements le long de l'arc et coupes dans le dos."},
+      {"etape": "Manche 2 : avec écrans ou faux écrans", "duree_min": 5, "description": "Les joueurs peuvent ajouter un écran ou un faux écran avant la pénétration, obligeant la défense à passer au-dessus et à communiquer."}
+    ],
+    "consignes_coach": [
+      "Décide avant d'avoir la balle : mains prêtes, tir ou attaque du pied avant dès le premier contact !",
+      "Ne coupe pas dans les pieds du dribbleur : tiens ton coin ou glisse le long de l'arc.",
+      "Défenseurs : freinez par petits pas sur vos sorties et sautez droit.",
+      "Bloquez chaque attaquant au rebond après le tir."
+    ],
+    "regles_et_score": "Possessions de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour un panier marqué sur tir en réception en moins de 0,5 seconde, ou après une coupe dans le dos réussie sur aide profonde. +1 point pour la défense sur chaque stop avec rebond défensif contrôlé. Pénalité de 3 points accordés à l'attaque si un défenseur envahit la zone d'atterrissage d'un tireur. Premier trio à 14 points.",
+    "criteres_reussite": [
+      "Moins de 2 ballons perdus pour hésitation de plus d'une demi-seconde.",
+      "Zéro faute dans la zone d'atterrissage d'un tireur sur l'ensemble du jeu.",
+      "Au moins 3 replacements le long de l'arc ou coupes dans le dos réussis."
+    ],
+    "erreurs_frequentes": [
+      "Garder le ballon au-dessus de la tête en attendant de voir ce que fait le défenseur.",
+      "Sauter vers l'avant en voulant contrer un tir à trois points en retard.",
+      "Oublier de se replacer dans l'angle de passe quand le défenseur aide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 sur un seul côté avec une règle identique à 0,5 seconde.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un terrain ou deux demi-terrains."
+    },
+    "variante_plus_facile": "Accorde une seconde complète au receveur avant le coup de sifflet d'hésitation.",
+    "variante_plus_difficile": "Interdis de marquer après plus de trois dribbles sur l'ensemble de la possession pour forcer le jeu sans ballon.",
+    "progression": "L'exercice suivant passe à quatre contre quatre avec récompense directe de la défense et du jeu sans ballon."
+  },
+  {
+    "id": "p25-e5",
+    "lesson_id": "p25",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : zéro dribble inutile, gravité et stops défensifs",
+    "resume": "En 4c4 demi-terrain à dribbles limités pour les extérieurs, la marque récompense autant les déplacements sans ballon que les stops défensifs propres.",
+    "duree_min": 15,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4c4 en demi-terrain avec trois joueurs au large et un intérieur ou quatre extérieurs écartés. Chaque receveur sur passe ressortie n'a droit qu'à zéro dribble (tir ou passe) ou deux dribbles maximum en ligne droite sur le pied avancé du défenseur. L'équipe en défense ne passe en attaque qu'après un stop suivi d'un rebond défensif contrôlé sans faute. Une troisième équipe attend hors du terrain et remplace l'équipe battue ou tourne toutes les 4 minutes. Tu notes les points sur un tableau visible.",
+    "deroulement": [
+      {"etape": "Rappel des contraintes", "duree_min": 2, "description": "Explique la limite des deux dribbles sur réception au large et les conditions pour obtenir le ballon en défense."},
+      {"etape": "Manche 1 : accent sur la gravité offensive", "duree_min": 6, "description": "Les attaquants travaillent l'écartement dans les coins, les replacements le long de l'arc et les faux écrans pour libérer les couloirs."},
+      {"etape": "Manche 2 : défi défensif en série", "duree_min": 7, "description": "L'équipe qui défend doit réussir deux stops consécutifs avec sorties contrôlées et blocages au rebond pour marquer un bonus défensif."}
+    ],
+    "consignes_coach": [
+      "Sans ballon, tiens ton coin si ton défenseur reste là ; glisse ou coupe dès qu'il regarde la balle !",
+      "Deux dribbles maximum en ligne droite à la réception : attaque le pied avant ou ressors vite.",
+      "Défense : passez au-dessus des écrans, freinez sur vos sorties et bloquez tous au rebond.",
+      "Parlez sur les faux écrans : « change ! » ou « je reste ! »."
+    ],
+    "regles_et_score": "Possessions de 16 secondes. Panier offensif : 2 points (3 points derrière l'arc). Bonus +1 point pour un panier en réception sans dribble après replacement le long de l'arc ou coupe dans le dos, et +1 point pour deux stops défensifs consécutifs propres avec rebond. Malus -1 point si un extérieur pose plus de deux dribbles sans avantage ou commet une faute dans la zone d'atterrissage. Première équipe à 15 points.",
+    "criteres_reussite": [
+      "Au moins 75 % des réceptions extérieures aboutissent à un tir, une passe ou une attaque en deux dribbles maximum.",
+      "Au moins 3 séquences de deux stops défensifs consécutifs avec blocage au rebond.",
+      "Aucune coupe encombrant la pénétration d'un partenaire."
+    ],
+    "erreurs_frequentes": [
+      "Dribbler sur place après réception au lieu de lâcher ou attaquer le pied avant.",
+      "Se faire surprendre sur un faux écran faute de communication défensive.",
+      "Oublier le rebond défensif après une belle contestation verticale."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes limites de dribbles et le défi des deux stops.",
+      "plus_de_joueurs": "Fais tourner quatre équipes de quatre sur deux demi-terrains."
+    },
+    "variante_plus_facile": "Autorise trois dribbles après réception et valide le bonus défensif dès un seul stop propre.",
+    "variante_plus_difficile": "Réduis à un seul dribble maximum après réception pour imposer une lecture encore plus tranchante.",
+    "progression": "Le match à thème final évalue en 5c5 la combinaison tir fiable, déplacements sans ballon et défense extérieure."
+  },
+  {
+    "id": "p25-e6",
+    "lesson_id": "p25",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : l'impact sans ballon et défensif paie",
+    "resume": "Match 5c5 où les points bonus récompensent les tirs pris en rythme sans ballon, les coupes dans le dos et les stops sur sorties défensives contrôlées.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 sur tout le terrain en deux mi-temps de 7 minutes, avec des remplaçants chargés d'observer et de noter les actions bonifiées sur le thème : tirs à trois points pris en moins d'une demi-seconde après replacement, paniers sur coupe dans le dos après aide, et stops défensifs complets (passage au-dessus d'écran + contestation verticale + rebond + repli). Tu arbitres et valides les bonus à voix haute pendant le jeu.",
+    "deroulement": [
+      {"etape": "Briefing du thème", "duree_min": 2, "description": "Présente le barème et rappelle que l'impact défensif et les déplacements sans ballon valent autant de points que le tir."},
+      {"etape": "Première mi-temps", "duree_min": 7, "description": "Match réel en 5c5 avec décompte immédiat des bonus offensifs et défensifs."},
+      {"etape": "Mi-temps tactique", "duree_min": 3, "description": "Point collectif sur la discipline de l'écartement au coin et la qualité du freinage sur les sorties défensives."},
+      {"etape": "Seconde mi-temps et bilan", "duree_min": 8, "description": "Sept minutes finales disputées suivies d'une minute de retour sur les joueurs ayant le plus pesé sans ballon et en défense."}
+    ],
+    "consignes_coach": [
+      "Même sans toucher la balle, garde ton coin derrière l'arc pour ouvrir les couloirs de tes coéquipiers.",
+      "Dès que ton défenseur regarde la balle, glisse le long de l'arc ou coupe dans son dos.",
+      "Sur réception extérieure : une demi-seconde pour tirer, attaquer le pied avant ou ressortir.",
+      "Défenseurs : passez au-dessus des écrans, freinez sur vos sorties, contestez tout droit et bloquez !"
+    ],
+    "regles_et_score": "Match de deux mi-temps de 7 minutes. Panier normal : 2 points (3 points derrière l'arc). Bonus offensifs : +1 point pour tout panier à trois points pris en moins d'une demi-seconde après replacement le long de l'arc ou passe ressortie, et +1 point pour un panier sur coupe dans le dos suite à une aide. Bonus défensifs : +1 point pour un tir adverse forcé et raté après sortie défensive contrôlée suivie du rebond, et +1 point pour une interception sur ligne de passe sans faute. Malus -2 points pour toute faute dans la zone d'atterrissage d'un tireur. L'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 4 bonus offensifs sans ballon et 4 bonus défensifs par équipe sur le match.",
+      "Moins de 2 fautes commises sur tireur extérieur.",
+      "Aucun encombrement répété des couloirs de pénétration par des coupes inutiles."
+    ],
+    "erreurs_frequentes": [
+      "Se déconcentrer en défense sur les écrans de sortie en fin de manche.",
+      "Couper dans la raquette sans raison lorsque l'équipe cherche un panier rapide.",
+      "Hésiter avant de tirer à trois points quand le défenseur arrive en retard."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain avec les mêmes bonus offensifs et défensifs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq en manches de 4 minutes, la troisième équipe arbitrant le thème."
+    },
+    "variante_plus_facile": "Retire la limite strictement mesurée à 0,5 seconde et récompense simplement tout tir en réception sans dribble.",
+    "variante_plus_difficile": "Accorde +2 points pour chaque séquence complète stop défensif plus tir en réception en transition.",
+    "progression": "Ce match conclut le travail du rôle extérieur sans ballon et défensif ; la leçon suivante aborde la mobilité et les choix du poste 4 moderne."
+  }
+]

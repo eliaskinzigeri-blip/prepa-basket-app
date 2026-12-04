@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Sur un BLOB en Box set, ton équipe doit marquer vite sous les cinq secondes. Place 1 et 4 aux coudes, 2 et 5 aux blocs bas et 3 ligne de fond. Fais démarrer 2 au bloc bas droit pour poser d'abord un écran croisé à 5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "5 file vers le cercle et attire la défense pendant que 1 fixe au coude gauche. Aussitôt, demande à 4 de descendre bloquer D2 en pick-the-picker. 2 ressort libre dans le coin droit et 3 lui délivre la passe à trois points."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Contre une zone sur BLOB, fais surcharger la droite par 2 et 4 pendant que 1 fixe le sommet afin d'attirer D4 et D5. Exige que 5 reste discret au dunker spot opposé : dès que la zone glisse, 2 ouvre la passe dessous."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe sur un SLOB : 1 fixe à gauche pendant que 4 et 5 jouent les coudes. Si les coupes vers le cercle ferment après trois secondes, exige de 2 qu'il décroche en safety pour recevoir face au jeu."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : sur un SLOB, 2 reçoit dos au jeu collé contre la ligne de touche pendant que 1, 4 et 5 restent loin dans l'axe. D2 et D3 enferment 2 avant qu'il ne se retourne. Depuis le banc, exige une réception face au panier."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : le BLOB vise le panier vite en Box set ou au dunker spot ; le SLOB sécurise la remise avec 1, 4 et 5 bien placés. Exige des écrans immobiles, une safety arrière pour sauver les cinq secondes et un retour rapide du passeur."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "BLOB",
+      "situation": "L'équipe remet en jeu sous le panier offensif avec cinq secondes au décompte de l'arbitre. Organise un départ rapide avec écrans croisés pour trouver soit une coupe au cercle, soit un tir ouvert dans le coin."
+    },
+    {
+      "mot": "SLOB",
+      "situation": "Ton équipe remet en jeu depuis la ligne de touche en zone avant. Exige d'abord la sécurité avant le risque pour ouvrir la balle vers le haut et lancer votre système collectif."
+    },
+    {
+      "mot": "pick-the-picker",
+      "situation": "Sur votre remise en carré, 2 vient de poser un écran croisé pour 5 sous le cercle. Demande à 4 de venir aussitôt bloquer D2 afin que ton tireur ressorte libre dans le coin droit."
+    },
+    {
+      "mot": "dunker spot",
+      "situation": "Face à une défense de zone sur remise ligne de fond, surcharge le côté droit avec tes tireurs. Place 5 discrètement de l'autre côté près du poteau du panier pour punir le glissement de la zone."
+    },
+    {
+      "mot": "Box set",
+      "situation": "Au sifflet de l'arbitre ligne de fond, aligne tes quatre joueurs aux deux coudes et aux deux blocs bas autour de la raquette. Cette symétrie masque la première coupe et force la défense à communiquer."
+    },
+    {
+      "mot": "safety",
+      "situation": "Trois secondes se sont déjà écoulées sur votre remise ligne de touche et les options près du cercle sont fermées. Fais décrocher un extérieur vers l'arrière pour assurer la remise sans prise à deux."
+    }
+  ]
+}

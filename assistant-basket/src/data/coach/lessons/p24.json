@@ -1,0 +1,131 @@
+{
+  "id": "p24",
+  "level": "pro",
+  "theme": "Postes et rôles",
+  "title": "Former un arrière-meneur et jouer à deux créateurs",
+  "resume": "Tu développes chez ton arrière une double compétence de créateur et de tireur pour soulager le meneur, gérer le rythme collectif et animer le jeu à deux.",
+  "objectif_equipe": "Sur 5c5 tout-terrain et demi-terrain, l'équipe remonte la balle sous 8 secondes avec deux porteurs fiables qui se répartissent l'espace sans se coller, alternent jeu sans ballon et jeu à deux (main-à-main et écran porteur) et adaptent le tempo au contexte.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Dans le basket actuel, séparer strictement le poste un et le poste deux limite l'équipe dès que l'adversaire presse le meneur. Pour toi, coach, former un arrière-meneur consiste à doter ton équipe d'un second créateur capable d'allier menace de tir extérieure, sécurité de dribble et gestion du rythme collectif. Sur le terrain, cela te permet de traverser plus sereinement la pression tout-terrain sous huit secondes, d'animer deux côtés d'attaque avec deux joueurs capables de lancer un jeu à deux, et de garder une organisation fluide quand le meneur souffle ou est pris en défense stricte. Encore faut-il apprendre aux deux arrières à se partager l'espace sans se gêner."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place des séquences en demi-terrain puis tout-terrain où le poste deux remonte la balle en alternance avec le poste un, annonce un lancement simple et organise l'équipe. Travaille ensuite le jeu à deux avec le pivot sur un côté du terrain : main-à-main en dribble suivi d'un écran porteur, avec pour consigne « ralentir pour lire, accélérer pour attaquer ». Enfin, réunis le meneur et l'arrière-meneur ensemble en 5c5 pour travailler les écrans garde-à-garde et la bascule de rôle. Exige que dès que l'un des deux porte le ballon en tête, l'autre libère immédiatement la zone pour devenir une cible de tir ou de coupe côté opposé."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, observe d'abord l'espacement entre tes deux créateurs : dès qu'ils se rapprochent à moins de trois mètres l'un de l'autre, la défense aide sans risque et bloque toute pénétration. Vérifie ensuite la vitesse de ton arrière-meneur à l'approche d'un écran porteur : fonce-t-il tête baissée, ou ralentit-il d'un appui pour lire si son défenseur passe dessous, au-dessus ou en sortie haute ? Regarde aussi sa capacité à parler tôt pour annoncer les systèmes et réguler le tempo après deux pertes de balle. Enfin, contrôle les trois autres partenaires : côté faible étiré dans les coins et intérieur prêt à rouler ou décrocher."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes que jouer arrière-meneur ne veut pas dire garder la balle pour soi tout le match. Donne-leur une image claire : « Avec le ballon, tu es le chef d'orchestre ; sans ballon, tu redeviens tireur et coupeur ». Pour les aider sur écran porteur, répète trois mots simples : « freine, lis, punis ». Montre aussi au meneur et à l'arrière une règle d'or quand ils jouent ensemble : « jamais deux joueurs dans la même zone ». Valorise autant une passe calme qui pose le jeu après une série confuse qu'un tir à trois points pris quand le défenseur passe sous l'écran."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "2 remonte le ballon dans l'axe en moins de 8 secondes pendant que 1 s'écarte à l'aile gauche. 3 et 4 occupent les deux coins et 5 monte au coude droit.",
+      "defense": "D1 reste collé à 1 pour l'empêcher de diriger, D2 recule pour contenir 2, D3 et D4 protègent les coins, D5 contrôle le poste haut.",
+      "regard_du_coach": "2 garde la balle en sécurité, lève la tête pour annoncer le lancement et ne rapproche pas son dribble de la zone occupée par 1."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 passe à 5 au coude droit et enchaîne sur un main-à-main en dribble avec 5. 1, 3 et 4 restent écartés pour ne pas encombrer le côté fort.",
+      "defense": "D2 suit 2 au contact autour du main-à-main pendant que D5 se prépare à contenir le mouvement vers l'axe.",
+      "regard_du_coach": "2 contrôle sa vitesse sur le main-à-main, prêt à garder la passe si D2 anticipe trop tôt, et 5 protège bien la remise."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 ralentit sur l'écran suivant de 5 pour lire : si D2 passe dessous, 2 tire à 3 points ; si D2 passe par-dessus, 2 accélère vers la raquette et lit le roulement de 5 ou le coin gauche de 3. Si 1 reprend ensuite la balle en tête, 2 lui pose un écran garde-à-garde puis s'écarte.",
+      "defense": "D2 et D5 doivent choisir entre couvrir le tir de 2, fermer l'accès au rouleur 5 ou laisser un coin ouvert côté faible.",
+      "regard_du_coach": "Le tempo passe du frein à l'accélération au bon moment, et lorsque 1 reprend les commandes, 2 redevient immédiatement menace sans ballon."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de partager la remontée de balle sans frustration quand il est ciblé par la presse, et de s'écarter aussitôt sur l'aile ou dans un coin pour étirer la défense lorsque le 2 crée en tête.",
+    "arriere": "Demande au 2 de remonter la balle sous 8 secondes, d'annoncer les systèmes et d'alterner tir à trois points si on passe sous l'écran, pénétration si on passe dessus et jeu sans ballon dès que le 1 dirige.",
+    "ailier": "Demande au 3 d'étirer le coin opposé pour punir les aides sur le jeu à deux, et de couper dans le dos dès que son défenseur tourne la tête vers l'écran porteur.",
+    "ailier_fort": "Demande au 4 de libérer l'axe en restant au coin ou en remontant à l'arc côté faible après chaque écran porteur, prêt à sanctionner une passe transversale.",
+    "pivot": "Demande au 5 de communiquer clairement sur le main-à-main et l'écran porteur avec le 2, puis de plonger fort vers le cercle ou de décrocher à l'arc selon la couverture défensive."
+  },
+  "points_observation": [
+    "L'équipe traverse le milieu de terrain sous 8 secondes même lorsque le meneur titulaire est pris en stricte.",
+    "Les deux créateurs (1 et 2) ne se trouvent jamais dans la même zone au même instant.",
+    "Sur main-à-main et écran porteur, le porteur ralentit pour lire avant d'accélérer.",
+    "Si la défense passe sous l'écran, l'arrière-meneur sanctionne immédiatement au tir extérieur.",
+    "L'arrière-meneur communique tôt : annonce des lancements, rappel du temps de possession et gestion du tempo.",
+    "Les joueurs sans ballon côté faible étirent les coins et offrent des cibles de ressortie propres."
+  ],
+  "erreurs": [
+    {
+      "erreur": "L'arrière-meneur colle le meneur en tête de raquette pour réclamer le ballon.",
+      "cause": "Il garde son habitude de jouer uniquement en haut au lieu de basculer sans ballon quand le meneur dirige.",
+      "correction_coach": "Délimite une zone centrale par des plots : un seul arrière autorisé dedans à la fois, l'autre doit rejoindre une aile ou un coin."
+    },
+    {
+      "erreur": "En passant au poste 1, l'arrière sur-dribble et oublie de faire jouer ses coéquipiers.",
+      "cause": "Il confond rôle de créateur collectif et séquence d'isolation individuelle.",
+      "correction_coach": "Impose en 5c5 qu'un panier après cinq dribbles sans passe préalable ne rapporte qu'un point, contre trois après deux passes."
+    },
+    {
+      "erreur": "Le porteur sprinte trop vite autour du main-à-main ou de l'écran avant de lire la défense.",
+      "cause": "Il cherche à passer en force au lieu de prendre une demi-seconde de lecture.",
+      "correction_coach": "Fais marquer un temps de freinage net sur l'épaule du poseur en criant « freine ! » avant d'accélérer."
+    },
+    {
+      "erreur": "Après deux pertes de balle collectives, l'équipe continue à jouer dans la précipitation.",
+      "cause": "Personne sur le terrain ne prend la parole pour poser le rythme et annoncer un lancement sûr.",
+      "correction_coach": "Désigne explicitement l'arrière-meneur comme second régulateur de tempo chargé d'annoncer « calme ! » et un système précis."
+    }
+  ],
+  "retenir": [
+    "L'arrière-meneur combine tir extérieur, sécurité de dribble et gestion du tempo.",
+    "À deux créateurs, n'occupez jamais la même zone : si l'un porte la balle, l'autre étire l'espace.",
+    "En jeu à deux (main-à-main ou écran porteur), ralentis pour lire puis accélère pour punir.",
+    "Passe dessous égale tir à trois points ; passe dessus égale attaque vers le cercle ; prise à deux égale passe au poseur.",
+    "Parle tôt pour annoncer les systèmes et calmer ou accélérer le rythme collectif."
+  ],
+  "quiz": [
+    {
+      "question": "Le meneur titulaire remonte la balle au sommet, mais ton arrière-meneur vient se coller à deux mètres de lui pour demander la balle. Quelle correction donnes-tu ?",
+      "options": [
+        "Tu demandes à l'arrière de s'écarter aussitôt à l'aile ou dans le coin pour redevenir une menace sans ballon",
+        "Tu demandes aux deux joueurs de rester côte à côte pour faire cinq passes courtes",
+        "Tu fais monter les deux ailiers au sommet en plus d'eux",
+        "Tu interdis au meneur de dribbler au sommet"
+      ],
+      "bonne": 0,
+      "explication": "Deux créateurs dans la même zone rapprochent deux défenseurs et ferment les couloirs de pénétration. Quand le meneur a le ballon, l'arrière doit immédiatement étirer l'espace."
+    },
+    {
+      "question": "Ton arrière-meneur joue un écran porteur avec le pivot en tête de raquette et le défenseur passe sous l'écran. Que doit-il faire ?",
+      "options": [
+        "Accélérer tout droit dans le défenseur pour obtenir une faute",
+        "Ralentir sur la sortie pour lire l'espace ouvert et prendre le tir à trois points en rythme",
+        "Reculer jusqu'au milieu de terrain et poser un nouvel écran",
+        "Renvoyer la balle sans regarder vers l'aile"
+      ],
+      "bonne": 1,
+      "explication": "La règle « ralentir pour lire, accélérer pour attaquer » permet de voir le passage dessous et de punir immédiatement avec la menace de tir d'arrière."
+    },
+    {
+      "question": "Pendant un match, l'adversaire défend ton meneur en individuelle stricte tout-terrain. Comment l'arrière-meneur aide-t-il l'équipe ?",
+      "options": [
+        "Il reste immobile dans le coin opposé en attendant le renversement",
+        "Il remonte la balle sous huit secondes dans l'axe, annonce le système et lance l'attaque en tête",
+        "Il laisse l'ailier fort traverser seul sans soutien",
+        "Il demande un temps mort dès la première pression"
+      ],
+      "bonne": 1,
+      "explication": "C'est tout l'intérêt d'avoir un arrière-meneur fiable : il soulage la remontée de balle sous huit secondes et organise l'équipe lorsque le meneur est ciblé."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de franchissements de la ligne médiane sous huit secondes sans perte de balle lorsque le meneur est pressé.",
+    "Fréquence des situations où meneur et arrière-meneur se retrouvent à moins de trois mètres l'un de l'autre sans écran.",
+    "Qualité des choix sur main-à-main et écran porteur (tirs ouverts sur passage dessous, passes au rouleur ou ressorties propres)."
+  ],
+  "duree_presentation_min": 12
+}

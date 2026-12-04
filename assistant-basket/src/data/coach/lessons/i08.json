@@ -1,0 +1,136 @@
+{
+  "id": "i08",
+  "level": "intermediaire",
+  "theme": "Écrans sans ballon",
+  "title": "Le back screen : attaquer le cercle dans le dos du défenseur",
+  "resume": "Tu enseignes à ton équipe à surprendre un défenseur focalisé sur le ballon grâce au back screen pour générer des coupes directes au cercle, des passes lobées et des ressorties propres.",
+  "objectif_equipe": "Sur un back screen, le poseur arrive discrètement à l'arrêt complet, le coupeur feinte vers la balle puis lit l'option (plongée au cercle, pop ou seal sur switch), et le porteur délivre la passe juste.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le back screen (ou rip screen) est un écran posé dans l'angle mort d'un défenseur qui regarde le ballon, afin d'ouvrir une coupe directe vers le panier. Contrairement aux écrans qui libèrent un tireur à 3 points, son objectif collectif est d'obtenir un lay-up ou une passe lobée près de l'anneau en punissant un défenseur trop concentré sur la balle. Pour ton équipe, cette action mobilise les cinq joueurs : un porteur patient à l'aile, un poseur discret au coude ou au poste haut, un coupeur qui prépare son défenseur avant de plonger, et deux partenaires écartés pour empêcher la défense d'aider dans la raquette."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place le porteur (3) à l'aile droite, l'arrière (2) au sommet, le pivot (5) au coude droit, le meneur (1) à l'aile gauche et l'ailier fort (4) dans le coin opposé. Sur ton signal, le 5 glisse silencieusement derrière le dos de D2 et s'arrête complètement. Le 2 fait d'abord un petit appel vers le ballon pour distraire D2 et l'empêcher de voir l'écran, puis plonge à pleine vitesse vers le cercle en rasant l'épaule du 5. Commence sans défense pour synchroniser la coupe et la passe, ajoute D2 et D5 pour travailler lob, passe à terre, pop et seal, puis passe en 5 contre 5."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Surveille d'abord la discrétion et l'arrêt du poseur : s'il court bruyamment ou télégraphie son déplacement, la défense annonce l'écran et D2 s'écarte avant le contact. Observe ensuite le timing du coupeur : s'il plonge avant que le 5 soit planté, il provoque une faute offensive ou passe trop loin de l'écran. Vérifie la lecture : si D2 passe par le haut, le 2 fonce au cercle pour recevoir à terre ou en lob ; si D2 recule côté panier (under), le 2 freine et ressort en pop ; si D2 et D5 changent, le 5 verrouille (seal) ou s'écarte. Enfin, le 2 ne stagne jamais sous l'anneau sans ballon."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne aux joueurs une règle visuelle simple : « Un défenseur qui regarde le ballon ne voit pas ce qui arrive derrière son dos. » Montre la scène au ralenti pour prouver qu'un petit appel vers le porteur suffit à figer D2 juste avant l'écran. Insiste ensuite sur trois mots-clés : discrétion du poseur, arrêt complet, plongée ou ressortie. Explique au coupeur que si la passe n'arrive pas au cercle, il doit dégager immédiatement vers le coin opposé afin de garder la raquette propre. Rappelle enfin au porteur qu'une bonne passe demande parfois une feinte haute pour libérer la passe à terre ou inversement."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 3 tient la balle à l'aile droite. Le 2 est au sommet, le 5 est au coude droit, le 1 à l'aile gauche et le 4 dans le coin gauche pour maintenir la raquette ouverte.",
+      "defense": "D3 contient le porteur. D2 colle le 2 en fixant le ballon. D5 surveille la peinture côté fort. D1 et D4 restent en aide côté faible.",
+      "regard_du_coach": "Les joueurs côté faible sont-ils bien écartés pour laisser la raquette libre ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 5 se place discrètement dans le dos de D2 à l'arrêt complet. Le 2 fait un pas d'appel vers le 3 pour fixer D2, puis pique au cercle en frôlant le 5.",
+      "defense": "D2, attiré par la balle, ne voit pas l'écran arriver dans son dos ou doit réagir tardivement. D5 hésite entre annoncer l'écran et protéger le panier.",
+      "regard_du_coach": "Le 5 est-il complètement immobile avant que le 2 ne déclenche sa plongée ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Si D2 passe par le haut, le 2 fonce au panier et garde les yeux sur le 3 pour recevoir une passe à terre ou un lob par-dessus D5. Le 1 et le 4 restent fixes à l'opposé.",
+      "defense": "D2 est distancé derrière l'écran. D5 recule devant l'anneau pour fermer l'accès direct, exposant son dos au lob ou au seal du 5.",
+      "regard_du_coach": "Le 3 utilise-t-il une feinte ou un pas de décalage pour ouvrir l'angle de passe vers le 2 ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Si D2 glisse côté panier (under), le 2 freine net et ressort en pop au sommet pour tirer. Si D2 et D5 changent, le 5 verrouille (seal) ou s'écarte ; si la coupe ne reçoit pas, le 2 ressort vers le coin gauche.",
+      "defense": "D2 ferme la raquette ou change avec D5. D1 et D4 doivent gérer une éventuelle rotation sur le pop ou la ressortie.",
+      "regard_du_coach": "Le 2 ressort-il vite en pop ou vers le coin opposé quand la raquette est fermée ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur de maintenir le jeu vivant côté faible pour occuper son défenseur ou d'être prêt à reprendre la balle si le back screen aboutit à un pop. Lorsqu'il est bénéficiaire au coude, il pique avec détermination vers le cercle.",
+    "arriere": "Demande à l'arrière d'attirer son défenseur vers le porteur avant de plonger en rasant l'épaule du poseur, yeux sur la balle. Si le défenseur glisse côté cercle, il freine et ressort en pop derrière l'arc ; s'il ne reçoit pas sous l'anneau, il dégage vers le coin opposé.",
+    "ailier": "Demande à l'ailier porteur à l'aile d'être patient et de lire le défenseur avant de lâcher la balle : passe à terre dans la course, lob si la protection de cercle monte, ou passe en ressortie vers le pop ou le poseur qui s'écarte.",
+    "ailier_fort": "Demande à l'ailier fort d'écarter dans le coin opposé pour vider la raquette et offrir une soupape de ressortie si la coupe est fermée. S'il pose le back screen côté opposé, il reste fixe au contact puis s'ouvre vers l'arc.",
+    "pivot": "Demande au pivot de glisser discrètement dans l'angle mort sans courir ostensiblement et de planter un écran large et immobile. Dès que la coupe est passée ou que la défense change, il pivote face au ballon pour verrouiller (seal) le petit défenseur."
+  },
+  "points_observation": [
+    "Le poseur arrive dans l'angle mort sans télégraphier son écran ni bouger au contact.",
+    "Le coupeur fait un petit appel vers le porteur avant de déclencher sa coupe.",
+    "Le coupeur frôle le poseur et garde le contact visuel avec le passeur pendant sa course.",
+    "Sur passage côté panier du défenseur, le coupeur freine net et ressort en pop.",
+    "Sur changement défensif, le poseur pivote face au ballon pour verrouiller ou s'écarter.",
+    "La raquette reste dégagée : si le coupeur ne reçoit pas, il sort vers le coin opposé."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le poseur télégraphie l'écran en courant vite et tôt derrière le défenseur.",
+      "cause": "Il veut bien faire en arrivant en avance mais attire le regard de toute la défense.",
+      "correction_coach": "Demande au poseur de marcher ou de glisser calmement au coude puis de marquer une pause immobile d'une seconde dans l'angle mort."
+    },
+    {
+      "erreur": "Le coupeur plonge au panier avant que le poseur soit arrêté.",
+      "cause": "Il ne regarde pas son partenaire et cherche uniquement à aller vite au cercle.",
+      "correction_coach": "Impose au poseur d'appeler un mot court dès qu'il est arrêté avant que le coupeur puisse accélérer."
+    },
+    {
+      "erreur": "Le coupeur s'entête à plonger dans la raquette quand son défenseur glisse côté panier.",
+      "cause": "Il exécute le tracé sans lire la position du défenseur.",
+      "correction_coach": "Travaillez l'arrêt net suivi d'un ressort en pop au sommet dès que le défenseur recule sous le niveau de l'écran."
+    },
+    {
+      "erreur": "Le coupeur reste bloqué sous le cercle quand la passe ne vient pas.",
+      "cause": "Il espère recevoir une passe tardive et oublie l'espacement collectif.",
+      "correction_coach": "Pose une règle stricte à l'entraînement : moins de deux secondes dans la peinture sans ballon, sinon sortie immédiate vers le coin."
+    }
+  ],
+  "retenir": [
+    "Surprends le défenseur dans son angle mort sans télégraphier l'écran.",
+    "Un appel vers le porteur distrait le défenseur avant l'arrêt complet du poseur.",
+    "Défenseur au-dessus : plongée au cercle ; défenseur côté panier : pop au tir.",
+    "Si tu ne reçois pas sous le cercle, libère immédiatement la raquette vers le coin."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant le jeu, les défenseurs annoncent systématiquement ton back screen avant même le contact et l'action échoue. Que corriges-tu ?",
+      "options": [
+        "Tu demandes au porteur de lancer un lob aveugle plus tôt",
+        "Tu demandes au poseur de ne plus télégraphier son arrivée et au coupeur de distraire D2 par un appel vers la balle",
+        "Tu fais couper les deux joueurs côté faible dans la raquette en même temps",
+        "Tu demandes au coupeur de partir avant l'arrêt du poseur"
+      ],
+      "bonne": 1,
+      "explication": "Un écran télégraphié donne le temps aux coéquipiers défensifs d'annoncer le danger. Glisser discrètement pendant que le coupeur fixe l'attention de son défenseur vers le ballon préserve l'effet de surprise."
+    },
+    {
+      "question": "Au moment où l'arrière démarre autour du back screen, son défenseur recule côté panier (under) pour fermer l'accès au cercle. Quelle réponse attends-tu ?",
+      "options": [
+        "L'arrière continue sa course dans le dos de D2 pour forcer sous le cercle",
+        "L'arrière freine net et ressort en pop vers l'arc pour recevoir un tir ouvert",
+        "Le porteur dribble droit sur le poseur",
+        "Le pivot court dans le coin opposé avant le passage"
+      ],
+      "bonne": 1,
+      "explication": "En passant côté cercle, le défenseur abandonne le périmètre. Freiner et ressortir en pop donne immédiatement un tir ouvert loin de la raquette encombrée."
+    },
+    {
+      "question": "La coupe au cercle est bien jouée mais la passe n'arrive pas car le protecteur de cercle ferme la peinture. Que doit faire le coupeur ?",
+      "options": [
+        "Rester planté sous le panier pour demander la balle cinq secondes",
+        "Revenir en marchant vers le poseur au coude",
+        "Dégager immédiatement vers le coin opposé pour libérer la raquette",
+        "Poser un écran sur le porteur"
+      ],
+      "bonne": 2,
+      "explication": "Stagner sous le cercle ferme les couloirs de pénétration pour les quatre partenaires. Ressortir vers le coin opposé maintient le spacing et ouvre de nouvelles lignes de passe."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de coupes back screen ayant généré une réception près du cercle, un tir ouvert sur pop ou une faute provoquée.",
+    "Qualité de la discrétion et de l'immobilité des poseurs (zéro faute d'écran mobile sur l'action).",
+    "Vitesse de dégagement vers le coin opposé lorsque la coupe au cercle n'est pas servie."
+  ],
+  "duree_presentation_min": 10
+}

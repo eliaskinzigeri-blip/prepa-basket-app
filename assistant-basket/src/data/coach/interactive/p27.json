@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "À 32 secondes de la fin, annonce le 2-for-1 depuis le banc. Demande à 1 de pousser vite le ballon et de servir tôt 2 à l'aile droite face à D2, pendant que 3, 4 et 5 tiennent D3, D4 et D5. Un bon tir vers 25 secondes garantit la dernière possession."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur cet ATO dans les deux dernières minutes, tu choisis un SLOB en zone avant (14 secondes si l'horloge en affiche au moins 14). 3 remet en jeu devant D3, 1 reste au sommet face à D1, et 2 contourne les écrans de 4 et 5 vers la pointe droite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur ce BLOB ligne de fond sous cinq secondes, place 3 à la remise devant D3 et utilise 2 comme decoy : sa course rapide depuis le coin gauche devant 4 et 1 attire D2 et D5 hors de la peinture, libérant 5 seul sous le cercle."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à ta défense à +3 points sous 6 secondes : D1, D3, D4 et D5 restent collés à 1, 3, 4 et 5, pendant que D2 applique sans hésiter le foul up 3 sur 2 dès le premier dribble, en jouant la balle pour éviter une faute antisportive."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective à +3 points : voir D2 hésiter puis toucher 2 pendant son tir à 3 points, ou le retenir par derrière (faute antisportive) alors que D1, D3, D4 et D5 couvrent. Depuis le banc, exige une faute tôt avant le tir ou aucune faute sur le geste."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : gère le 2-for-1 dès 32 secondes, fais exécuter tes ATO (BLOB ou SLOB) avec un vrai decoy comme 2 pour libérer 5, et à +3 applique la règle foul up 3 tôt avec D2 sans jamais concéder de faute antisportive."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "2-for-1",
+      "situation": "À 32 secondes de la fin d'un quart-temps à égalité, annonce le 2-for-1 depuis le banc. Demande au meneur de pousser vite et de déclencher un bon tir vers 25 secondes pour récupérer la dernière possession."
+    },
+    {
+      "mot": "ATO",
+      "situation": "Mené d'un point avec neuf secondes à jouer, tu prends temps-mort pour dessiner un ATO et avancer la remise en zone avant. Exige de tes cinq joueurs une exécution exacte des écrans et coupes dès le coup de sifflet."
+    },
+    {
+      "mot": "BLOB",
+      "situation": "À quatre secondes de la fin après faute sous le cercle, tu annonces un BLOB ligne de fond. Envoie un shooteur contourner deux écrans aux lancers francs pendant que le poseur glisse vers l'anneau selon la réaction défensive."
+    },
+    {
+      "mot": "SLOB",
+      "situation": "Dans les deux dernières minutes après temps-mort, tu optes pour un SLOB en zone avant à hauteur des lancers francs. Aligne un bon passeur sur la touche et utilise un écran en tête de raquette pour assurer la réception."
+    },
+    {
+      "mot": "decoy",
+      "situation": "La défense adverse verrouille ton meilleur shooteur sur la remise en jeu à cinq secondes de la fin. Utilise-le comme decoy : son sprint vers l'arc attire deux défenseurs et libère le pivot seul sous le panier."
+    },
+    {
+      "mot": "foul up 3",
+      "situation": "Ton équipe mène de trois points à cinq secondes du terme et tu donnes la consigne foul up 3 au temps-mort. Exige que le défenseur commette une faute simple au sol dès la réception ou le premier dribble, avant tout geste de tir."
+    },
+    {
+      "mot": "faute antisportive",
+      "situation": "En fin de match, ton joueur veut arrêter le chrono sur le porteur en transition. Interdis-lui de l'attraper par le maillot ou par derrière sans jouer le ballon, ce qui coûterait une faute antisportive avec deux lancers et la possession."
+    }
+  ]
+}

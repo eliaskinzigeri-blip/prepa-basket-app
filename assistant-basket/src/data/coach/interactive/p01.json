@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Regarde l'alignement en 5-out de ton équipe : tes cinq attaquants restent bien écartés derrière l'arc pour préserver un bon spacing et étirer les cinq défenseurs D1 à D5. Sur ton signal, le 1 lance l'action en passant au 2 à l'aile droite, pendant que le 3, le 4 et le 5 conservent leur largeur."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que le 2 reçoit la balle à l'aile droite face à D2, tu veux du mouvement immédiat autour du ballon. Le 1 coupe fort vers le cercle pour aspirer D1, le 3 remonte au sommet, le 4 glisse à l'aile gauche et le 5 reste prêt dans le coin droit."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Fais enchaîner un ball reversal à ton équipe : le 2 passe au 3 au sommet, qui renverse vite vers le 4 à l'aile gauche. Loin du ballon, côté faible, tu demandes au 2 de descendre poser un screen away sur D5 pour libérer le 5 qui remonte à l'aile droite."
+    },
+    {
+      "type": "role",
+      "texte": "Quand le 3 tient le ballon au sommet face à D3, demande au 2 de lire D2 et au 3 de lire l'aide. Si D2 ferme la ligne de passe à l'aile droite, le 2 plonge en backdoor vers le cercle ; si D2 recule, il ressort derrière l'arc en catch-and-shoot pendant que 1, 4 et 5 écartent le jeu."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 remonte trop près du 3 au sommet et casse le spacing de tout l'alignement. D2 et D3 contrôlent alors deux attaquants à la fois et ferment la raquette. Depuis le banc, crie au 2 de reculer derrière la ligne et aux autres de tenir leur largeur."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe : après chaque passe, comme celle du 4 vers le 3 puis le 2, on enchaîne aussitôt par une coupe ou un screen away. Tes cinq joueurs maintiennent un spacing large à cinq mètres et punissent chaque sur-jeu défensif par un backdoor tranchant vers le cercle."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "spacing",
+      "situation": "Sur demi-terrain, ton meneur tient la balle au sommet et ton ailier droit se colle trop près de lui, permettant à un seul défenseur de les bloquer tous les deux. Demande à tes cinq joueurs de maintenir un spacing à quatre mètres pour étirer la défense et ouvrir les couloirs de pénétration."
+    },
+    {
+      "mot": "screen away",
+      "situation": "Ton meneur vient de renverser la balle du sommet vers l'aile gauche au lieu de rester spectateur. Fais-le sprinter à l'opposé pour poser un screen away sur le défenseur de ton autre ailier et le libérer derrière l'arc."
+    },
+    {
+      "mot": "ball reversal",
+      "situation": "L'attaque piétine à l'aile droite face à une défense toute regroupée côté ballon. Demande à ton équipe d'enchaîner deux passes rapides par le sommet pour réaliser un ball reversal vers le coin gauche et trouver un tir ouvert avant le replacement."
+    },
+    {
+      "mot": "backdoor",
+      "situation": "Ton meneur tient la balle en tête de raquette pendant que le défenseur de l'ailier droit monte très haut pour couper la ligne de passe. Fais signe à ton ailier de feinter vers le ballon puis de plonger en backdoor vers le cercle pour recevoir la passe dans le dos."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "Un ailier sort d'un écran à l'aile gauche alors que son défenseur reste accroché en dessous. Exige qu'il soit déjà fléchi, mains prêtes derrière la ligne à trois points, pour déclencher son catch-and-shoot dès réception avant toute sortie défensive."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Le meneur et le pivot jouent à l'aile gauche tandis que ton autre ailier patiente à l'opposé, côté faible, où son défenseur rentre aider dans la raquette. Garde cet ailier bien large dans le coin droit pour punir l'aide par une longue passe et un tir ouvert."
+    }
+  ]
+}

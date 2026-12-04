@@ -1,0 +1,131 @@
+{
+  "id": "p16",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "Écrans porteurs avancés : ice, show, blitz, drop et switch coordonnés",
+  "resume": "Apprends à ton équipe à annoncer et coordonner chaque couverture défensive sur écran porteur, puis à la lire et la punir collectivement en attaque.",
+  "objectif_equipe": "Annoncer tôt la couverture choisie sur écran porteur avec les rotations arrière associées en défense, et identifier en une demi-seconde ice, show, blitz, drop ou switch en attaque pour sanctionner par le roulement court, le rejet ou le duel déséquilibré.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "À un niveau avancé, défendre un écran porteur ne se résume jamais à un duel à deux : les cinq défenseurs appliquent une couverture collective coordonnée. Les cinq schémas de référence sont l'ice, qui refuse l'écran latéral pour fermer l'axe ; le show, où le défenseur du poseur sort haut freiner le porteur avant de reprendre son joueur ; le blitz, qui déclenche une prise à deux agressive sur le porteur ; le switch, qui échange immédiatement les deux attaquants ; et le drop, où l'intérieur recule protéger la raquette. Ton équipe doit maîtriser ces réponses des deux côtés du terrain : annoncer tôt en défense et punir juste en attaque."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise des repères vocaux et tactiques clairs pour chaque couverture, en défense comme en attaque. En défense, impose que l'intérieur et les aides côté faible annoncent le mot-clé avant le contact de l'écran : sur ice, le défenseur sur porteur bloque l'épaule haute pendant que l'intérieur contient la ligne de fond ; sur blitz, les trois arrières défendent à trois contre quatre derrière le ballon en contrôlant d'abord le rouleur. En attaque, entraîne la règle du dribble de recul face au show et au blitz pour ouvrir la passe vers le roulement court, le rejet ligne de fond face à l'ice et l'attaque du duel déséquilibré sur switch."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, écoute d'abord la communication défensive : si le défenseur du poseur parle après le contact de l'écran, la brèche plein axe est déjà ouverte. Sur ice, vérifie que le défenseur sur porteur place bien son pied haut pour interdire l'écran et non pour suivre derrière. En attaque, observe le porteur sur show ou blitz : s'il fonce tête baissée entre les deux défenseurs, il perd le ballon ; s'il recule d'un dribble, regarde aussitôt si le poseur s'arrête en roulement court aux lancers francs et si les joueurs côté faible restent bien écartés aux coins pour recevoir la passe ressortie."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne aux jeunes joueurs un langage commun simple avec une image pour chaque couverture. En défense : « Sur ice, on ferme la porte du milieu ; sur show, on montre les mains pour freiner deux secondes ; sur blitz, on piège à deux et les trois derrière protègent le panier ; sur switch, on crie fort pour changer avant le choc. » En attaque, résume la lecture en trois réflexes : « Contre un piège, recule d'un dribble et cherche ton grand au milieu ; s'ils te ferment l'axe, attaque dans leur dos vers la ligne de fond ; s'ils changent, joue vite sur le plus lent. »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le meneur 1 ou l'arrière 2 porte le ballon à l'aile droite pendant que le pivot 5 monte du coude poser un écran porteur. Les trois joueurs sans ballon (1 ou 2 en pointe gauche, 3 au coin gauche, 4 au coin droit) assurent l'espacement.",
+      "defense": "D5 annonce tôt la couverture selon le plan de jeu pendant que D2 prend sa posture sur le porteur et que D1, D3 et D4 ajustent leur position d'aide dans la raquette.",
+      "regard_du_coach": "Écoute la voix de D5 avant le contact et vérifie que 3 et 4 restent larges dans les coins pour étirer les aides."
+    },
+    {
+      "temps": "2",
+      "attaque": "Si la défense joue en blitz ou show haut en tête de raquette, le porteur 2 pose un dribble de recul pour casser la prise à deux pendant que 5 plonge en roulement court au niveau des lancers francs. Sur couverture ice à l'aile, 2 rejette l'écran vers la ligne de fond.",
+      "defense": "En blitz, D2 et D5 sortent ensemble sur 2 pendant que D1, D3 et D4 gèrent trois attaquants à l'arrière ; en ice, D2 verrouille l'épaule haute pour interdire l'axe et D5 recule contenir le rejet.",
+      "regard_du_coach": "Vérifie que le porteur ne fonce jamais entre D2 et D5 sur blitz et que D2 ne laisse pas passer le porteur dans l'axe sur ice."
+    },
+    {
+      "temps": "3",
+      "attaque": "Servi en roulement court au cœur de la raquette, 5 fixe D4 qui monte en aide et ressort aussitôt vers 4 ouvert dans le coin droit (ou 3 à l'aile gauche). Sur un switch, le porteur attaque tout de suite le pivot D5 au large ou sert 5 face au petit D2 dessous.",
+      "defense": "Sur le roulement court, D4 ferme la peinture et D1 glisse compenser l'aide côté faible ; sur switch, D5 contient l'isolation pendant que les aides restent prêtes à couvrir.",
+      "regard_du_coach": "Contrôle la vitesse de prise de décision à quatre contre trois après le roulement court et la discipline des rotations côté faible."
+    }
+  ],
+  "roles": {
+    "meneur": "Donne le tempo d'approche sur l'écran porteur pour lire les appuis adverses : recule d'un dribble face au blitz pour servir le roulement court, attaque vite le grand sur switch ou rejette l'écran en ice.",
+    "arriere": "En porteur, garde ton dribble vivant pour punir le drop au tir ou le blitz par la passe ; sans ballon côté faible, garde un placement strict au coin ou à l'aile pour sanctionner le quatre contre trois.",
+    "ailier": "En défense côté faible, sois le premier à contrôler le rouleur quand l'intérieur sort en blitz ou show ; en attaque, sanctionne les rotations tardives à 3 points depuis l'aile ou le coin.",
+    "ailier_fort": "Coordonne la deuxième aide défensive derrière les écrans et, en attaque côté opposé, alterne l'ouverture au coin ou la coupe ligne de fond dès que le roulement court reçoit aux lancers francs.",
+    "pivot": "En défense, annonce tôt la couverture et maîtrise ton retour sur le rouleur ou ton recul en drop ; en attaque, adapte ta course après l'écran entre roulement court face au blitz, décrochage anticipé ou fixation du petit sur switch."
+  },
+  "points_observation": [
+    "Le défenseur du poseur annonce la couverture à haute voix avant le contact de l'écran.",
+    "Sur ice à l'aile, le défenseur sur porteur ferme systématiquement l'épaule haute côté axe.",
+    "Sur show ou blitz, les trois défenseurs arrière ferment d'abord le roulement court avant de courir vers les coins.",
+    "En attaque face au blitz, le porteur recule d'un dribble au lieu de forcer entre les deux défenseurs.",
+    "Le poseur s'arrête proprement aux lancers francs en roulement court pour jouer le quatre contre trois.",
+    "Sur switch, l'équipe identifie et attaque immédiatement le duel déséquilibré au large ou au poste bas."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Annoncer la couverture défensive au moment où l'écran touche déjà le défenseur.",
+      "cause": "Manque d'anticipation et de communication précoce entre l'intérieur et le défenseur sur porteur.",
+      "correction_coach": "Exige que le pivot crie le choix (« Ice ! », « Show ! », « Switch ! ») dès que le porteur franchit l'arc à 3 points."
+    },
+    {
+      "erreur": "Le porteur fonce tête baissée entre les deux défenseurs sur un show agressif ou un blitz.",
+      "cause": "Volonté de passer en force à tout prix sans lire le placement de l'intérieur adverse.",
+      "correction_coach": "Rappelle la règle du pas de recul : un dribble arrière élargit l'angle et ouvre la passe au roulement court."
+    },
+    {
+      "erreur": "Les joueurs côté faible en défense restent collés à leurs coins pendant un blitz et laissent la raquette vide au rouleur.",
+      "cause": "Peur de concéder un tir à 3 points avant même de protéger le cercle.",
+      "correction_coach": "Apprends la priorité défensive : d'abord bloquer le rouleur dans la raquette, puis contester la passe ressortie vers le coin."
+    },
+    {
+      "erreur": "Après un switch, l'attaque temporise cinq secondes et laisse la défense réorganiser ses aides ou rechanger.",
+      "cause": "Hésitation du porteur à exploiter l'avantage de vitesse ou oubli de regarder le poste bas.",
+      "correction_coach": "Demande d'attaquer immédiatement dans les deux secondes qui suivent le changement, soit par un duel au large soit par la passe intérieure."
+    }
+  ],
+  "retenir": [
+    "En défense, une couverture d'écran se gagne par une annonce précoce avant le contact.",
+    "Sur blitz, les trois défenseurs arrière contrôlent d'abord le rouleur avant d'aider aux coins.",
+    "En attaque contre show ou blitz, recule d'un dribble et sers vite le roulement court.",
+    "Contre ice, rejette l'écran côté ligne de fond ou renverse rapidement à l'opposé.",
+    "Contre switch, punis tout de suite le duel déséquilibré au périmètre ou au poste bas."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un écran porteur en tête de raquette, la défense déclenche un blitz agressif sur ton porteur de balle. Quelle consigne immédiate donnes-tu à ton duo porteur-poseur ?",
+      "options": [
+        "Accélérer entre les deux défenseurs pour les traverser en force.",
+        "Le porteur recule d'un dribble pour élargir l'angle de passe et sert vite le poseur en roulement court aux lancers francs.",
+        "Le poseur reste collé au sommet pour poser un deuxième écran sur place.",
+        "Les deux joueurs côté faible coupent en même temps vers le porteur."
+      ],
+      "bonne": 1,
+      "explication": "Le dribble de recul casse la prise à deux et ouvre l'angle de passe vers le roulement court, déclenchant aussitôt un quatre contre trois avantageux."
+    },
+    {
+      "question": "En défense à l'aile droite, tu demandes à ton équipe d'appliquer une couverture ice sur l'écran latéral. Que doit faire exactement le défenseur sur porteur ?",
+      "options": [
+        "Passer sous l'écran en reculant dans la raquette.",
+        "Sauter du côté haut avant le contact pour verrouiller l'épaule centrale et canaliser le porteur vers la ligne de fond.",
+        "Changer systématiquement de joueur dès que l'écran approche.",
+        "Faire prise à deux avec le défenseur du coin."
+      ],
+      "bonne": 1,
+      "explication": "L'ice consiste à refuser l'écran vers l'axe : le défenseur sur porteur bloque l'épaule haute pour pousser le dribbleur vers la ligne de fond où son intérieur recule en soutien."
+    },
+    {
+      "question": "Quand la défense choisit de switcher sur l'écran porteur, quelles sont les deux meilleures sanctions offensives collectives ?",
+      "options": [
+        "Tirer systématiquement dès le milieu de terrain sans passer le ballon.",
+        "Attaquer aussitôt le pivot lent au large en un-contre-un ou servir l'intérieur qui verrouille le petit défenseur au poste bas.",
+        "Revenir en zone arrière pour relancer une sortie de presse.",
+        "Poser trois écrans supplémentaires d'affilée sans jamais attaquer."
+      ],
+      "bonne": 1,
+      "explication": "Le switch crée deux duels déséquilibrés immédiats : l'extérieur rapide face au grand au périmètre, et l'intérieur face au petit défenseur près du panier."
+    }
+  ],
+  "indicateurs_match": [
+    "Pourcentage d'écrans porteurs défendus avec annonce vocale audible avant le contact.",
+    "Nombre de pertes de balle subies sur show/blitz versus nombre de passes réussies au roulement court.",
+    "Efficacité des possessions après switch (duel attaqué en moins de trois secondes au large ou au poste bas)."
+  ],
+  "duree_presentation_min": 12
+}

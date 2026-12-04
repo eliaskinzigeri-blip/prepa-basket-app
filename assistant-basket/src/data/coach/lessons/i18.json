@@ -1,0 +1,136 @@
+{
+  "id": "i18",
+  "level": "intermediaire",
+  "theme": "Coupes et mouvement",
+  "title": "Attaquer un close-out : décider en une demi-seconde",
+  "resume": "Tu apprends à toute l'équipe à exploiter la demi-seconde d'avantage sur chaque sortie défensive : tirer si le défenseur est court, attaquer son pied haut s'il sprinte, ou enchaîner sur une passe supplémentaire.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, après chaque pénétration-ressortie ou renversement, le receveur décide en moins d'une demi-seconde entre tir immédiat, attaque en ligne droite du pied avant ou passe supplémentaire pendant que les quatre autres restent prêts à enchaîner.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Après une pénétration-ressortie ou un renversement rapide, tes attaquants reçoivent souvent la balle alors que leur défenseur sprinte vers eux pour contester le tir : c'est le close-out. À cet instant précis, l'attaque possède un avantage majeur parce que le défenseur court vers l'avant et manque d'équilibre latéral. Mais cette fenêtre se referme en une demi-seconde : si le receveur hésite, il laisse au défenseur le temps de freiner et de reconstruire le mur. Enseigner l'attaque du close-out à toute l'équipe transforme une seule pénétration en chaîne d'avantages : tir ouvert, percée en ligne droite vers le cercle ou passe supplémentaire vers un partenaire libre."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise des situations qui reproduisent la vraie origine du close-out : une passe ressortie depuis la raquette ou un renversement depuis le sommet vers l'aile et le coin. Avant même que le ballon ne vole, demande aux receveurs d'être déjà fléchis, pieds orientés vers le panier et mains prêtes, en scannant la vitesse et le pied avant du défenseur qui sort. Impose la règle de la demi-seconde à voix haute : soit le tir part sans dribble, soit la feinte de tir part depuis la poche haute suivie d'une attaque en ligne droite sur le pied haut, soit la balle repart aussitôt en passe supplémentaire vers le coin ou l'intérieur."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi sur le côté pour juger à la fois le temps de décision du receveur et le placement de ses appuis. Vérifie d'abord la préparation avant la passe : le joueur attend-il debout ou est-il déjà bas dans la poche de tir ? Regarde ensuite le chronomètre mental : dès que la balle touche les doigts, le geste doit partir en moins d'une demi-seconde, sans temps d'arrêt ni abaissement du ballon pour feinter. Sur les départs en dribble, contrôle la trajectoire : ton joueur attaque-t-il droit vers le cercle par le pied haut du défenseur ou s'échappe-t-il latéralement le long de la ligne à trois points ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Montre deux séquences courtes avec un défenseur qui sprinte depuis la raquette. Sur la première, le receveur bloque la balle une seconde en triple menace : tout le groupe voit le défenseur freiner tranquillement devant lui. Sur la seconde, il décide pendant que le ballon est encore en l'air. Donne une formule claire à retenir : « Pieds prêts avant la passe, décision en une demi-seconde : court je tire, lancé j'attaque son pied avant, fermé je donne la passe de plus ». Rappelle aux partenaires sans ballon qu'une attaque de close-out déclenche une nouvelle rotation défensive et qu'ils doivent rester prêts à enchaîner."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 perce l'axe central et ressort vers 2 prêt derrière l'arc à l'aile droite. 3 tient le coin droit, 4 l'aile gauche et 5 est placé au poste bas gauche.",
+      "defense": "D1 est battu sur le drive, D2 avait aidé dans la raquette et sprinte vers 2 en close-out. D3, D4 et D5 ferment leurs couloirs.",
+      "regard_du_coach": "2 prépare ses appuis fléchis vers le cercle et lit la course de D2 avant même de toucher la balle."
+    },
+    {
+      "temps": "2",
+      "attaque": "Option A : D2 freine loin de 2. 2 attrape ballon haut et déclenche un catch-and-shoot immédiat en moins d'une demi-seconde. 3, 4 et 5 préparent le rebond offensif.",
+      "defense": "D2 arrive court avec une main en retard devant le tir de 2 ; les autres défenseurs restent fixés près de leurs joueurs.",
+      "regard_du_coach": "Aucun dribble inutile et aucune baisse du ballon aux hanches : le tir part en rythme dès la réception."
+    },
+    {
+      "temps": "3",
+      "attaque": "Option B : D2 sprinte hors de contrôle. 2 vend une courte feinte depuis la poche de tir (fly-by de D2) puis attaque le pied avant de D2 en ligne droite vers le cercle.",
+      "defense": "D2 passe à côté de 2 sur la feinte ou doit pivoter tout son corps pour suivre. D3 hésite entre tenir le coin droit et aider dans la raquette.",
+      "regard_du_coach": "La feinte reste haute sans baisser le ballon et le premier pas file tout droit vers l'anneau, jamais en travers."
+    },
+    {
+      "temps": "4",
+      "attaque": "D3 quitte le coin droit pour fermer la raquette devant 2. 2 garde la tête haute après un ou deux dribbles et lâche aussitôt l'extra-pass vers 3 ouvert au coin.",
+      "defense": "D3 est engagé dans la peinture et D2 reste bloqué derrière 2 : le coin droit est totalement abandonné.",
+      "regard_du_coach": "3 est prêt à appliquer à son tour la règle de la demi-seconde (tir immédiat ou attaque d'un nouveau close-out)."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'attaquer les close-outs après un renversement en visant le pied haut vers l'axe central, afin de casser l'équilibre défensif et de relancer immédiatement la création pour les shooteurs.",
+    "arriere": "Demande au 2 de recevoir chaque passe extérieure genoux fléchis avec l'intention première de tirer en rythme. Si le défenseur fonce main haute, il réalise une courte feinte yeux au cercle puis attaque son pied avant en un ou deux dribbles droits.",
+    "ailier": "Demande au 3 sur l'aile ou dans le coin opposé de rester prêt derrière l'arc sur les longs close-outs, prêt à punir au tir si la sortie est courte ou à attaquer la ligne de fond si le défenseur ferme le milieu.",
+    "ailier_fort": "Demande au 4 de punir en tir ou en attaque directe de close-out lorsqu'un défenseur intérieur hésite à sortir sur lui au périmètre, puis de ressortir vite sur la deuxième rotation.",
+    "pivot": "Demande au 5 de se placer côté faible près du dunker spot ou de couper derrière l'aide pendant les attaques de close-out, pour recevoir la passe courte dès que son défenseur vient fermer le couloir."
+  },
+  "points_observation": [
+    "Le receveur fléchit les genoux et oriente ses pieds vers le panier avant que la passe n'arrive.",
+    "La décision (tir, feinte-départ ou passe) est prise en moins d'une demi-seconde après la réception.",
+    "Toute feinte de tir part depuis la poche haute sans baisser le ballon vers les hanches.",
+    "Le départ en dribble vise le pied le plus avancé du défenseur en ligne droite vers le cercle.",
+    "Aucun dribble latéral inutile ne s'éloigne du panier le long de la ligne à trois points.",
+    "Dès qu'une deuxième aide ferme le couloir, la passe supplémentaire part vers le partenaire libre."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le receveur garde le ballon en main plus d'une seconde avant d'agir.",
+      "cause": "Il commence seulement à regarder son défenseur après avoir attrapé la balle.",
+      "correction_coach": "Compte à voix haute « un ! » dès la réception : si rien n'est déclenché avant la fin de la seconde, siffle une perte de balle."
+    },
+    {
+      "erreur": "L'attaquant baisse le ballon aux hanches avant de feinter le tir.",
+      "cause": "Il cherche à prendre de l'élan au lieu de partir d'une position prête à tirer.",
+      "correction_coach": "Exige de recevoir ballon à hauteur des épaules ou du menton et fais travailler la micro-feinte yeux au cercle sans baisser les coudes."
+    },
+    {
+      "erreur": "Le porteur dribble latéralement le long de l'arc pour contourner le défenseur.",
+      "cause": "Il craint le contact avec le défenseur qui arrive ou n'identifie pas son pied avant.",
+      "correction_coach": "Pose un plot sur la ligne droite entre l'aile et le panier et impose de le frôler sur le premier dribble, sans jamais reculer ni partir en travers."
+    },
+    {
+      "erreur": "Le joueur qui attaque le close-out fonce dans la deuxième aide sans passer.",
+      "cause": "Il baisse la tête dès qu'il déborde le premier défenseur et oublie le coin ou l'intérieur.",
+      "correction_coach": "Place un deuxième défenseur en aide et exige la passe supplémentaire vers le coin dès que l'aide met un pied dans le couloir."
+    }
+  ],
+  "retenir": [
+    "Prépare tes appuis et lis le défenseur pendant que la passe est en l'air.",
+    "Règle de la demi-seconde : tire, attaque le pied avant ou passe aussitôt.",
+    "Défenseur court : tire en rythme ; défenseur lancé : feinte haute et perce droit.",
+    "Dès que la deuxième aide ferme la raquette, enchaîne sur la passe supplémentaire."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un renversement vers ton arrière à l'aile, le défenseur arrive en sprint rapide avec le pied gauche très avancé pour contester le tir. Que lui demandes-tu ?",
+      "options": [
+        "Baisser la balle aux hanches pour observer toute la défense pendant deux secondes",
+        "Partir en dribble latéral vers le sommet pour contourner le défenseur",
+        "Réaliser une courte feinte depuis la poche haute puis attaquer son pied avant en ligne droite",
+        "Reculer d'un mètre pour appeler un écran porteur"
+      ],
+      "bonne": 2,
+      "explication": "Une feinte depuis la poche de tir force le défenseur lancé à sur-réagir, et attaquer son pied haut en ligne droite l'oblige à pivoter tout son corps pour tenter de revenir."
+    },
+    {
+      "question": "Lors d'un 5c5, pourquoi insistes-tu pour que tes joueurs décident en moins d'une demi-seconde à la réception ?",
+      "options": [
+        "Parce que le règlement interdit de garder la balle plus d'une seconde sans dribbler",
+        "Parce que l'avantage du close-out disparaît dès que le défenseur freine et retrouve ses appuis",
+        "Pour éviter que le meneur ne redemande le ballon au sommet",
+        "Pour obliger toute l'équipe à tirer systématiquement sans jamais dribbler"
+      ],
+      "bonne": 1,
+      "explication": "Le close-out donne un avantage temporaire lié à la course et au déséquilibre du défenseur ; hésiter lui rend le temps de freiner devant l'attaquant."
+    },
+    {
+      "question": "Ton ailier a bien battu le close-out en ligne droite, mais le défenseur du coin quitte son joueur pour fermer le couloir devant le cercle. Que dois-tu observer ?",
+      "options": [
+        "Un tir forcé en déséquilibre par-dessus l'aide pour provoquer la faute",
+        "Un arrêt en marche arrière vers la ligne médiane",
+        "Une passe supplémentaire immédiate vers le partenaire laissé seul dans le coin",
+        "Une coupe du joueur du coin droit devant le porteur dans la raquette"
+      ],
+      "bonne": 2,
+      "explication": "L'attaque du close-out sert à forcer une nouvelle rotation : dès que l'aide ferme la peinture, la passe supplémentaire crée un tir grand ouvert."
+    }
+  ],
+  "indicateurs_match": [
+    "Proportion de réceptions sur renversement suivies d'une décision en moins d'une demi-seconde (tir, attaque en ligne droite ou passe supplémentaire).",
+    "Nombre de paniers ou de lancers francs obtenus après une attaque du pied haut sur un défenseur trop rapide.",
+    "Nombre de tirs ouverts dans le coin créés par une passe supplémentaire après attaque d'un premier close-out."
+  ],
+  "duree_presentation_min": 10
+}

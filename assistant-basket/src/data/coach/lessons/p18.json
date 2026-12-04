@@ -1,0 +1,131 @@
+{
+  "id": "p18",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Changement de rythme, hésitation et tir en pas arrière (step-back)",
+  "resume": "Apprends à ton équipe à casser les appuis défensifs par le contraste lent-rapide, l'hésitation et le step-back tout en gardant un espacement collectif propre.",
+  "objectif_equipe": "Alterner décélération et accélération explosive en dribble pour dépasser ou créer un tir en pas arrière équilibré derrière l'arc, pendant que les quatre partenaires maintiennent des couloirs dégagés et prêts à punir toute aide.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un dribbleur qui attaque toujours à la même allure reste facile à contrôler, même s'il court très vite. La véritable manipulation en dribble repose sur le contraste lent-rapide : décélérer brusquement pour figer les appuis du défenseur grâce à une hésitation ou à un piétinement vif, puis exploser d'un coup vers le cercle ou rompre vers l'arrière avec un tir en pas arrière derrière l'arc. Pour ton équipe, cette maîtrise transforme des joueurs ordinaires en créateurs capables de débloquer une fin d'horloge ou de punir un intérieur adverse après un changement défensif, à condition que les quatre coéquipiers préservent l'espace."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Tu construis deux repères complémentaires autour d'un espacement large à cinq ou quatre extérieurs. Sur l'hésitation, le porteur ralentit nettement en relevant légèrement le buste et le regard vers le cercle comme pour tirer, sans jamais passer la main sous le ballon, avant d'accélérer fort sur le côté ouvert. Sur le pas arrière, il attaque franchement vers la peinture pour forcer le défenseur à reculer, plante vigoureusement son pied avant et recule en équilibre derrière la ligne à 3 points en arrêt simultané ou en deux temps. Pendant ce duel, les partenaires restent écartés aux coins et à l'aile opposée."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord la vitesse du porteur : s'il traverse tout le terrain à allure constante, le défenseur cale ses pas glissés sans difficulté. Sur l'hésitation, vérifie que ses yeux montent réellement vers l'anneau pour vendre le tir, sinon le défenseur ne se redresse pas. Sur le pas arrière, surveille deux points critiques : le moment du ramassage du ballon pour éviter le marcher, et l'équilibre vertical au déclenchement du tir ; un saut vers l'arrière en déséquilibre produit un tir court et plat. Regarde enfin si l'équipe abuse du pas arrière tôt dans l'horloge au lieu de fixer l'aide."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique aux dribbleurs une image simple : « Si tu roules toujours à cent à l'heure sur l'autoroute, le défenseur connaît ta vitesse ; freine à vingt pour repartir à cent ! » Donne-leur une règle de lecture directe face au défenseur : « S'il se redresse sur ton hésitation, plonge tout droit au cercle ; s'il recule vite vers la raquette pour te fermer l'accès, plante ton pied avant et recule derrière la ligne à 3 points en restant droit comme un i. » Rappelle aux quatre autres joueurs qu'en restant larges dans les coins, ils interdisent aux aides de venir fermer la pénétration."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le meneur 1 décale à l'aile gauche, l'arrière 2 amorce une attaque à droite depuis le sommet ou l'arrière droit, l'ailier 3 et l'ailier fort 4 occupent les deux coins, et le pivot 5 reste au dunker spot opposé.",
+      "defense": "D2 s'installe devant 2 ; D1 et D3 protègent le côté gauche, D4 surveille le coin droit et D5 ancre la protection du cercle près du bloc gauche.",
+      "regard_du_coach": "Vérifie que l'espace côté droit reste totalement dégagé pour le duel de 2 et que 4 garde bien les deux pieds dans le coin droit."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 attaque vers l'arc puis freine d'un coup par une hésitation ou deux petits appuis vifs en levant les yeux vers l'anneau. Selon la réaction, il explose en slow-to-fast vers le coude droit.",
+      "defense": "D2 se fige puis recule en urgence vers la peinture pour couper la route du panier pendant que D4 serre légèrement vers le coude pour surveiller l'aide.",
+      "regard_du_coach": "Observe la variation nette de vitesse de 2 et le recul forcé des appuis de D2 vers la raquette."
+    },
+    {
+      "temps": "3",
+      "attaque": "Puisque D2 recule vers le cercle, 2 plante fort son pied avant au niveau du coude, ramasse proprement le ballon et recule en pas arrière derrière la ligne à 3 points pour tirer verticalement ; si D2 reste collé haut ou si D4 aide, 2 file au panier ou sert 4 dans le coin droit.",
+      "defense": "D2 est bloqué deux mètres plus bas dans la raquette et arrive trop tard pour contester ; D4 doit choisir entre rester sur 4 ou aider sur 2.",
+      "regard_du_coach": "Contrôle l'équilibre vertical de 2 au moment du tir et l'engagement immédiat de 5 et 3 vers le rebond offensif."
+    }
+  ],
+  "roles": {
+    "meneur": "Utilise le changement de rythme et le piétinement dès la montée de balle et en sortie d'écran porteur pour casser les appuis adverses, et punis les changements défensifs face à un grand par le pas arrière.",
+    "arriere": "À l'aile ou après un écran, alterne lent et rapide pour obliger le défenseur à choisir entre contester le tir et couper le cercle, puis déclenche un pas arrière vertical derrière l'arc dès qu'il recule.",
+    "ailier": "Emploie l'hésitation juste après avoir attaqué une sortie défensive pour déborder vers le panier, ou reste large dans le coin pour étirer la défense quand le meneur ou l'arrière manœuvre en isolation.",
+    "ailier_fort": "Maintiens un espacement strict au coin ou à l'aile côté opposé afin d'interdire l'aide sur le pénétrateur et sanctionne immédiatement chaque passe ressortie derrière la ligne à 3 points.",
+    "pivot": "Libère l'axe en te plaçant au dunker spot côté opposé pendant le changement de rythme du porteur, prêt à recevoir sur l'aide de ton défenseur ou à attaquer le rebond offensif."
+  },
+  "points_observation": [
+    "Le porteur casse nettement sa vitesse par une hésitation avant d'accélérer vers le cercle.",
+    "Pendant l'hésitation, la main reste au-dessus du ballon (aucun porter de balle) et le regard vise le cercle.",
+    "Sur le pas arrière, le pied avant s'ancre fort au sol pour inverser l'élan vers l'arrière.",
+    "Le tir en pas arrière s'exécute en équilibre vertical derrière l'arc à 3 points sans dérive arrière.",
+    "Le porteur ne force pas le pas arrière si le défenseur reste collé haut : il poursuit vers le cercle.",
+    "Les quatre coéquipiers sans ballon conservent des lignes de passe ouvertes sans envahir la raquette."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Dribbler à vitesse uniforme du début à la fin du duel en un-contre-un.",
+      "cause": "Envie d'aller vite tout de suite sans prendre le temps de déséquilibrer le défenseur.",
+      "correction_coach": "Impose un passage lent d'une seconde avec regard au panier avant l'accélération explosive sur l'exercice d'isolation."
+    },
+    {
+      "erreur": "Sauter en déséquilibre vers l'arrière lors du tir en pas arrière.",
+      "cause": "Manque d'ancrage du pied avant avant le recul ou peur du contre adverse.",
+      "correction_coach": "Travaille le freinage fort sur le pied avant pour reculer puis sauter droit vers le haut, en retombant près du même point d'appel."
+    },
+    {
+      "erreur": "Télégraphier le pas arrière et commettre un marcher au moment du ramassage du ballon.",
+      "cause": "Prise du ballon à deux mains avant d'avoir posé le dernier appui de décélération.",
+      "correction_coach": "Décortique le rythme en deux temps : « Dribble fort au moment où le pied avant plante, ramasse dans le recul, puis bloque les deux pieds ensemble ! »"
+    },
+    {
+      "erreur": "Forcer un pas arrière contesté dès la huitième seconde de possession alors que le défenseur est collé sur les hanches.",
+      "cause": "Mauvaise lecture défensive et envie de copier un geste technique sans lien avec la réaction adverse.",
+      "correction_coach": "Rappelle la règle d'or : « S'il reste haut sur tes hanches, il te donne le cercle : attaque tout droit ou sers l'aide ! »"
+    }
+  ],
+  "retenir": [
+    "Alterne toujours vitesse lente et explosion rapide pour casser les appuis défensifs.",
+    "Vends la menace de tir avec le buste et les yeux pendant l'hésitation sans porter la balle.",
+    "Plante fort le pied avant sur le pas arrière pour tirer en équilibre vertical.",
+    "Lis la défense : recul défensif égale pas arrière, défense collée haute égale pénétration au cercle.",
+    "Garde les quatre coéquipiers écartés aux coins pour empêcher les aides."
+  ],
+  "quiz": [
+    {
+      "question": "À l'entraînement, ton arrière attaque fort vers le coude et déclenche un pas arrière alors que son défenseur est resté collé haut sur ses hanches pour anticiper le recul. Quel conseil collectif donnes-tu ?",
+      "options": [
+        "Sauter encore plus loin en arrière pour éviter le contre.",
+        "Ne pas forcer le pas arrière : poursuivre tout droit vers le cercle puisque le défenseur n'a plus de marge de recul, ou servir le partenaire si l'aide ferme.",
+        "Arrêter son dribble et pivoter cinq secondes au coude.",
+        "Revenir en dribble jusqu'à la ligne médiane pour recommencer."
+      ],
+      "bonne": 1,
+      "explication": "Lorsque le défenseur colle haut pour couper le pas arrière, il abandonne la protection de la raquette : le dribbleur doit poursuivre en ligne droite vers le cercle ou fixer l'aide."
+    },
+    {
+      "question": "Pourquoi le tir en pas arrière de l'un de tes joueurs est-il systématiquement court sur le devant de l'arceau ?",
+      "options": [
+        "Parce qu'il regarde le panier pendant l'hésitation.",
+        "Parce qu'il saute en déséquilibre vers l'arrière au lieu de planter fort son pied avant et de monter verticalement.",
+        "Parce que ses partenaires sont restés dans les coins.",
+        "Parce qu'il dribble trop près de la ligne de touche."
+      ],
+      "bonne": 1,
+      "explication": "Un bon pas arrière crée la séparation avant le saut grâce à la poussée du pied avant : le tir lui-même doit rester vertical et équilibré pour conserver portée et précision."
+    },
+    {
+      "question": "Quel est le rôle principal des quatre joueurs sans ballon pendant qu'un créateur utilise le changement de rythme et le pas arrière après un switch ?",
+      "options": [
+        "Couper tous ensemble vers la raquette pour demander la balle.",
+        "Maintenir un espacement large aux coins et à l'aile opposée pour interdire aux aides d'intervenir et sanctionner la passe ressortie.",
+        "Poser trois écrans successifs autour du porteur.",
+        "Rester derrière la ligne médiane pour préparer le repli."
+      ],
+      "bonne": 1,
+      "explication": "Un espacement discipliné aux coins éloigne les défenseurs d'aide : soit le créateur termine son duel à un contre un, soit l'aide monte et libère immédiatement un tireur ouvert."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de paniers ou de tirs ouverts obtenus après un changement de rythme lent-rapide ou une hésitation.",
+    "Qualité de sélection du pas arrière (pris face à un défenseur qui recule ou en fin de possession, et non contesté face à un défenseur collé).",
+    "Zéro violation de marcher ou de porter de balle sur les séquences d'hésitation et de pas arrière."
+  ],
+  "duree_presentation_min": 10
+}

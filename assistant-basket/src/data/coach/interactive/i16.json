@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Pour lancer la coupe UCLA, demande à 1 d'écarter à l'aile gauche et à 4 de fixer le bloc gauche. 2 passe à 3 sur l'aile droite depuis le sommet. Exige que 2 attende l'arrêt total de 5 à l'elbow dans le dos de D2 avant de déclencher sa coupe."
+    },
+    {
+      "type": "mecanique",
+      "texte": "5 est bien ancré à l'elbow pendant que 1 et 4 fixent le côté opposé. Fais plonger 2 à pleine vitesse en frôlant l'épaule de 5 vers le bloc fort sous le cercle. 3 patiente une seconde pour lire l'avance de 2 sur D2 et délivrer la passe."
+    },
+    {
+      "type": "mecanique",
+      "texte": "La coupe UCLA est fermée : ordonne à 2 de libérer vite la raquette vers le coin droit pendant que 1 remonte au sommet et que 4 reste au bloc gauche. 5 s'ancre au bloc fort, reçoit de 3, puis 3 descend vers 2 pour enchaîner un split cut à deux."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur le split cut côté droit, 1 tient le sommet et 4 fixe D4 au bloc opposé. Observe D2 et D3 suivre derrière l'écran de 3 pour protéger le cercle. Fais écarter 2 en flare vers l'aile droite afin que 5 lui ressorte la balle pour un tir à trois points."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 1 et 4 écartent la défense côté gauche pendant le split cut entre 2 et 3. Exige de 2 qu'il lise le changement : si D2 saute déjà sur 3 pour couper le flare, 2 pivote sans insister et file en slip au cercle pour 5."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 reste planté dans la raquette quand sa coupe UCLA n'est pas servie, juste à côté de 5 au bloc fort, pendant que 1, 3 et 4 patientent au large. D2 et D5 bloquent alors deux joueurs ensemble. Depuis le banc, crie à 2 de dégager au coin."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : sur coupe UCLA, exige que 2 attende l'arrêt de 5 à l'elbow avant de couper, puis dégage au coin si la passe ferme pendant que 1 et 4 équilibrent. Sur split cut, si ça suit c'est flare, si ça change c'est slip au cercle."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "coupe UCLA",
+      "situation": "Ton équipe démarre en haut avec 2 au sommet, 3 à l'aile droite et 5 à l'elbow. Demande à 2 de passer à 3 puis d'attendre que 5 soit immobile avant de frôler son écran pour plonger au cercle."
+    },
+    {
+      "mot": "split cut",
+      "situation": "Ton pivot 5 tient la balle au poste bas droit pendant que 2 et 3 se rejoignent côté fort. Fais jouer un écran à deux pour obliger D2 et D3 à choisir entre défendre le tireur ou la coupe au panier."
+    },
+    {
+      "mot": "elbow",
+      "situation": "Après la passe de 2 vers l'aile droite, place 5 juste à l'angle droit de la ligne des lancers francs dans le dos de D2. Exige qu'il bloque ses appuis avant le départ du coupeur."
+    },
+    {
+      "mot": "bloc fort",
+      "situation": "La balle est sur l'aile droite et 2 vient de prendre l'avance sur D2 grâce à l'écran de 5. Demande à 3 d'ajuster une passe tendue vers 2 près du bloc bas côté ballon pour finir au cercle."
+    },
+    {
+      "mot": "flare",
+      "situation": "Sur l'écran du split cut à droite, tu vois D2 et D3 suivre par-dessous pour fermer l'accès à la raquette. Fais aussitôt écarter le porteur d'écran vers l'arc droit afin que 5 ressorte pour le tir extérieur."
+    },
+    {
+      "mot": "slip",
+      "situation": "Au moment où 2 pose l'écran du split cut pour 3, D2 anticipe le changement en sautant déjà sur le tireur. Donne l'ordre à 2 d'abandonner le contact et de plonger au cercle pour recevoir la passe de 5."
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i07-e1",
+    "lesson_id": "i07",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Feinte, fuite et passe transversale sans défense",
+    "resume": "Les joueurs travaillent le timing entre la feinte vers le ballon, l'écran dos à la touche, la fuite derrière l'arc et la skip pass tendue.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille sur un demi-terrain avec deux ateliers identiques alternés à gauche et à droite pour éviter les croisements. Place un passeur à l'aile avec un ballon, un tireur au sommet devant un plot de feinte et un poseur au coude opposé qui descend se placer derrière un plot figurant le défenseur. Les joueurs en attente patientent derrière le passeur. À chaque passage, le tireur devient passeur, le passeur devient poseur et le poseur rejoint la file au sommet.",
+    "deroulement": [
+      {"etape": "Mise en place à blanc", "duree_min": 2, "description": "Sans ballon, chaque trio répète la mise en place du poseur dos à la touche et la feinte de deux pas du tireur vers l'aile."},
+      {"etape": "Passe transversale et réception", "duree_min": 4, "description": "Le passeur fixe son plot d'un dribble puis envoie une skip pass haute et tendue dès que le tireur s'écarte derrière la ligne à 3 points."},
+      {"etape": "Enchaînement tir ou drive", "duree_min": 3, "description": "Alterne un tour en catch-and-shoot équilibré et un tour avec feinte de tir suivie d'un drive vers la raquette."},
+      {"etape": "Bilan express", "duree_min": 1, "description": "Réunis le groupe pour valider l'angle du poseur et la hauteur tendue des passes."}
+    ],
+    "consignes_coach": [
+      "Poseur, tourne le dos à la ligne de touche où fuit ton tireur et reste figé.",
+      "Tireur, fais deux pas francs vers le ballon avant d'exploser derrière l'arc.",
+      "Passeur, envoie une passe haute et tendue, jamais une balle molle en cloche.",
+      "Tireur, garde les mains en cible et les pieds face au cercle à la réception."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le tireur touche ou contourne le plot de feinte avant de fuir dans 8 passages sur 10.",
+      "Le poseur est immobile et dos à la touche avant la fuite dans 9 passages sur 10.",
+      "La skip pass arrive dans la poche de tir du receveur sans rebond parasite dans 7 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le tireur part directement vers l'aile sans marquer la feinte vers le porteur.",
+      "Le tireur s'arrête un mètre à l'intérieur de l'arc au lieu d'élargir la fenêtre.",
+      "Le passeur lance une passe lente qui monte trop haut."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un seul atelier avec trois joueurs actifs et deux en rotation rapide.",
+      "plus_de_joueurs": "Ouvre le second demi-terrain pour faire tourner quatre ateliers simultanés."
+    },
+    "variante_plus_facile": "Rapproche légèrement le passeur vers le haut de l'aile et autorise un contrôle suivi d'une passe à deux mains.",
+    "variante_plus_difficile": "Ajoute un défenseur mannequin ou un joueur bras levés devant le passeur pour l'obliger à décaler son angle de passe.",
+    "progression": "Dans l'exercice 2, tu introduis deux défenseurs actifs sur le poseur et le tireur pour travailler la vraie création de l'angle mort."
+  },
+  {
+    "id": "i07-e2",
+    "lesson_id": "i07",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 attaquants contre 2 défenseurs : l'angle mort du flare",
+    "resume": "Un passeur fixe sans opposition alimente un duo poseur-tireur opposé à deux défenseurs qui apprennent à gérer l'écran de fuite.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, forme une équipe de 3 attaquants (passeur à l'aile gauche, tireur au sommet, poseur au coude droit) et une paire de 2 défenseurs placés sur le tireur et le poseur. Le passeur n'est pas défendu mais ne peut ni dribbler au-delà de l'axe ni tirer. Les joueurs en attente comptent les points sur la touche. Après 4 possessions, les défenseurs passent en attaque sur le duo et deux nouveaux défenseurs entrent.",
+    "deroulement": [
+      {"etape": "Mise en route guidée", "duree_min": 2, "description": "Joue deux possessions à défense semi-active pour vérifier que le défenseur du tireur tourne bien la tête vers la balle."},
+      {"etape": "Séquences en opposition", "duree_min": 6, "description": "Chaque trio joue 4 possessions réelles contre la paire défensive. Le tireur et le poseur alternent leurs rôles après deux ballons."},
+      {"etape": "Retour collectif", "duree_min": 2, "description": "Fais verbaliser aux tireurs ce qui a permis de piéger leur défenseur dans le dos du poseur."}
+    ],
+    "consignes_coach": [
+      "Défenseur du tireur, garde un œil sur le ballon au début de l'action.",
+      "Tireur, vends un vrai appel vers le passeur pour aspirer ton défenseur.",
+      "Élargis-toi derrière la ligne à 3 points dès que tu passes l'écran.",
+      "Si ton défenseur passe dessous tôt, inverse vite ta course vers le sommet."
+    ],
+    "regles_et_score": "Chaque possession doit déclencher le flare screen avant le tir. Panier marqué à 3 points en catch-and-shoot : 3 points. Panier à 2 points après attaque du retour défensif : 2 points. Panier du poseur après changement défensif : 3 points. Écran en mouvement ou tir sans feinte préalable : 0 point et perte de balle. La paire qui totalise le plus de points sur deux passages gagne.",
+    "criteres_reussite": [
+      "Au moins 3 possessions sur 4 comportent une feinte nette vers le ballon avant la fuite.",
+      "Le tireur obtient au moins 2 tirs ouverts ou attaques de close-out sur 4 possessions.",
+      "Le passeur délivre la skip pass en moins de 1 seconde après l'ouverture."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur télégraphie l'écran en courant droit devant le défenseur avant l'appel.",
+      "Le tireur fuit en diagonale vers la ligne de fond et s'enferme dans le coin.",
+      "Le passeur attend trop et laisse le défenseur contourner l'écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 3 attaquants contre 1 seul défenseur sur le tireur pour faciliter les premières lectures.",
+      "plus_de_joueurs": "Installe deux demi-terrains en parallèle avec 5 ou 6 joueurs par groupe."
+    },
+    "variante_plus_facile": "Le défenseur du tireur a l'interdiction de parler ou de recevoir des annonces du second défenseur.",
+    "variante_plus_difficile": "Ajoute un chrono de 7 secondes pour déclencher la passe et le tir après la mise en place de l'écran.",
+    "progression": "Dans l'exercice 3, tu ajoutes un quatrième attaquant et des réactions défensives variées pour travailler toutes les lectures."
+  },
+  {
+    "id": "i07-e3",
+    "lesson_id": "i07",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lecture à 4 contre 4 : tir, change cut ou back-door",
+    "resume": "Le défenseur du tireur varie sa couverture du flare screen pour obliger l'attaque à choisir entre fuite large, change cut, back-door et slip.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 4 attaquants : meneur à l'aile gauche, ailier dans le coin gauche pour maintenir l'espace, tireur au sommet et poseur au coude droit, face à 4 défenseurs. Avant chaque action, tu donnes discrètement au défenseur du tireur ou du poseur une consigne de réaction : passer par-dessus dans le dos, couper très tôt dessous, anticiper haut ou changer sur l'écran. Les équipes changent de rôle toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Démonstration des 4 réponses", "duree_min": 2, "description": "Montre rapidement les quatre réponses : tir sur fuite, change cut vers le sommet, back-door au cercle et slip du poseur sur switch."},
+      {"etape": "Lectures annoncées", "duree_min": 4, "description": "La défense réalise une couverture choisie à voix basse par toi pendant 4 possessions par équipe."},
+      {"etape": "Lectures libres et réactives", "duree_min": 5, "description": "Les défenseurs choisissent eux-mêmes leur couverture sans prévenir ; l'attaque doit lire en temps réel."},
+      {"etape": "Débriefing", "duree_min": 1, "description": "Vérifie avec les passeurs et tireurs quelles lectures ont été les plus rapides."}
+    ],
+    "consignes_coach": [
+      "S'il reste bloqué derrière l'écran : élargis à 3 points et tire en rythme.",
+      "S'il plonge tôt dessous : freine et fais un change cut vers le sommet.",
+      "S'il monte trop haut par-dessus : plonge aussitôt en back-door vers le cercle.",
+      "S'ils crient switch : poseur, glisse tout de suite au panier."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le tireur choisit la lecture adaptée à la position de son défenseur dans 7 possessions sur 10.",
+      "Le poseur glisse vers le cercle sur au moins 3 changements défensifs sur 4.",
+      "Le joueur dans le coin gauche ne vient jamais encombrer l'axe pendant l'action."
+    ],
+    "erreurs_frequentes": [
+      "Le tireur s'entête à courir vers l'aile même quand son défenseur coupe la ligne de passe.",
+      "Le passeur regarde uniquement le tireur et rate le back-door ou le slip.",
+      "L'ailier côté ballon remonte vers l'aile et ramène son défenseur dans la ligne de passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en retirant le joueur placé dans le coin côté ballon.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 4 : celle qui attend observe et annonce à voix haute la couverture défensive utilisée."
+    },
+    "variante_plus_facile": "Limite les choix défensifs à deux options seulement : passage par-dessus ou passage dessous.",
+    "variante_plus_difficile": "Autorise un deuxième joueur défensif à venir en aide dans l'axe, obligeant le passeur à enchaîner sur une passe extra.",
+    "progression": "Dans l'exercice 4, tu mets l'accent en jeu réduit 3 contre 3 sur la punition du changement défensif et du slip du poseur."
+  },
+  {
+    "id": "i07-e4",
+    "lesson_id": "i07",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 avec switch et slip vers le cercle",
+    "resume": "Un jeu réduit 3 contre 3 où le changement défensif sur le flare screen est récompensé côté attaque par le slip du poseur ou l'isolation.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 3 contre 3 sur un demi-terrain entre un meneur à l'aile gauche, un tireur au sommet et un poseur au coude droit, face à 3 défenseurs. Place des plots pour délimiter le couloir central interdit à la défense avant la passe afin de simuler une équipe qui protège la raquette. Les équipes jouent des séries de 3 possessions en attaque puis inversent les rôles. Un remplaçant tient le score.",
+    "deroulement": [
+      {"etape": "Consignes et mise en place", "duree_min": 2, "description": "Rappelle comment le poseur pivote face à la balle pour glisser au cercle dès que la défense annonce le changement."},
+      {"etape": "Manche 1 : punir le retard", "duree_min": 4, "description": "La défense essaie de suivre sans changer puis ajuste librement. Les attaques cherchent le tir extérieur ou le slip."},
+      {"etape": "Manche 2 : switch encouragé", "duree_min": 5, "description": "La défense change systématiquement sur le flare screen ; l'attaque doit servir le poseur ou exploiter le décalage."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Identifie les passes qui ont trouvé le poseur avant le replacement défensif."}
+    ],
+    "consignes_coach": [
+      "Poseur, dès que tu entends switch, pivote vers la balle et plonge au cercle.",
+      "Tireur, si l'intérieur sort sur toi, continue ta fuite pour écarter sa défense.",
+      "Porteur, garde la tête haute et lis d'abord le joueur qui coupe vers l'anneau.",
+      "Défenseurs, parlez fort sur l'écran pour ne pas laisser deux joueurs sur le même attaquant."
+    ],
+    "regles_et_score": "Chaque attaque démarre par un flare screen côté opposé au ballon. Panier du tireur à 3 points : 3 points. Panier du poseur servi sur slip après switch : 3 points. Panier ordinaire après dribble : 1 point. Perte de balle sur skip pass ou écran en mouvement : 1 point pour la défense. La première équipe à 12 points remporte la manche (deux manches disputées).",
+    "criteres_reussite": [
+      "Le poseur déclenche son slip dans le bon timing sur au moins 3 switchs sur 4.",
+      "Le porteur trouve la passe vers l'intérieur ou l'extérieur avec un maximum de 1 perte de balle sur 6 possessions.",
+      "La défense annonce ses choix à voix haute sur au moins 75 % des écrans."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur reste immobile au coude après le changement au lieu de plonger.",
+      "Le porteur envoie la skip pass par automatisme dans les bras du défenseur qui a changé.",
+      "Le tireur s'arrête au milieu du chemin et ramène son nouveau défenseur dans la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 6 joueurs en continu avec rotation du duo perdant au bout de deux paniers.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 : l'équipe qui marque reste en attaque jusqu'à 3 possessions."
+    },
+    "variante_plus_facile": "Interdis à la défense de changer sur l'écran lors de la première manche.",
+    "variante_plus_difficile": "Autorise la défense à faire une feinte de changement pour pousser le passeur à la faute.",
+    "progression": "Dans l'exercice 5, tu passes à un jeu collectif à 4 contre 4 avec maintien de l'espace et passe de renversement obligatoire."
+  },
+  {
+    "id": "i07-e5",
+    "lesson_id": "i07",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 côté faible : skip pass obligatoire",
+    "resume": "Un jeu réduit 4 contre 4 où la défense aide dans la raquette et où l'attaque doit sanctionner par un flare screen et une passe transversale.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4 contre 4 sur un demi-terrain. L'attaque démarre avec un ballon à l'aile gauche, un joueur au bloc gauche, un au sommet et un au coude droit. Les quatre défenseurs appliquent une défense homme à homme avec aide forte côté faible (au moins un pied dans la raquette pour le défenseur du sommet au début). Les équipes enchaînent des séries de 4 possessions avant d'inverser attaque et défense. Un joueur hors jeu tient le chrono et les points.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Rappelle la règle d'aide initiale dans la peinture et les objectifs de spacing côté ballon."},
+      {"etape": "Manche 1 : punir l'aide", "duree_min": 5, "description": "L'attaque doit poser un flare screen après une fixation vers le milieu ou le poste bas, puis jouer la skip pass."},
+      {"etape": "Manche 2 : jeu libre après flare", "duree_min": 5, "description": "Même départ avec droit d'enchaîner en pénétration, ressortie ou slip si la défense revient en sprint."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Analyse les tirs obtenus : tirs ouverts après skip pass versus attaques forcées côté ballon."}
+    ],
+    "consignes_coach": [
+      "Porteur, fixe d'abord un dribble vers la raquette pour attirer l'aide avant d'envoyer la skip pass.",
+      "Poseur, glisse dans le dos du défenseur qui regarde la balle.",
+      "Tireur, feinte vers le porteur puis écarte-toi vite derrière la ligne à 3 points.",
+      "Joueur au poste bas, garde ton défenseur occupé pour qu'il ne coupe pas la passe sautée."
+    ],
+    "regles_et_score": "Chaque possession dure au maximum 14 secondes et doit passer par un flare screen avant le tir. Panier à 3 points ouvert après skip pass : 4 points. Panier à 2 points après attaque d'un close-out ou sur slip/back-door : 3 points. Autre panier après flare : 2 points. Tir pris sans flare ou passe transversale interceptée : 0 point et 1 point pour la défense. La première équipe à 16 points gagne la manche.",
+    "criteres_reussite": [
+      "L'équipe crée au moins 5 tirs ouverts ou attaques d'avantage sur 8 possessions.",
+      "Le porteur fixe son défenseur avant de renverser dans au moins 6 possessions sur 8.",
+      "Moins de 2 pertes de balle sur skip pass sur l'ensemble d'une manche."
+    ],
+    "erreurs_frequentes": [
+      "La passe transversale part sans fixation, permettant au défenseur d'anticiper l'aile.",
+      "Le joueur au bloc gauche monte dans l'axe et ferme le couloir de passe ou de drive.",
+      "Le tireur attaque son défenseur arrêté au lieu de profiter d'un tir ouvert."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 3 contre 3 en gardant le porteur, le poseur et le tireur.",
+      "plus_de_joueurs": "Ajoute un cinquième attaquant dans le coin côté fort et un cinquième défenseur pour passer en 5 contre 5."
+    },
+    "variante_plus_facile": "Supprime le chrono de 14 secondes et impose aux défenseurs d'avoir les deux pieds dans la raquette au départ.",
+    "variante_plus_difficile": "Autorise la défense à envoyer une aide agressive sur le porteur dès son premier dribble.",
+    "progression": "Dans l'exercice 6, tu transfères le flare screen dans un match à thème à 5 contre 5 complet."
+  },
+  {
+    "id": "i07-e6",
+    "lesson_id": "i07",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir l'aide par le flare screen",
+    "resume": "Un 5 contre 5 sur demi-terrain où les équipes intègrent le flare screen dans le jeu collectif et sont récompensées sur skip pass, slip et back-door.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain avec changement d'attaque à chaque panier, rebond défensif ressorti derrière l'arc ou perte de balle. Si tu as plus de 10 joueurs, forme trois équipes de 5 ou utilise des remplaçants qui comptent les flare screens valides, les skip pass et les lectures réussies. Tu arbitres les écrans mobiles et gères le temps.",
+    "deroulement": [
+      {"etape": "Briefing tactique", "duree_min": 2, "description": "Présente les systèmes de points et rappelle que le flare screen peut être posé depuis le sommet, le coude ou l'aile faible."},
+      {"etape": "Première mi-temps", "duree_min": 6, "description": "Match à thème 5 contre 5 avec consigne de jouer au moins un flare screen sur chaque attaque placée."},
+      {"etape": "Temps-mort coaching", "duree_min": 2, "description": "Fais le point avec chaque équipe sur l'espacement côté ballon, la qualité des skip pass et les lectures sur switch."},
+      {"etape": "Seconde mi-temps", "duree_min": 6, "description": "Reprise du match : les équipes peuvent combiner flare screen puis attaque de close-out ou jeu intérieur."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce le score et relève avec les joueurs les meilleures lectures observées."}
+    ],
+    "consignes_coach": [
+      "Avant de tirer en attaque placée, cherche le flare screen côté faible.",
+      "Poseurs, choisissez le bon angle dos à la touche et restez solides au contact.",
+      "Passeurs, osez la skip pass tendue dès que le défenseur tourne le dos.",
+      "Défenseurs, gardez les mains actives et annoncez tôt quand l'écran arrive dans le dos."
+    ],
+    "regles_et_score": "Panier ordinaire après jeu libre : 1 point. Panier à 2 points après un flare screen validé (attaque de close-out, back-door ou slip du poseur) : 3 points. Tir à 3 points ouvert marqué directement après une skip pass sur flare screen : 4 points. Écran mobile sifflé : perte de balle et -1 point. Une équipe qui défend sans encaisser pendant 3 possessions consécutives gagne un bonus de 2 points. L'équipe avec le plus de points à la fin des deux mi-temps gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des attaques placées déclenchent un flare screen lisible.",
+      "Chaque équipe réussit au moins 3 tirs ouverts ou paniers sur back-door/slip issus du flare screen.",
+      "Maximum 2 écrans en mouvement ou skip pass interceptées par équipe sur le match."
+    ],
+    "erreurs_frequentes": [
+      "Dans l'intensité du match, les extérieurs oublient la feinte vers le ballon.",
+      "Les intérieurs restent dans la raquette côté faible et bloquent la fuite vers l'aile.",
+      "Les défenseurs ne communiquent pas dans le dos du joueur côté faible."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant le joueur du coin côté ballon.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par tranches de 3 minutes ou après 2 paniers."
+    },
+    "variante_plus_facile": "Supprime la pénalité de -1 point et accorde 20 secondes par possession.",
+    "variante_plus_difficile": "Impose qu'un tir ne compte que s'il est pris dans les 4 secondes suivant la skip pass ou le slip.",
+    "progression": "Tu as maintenant relié l'écran de fuite au jeu à 5 contre 5 ; la leçon suivante aborde le back screen pour attaquer directement le cercle dans le dos de la défense."
+  }
+]

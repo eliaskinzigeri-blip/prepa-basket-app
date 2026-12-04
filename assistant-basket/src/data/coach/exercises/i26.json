@@ -1,0 +1,378 @@
+[
+  {
+    "id": "i26-e1",
+    "lesson_id": "i26",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Écrans immobiles et enchaînement Box en BLOB",
+    "resume": "L'équipe automatise l'alignement en carré Box et la pose d'écrans strictement immobiles sur remise en jeu ligne de fond.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 5,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, place quatre plots aux quatre sommets du carré Box (deux blocs bas et deux coudes) et un plot ligne de fond pour le remettant. Répartis le groupe en équipes de cinq joueurs : un cinq exécute pendant que l'autre observe les pieds des poseurs depuis la ligne des lancers francs ou la touche. Chaque cinq réalise quatre remises en jeu complètes avant d'inverser les rôles et de changer de poste.",
+    "deroulement": [
+      {
+        "etape": "Apprentissage de l'ancrage immobile",
+        "duree_min": 3,
+        "description": "Sans ballon, chaque joueur pose un écran imaginaire bras croisés sur le buste et tient deux secondes pleines avant de décrocher."
+      },
+      {
+        "etape": "Enchaînement écran croisé puis pick-the-picker",
+        "duree_min": 4,
+        "description": "Le joueur 2 pose l'écran croisé pour 5, puis 4 descend poser l'écran sur le défenseur de 2 qui ressort dans le coin recevoir de 3."
+      },
+      {
+        "etape": "Exécution rythmée sous compte des 5 secondes",
+        "duree_min": 3,
+        "description": "Tu lèves le bras et comptes à voix haute « 1, 2, 3, 4 » ; la passe et le tir doivent partir proprement avant la 5e seconde."
+      }
+    ],
+    "consignes_coach": [
+      "Bloque tes deux pieds larges avant tout contact et garde les mains sur la poitrine !",
+      "Coupeur, passe épaule contre épaule avec ton poseur, pas à deux mètres !",
+      "Remettant, fais une feinte de passe vers le haut avant de servir l'option libre.",
+      "Le cinquième joueur au coude reste en sécurité vers le haut."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Zéro déplacement des appuis pendant les deux temps d'écran.",
+      "La remise en jeu part systématiquement entre 2 et 4 secondes.",
+      "Le poseur qui a reçu un pick-the-picker arrive au tir équilibré dans le coin."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur part trop tôt vers le coin avant que le premier coupeur ait utilisé son écran.",
+      "Les pieds se déplacent légèrement en suivant le tracé du coupeur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 5 à 7 joueurs, garde un cinq en place et fais tourner les remplaçants à chaque répétition.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, crée trois équipes de quatre ou cinq et passe un groupe toutes les trois répétitions."
+    },
+    "variante_plus_facile": "Ralentis le mouvement au pas sur les deux premières répétitions pour bien caler l'ordre des coupes.",
+    "variante_plus_difficile": "Place trois défenseurs passifs avec des plots dans les mains pour matérialiser l'angle exact des écrans.",
+    "progression": "Une fois l'immobilité des écrans acquise sur BLOB, on passe au SLOB avec opposition réelle pour sécuriser la réception."
+  },
+  {
+    "id": "i26-e2",
+    "lesson_id": "i26",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "SLOB face au panier : sortir du piège de la touche en 3 contre 3",
+    "resume": "En 3 contre 3 sur remise en jeu ligne de touche, les receveurs apprennent à attraper face au jeu loin de la ligne et à ouvrir une sortie arrière.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, trace avec des plots une bande interdite d'un mètre le long de la ligne de touche côté ballon. Forme des équipes de trois joueurs en jeu plus un remettant qui entre dès sa passe (soit quatre contre quatre, ou trois contre trois avec passeur neutre qui reste fixe si l'effectif est impair). Une équipe attaque trois possessions consécutives depuis la touche, puis devient défenseur pendant que la suivante attend derrière la médiane.",
+    "deroulement": [
+      {
+        "etape": "Repérage de la zone interdite et orientation des appuis",
+        "duree_min": 3,
+        "description": "Montre comment attaquer l'espace intérieur puis pivoter pour recevoir deux pieds face au panier à distance de la touche."
+      },
+      {
+        "etape": "Série avec pression sur le premier receveur",
+        "duree_min": 5,
+        "description": "Le défenseur du receveur tente d'interdire la passe vers le panier ; si c'est fermé à 3 secondes, le deuxième joueur décroche en safety."
+      },
+      {
+        "etape": "Jeu libre après l'entrée de balle",
+        "duree_min": 4,
+        "description": "Dès que la balle entre, le remettant court sur le terrain et les équipes jouent la possession jusqu'au tir ou au stop."
+      }
+    ],
+    "consignes_coach": [
+      "Ne mets jamais les pieds entre les plots et la ligne de touche au moment de recevoir !",
+      "Attrape la balle face au panier pour voir tes partenaires devant toi.",
+      "À trois secondes, décroche franchement vers l'arrière pour sauver ton remettant !"
+    ],
+    "regles_et_score": "Compte strict des 5 secondes au bras par le coach. Attaque : +1 point si la passe entre proprement dans l'axe sans toucher la bande interdite, +1 point supplémentaire si la possession se conclut par un panier marqué. Défense : +2 points si elle provoque une violation des 5 secondes, une sortie en touche ou force un receveur dos au jeu.",
+    "criteres_reussite": [
+      "100 % des réceptions se font hors de la bande d'un mètre et face au terrain.",
+      "La balle est mise en jeu avant la 4e seconde sur au moins 4 tentatives sur 5.",
+      "Le remettant entre activement dans le jeu après sa passe."
+    ],
+    "erreurs_frequentes": [
+      "Le receveur court le long de la touche et attrape la balle dos au terrain.",
+      "Tous les joueurs coupent vers l'anneau sans laisser d'option de repli vers le haut."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 ou 7 joueurs, garde un remettant fixe neutre (ou le coach) et joue en 3 contre 3 pur.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner trois ou quatre équipes toutes les deux remises en jeu."
+    },
+    "variante_plus_facile": "Interdis au défenseur sur le remettant de lever les bras sur la première passe pour faciliter la lecture.",
+    "variante_plus_difficile": "Réduis l'horloge après l'entrée de balle à 8 secondes pour enchaîner immédiatement vers le cercle.",
+    "progression": "On ajoute maintenant la lecture contre une défense de zone sur BLOB avec surcharge et dunker spot."
+  },
+  {
+    "id": "i26-e3",
+    "lesson_id": "i26",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "BLOB contre défense de zone : surcharge et dunker spot",
+    "resume": "L'équipe apprend à attaquer une défense de zone sur remise ligne de fond en surchargeant un côté pour libérer le dunker spot opposé.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme deux équipes de cinq (ou quatre contre quatre plus un remettant fixe). Place un plot discret au dunker spot opposé, juste à l'extérieur de la raquette près du fond. La défense s'aligne en zone 2-3 devant le cercle lors de chaque remise en jeu ligne de fond. Les attaquants enchaînent quatre remises en jeu consécutives, puis les rôles s'inversent entre attaque et défense.",
+    "deroulement": [
+      {
+        "etape": "Placement de la surcharge et du dunker spot",
+        "duree_min": 2,
+        "description": "Place trois attaquants du côté droit (coin, aile, sommet) et le pivot à gauche près de la ligne de fond hors des trois secondes."
+      },
+      {
+        "etape": "Lecture entre tir extérieur et passe courte dessous",
+        "duree_min": 5,
+        "description": "La remise part vers le coin ou l'aile : si la zone glisse en retard, tir ouvert ; si la zone ferme le côté ballon, passe intérieure au dunker spot."
+      },
+      {
+        "etape": "Ajout du glissement du remettant",
+        "duree_min": 5,
+        "description": "Après sa passe au coin, le remettant entre vers le bloc bas côté ballon pour créer un deuxième point d'appui si la défense hésite."
+      }
+    ],
+    "consignes_coach": [
+      "Surchargez franchement un côté pour forcer toute la zone à coulisser !",
+      "Pivot au dunker spot, reste un pied hors de la raquette tant que la balle est dehors !",
+      "Dès que le défenseur bas sort sur notre tireur du coin, la fenêtre sous le cercle s'ouvre !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les trois joueurs côté surcharge gardent des distances de passe claires (coin, aile, sommet).",
+      "Le joueur au dunker spot ne commet aucune violation des trois secondes avant de recevoir.",
+      "Le receveur choisit le tir ou la passe au dunker spot en moins de deux secondes après l'entrée de balle."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur au dunker spot monte trop haut vers les lancers francs et s'enferme dans la densité de la zone.",
+      "Le joueur au coin dribble vers le milieu au lieu de faire circuler ou de servir dessous."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 sans joueur au sommet (coin, aile, dunker spot + remettant face à une zone 2-2).",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner deux ou trois joueurs sur les postes extérieurs toutes les deux possessions."
+    },
+    "variante_plus_facile": "Demande aux deux défenseurs du bas de la zone de partir les deux pieds dans la raquette.",
+    "variante_plus_difficile": "Autorise la défense à basculer parfois en homme à homme juste avant la remise pour obliger l'attaque à vérifier.",
+    "progression": "On remet maintenant le chronomètre et la pression défensive au maximum sur un jeu réduit en SLOB à 14 secondes."
+  },
+  {
+    "id": "i26-e4",
+    "lesson_id": "i26",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "SLOB sous pression : 5 secondes et horloge à 14 secondes",
+    "resume": "En 4 contre 4 sur demi-terrain, l'équipe doit rentrer la balle proprement sous pression tout terrain sur remise en touche puis attaquer en 14 secondes.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de quatre (ou cinq si dix joueurs) s'opposent à partir d'une remise en jeu ligne de touche en zone avant, face au niveau de la ligne des lancers francs prolongée. La défense a pour consigne d'interdire la première passe vers l'avant et de compter fort avec le coach jusqu'à cinq. Dès la passe captée, un aide ou le coach lance un décompte de quatorze secondes pour conclure la possession.",
+    "deroulement": [
+      {
+        "etape": "SLOB en double écran étagé avec safety",
+        "duree_min": 5,
+        "description": "Un joueur est désigné safety arrière ; deux partenaires posent un double écran vers le haut et cherchent la meilleure ouverture."
+      },
+      {
+        "etape": "Manche sous pression haute sur les lignes de passe",
+        "duree_min": 5,
+        "description": "La défense conteste toutes les passes vers l'aile ; le safety doit réagir à la 3e seconde pour offrir une réception propre en zone arrière ou haute."
+      },
+      {
+        "etape": "Enchaînement sur attaque à 14 secondes",
+        "duree_min": 4,
+        "description": "Une fois la balle entrée, le remettant rentre vite et l'attaque joue le déséquilibre sans dépasser 14 secondes."
+      }
+    ],
+    "consignes_coach": [
+      "Remettant, reste calme avec des feintes, ne jette jamais une passe aveugle à la 4e seconde !",
+      "Safety, garde toujours un œil sur le bras de l'arbitre qui compte les cinq secondes.",
+      "À la réception, regarde d'abord le cercle et l'opposé avant de poser un dribble."
+    ],
+    "regles_et_score": "Horloge de 5 secondes pour la remise en jeu puis 14 secondes pour le tir. Attaque : +1 point pour toute remise en jeu captée proprement face au terrain avant la 4e seconde, +2 points supplémentaires si l'équipe marque dans les 14 secondes (et +3 points si le panier vient d'une coupe du remettant). Défense : +2 points pour une interception, une violation des 5 secondes ou des 14 secondes, +1 point pour un rebond défensif.",
+    "criteres_reussite": [
+      "Aucune violation des 5 secondes sur l'ensemble des deux manches.",
+      "Le safety déclenche son démarquage vers l'arrière dès que les premières options sont coupées.",
+      "L'attaque prend un tir cadré dans les 14 secondes sur au moins 70 % des possessions."
+    ],
+    "erreurs_frequentes": [
+      "Le remettant lance une passe lobée risquée vers le milieu alors que le safety était libre.",
+      "Après la réception en sécurité, le porteur attend cinq secondes sans lancer l'attaque et se met en retard sur les 14 secondes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 continu en changeant d'équipe en attaque toutes les trois possessions.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner trois équipes de quatre par blocs de deux remises en jeu."
+    },
+    "variante_plus_facile": "Place un défenseur à un mètre en retrait du remettant pour lui faciliter la vision du terrain.",
+    "variante_plus_difficile": "Autorise les défenseurs à changer systématiquement sur tous les écrans et réduis l'attaque à 10 secondes.",
+    "progression": "On passe maintenant à 5 contre 5 où l'équipe enchaîne aléatoirement BLOB et SLOB selon le scénario sifflé."
+  },
+  {
+    "id": "i26-e5",
+    "lesson_id": "i26",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : alterner BLOB et SLOB selon le coup de sifflet",
+    "resume": "En 5 contre 5, l'équipe enchaîne des remises en jeu ligne de fond et ligne de touche avec changement défensif imprévisible.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq s'affrontent sur des blocs de quatre remises en jeu offensives par équipe (avec remplaçants entrant toutes les deux actions si plus de dix joueurs). Avant chaque action, tu désignes rapidement au sifflet l'endroit de la remise en jeu (ligne de fond BLOB ou ligne de touche SLOB) et l'horloge des tirs (14 ou 24 secondes). La défense varie librement entre homme à homme, changement ou zone 2-3.",
+    "deroulement": [
+      {
+        "etape": "Bloc mixte BLOB et SLOB face à une défense libre",
+        "duree_min": 8,
+        "description": "Chaque équipe joue deux BLOB et deux SLOB à la suite en devant annoncer à voix haute la défense adverse avant la remise."
+      },
+      {
+        "etape": "Série « rebond puis remise » en rythme réel",
+        "duree_min": 8,
+        "description": "À chaque tir manqué ou ballon récupéré, tu siffles une sortie imaginaire au bout de trois secondes pour enchaîner immédiatement sur une nouvelle remise en jeu."
+      }
+    ],
+    "consignes_coach": [
+      "Annoncez la défense dès que le remettant prend la balle en main : homme ou zone ?",
+      "En BLOB, cherchez d'abord le panier vite ; en SLOB, sécurisez l'entrée avant tout !",
+      "Écrans immobiles à cent pour cent, ne rendez pas la balle à l'adversaire !",
+      "Remettant, entre vite sur le terrain et équilibre la défense ou coupe au panier !"
+    ],
+    "regles_et_score": "Horloge des tirs à 14 secondes sur les remises en zone avant, violation des 5 secondes et faute d'écran en mouvement sifflées sévèrement. Attaque : +2 points pour un panier sur BLOB dans les 5 premières secondes après entrée de balle ou sur SLOB réussi sans perte de balle ; +1 point bonus supplémentaire si le remettant participe directement au panier (passe décisive ou panier). Défense : +2 points pour toute balle récupérée ou écran en mouvement provoqué.",
+    "criteres_reussite": [
+      "L'équipe choisit immédiatement l'organisation adaptée (Box/pick-the-picker contre homme ou surcharge/dunker spot contre zone).",
+      "Zéro faute offensive sur écran lors des remises en jeu.",
+      "Au moins 80 % des remises en jeu donnent un tir propre dans les 14 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Jouer un schéma de Box contre homme alors que la défense s'est clairement placée en zone 2-3.",
+      "Oublier de désigner le joueur safety sur SLOB lorsque la défense change partout."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en supprimant un poste extérieur côté faible.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, crée trois équipes de quatre ou cinq et fais tourner l'équipe qui défend après chaque bloc."
+    },
+    "variante_plus_facile": "Annonce toi-même à voix haute si la défense est en zone ou en individuelle avant de donner le ballon au remettant.",
+    "variante_plus_difficile": "Impose que l'attaque ne dispose que de 8 secondes sur les BLOB et de deux dribbles maximum par joueur sur les SLOB.",
+    "progression": "On passe maintenant au match à thème où chaque arrêt de jeu en match relance l'organisation de vos BLOB et SLOB."
+  },
+  {
+    "id": "i26-e6",
+    "lesson_id": "i26",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : bonus sur BLOB et SLOB propres",
+    "resume": "En match 5 contre 5 sur tout le terrain, chaque remise en jeu en zone avant est arbitrée strictement et bonifiée lorsqu'elle applique les principes collectifs.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq jouent deux mi-temps de dix minutes (remplacements toutes les trois minutes si l'effectif dépasse dix joueurs). Chaque sortie de balle ou faute non tirée en zone avant déclenche automatiquement une remise en jeu organisée (BLOB ou SLOB) avec compte strict des cinq secondes et remise à quatorze secondes si la règle FIBA s'applique. Si le jeu reste trop fluide sans arrêt pendant deux minutes, tu siffles une remise en jeu fictive en zone avant.",
+    "deroulement": [
+      {
+        "etape": "Première mi-temps avec annonce des systèmes",
+        "duree_min": 10,
+        "description": "Les équipes annoncent clairement leur appel de BLOB ou SLOB à chaque arrêt en zone avant ; tu valides les écrans immobiles et la sortie safety."
+      },
+      {
+        "etape": "Deuxième mi-temps avec intensité de fin de match",
+        "duree_min": 10,
+        "description": "La pression défensive est encouragée sur chaque remise en jeu et les deux dernières minutes se jouent avec enjeu serré au tableau d'affichage."
+      }
+    ],
+    "consignes_coach": [
+      "À chaque coup de sifflet en zone avant, le meneur appelle l'alignement immédiatement !",
+      "Ne rendez jamais un ballon gratuit : écrans immobiles et safety prête avant 4 secondes.",
+      "En SLOB, recevez face au panier et faites entrer le remettant tout de suite.",
+      "Contre la zone en BLOB, cherchez le dunker spot ou le coin opposé !"
+    ],
+    "regles_et_score": "Score normal de match (2 points / 3 points / lancers francs). Points bonus liés au thème : +2 points bonus si une équipe marque dans les 5 secondes suivant un BLOB (écran croisé, pick-the-picker ou dunker spot), +1 point bonus sur tout SLOB entré proprement face au terrain menant à un tir ouvert dans les 14 secondes ; -1 point pour toute faute d'écran en mouvement, violation des 5 secondes ou réception piégée dos au jeu contre la ligne de touche.",
+    "criteres_reussite": [
+      "Zéro perte de balle sur violation des 5 secondes ou faute d'écran en mouvement durant le match.",
+      "Au moins la moitié des BLOB produisent un tir rapide près du cercle ou un tir ouvert dans le coin.",
+      "Les remettants entrent systématiquement sur le terrain pour participer à l'attaque ou au repli."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs oublient de s'aligner en Box ou Stack dans l'émotion du match et improvisent chacun de leur côté.",
+      "Le porteur ralentit après un SLOB réussi sans exploiter les 14 secondes restantes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 sur demi-terrain avec engagement depuis la ligne médiane ou de fond à chaque sortie.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les trois minutes et demande au banc de relever les BLOB et SLOB réussis."
+    },
+    "variante_plus_facile": "Laisse cinq secondes de battement avant de lancer le compte officiel pour aider les U13 à se placer calmement.",
+    "variante_plus_difficile": "Interdis tout coaching depuis le banc sur les remises en jeu en deuxième mi-temps pour responsabiliser les joueurs sur le terrain.",
+    "progression": "En match officiel, relève le taux de réussite de vos remises en jeu offensives pour identifier votre schéma le plus fiable."
+  }
+]

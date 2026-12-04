@@ -1,0 +1,396 @@
+[
+  {
+    "id": "p15-e1",
+    "lesson_id": "p15",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Pause de calme à la réception et choix des trois cibles",
+    "resume": "Automatiser le contrôle du ballon sous le menton sans dribbler tout de suite, puis servir la bonne cible entre touche, milieu et soupape arrière.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, délimite les deux coins pièges près de la ligne de fond avec quatre plots rouges. Place un passeur ligne de fond, un réceptionneur au coude droit, un coupeur au milieu et un relais côté gauche. Deux défenseurs actifs sortent pour fermer soit le couloir de touche soit l'axe selon la consigne du coach. Les autres joueurs forment une file derrière la ligne médiane et tournent à chaque passage.",
+    "deroulement": [
+      {
+        "etape": "Réception et posture haute sans dribble",
+        "duree_min": 3,
+        "description": "Le réceptionneur fait un démarquage en V, attrape la passe, serre le ballon sous le menton pendant une seconde complète sans dribbler et pivote face au jeu."
+      },
+      {
+        "etape": "Lecture de la trappe dirigée",
+        "duree_min": 4,
+        "description": "Les deux défenseurs ferment soit la touche, soit le haut. Le porteur choisit instantanément entre la soupape arrière (le passeur entré en jeu), le flash au milieu ou la passe côté opposé."
+      },
+      {
+        "etape": "Sortie dynamique vers la ligne médiane",
+        "duree_min": 3,
+        "description": "Dès la passe reçue au milieu ou en renversement, le groupe franchit la ligne médiane en passe et va dans l'axe."
+      }
+    ],
+    "consignes_coach": [
+      "« Attrape, balle sous le menton, compte un-deux avant de poser un dribble ! »",
+      "« Passeur de ligne de fond, entre sur le terrain juste derrière le ballon pour être sa soupape de sécurité. »",
+      "« Interdiction de tourner le dos vers le coin piège marqué par les plots ! »",
+      "« Faites des passes courtes et tendues à deux mains, jamais en cloche. »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le réceptionneur marque la pause de contrôle sans dribble sur au moins huit passages sur dix.",
+      "Aucune passe n'est lancée en cloche par-dessus deux défenseurs.",
+      "Le ballon sort de la zone arrière en moins de quatre secondes après la remise."
+    ],
+    "erreurs_frequentes": [
+      "Poser un dribble réflexe dès que les mains touchent le ballon.",
+      "Oublier de bouger après la remise en jeu et laisser le porteur sans soupape arrière."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, travaille avec un seul défenseur sur le porteur puis un second défenseur passif en deuxième rideau.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, organise deux ateliers en miroir sur chaque moitié de terrain."
+    },
+    "variante_plus_facile": "Les défenseurs tiennent un plot ou gardent les mains dans le dos jusqu'à la fin de la passe de remise en jeu.",
+    "variante_plus_difficile": "Déclenche un compte à rebours vocal de cinq secondes dès la remise en jeu pour forcer la prise d'information rapide.",
+    "progression": "Intègre une véritable prise à deux défensive dans le jeu réduit suivant."
+  },
+  {
+    "id": "p15-e2",
+    "lesson_id": "p15",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 + soupape : sortir de la mâchoire",
+    "resume": "Sortir d'une trappe près de la touche en zone arrière en s'appuyant sur la soupape de sécurité et le joueur qui coupe au milieu.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 7,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur la moitié arrière du terrain entre la ligne de fond et la ligne médiane, forme trois attaquants face à trois défenseurs, plus un passeur joker (soupape) qui entre en jeu après la remise. Dès que le ballon arrive à l'aile, deux défenseurs viennent piéger le porteur tandis que le troisième coupe la ligne de passe la plus longue. Les équipes tournent toutes les deux minutes ou après trois sorties réussies.",
+    "deroulement": [
+      {
+        "etape": "Installation de la remise",
+        "duree_min": 2,
+        "description": "Le coach explique l'objectif : sortir de la moitié de terrain sans dribble contre la touche ni passe lobée."
+      },
+      {
+        "etape": "Séquences avec trappe immédiate",
+        "duree_min": 5,
+        "description": "Les défenseurs ferment la touche ; le porteur utilise la soupape en retrait pour renverser ou sert le partenaire qui coupe au milieu."
+      },
+      {
+        "etape": "Finition vers la ligne médiane",
+        "duree_min": 5,
+        "description": "Une fois la balle passée au centre, les trois attaquants franchissent la ligne médiane en passe avant les huit secondes."
+      }
+    ],
+    "consignes_coach": [
+      "« Dès que tu vois le deuxième défenseur arriver, lève la balle au-dessus de la hanche et cherche ta soupape ! »",
+      "« Partenaire opposé, ne reste pas collé à la touche : plonge dans l'axe derrière la trappe ! »",
+      "« Pas de dribble de recul vers la ligne de fond : renverse par une passe tendue. »",
+      "« Défenseurs, fermez les angles sans faire faute avec les bras. »"
+    ],
+    "regles_et_score": "1 point pour l'attaque à chaque franchissement propre de la ligne médiane en moins de huit secondes sans dribble dans le coin piège ; +1 point bonus si la sortie passe par le milieu. 2 points pour la défense à chaque interception, sortie en touche ou violation des cinq ou huit secondes. Manche en 8 points.",
+    "criteres_reussite": [
+      "L'attaque franchit la ligne médiane au moins trois fois sur quatre sans perdre le ballon.",
+      "Aucune passe en cloche n'est tentée pour sortir de la trappe.",
+      "La soupape de sécurité offre un angle de passe ouvert à moins de quatre mètres du porteur."
+    ],
+    "erreurs_frequentes": [
+      "Baisser la tête pour essayer de dribbler entre les deux trappeurs.",
+      "Rester aligné derrière un défenseur au lieu de couper au milieu du terrain."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec sept joueurs, garde un joker permanent en soupape qui tourne toutes les quatre séquences.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, fais tourner deux terrains en parallèle ou trois équipes de quatre sur un grand terrain."
+    },
+    "variante_plus_facile": "Autorise un seul défenseur à sortir sur la remise pendant les trois premières secondes.",
+    "variante_plus_difficile": "Interdis tout dribble après la deuxième passe pour obliger les attaquants à casser la trappe uniquement par le déplacement et la passe.",
+    "progression": "Passe à la lecture collective complète face à une presse 1-2-1-1 en losange à cinq contre cinq."
+  },
+  {
+    "id": "p15-e3",
+    "lesson_id": "p15",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Casser la presse 1-2-1-1 en losange après panier encaissé",
+    "resume": "Organiser le dispositif de sortie à cinq contre cinq contre une presse en losange et enchaîner sur l'attaque du surnombre.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier, deux équipes de cinq joueurs s'opposent (avec deux à cinq remplaçants qui entrent à chaque rotation toutes les trois actions). La défense se place en 1-2-1-1 losange après un panier fictif encaissé : un joueur sur la ligne de remise, deux aux ailes, un au rond central et un protecteur de panier. L'attaque démarre en deux-deux-un ou un-quatre haut et dispose de huit secondes pour franchir la ligne médiane, puis attaque jusqu'au tir.",
+    "deroulement": [
+      {
+        "etape": "Repérage du dispositif losange",
+        "duree_min": 2,
+        "description": "Le coach place les cinq défenseurs et montre les couloirs de passe vers le milieu derrière les deux trappeurs."
+      },
+      {
+        "etape": "Sortie par renversement et flash central",
+        "duree_min": 6,
+        "description": "Sur la remise en jeu libre le long de la ligne de fond, l'attaque utilise la soupape ou le flash au centre pour casser le premier rideau."
+      },
+      {
+        "etape": "Finition du surnombre en zone avant",
+        "duree_min": 6,
+        "description": "Dès que la ligne médiane est franchie, les quatre coureurs remplissent les couloirs latéraux et le centre pour finir en moins de cinq secondes."
+      }
+    ],
+    "consignes_coach": [
+      "« Remetteur, utilise toute la ligne de fond après le panier pour t'éloigner du défenseur ! »",
+      "« Cibles aux coudes, faites un pas vers le panier avant de revenir fort vers le ballon ! »",
+      "« Dès que le milieu reçoit, sprintez tous dans les trois couloirs sans vous gêner ! »",
+      "« Ne dribblez jamais dans le coin de la ligne de fond : renversez vers l'autre coude ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le ballon quitte la ligne de fond en moins de trois secondes.",
+      "L'équipe casse le premier rideau en passant par le milieu ou la soupape dans les six secondes.",
+      "La séquence se conclut par un tir ouvert ou un double pas en surnombre dans la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Le passeur reste figé derrière le panier au lieu de coulisser sur la ligne de fond.",
+      "Les deux joueurs placés près du milieu coupent en même temps dans le même espace."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, reste en cinq contre cinq continu avec inversion des rôles toutes les trois minutes.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, les joueurs supplémentaires assurent une rotation fraîche toutes les deux possessions."
+    },
+    "variante_plus_facile": "Annonce le côté où la défense ne déclenchera pas de trappe sur la première passe.",
+    "variante_plus_difficile": "Permets au défenseur sur la remise de crier le signal de trappe immédiate dès que le ballon est en l'air.",
+    "progression": "Enchaîne avec le décryptage d'une presse 2-2-1 qui piège près de la ligne médiane."
+  },
+  {
+    "id": "p15-e4",
+    "lesson_id": "p15",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "Déjouer la 2-2-1 : renverser avant la ligne médiane",
+    "resume": "Identifier les trappes latérales de la presse 2-2-1 près de la ligne médiane et renverser vers l'axe opposé avant le piège.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur les trois quarts du terrain (de la ligne de fond arrière jusqu'à la ligne à 3 points adverse), place quatre attaquants contre quatre défenseurs en 2-2 (ou cinq contre cinq si l'effectif est de dix ou plus). Pose deux plots le long de chaque touche, trois mètres avant la ligne médiane, pour matérialiser la zone de trappe interdite en dribble. Les attaquants partent d'une remise en jeu ligne de fond et cherchent à attaquer l'anneau opposé.",
+    "deroulement": [
+      {
+        "etape": "Mise en évidence des zones de trappe",
+        "duree_min": 2,
+        "description": "Le coach montre comment la 2-2-1 canalise vers les plots près de la touche médiane pour déclencher la prise à deux."
+      },
+      {
+        "etape": "Renversement avant la ligne médiane",
+        "duree_min": 6,
+        "description": "Le porteur avance vers l'axe puis utilise la soupape en retrait ou la passe diagonale courte au centre avant d'entrer dans la zone des plots."
+      },
+      {
+        "etape": "Exploitation du surnombre",
+        "duree_min": 6,
+        "description": "Dès la 2-2-1 cassée, les attaquants jouent un quatre contre trois ou cinq contre quatre rapide sur le panier opposé."
+      }
+    ],
+    "consignes_coach": [
+      "« Fixez la première ligne au milieu, ne glissez pas dans le couloir des plots près de la touche ! »",
+      "« Si le premier défenseur te ferme l'axe, arrête-toi avant la ligne médiane et renverse vers ta soupape ! »",
+      "« Joueur côté opposé, remonte dans l'intervalle central entre les deux rideaux défensifs. »",
+      "« Attaquez la peinture dès le ballon passé : vous avez l'avantage numérique ! »"
+    ],
+    "regles_et_score": "1 point si l'équipe franchit la ligne médiane dans les huit secondes sans entrer en dribble dans la zone de trappe matérialisée par les plots ; +2 points si la possession se conclut par un panier en moins de douze secondes au total. 2 points pour la défense si elle force le dribbleur dans la zone de trappe ou récupère le ballon. Manche en 12 points.",
+    "criteres_reussite": [
+      "Le porteur évite la zone de trappe près de la touche sur au moins trois possessions sur quatre.",
+      "Un renversement vers le milieu ou l'opposé précède le franchissement de la ligne médiane.",
+      "L'équipe déclenche un tir dans les cinq secondes après le franchissement du milieu."
+    ],
+    "erreurs_frequentes": [
+      "Accélérer le long de la ligne de touche en pensant déborder avant que le deuxième défenseur ne ferme.",
+      "Laisser la soupape arrière trop loin derrière le porteur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, joue en quatre contre quatre sans le protecteur de raquette profond.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais entrer une équipe fraîche de quatre ou cinq joueurs toutes les deux minutes."
+    },
+    "variante_plus_facile": "Limite le porteur en zone arrière à une seule prise à deux après trois passes pour travailler les angles simples.",
+    "variante_plus_difficile": "Interdis au meneur de franchir seul la ligne médiane en dribble : il doit obligatoirement passer avant ou juste sur la ligne.",
+    "progression": "Prépare la lecture enchaînée face aux trois formes de presse (1-2-1-1, 2-2-1 et trois-quarts terrain)."
+  },
+  {
+    "id": "p15-e5",
+    "lesson_id": "p15",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : lecture libre des trois presses",
+    "resume": "Identifier dès la remise en jeu s'il s'agit d'une 1-2-1-1, d'une 2-2-1 ou d'une presse trois-quarts terrain pour appliquer la sortie adaptée.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier, deux équipes de cinq joueurs s'affrontent sur des séquences alternées (les remplaçants tournent toutes les deux actions si l'effectif dépasse dix joueurs). À chaque arrêt pour remise en jeu ligne de fond, le coach désigne discrètement à la défense l'une des trois presses : losange 1-2-1-1, 2-2-1 ou trois-quarts terrain (premier rideau aux lancers francs). Le meneur doit annoncer le dispositif à voix haute avant la remise en jeu.",
+    "deroulement": [
+      {
+        "etape": "Annonce des repères visuels",
+        "duree_min": 2,
+        "description": "Rappel rapide : un joueur sur la ligne égale 1-2-1-1 ; deux joueurs au niveau de la ligne à 3 points égale 2-2-1 ; premier rideau aux lancers francs égale trois-quarts terrain."
+      },
+      {
+        "etape": "Séquences à presse surprise",
+        "duree_min": 8,
+        "description": "Les équipes enchaînent dix possessions où la presse change à chaque action, avec obligation de franchir en moins de huit secondes et de finir l'attaque."
+      },
+      {
+        "etape": "Enchaînement continu aller-retour",
+        "duree_min": 6,
+        "description": "Après chaque panier marqué ou perdu, la remise se fait en continu sans arrêt, en maintenant la presse désignée sur trois actions."
+      }
+    ],
+    "consignes_coach": [
+      "« Meneur, lève la tête avant la remise et crie le type de presse à ton équipe ! »",
+      "« Contre trois-quarts terrain, avance vite jusqu'aux lancers francs puis joue l'écran ou le renversement, ne paniquez pas ! »",
+      "« Dès que le ballon touche le milieu, les ailiers ouvrent les touches jusqu'aux coins ! »",
+      "« Zéro passe en cloche et zéro dribble dans les coins ! »"
+    ],
+    "regles_et_score": "1 point par sortie propre en moins de huit secondes ; +2 points si l'équipe marque dans les quatorze secondes de possession ; +1 point bonus si le meneur a annoncé à haute voix la bonne presse avant la remise. Une violation des huit secondes, une perte de balle avant la ligne médiane ou une passe lobée interceptée rapporte 2 points à la défense. Premier à 15 points.",
+    "criteres_reussite": [
+      "L'équipe reconnaît juste au moins quatre presses sur cinq avant la remise en jeu.",
+      "Moins de deux pertes de balle sur l'ensemble des séquences en zone arrière.",
+      "Plus de la moitié des sorties réussies débouchent sur un tir dans la raquette ou un tir ouvert en transition."
+    ],
+    "erreurs_frequentes": [
+      "Appliquer une sortie lente contre une presse trois-quarts terrain alors que l'espace jusqu'aux lancers francs est libre.",
+      "Oublier la soupape arrière dès que le premier rideau se resserre."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, garde les mêmes cinq joueurs pendant quatre minutes puis inverse les équipes.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, les joueurs en attente observent chaque remise et remplacent par vagues de deux à trois joueurs à chaque panier."
+    },
+    "variante_plus_facile": "Annonce toi-même à voix haute la presse choisie pour aider les jeunes joueurs à associer placement et réponse.",
+    "variante_plus_difficile": "Demande à la défense de feinter une 1-2-1-1 avant de reculer en trois-quarts terrain après la première passe.",
+    "progression": "Conclut la séance par un match complet tout-terrain avec presse active."
+  },
+  {
+    "id": "p15-e6",
+    "lesson_id": "p15",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : presse tout-terrain obligatoire et contre-attaque",
+    "resume": "Appliquer en match réel tout-terrain la sortie de presse structurée et la sanction immédiate en surnombre après chaque panier encaissé.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier, deux équipes de cinq s'affrontent sur deux mi-temps de huit minutes avec chronomètre (rotations libres toutes les deux minutes si l'effectif compte douze à quinze joueurs). Règle centrale du match : après chaque panier marqué ou lancer franc réussi, l'équipe qui vient de marquer doit défendre en presse (1-2-1-1, 2-2-1 ou trois-quarts terrain au choix du capitaine). L'équipe qui encaisse doit sortir vite sans demander d'arrêt.",
+    "deroulement": [
+      {
+        "etape": "Choix des dispositifs par les équipes",
+        "duree_min": 2,
+        "description": "Chaque équipe choisit sa presse principale et nomme son remetteur prioritaire et son meneur relais."
+      },
+      {
+        "etape": "Première mi-temps avec presse systématique",
+        "duree_min": 8,
+        "description": "Jeu continu avec application stricte de la règle des huit secondes et des sorties de presse collectives."
+      },
+      {
+        "etape": "Deuxième mi-temps avec variation tactique",
+        "duree_min": 8,
+        "description": "Les équipes doivent changer au moins une fois de système de presse pour tester l'adaptation adverse."
+      },
+      {
+        "etape": "Bilan et comptage des indicateurs",
+        "duree_min": 2,
+        "description": "Analyse du nombre de sorties réussies, des paniers en surnombre et des ballons perdus en zone arrière."
+      }
+    ],
+    "consignes_coach": [
+      "« Dès que le ballon passe dans le cercle, sprintez sur vos repères de sortie de presse ! »",
+      "« Protégez la balle sous le menton et lisez avant de dribbler, même avec la fatigue ! »",
+      "« Utilisez votre soupape de sécurité et le milieu plutôt que de forcer le long de la touche. »",
+      "« Une fois la presse battue, punissez jusqu'au cercle sans ralentir ! »"
+    ],
+    "regles_et_score": "Score normal de match (2 points par panier intérieur, 3 points derrière l'arc, 1 point par lancer franc) PLUS bonus thématiques : +2 points à l'équipe attaquante si elle sort d'une presse par le milieu ou un renversement ET marque en moins de dix secondes ; +2 points à l'équipe défensive si sa presse provoque une interception, une sortie en touche ou une violation des huit secondes avant la ligne médiane. Une passe lobée interceptée en zone arrière retire 1 point à l'équipe fautive.",
+    "criteres_reussite": [
+      "Au moins quatre-vingts pour cent des remises en jeu sous presse franchissent la ligne médiane en moins de huit secondes.",
+      "Moins de trois pertes de balle en zone arrière sur l'ensemble du match.",
+      "Au moins quatre paniers sont marqués en surnombre dans les dix secondes après sortie de presse."
+    ],
+    "erreurs_frequentes": [
+      "Marcher lentement vers la ligne de fond après panier encaissé et laisser la presse s'installer.",
+      "Se débarrasser du ballon par peur des huit secondes quand la fatigue arrive."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, accorde une pause de deux minutes entre les deux mi-temps pour maintenir l'intensité de course.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, effectue des changements par paires toutes les deux minutes sans casser le rythme du jeu."
+    },
+    "variante_plus_facile": "Accorde dix secondes au lieu de huit pour franchir la ligne médiane lors de la première mi-temps avec des U13.",
+    "variante_plus_difficile": "Exige le franchissement de la ligne médiane en moins de six secondes sous peine de perdre la possession.",
+    "progression": "Valide la maîtrise des sorties de presse pour les matchs officiels à haute intensité."
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "i27-e1",
+    "lesson_id": "i27",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Couloirs larges et fixation aux lancers francs en 2 contre 1",
+    "resume": "Par deux avec un défenseur guidé, les joueurs automatisent l'écartement près des touches et la fixation avant de passer.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain (ou en partant de la ligne médiane), pose deux plots à deux mètres des lignes de touche au niveau de l'arc à trois points, et un plot central sur la ligne des lancers francs. Forme des groupes de trois : un porteur au centre, un ailier large et un défenseur placé dans la raquette. Après chaque passage, le porteur devient défenseur, l'ailier passe au centre avec ballon et le défenseur se place en colonne à l'aile.",
+    "deroulement": [
+      {
+        "etape": "Passages à vide dans les couloirs",
+        "duree_min": 3,
+        "description": "Sans défenseur, les binômes partent de la médiane : l'ailier contourne le plot extérieur pendant que le porteur attaque le plot des lancers francs."
+      },
+      {
+        "etape": "2 contre 1 avec réaction annoncée",
+        "duree_min": 4,
+        "description": "Le défenseur sort franchement sur le porteur (qui donne une passe simple à terre) ou recule sous le cercle (le porteur termine en lay-up)."
+      },
+      {
+        "etape": "2 contre 1 à choix libre du défenseur",
+        "duree_min": 3,
+        "description": "Le défenseur décide librement à la dernière seconde entre stopper la balle aux lancers francs ou rester sur la ligne de passe."
+      }
+    ],
+    "consignes_coach": [
+      "Ailier, reste à l'extérieur du plot de touche jusqu'à la ligne des trois points !",
+      "Porteur, interdiction de passer avant d'avoir posé un pied près des lancers francs !",
+      "Si le défenseur recule devant toi, attaque le cercle et finis tout seul !",
+      "Si tu passes, fais une passe simple à terre dans la course du partenaire !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'ailier contourne bien le plot large sans resserrer vers l'axe.",
+      "Aucune passe n'est déclenchée avant la ligne des lancers francs.",
+      "Le duo choisit la bonne action (tir du porteur ou passe au receveur) dans 4 passages sur 5."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier court en diagonale vers la raquette au lieu de longer la touche.",
+      "Le porteur lâche une passe haute trop tôt dès qu'il voit le défenseur bouger d'un pas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, utilise deux défenseurs qui alternent sous le cercle pour garder un rythme fluide sans file d'attente.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, joue en alternance sur les deux paniers ou fais deux files de départ (aile droite puis aile gauche)."
+    },
+    "variante_plus_facile": "Limite le défenseur à avancer ou reculer dans un couloir étroit sans feinter.",
+    "variante_plus_difficile": "Ajoute une passe d'ouverture rapide de la ligne de fond vers la médiane avant de lancer le 2 contre 1.",
+    "progression": "Une fois la fixation comprise face à un défenseur statique, on ajoute la pression réelle et le jeu continu."
+  },
+  {
+    "id": "i27-e2",
+    "lesson_id": "i27",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2 contre 1 rapide avec défenseur poursuivant",
+    "resume": "En jeu réduit rythmé, les binômes doivent conclure le 2 contre 1 en moins de cinq secondes avant le retour d'un deuxième défenseur.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain ou trois quarts de terrain, place un premier défenseur en attente dans la zone avant adverse et un second défenseur deux mètres derrière les attaquants à la ligne de fond de départ. Les attaquants forment des binômes (trois à cinq paires selon l'effectif) qui s'élancent tour à tour au coup de sifflet. Dès que le ballon passe la médiane, le poursuivant sprinte pour revenir défendre et limiter le temps de décision.",
+    "deroulement": [
+      {
+        "etape": "Mise en place de la poursuite",
+        "duree_min": 2,
+        "description": "Montre le départ : passe courte d'engagement vers le porteur central qui pousse en dribble pendant que l'ailier sprinte au bord de la touche."
+      },
+      {
+        "etape": "Série côté droit puis côté gauche",
+        "duree_min": 6,
+        "description": "Les binômes attaquent cinq minutes à droite puis cinq minutes à gauche sous la pression du poursuivant qui revient dans le dos."
+      },
+      {
+        "etape": "Défi chronométré par équipes",
+        "duree_min": 4,
+        "description": "Répartis le groupe en deux équipes qui cumulent leurs points sur quatre passages chacune avant d'inverser attaque et défense."
+      }
+    ],
+    "consignes_coach": [
+      "Pousse le ballon en deux ou trois grands dribbles dans l'axe, sans te faire rattraper !",
+      "Garde l'ailier large sur la touche pour éviter que les deux défenseurs couvrent l'axe.",
+      "Prends le lay-up dès que le premier défenseur recule : n'attends pas le poursuivant !"
+    ],
+    "regles_et_score": "Un seul tir autorisé (pas de rebond offensif) et 5 secondes maximum après le passage de la ligne médiane. Attaque : +1 point pour un panier marqué, +2 points si le panier vient d'une fixation aux lancers francs suivie d'une passe simple ou d'une finition solo face au défenseur qui recule. Défense : +2 points pour un arrêt, une interception ou un retour réussi du poursuivant avant le tir.",
+    "criteres_reussite": [
+      "Au moins 70 % des tentatives se terminent par un tir dans la raquette avant le retour du poursuivant.",
+      "L'ailier garde un écartement suffisant et reçoit dans sa course sans ralentir.",
+      "Aucune passe risquée dans le dos du défenseur n'est tentée."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur ralentit au milieu du terrain et se fait rattraper par le poursuivant.",
+      "L'ailier dépasse le porteur trop tôt et se retrouve sous le panier sans angle de passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 ou 7 joueurs, fais passer un binôme contre deux défenseurs qui restent quatre passages d'affilée avant de tourner.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, utilise deux groupes qui enchaînent sur les deux sens du terrain en alternance."
+    },
+    "variante_plus_facile": "Fais partir le défenseur poursuivant trois mètres derrière pour laisser plus de temps de lecture.",
+    "variante_plus_difficile": "Interdis au porteur plus de trois dribbles après la médiane pour obliger une poussée rapide du ballon.",
+    "progression": "On passe maintenant à trois attaquants contre deux défenseurs pour ajouter la lecture du renversement côté opposé."
+  },
+  {
+    "id": "i27-e3",
+    "lesson_id": "i27",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lecture du tandem défensif en 3 contre 2",
+    "resume": "L'équipe apprend à écarter les deux ailes en 3 contre 2 et à renverser rapidement le ballon dès que le défenseur bas glisse.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain avec départ ligne médiane, place trois attaquants alignés (un meneur au centre et deux ailiers aux touches) face à deux défenseurs disposés en tandem vertical (un haut à l'arc, un bas devant la raquette). Les joueurs restants attendent derrière la ligne médiane par groupes de trois ou deux et entrent à la rotation après chaque action terminée. Les attaquants changent de couloir à chaque passage.",
+    "deroulement": [
+      {
+        "etape": "Placement des trois couloirs et du tandem",
+        "duree_min": 2,
+        "description": "Explique le rôle du tandem : D1 contrôle la balle en haut et D2 protège la raquette puis sort sur la première passe à l'aile."
+      },
+      {
+        "etape": "Situation sur sortie du défenseur bas",
+        "duree_min": 5,
+        "description": "Le porteur fixe D1 et passe à l'aile droite ; quand D2 sort de la raquette, l'aile renverse aussitôt vers l'autre ailier qui plonge au cercle."
+      },
+      {
+        "etape": "Situation sur protection de la peinture",
+        "duree_min": 5,
+        "description": "Les deux défenseurs ferment le milieu : les attaquants trouvent la solution par un tir équilibré à l'aile ou une coupe dans le dos."
+      }
+    ],
+    "consignes_coach": [
+      "Les deux ailiers touchent presque les lignes latérales jusqu'à l'arc !",
+      "Porteur, attaque la tête de raquette pour obliger le défenseur haut à sortir sur toi !",
+      "Première aile qui reçoit : si le défenseur bas sort sur toi, passe tout de suite à l'autre côté !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les trois attaquants gardent l'écartement maximal jusqu'à ce que le premier défenseur soit fixé.",
+      "La passe vers le second ailier arrive en une touche ou en moins d'une seconde lorsque D2 glisse.",
+      "Au moins 4 passages sur 5 se terminent par un lay-up ou un tir grand ouvert sans opposition directe."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier qui reçoit la première passe dribble vers le centre au lieu de renverser côté opposé.",
+      "L'ailier opposé reste immobile en haut au lieu de couper au bloc bas ou s'ouvrir dans le coin."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, forme un groupe de 5 qui tourne en continu (les deux défenseurs sortent après deux stops ou deux paniers).",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, joue en 3 contre 2 aller-retour sur tout le terrain (les deux qui ont défendu partent avec un troisième attaquer l'autre panier)."
+    },
+    "variante_plus_facile": "Limite les attaquants à un tir dans la raquette seulement après au moins deux passes.",
+    "variante_plus_difficile": "Fais partir un troisième défenseur depuis la ligne médiane au moment de la première passe pour mettre une contrainte de temps.",
+    "progression": "On passe maintenant à l'avantage numérique demi-terrain le plus fréquent après prise à deux : le 4 contre 3."
+  },
+  {
+    "id": "i27-e4",
+    "lesson_id": "i27",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 3 après prise à deux : kick-out et extra-pass",
+    "resume": "En 4 contre 3 demi-terrain, l'équipe punit une prise à deux sur le porteur en enchaînant ressortie et passe supplémentaire en moins de six secondes.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 7,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, place quatre attaquants (sommet, deux ailes et coin opposé) face à trois défenseurs regroupés en triangle autour de la raquette, plus un quatrième défenseur qui part en retard après avoir feint une prise à deux près de la médiane. Chaque attaque dispose de six secondes pour tirer avant le retour complet du quatrième défenseur. Deux équipes alternent quatre possessions offensives puis échangent.",
+    "deroulement": [
+      {
+        "etape": "Installation du triangle défensif et des quatre cibles",
+        "duree_min": 3,
+        "description": "Place le porteur avec la balle au sommet face au retard ; les trois partenaires occupent les deux ailes et un coin pour étirer le triangle."
+      },
+      {
+        "etape": "Manche 1 : interdiction de dribbler après la ressortie",
+        "duree_min": 6,
+        "description": "Dès la passe de sortie du porteur (kick-out), les receveurs doivent tirer ouvert ou enchaîner l'extra-pass sans poser le ballon au sol."
+      },
+      {
+        "etape": "Manche 2 : jeu libre sous 6 secondes",
+        "duree_min": 5,
+        "description": "Les attaquants peuvent attaquer une fermeture trop agressive en un dribble avant de servir le joueur seul près du cercle ou au coin."
+      }
+    ],
+    "consignes_coach": [
+      "Étirez le triangle défensif : les deux coins ou les deux ailes bien larges !",
+      "Dès que la balle ressort sur toi, le temps d'hésiter donne le temps au quatrième défenseur de revenir !",
+      "Enchaîne « kick-out, extra-pass ! » tant que le défenseur court vers toi !"
+    ],
+    "regles_et_score": "Horloge de 6 secondes par possession ; maximum un dribble sur la deuxième manche. Attaque : +1 point pour un panier marqué, +2 points si le panier est marqué après une passe ressortie (kick-out) et une passe supplémentaire (extra-pass) sans dribble inutile. Défense : +2 points par tir forcé, interception ou possession dépassant les 6 secondes.",
+    "criteres_reussite": [
+      "La première passe (kick-out) part vers un partenaire libre en moins de deux secondes.",
+      "Les attaquants enchaînent l'extra-pass vers le coin ouvert dès qu'un défenseur sort en fermeture.",
+      "Au moins 75 % des tirs pris sont des tirs ouverts ou des lay-ups avant la fin des 6 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Deux attaquants se placent du même côté et permettent à un seul défenseur de couvrir les deux.",
+      "Le joueur à l'aile baisse la tête pour dribbler dans un défenseur qui vient déjà sur lui au lieu de donner l'extra-pass."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 7 ou 8 joueurs, garde trois défenseurs fixes pendant quatre possessions pendant que les attaquants tournent.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, forme trois équipes de quatre et laisse un défenseur de l'équipe sortante en soutien."
+    },
+    "variante_plus_facile": "Laisse 8 secondes avant le retour du quatrième défenseur pour favoriser le rythme de passe.",
+    "variante_plus_difficile": "Démarre réellement avec une prise à deux active sur le porteur qui doit s'en sortir par une passe propre avant le 4 contre 3.",
+    "progression": "On combine maintenant ces surnombres en continu sur tout le terrain avec un jeu en vagues 3c2 puis 4c3."
+  },
+  {
+    "id": "i27-e5",
+    "lesson_id": "i27",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "Vagues continues : 3 contre 2 puis retour en 4 contre 3",
+    "resume": "Sur tout le terrain, les joueurs enchaînent un 3 contre 2 vers un panier puis un retour immédiat en 4 contre 3 ou 5 contre 4 dans l'autre sens.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 9,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, forme trois groupes ou des vagues continues : trois attaquants partent en 3 contre 2 vers le panier opposé. Dès que l'action se termine (panier ou rebond défensif), les deux défenseurs récupèrent le ballon, s'associent avec deux nouveaux partenaires qui attendaient aux deux touches au milieu de terrain et repartent en 4 contre 3 contre les trois anciens attaquants qui doivent se replier vite.",
+    "deroulement": [
+      {
+        "etape": "Mise en route des vagues 3 contre 2 puis 4 contre 3",
+        "duree_min": 4,
+        "description": "Fais tourner une séquence complète au trot puis à vitesse réelle pour vérifier le timing d'entrée des deux nouveaux joueurs aux touches."
+      },
+      {
+        "etape": "Séquences en continu pendant six minutes",
+        "duree_min": 6,
+        "description": "Les vagues s'enchaînent sans temps mort : les anciens attaquants replient vite pour protéger la peinture à trois contre quatre."
+      },
+      {
+        "etape": "Duel entre deux équipes sur trois séries",
+        "duree_min": 6,
+        "description": "Chaque équipe joue tour à tour six vagues offensives (trois en 3c2, trois en 4c3) avec décompte des points."
+      }
+    ],
+    "consignes_coach": [
+      "Sur le 3 contre 2, ne traînez pas : fixez et passez en quatre secondes !",
+      "Dès le tir ou le rebond, passe d'ouverture rapide aux deux nouveaux ailiers qui sprintent larges !",
+      "Sur le 4 contre 3, remplissez d'abord les deux coins puis faites circuler !"
+    ],
+    "regles_et_score": "Chaque vague offensive dure 7 secondes maximum après le passage de la ligne médiane. Attaque : +2 points par panier réussi en 3 contre 2 ou en 4 contre 3 après extra-pass ; +1 point pour tout autre panier marqué ; -1 point si un tir est forcé avant d'avoir fixé un défenseur. Défense en sous-nombre : +2 points par stop défensif ou perte de balle provoquée.",
+    "criteres_reussite": [
+      "Les nouveaux entrants prennent immédiatement les couloirs latéraux collés aux touches.",
+      "La transition entre la fin du 3 contre 2 et le départ du 4 contre 3 se fait en moins de 2 secondes.",
+      "Au moins deux tiers des surnombres se concluent par un lay-up ou un tir grand ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Le tireur ou ses partenaires regardent le panier en 3 contre 2 et oublient de se replier pour défendre le 4 contre 3.",
+      "Les attaquants du 4 contre 3 courent tous au centre sans occuper un coin."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 9 ou 10 joueurs, fais entrer un seul partenaire après le 3 contre 2 pour jouer un retour en 3 contre 2 continu ou 3 contre 3.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, garde deux files de réserve aux touches à hauteur du milieu de terrain pour des rotations continues."
+    },
+    "variante_plus_facile": "Autorise 10 secondes par vague pour faciliter la lecture en U13.",
+    "variante_plus_difficile": "Ajoute un cinquième défenseur qui touche d'abord la ligne médiane avant de rentrer pour transformer le 4 contre 3 en course contre le chrono.",
+    "progression": "L'équipe transfère maintenant tous ces réflexes de surnombre dans un match 5 contre 5 à thème."
+  },
+  {
+    "id": "i27-e6",
+    "lesson_id": "i27",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir chaque transition et chaque prise à deux",
+    "resume": "En match 5 contre 5 tout terrain, les équipes doivent provoquer et convertir les surnombres en courant large ou en cassant la prise à deux par extra-pass.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq jouent deux périodes de dix minutes (rotations toutes les trois minutes si l'effectif dépasse dix joueurs). Afin de multiplier les situations d'avantage numérique en match réel, ajoute une règle de jeu claire : après chaque panier encaissé ou chaque tir raté en première période, le dernier joueur ayant tiré doit toucher le panneau ou la ligne de fond avant de replier, créant un 5 contre 4 naturel ; en seconde période, la défense est encouragée à déclencher des prises à deux.",
+    "deroulement": [
+      {
+        "etape": "Première période : surnombres de transition",
+        "duree_min": 10,
+        "description": "Le retard volontaire du tireur crée de fréquents 2c1, 3c2 et 4c3 en contre-attaque : les ailiers courent large et le porteur fixe."
+      },
+      {
+        "etape": "Deuxième période : punir les prises à deux",
+        "duree_min": 10,
+        "description": "Jeu réel avec prise à deux encouragée côté défense : l'attaque doit ressortir la balle et trouver le joueur libre par extra-pass."
+      }
+    ],
+    "consignes_coach": [
+      "Premier regard vers l'avant dès le rebond : qui sprinte large dans les couloirs ?",
+      "Ne lâche pas la balle trop tôt sur le 2 contre 1 : oblige le défenseur à s'engager !",
+      "Après une prise à deux cassée, deux passes rapides créent le tir grand ouvert !",
+      "Repli immédiat : le premier qui traverse court protéger la raquette !"
+    ],
+    "regles_et_score": "Score normal de match (2 points / 3 points / lancers francs). Bonus liés au thème : +2 points bonus à chaque panier marqué en contre-attaque dans les 6 secondes suivant une situation de 2 contre 1, 3 contre 2 ou 4 contre 3 correctement écartée ; +2 points bonus pour tout panier issu d'un kick-out suivi d'une extra-pass après prise à deux ; -1 point si un surnombre est gâché par une passe précoce ou un passage en force dans le défenseur fixé.",
+    "criteres_reussite": [
+      "Au moins 70 % des situations de 2c1, 3c2 et 4c3 du match aboutissent à un lay-up ou un tir ouvert.",
+      "Les couloirs latéraux restent occupés près des touches sur chaque contre-attaque.",
+      "Les joueurs cassent les prises à deux par une passe sûre suivie d'une extra-pass immédiate."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs veulent dribbler seuls à travers deux défenseurs au lieu d'utiliser les ailiers ouverts.",
+      "Après un échec en surnombre, l'équipe s'arrête de courir et encaisse un surnombre dans l'autre sens."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 tout terrain avec la même règle du tireur qui touche la ligne de fond.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les trois minutes et demande au banc de compter les surnombres convertis."
+    },
+    "variante_plus_facile": "Supprime la pénalité de -1 point et oblige la défense à ne jamais faire prise à deux en zone arrière.",
+    "variante_plus_difficile": "Interdis aux attaquants plus de trois dribbles en zone avant lors des situations de surnombre.",
+    "progression": "En match officiel, note le ratio de surnombres convertis pour vérifier si l'équipe garde sa largeur sous fatigue."
+  }
+]

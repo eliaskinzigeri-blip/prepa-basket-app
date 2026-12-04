@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 2 attaquer à droite face à D2, pendant que 1 à l'aile gauche et 5 au bloc gauche retiennent D1 et D5. Demande à 2 d'éviter une course uniforme et de varier son rythme en change-of-pace pour casser les appuis de D2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Près de l'arc, demande à 2 de freiner d'un coup en hesitation — ou sur un stutter step — en relevant le regard vers l'anneau. D2 fige ses appuis pour contester pendant que 1 et 5 bloquent D1 et D5 ; 2 explose alors en slow-to-fast vers le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 recule en urgence vers la peinture sur la poussée de 2 pour fermer le cercle, ordonne à 2 de planter fort son pied avant et de reculer en step-back équilibré derrière la ligne à 3 points, pendant que 1 et 5 gardent D1 et D5 loin du ballon."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Observe la séparation créée derrière l'arc au moment du gather de 2 : D2 est bloqué deux mètres plus bas dans la raquette, et D1 et D5 restent fixés par 1 et 5. Exige de 2 des épaules droites et un tir vertical bien propre."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes face à un changement sur un grand (D5) : 1 dans le coin gauche et 5 au bloc gauche fixent D1 et D2, tandis que 2 enchaîne hesitation et stutter step au sommet pour tester D5, puis sanctionne en step-back à 3 points s'il recule."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : laisser 2 forcer un step-back alors que D2 reste collé sur ses hanches, ou mal maîtriser le gather avec D1 et D5 prêts à récupérer le rebond. Depuis le banc, demande-lui plutôt de lire la distance de D2 et d'attaquer ou passer à 1 ou 5."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : travaille le change-of-pace et le rythme slow-to-fast pour figer D2 sur une hesitation, tout en gardant 1 et 5 en soutien éloigné. Dès que D2 recule protéger le cercle, exige un appui avant solide et un step-back vertical."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "slow-to-fast",
+      "situation": "Ton arrière remonte le couloir droit à allure modérée puis freine d'un coup en levant les yeux, ce qui ralentit son défenseur. Demande-lui d'appliquer le slow-to-fast en explosant soudain sur sa jambe d'appui pour déborder vers le cercle."
+    },
+    {
+      "mot": "hesitation",
+      "situation": "En attaque à l'aile gauche vers la ligne à 3 points, ton porteur place une courte hesitation en redressant le buste comme pour tirer. Dès que le défenseur lève les bras et fige ses pieds, ordonne au joueur de replonger en dribble."
+    },
+    {
+      "mot": "stutter step",
+      "situation": "Après un changement défensif, ton extérieur se retrouve face à un intérieur en tête de raquette. Demande-lui un stutter step avec deux petits appuis secs sans arrêter le dribble pour geler les hanches du grand et attaquer le côté ouvert."
+    },
+    {
+      "mot": "step-back",
+      "situation": "En fin de possession, ton attaquant pénètre fort à droite et oblige son défenseur à reculer en urgence vers la peinture. Crie-lui de planter son pied avant pour reculer en step-back derrière la ligne à 3 points en parfait équilibre."
+    },
+    {
+      "mot": "change-of-pace",
+      "situation": "Quand ton porteur court toujours à la même vitesse, le défenseur cale facilement ses glissements sur lui. Exige un vrai change-of-pace entre la montée calme et l'attaque sèche du premier dribble pour forcer le défenseur à croiser ses appuis."
+    },
+    {
+      "mot": "gather",
+      "situation": "Ton attaquant pénètre à l'aile droite et s'apprête à reculer pour un tir en pas arrière. Rappelle-lui de contrôler proprement son gather à deux mains sans décaler le pied d'arrêt, tout en jetant un coup d'œil pour geler l'aide."
+    }
+  ]
+}

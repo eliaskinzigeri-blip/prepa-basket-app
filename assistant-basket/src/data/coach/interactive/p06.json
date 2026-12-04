@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "En pace and space, tu veux occuper les couloirs avant la défense : le 2 et le 3 sprintent large le long des touches jusqu'aux coins, le 4 s'écarte à gauche et le 1 pousse la balle au centre pendant que le 5 suit pour installer un open post."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Alors que D1 à D5 reculent encore vers la peinture, fais courir le 5 en trailer dans l'axe central pour poser un drag screen en pleine course au 1. Le 1 contourne D1 pris de vitesse pendant que le 2, le 3 et le 4 étirent les trois côtés."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dans cette peinture vide, le 1 perce et attire D2 et D5 près du cercle. Demande-lui d'envoyer un kick-out tendu vers le 2 au coin droit pendant que le 5 glisse au panier et que le 3 et le 4 assurent le fill en remontant derrière l'arc."
+    },
+    {
+      "type": "role",
+      "texte": "Quand le 2 reçoit le kick-out au coin droit, D2 sprinte en close-out hors de contrôle. Demande au 2 de lire les appuis : si D2 reste court, tir en rythme ; s'il arrive lancé, attaque son pied avancé en dribble pendant que les quatre autres écartent le jeu."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 coupe vers le centre devant le 1 pendant sa pénétration. Il amène D2 directement sur la trajectoire du porteur et détruit tout l'avantage de l'open post. Depuis le banc, crie au 2 et au 3 de rester collés à leur coin."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe en pace and space : exige des couloirs larges dès la relance, exploite le drag screen du trailer, protège l'open post autour du porteur et enchaîne fill, kick-out et lecture propre de chaque close-out."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pace and space",
+      "situation": "Dès le rebond défensif capté, demande à tes joueurs d'appliquer le pace and space : les ailiers sprintent le long des touches jusqu'aux coins pendant que le meneur pousse au centre. Tu cherches un tir ouvert avant même que la défense adversaire ne soit replacée."
+    },
+    {
+      "mot": "open post",
+      "situation": "Place tes cinq joueurs au-delà de la ligne à trois points en open post, sans pivot planté au poste bas. Quand un extérieur déborde son défenseur depuis l'aile, il trouve un couloir dégagé jusqu'au cercle sans aucun grand déjà posté."
+    },
+    {
+      "mot": "trailer",
+      "situation": "Alors que tes ailiers sont déjà placés dans les coins et le meneur en tête de raquette, ton pivot remonte le terrain en deuxième vague en trailer dans l'axe. Fais-le enchaîner sans ralentir sur un écran porteur pour lancer immédiatement l'attaque."
+    },
+    {
+      "mot": "drag screen",
+      "situation": "La défense adverse recule en urgence vers sa peinture pendant la montée de balle. Demande à ton pivot qui suit le meneur de poser un drag screen en pleine course à neuf mètres, prenant de vitesse les défenseurs qui n'ont pas le temps de communiquer."
+    },
+    {
+      "mot": "fill",
+      "situation": "Un ailier vient de passer vers le sommet et de couper fort au panier, laissant son emplacement vide. Exige que le joueur du coin effectue un fill immédiat en remontant derrière l'arc pour maintenir l'équilibre et offrir une solution de passe."
+    },
+    {
+      "mot": "kick-out",
+      "situation": "Ton meneur attaque l'axe central dans une raquette vide et attire les aides défensives près du cercle. Apprends-lui à ne pas forcer contre deux grands et à envoyer un kick-out tendu vers un tireur posté derrière l'arc dans le coin."
+    },
+    {
+      "mot": "close-out",
+      "situation": "Un tireur reçoit la passe ressortie dans le coin alors que son défenseur sort en urgence depuis la raquette. Dès que ce défenseur arrive lancé en close-out hors de contrôle, demande à ton attaquant de lire ses appuis pour tirer court ou attaquer son pied avancé."
+    }
+  ]
+}

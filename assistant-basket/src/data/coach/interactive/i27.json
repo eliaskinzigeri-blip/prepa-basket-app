@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "En 2 contre 1, demande à 1 d'attaquer l'axe en middle runner pendant que 2 court large dans les wing lanes à droite et que 3 et 4 suivent derrière. Interdis à 2 de couper tôt vers le centre afin de forcer D1 à choisir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Exige que 1 dribble droit sur D1 jusqu'à le fixer : c'est commit the defender, pendant que 3 et 4 suivent en soutien. Dès que D1 s'engage sur le porteur, 2 coupe vers le cercle et 1 glisse une passe simple pour finir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En 3 contre 2, applique la même règle pendant que 4 arrive en soutien : 1 fixe D1 haut et sert 2 sur l'aile droite. Dès que D2 sort du bas pour bloquer 2, fais renvoyer vite à l'opposé vers 3 qui coupe au cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Après un blitz, ton groupe joue un 4 contre 3 avec 3 large à gauche. 1 fixe la raquette et ressort en kick-out vers 4 à l'aile droite. Dès que D2 sort sur 4, exige aussitôt l'extra-pass vers 2 seul dans le coin."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 3 et 4 gardent leurs repères pendant que 1 fixe l'axe. Dans les wing lanes, exige que 2 reste collé à la ligne de touche le plus longtemps possible pour empêcher D2 de couvrir deux joueurs."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 resserre son couloir vers le centre pendant que 1 attaque et que 3 et 4 tiennent le côté gauche et le sommet. Trop proche de la raquette, 2 permet à D2 de contrôler deux joueurs seul. Depuis le banc, crie : touche !"
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : fais courir large dans les wing lanes avec 3 et 4 écartés et laisse le middle runner 1 fixer avant la passe (commit the defender). En 4 contre 3 après blitz, punis vite par kick-out puis extra-pass au coin."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "commit the defender",
+      "situation": "En 2 contre 1 ou 3 contre 2, ton porteur 1 a tendance à passer trop tôt depuis le milieu du terrain. Exige qu'il attaque droit sur D1 jusqu'à l'obliger à s'engager sur lui avant de lâcher la balle."
+    },
+    {
+      "mot": "middle runner",
+      "situation": "Sur jeu rapide en avantage numérique, place 1 plein axe entre les deux couloirs latéraux. Cette position centrale lui offre deux angles de passe égaux et oblige le défenseur haut à choisir un côté."
+    },
+    {
+      "mot": "wing lanes",
+      "situation": "Tes ailiers en transition s'arrêtent souvent trop près de la raquette et permettent à un seul défenseur de bloquer deux attaquants. Ordonne-leur de sprinter collés aux lignes de touche jusqu'à l'arc."
+    },
+    {
+      "mot": "kick-out",
+      "situation": "En 4 contre 3, ton porteur 1 fixe la raquette face à la rotation défensive. Demande-lui de ressortir rapidement la balle vers un extérieur ouvert à trois points dès qu'un défenseur bas ferme le cercle."
+    },
+    {
+      "mot": "extra-pass",
+      "situation": "Après un premier kick-out vers 4 sur l'aile droite en 4 contre 3, D2 sprinte déjà pour contester le tir. Exige que 4 enchaîne sans hésiter vers 2 resté grand ouvert dans le coin."
+    },
+    {
+      "mot": "blitz",
+      "situation": "Deux défenseurs adverses sautent ensemble sur ton porteur à la sortie d'un écran haut. Apprends à ton équipe à trouver rapidement le relais libre pour exploiter le 4 contre 3 qui s'ouvre derrière."
+    }
+  ]
+}

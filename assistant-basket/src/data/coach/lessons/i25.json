@@ -1,0 +1,137 @@
+{
+  "id": "i25",
+  "level": "intermediaire",
+  "theme": "Situations",
+  "title": "Diriger le jeu après temps mort (ATO)",
+  "resume": "Tu apprends à ton équipe à exécuter avec précision un système dessiné pendant un temps mort, en passant de l'option A aux options de secours selon la défense adverse.",
+  "objectif_equipe": "L'équipe s'aligne rapidement dans la formation annoncée, identifie la défense avant le coup de sifflet et enchaîne avec timing entre l'option A, le glissement du poseur (slip), la remise-et-va et le tir direct sous trois secondes.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un système après temps mort (ATO) te permet de transformer une remise en jeu en une occasion de tir préparée, adaptée au score, au chronomètre et à la défense adverse. En fin de match, notamment dans les deux dernières minutes du quatrième quart-temps, ces possessions pèsent lourd : en règles FIBA, tu peux même demander à avancer la remise en jeu en zone avant après temps mort, avec quatorze secondes maximum à l'horloge des tirs. Ton objectif n'est pas de dessiner un exploit individuel, mais d'organiser les cinq joueurs autour d'une option principale claire et d'une sortie de secours immédiate. Quand l'équipe connaît sa formation, son timing et sa lecture collective, elle garde son calme sous pression et trouve un tir propre."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Pendant le temps mort, tu poses d'abord le cadre : le temps restant, l'horloge des tirs, la formation de départ (Box en carré ou Horns aux coudes) et deux lectures maximum, jamais une encyclopédie. Tu attribues un rôle précis aux cinq joueurs : le remettant, la première option, le poseur d'écran, le leurre qui étire l'aide et le joueur en sécurité pour l'équilibre défensif. Avant de renvoyer le cinq sur le terrain, tu fais répéter à voix haute qui pose l'écran et quelle est l'option B si le shooteur est verrouillé. Tu entraînes ensuite l'équipe à s'aligner en moins de cinq secondes pour repérer la défense avant le coup de sifflet."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Dès le retour sur le parquet, vérifie si tes joueurs reconnaissent le dispositif adverse avant l'engagement : homme à homme, changement systématique sur les écrans ou zone 2-3. Observe ensuite l'alignement : si les quatre joueurs ne sont pas à leurs repères exacts ou si un coupeur démarre avant que tout le monde soit fixe, le système perd son rythme. Au déclenchement, regarde les joueurs sans ballon, notamment le leurre : s'il trottine, son défenseur reste dans la raquette et ferme l'option A. Enfin, surveille la bascule vers l'option B : quand deux défenseurs sautent sur le tireur, le poseur doit glisser aussitôt vers le cercle et le remettant couper en remise-et-va."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes joueurs qu'un ATO est une pièce de théâtre chronométrée où chacun prépare la réussite de l'équipe, même sans toucher le ballon. Utilise une règle simple : « Regardez la défense avant le sifflet, attendez que les cinq soient en place, puis lancez à cent pour cent. » Insiste sur le rôle du leurre en montrant qu'une course molle ruine l'espace du coéquipier. Donne-leur deux repères clairs sur le terrain : « Si on ferme le tireur à deux, le poseur plonge au cercle ; s'il reste moins de trois secondes, on tire dès la réception sans dribbler. » Cette clarté supprime la panique des fins de match."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Formation Box après temps mort : 3 remet en jeu en touche avec le ballon, 1 et 5 sont aux deux coudes, 2 et 4 aux deux blocs bas.",
+      "defense": "D1 à D5 s'alignent en homme à homme autour de la raquette ; D3 gêne la ligne de passe de 3 tandis que D2 et D5 restent prêts à communiquer sur l'écran.",
+      "regard_du_coach": "Vérifie que les cinq joueurs attendent d'être tous immobiles aux repères et que le meneur annonce à voix haute le type de défense avant le coup de sifflet."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 monte au sommet recevoir la passe de 3 et fixe le haut ; 5 descend poser un écran non-porteur pour 2 au bloc droit (option A vers l'aile droite), pendant que 4 s'écarte au coin gauche.",
+      "defense": "D1 cadre le porteur 1 au sommet ; D2 tente de contourner l'écran et D5 sort fort à l'aile droite pour verrouiller le tir de 2.",
+      "regard_du_coach": "Assure-toi que 2 attend l'écran de 5 avant de couper et que 4 reste bien dans le coin gauche pour empêcher D4 d'aider dans la raquette."
+    },
+    {
+      "temps": "3",
+      "attaque": "Voyant D2 et D5 sauter à deux sur 2, 5 coupe tôt son écran et glisse vers le cercle (option B en slip) ; 3 entre en jeu à l'opposé et 1 envoie la passe intérieure à 5.",
+      "defense": "D2 et D5 sont pris au large par la course engagée de 2 ; D4 hésite à fermer la raquette de peur d'ouvrir le coin à 4.",
+      "regard_du_coach": "Observe la vitesse de réaction de 5 au moment où la défense verrouille 2, et la lucidité de 1 qui renonce à forcer l'option A."
+    },
+    {
+      "temps": "4",
+      "attaque": "Variante si 2 reçoit à l'aile : 1 qui vient de passer coupe immédiatement vers le cercle en remise-et-va pendant que 4 et 5 tiennent les deux coudes en Horns.",
+      "defense": "D1 fixe le ballon dans les mains de 2 et perd du regard le coupeur 1 dans son dos.",
+      "regard_du_coach": "Vérifie que 2 garde les yeux sur l'axe ballon-panier dès la réception pour récompenser la coupe de 1 ou tirer immédiatement s'il reste moins de trois secondes."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1, tu verifies le placement des quatre coéquipiers avant le coup de sifflet et tu annonces la défense adverse. Tu assures la première réception propre et tu choisis calmement entre l'option A, le glissement au cercle et la sécurité.",
+    "arriere": "En n°2, tu es souvent la première option de tir ou le leurre prioritaire. Tu attends que tes coéquipiers soient en place avant de sprinter à pleine vitesse, et tu attires deux défenseurs au large sans forcer si l'option A est fermée.",
+    "ailier": "En n°3, tu assures souvent la remise en jeu en moins de cinq secondes puis tu enchaînes vers le coin court ou en remise-et-va. Tu restes prêt à tirer sans dribbler si le chrono passe sous les trois secondes.",
+    "ailier_fort": "En n°4, tu occupes un coude ou le coin opposé pour étirer l'aide défensive hors de la raquette. Tu tiens l'espacement ou tu poses un deuxième écran décalé en restant prêt pour le rebond offensif ou le repli.",
+    "pivot": "En n°5, tu poses un écran solide pour libérer le shooteur et tu lis immédiatement la défense sur ta sortie. Si deux défenseurs verrouillent le tireur ou changent fort, tu glisses aussitôt vers le cercle mains prêtes."
+  },
+  "points_observation": [
+    "L'équipe reconnaît la défense (homme à homme, changement, zone) avant la mise en jeu.",
+    "Les cinq joueurs rejoignent la formation annoncée sans hésitation et attendent que tous soient prêts.",
+    "La remise en jeu est déclenchée en moins de quatre secondes avec une passe sûre.",
+    "Les joueurs sans ballon, notamment les leurres, courent à pleine vitesse pour déplacer les aides.",
+    "L'option B (slip du poseur ou remise-et-va) est déclenchée dès que l'option A est fermée.",
+    "Sous trois secondes à l'horloge, le receveur déclenche un tir direct sans poser de dribble inutile."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un joueur démarre sa coupe avant que la formation soit en place.",
+      "cause": "Précipitation liée à la pression du score et manque d'un signal clair de départ.",
+      "correction_coach": "Fige l'exercice au sifflet et impose une règle visuelle : personne ne bouge tant que les cinq pieds ne sont pas sur les repères et que le passeur n'a pas levé le ballon."
+    },
+    {
+      "erreur": "Le leurre trottine sur sa course à l'opposé.",
+      "cause": "Le joueur pense qu'il ne va pas recevoir le ballon et économise son effort.",
+      "correction_coach": "Arrête l'action pour montrer à l'équipe que son défenseur est resté dans la raquette et valorise autant une course de leurre à cent pour cent qu'un panier marqué."
+    },
+    {
+      "erreur": "Le porteur force la passe vers l'option A malgré deux défenseurs sur le shooteur.",
+      "cause": "Les joueurs appliquent le dessin du tableau noir comme un rail rigide au lieu de lire la défense.",
+      "correction_coach": "Répète l'option B dès le tableau noir et récompense le poseur qui glisse au cercle ou le remettant qui coupe librement."
+    },
+    {
+      "erreur": "Le tireur pose un dribble alors qu'il reste moins de trois secondes au chrono.",
+      "cause": "Mauvaise conscience du temps restant ou habitude automatique de dribbler à la réception.",
+      "correction_coach": "Annonce à voix haute le décompte « 3, 2, 1 ! » pendant les répétitions et demande des appuis déjà orientés vers le cercle avant même de recevoir la balle."
+    }
+  ],
+  "retenir": [
+    "Identifie toujours la défense adverse avant le coup de sifflet de l'arbitre.",
+    "Annonce sur le banc l'option A et l'option B, jamais un seul trajet figé.",
+    "Un leurre à cent pour cent libère le coéquipier autant qu'un bon écran.",
+    "Si le shooteur est verrouillé à deux, le poseur glisse immédiatement vers le cercle.",
+    "Sous trois secondes restantes, vise un tir direct dès la réception sans dribbler."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'un temps mort offensif à 1 minute 20 de la fin du 4e quart-temps, tu obtiens une remise en jeu en zone arrière. Que dois-tu vérifier en priorité dans ton organisation ?",
+      "options": [
+        "Si tu choisis d'avancer la remise en jeu en zone avant, l'horloge des tirs passe à 14 secondes maximum et chacun doit connaître son repère avant d'entrer.",
+        "Le chrono de possession repart automatiquement à 24 secondes dès que l'arbitre avance la remise en jeu.",
+        "Il faut dessiner quatre options différentes sur le tableau pour occuper les cinq joueurs.",
+        "Le remettant doit toujours rester hors des limites après sa passe pour éviter une perte de balle."
+      ],
+      "bonne": 0,
+      "explication": "En règles FIBA dans les deux dernières minutes du 4e quart-temps, avancer la remise en jeu en zone avant réduit l'horloge des tirs à 14 secondes maximum (si elle était à 14 s ou plus). Le coach doit donc calibrer un système court avec option A et option B claires."
+    },
+    {
+      "question": "Sur ton ATO en Box, les deux défenseurs sautent sur ton arrière à la sortie d'écran pour interdire la réception à l'aile. Quel ajustement collectif veux-tu voir immédiatement ?",
+      "options": [
+        "Ton arrière insiste pour demander la balle au contact pendant cinq secondes.",
+        "Le poseur d'écran interrompt l'écran et glisse aussitôt vers le cercle en slip pour recevoir la passe.",
+        "Les quatre autres joueurs montent tous derrière la ligne des trois points.",
+        "Le meneur recule en zone arrière pour recommencer le système."
+      ],
+      "bonne": 1,
+      "explication": "Lorsque deux défenseurs verrouillent le shooteur sur l'option A, le poseur n'a plus d'opposant entre lui et l'anneau : il doit glisser tôt (slip) vers le cercle pour punir la sortie agressive."
+    },
+    {
+      "question": "Pourquoi dois-tu reprendre immédiatement un joueur qui court mollement dans son rôle de leurre pendant un ATO ?",
+      "options": [
+        "Parce que l'arbitre peut siffler une faute technique pour manque d'engagement.",
+        "Parce que son défenseur n'est pas attiré hors de la raquette et vient fermer la vraie option offensive.",
+        "Parce que le chrono des 5 secondes de remise en jeu s'arrête seulement quand le leurre court.",
+        "Parce que le leurre doit obligatoirement prendre le premier tir."
+      ],
+      "bonne": 1,
+      "explication": "Un leurre crédible oblige son défenseur à le suivre au large. S'il trottine, son défenseur reste en aide dans la raquette et bloque l'option principale ou le slip."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de remises en jeu après temps mort exécutées sans violation des 5 secondes ni perte de balle sur l'entrée.",
+    "Taux d'ATO aboutissant à un tir ouvert (option A, slip ou remise-et-va) dans le temps imparti à l'horloge.",
+    "Capacité de l'équipe à prendre un tir avant la sirène lorsque la remise en jeu se fait avec 3 secondes ou moins."
+  ],
+  "duree_presentation_min": 10
+}

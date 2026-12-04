@@ -1,0 +1,257 @@
+[
+  {
+    "id": "p08-e1",
+    "lesson_id": "p08",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Couche 1 : Pass & Cut et fill and replace sur 5 spots",
+    "resume": "Cinq joueurs placés derrière l'arc répètent la passe suivie de la coupe au cercle et du glissement synchronisé vers les spots vides.",
+    "duree_min": 8,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec cinq plots placés en 5-out : sommet, deux ailes et deux coins. Un groupe de cinq joueurs occupe les cinq plots avec un ballon au sommet ; les autres joueurs attendent en ligne derrière les deux coins ou le sommet pour relever après quatre actions. Au signal, les joueurs enchaînent passes au périmètre, coupes franches au cercle du passeur et glissements le long de l'arc pour remplir le spot libre. Tu te places derrière la ligne de fond et tu annonces « passe au coupeur » quand tu veux voir la finition au cercle.",
+    "deroulement": [
+      {"etape": "Mise en place de la mécanique", "duree_min": 2, "description": "Montre au ralenti la règle : celui qui passe touche la raquette sous le cercle, ses voisins glissent vers le spot libéré."},
+      {"etape": "Enchaînement continu à zéro dribble", "duree_min": 3, "description": "L'équipe réalise quatre passes-et-coupes d'affilée avant une passe au coupeur et un tir près du panier."},
+      {"etape": "Lecture avec annonce du coach", "duree_min": 3, "description": "À ton signal « finition ! », le porteur sert le coupeur dans la raquette ou renverse vers le coin monté en fill."}
+    ],
+    "consignes_coach": [
+      "Dès que tu lâches la balle, coupe droit au cercle en montrant les deux mains.",
+      "Les trois autres : glissez tout de suite vers le spot libre le long de l'arc.",
+      "Si la passe n'arrive pas au cercle, ne stationne pas : sors vers le coin opposé.",
+      "Aucune passe téléphonée : regardez le coupeur puis le partenaire qui remonte."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les cinq plots sont occupés ou en cours de remplissage sans pause sur 8 séquences sur 10.",
+      "Aucun passeur ne reste immobile à l'endroit d'où il vient de passer.",
+      "Le coupeur sort systématiquement de la raquette en moins de 2 secondes s'il n'est pas servi."
+    ],
+    "erreurs_frequentes": [
+      "Regarder sa passe au lieu de partir tout de suite en coupe.",
+      "Deux joueurs courent vers le même spot au moment du fill and replace.",
+      "Ralentir sous le panier et bloquer la coupe du partenaire suivant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à quatre en 4-out (sommet, deux ailes, un coin) en gardant le même circuit de coupe et glissement.",
+      "plus_de_joueurs": "Fais deux groupes qui alternent toutes les 4 passes sur le même demi-terrain, ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Annonce à voix haute quel joueur glisse vers quel spot pendant les quatre premières passes.",
+    "variante_plus_difficile": "Ajoute deux défenseurs semi-actifs dans la raquette pour forcer le coupeur à passer devant ou derrière eux.",
+    "progression": "L'exercice suivant ajoute la couche 3 (dribble-at) face à une vraie opposition défensive."
+  },
+  {
+    "id": "p08-e2",
+    "lesson_id": "p08",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Couche 3 : punir la surpression par le dribble-at en 3c3",
+    "resume": "En 3c3 sur un côté de terrain, les défenseurs ferment la ligne de passe et le porteur déclenche un dribble-at pour lancer la coupe dans le dos.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois plots au sommet, à l'aile droite et dans le coin droit. Trois attaquants occupent ces trois postes face à trois défenseurs qui jouent la ligne de passe fermée sur l'aile. Les autres trios attendent derrière le sommet. Le jeu démarre ballon au sommet : si le défenseur sur l'aile ferme la passe, le porteur pousse un dribble-at vers l'aile et déclenche aussitôt la coupe dans le dos de l'ailier, pendant que le coin remonte en fill. Rotation des équipes toutes les trois actions.",
+    "deroulement": [
+      {"etape": "Démonstration du signal dribble-at", "duree_min": 2, "description": "Montre le pied d'appui planté vers l'extérieur puis la coupe sèche dans le dos du défenseur."},
+      {"etape": "Série sur défense qui ferme la passe", "duree_min": 4, "description": "D2 conteste la ligne de passe : l'attaque doit sanctionner par dribble-at et passe à terre ou tir ouvert au fill."},
+      {"etape": "Série avec défense libre", "duree_min": 4, "description": "D2 choisit de fermer la passe (dribble-at) ou de reculer (passe simple puis coupe au cercle)."}
+    ],
+    "consignes_coach": [
+      "Dès que le porteur dribble vers toi, n'attends pas : plante un appui et plonge dans le dos !",
+      "Porteur : dribble droit vers l'épaule du partenaire pour attirer le regard de son défenseur.",
+      "Coin : remonte en fill à l'aile dès que le partenaire plonge vers le cercle.",
+      "Défenseurs : variez entre contestation haute et recul pour tester la lecture."
+    ],
+    "regles_et_score": "Chaque trio joue 4 possessions de 10 secondes maximum. Panier marqué directement après coupe backdoor sur dribble-at : 3 points. Panier après Pass & Cut ou tir ouvert sur le fill : 2 points. Dribble-at qui se termine par un main-à-main bloqué faute de coupe : 0 point et perte de balle. Stop défensif : 1 point. Le trio au meilleur total gagne la manche.",
+    "criteres_reussite": [
+      "La coupe backdoor part dès le premier dribble vers l'aile dans au moins 7 actions sur 10.",
+      "La passe à rebond ou tendue arrive dans la course du coupeur sans perte de balle.",
+      "Si le défenseur recule au lieu de fermer, l'attaque passe en couche 1 (Pass & Cut)."
+    ],
+    "erreurs_frequentes": [
+      "Reculer au coin lorsque le porteur dribble vers l'aile.",
+      "Attendre deux secondes à l'aile pour un main-à-main figé.",
+      "Couper devant le défenseur au lieu de plonger dans son dos."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 entre le sommet et l'aile droite, sans joueur dans le coin.",
+      "plus_de_joueurs": "Ouvre un second atelier 3c3 sur l'autre aile ou fais tourner quatre trios sur les deux demi-terrains."
+    },
+    "variante_plus_facile": "Oblige D2 à garder une main sur la ligne de passe jusqu'à l'arrivée du dribble-at pour faciliter la lecture.",
+    "variante_plus_difficile": "Autorise D3 côté coin à venir fermer la raquette sur le backdoor pour obliger la passe ressortie vers le fill.",
+    "progression": "L'exercice suivant intègre la couche 2 avec le Laker cut autour d'un intérieur au poste bas."
+  },
+  {
+    "id": "p08-e3",
+    "lesson_id": "p08",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Couche 2 : Laker cut après passe au poste bas en 4c3 puis 4c4",
+    "resume": "Quatre joueurs travaillent l'enchaînement passe au poste bas, Laker cut serré devant ou derrière le défenseur et replacement extérieur.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place trois extérieurs (sommet, aile droite, aile gauche) et un pivot au poste bas droit, face à trois puis quatre défenseurs. Un autre groupe attend derrière la ligne médiane. Le ballon part du sommet vers l'aile droite, qui fixe puis passe au 5 au poste bas. Aussitôt après sa passe, le joueur de l'aile déclenche un Laker cut serré autour du pivot vers le cercle, pendant que les deux autres extérieurs glissent pour ouvrir des angles de ressortie. Tu observes depuis le prolongement de la ligne de fond.",
+    "deroulement": [
+      {"etape": "Apprentissage du Laker cut en 4c2", "duree_min": 3, "description": "Montre le timing de coupe côté ballon (devant le pivot) et côté ligne de fond (derrière le pivot) selon le placement de D2."},
+      {"etape": "Situation en 4c3 puis 4c4", "duree_min": 6, "description": "Les défenseurs contestent la coupe et aident sur le 5 : le pivot choisit entre servir le Laker cut, jouer son 1c1 ou renverser."},
+      {"etape": "Correction des espaces", "duree_min": 3, "description": "Arrête deux actions pour ajuster le replacement du sommet et de l'aile opposée."}
+    ],
+    "consignes_coach": [
+      "Passe au poste bas, puis coupe épaule contre épaule avec ton pivot : jamais à 2 mètres !",
+      "Lis D2 : s'il passe au-dessus, plonge ligne de fond ; s'il suit derrière, coupe devant lui.",
+      "Extérieurs côté opposé : glissez vers l'aile et le coin pour garder deux lignes de passe au pivot.",
+      "Pivot : protège la balle haute et lis d'abord le coupeur avant d'attaquer le cercle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Chaque passe au poste bas déclenche immédiatement un Laker cut sans arrêt du passeur.",
+      "La coupe frôle l'épaule du pivot pour utiliser son écran naturel sur D2.",
+      "Les deux extérieurs sans ballon offrent deux angles clairs en sortie de poste."
+    ],
+    "erreurs_frequentes": [
+      "Passer au poste bas et rester immobile à l'aile en regardant le pivot jouer.",
+      "Couper trop loin du pivot et laisser D2 passer entre les deux attaquants.",
+      "Le pivot dribble tout de suite dos au panier sans voir la coupe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec sommet, aile droite et poste bas droit.",
+      "plus_de_joueurs": "Organise deux ateliers sur les deux demi-terrains ou trois équipes de quatre qui tournent toutes les deux actions."
+    },
+    "variante_plus_facile": "Le défenseur du passeur s'arrête une demi-seconde après la passe au poste pour laisser la lecture du Laker cut s'installer.",
+    "variante_plus_difficile": "Ajoute un défenseur côté faible autorisé à prendre à deux le poste bas dès le premier dribble du pivot.",
+    "progression": "L'exercice suivant travaille la couche 4 (circle movement) lors des pénétrations extérieures."
+  },
+  {
+    "id": "p08-e4",
+    "lesson_id": "p08",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "Couche 4 : circle movement sur pénétration en 4c4",
+    "resume": "En 4c4 derrière l'arc, toute pénétration dans la raquette déclenche une rotation collective en cercle pour ouvrir la passe à 3 points.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec quatre plots derrière l'arc : sommet, deux ailes et un coin, face à quatre défenseurs. Une troisième équipe de quatre attend sur le côté et entre après chaque panier ou stop. Le ballon circule par couche 1 (Pass & Cut), puis dès qu'un porteur pénètre vers la raquette, les trois non-porteurs doivent tourner ensemble dans le sens de la pénétration (circle movement) : le coin monte en lift, le sommet glisse vers l'aile opposée. Tu te places au sommet pour vérifier la synchronisation.",
+    "deroulement": [
+      {"etape": "Démonstration de la rotation en cercle", "duree_min": 2, "description": "Montre comment le joueur devant le dribbleur s'écarte en lift pendant que le côté opposé tourne dans le même sens."},
+      {"etape": "Manche 1 : déclenchement clair", "duree_min": 5, "description": "Chaque équipe joue avec l'obligation de déclencher au moins une pénétration avec circle movement avant le tir."},
+      {"etape": "Manche 2 : enchaînement couches 1, 3 et 4", "duree_min": 5, "description": "Les équipes combinent librement Pass & Cut, dribble-at et circle movement jusqu'au tir ouvert."}
+    ],
+    "consignes_coach": [
+      "Dès que ton partenaire entre dans la raquette, tout le monde tourne dans le même sens !",
+      "Si le porteur dribble vers ton côté, monte en lift sur l'arc pour être dans ses yeux.",
+      "Arrête-toi fléchi à la réception de la ressortie : tir en rythme ou nouvelle pénétration.",
+      "Ne restez jamais deux sur le même couloir : gardez vos distances autour de l'arc."
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier au cercle ou tir ouvert à 3 points après un circle movement visible des trois non-porteurs : 3 points (ou 4 si à 3 points). Panier après simple isolation sans mouvement des partenaires : 1 point seulement. Tir pris alors qu'un partenaire est resté statique caché derrière un défenseur : 0 point. Stop défensif : 1 point. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Les trois non-porteurs tournent ensemble dans le bon sens sur au moins 7 pénétrations sur 10.",
+      "Le porteur trouve une fenêtre de passe propre à l'aile ou au sommet dès que l'aide ferme.",
+      "Le receveur du lift arrive appuis équilibrés pour tirer sans hésitation."
+    ],
+    "erreurs_frequentes": [
+      "Un joueur reste planté dans le coin devant le dribbleur au lieu de monter en lift.",
+      "Deux joueurs tournent en sens inverse et se croisent au même endroit.",
+      "Le porteur pénètre tête baissée et force son tir malgré deux aides."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec trois plots (sommet, aile, coin) pour garder la règle du lift devant le dribbleur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions ou utilise deux demi-terrains."
+    },
+    "variante_plus_facile": "Annonce le sens de rotation (« tourne à droite ! », « tourne à gauche ! ») dès l'amorce de la pénétration.",
+    "variante_plus_difficile": "Limite chaque joueur à deux dribbles par séquence pour obliger le ballon à voyager vite entre deux rotations.",
+    "progression": "L'exercice suivant réunit les cinq joueurs en 5c5 pour combiner les quatre couches sans temps mort."
+  },
+  {
+    "id": "p08-e5",
+    "lesson_id": "p08",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 Read & React : enchaîner les 4 couches sans dribble statique",
+    "resume": "En 5c5 sur demi-terrain, les cinq joueurs combinent Pass & Cut, Laker cut, dribble-at et circle movement avec interdiction de dribbler sur place.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des plots de repère aux cinq postes derrière l'arc et une équipe ou des remplaçants qui entrent toutes les deux possessions. La défense joue en individuel très active sur les lignes de passe afin de provoquer naturellement les lectures : si elle flotte, passe et coupe ; si elle ferme la ligne, dribble-at ; si le ballon entre au poste, Laker cut ; si un porteur perce, circle movement. Tu arbitres depuis le sommet en sanctionnant les dribbles statiques sur place.",
+    "deroulement": [
+      {"etape": "Rappel des 4 couches", "duree_min": 2, "description": "Fais nommer par les joueurs le réflexe attendu pour chacune des quatre couches."},
+      {"etape": "Manche 1 : interdiction du dribble d'attente", "duree_min": 5, "description": "Tout dribble qui ne sert ni un dribble-at ni une attaque franche du cercle annule la possession."},
+      {"etape": "Pause et régulation", "duree_min": 2, "description": "Corrige une erreur d'espacement ou une hésitation sur dribble-at observée en manche 1."},
+      {"etape": "Manche 2 : enchaînement libre", "duree_min": 5, "description": "Les équipes enchaînent les couches à plein rythme avec une possession de 16 secondes."}
+    ],
+    "consignes_coach": [
+      "Ne dribble jamais sur place : attaque le cercle, fais un dribble-at ou passe !",
+      "Si tu passes au périmètre, coupe tout de suite ; si tu passes au poste, Laker cut serré.",
+      "Dès qu'un partenaire perce, tournez en cercle pour ouvrir les tirs à 3 points.",
+      "Parlez pour prévenir les croisements et montrer les cibles de passe."
+    ],
+    "regles_et_score": "Possession de 16 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus thème : +1 point pour un panier marqué directement sur Pass & Cut, Laker cut ou backdoor sur dribble-at ; +1 point pour un tir ouvert à 3 points après circle movement. Malus : -1 point et perte de balle en cas de dribble statique ou si un passeur reste figé deux secondes après sa passe. La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "Moins de deux dribbles statiques ou oublis de coupe après passe par manche.",
+      "Au moins trois des quatre couches sont utilisées efficacement au cours de la manche.",
+      "Les cinq joueurs restent connectés et actifs sans ballon sur chaque possession."
+    ],
+    "erreurs_frequentes": [
+      "Hésiter à la réception puis dribbler sur place en attendant un coéquipier.",
+      "Oublier le Laker cut après avoir servi un partenaire près du bloc.",
+      "Couper vers la raquette alors qu'un partenaire est déjà en pleine pénétration."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les quatre spots extérieurs en gardant exactement les couches 1, 3 et 4 (et passe au poste si un joueur plonge).",
+      "plus_de_joueurs": "Organise trois équipes de cinq qui tournent toutes les deux possessions ou fais des changements réguliers aux ailes."
+    },
+    "variante_plus_facile": "Autorise un joueur fixe dans le coin opposé qui n'entre pas dans le cercle, et concentre-toi sur les couches 1 et 3.",
+    "variante_plus_difficile": "Exige au moins trois réactions collectives réussies (coupes ou rotations) avant de pouvoir prendre un tir extérieur.",
+    "progression": "Le dernier exercice place le Read & React en match 5c5 tout terrain face à différentes pressions défensives."
+  },
+  {
+    "id": "p08-e6",
+    "lesson_id": "p08",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : tout le collectif en Read & React",
+    "resume": "Match 5c5 tout terrain où les équipes enchaînent transition en 5-out puis attaques par couches Read & React avec points bonus.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les 2 à 3 minutes. Après chaque rebond ou panier, l'équipe remonte en courant large vers les cinq spots du 5-out et lance aussitôt les réactions Read & React sans que tu aies à annoncer de système. Un adjoint ou un remplaçant note les paniers marqués sur les différentes couches au tableau. Tu régules la fluidité des coupes et la discipline du repli défensif.",
+    "deroulement": [
+      {"etape": "Briefing du barème", "duree_min": 2, "description": "Rappelle le passage rapide de la transition au jeu par couches et explique le système de bonus."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match continu tout terrain : les défenses peuvent alterner pression sur lignes de passe et aide dans la raquette."},
+      {"etape": "Ajustement mi-temps", "duree_min": 3, "description": "Identifie quelle couche a le mieux fonctionné et laquelle a été oubliée (souvent le dribble-at ou le circle movement)."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les équipes ajustent leurs réactions collectives sans temps mort pendant 6 minutes intenses."},
+      {"etape": "Bilan collectif", "duree_min": 3, "description": "Fais le bilan des points bonus et des paniers créés par les déplacements sans ballon."}
+    ],
+    "consignes_coach": [
+      "Aucun système annoncé : c'est le ballon qui commande vos quatre déplacements !",
+      "Défense colle l'aile ? Dribble-at et backdoor tout de suite.",
+      "Passe au poste ? Laker cut serré sans attendre.",
+      "Tir pris ? Un joueur au rebond, les autres assurent le repli."
+    ],
+    "regles_et_score": "Match 5c5 en deux mi-temps de 6 minutes avec possession de 20 secondes. Paniers comptés normalement (2 points ou 3 points). Bonus thème : +1 point pour chaque panier marqué directement sur Pass & Cut, Laker cut ou backdoor après dribble-at ; +1 point pour un tir ouvert à 3 points issu d'un circle movement propre ; +1 point si l'équipe enchaîne deux réactions de couches complètes sans aucun joueur immobile sur la possession. Malus : -1 point si un passeur reste figé deux secondes après sa passe. L'équipe au score le plus élevé gagne.",
+    "criteres_reussite": [
+      "Aucun temps mort ou hésitation prolongée à la mise en place sur demi-terrain.",
+      "Au moins 5 paniers ou tirs ouverts proviennent directement d'une coupe sans ballon ou d'un circle movement.",
+      "Tous les joueurs appliquent les mêmes règles quel que soit leur poste de départ."
+    ],
+    "erreurs_frequentes": [
+      "Revenir à des isolations individuelles en fin de possession au lieu de faire vivre les couches.",
+      "Oublier de remplir les spots libérés après une coupe au cercle.",
+      "Subir des contre-attaques après une passe risquée dans la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout terrain en gardant les couches 1, 3 et 4 avec les mêmes bonus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les 3 minutes pendant que l'équipe en attente arbitre les bonus des couches."
+    },
+    "variante_plus_facile": "Concentre le barème uniquement sur la couche 1 (Pass & Cut) et la couche 3 (dribble-at) pour ancrer ces deux réflexes.",
+    "variante_plus_difficile": "Impose que chaque attaque sur demi-terrain comporte au moins une passe ou une coupe avant toute tentative de tir.",
+    "progression": "Après cette attaque par réactions libres, la leçon suivante aborde une combinaison tactique ciblée à trois joueurs : le Spain pick and roll."
+  }
+]

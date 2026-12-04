@@ -1,0 +1,255 @@
+[
+  {
+    "id": "p24-e1",
+    "lesson_id": "p24",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Main-à-main, freinage et lecture du jeu à deux",
+    "resume": "Les joueurs enchaînent par paires un main-à-main en contrôle et un écran porteur avec temps de freinage avant de tirer ou servir le rouleur.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers identiques à droite et à gauche. Dans chaque atelier, un joueur part avec le ballon au sommet et un partenaire se place au coude. Les autres attendent en deux colonnes derrière la ligne médiane. L'arrière passe au coude, vient chercher le main-à-main en contrôlant sa course, puis enchaîne un écran porteur avec le même partenaire. Tu te tiens sous le cercle et lèves un bras ou deux bras au moment de l'écran pour dicter la sortie : tir à trois points ou pénétration plus passe au rouleur.",
+    "deroulement": [
+      {"etape": "Main-à-main au ralenti", "duree_min": 3, "description": "Cinq passages de chaque côté pour maîtriser la remise main-à-main épaule contre épaule et le contrôle des appuis sans marcher."},
+      {"etape": "Règle « freine, lis, punis »", "duree_min": 4, "description": "Après le main-à-main, le poseur replace un écran : le porteur freine nettement à l'épaule du poseur pour lire ton signal visuel avant d'accélérer."},
+      {"etape": "Alternance des deux rôles", "duree_min": 3, "description": "Les joueurs inversent leurs rôles à chaque passage pour que tous apprennent à recevoir et à poser le jeu à deux."}
+    ],
+    "consignes_coach": [
+      "Contrôle ta vitesse à l'approche du main-à-main : pas de course folle.",
+      "Marque un vrai temps d'arrêt-freinage sur l'écran en gardant les yeux sur moi.",
+      "Si je lève un bras : arrête-toi derrière l'arc et tire en rythme.",
+      "Si je lève deux bras : attaque fort vers le cercle et sers le rouleur dans sa course."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Aucun marcher lors des remises main-à-main sur 10 passages.",
+      "Le temps de freinage avant accélération est visible sur au moins 8 passages sur 10.",
+      "La passe au rouleur est délivrée devant lui sans ralentir sa course."
+    ],
+    "erreurs_frequentes": [
+      "Sprinter autour de l'écran sans marquer le temps de lecture.",
+      "S'éloigner trop du poseur lors du main-à-main, laissant de l'espace à un défenseur.",
+      "Téléphoner la passe au poseur avec un geste trop large."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille sur un seul côté avec quatre ou six joueurs en rotation continue.",
+      "plus_de_joueurs": "Ajoute un atelier dans l'axe ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Supprime le main-à-main au début et travaille uniquement l'écran porteur avec freinage.",
+    "variante_plus_difficile": "Place un défenseur passif avec un plot mobile pour forcer le porteur à garder la balle protégée pendant le main-à-main.",
+    "progression": "L'exercice suivant oppose ce duo à deux vrais défenseurs qui choisissent leur couverture."
+  },
+  {
+    "id": "p24-e2",
+    "lesson_id": "p24",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 jeu à deux : lire dessous, dessus ou sortie haute",
+    "resume": "En 2c2 en tête de raquette, l'arrière-meneur et l'intérieur jouent un main-à-main ou écran porteur face à trois couvertures défensives variées.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille en tête de raquette sur un demi-terrain avec deux attaquants (arrière-meneur au sommet, intérieur au coude) face à deux défenseurs. Les paires en attente se placent derrière le rond central. Avant le départ, tu fais un signe discret aux défenseurs pour imposer l'une des trois couvertures : passage dessous, passage par-dessus ou sortie haute à deux. Chaque duo joue quatre possessions d'attaque puis passe en défense. Tu observes depuis l'aile droite la vitesse de lecture et la propreté des passes.",
+    "deroulement": [
+      {"etape": "Passage dessous et punition au tir", "duree_min": 3, "description": "D1 passe sous l'écran de 5 ; l'arrière-meneur ralentit, s'équilibre et tire à trois points ou mi-distance en rythme."},
+      {"etape": "Passage dessus et prise d'angle", "duree_min": 3, "description": "D1 passe par-dessus ; l'arrière-meneur tourne l'angle vers la raquette en gardant D1 dans le dos pour attaquer ou servir 5."},
+      {"etape": "Sortie haute et choix libres", "duree_min": 4, "description": "D5 sort fort à deux ou la défense choisit librement ; l'attaquant trouve le rouleur tôt ou garde la balle sur un main-à-main anticipé."}
+    ],
+    "consignes_coach": [
+      "Ralentis à la sortie de l'écran pour voir si ton défenseur passe au-dessus ou au-dessous.",
+      "S'il passe dessous, ne force pas la pénétration : tire proprement !",
+      "Si deux joueurs sortent sur toi, recule d'un dribble et lâche la passe au rouleur.",
+      "Si ton défenseur anticipe le main-à-main, garde la balle et attaque son dos."
+    ],
+    "regles_et_score": "Chaque paire joue 6 possessions de 10 secondes maximum. 2 points par panier réussi, +1 point bonus si la solution choisie correspond exactement à la couverture défensive (tir sur passage dessous, attaque vers le cercle sur passage dessus, passe au rouleur sur sortie haute). 0 point si le porteur force dans un mur ou perd la balle en dribblant trop vite. La meilleure paire gagne.",
+    "criteres_reussite": [
+      "Au moins 4 lectures exactes sur 6 face aux trois couvertures.",
+      "Moins de 1 perte de balle par série sur la remise ou la passe au rouleur.",
+      "Le tireur déclenche sans hésitation quand D1 passe sous l'écran."
+    ],
+    "erreurs_frequentes": [
+      "Refuser le tir ouvert après passage dessous et dribbler dans la raquette fermée.",
+      "Passer trop tard au rouleur quand D5 sort fort.",
+      "Poser l'écran en bougeant encore les pieds."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner trois paires sur le même côté avec des séquences de trois actions.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec deux paires qui se relaient sur chaque panier."
+    },
+    "variante_plus_facile": "Annonce la couverture défensive à voix haute avant le départ de l'écran.",
+    "variante_plus_difficile": "Ajoute un troisième attaquant et un troisième défenseur dans le coin faible pour lire l'aide sur le rouleur.",
+    "progression": "L'exercice suivant passe sur tout le terrain pour gérer la remontée sous 8 secondes quand le meneur est pressé."
+  },
+  {
+    "id": "p24-e3",
+    "lesson_id": "p24",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 tout-terrain : relayer le meneur sous 8 secondes",
+    "resume": "Quand le meneur est pris en individuelle stricte à la remise en jeu, l'arrière-meneur remonte la balle sous 8 secondes, annonce le jeu et lance le 2-man game.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Travaille sur tout le terrain en 3c3 : meneur, arrière-meneur et pivot contre trois défenseurs. L'attaque démarre par une remise en jeu ligne de fond après panier encaissé. D1 a pour mission de coller le meneur pour l'empêcher de toucher la première passe. L'arrière-meneur se démarque, reçoit, traverse la ligne médiane en moins de 8 secondes en annonçant un jeu simple, puis enchaîne un jeu à deux avec le pivot pendant que le meneur libère la zone vers l'aile opposée. Rotation des trios toutes les 3 actions.",
+    "deroulement": [
+      {"etape": "Démarrage et comptage des 8 secondes", "duree_min": 4, "description": "Tu comptes les secondes à voix haute dès que l'arrière-meneur touche la balle ; l'équipe vise une traversée calme et sûre dans l'axe."},
+      {"etape": "Enchaînement annonce et jeu à deux", "duree_min": 4, "description": "En franchissant la médiane, l'arrière-meneur annonce à voix haute « main-à-main » ou « écran » pendant que le meneur s'écarte à l'opposé."},
+      {"etape": "Bascule en individuelle sur tout le monde", "duree_min": 4, "description": "La défense peut soit presser le meneur, soit changer en pleine course ; les deux arrières décident qui porte et qui étire."}
+    ],
+    "consignes_coach": [
+      "Meneur : si on te colle, emmène ton défenseur loin puis libère l'axe pour l'arrière-meneur.",
+      "Arrière-meneur : remonte dans l'axe, tête haute, traverse avant 6 secondes et parle fort !",
+      "Dès la médiane passée, n'allez jamais dans le même couloir à deux.",
+      "Pivot : monte au coude côté ballon pour offrir le premier relais ou le main-à-main."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "100 % des traversées réussies sous 8 secondes sans perte de balle.",
+      "L'annonce du lancement est entendue depuis le banc avant la ligne des trois points.",
+      "Le meneur et l'arrière-meneur restent séparés d'au moins 4 mètres après la traversée."
+    ],
+    "erreurs_frequentes": [
+      "L'arrière-meneur longe la ligne de touche où il se fait enfermer.",
+      "Le meneur revient coller l'arrière au sommet dès la médiane passée.",
+      "Traverser sans regarder le placement du pivot ni annoncer de jeu."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 tout-terrain avec un passeur fixe en remise en jeu.",
+      "plus_de_joueurs": "Enchaîne quatre trios par vagues aller-retour pour éviter les temps morts."
+    },
+    "variante_plus_facile": "D2 attend au milieu de terrain au lieu de presser dès la ligne de fond.",
+    "variante_plus_difficile": "Ajoute un quatrième défenseur qui déclenche une prise à deux surprise sur la ligne médiane.",
+    "progression": "L'exercice suivant travaille la cohabitation des deux arrières en demi-terrain avec l'interdiction d'occuper la même zone."
+  },
+  {
+    "id": "p24-e4",
+    "lesson_id": "p24",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : jamais deux créateurs dans la même zone",
+    "resume": "En 4c4 demi-terrain avec zone centrale balisée, meneur et arrière-meneur alternent création balle en main, écrans garde-à-garde et jeu sans ballon.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, délimite une zone haute en tête de raquette avec quatre plots formant un rectangle au-dessus de l'arc. Chaque équipe de quatre aligne deux créateurs (meneur et arrière-meneur), un ailier dans un coin et un pivot. Un seul créateur est autorisé dans le rectangle à la fois, sauf pendant deux secondes pour poser un écran garde-à-garde avant de s'écarter aussitôt à l'aile ou au coin. Un troisième quatuor attend en bord de terrain et remplace l'équipe battue toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place de la règle d'espacement", "duree_min": 2, "description": "Montre le rectangle et explique la bascule instantanée : quand 1 a la balle dedans, 2 étire l'aile ou le coin."},
+      {"etape": "Manche 1 : alternance naturelle", "duree_min": 5, "description": "Les deux créateurs enchaînent renversements et jeux à deux avec le pivot sans jamais se gêner dans le rectangle."},
+      {"etape": "Manche 2 : écran garde-à-garde encouragé", "duree_min": 5, "description": "Autorise un des deux arrières à entrer dans le rectangle pour poser un écran garde-à-garde avant de s'écarter à l'opposé."}
+    ],
+    "consignes_coach": [
+      "Si ton partenaire entre dans le rectangle balle en main, sors tout de suite vers l'aile ou le coin !",
+      "Sans ballon, menace par ton placement au tir ou coupe dans le dos si ton défenseur regarde.",
+      "Sur écran garde-à-garde, pose l'épaule puis écarte-toi vite derrière l'arc.",
+      "Parlez pour savoir qui prend le jeu à deux avec le pivot."
+    ],
+    "regles_et_score": "Possessions de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point si le panier fait suite à une passe entre les deux créateurs suivie d'un jeu à deux ou d'un écran garde-à-garde avec bon espacement. Malus -1 point et perte de balle si les deux créateurs restent ensemble dans le rectangle plus de deux secondes hors écran. Premier quatuor à 12 points.",
+    "criteres_reussite": [
+      "Moins de 2 infractions d'espacement par manche.",
+      "Au moins 3 écrans garde-à-garde propres ou bascules sans ballon suivis d'un avantage.",
+      "Le joueur sans ballon côté opposé reste actif sur chaque pénétration."
+    ],
+    "erreurs_frequentes": [
+      "Remonter au sommet réclamer la balle alors que l'autre arrière crée déjà.",
+      "Poser un écran garde-à-garde puis rester planté au même endroit.",
+      "Oublier de couper dans le dos quand son défenseur aide sur l'autre arrière."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les deux créateurs et un pivot autour du même rectangle.",
+      "plus_de_joueurs": "Fais tourner quatre équipes de quatre sur deux demi-terrains."
+    },
+    "variante_plus_facile": "Interdis complètement l'écran garde-à-garde pour fixer d'abord la séparation des zones.",
+    "variante_plus_difficile": "Réduis la possession à 12 secondes et oblige une bascule de porteur entre les deux arrières avant tout tir.",
+    "progression": "L'exercice suivant ajoute la gestion du tempo en 5c5 complet sur tout le terrain."
+  },
+  {
+    "id": "p24-e5",
+    "lesson_id": "p24",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : changer de tempo à la commande du coach",
+    "resume": "En 5c5 sur tout le terrain, les deux créateurs adaptent le rythme collectif entre jeu rapide et attaque posée selon ton signal de contexte.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Organise un 5c5 sur tout le terrain avec deux équipes et deux ou trois remplaçants qui tournent toutes les 3 minutes. Juste avant chaque possession ou après un panier encaissé, tu annonces un contexte court : « presse ! » (défense stricte sur le meneur, l'arrière-meneur relaie sous 8 secondes), « calme ! » (après pertes de balle fictives : l'arrière-meneur ou le meneur pose le jeu et lance un système à deux passes avant écran) ou « accélère ! » (tir ou attaque de cercle en moins de 8 secondes). Tu juges la justesse du rythme.",
+    "deroulement": [
+      {"etape": "Mise en place des trois rythmes", "duree_min": 3, "description": "Explique les trois annonces (« presse », « calme », « accélère ») et qui prend la parole sur le terrain pour les relayer."},
+      {"etape": "Séquence dirigée par le coach", "duree_min": 6, "description": "Tu annonces un contexte à chaque changement de possession ; les deux arrières doivent immédiatement ajuster le rythme collectif."},
+      {"etape": "Séquence en autonomie", "duree_min": 6, "description": "L'équipe en attaque choisit son tempo selon la réaction défensive (repli lent = accélérer ; défense placée = calmer et lancer le jeu à deux)."}
+    ],
+    "consignes_coach": [
+      "Sur « calme ! », le porteur lève le poing, pose l'équipe et fait toucher la balle à deux côtés avant le jeu à deux.",
+      "Sur « accélère ! », pousse la balle vite dans l'axe avec deux ailiers qui courent les couloirs.",
+      "Sur « presse ! », le meneur libère l'axe et l'arrière-meneur assure la traversée sous 8 secondes.",
+      "Parlez plus fort que la défense pour synchroniser les cinq joueurs."
+    ],
+    "regles_et_score": "Possessions de 20 secondes (8 secondes sur annonce « accélère »). Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point si la consigne de tempo est parfaitement exécutée (traversée sûre sous 8 secondes sur presse, deux renversements calmes sur « calme », tir dans les 8 secondes sur « accélère »). Malus -1 point pour tir précipité sur « calme » ou perte de balle sur « presse ». La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Le changement de rythme est visible collectivement dans les 3 secondes suivant l'annonce.",
+      "Moins de 2 pertes de balle sur pression tout-terrain.",
+      "Les deux arrières se partagent efficacement la création sans se gêner."
+    ],
+    "erreurs_frequentes": [
+      "Continuer à courir dans le désordre malgré l'annonce « calme ! ».",
+      "Ralentir sur « accélère ! » et laisser la défense se replier complètement.",
+      "Oublier de communiquer le lancement à l'équipe avant d'attaquer."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain avec un ailier et un pivot autour des deux créateurs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq en manches courtes de 4 minutes."
+    },
+    "variante_plus_facile": "Annonce les contextes uniquement au repos entre deux possessions plutôt qu'en jeu continu.",
+    "variante_plus_difficile": "Impose une défense tout-terrain aléatoire qui oblige les joueurs à lire eux-mêmes quand accélérer ou calmer.",
+    "progression": "Le match à thème final met en jeu l'ensemble des compétences de l'arrière-meneur dans une rencontre arbitrée."
+  },
+  {
+    "id": "p24-e6",
+    "lesson_id": "p24",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : duo de créateurs et gestion du tempo",
+    "resume": "Match 5c5 avec deux créateurs par équipe où le barème récompense la remontée sous pression, le jeu à deux maîtrisé et l'espacement sans ballon.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 sur tout le terrain en deux mi-temps de 7 minutes, chaque équipe alignant un meneur et un arrière-meneur. Sur chaque possession, la défense a le droit de presser le meneur dès la remise en jeu pour forcer l'arrière-meneur à prendre les commandes. Les remplaçants assurent le chronomètre des 8 secondes et notent les points bonus au tableau. Tu arbitres et soulignes à voix haute chaque bascule réussie entre jeu balle en main et menace sans ballon.",
+    "deroulement": [
+      {"etape": "Briefing du match", "duree_min": 2, "description": "Rappelle les trois rôles clés : soulager le meneur sous 8 secondes, ralentir pour lire en jeu à deux, libérer la zone quand l'autre dirige."},
+      {"etape": "Première mi-temps", "duree_min": 7, "description": "Match réel avec pression libre sur le meneur et attribution immédiate des bonus de thème."},
+      {"etape": "Mi-temps coaching", "duree_min": 3, "description": "Analyse la qualité de l'espacement entre les deux créateurs et ajuste les temps de freinage sur écran porteur."},
+      {"etape": "Seconde mi-temps et bilan", "duree_min": 8, "description": "Reprise de 7 minutes avec gestion autonome du tempo dans les dernières minutes, suivie d'une minute de débriefing."}
+    ],
+    "consignes_coach": [
+      "Si la défense cible le 1, le 2 prend la balle, traverse sous 8 secondes et annonce le système.",
+      "Sur main-à-main et écran porteur : ralentis pour lire, accélère pour punir.",
+      "Quand l'autre arrière crée en tête, redeviens immédiatement un tireur ou un coupeur côté opposé.",
+      "Communiquez sur le tempo : « on pose ! » ou « on pousse ! » à voix haute."
+    ],
+    "regles_et_score": "Deux mi-temps de 7 minutes, règle des 8 secondes et horloge de 24 secondes appliquées. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour un panier issu d'un jeu à deux (main-à-main, écran porteur ou écran garde-à-garde) où le porteur a bien lu la couverture ; +1 point supplémentaire si la remontée a été assurée par l'arrière-meneur sous pression sur le meneur. Malus -1 point en cas d'infraction des 8 secondes ou si les deux arrières se collent dans la même zone sans écran. Le meilleur total l'emporte.",
+    "criteres_reussite": [
+      "Aucune infraction des 8 secondes sur l'ensemble du match.",
+      "Au moins 5 actions bonifiées sur jeu à deux ou écran garde-à-garde par équipe.",
+      "L'espacement entre les deux arrières reste propre pendant au moins 80 % des possessions."
+    ],
+    "erreurs_frequentes": [
+      "Laisser le meneur se débrouiller seul face à la presse sans offrir de relais.",
+      "Oublier de lire le passage dessous sur écran porteur par précipitation.",
+      "Revenir coller l'autre créateur en tête dans les moments tendus."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain avec un ailier et un pivot et les mêmes règles de bonus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq par manches de 4 minutes chacune."
+    },
+    "variante_plus_facile": "Retire les malus d'espacement et compte uniquement les bonus de remontée et de jeu à deux.",
+    "variante_plus_difficile": "Inverse obligatoirement le porteur de remontée à chaque possession paire et impaire.",
+    "progression": "Ce match valide la polyvalence des deux arrières ; la leçon suivante développe le jeu sans ballon et l'adaptation du poste 3."
+  }
+]

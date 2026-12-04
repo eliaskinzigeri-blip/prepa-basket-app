@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "L'adversaire installe un press 1-2-1-1. En press break, 3 remet à 1 pendant que 2 s'ouvre à droite, 4 monte dans l'axe et 5 fixe loin à gauche. Interdis à ton équipe les coffin corners et demande de viser l'axe central."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D1 et D2 referment le trap sur 1 près de la touche pendant que 4 et 5 tiennent le milieu et l'opposé. Exige que 3 reste en arrière comme safety valve pour recevoir la passe de secours et renverser aussitôt vers 2 ou 4."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 reçoit près de l'aile sous pression pendant que 1 et 3 soutiennent en arrière et que 5 file devant à gauche. Impose le pause for poise à 2 : protéger la balle une demi-seconde sans dribbler vers la touche, puis servir 4 au centre."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : une fois le premier rideau cassé par la passe de 2 vers 4 au milieu, 2 et 5 sprintent dans leurs couloirs latéraux tandis que 1 et 3 suivent en soutien. 4 attaque D5 en avantage numérique."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 dribble tête baissée vers la touche après la réception et s'enferme dans un des coffin corners près de la médiane, pendant que 1, 3, 4 et 5 deviennent injoignables. D2 et D4 referment le trap. Depuis le banc, exige l'axe."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : en press break, garde toujours trois cibles autour du porteur avec 2 à l'aile, 4 au milieu et 3 en safety valve arrière, pendant que 5 étire devant. Exige pause for poise sur chaque réception et fuis les coffin corners."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "press",
+      "situation": "Après un lancer franc réussi, l'adversaire monte presser haut sur tout le terrain pour perturber la remontée. Calme ton cinq depuis le banc et fais mettre en place vos repères de sortie plutôt que de forcer le dribble."
+    },
+    {
+      "mot": "press break",
+      "situation": "Face à une zone 1-2-1-1 tout-terrain, aligne ton équipe avec un joueur en soutien arrière, deux options latérales et un relais au milieu. En deux passes rapides vers l'axe, tes joueurs transforment la pression en surnombre."
+    },
+    {
+      "mot": "safety valve",
+      "situation": "Ton porteur 1 se retrouve bloqué près de la touche par deux défenseurs qui montent sur lui. Assure-toi que 3 reste toujours disponible quelques mètres derrière dans son champ de vision pour offrir une passe de secours."
+    },
+    {
+      "mot": "pause for poise",
+      "situation": "Dès que 2 reçoit la passe de sortie près de la ligne de touche, il a le réflexe de poser un dribble précipité dans la trappe. Exige qu'il bloque la balle sous le menton une demi-seconde pour lire avant de passer."
+    },
+    {
+      "mot": "coffin corners",
+      "situation": "En driblant le long de la touche juste avant la ligne médiane ou dans les coins de fond, ton porteur perd tout angle de passe. Interdis ces zones pièges et ramène le jeu vers le couloir central."
+    },
+    {
+      "mot": "trap",
+      "situation": "Sur la remise en jeu arrière, deux défenseurs jaillissent ensemble sur ton porteur pour lui couper toute sortie. Demande à 4 de flasher immédiatement au milieu du terrain pour casser la prise à deux dès son départ."
+    }
+  ]
+}

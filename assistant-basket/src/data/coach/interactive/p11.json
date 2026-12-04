@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Regarde le départ du set Zipper pour libérer ton arrière : le 4 descend du coude droit poser un écran sur D2 au bloc droit pendant que le 1 ajuste son dribble vers la gauche et que le 3 et le 5 écartent."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 remonte en ligne droite recevoir la passe du 1 au sommet, tandis que le 4 et le 5 se placent près de la raquette. Pour enchaîner sur Floppy, le 2 transmet au 3 à l'aile gauche puis plonge sous le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En Floppy, demande au 1 de descendre poser un écran simple à gauche pendant que le 4 et le 5 forment un staggered screen à droite. Avec le 3 balle à l'aile gauche, le 2 lit les appuis de D2 pour choisir son côté."
+    },
+    {
+      "type": "role",
+      "texte": "Exige du 2 qu'il lise les hanches de D2 sur le staggered screen et du 3 qu'il garde la passe prête : si D2 suit en trail dans le dos, le 2 enroule vers la peinture ; s'il passe under, il fait un fade à trois points."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 court trop loin de l'épaule du 4 et du 5 sans fixer D2 d'abord, ou les poseurs laissent des brèches. D2 se faufile entre eux et ferme la sortie. Depuis le banc, crie de frotter chaque épaule au ras."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe sur Zipper et Floppy : fais toujours fixer le défenseur avant l'écran, exige de frotter l'épaule des poseurs et apprends au tireur à lire le staggered screen entre enroulé sur trail et fade à trois points sur under."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "Zipper",
+      "situation": "Ton meneur est pressé haut pendant que ton arrière est collé au poste bas par son défenseur. Appelle Zipper pour faire descendre l'ailier fort du coude droit poser un écran vertical et permettre à l'arrière de remonter librement au sommet."
+    },
+    {
+      "mot": "Floppy",
+      "situation": "Ton tireur plonge sous le panneau après sa passe à l'aile pour lancer Floppy. Tu places un écran simple d'un côté et un double écran de l'autre afin que le tireur lise son défenseur et choisisse sa meilleure sortie vers l'arc."
+    },
+    {
+      "mot": "staggered screen",
+      "situation": "Sous le cercle, deux intérieurs s'alignent en escalier à droite pour former un staggered screen. Demande à ton tireur de frotter successivement leurs deux épaules à pleine vitesse pour laisser le défenseur poursuivant bloqué derrière le second mur."
+    },
+    {
+      "mot": "trail",
+      "situation": "Sur la sortie d'écran, le défenseur s'accroche juste dans le dos du tireur en position trail pour l'empêcher de recevoir à trois points. Apprends à ton joueur à punir ce choix en enroulant serré vers le panier pour recevoir dans la peinture."
+    },
+    {
+      "mot": "under",
+      "situation": "Pour bloquer la coupe au cercle, le défenseur glisse côté raquette en passant under derrière les deux poseurs d'écran. Ton tireur doit alors stopper immédiatement derrière l'arc pour recevoir et punir cette distance."
+    },
+    {
+      "mot": "fade",
+      "situation": "Ton tireur contourne l'écran simple côté gauche et voit son défenseur anticiper en glissant dessous vers la raquette. Demande-lui d'effectuer un fade en reculant de deux pas vers le coin pour agrandir la fenêtre de tir."
+    }
+  ]
+}

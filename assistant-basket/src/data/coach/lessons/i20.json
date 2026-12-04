@@ -1,0 +1,136 @@
+{
+  "id": "i20",
+  "level": "intermediaire",
+  "theme": "Aide et rotations",
+  "title": "Le 2-man game arrière/intérieur sur côté ouvert",
+  "resume": "Tu fais travailler la complicité entre un extérieur et un intérieur sur un côté dégagé (passe au coude, main-à-main court, back-door et écran porteur) pendant que les trois autres étirent le côté faible.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, le duo côté fort enchaîne passe au coude, main-à-main ou écran porteur en lisant les réactions défensives niveau par niveau, tandis que les trois joueurs à l'opposé gardent la largeur pour punir les aides.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Tu n'as pas besoin d'un système complexe à cinq passes pour déséquilibrer une défense. Le jeu à deux (2-man game) entre un extérieur et un intérieur sur un côté ouvert du terrain — autour de l'aile et du coude — suffit souvent à créer un avantage net. En combinant passe au poste, main-à-main court (« get »), coupe back-door et écran porteur, ce duo met constamment deux défenseurs sous pression. Mais ce jeu à deux ne fonctionne collectivement que si les trois autres partenaires étirent le côté faible : leur placement empêche l'aide de fermer la raquette et punit toute rotation tardive par un tir ouvert."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place trois joueurs côté gauche (un à la pointe gauche, un à l'aile gauche, un au coin gauche) pour libérer tout le côté droit au duo extérieur-intérieur. Fais travailler deux entrées complémentaires depuis l'aile droite : d'abord la passe à l'intérieur au coude suivie d'un sprint pour jouer un main-à-main court ou plonger back-door si le défenseur coupe la trajectoire ; ensuite l'écran porteur sur l'aile. Impose un changement de rythme collectif : ralentir au moment du contact ou de la passe pour lire ensemble la défense, puis accélérer ensemble sur l'ouverture."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Surveille trois éléments précis depuis le banc. Premièrement, l'espace : le côté opposé reste-t-il bien écarté jusqu'à ce que l'aide se déclenche, ou un joueur vient-il gêner le jeu à deux ? Deuxièmement, le tempo du duo : l'extérieur attend-il que son intérieur soit stable au coude ou sur l'écran avant de sprinter, afin d'éviter les fautes offensives et les pertes de balle ? Troisièmement, la lecture niveau par niveau : face au défenseur direct (dessus, dessous, sur-jeu), puis face au grand (drop, sortie haute ou changement), et enfin sur l'aide du coin opposé."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Présente le jeu à deux comme une conversation à deux voix sur un côté du terrain pendant que les trois coéquipiers gardent les portes de secours ouvertes à l'opposé. Montre la règle des trois étages en direct : étage un, on lit le défenseur de l'extérieur (passe dessous = tir, sur-joue le main-à-main = coupe back-door) ; étage deux, on lit le défenseur du grand (il recule = tir à mi-distance, il sort fort = recule d'un dribble et trouve le roulement court aux lancers francs, il change = pilonne le mismatch) ; étage trois, si le coin opposé vient aider, renverse."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1, 3 et 4 étirent tout le côté gauche (pointe, aile, coin). À droite, 2 passe à 5 au coude droit et court aussitôt jouer un main-à-main court (get).",
+      "defense": "D1, D3 et D4 surveillent les trois extérieurs côté gauche. D5 défend au coude sur 5, D2 suit 2 entre la passe et la reprise.",
+      "regard_du_coach": "Les trois joueurs côté opposé ne bougent pas vers le ballon ; 5 garde le buste face au cercle pour voir 2 et D2."
+    },
+    {
+      "temps": "2",
+      "attaque": "Option A : D2 saute haut pour couper la reprise du main-à-main. 2 plante un appui et plonge back-door vers le cercle pendant que 5 conserve la balle pour le servir.",
+      "defense": "D2 est pris à contre-pied au-dessus du coude ; D5 protège la raquette mais arrive en retard sur la coupe.",
+      "regard_du_coach": "2 lit D2 avant de réclamer la balle dans les mains et attaque franchement le cercle dans le dos de D2."
+    },
+    {
+      "temps": "3",
+      "attaque": "Option B : 2 reprend le main-à-main (ou joue un écran porteur de 5) et attaque l'axe. Si D5 recule en drop, 2 prend le tir à mi-distance ; si D5 sort fort en hedge, 2 recule d'un dribble et sert 5 en roulement court aux lancers francs.",
+      "defense": "D2 est accroché sur 5 ; D5 choisit soit de protéger le cercle (drop) soit d'agresser le porteur en sortie haute (hedge).",
+      "regard_du_coach": "2 ne fonce pas tête baissée dans la sortie haute de D5 : un dribble de recul ouvre l'angle vers 5 arrêté aux lancers francs."
+    },
+    {
+      "temps": "4",
+      "attaque": "5 reçoit au roulement court ou plonge au cercle, attirant D4 depuis le coin gauche. 2 ou 5 renverse immédiatement par-dessus vers 4 seul derrière l'arc à gauche.",
+      "defense": "D4 quitte le coin opposé pour fermer le rouleur 5 ; D3 reste trop haut pour couvrir les deux postes à gauche.",
+      "regard_du_coach": "Le duo ne force jamais dans une raquette fermée : le troisième étage de lecture punit l'aide par le renversement côté faible."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 côté faible de maintenir la soupape haute pour recevoir le renversement et relancer l'attaque s'il n'y a pas de tir immédiat, ou de jouer lui-même le 2-man game en tête avec l'intérieur.",
+    "arriere": "Demande au 2 de varier les entrées avec son grand sur le côté ouvert : tantôt écran porteur, tantôt passe au coude suivie d'un main-à-main ou d'une coupe back-door, en lisant toujours le niveau un avant le niveau deux.",
+    "ailier": "Demande au 3 côté faible de tenir l'aile ou le coin avec une discipline totale : son tir ouvert dissuade son défenseur d'aider sur le rouleur, et s'il aide quand même, il sanctionne dès la réception.",
+    "ailier_fort": "Demande au 4 d'occuper le coin faible quand le 5 joue à deux côté fort, ou de devenir lui-même le partenaire du 2-man game au coude grâce à sa menace de tir extérieur en décrochant.",
+    "pivot": "Demande au 5 au coude de toujours faire face au panier après la réception pour voir le back-door, de poser des écrans stables et d'ajuster vite entre roulement au cercle et roulement court aux lancers francs."
+  },
+  "points_observation": [
+    "Les trois joueurs sans ballon étirent le côté opposé et gardent le côté du duo complètement dégagé.",
+    "Le duo ralentit légèrement pour se synchroniser puis accélère dès que la lecture est prise.",
+    "Au coude, l'intérieur garde le buste face au panier pour offrir main-à-main ou passe back-door.",
+    "Face à un recul du défenseur grand (drop), le porteur prend le tir ouvert à mi-distance ou le floater.",
+    "Face à une sortie haute (hedge), le porteur recule d'un dribble pour ouvrir l'angle du roulement court.",
+    "Dès que le côté faible vient fermer la raquette sur le rouleur, le ballon est renversé vers les coins."
+  ],
+  "erreurs": [
+    {
+      "erreur": "L'extérieur sprinte autour de l'écran ou du main-à-main avant que l'intérieur ne soit placé.",
+      "cause": "Il veut jouer vite sans vérifier si son partenaire a posé ses appuis au coude ou sur l'écran.",
+      "correction_coach": "Impose un contact visuel ou un appel vocal du grand (« prêt ! ») avant que l'extérieur ne démarre sa course."
+    },
+    {
+      "erreur": "Le porteur fonce droit dans la sortie haute (hedge) du défenseur grand.",
+      "cause": "Il ne lève pas la tête après le main-à-main et cherche à passer coûte que coûte vers le milieu.",
+      "correction_coach": "Travaille le dribble de recul d'un mètre à deux contre deux pour élargir l'angle de passe vers le roulement court aux lancers francs."
+    },
+    {
+      "erreur": "Le duo s'enferme dans son jeu à deux et oublie le tireur seul dans le coin opposé.",
+      "cause": "Les deux joueurs ne regardent que leurs deux défenseurs directs et ignorent le troisième étage de lecture.",
+      "correction_coach": "Place un troisième défenseur au coin opposé qui aide systématiquement sur le rouleur et oblige le duo à renverser si le coin est abandonné."
+    },
+    {
+      "erreur": "Un coéquipier côté faible monte ou coupe vers le jeu à deux sans y être invité.",
+      "cause": "Il s'impatiente loin du ballon et vient involontairement amener son défenseur dans la zone du duo.",
+      "correction_coach": "Pose des plots aux trois emplacements côté faible et interdis de les quitter tant que le ballon n'est pas entré dans la raquette."
+    }
+  ],
+  "retenir": [
+    "Laisse un côté complet ouvert au duo pendant que les trois autres étirent l'opposé.",
+    "Enchaîne passe au coude, main-à-main, back-door et écran porteur avec un même tempo.",
+    "Lis niveau par niveau : défenseur direct, défenseur du grand, puis aide du côté faible.",
+    "Ralentis pour lire ensemble, puis accélère dès que la faille apparaît."
+  ],
+  "quiz": [
+    {
+      "question": "En 2-man game côté droit, ton arrière passe à ton pivot au coude pour reprendre un main-à-main court, mais le défenseur extérieur saute très haut pour couper la reprise. Que doit faire l'arrière ?",
+      "options": [
+        "Insister pour arracher le ballon des mains du pivot malgré son défenseur",
+        "Reculer vers le milieu de terrain pour demander une faute",
+        "Planter un appui et couper immédiatement back-door vers le cercle dans le dos de son défenseur",
+        "Appeler un troisième coéquipier pour poser un autre écran au coude"
+      ],
+      "bonne": 2,
+      "explication": "Lorsque le défenseur coupe agressivement la trajectoire haute du main-à-main, il ouvre tout son dos vers le panier pour une passe directe du pivot face au jeu."
+    },
+    {
+      "question": "Sur un écran porteur ou main-à-main côté droit, le défenseur du grand sort fort en hedge devant ton porteur. Quelle consigne de coaching corriges-tu tout de suite ?",
+      "options": [
+        "Sprinter droit dans le mur des deux défenseurs pour obtenir une faute",
+        "Reculer d'un dribble pour ouvrir l'angle et servir le grand arrêté en roulement court aux lancers francs",
+        "Envoyer une passe lobée lente par-dessus tout le terrain sans regarder",
+        "Demander aux trois coéquipiers côté faible de courir vers le porteur"
+      ],
+      "bonne": 1,
+      "explication": "Reculer d'un dribble élargit la fenêtre de passe et permet de trouver le grand en roulement court avant que le côté faible ne ferme la raquette."
+    },
+    {
+      "question": "Quel est le rôle principal des trois attaquants placés côté opposé pendant qu'un duo joue un 2-man game sur l'aile droite ?",
+      "options": [
+        "Rester écartés sur le périmètre pour fixer leurs défenseurs et sanctionner toute aide par un renversement",
+        "Couper à tour de rôle devant l'écran porteur pour multiplier les écrans",
+        "Se regrouper dans la raquette pour préparer le rebond avant le tir",
+        "Rester inactifs sans jamais regarder le jeu à deux"
+      ],
+      "bonne": 0,
+      "explication": "Leur menace derrière l'arc dissuade leurs défenseurs d'aider sur le rouleur et offre une solution immédiate dès que le côté faible se resserre."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de séquences de 2-man game conclues par une bonne lecture (tir sur drop, back-door sur sur-jeu, roulement court sur sortie haute, ou renversement sur aide).",
+    "Nombre de pertes de balle sur main-à-main ou écran porteur causées par un mauvais timing ou un côté encombré.",
+    "Nombre de tirs ouverts obtenus côté faible sur renversement après fixation du rouleur."
+  ],
+  "duree_presentation_min": 10
+}

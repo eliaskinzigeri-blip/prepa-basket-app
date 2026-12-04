@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "D'après le scouting, D5 est lent latéralement : fais appliquer la règle hunting the weak defender. Pendant que 1, 3 et 4 occupent D1, D3 et D4 en périphérie, demande à 2 d'appeler 5 — gardé par D5 — pour poser un écran porteur au sommet."
+    },
+    {
+      "type": "mecanique",
+      "texte": "5 vient poser l'écran porteur devant 2 au sommet, tandis que 1, 3 et 4 maintiennent D1, D3 et D4 loin de l'axe. Demande à 2 de contourner l'épaule gauche de 5 pour forcer D2 et D5 au switch et fixer le défenseur ciblé."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Une fois le switch obtenu face à D5, exige que tes quatre autres joueurs (1, 3, 4 et 5) vident vite l'axe pour installer une isolation propre. Demande à 2 d'attaquer aussitôt les appuis lents de D5 avant que D1, D2, D3 ou D4 n'aident."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Craignant la vitesse de 2 vers le cercle, D5 recule en urgence vers les lancers francs pendant que D1, D2, D3 et D4 surveillent 1, 5, 3 et 4. Ordonne à 2 de planter fort son appui avant pour sanctionner en step-back à 3 points."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes si D5 refuse le switch en restant en retrait : 2 n'insiste pas sur un écran inutile et fait signe à 5 de déclencher un slip immédiat vers le cercle. 1, 3 et 4 restent écartés sur D1, D3 et D4."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : laisser 2 forcer son duel contre D5 alors que D3 vient déjà fermer le couloir dans la raquette, pendant que 1, 4 et 5 attendent figés. Depuis le banc, exige de lâcher la balle dès que l'aide quitte 3 à l'aile droite."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : chasse le défenseur ciblé au scouting pour obtenir le switch sur 2, maintiens 1, 3, 4 et 5 écartés en isolation, punis vite au step-back ou au slip sur 5, et fais ressortir dès que D3 aide."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "hunting the weak defender",
+      "situation": "Le pivot adverse est lent latéralement et compte déjà trois fautes. Annonce la consigne hunting the weak defender depuis le banc : demande au pivot d'aller poser l'écran porteur pour le meneur afin de forcer le changement et d'attaquer ce défenseur ciblé."
+    },
+    {
+      "mot": "switch",
+      "situation": "Tu repères que le petit meneur adverse défend sur ton ailier à gauche. Fais monter l'ailier poser un écran porteur en tête pour obliger la défense au switch, pendant que les trois autres joueurs s'écartent aux coins pour isoler le duel."
+    },
+    {
+      "mot": "isolation",
+      "situation": "Une fois le changement obtenu sur le défenseur lent en tête de raquette, exige que tes quatre autres joueurs vident l'axe et s'ancrent aux coins et aux ailes. Dans cette isolation propre, aucune aide ne vient sans ouvrir un tir à 3 points."
+    },
+    {
+      "mot": "step-back",
+      "situation": "Ton porteur attaque le défenseur lent isolé en tête de raquette, ce qui force ce dernier à reculer de deux pas vers les lancers francs. Crie-lui de planter son appui avant pour reculer en step-back derrière l'arc et prendre le tir ouvert."
+    },
+    {
+      "mot": "slip",
+      "situation": "La défense comprend que ton équipe veut chasser un joueur précis et fait rester ce défenseur loin en retrait pour éviter l'échange. Demande au poseur de déclencher un slip immédiat vers le cercle pour recevoir la passe du porteur."
+    },
+    {
+      "mot": "scouting",
+      "situation": "Grâce au scouting préparé avant le match, tu sais quel arrière adverse défend mal à gauche ou est gêné par les fautes. Dès qu'il entre en jeu, demande au joueur qu'il marque de venir poser l'écran porteur pour exploiter cette faiblesse."
+    }
+  ]
+}

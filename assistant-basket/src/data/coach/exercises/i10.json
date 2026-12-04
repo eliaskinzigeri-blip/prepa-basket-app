@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i10-e1",
+    "lesson_id": "i10",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Espacement des deux poseurs et double passage sans défense",
+    "resume": "Les joueurs prennent leurs repères sur un stagger sans défense : séparation nette entre les deux poseurs, appel sous le cercle et rase-épaule en deux temps.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place deux plots espacés de deux mètres côté droit (un près du bloc, un plus haut vers le coude) et deux autres côté gauche. Un passeur attend au sommet avec un ballon, le coupeur démarre sous le cercle devant un plot d'appel et deux poseurs s'installent sur les plots d'un côté. Les joueurs en attente patientent sous la ligne de fond. Après chaque passage, le coupeur devient passeur, le passeur prend le deuxième écran, le deuxième passe au premier et le premier rejoint la file.",
+    "deroulement": [
+      {"etape": "Échauffement et placement", "duree_min": 2, "description": "Sans ballon, les joueurs répètent la feinte vers le côté opposé puis le rase-épaule sur le premier puis le deuxième plot."},
+      {"etape": "Sortie straight cut à 3 points", "duree_min": 3, "description": "Le coupeur frôle les deux poseurs et sort droit derrière l'arc à l'aile pour recevoir du sommet et tirer en équilibre."},
+      {"etape": "Sortie curl vers la raquette", "duree_min": 3, "description": "Au signal visuel du second poseur, le coupeur enroule serré autour du deuxième écran vers le coude et finit au cercle."},
+      {"etape": "Passage à gauche", "duree_min": 2, "description": "Bascule l'atelier sur le stagger gauche pour travailler l'orientation des pieds sur les deux côtés."}
+    ],
+    "consignes_coach": [
+      "Poseurs, gardez un grand pas d'écart entre vous, jamais deux épaules collées.",
+      "Coupeur, marche un pas côté opposé puis accélère en rasant d'abord le premier puis le second.",
+      "Passeur, garde la balle au sommet jusqu'à ce que le coupeur dépasse le deuxième poseur.",
+      "Tireur, prépare tes mains et attrape face au cercle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les deux poseurs restent parfaitement sur leurs plots espacés et immobiles dans 9 passages sur 10.",
+      "Le coupeur frôle les deux épaules sans laisser de couloir dans 8 passages sur 10.",
+      "Le passeur délivre la balle juste après le second écran sans anticipation dans 8 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le deuxième poseur recule vers le premier et colle les deux écrans.",
+      "Le coupeur oublie la feinte sous le cercle et part tout droit.",
+      "Le passeur lance la balle alors que le coupeur est encore entre les deux écrans."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Tourne à 4 ou 5 joueurs sur un seul côté en laissant le passeur fixe pendant quatre répétitions.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle avec 6 ou 7 joueurs par atelier."
+    },
+    "variante_plus_facile": "Travaillez uniquement le straight cut pendant 5 minutes avant d'ajouter le curl.",
+    "variante_plus_difficile": "Demande aux deux poseurs de s'ouvrir vers le haut ou de rouler vers le panier juste après le passage.",
+    "progression": "Dans l'exercice 2, tu places deux défenseurs pour faire sentir la double barrière créée par l'espacement du stagger."
+  },
+  {
+    "id": "i10-e2",
+    "lesson_id": "i10",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "4 attaquants contre 2 défenseurs : fatigue du poursuivant sur stagger",
+    "resume": "Un passeur et deux poseurs aident un tireur à se défaire d'un défenseur poursuivant et de l'aide du second poseur.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 4 attaquants (passeur au sommet, coupeur sous le cercle, deux poseurs échelonnés du bloc droit vers l'aile droite) contre 2 défenseurs affectés au coupeur et au deuxième poseur. Le passeur et le premier poseur ne sont pas défendus individuellement mais le passeur ne peut pas dribbler vers le cercle ni tirer. Après 4 possessions, les défenseurs deviennent attaquants et deux nouveaux défenseurs entrent.",
+    "deroulement": [
+      {"etape": "Mise en route guidée", "duree_min": 2, "description": "Deux possessions où le défenseur du coupeur poursuit par-dessus les deux écrans pour sentir l'efficacité des deux obstacles."},
+      {"etape": "Jeu avec choix défensif", "duree_min": 6, "description": "Les deux défenseurs choisissent de poursuivre, passer dessous ou changer sur le second écran. L'attaque lit et joue."},
+      {"etape": "Bilan express", "duree_min": 2, "description": "Fais dire aux défenseurs pourquoi l'écartement entre les deux poseurs rendait la poursuite difficile."}
+    ],
+    "consignes_coach": [
+      "Premier et deuxième poseurs, maintenez l'écartement entre vos deux corps.",
+      "Coupeur, ne décide pas ta sortie sous le cercle : lis ton défenseur au premier puis au deuxième écran.",
+      "S'il te suit dans le dos au second bloc : curl serré vers la raquette.",
+      "S'il glisse dessous : sors derrière la ligne à 3 points et tire."
+    ],
+    "regles_et_score": "Chaque action démarre par le passage sur le stagger. Panier marqué sur straight cut à 3 points ou sur curl dans la raquette : 3 points. Panier du deuxième poseur servi après changement défensif : 2 points. Poseurs collés à moins d'un mètre ou faute d'écran mobile : 0 point et perte de balle. La paire défensive qui encaisse le moins ou marque le plus en attaque sur ses 4 possessions gagne.",
+    "criteres_reussite": [
+      "Les poseurs conservent un écart d'au moins un mètre et demi dans 3 actions sur 4.",
+      "Le tireur varie ses sorties entre straight cut et curl selon la trajectoire du défenseur.",
+      "Le passeur ne passe jamais avant le franchissement du second écran."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur choisit le straight cut même quand son défenseur coupe par le bas pour l'attendre à l'aile.",
+      "Le coupeur passe à un mètre des poseurs, permettant au défenseur de glisser dans le couloir.",
+      "Le deuxième poseur bouge au moment du contact avec le poursuivant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 4 attaquants contre 1 seul défenseur sur le coupeur.",
+      "plus_de_joueurs": "Installe deux ateliers sur deux demi-terrains en parallèle."
+    },
+    "variante_plus_facile": "Interdis au défenseur du deuxième poseur de changer sur le tireur.",
+    "variante_plus_difficile": "Donne seulement 6 secondes au coupeur et au passeur pour prendre un tir après le premier écran.",
+    "progression": "Dans l'exercice 3, tu ajoutes les quatre défenseurs pour intégrer aussi le rejet back-door et le flare sur changement."
+  },
+  {
+    "id": "i10-e3",
+    "lesson_id": "i10",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Double lecture guidée : straight cut, curl ou back-door",
+    "resume": "À 4 contre 4, le défenseur du coupeur et celui du second poseur imposent successivement les quatre situations tactiques pour entraîner la double lecture.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 4 attaquants (meneur au sommet, arrière sous le cercle, pivot au bloc gauche et ailier fort au coude gauche pour un stagger côté gauche) contre 4 défenseurs. Avant chaque action, tu donnes en secret une consigne au défenseur de l'arrière : passer dessous les deux écrans, coller en poursuite, anticiper très haut dès le premier écran, ou changer avec le défenseur du second poseur. Inverse les équipes toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Rappel des 4 lectures", "duree_min": 2, "description": "Rappelle visuellement straight cut, curl, back-door sur rejet et flare + roll sur switch."},
+      {"etape": "Lectures imposées", "duree_min": 5, "description": "La défense exécute la couverture demandée ; le coupeur et le passeur doivent réagir à la bonne lecture."},
+      {"etape": "Lectures libres et pièges", "duree_min": 4, "description": "Le défenseur peut changer d'option entre le premier et le deuxième poseur pour forcer deux lectures réelles."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Fais nommer par chaque coupeur le repère visuel qui a déclenché sa décision finale."}
+    ],
+    "consignes_coach": [
+      "Ne décide rien sous le cercle : regarde les hanches de ton défenseur au 5, puis encore au 4.",
+      "S'il saute trop haut dès le premier bloc : rejette aussitôt en back-door vers le cercle.",
+      "S'il change sur le deuxième écran : écarte en flare et laisse le poseur rouler.",
+      "Meneur, décale d'un dribble côté stagger pour ouvrir les lignes de passe intérieures."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'arrière réalise la bonne lecture sur au moins 7 possessions sur 10.",
+      "Le second poseur roule au panier sur au moins 3 changements défensifs sur 4.",
+      "Le meneur trouve la passe adaptée sans perte de balle dans 7 possessions sur 10."
+    ],
+    "erreurs_frequentes": [
+      "L'arrière rate le back-door quand le défenseur anticipe au-dessus dès le premier écran.",
+      "Le meneur envoie la balle au joueur écarté en flare au lieu de voir le poseur qui roule seul.",
+      "Les deux poseurs perdent leur écartement quand la défense change."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en gardant le meneur sans défenseur ou avec le coach en passeur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 4 : les joueurs sur le côté annoncent la couverture observée."
+    },
+    "variante_plus_facile": "Annonce à voix haute la couverture défensive au moment où le coupeur arrive sur le premier écran.",
+    "variante_plus_difficile": "Ajoute un cinquième attaquant et un cinquième défenseur dans le coin opposé qui peut aider dans la peinture.",
+    "progression": "Dans l'exercice 4, tu mets la double lecture en jeu réduit 3 contre 3 + passeur avec comptage de points."
+  },
+  {
+    "id": "i10-e4",
+    "lesson_id": "i10",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 + passeur sur stagger avec changement défensif",
+    "resume": "Un jeu réduit 3 contre 3 avec passeur dédié où l'équipe en attaque doit exploiter le second écran et les déséquilibres créés par les switchs.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place un passeur neutre au sommet (rôle assuré à tour de rôle ou par un joueur en attente) et deux équipes de 3 (un coupeur et deux poseurs face à 3 défenseurs). Le coupeur part sous le cercle, les poseurs s'installent échelonnés à gauche ou à droite au choix du coupeur. Après la sortie du stagger, le passeur entre la balle puis tout le monde joue en 4 contre 3 ou le passeur se retire pour laisser le 3 contre 3 vivre. Inverse toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Consignes de départ", "duree_min": 2, "description": "Rappelle le choix libre du côté par le coupeur et l'obligation pour le passeur d'attendre la seconde lecture."},
+      {"etape": "Manche 1 : duel sur stagger", "duree_min": 4, "description": "Après la passe d'entrée, les trois attaquants finissent l'action en 3 contre 3 (le passeur reste en soutien de passe arrière uniquement)."},
+      {"etape": "Manche 2 : punition des switchs", "duree_min": 5, "description": "Même jeu mais avec bonus de points quand le second poseur est servi après un changement défensif."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Identifie quelles options (straight cut, curl, back-door, roll) ont le plus gêné la défense."}
+    ],
+    "consignes_coach": [
+      "Coupeur, choisis au dernier moment le côté ou feinte un côté pour prendre le stagger.",
+      "Poseurs, dès que le coupeur passe le deuxième écran, l'un roule et l'autre s'ouvre.",
+      "Si la défense change, gardez la tête levée : le mismatch est sous le panier.",
+      "Défenseurs, parlez avant que le coupeur n'arrive sur le premier écran."
+    ],
+    "regles_et_score": "Chaque action commence par un passage sur le stagger. Panier direct après straight cut, curl ou back-door issu du stagger : 3 points. Panier du poseur servi sur roll après un changement défensif : 3 points. Autre panier en 3 contre 3 après échec du premier avantage : 1 point. Faute d'écran mobile ou oubli d'espacement entre les deux poseurs : 0 point et 1 point pour la défense. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des actions créent un tir ouvert ou une attaque directe du cercle dès la sortie du second écran.",
+      "Les deux poseurs se répartissent proprement (un vers le cercle, un vers l'arc) après chaque passage.",
+      "La communication défensive s'entend avant le contact sur au moins 3 possessions sur 4."
+    ],
+    "erreurs_frequentes": [
+      "Les deux poseurs roulent tous les deux dans la peinture et bouchent le curl.",
+      "Le coupeur s'arrête de bouger après avoir reçu sans tir ouvert au lieu de jouer le 1 contre 1 ou le passe-et-va.",
+      "Le passeur en soutien coupe vers le ballon au lieu de rester en soupape."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 7 joueurs en gardant un passeur neutre qui tourne toutes les 3 possessions.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 avec deux passeurs qui alternent."
+    },
+    "variante_plus_facile": "Limite le jeu à 1 passe après l'entrée pour obliger une finition directe sur le stagger.",
+    "variante_plus_difficile": "Donne seulement 8 secondes après la réception du tireur pour conclure.",
+    "progression": "Dans l'exercice 5, tu utilises une configuration Floppy complète à 4 contre 4 avec jeu des deux côtés."
+  },
+  {
+    "id": "i10-e5",
+    "lesson_id": "i10",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 en départ Floppy : double menace des deux côtés",
+    "resume": "Un jeu réduit 4 contre 4 où deux poseurs forment un stagger d'un côté et où le passeur peut aussi jouer avec l'ailier opposé ou le roulement intérieur.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4 contre 4 sur demi-terrain en format Floppy : meneur au sommet avec ballon, arrière sous le cercle, et les deux poseurs placés de part et d'autre ou regroupés en stagger sur un côté selon l'annonce du meneur (un simple écran à gauche, stagger à droite). L'arrière choisit où couper, ou reçoit à l'aile puis enchaîne avec le reste de l'équipe si la première option est fermée. Inverse toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place du Floppy", "duree_min": 2, "description": "Place les joueurs et rappelle comment les deux poseurs s'écartent s'ils jouent du même côté."},
+      {"etape": "Manche 1 : stagger imposé", "duree_min": 5, "description": "Les deux poseurs se regroupent en stagger du côté choisi ; l'équipe joue la sortie ou l'enchaînement intérieur."},
+      {"etape": "Manche 2 : lecture complète + deuxième option", "duree_min": 5, "description": "Si le tireur n'est pas servi sur le stagger, il renverse ou déclenche un deuxième mouvement avec les poseurs."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Évalue la fluidité de la transition entre le stagger initial et la continuité offensive."}
+    ],
+    "consignes_coach": [
+      "Meneur, attends l'engagement du tireur avant de te décaler côté stagger.",
+      "Poseurs, gardez la séparation de deux mètres, puis l'un roule pendant que l'autre s'écarte.",
+      "Tireur, si tu reçois sans tir ouvert immédiat, attaque le défenseur en retard ou trouve le roulement.",
+      "Défenseurs, aidez côté raquette sur le curl sans oublier les tirs extérieurs."
+    ],
+    "regles_et_score": "Chaque possession dure 14 secondes maximum et débute par le départ Floppy avec stagger. Panier marqué directement après la sortie du stagger (3 points ouvert, curl ou back-door) : 4 points. Panier du poseur sur roll ou après attaque du décalage créé : 3 points. Autre panier en continuité : 2 points. Poseurs collés ou écran mobile : 0 point et perte de balle. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "L'équipe génère un avantage clair dès le stagger dans au moins 5 possessions sur 8.",
+      "Les poseurs libèrent proprement l'espace après le passage (pas d'encombrement au poste).",
+      "Le meneur garde un taux de pertes de balle inférieur à 2 sur l'ensemble d'une manche."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur dribble vers le côté du stagger avant que le tireur soit sorti et encombre l'aile.",
+      "Les deux poseurs se gênent en voulant tous les deux ressortir au même endroit.",
+      "L'attaque s'arrête si la première passe vers le tireur est bloquée."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 avec le coach en passeur fixe au sommet.",
+      "plus_de_joueurs": "Ajoute le cinquième joueur dans le coin opposé au stagger pour jouer en 5 contre 5 complet."
+    },
+    "variante_plus_facile": "Retire la limite des 14 secondes et autorise les défenseurs à aider moins loin de leur joueur.",
+    "variante_plus_difficile": "Permets au meneur d'annoncer au dernier moment de passer par l'écran simple ou par le stagger.",
+    "progression": "Dans l'exercice 6, tu mets le stagger et toutes ses lectures dans un match à thème 5 contre 5 complet."
+  },
+  {
+    "id": "i10-e6",
+    "lesson_id": "i10",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir les défenses sur stagger",
+    "resume": "Un 5 contre 5 sur demi-terrain où les équipes utilisent le stagger dans leur attaque placée pour épuiser la défense adverse et varier les finitions.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain entre deux équipes de 5 (ou trois équipes en rotation toutes les 3 minutes ou après 2 paniers). L'équipe en attaque doit inclure un stagger dans son attaque placée (en départ Floppy depuis la ligne de fond ou en continuité depuis l'aile vers le sommet). Les remplaçants comptent les points bonifiés et vérifient que les deux poseurs restent bien espacés.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Rappelle le barème et les quatre lectures clés sur stagger (straight cut, curl, back-door et roll après switch)."},
+      {"etape": "Première période", "duree_min": 6, "description": "Match à 5 contre 5 avec déclenchement d'un stagger sur chaque attaque placée."},
+      {"etape": "Temps-mort coaching", "duree_min": 2, "description": "Fais le point sur l'écartement entre les deux poseurs, la patience du passeur et l'aide côté faible."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "Reprise avec liberté de combiner stagger et attaque immédiate des aides défensives."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce le score et demande aux joueurs quelles lectures ont le plus souvent ouvert la défense."}
+    ],
+    "consignes_coach": [
+      "Espacez toujours les deux poseurs : jamais deux écrans collés.",
+      "Tireurs, lisez d'abord le premier écran puis le second sans vous précipiter.",
+      "Ailier dans le coin opposé, reste large pour offrir la passe extra si la raquette aide.",
+      "Défenseurs, parlez sans arrêt et choisissez ensemble : suivre, dessous ou changer."
+    ],
+    "regles_et_score": "Panier ordinaire : 1 point. Tir à 3 points ouvert marqué après sortie d'un stagger : 4 points. Panier marqué dans la raquette sur curl, back-door ou roll d'un poseur directement issu du stagger : 3 points. Panier après renversement vers le coin opposé suite à une aide sur le curl : 3 points. Poseurs collés ou écran mobile sifflé : perte de balle et -1 point. L'équipe totalisant le plus de points sur les deux périodes gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des attaques placées comportent un stagger bien espacé et immobile.",
+      "Chaque équipe utilise au moins trois des quatre lectures (straight cut, curl, back-door, switch-roll).",
+      "Maximum 2 écrans mobiles ou ballons perdus sur passe anticipée par équipe sur le match."
+    ],
+    "erreurs_frequentes": [
+      "Dans la fatigue de la seconde période, les deux poseurs se rapprochent trop.",
+      "Le tireur cherche uniquement le tir à 3 points et oublie le curl ou le back-door.",
+      "Le joueur du coin opposé quitte son espace et ramène son défenseur dans l'aide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant le joueur du coin opposé.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par tranches de 3 minutes."
+    },
+    "variante_plus_facile": "Supprime les points négatifs et autorise le poseur à poser un simple écran si le timing du stagger est cassé.",
+    "variante_plus_difficile": "Impose un chrono de 15 secondes et interdit tout tir pris sans lecture issue du stagger.",
+    "progression": "Tu achèves ici le bloc sur les écrans sans ballon ; les leçons suivantes (i12 à i15) abordent les attaques de zones, la lecture des aides et les fondamentaux collectifs avancés."
+  }
+]

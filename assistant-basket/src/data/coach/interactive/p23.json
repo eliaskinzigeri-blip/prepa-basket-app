@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Face au front pair d'une zone 2-3 (D1 et D2 en haut, D3, D4 et D5 dessous), fais appliquer la règle de parité : 1 seul au sommet, 2 et 3 aux ailes dans les gaps, 4 au coin gauche et 5 au short corner droit."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Demande un renversement rapide de 3 vers 1 puis vers 2 à l'aile droite, pendant que 4 et 5 tiennent les coins bas face à D3 et D5. D2 et D4 coulissent avec un temps de retard, ouvrant un large intervalle entre leurs deux secteurs."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Exige que 2 attaque nord-sud dans la couture entre D2 et D4 (split the gap), pendant que 1, 3 et 4 restent prêts derrière l'arc. Toute la zone (D1 à D5) fait un collapse dans la peinture : 2 sert 5 libre au short corner."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le collapse de D4 et D5 autour de 5 au short corner aspire toute la zone (D1 à D5) vers le côté droit, tandis que 2 libère l'axe. Exige que 5 ressorte aussitôt la balle à l'opposé vers 4 au coin ou 3 à 3 points."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu demandes à tes joueurs sans ballon : que 2 ne se cache jamais derrière D2 à l'arrêt, mais glisse dans les gaps entre D2 et D4 au rythme des passes de 1. Pendant ce temps, 3, 4 et 5 occupent D1, D3 et D5."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : laisser 2 dériver latéralement le long de l'arc devant D2 sans menacer la raquette en ligne droite, pendant que 1, 3, 4 et 5 regardent. La zone 2-3 coulisse sans collapse : depuis le banc, exige une attaque verticale."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : applique la règle de parité face au front pair, place les extérieurs dans les gaps, fais split the gap en ligne droite pour provoquer le collapse des cinq défenseurs et punis via 5 au short corner ou 3 et 4 à l'opposé."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "gaps",
+      "situation": "Face à une zone 2-3 installée devant la raquette, interdis à tes ailiers de rester figés derrière un défenseur. Demande-leur de glisser constamment dans les gaps entre le joueur haut et le joueur bas pour créer l'hésitation dès la réception."
+    },
+    {
+      "mot": "collapse",
+      "situation": "Après deux renversements rapides, ton ailier perce en ligne droite entre deux défenseurs et provoque le collapse de la zone dans la peinture. Exige que les tireurs restent disponibles aux coins pour recevoir la passe ressortie."
+    },
+    {
+      "mot": "short corner",
+      "situation": "Contre une zone 2-3 très resserrée dans l'axe, envoie ton ailier ou intérieur se glisser dans le dos de la défense au short corner. Dès que la balle descend là ou après une percée haute, le pivot adverse doit monter et libère le cercle."
+    },
+    {
+      "mot": "règle de parité",
+      "situation": "Dès que l'adversaire passe en zone 2-3 avec deux joueurs aux lancers francs, rappelle la règle de parité depuis le banc : un seul meneur entre les deux défenseurs hauts et deux ailiers écartés pour ouvrir les angles."
+    },
+    {
+      "mot": "front pair",
+      "situation": "À la montée de balle, repère le front pair de la zone (2-3 ou 2-1-2) et empêche ton deuxième arrière de se coller au meneur en tête. Fais-le glisser vers l'aile pour obliger chaque défenseur haut à choisir."
+    },
+    {
+      "mot": "split the gap",
+      "situation": "Une passe rapide vers l'aile prend la zone en retard dans son coulissement. Crie à ton receveur de faire un split the gap en ligne droite entre les deux défenseurs pour attirer l'aide avant de passer."
+    }
+  ]
+}

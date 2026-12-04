@@ -1,0 +1,131 @@
+{
+  "id": "p15",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "Les presses (1-2-1-1, 2-2-1, 3/4 terrain) : organiser la sortie de balle",
+  "resume": "Apprends à ton équipe à reconnaître chaque dispositif de presse, appliquer le calme à la réception, éviter les coins pièges et punir le surnombre.",
+  "objectif_equipe": "Identifier la presse adverse dès la remise en jeu, maintenir trois solutions de passe autour du porteur, casser le premier rideau par le milieu ou le renversement et conclure en surnombre en moins de huit secondes.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Les presses tout-terrain et trois-quarts terrain visent à casser le rythme de ton équipe, provoquer des pertes de balle ou épuiser le chrono des huit secondes pour franchir la ligne médiane. La presse 1-2-1-1 en losange place un défenseur sur la remise en jeu, deux aux ailes pour piéger dans les coins de la ligne de fond, un au milieu et un dernier en sécurité. La presse 2-2-1 canalise le porteur vers la touche pour déclencher une trappe près de la ligne médiane. La presse trois-quarts terrain recule son premier rideau vers les lancers francs afin de compresser l'espace tout en économisant de l'énergie."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place une sortie de presse structurée en un-quatre haut ou en losange avec quatre repères simples pour les cinq joueurs. D'abord, impose la règle du calme à la réception : attraper, protéger sous le menton et lire avant de poser un dribble. Ensuite, garantis toujours trois cibles autour du porteur : un couloir de touche, un partenaire qui flashe dans l'axe central derrière la première ligne et une soupape de sécurité en retrait pour renverser le ballon. Enfin, interdis formellement tout dribble vers les coins pièges de la ligne de fond ou contre la touche près du rond central."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, observe d'abord l'attitude du porteur dans la seconde qui suit la remise en jeu : s'il dribble tête baissée avant de lire le terrain, le piège va se refermer sur lui. Regarde ensuite l'activité des quatre partenaires sans ballon : le passeur de ligne de fond doit rester disponible en retrait comme soupape de sécurité dès qu'il entre sur le terrain, tandis qu'un joueur doit couper franchement au milieu pour casser le losange. Surveille aussi la trajectoire des passes : toute passe lobée lente offre une interception facile. Enfin, vérifie qu'une fois la presse battue, l'équipe sprinte immédiatement vers le cercle."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Rassure tes joueurs en leur expliquant qu'une presse est un pari risqué de l'adversaire : dès que vous battez le premier rideau, vous jouez presque toujours à quatre contre trois ou à trois contre deux. Donne-leur une image claire : « Ne vous jetez jamais dans les coins pièges ni contre les lignes de touche ; c'est là que la défense pose ses mâchoires. » Apprends-leur trois réflexes simples : attrape et regarde le milieu avant de dribbler, cherche toujours ta soupape arrière si deux défenseurs arrivent, et ne fais jamais de passe en cloche au-dessus de la raquette. Dès le milieu cassé, attaquez vite pour les punir."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Après panier encaissé, l'ailier 3 assure la remise en jeu ligne de fond. Le meneur 1 et l'arrière 2 sont aux deux coudes en zone arrière, l'ailier fort 4 et le pivot 5 se placent près de la ligne médiane.",
+      "defense": "En presse 1-2-1-1 en losange, D3 gêne la remise, D1 et D2 ferment les ailes près des coins pièges, D4 contrôle l'axe central et D5 protège le panier en zone avant.",
+      "regard_du_coach": "Vérifie que 1 et 2 font un démarquage en V tranchant vers 3 sans fuir vers la ligne médiane."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 reçoit côté gauche, protège le ballon sous le menton avant de dribbler. 3 entre immédiatement derrière la ligne du ballon comme soupape de sécurité, 2 glisse en soutien central et 4 plonge dans l'axe derrière D1 et D3.",
+      "defense": "D1 et D3 foncent pour piéger 1 près de l'aile gauche ; D2 reste entre l'axe et la droite pendant que D4 surveille la passe longue.",
+      "regard_du_coach": "Observe que 1 ne s'enferme pas contre la touche et garde ses yeux levés vers 2 ou 3 plutôt que vers le sol."
+    },
+    {
+      "temps": "3",
+      "attaque": "1 sert proprement sa soupape arrière (2 ou 3) par une passe tendue qui renverse vers l'aile droite, ou touche directement 4 qui flashe au milieu derrière la trappe. Dès la passe reçue au centre, 1, 2 et 5 sprintent dans les trois couloirs.",
+      "defense": "D1 et D3 sont éliminés derrière le ballon ; D2 et D4 courent en retard pour contenir la remontée pendant que D5 protège seul ou à deux la raquette.",
+      "regard_du_coach": "Contrôle que l'équipe enchaîne aussitôt en attaque rapide à trois contre deux ou quatre contre trois sans ralentir après la ligne médiane."
+    }
+  ],
+  "roles": {
+    "meneur": "Incarne le calme de l'équipe sur la remise en jeu : réceptionne avec protection haute, évite les lignes de touche, fixe la prise à deux pour trouver le milieu ou la soupape arrière puis pilote le surnombre.",
+    "arriere": "Sois une cible active aux coudes par des démarquages en V nets, alterne le rôle de relais latéral et de soupape en retrait contre la 2-2-1, puis sprinte large dans ton couloir dès la ligne médiane franchie.",
+    "ailier": "Assure la remise en jeu en utilisant la mobilité le long de la ligne de fond après panier encaissé, puis entre aussitôt comme soupape arrière ou coupe franchement au milieu pour casser la presse.",
+    "ailier_fort": "Offre le point d'appui central derrière la première ligne de la 1-2-1-1 ou de la 2-2-1, protège la réception à deux mains et attaque l'axe ou renverse vers l'aile opposée.",
+    "pivot": "Sécurise la passe longue ou le relais haut près du rond central, pose des écrans d'aide si la remise est bloquée puis sprinte plein axe vers le cercle pour conclure le surnombre."
+  },
+  "points_observation": [
+    "Le passeur de remise en jeu se déplace le long de la ligne de fond après panier encaissé pour ouvrir l'angle.",
+    "Le premier réceptionneur attrape, protège et regarde le milieu avant de poser un dribble.",
+    "Le porteur garde toujours trois cibles disponibles : touche, milieu et soupape en retrait.",
+    "Aucun dribbleur ne s'enferme dans les coins pièges ou contre la touche près du rond central.",
+    "Aucune passe lobée lente n'est lancée par-dessus les rideaux défensifs.",
+    "Dès que la presse est battue, l'équipe attaque le surnombre en moins de trois secondes."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur dribble tête baissée dès la réception vers la ligne de touche ou dans un coin piège.",
+      "cause": "Précipitation devant la pression et absence de prise d'information préalable.",
+      "correction_coach": "Impose la règle de la demi-seconde d'arrêt : « Attrape, menton haut, lis le milieu et la soupape avant ton premier dribble ! »"
+    },
+    {
+      "erreur": "Les partenaires sans ballon restent figés à l'arrêt loin du porteur en attendant la passe.",
+      "cause": "Peur de venir vers la pression défensive ou mauvaise compréhension des trois cibles.",
+      "correction_coach": "Exige des démarquages en V vifs et rappelle au passeur de remise qu'il doit rester derrière le porteur comme soupape."
+    },
+    {
+      "erreur": "Un joueur tente une longue passe en cloche d'un côté à l'autre pour fuir la prise à deux.",
+      "cause": "Panique face au compte des huit secondes ou à deux défenseurs qui ferment l'espace.",
+      "correction_coach": "Interdis les passes lobées en zone arrière et oriente le porteur vers une passe courte tendue vers sa soupape en retrait."
+    },
+    {
+      "erreur": "L'équipe s'arrête de jouer une fois la ligne médiane franchie et attend la défense en repli.",
+      "cause": "Soulagement d'avoir passé le milieu de terrain au lieu d'enchaîner en attaque rapide.",
+      "correction_coach": "Valorise immédiatement la transition : « Presse battue égale surnombre, finissez en moins de cinq secondes au cercle ! »"
+    }
+  ],
+  "retenir": [
+    "Attrape, protège le ballon sous le menton et lis avant de poser un dribble.",
+    "Fuis absolument les coins pièges et les trappes le long de la touche.",
+    "Garde toujours trois solutions autour du porteur : touche, milieu et soupape arrière.",
+    "Casse la presse par le milieu ou par un renversement court sans passe lobée.",
+    "Une presse battue doit toujours être punie par une attaque en surnombre."
+  ],
+  "quiz": [
+    {
+      "question": "Contre une presse 1-2-1-1 en losange, ton meneur est pris à deux près de l'aile droite en zone arrière. Quelle consigne de coaching résout le plus sûrement la trappe ?",
+      "options": [
+        "Lui demander de tenter une passe lobée longue vers le joueur le plus loin en zone avant.",
+        "Lui demander de forcer le passage en dribble le long de la ligne de touche.",
+        "Utiliser la soupape de sécurité en retrait pour renverser vers l'autre côté, puis toucher le joueur qui flashe au milieu.",
+        "Appeler les quatre partenaires à monter tous ensemble devant le porteur."
+      ],
+      "bonne": 2,
+      "explication": "Une passe en retrait vers la soupape de sécurité sort le ballon de la mâchoire défensive sans risque d'interception et ouvre immédiatement le renversement ou le couloir central."
+    },
+    {
+      "question": "Quelle est la principale différence tactique entre une presse 2-2-1 et une presse trois-quarts terrain ?",
+      "options": [
+        "La 2-2-1 cherche la trappe sur la remise de ligne de fond alors que la trois-quarts terrain interdit les passes en retrait.",
+        "La 2-2-1 canalise vers la touche pour piéger près de la ligne médiane, tandis que la trois-quarts terrain recule son premier rideau vers les lancers francs pour compresser le terrain et économiser l'énergie.",
+        "La trois-quarts terrain se joue uniquement à quatre défenseurs.",
+        "La 2-2-1 ne peut s'utiliser qu'en fin de quart-temps."
+      ],
+      "bonne": 1,
+      "explication": "Comprendre où la défense place son premier piège aide les joueurs à savoir si le danger est immédiat en zone arrière (1-2-1-1), près de la ligne médiane sur les touches (2-2-1) ou après les lancers francs (3/4 terrain)."
+    },
+    {
+      "question": "Sur le terrain, pourquoi interdis-tu aux joueurs de dribbler dès la réception sous presse ?",
+      "options": [
+        "Parce que le dribble consomme inutilement les huit secondes.",
+        "Parce que si le joueur arrête ensuite son dribble face à la trappe, il n'a plus aucune mobilité et risque la perte de balle ou les cinq secondes.",
+        "Parce que les règles interdisent de dribbler en zone arrière contre une zone.",
+        "Parce que cela empêche le pivot de remonter en zone avant."
+      ],
+      "bonne": 1,
+      "explication": "Prendre une demi-seconde de calme à la réception permet de lire les trois cibles et de garder son dribble disponible pour sortir d'une trappe ou attaquer le milieu libre."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pertes de balle ou de violations des huit secondes en zone arrière sur les séquences de presse adverse.",
+    "Pourcentage de sorties de presse passant par le milieu ou par un renversement court (zéro passe lobée interceptée).",
+    "Nombre d'attaques conclues en surnombre dans les cinq secondes suivant le franchissement de la ligne médiane."
+  ],
+  "duree_presentation_min": 12
+}

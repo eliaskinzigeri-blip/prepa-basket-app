@@ -1,0 +1,137 @@
+{
+  "id": "i27",
+  "level": "intermediaire",
+  "theme": "Situations",
+  "title": "Convertir l'avantage numérique : 2c1, 3c2, 4c3",
+  "resume": "Tu enseignes à ton équipe à exploiter chaque surnombre en transition ou après prise à deux grâce à l'écartement des couloirs, la fixation du défenseur et la passe supplémentaire.",
+  "objectif_equipe": "L'équipe écarte immédiatement les couloirs près des touches, fixe le défenseur avant de passer et conclut les situations de 2c1, 3c2 et 4c3 par un lay-up ou un tir grand ouvert.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Les situations d'avantage numérique — deux contre un, trois contre deux et quatre contre trois — apparaissent dès qu'une équipe court plus vite en transition ou casse une prise à deux sur demi-terrain. Ce sont des paniers faciles qui font basculer un match, mais trop d'équipes jeunes les gâchent en se précipitant, en resserrant leurs courses vers la raquette ou en lâchant la passe avant d'avoir fixé un défenseur. Ton rôle d'entraîneur est d'installer deux réflexes collectifs invariables : étirer le terrain au maximum dans la largeur et obliger chaque défenseur en retard à choisir avant de passer. Avec ces repères simples, tes joueurs transforment chaque surnombre en lay-up ou en tir grand ouvert."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "À l'entraînement, tu construis une progression stricte du deux contre un jusqu'au quatre contre trois afin que chaque joueur maîtrise tous les couloirs, quel que soit son poste. Tu matérialises avec des plots le couloir central pour le porteur et les deux couloirs latéraux collés aux lignes de touche pour les ailiers. Tu exiges que le coureur central attaque droit vers les lancers francs sans arrêter son dribble trop tôt, pendant que les partenaires restent larges et légèrement en retrait jusqu'à la ligne des trois points. Sur le quatre contre trois après prise à deux, tu ajoutes l'occupation des deux coins et l'enchaînement rapide ressortie puis passe supplémentaire."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, surveille d'abord la distance entre tes attaquants : dès que deux coureurs se rapprochent dans la même zone, un seul défenseur suffit à bloquer deux joueurs. Regarde ensuite le moment de la passe : si le porteur lâche la balle dès la ligne des trois points avant que le défenseur ne s'engage sur lui, l'avantage est perdu. En trois contre deux, observe si le ballon circule d'un côté à l'autre quand le défenseur du bas glisse, ou si le porteur force dans le trafic. Enfin, vérifie les retours des joueurs en retard : le quatrième attaquant doit suivre en pointe pour conclure ou rebondir."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne aux joueurs des images concrètes qu'ils retiennent instantanément en course. Pour les coureurs sans ballon, dis-leur : « Mettez vos chaussures sur la ligne de touche jusqu'à la ligne à trois points, puis plongez au cercle quand le défenseur sort. » Pour le porteur dans l'axe, utilise la règle du feu rouge : « Si le défenseur recule, tu continues jusqu'au panier ; s'il vient t'arrêter, tu donnes une passe simple à terre. » En quatre contre trois, apprends-leur à compter à voix haute le « un, deux ! » des passes rapides : ressortie puis passe supplémentaire vers le coin grand ouvert."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Transition 2 contre 1 en tête : 1 pousse le ballon dans le couloir central, 2 sprinte collé à la ligne de touche droite en restant à hauteur de 1 ; 3, 4 et 5 suivent derrière en deuxième vague.",
+      "defense": "D1 protège l'axe de la raquette pour retarder la progression ; D2, D3, D4 et D5 sont en retard derrière la ligne médiane.",
+      "regard_du_coach": "Vérifie que 2 reste collé à la touche sans rentrer vers l'axe et que 1 attaque droit sur D1 sans ralentir."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 arrive aux lancers francs et force D1 à sortir sur lui : 2 coupe alors au cercle pour recevoir une passe simple à terre et finir en lay-up (si D1 reculait, 1 finirait lui-même).",
+      "defense": "D1 sort à la hauteur des lancers francs pour stopper le porteur ; D2 et D3 sprintent pour revenir mais arrivent trop tard.",
+      "regard_du_coach": "Observe l'instant exact de la passe : elle ne part qu'au moment où D1 s'engage vers 1, jamais avant."
+    },
+    {
+      "temps": "3",
+      "attaque": "Transition 3 contre 2 : 1 fixe le défenseur haut au sommet et passe à 2 large à l'aile droite ; 3 sprinte au large à gauche puis plonge au bloc gauche, pendant que 4 suit au sommet et 5 arrive en soutien.",
+      "defense": "D1 contrôle le porteur 1 au haut de raquette et D2 glisse du bas vers l'aile droite pour fermer 2 ; D3, D4 et D5 reviennent encore de l'arrière.",
+      "regard_du_coach": "Assure-toi que 2 renverse immédiatement côté opposé vers 3 au lieu de dribbler face à D2 qui glisse."
+    },
+    {
+      "temps": "4",
+      "attaque": "4 contre 3 après prise à deux : 1 pénètre la raquette et ressort en kick-out vers 4 à l'aile droite, qui enchaîne aussitôt l'extra-pass vers 2 dans le coin droit pendant que 3 tient l'aile gauche et 5 suit l'action.",
+      "defense": "D1 et D5 étaient piégés haut sur la prise à deux ; D2, D3 et D4 protègent la peinture à trois, D2 sort sur 4 et laisse 2 seul dans le coin.",
+      "regard_du_coach": "Vérifie la vitesse de la deuxième passe (extra-pass) de 4 vers 2 et le maintien de la largeur par 3 à l'opposé."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1, tu pousses le couloir central tête haute et tu attaques jusqu'aux lancers francs pour fixer le défenseur. N'arrête jamais ton dribble loin du cercle et délivre une passe simple, souvent à terre, dès que l'opposant s'engage.",
+    "arriere": "En n°2, tu occupes le couloir latéral droit près de la ligne de touche et tu restes parallèle au porteur jusqu'à l'arc. Selon la réaction du dernier défenseur, tu plonges au cercle pour le lay-up ou tu te stabilizes dans le coin pour un tir ouvert.",
+    "ailier": "En n°3, tu équilibres le couloir latéral opposé sur 3 contre 2 et 4 contre 3. Quand la première passe part sur l'autre aile et attire le défenseur bas, tu coupes fort au panier ou tu prends le coin opposé prêt à tirer.",
+    "ailier_fort": "En n°4, tu suis en deuxième vague (trailer) au sommet en 3 contre 2 ou tu reçois la ressortie (kick-out) en 4 contre 3. Ta priorité est d'enchaîner sans hésiter l'extra-pass vers le coin ouvert si le défenseur sort sur toi.",
+    "pivot": "En n°5, tu déclenches souvent le surnombre par le rebond défensif et la passe d'ouverture rapide, puis tu sprintes dans l'axe. En 4 contre 3 demi-terrain, tu tiens le cercle ou la tête de raquette selon la place libérée pour le rebond offensif."
+  },
+  "points_observation": [
+    "Les coureurs latéraux gardent les pieds proches de la touche jusqu'à la ligne à trois points.",
+    "Le porteur central attaque jusqu'aux lancers francs et fixe réellement le défenseur avant de passer.",
+    "En 2 contre 1, si le défenseur recule, le porteur termine lui-même sans passe inutile.",
+    "En 3 contre 2, la balle passe de l'aile fixée vers l'autre aile ou le suiveur sans dribble superflu.",
+    "En 4 contre 3, le ballon circule vite par ressortie puis extra-pass vers le tir grand ouvert.",
+    "Les passes sont simples et précises (souvent à terre), jamais dans les pieds ni risquées."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les ailiers resserrent leurs courses vers l'axe central.",
+      "cause": "Attrait naturel du panier et crainte de manquer la passe de loin.",
+      "correction_coach": "Place des plots le long de la touche jusqu'à l'arc et interdis aux ailiers de rentrer à l'intérieur avant d'avoir passé le plot."
+    },
+    {
+      "erreur": "Le porteur passe le ballon dès la ligne à trois points avant de fixer le défenseur.",
+      "cause": "Envie de se débarrasser du ballon sous pression ou manque de confiance pour attaquer la raquette.",
+      "correction_coach": "Fixe une ligne minimale (ligne des lancers francs) que le porteur doit atteindre avant de pouvoir passer en 2 contre 1."
+    },
+    {
+      "erreur": "Arrêt du dribble loin du panier face à un défenseur qui recule.",
+      "cause": "Le joueur espère trouver une passe alors qu'il avait la voie libre vers le cercle.",
+      "correction_coach": "Donne la consigne claire : tant que le défenseur recule devant toi, attaque jusqu'au cercle et finis !"
+    },
+    {
+      "erreur": "Un joueur garde le ballon deux secondes en 4 contre 3 et laisse la défense se replacer.",
+      "cause": "Temps de lecture trop long à la réception et absence de décision prise avant l'arrivée de la balle.",
+      "correction_coach": "Impose la règle des « zéro seconde » : tirer ouvert ou enchaîner l'extra-pass immédiatement dès la réception."
+    }
+  ],
+  "retenir": [
+    "Cours large près des touches pour empêcher un défenseur de garder deux attaquants.",
+    "Fixe toujours le défenseur jusqu'aux lancers francs avant de passer.",
+    "Si le défenseur recule, finis seul ; s'il sort sur toi, passe simple.",
+    "En 3 contre 2 et 4 contre 3, fais circuler le ballon plus vite que le repli défensif.",
+    "Termine chaque surnombre par un lay-up ou un tir ouvert équilibré."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un 2 contre 1 en contre-attaque, ton meneur attaque le couloir central et ton arrière resserre sa course vers le coude dès l'entrée en zone avant. Quel problème collectif crées-tu immédiatement ?",
+      "options": [
+        "L'arrière va obligatoirement commettre une violation des trois secondes.",
+        "L'unique défenseur peut contrôler à la fois le porteur et le receveur avec un seul pas de déplacement.",
+        "Le meneur n'a plus le droit de dribbler vers la ligne de fond.",
+        "L'arbitre siffle un retour en zone arrière."
+      ],
+      "bonne": 1,
+      "explication": "Lorsque l'ailier quitte sa ligne de touche trop tôt, il réduit l'écartement et permet à un seul défenseur de fermer le tir du porteur et la ligne de passe en même temps."
+    },
+    {
+      "question": "En 3 contre 2, ton meneur attaque le haut de la raquette, attire le défenseur haut et passe à l'ailier droit. Le défenseur bas sort immédiatement fermer l'ailier droit. Quelle est la meilleure lecture collective ?",
+      "options": [
+        "L'ailier droit force un dribble dans la raquette face au défenseur bas qui arrive.",
+        "L'ailier droit passe aussitôt à l'autre ailier ou au suiveur opposé avant le repli.",
+        "Le meneur s'éloigne en zone arrière pour demander une passe de sécurité.",
+        "Les trois attaquants courent tous vers le rebond avant le tir."
+      ],
+      "bonne": 1,
+      "explication": "En 3 contre 2, dès que le défenseur bas glisse vers la première passe à l'aile, il laisse l'autre côté ouvert : une passe rapide à l'opposé libère un lay-up ou un tir grand ouvert."
+    },
+    {
+      "question": "Sur un 4 contre 3 après prise à deux sur le porteur, pourquoi insistes-tu sur l'enchaînement kick-out puis extra-pass sans dribble ?",
+      "options": [
+        "Parce que le dribble est interdit après une prise à deux en règles FIBA.",
+        "Parce qu'une deuxième passe immédiate prend le triangle défensif de vitesse avant qu'il ne coulisse vers le coin.",
+        "Parce que le pivot doit toujours toucher le ballon avant tout tir.",
+        "Parce que cela remet l'horloge des tirs à 24 secondes."
+      ],
+      "bonne": 1,
+      "explication": "Trois défenseurs peuvent couvrir la première passe ressortie, mais rarement la deuxième passe instantanée (extra-pass) vers le joueur resté libre à l'opposé."
+    }
+  ],
+  "indicateurs_match": [
+    "Pourcentage de situations à 2 contre 1 et 3 contre 2 converties par un tir près du cercle ou un tir grand ouvert.",
+    "Nombre de pertes de balle en surnombre dues à une passe trop précoce ou à des couloirs resserrés.",
+    "Utilisation efficace de l'extra-pass après prise à deux pour obtenir un tir à trois points ouvert."
+  ],
+  "duree_presentation_min": 10
+}

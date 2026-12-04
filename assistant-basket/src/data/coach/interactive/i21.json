@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Face au front pair d'une zone 2-3, place tes extérieurs 1, 2 et 3 dans chaque gap entre deux défenseurs. 1 passe à 2 à droite pour faire coulisser D2 et D4 pendant que 5 reste bas et que 4 flashe vers le poste haut."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 et 3 maintiennent la largeur pendant que 2 trouve 4 au poste haut : toute la zone 2-3 se resserre autour de lui. Quand D5 monte gêner 4, exige aussitôt la relation high-low par une passe courte de 4 pour 5 seul sous le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "4 ressort vers 3 à gauche pour aspirer la zone, puis 3 renverse vite vers 2 à droite pendant que 1 fixe le sommet. Le short corner occupé par 5 attire D4 : demande à 2 de recevoir prêt à tirer en no dip ou à fendre le gap."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes à ton groupe : 1 et 3 tiennent l'arc à gauche, 4 fixe au centre et 5 occupe le short corner. Si D4 sort vite sur le tir en no dip de 2, 2 fend le gap droit entre D2 et D4 et sert 5."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 dribble latéralement le long de l'arc ou reste figé derrière D2 pendant que 1, 3, 4 et 5 attendent sans mouvement. La zone 2-3 coulisse tranquillement sans s'ouvrir. Depuis le banc, exige des passes tendues et des attaques d'intervalles."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : contre une zone 2-3, place tes joueurs dans chaque gap et fais coulisser la balle par des passes tendues. Frappez ses trois failles : 4 au poste haut en high-low avec 5, les intervalles en dribble et le short corner."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "zone 2-3",
+      "situation": "L'adversaire se replie avec deux défenseurs hauts et trois grands alignés devant la raquette. Demande à tes cinq joueurs de faire circuler vite la balle pour étirer le bloc plutôt que de dribbler devant le mur."
+    },
+    {
+      "mot": "gap",
+      "situation": "Face à deux défenseurs de zone placés en ligne, tes extérieurs restent souvent masqués derrière eux. Replace-les systématiquement dans les intervalles entre deux joueurs pour ouvrir des lignes de passe et de pénétration."
+    },
+    {
+      "mot": "high-low",
+      "situation": "Ton attaquant 4 reçoit au poste haut et attire D5 hors de sa position sous le cercle. Exige immédiatement une passe courte vers 5 resté seul devant le panier avant que la zone ne se referme."
+    },
+    {
+      "mot": "short corner",
+      "situation": "Lorsque la balle renverse vite sur l'aile droite, D4 doit sortir contester le tir de 2. Glisse ton intérieur 5 le long de la ligne de fond entre la raquette et le coin pour punir l'angle mort."
+    },
+    {
+      "mot": "no dip",
+      "situation": "Sur un renversement rapide d'une aile à l'autre, D4 sprinte déjà pour contester le tir de ton ailier. Demande à ton tireur de garder les mains hautes et de déclencher sans descendre le ballon."
+    },
+    {
+      "mot": "front pair",
+      "situation": "Deux défenseurs adverses bloquent le haut de la raquette au démarrage de ton attaque. Fais attaquer l'axe par 1 pour fixer ce duo tout en plaçant tes ailiers dans les espaces ouverts derrière eux."
+    }
+  ]
+}

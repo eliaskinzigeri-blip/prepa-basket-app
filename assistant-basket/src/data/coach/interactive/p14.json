@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Prépare ton équipe contre les junk defenses, qui mélangent zone et marquage strict. En box-and-1, D1, D3, D4 et D5 gardent un carré devant la raquette pendant que D2 colle le 2 partout en chaser, laissant le 1, le 3, le 4 et le 5 jouer à quatre contre quatre."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Pour briser la box-and-1, demande au 5 de flasher au cœur du carré afin de fixer D1, D3, D4 et D5 sur la passe du 3. En haut, le 2 pose un écran au 1 pour piéger son chaser D2 et libérer le 1 vers l'aile droite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Contre une triangle-and-2, D1 et D2 collent le 1 et le 2 pendant que D3, D4 et D5 tiennent un triangle bas. Fais enchaîner deux renversements entre 1, 3 et 4 pour ouvrir un tir au 4 dans le coin, puis envoie le 5 punir leurs écrans de retard."
+    },
+    {
+      "type": "role",
+      "texte": "Demande au 2 de répondre au face-guard de D2, qui tourne le dos au ballon, par des démarquages en V : pousse D2 d'abord vers la raquette puis ressors sec à l'aile recevoir la passe du 1, pendant que le 3, le 4 et le 5 écartent."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 panique sous la pression du chaser D2 et force un tir contesté à neuf mètres pendant que les quatre autres restent spectateurs. Depuis le banc, calme ton tireur et utilise-le comme poseur d'écran pour libérer le 1, le 3, le 4 et le 5."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe face aux junk defenses : transforme le joueur ciblé en écranneur contre box-and-1 et triangle-and-2, exige des démarquages en V contre le face-guard, fixe le cœur au poste haut et attaque agressivement leurs écrans de retard."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "junk defenses",
+      "situation": "Après plusieurs tirs réussis d'un de tes scoreurs, l'adversaire sort du temps-mort avec une de ses junk defenses : une zone réduite combinée à un marquage individuel strict. Rassure ton groupe depuis le banc et fais poser des écrans par le joueur suivi pour libérer les quatre autres."
+    },
+    {
+      "mot": "box-and-1",
+      "situation": "Ton arrière est poursuivi partout pendant que les quatre autres défenseurs forment un carré devant la raquette en box-and-1. Place ton pivot au cœur du carré et utilise l'arrière ciblé comme poseur d'écran pour ouvrir des tirs faciles à ses partenaires."
+    },
+    {
+      "mot": "chaser",
+      "situation": "Un chaser adverse colle ton meilleur tireur sans jamais regarder le ballon ni changer sur les écrans. Transforme cette obsession en avantage en envoyant ce tireur poser des écrans porteurs au meneur pour ouvrir l'axe central."
+    },
+    {
+      "mot": "triangle-and-2",
+      "situation": "Tes deux extérieurs scoreurs sont suivis individuellement pendant que trois défenseurs tiennent un triangle en zone : c'est une triangle-and-2. Fais enchaîner deux renversements rapides aux trois autres joueurs pour trouver un tir grand ouvert dans le coin."
+    },
+    {
+      "mot": "face-guard",
+      "situation": "Le défenseur du joueur ciblé se place poitrine contre poitrine en face-guard, dos complètement tourné au ballon. Demande à ton attaquant d'utiliser des coupes dans le dos ou des main-à-main puisque le défenseur ne voit plus la passe."
+    },
+    {
+      "mot": "démarquages en V",
+      "situation": "Face à un défenseur collant à l'aile, interdis à tes joueurs d'attendre la balle à l'arrêt. Exige des démarquages en V secs : deux pas vers la raquette avec contact contrôlé puis sortie explosive vers l'arc pour recevoir proprement."
+    },
+    {
+      "mot": "écrans de retard",
+      "situation": "Contre une défense combinée, les chasseurs ne suivent pas le tir et la zone doit couvrir beaucoup de terrain. Envoie tes joueurs attaquer la peinture au tir car leurs écrans de retard cèdent souvent au rebond offensif."
+    }
+  ]
+}

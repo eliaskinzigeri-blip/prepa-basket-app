@@ -1,0 +1,393 @@
+[
+  {
+    "id": "p14-e1",
+    "lesson_id": "p14",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Démarquage en V et écran piège du joueur chassé",
+    "resume": "Automatiser le démarquage en V contre un marquage strict et l'enchaînement écran porteur ou main-à-main pour libérer le porteur.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme des groupes de quatre joueurs avec un ballon par groupe : deux attaquants (un meneur au sommet et un arrière dans le coin droit) et deux défenseurs (un sur le porteur, un chasseur en marquage face à l'attaquant sur l'arrière). Place quatre plots pour matérialiser le carré de la raquette. Les autres joueurs attendent derrière la ligne médiane et entrent par vagues toutes les trois séquences en inversant attaque et défense après chaque passage.",
+    "deroulement": [
+      {
+        "etape": "Mise en route technique",
+        "duree_min": 2,
+        "description": "À blanc sans opposition active, les attaquants répètent le démarquage en V à l'aile puis l'écran porteur vers le sommet."
+      },
+      {
+        "etape": "Lecture sur chasseur sans changement",
+        "duree_min": 4,
+        "description": "Le chasseur colle l'arrière en interdisant tout changement. L'arrière choisit soit le démarquage en V vers l'aile, soit la montée en écran porteur pour ouvrir le couloir au meneur."
+      },
+      {
+        "etape": "Enchaînement main-à-main et finition",
+        "duree_min": 4,
+        "description": "Sur réception du ballon après démarquage, l'arrière joue un main-à-main en dribble si le chasseur le colle dans le dos, puis les deux attaquants concluent par un tir ouvert."
+      }
+    ],
+    "consignes_coach": [
+      "« Pousse ton défenseur de deux pas vers la raquette avant de ressortir sec à l'aile ! »",
+      "« Si le chasseur te colle partout, ne force pas la réception : monte poser un écran solide sur le défenseur du meneur. »",
+      "« Meneur, attaque l'épaule de l'écran dès que le chasseur s'accroche derrière son joueur. »",
+      "« Jouez à deux mains et protégez la passe loin du bras du chasseur. »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Quatre démarquages en V sur cinq permettent une réception propre sans perte de balle.",
+      "L'écran porteur est immobile pendant une seconde avant le passage du meneur.",
+      "Le porteur lit l'ouverture en moins de deux secondes après l'écran."
+    ],
+    "erreurs_frequentes": [
+      "Courir en demi-cercle mou au lieu de planter un appui franc dans la raquette sur le démarquage en V.",
+      "Réclamer la balle à neuf mètres du cercle avec le défenseur dans les mains."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, travaille sur un seul côté en rotation continue attaque-défense toutes les deux actions.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, utilise les deux demi-terrains simultanément avec un groupe de quatre sur chaque panier."
+    },
+    "variante_plus_facile": "Le chasseur défend à 70 pour cent d'intensité en gardant les mains derrière le dos sur le premier temps.",
+    "variante_plus_difficile": "Ajoute un défenseur de zone dans la raquette qui oblige les deux attaquants à finir par un tir extérieur ou un flotteur.",
+    "progression": "Prépare l'utilisation des espaces face à une vraie zone réduite à trois ou quatre défenseurs dans l'exercice suivant."
+  },
+  {
+    "id": "p14-e2",
+    "lesson_id": "p14",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 + 1 chasseur : toucher le poste haut",
+    "resume": "Exploiter le cœur du carré défensif de la box-and-1 en attaquant à trois libres plus un joueur ciblé contre une zone réduite.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme deux équipes de quatre joueurs (ou trois équipes de quatre en rotation si l'effectif atteint douze joueurs). En défense, trois joueurs forment un triangle réduit devant la raquette tandis qu'un chasseur en chasuble de couleur différente suit un attaquant désigné sans jamais l'abandonner. Les attaquants libres se placent au sommet, à l'aile gauche et dans le coin droit, pendant que le joueur chassé évolue à l'aile droite.",
+    "deroulement": [
+      {
+        "etape": "Mise en place des repères",
+        "duree_min": 2,
+        "description": "L'entraîneur place la défense réduite et rappelle au chasseur l'interdiction absolue d'aider sur les autres attaquants."
+      },
+      {
+        "etape": "Jeu libre avec objectif poste haut",
+        "duree_min": 5,
+        "description": "Les attaquants cherchent à toucher un partenaire qui flashe aux lancers francs après au moins un renversement."
+      },
+      {
+        "etape": "Enchaînement avec écran du chassé",
+        "duree_min": 5,
+        "description": "Le joueur chassé alterne coupes au poste haut et écrans non porteurs sur les défenseurs de la zone avant le tir."
+      }
+    ],
+    "consignes_coach": [
+      "« Faites bouger les trois défenseurs de zone d'un côté à l'autre avant d'entrer la balle aux lancers francs ! »",
+      "« Dès que le ballon touche le poste haut, les deux autres joueurs libres coupent vers les coins ou la ligne de fond. »",
+      "« Chassé, pose un écran sur un défenseur de zone pour casser leur triangle ! »",
+      "« Ne vous arrêtez jamais : passe et bouge à chaque action. »"
+    ],
+    "regles_et_score": "1 point par panier marqué normalement ; +1 point bonus si le tir est précédé d'une passe au poste haut (dans la zone des lancers francs) ; +1 point bonus si le tir vient d'un écran posé par le joueur chassé. Le chasseur n'a pas le droit de quitter son joueur ; si la zone commet une faute ou encaisse deux bonus d'affilée, les équipes inversent les rôles.",
+    "criteres_reussite": [
+      "Le ballon atteint le poste haut sur au moins deux possessions sur trois.",
+      "Au moins deux renversements d'aile sont effectués avant le tir.",
+      "Le joueur chassé déclenche au moins un écran utile par possession."
+    ],
+    "erreurs_frequentes": [
+      "S'entêter à passer la balle au joueur chassé alors qu'un partenaire est seul aux lancers francs.",
+      "Rester statique au poste haut après avoir reçu le ballon au lieu de fixer et ressortir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, joue en continu à quatre contre quatre en changeant le rôle du joueur chassé toutes les trois minutes.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, fais tourner trois équipes de quatre sur deux paniers ou avec une équipe en attente qui remplace après deux paniers encaissés."
+    },
+    "variante_plus_facile": "Limite les défenseurs de zone à rester avec un pied dans la raquette tant que le ballon n'est pas entré au poste haut.",
+    "variante_plus_difficile": "Limite les attaquants à un maximum de deux dribbles par réception pour imposer la circulation rapide du ballon.",
+    "progression": "Enrichit la lecture collective avec un quatrième défenseur de zone en box-and-1 complète dans l'exercice suivant."
+  },
+  {
+    "id": "p14-e3",
+    "lesson_id": "p14",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Briser le carré de la box-and-1 par l'écran et le flash",
+    "resume": "Répéter à cinq contre cinq l'entrée de balle au cœur du carré combinée à l'écran du joueur ciblé.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme deux équipes de cinq joueurs (si le groupe compte douze à quinze joueurs, les remplaçants tournent sur les postes extérieurs toutes les deux possessions). La défense se place en box-and-1 : quatre défenseurs aux quatre coins du carré de la raquette et un chasseur désigné sur le poste 2. L'attaque démarre systématiquement par une passe du meneur vers l'aile gauche avant le déclenchement.",
+    "deroulement": [
+      {
+        "etape": "Démonstration guidée",
+        "duree_min": 2,
+        "description": "Le coach montre le double mouvement : le poste 5 flashe au milieu du carré pendant que le poste 2 remonte poser un écran au poste 1."
+      },
+      {
+        "etape": "Séquences à trois options",
+        "duree_min": 5,
+        "description": "L'ailier gauche lit la priorité : passe au poste haut vers le pivot, renversement sur la coupe du meneur après l'écran du 2, ou remise dans le coin gauche."
+      },
+      {
+        "etape": "Possessions enchaînées avec rebond",
+        "duree_min": 5,
+        "description": "Les séquences continuent jusqu'au rebond défensif ou un tir marqué après rebond offensif afin de travailler la deuxième chance."
+      }
+    ],
+    "consignes_coach": [
+      "« Pivot, arrive aux lancers francs les mains hautes et le buste face à l'ailier ! »",
+      "« Arrière ciblé, touche le dos du défenseur du meneur avant de glisser libre vers l'espace. »",
+      "« Dès que le tir part, trois attaquants plongent au rebond offensif : leurs écrans de retard sont cassés ! »",
+      "« Pas de passe lobée lente au-dessus du carré : utilisez une passe tendue ou à terre. »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'équipe enchaîne l'écran du joueur chassé et le flash au poste haut dans un délai de quatre secondes.",
+      "Le ballon ressort vers un tir ouvert dans le coin, à l'aile ou près du cercle sans tir contesté.",
+      "Au moins deux attaquants attaquent le rebond offensif à chaque tir."
+    ],
+    "erreurs_frequentes": [
+      "L'arrière ciblé court dans le vide sans toucher le défenseur lors de son écran.",
+      "Le pivot flashe trop tard après que la défense s'est déjà refermée sur le ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, garde deux cinq fixes et inverse attaque et défense toutes les trois minutes.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, constitue trois groupes de quatre à cinq joueurs avec rotation immédiate de l'équipe gagnante ou toutes les deux possessions."
+    },
+    "variante_plus_facile": "Annonce à l'avance si la défense reste passive sur le poste haut pour permettre aux joueurs de repérer la passe facile.",
+    "variante_plus_difficile": "Autorise le défenseur ciblé à changer de cible en cours de séquence après un temps mort fictif de l'entraîneur.",
+    "progression": "Applique le même sang-froid face à deux chasseurs simultanés contre une triangle-and-2 dans l'exercice suivant."
+  },
+  {
+    "id": "p14-e4",
+    "lesson_id": "p14",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "Triangle-and-2 : deux renversements et surcharge",
+    "resume": "Punir une défense à trois joueurs en triangle et deux chasseurs grâce à la surcharge d'un côté puis au renversement rapide vers le coin opposé.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme deux équipes de cinq joueurs (ou trois équipes avec rotation toutes les deux possessions). En défense, trois joueurs gardent un triangle serré (un au niveau des lancers francs, deux aux blocs bas) tandis que deux chasseurs marquent strictement les postes 1 et 2. L'attaque place ses trois joueurs libres sur un côté (aile, coin, bloc bas) et utilise les deux joueurs chassés comme poseurs d'écrans porteurs ou non porteurs.",
+    "deroulement": [
+      {
+        "etape": "Mise en place du triangle",
+        "duree_min": 2,
+        "description": "Le coach place les trois défenseurs de triangle et précise les consignes de renversement aux cinq attaquants."
+      },
+      {
+        "etape": "Jeu contraint à deux renversements",
+        "duree_min": 6,
+        "description": "L'attaque doit faire passer le ballon d'un côté à l'autre deux fois minimum en impliquant au moins un écran des deux joueurs ciblés."
+      },
+      {
+        "etape": "Sanction coin opposé et rebond",
+        "duree_min": 6,
+        "description": "Le jeu devient libre dès le deuxième renversement, avec valorisation des tirs ouverts aux coins et des rebonds offensifs."
+      }
+    ],
+    "consignes_coach": [
+      "« Fixez le sommet du triangle puis renversez vite vers le coin opposé ! »",
+      "« Les deux joueurs chassés : posez des écrans croisés pour piéger vos deux chasseurs et libérer une sortie au large. »",
+      "« Tireurs libres, soyez prêts mains levées avant même l'arrivée de la passe ! »",
+      "« Allez au rebond offensif à trois dès que le ballon quitte les mains du tireur. »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus pour un tir réussi depuis l'aile ou le coin après deux renversements ; +1 point bonus par rebond offensif suivi d'un tir. Chaque perte de balle offre 1 point à la défense. L'équipe qui atteint 12 points gagne la manche et inverse les rôles.",
+    "criteres_reussite": [
+      "Les deux renversements sont réalisés en moins de huit secondes sur les trois quarts des possessions.",
+      "Un tir ouvert dans le coin ou à l'aile est obtenu sur au moins deux actions sur trois.",
+      "Les deux joueurs chassés posent au moins un écran collectif par possession."
+    ],
+    "erreurs_frequentes": [
+      "Forcer la passe directement vers l'un des deux joueurs chassés dès la première passe.",
+      "Laisser les trois joueurs libres du même côté sans jamais attaquer le coin opposé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, maintiens les deux cinq et change les deux joueurs chassés à mi-parcours.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, les joueurs supplémentaires entrent par paires ou par équipes de cinq toutes les trois possessions."
+    },
+    "variante_plus_facile": "Supprime les chasseurs sur les cinq premières secondes puis libère-les pour aider les joueurs à lire d'abord le triangle à trois.",
+    "variante_plus_difficile": "Impose un chrono fictif de quatorze secondes par possession pour accélérer les renversements.",
+    "progression": "Enchaîne sur la bascule dynamique entre défense individuelle et défense mixte en plein jeu dans l'exercice suivant."
+  },
+  {
+    "id": "p14-e5",
+    "lesson_id": "p14",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : annonce surprise de défense mixte",
+    "resume": "Reconnaître à la volée le passage adverse d'une défense individuelle à une box-and-1 ou triangle-and-2 et adapter aussitôt l'attaque.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq jouent en demi-terrain (avec un troisième groupe de deux à cinq remplaçants qui entrent à la volée toutes les deux minutes si l'effectif dépasse dix joueurs). Avant chaque remise en jeu, le coach montre discrètement aux défenseurs un carton ou un code gestuel : défense individuelle, box-and-1 ou triangle-and-2, en désignant le ou les joueurs à chasser. L'attaque doit identifier la défense dès la montée de balle.",
+    "deroulement": [
+      {
+        "etape": "Explication des codes et des annonces",
+        "duree_min": 2,
+        "description": "Le coach fixe les annonces verbales attendues des attaquants (« Carré ! », « Triangle ! ») pour guider l'équipe dès la réception."
+      },
+      {
+        "etape": "Séquences à défense aléatoire",
+        "duree_min": 8,
+        "description": "Sur huit possessions alternées, la défense change de système à chaque arrêt de jeu et l'attaque doit adapter sa réponse."
+      },
+      {
+        "etape": "Enchaînement avec changement en cours de possession",
+        "duree_min": 6,
+        "description": "À l'annonce vocale du coach pendant une remise ou après un repli, la défense bascule instantanément de l'individuelle vers une défense mixte."
+      }
+    ],
+    "consignes_coach": [
+      "« Meneur, annonce fort dès le rond central : carré, triangle ou individuelle ! »",
+      "« Ne perdez pas quatre secondes à vous regarder : si c'est box-and-1, je veux un flash aux lancers francs tout de suite. »",
+      "« Joueur ciblé, ne t'énerve pas : deviens l'écranneur prioritaire dès que tu vois le chasseur te coller. »",
+      "« Chargez le rebond offensif dès qu'un tir extérieur part. »"
+    ],
+    "regles_et_score": "1 point par panier ; +2 points bonus si l'attaque identifie à haute voix le système défensif en moins de quatre secondes ET marque après une action conforme (poste haut sur box-and-1, deux renversements sur triangle-and-2 ou écran du chassé). Un arrêt défensif sur perte de balle rapporte 2 points à la défense. Manche en 15 points.",
+    "criteres_reussite": [
+      "L'annonce collective du type de défense est faite sur au moins quatre possessions sur cinq.",
+      "Aucune possession ne se termine par un tir forcé à neuf mètres du joueur chassé.",
+      "L'équipe marque au moins un panier sur rebond offensif durant la séquence."
+    ],
+    "erreurs_frequentes": [
+      "Continuer à dérouler le jeu contre défense individuelle alors que quatre défenseurs forment déjà un carré.",
+      "Oublier de communiquer entre attaquants, laissant le joueur ciblé isolé sans écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, reste en cinq contre cinq continu avec changement de rôle toutes les quatre possessions.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, les joueurs en attente observent depuis la ligne de touche et doivent crier eux aussi la lecture défensive avant d'entrer."
+    },
+    "variante_plus_facile": "Maintiens la même défense mixte pendant trois possessions consécutives avant de changer de dispositif.",
+    "variante_plus_difficile": "Déclenche la bascule défensive après la première passe en attaque pour obliger les joueurs à lire en plein mouvement.",
+    "progression": "Prépare directement le match dirigé tout-terrain avec gestion du chrono et des défenses combinées."
+  },
+  {
+    "id": "p14-e6",
+    "lesson_id": "p14",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir les défenses combinées en 5 contre 5",
+    "resume": "Disputer un match tout-terrain où la défense utilise box-and-1 et triangle-and-2 pour tester la lucidité, la circulation de balle et le rebond offensif de l'attaque.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier (ou demi-terrain si une seule moitié est disponible, avec remise en jeu au milieu après chaque arrêt), deux équipes s'affrontent en cinq contre cinq sur deux périodes de huit minutes. Si l'effectif dépasse dix joueurs, chaque équipe gère deux à trois remplaçants avec rotations libres toutes les deux minutes. Chaque équipe doit défendre au moins une période sur deux en box-and-1 ou en triangle-and-2 sur le ou les meilleurs marqueurs adverses.",
+    "deroulement": [
+      {
+        "etape": "Briefing tactique d'avant-match",
+        "duree_min": 2,
+        "description": "Chaque équipe désigne son plan contre la défense combinée et identifie ses poseurs d'écrans prioritaires."
+      },
+      {
+        "etape": "Première mi-temps dirigée",
+        "duree_min": 8,
+        "description": "L'équipe A défend en box-and-1 pendant que l'équipe B applique les principes de renversement, poste haut et écrans."
+      },
+      {
+        "etape": "Ajustement et deuxième mi-temps",
+        "duree_min": 8,
+        "description": "Les rôles s'inversent et la défense choisit librement entre box-and-1 et triangle-and-2 à chaque repli."
+      },
+      {
+        "etape": "Bilan collectif de fin de match",
+        "duree_min": 2,
+        "description": "Retour rapide sur le nombre de renversements, d'écrans du joueur chassé et de rebonds offensifs captés."
+      }
+    ],
+    "consignes_coach": [
+      "« Annoncez la défense dès la transition pour ne pas perdre de temps sur les vingt-quatre secondes ! »",
+      "« Joueurs chassés, soyez fiers d'offrir des paniers faciles à vos partenaires grâce à vos écrans. »",
+      "« Si la défense change de cible en match, adaptez-vous tout de suite sans attendre le temps mort ! »",
+      "« Finissez chaque possession par trois joueurs agressifs au rebond offensif. »"
+    ],
+    "regles_et_score": "Décompte match officiel (2 points par panier intérieur, 3 points derrière l'arc, 1 point par lancer franc sur faute de tir) PLUS bonus thématiques : +2 points à l'attaque pour tout panier marqué après un écran du joueur chassé ou une fixation au poste haut contre box-and-1 ; +2 points pour un panier après deux renversements contre triangle-and-2 ; +1 point par rebond offensif converti. Un tir forcé du joueur chassé sans aucun écran ni renversement enlève 1 point à son équipe.",
+    "criteres_reussite": [
+      "Au moins soixante pour cent des paniers en demi-terrain sont marqués après un renversement ou une passe au poste haut.",
+      "Le(s) joueur(s) chassé(s) posent plus d'écrans qu'ils ne prennent de tirs contestés.",
+      "L'équipe capte au moins un tiers de ses tirs manqués au rebond offensif."
+    ],
+    "erreurs_frequentes": [
+      "Oublier les principes collectifs dès que le score devient serré et revenir au jeu individuel du leader.",
+      "Négliger le repli défensif quand les joueurs libres manquent un tir ouvert."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, supprime les remplacements et prévois deux pauses hydratation d'une minute pour garder la lucidité.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, organise des rotations toutes les deux minutes ou deux équipes de cinq plus un groupe arbitral et statistique qui relève les bonus en direct."
+    },
+    "variante_plus_facile": "Autorise un temps mort tactique supplémentaire de trente secondes par mi-temps à chaque équipe pour réajuster les placements.",
+    "variante_plus_difficile": "Permets à la défense de basculer à sa guise entre individuelle, box-and-1 et triangle-and-2 sans prévenir avant la montée de balle.",
+    "progression": "Prépare l'équipe à affronter sereinement toute défense combinée rencontrée en championnat officiel."
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le départ du screen the screener (ou pick the picker) : 1 tient la balle à l'aile droite devant D1, 3 patiente en pointe gauche devant D3, et 2 pose un cross screen solide dans la raquette pour amener 5 au bloc droit devant D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le premier écran de 2 attire l'attention de D2 sur 5 au bloc droit devant D5. Demande aussitôt à 3 de descendre poser un down-screen dans le dos de D2 pour libérer 2 vers la pointe gauche, pendant que 1 fixe D1 à l'aile."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Exige que 3 reste immobile sur son down-screen pour bloquer D2, pendant que 5 occupe D5 au bloc droit. Demande à 2 de frotter l'épaule de 3 pour sortir grand ouvert en pointe gauche, et à 1 de le servir dans le tempo pour tirer à 3 points."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 et D5 ont changé sur le premier cross screen, fais lire le gain immédiat : 5 verrouille le petit D2 au bloc droit tandis que 2 attire D5 en haut. Exige que 2 serve aussitôt ce mismatch au poste bas avec 1 et 3 en soutien."
+    },
+    {
+      "type": "role",
+      "texte": "Ce que tu peux aussi demander à 2 : poser un ram screen sur D5 aux lancers francs juste avant que 5 ne monte faire écran pour 1 au sommet. Retardé par 2, D5 laisse toute l'avance à 1 et 5 pendant que 3 écarte D3 au coin."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective : voir 2 couper vers le haut avant que 3 ne soit immobile sur son down-screen, pendant que 1 et 5 attendent. 2 heurte son poseur ou laisse D2 glisser devant lui : depuis le banc, exige un temps d'arrêt pour sauver le pick the picker."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour ton équipe : en screen the screener, exige un cross screen solide de 2 pour 5, l'immobilité de 3 sur le down-screen, puis une coupe épaule contre épaule. Demande à 1 et 2 de lire d'abord le mismatch au bloc bas."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "screen the screener",
+      "situation": "Ton arrière pose un écran près du panier pour le pivot, et son défenseur relâche son attention vers la passe intérieure. Sur ce signal screen the screener, demande à l'ailier de descendre aussitôt bloquer le défenseur distrait pour libérer le poseur à 3 points."
+    },
+    {
+      "mot": "pick the picker",
+      "situation": "Le ballon est à l'aile droite et tu annonces pick the picker depuis le banc. Demande au premier poseur d'attendre l'écran descendant de l'ailier après son blocage au poste bas, puis d'exploser vers le haut de la raquette."
+    },
+    {
+      "mot": "cross screen",
+      "situation": "Le meneur tient la balle à l'aile droite tandis que ton pivot est côté faible sous la raquette. Ordonne à un extérieur de poser un cross screen en largeur dans la peinture pour amener le pivot prendre position côté ballon."
+    },
+    {
+      "mot": "down-screen",
+      "situation": "Après un écran transversal dans la raquette, le défenseur du premier poseur reste collé bas à regarder la peinture. Envoie l'ailier poser un down-screen dans son dos depuis le haut de la raquette pour libérer le shooteur en tête."
+    },
+    {
+      "mot": "ram screen",
+      "situation": "Avant que ton pivot ne monte poser un écran au meneur en tête de raquette, demande à un ailier d'appliquer un ram screen sur le défenseur intérieur aux lancers francs. Ce retard permet au pivot de poser l'écran porteur et de rouler libre."
+    },
+    {
+      "mot": "mismatch",
+      "situation": "Sur un écran dans la raquette, les deux défenseurs changent et laissent un petit défenseur sur ton pivot au poste bas. Exige du porteur qu'il serve immédiatement ce mismatch près du cercle pendant que les trois autres écartent le jeu."
+    }
+  ]
+}

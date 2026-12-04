@@ -1,0 +1,255 @@
+[
+  {
+    "id": "p22-e1",
+    "lesson_id": "p22",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Enchaînement serpent, dribble de recul et tir en cloche",
+    "resume": "Les joueurs automatisent les trois formes de second dribble autour de plots puis enchaînent avec un tir en cloche ou une passe tendue.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers identiques sur chaque aile pour limiter l'attente. Place un plot en tête de raquette figurant le poseur d'écran, un plot au coude pour la feinte d'aide et une ligne de deux plots à trois mètres du cercle pour le contreur intérieur. Un passeur attend dans le coin. Chaque joueur part avec un ballon depuis l'aile, exécute un premier dribble d'attaque puis son second dribble technique avant de finir au tir en cloche ou de passer dans le coin. Tu te tiens sous le panier pour vérifier la tête levée et l'équilibre.",
+    "deroulement": [
+      {"etape": "Échauffement du second dribble", "duree_min": 3, "description": "Chaque joueur réalise cinq dribbles rapides sur place puis un dribble de décalage latéral ou arrière en gardant les yeux sur toi qui montres des doigts à compter."},
+      {"etape": "Dribble en serpent et tir en cloche", "duree_min": 4, "description": "Le porteur contourne le plot d'écran, croise devant le plot suivant en serpentant vers l'axe puis s'arrête avant la ligne à trois mètres pour lever un tir en cloche."},
+      {"etape": "Dribble de recul et passe tendue", "duree_min": 3, "description": "Au signal « sortie haute ! », le porteur recule d'un dribble d'appui vers l'arrière et adresse une passe tendue au partenaire placé dans le coin, qui change ensuite de rôle."}
+    ],
+    "consignes_coach": [
+      "Garde les épaules basses et le ballon protégé contre la hanche pendant le changement de direction.",
+      "Lis mes doigts avant de tirer : jamais les yeux sur la balle.",
+      "Arrête ta course avant la ligne de plots à trois mètres pour lever le tir en cloche proprement.",
+      "Sur le dribble de recul, pousse fort sur le pied avant pour rouvrir ton angle de passe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "8 passages sur 10 avec tête levée pendant tout le second dribble.",
+      "Aucun contact avec la ligne de plots des trois mètres avant le tir en cloche.",
+      "La passe après dribble de recul arrive directement dans la cible du partenaire."
+    ],
+    "erreurs_frequentes": [
+      "Se relever buste droit au moment du dribble en serpent.",
+      "Dribbler trop près du plot à trois mètres avant de déclencher le tir en cloche.",
+      "Regarder le ballon lors du dribble de recul."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "N'utilise qu'un seul côté du terrain avec un passeur fixe qui tourne toutes les quatre répétitions.",
+      "plus_de_joueurs": "Ajoute un troisième atelier dans l'axe ou utilise les deux paniers du gymnase."
+    },
+    "variante_plus_facile": "Supprime l'annonce des doigts et laisse le joueur choisir la main la plus confortable.",
+    "variante_plus_difficile": "Place un défenseur passif avec un coussin ou les bras levés à trois mètres pour obliger à hausser la cloche du tir.",
+    "progression": "L'exercice suivant introduit un vrai défenseur d'aide qui feinte ou s'engage pour obliger à lire son buste."
+  },
+  {
+    "id": "p22-e2",
+    "lesson_id": "p22",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 lecture du buste : feinte d'aide ou engagement",
+    "resume": "Après avoir débordé son vis-à-vis sur l'aile, le porteur garde son dribble vivant pour lire si le second défenseur feinte ou s'engage.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille côté droit du demi-terrain avec deux attaquants (aile droite et coin droit) et deux défenseurs (D1 en retard volontaire d'un pas sur l'aile, D2 face au coin). Un groupe de quatre attend hors du terrain. Le porteur attaque D1 dès le coup de sifflet et entre vers le coude. Sur ton signal discret dans le dos de l'attaque, D2 choisit soit une feinte d'aide d'un pas avant de reculer, soit un engagement des deux pieds dans la raquette. Les duos attaquent puis passent en défense pendant que le groupe suivant entre.",
+    "deroulement": [
+      {"etape": "Démonstration des deux lectures", "duree_min": 2, "description": "Montre une action avec feinte où le porteur continue au tir en cloche, puis une action avec engagement franc suivie de la passe au coin."},
+      {"etape": "Série avec annonce visible", "duree_min": 4, "description": "D2 choisit feinte ou engagement selon ton signe ; le porteur s'entraîne à garder le dribble vivant et à annoncer sa lecture."},
+      {"etape": "Série libre en rythme réel", "duree_min": 4, "description": "D2 varie librement ses choix dès que le dribbleur passe le coude, et le tireur du coin glisse pour rester visible."}
+    ],
+    "consignes_coach": [
+      "Ne ramasse jamais ta balle sur un simple pas de feinte : pousse encore un dribble !",
+      "Regarde le buste de D2, oublie ses mains qui bougent.",
+      "Coin droit : glisse vers la ligne de fond ou remonte d'un mètre pour rester dans sa ligne de passe.",
+      "Si D2 met ses deux pieds dans la raquette, la balle part aussitôt dans le coin."
+    ],
+    "regles_et_score": "Chaque duo joue 6 possessions offensives. 2 points pour un panier marqué après la bonne lecture (tir en cloche ou lay-up sur feinte, tir ouvert au coin après engagement de D2). 1 point bonus si le porteur n'a jamais arrêté son dribble sur une feinte. 0 point et perte de possession si le dribbleur ramasse la balle sur une simple feinte ou force un tir devant deux défenseurs. Le duo avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 5 actions sur 6 sans arrêt de dribble réflexe sur feinte d'aide.",
+      "La passe au coin part en moins d'une seconde dès que D2 met deux pieds dans la raquette.",
+      "Le partenaire du coin ajuste son placement sur chaque pénétration."
+    ],
+    "erreurs_frequentes": [
+      "S'arrêter net au coude dès que D2 tend les bras.",
+      "Forcer la passe au coin alors que D2 est déjà revenu sur son joueur.",
+      "Le joueur du coin reste immobile derrière le panier sans offrir d'angle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner trois duos sur le même côté avec une récupération courte entre chaque passage.",
+      "plus_de_joueurs": "Ouvre un second atelier symétrique côté gauche avec deux autres duos."
+    },
+    "variante_plus_facile": "D2 garde les mains derrière le dos pour obliger l'attaquant à lire uniquement le déplacement de son buste.",
+    "variante_plus_difficile": "D1 a le droit de revenir à pleine vitesse dans le dos du porteur pour l'obliger à protéger la balle.",
+    "progression": "L'exercice suivant ajoute un écran porteur et un intérieur défensif pour travailler le dribble en serpent et le dribble de recul."
+  },
+  {
+    "id": "p22-e3",
+    "lesson_id": "p22",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 écran porteur : serpent ou dribble de recul",
+    "resume": "En sortie d'écran porteur haut, le porteur utilise le second dribble adapté à la défense du pivot pour servir le rouleur, ressortir à l'aile ou finir au tir en cloche.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Installe un 3c3 en demi-terrain : un porteur au sommet, un poseur d'écran intérieur et un ailier dans le coin gauche. Trois défenseurs se placent face à eux. Deux autres trios attendent derrière la ligne médiane. À chaque séquence, tu fixes la consigne du défenseur du poseur : soit il reste en retrait dans la raquette, soit il sort fort sur le porteur. Après deux possessions, la défense sort, l'attaque passe en défense et un trio frais entre. Tu te places à l'aile droite pour observer l'angle de sortie et le placement du rouleur.",
+    "deroulement": [
+      {"etape": "Écran face à une défense en retrait", "duree_min": 4, "description": "Le défenseur du poseur recule vers le lancer franc ; le porteur serpente devant son poursuivant pour le bloquer dans le dos et lit le tir en cloche ou la passe au coin."},
+      {"etape": "Écran face à une sortie haute", "duree_min": 4, "description": "Le défenseur du poseur sort fort à deux sur le porteur ; celui-ci recule d'un dribble d'appui pour ouvrir la passe vers le poseur qui plonge ou vers l'ailier."},
+      {"etape": "Lecture libre de la défense", "duree_min": 4, "description": "La défense choisit librement retrait ou sortie haute au départ de l'écran, et l'attaque doit s'adapter sans hésiter."}
+    ],
+    "consignes_coach": [
+      "Passe épaule contre épaule sur l'écran, puis coupe devant les hanches de ton poursuivant.",
+      "Si deux défenseurs viennent sur toi, recule d'un dribble pour voir tout le terrain.",
+      "Poseur : roule vers le cercle les mains hautes dès que le porteur fixe la défense.",
+      "Coin gauche : reste prêt à glisser à l'aile si ton défenseur s'enfonce dans la raquette."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le porteur garde son poursuivant dans le dos sur au moins 7 sorties en retrait sur 10.",
+      "Sur sortie haute, aucune passe lobée risquée : le dribble de recul ouvre une passe tendue.",
+      "Le rouleur ou le joueur du coin reçoit dans le bon tempo lorsque deux défenseurs fixent le ballon."
+    ],
+    "erreurs_frequentes": [
+      "Passer trop loin de l'écran, ce qui laisse le poursuivant passer devant.",
+      "Sauter en l'air devant une prise à deux au lieu de reculer en dribble.",
+      "Rouler trop vite dans les pieds du porteur alors qu'il serpente."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 en retirant le défenseur du coin, pour faciliter la lecture entre rouleur et tir en cloche.",
+      "plus_de_joueurs": "Ajoute un quatrième attaquant et un quatrième défenseur sur l'autre aile pour varier les ressorts."
+    },
+    "variante_plus_facile": "Le défenseur du porteur passe toujours au-dessus lentement et l'intérieur annonce sa couverture à voix haute.",
+    "variante_plus_difficile": "Le défenseur du coin peut feinter une aide sur le dribble en serpent pour tester la patience du porteur.",
+    "progression": "L'exercice suivant intègre l'ensemble des lectures dans un 3c3 continu avec décompte des points."
+  },
+  {
+    "id": "p22-e4",
+    "lesson_id": "p22",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 « Deuxième dribble vivant »",
+    "resume": "En 3c3 demi-terrain, les attaquants attaquent une sortie défensive et marquent des points bonus en punissant le second rideau.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 3c3 sur un demi-terrain avec trois joueurs au sommet, sur l'aile droite et dans le coin gauche. Les trois défenseurs commencent dans la raquette et touchent une ligne de plots au lancer franc avant de sortir fort sur la première passe au top départ. Chaque équipe joue trois possessions d'attaque puis change de rôle avec le trio en attente hors du terrain. Un remplaçant tient la marque à voix haute. Tu te places au milieu du terrain pour juger la qualité des appuis et des placements sans ballon.",
+    "deroulement": [
+      {"etape": "Mise en route et consignes", "duree_min": 2, "description": "Explique le départ en sortie défensive et le barème qui valorise le second dribble et le replis des non-porteurs."},
+      {"etape": "Manche 1 : sorties défensives variées", "duree_min": 5, "description": "Les trios enchaînent les possessions de 12 secondes maximum avec obligation de lire les feintes d'aide."},
+      {"etape": "Manche 2 : écran porteur autorisé", "duree_min": 5, "description": "Les attaquants peuvent ajouter un écran porteur si la première attaque de sortie défensive est contenue."}
+    ],
+    "consignes_coach": [
+      "Attaque le pied avant du défenseur qui sort, puis garde la balle vivante pour le second rideau.",
+      "Défenseurs : faites de vraies feintes d'aide avec le haut du corps puis revenez.",
+      "Les deux non-porteurs doivent changer de position dès que le dribble entre au coude.",
+      "Interdit de forcer un tir sous les bras : arrête-toi à trois mètres ou ressors."
+    ],
+    "regles_et_score": "Possessions de 12 secondes maximum. Un panier normal vaut 2 points (3 points derrière l'arc). Bonus +1 point si le panier vient d'un tir en cloche pris avant le contreur, ou d'un tir ouvert après une passe ressortie sur aide engagée. Malus -1 point si le dribbleur s'arrête sur une simple feinte d'aide sans engagement des deux pieds dans la raquette. Le premier trio à 12 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 75 % des pénétrations ne s'arrêtent pas sur une feinte d'aide.",
+      "Au moins 3 tirs en cloche ou passes ressorties réussis par manche.",
+      "Les deux joueurs sans ballon se déplacent activement sur chaque pénétration."
+    ],
+    "erreurs_frequentes": [
+      "Rester collé à son plot sans ballon quand le porteur pénètre.",
+      "Confondre sortie haute et simple feinte en reculant trop loin sans attaquer l'espace.",
+      "Chercher le contact au cercle malgré un défenseur déjà installé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 avec un passeur neutre fixe au sommet qui relance les ballons.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un terrain ou deux groupes sur les deux demi-terrains."
+    },
+    "variante_plus_facile": "Les défenseurs n'ont pas le droit de faire d'aide avant que le porteur touche la raquette.",
+    "variante_plus_difficile": "Réduis la possession à 10 secondes et retire la valeur des tirs pris après plus de 4 dribbles sans passe.",
+    "progression": "L'exercice suivant passe au 4c4 collectif avec des aides venues du côté faible."
+  },
+  {
+    "id": "p22-e5",
+    "lesson_id": "p22",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : fixer le second rideau avant de conclure",
+    "resume": "En 4c4 demi-terrain, aucun tir n'est validé tant qu'un porteur n'a pas fixé le second rideau en gardant son dribble vivant.",
+    "duree_min": 15,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Installe un 4c4 en demi-terrain avec trois joueurs au large (sommet, aile droite, coin gauche) et un intérieur près du bloc bas opposé. Une troisième équipe attend sur le banc et arbitre les contacts et le respect de la contrainte. La défense joue en individuel avec feintes d'aide actives et protection du cercle. Une possession s'arrête sur panier, perte de balle ou rebond défensif ; le vainqueur reste ou les équipes tournent toutes les 4 minutes. Tu restes sur la ligne de touche pour signaler chaque arrêt de dribble prématuré.",
+    "deroulement": [
+      {"etape": "Rappel des règles de fixation", "duree_min": 2, "description": "Rappelle la règle : battre un premier joueur puis garder le dribble vivant face au second rideau avant tout tir."},
+      {"etape": "Séquence 1 : contrainte d'entrée en raquette", "duree_min": 6, "description": "Les équipes jouent avec obligation d'entrer balle en main dans la raquette et d'y conserver le dribble sur la première aide."},
+      {"etape": "Séquence 2 : écrans et jeu enchaîné", "duree_min": 7, "description": "L'attaque enchaîne librement attaques de sorties défensives et écrans porteurs pour créer un surnombre clair."}
+    ],
+    "consignes_coach": [
+      "Fais sortir un pied de l'aide dans la peinture avant de lâcher ta passe ressortie.",
+      "Côté faible : glissez au coin ou remontez à l'aile dès que le dribble traverse l'axe.",
+      "Intérieur : libère le couloir du dribbleur puis offre une cible courte derrière l'aide.",
+      "Défenseurs : communiquez vos feintes et vos aides à voix haute."
+    ],
+    "regles_et_score": "Possessions de 16 secondes. Un panier n'est accordé que si la balle a touché la raquette en dribble avec lecture du second rideau (tir en cloche, passe ressortie ou passe au rouleur). Panier validé : 2 points (3 points derrière l'arc). Bonus +1 point sur tir ouvert immédiatement après une passe ressortie ou un dribble en serpent suivi d'une finition. Malus -1 point en cas d'arrêt du dribble devant une simple feinte d'aide. La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des possessions produisent un vrai décalage du second rideau.",
+      "Moins de 2 pertes de balle par équipe dues à un dribble arrêté sous pression.",
+      "Au moins 3 paniers ouverts générés par des glissements sans ballon."
+    ],
+    "erreurs_frequentes": [
+      "Ressortir le ballon dès la première feinte sans attendre l'engagement de l'aide.",
+      "Encombrer la raquette avec l'intérieur immobile côté ballon.",
+      "Oublier de regarder le côté faible lors d'un dribble en serpent."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes règles de pénétration et un joueur fixe côté faible.",
+      "plus_de_joueurs": "Fais tourner quatre équipes de quatre sur deux demi-terrains en parallèle."
+    },
+    "variante_plus_facile": "Interdis aux défenseurs du côté faible de venir en aide sur le premier dribble.",
+    "variante_plus_difficile": "Réduis la possession à 12 secondes et oblige une deuxième passe après ressortie si le premier tireur est contesté.",
+    "progression": "Le match à thème final applique toutes ces lectures en 5c5 complet."
+  },
+  {
+    "id": "p22-e6",
+    "lesson_id": "p22",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : maîtriser le second rideau",
+    "resume": "Match 5c5 où le barème récompense les seconds dribbles patients, les tirs en cloche face au pivot en retrait et les passes ressorties après fixation.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 sur tout le terrain ou en demi-terrain selon ton effectif, avec deux équipes en chasubles et deux ou trois remplaçants qui assurent la table et le relevé des points bonus. Chaque équipe joue deux manches de 7 minutes en défense individuelle avec aides libres. Les remplaçants tournent toutes les 3 minutes pour que tout le monde reste impliqué. Tu arbitres le jeu courant et annonces à voix haute chaque bonus ou malus lié au thème pour renforcer immédiatement les bons choix collectifs.",
+    "deroulement": [
+      {"etape": "Briefing tactique", "duree_min": 2, "description": "Rappelle le barème du match et les trois priorités : dribble vivant sur feinte, lecture du buste, placement des quatre non-porteurs."},
+      {"etape": "Première mi-temps", "duree_min": 7, "description": "Jeu réel en 5c5 avec décompte des points normaux et des bonus ou malus du thème."},
+      {"etape": "Mi-temps coaching", "duree_min": 3, "description": "Fais un retour précis à chaque équipe sur les feintes d'aide lues ou subies et ajuste l'espacement sans ballon."},
+      {"etape": "Seconde mi-temps et bilan", "duree_min": 8, "description": "Reprise de 7 minutes avec application des ajustements, suivie d'une minute de bilan collectif sur les indicateurs observés."}
+    ],
+    "consignes_coach": [
+      "Premier dribble pour battre ton joueur, second dribble pour lire le second rideau.",
+      "Si le pivot adverse reste bas sous le cercle, arrête-toi à trois mètres et lève le tir en cloche.",
+      "Ne lâche pas la balle sur une feinte : force l'aide à mettre deux pieds dans la raquette.",
+      "Sans ballon, garde toujours un couloir de passe ouvert dans le champ de vision du dribbleur."
+    ],
+    "regles_et_score": "Match de deux fois 7 minutes avec chronomètre continu sauf temps mort. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour tout tir en cloche ou mi-distance propre face à un pivot en retrait après un second dribble ; +2 points pour un panier ouvert marqué après une passe ressortie ou une passe au rouleur provoquée par un dribble en serpent ou de recul. Malus -1 point chaque fois qu'un porteur arrête son dribble sur une feinte d'aide sans engagement franc. L'équipe avec le plus de points cumulés l'emporte.",
+    "criteres_reussite": [
+      "Au moins 4 actions bonifiées par équipe sur l'ensemble du match.",
+      "Moins de 3 arrêts de dribble sur feinte d'aide par mi-temps.",
+      "Au moins la moitié des tirs pris après fixation sont ouverts sans contestation tardive."
+    ],
+    "erreurs_frequentes": [
+      "Revenir aux mauvaises habitudes et arrêter le dribble dès que le score se resserre.",
+      "Oublier de glisser sans ballon pendant que le porteur serpente dans l'axe.",
+      "Pénétrer trop profondément sous le cercle contre un grand intérieur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain avec les mêmes bonus et malus sur deux manches de 6 minutes.",
+      "plus_de_joueurs": "Forme trois équipes de cinq qui se relaient en manches courtes de 4 minutes, l'équipe au repos tenant la marque."
+    },
+    "variante_plus_facile": "Supprime les malus et double les points bonus pour encourager la prise d'initiative sur le second dribble.",
+    "variante_plus_difficile": "Limite les possessions à 14 secondes et n'accorde le bonus de passe ressortie que si le tireur avait glissé avant la passe.",
+    "progression": "Ce match valide la maîtrise du second dribble face aux aides ; la leçon suivante approfondira la gestion des prises à deux agressives sur le porteur."
+  }
+]

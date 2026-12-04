@@ -1,0 +1,136 @@
+{
+  "id": "i19",
+  "level": "intermediaire",
+  "theme": "Aide et rotations",
+  "title": "Lire l'aide : dribble-drive et passe de dépannage",
+  "resume": "Tu enseignes à toute l'équipe à percer les intervalles tête haute pour fixer le second rideau défensif, à lâcher la bonne passe ressortie ou intérieure, et à bouger sans ballon autour du porteur.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, dès qu'un joueur perce en dribble vers la raquette, les sans-ballon ajustent leurs angles (drift au coin, lift à l'aile, dunker spot dessous) et le porteur choisit sans sauter entre finition directe, kick-out et dump-off.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Battre son défenseur direct sur le premier pas n'est que la moitié du travail offensif. Dès qu'un joueur perce un intervalle vers la raquette en dribble-drive, la défense envoie un deuxième rideau pour protéger le cercle : c'est l'aide défensive. Sans lecture collective, le porteur fonce tête baissée dans un mur, saute en l'air sans solution et perd la balle. À l'inverse, quand toute l'équipe maîtrise le drive-and-kick, la pénétration fixe ce deuxième défenseur pour créer soit un lay-up ouvert, soit une passe ressortie extérieure (kick-out), soit une passe courte de dépannage vers l'intérieur (dump-off)."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place quatre joueurs en périphérie (sommet, deux ailes, un coin) et ton pivot côté faible près de la ligne de fond au dunker spot, hors du couloir du porteur. Demande d'abord des pénétrations en ligne droite sur l'intervalle entre deux défenseurs, deux pieds arrêtés au sol avant la zone de contre pour fixer l'aide sans sauter. Travaille ensuite les mouvements sans ballon autour du dribble : le partenaire côté balle glisse le long de l'arc vers le coin (drift) pour élargir l'angle, le côté opposé remonte vers l'aile (lift) et le pivot glisse en cible courte derrière l'aide."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Installe-toi près de la ligne de fond ou sur le côté pour voir la raquette de face. Observe d'abord la tête et les appuis du porteur : dribble-t-il tête haute en fixant le torse du défenseur d'aide, et garde-t-il les deux pieds au sol au moment de passer ? Regarde ensuite la cohérence de sa lecture : s'il n'y a pas d'aide, finit-il au cercle ; si le grand sort, donne-t-il le dump-off ; si un extérieur aide, lâche-t-il le kick-out ? Enfin, contrôle les quatre sans-ballon : ils doivent vivre avec le ballon en glissant au coin ou en remontant sans jamais boucher la peinture."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique avec une image simple : le porteur tient un aimant et chaque aide qui s'avance vers lui laisse forcément un joueur tout seul quelque part. Fais jouer trois actions devant l'équipe en gelant le jeu dès que le défenseur d'aide met un pied dans la raquette : demande au groupe « qui vient d'être abandonné ? ». Donne trois règles courtes : « Fixe le torse de l'aide avant de passer », « Pieds au sol, jamais sauter sans cible », « Côté balle tu glisses au coin, côté opposé tu remontes, dessous tu restes prêt au dunker spot »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 est au sommet, 2 perce l'intervalle depuis l'aile droite vers la raquette, 3 est à l'aile gauche, 4 dans le coin gauche et 5 placé au dunker spot gauche près de la ligne de fond.",
+      "defense": "D2 est battu sur le drive de 2 ; D1, D3 et D4 restent près de leurs attaquants tandis que D5 s'avance dans l'axe pour protéger le cercle.",
+      "regard_du_coach": "2 attaque en ligne droite tête haute, sans fixer ses pieds, pendant que 5 reste bien en dehors du couloir central."
+    },
+    {
+      "temps": "2",
+      "attaque": "D5 monte contrer 2 devant l'arceau pendant que D3 et D4 restent collés aux extérieurs. 2 s'arrête sur ses deux appuis et glisse un dump-off court à 5 seul sous le cercle.",
+      "defense": "D5 a abandonné 5 dans son dos pour fermer la pénétration ; D3 et D4 sont trop loin pour couvrir le panier.",
+      "regard_du_coach": "2 ne saute pas au contact de D5 : il fixe le torse de l'aide et délivre une passe simple à hauteur de poitrine ou à terre."
+    },
+    {
+      "temps": "3",
+      "attaque": "Autre action : 1 perce depuis le sommet vers la droite. 2 à l'aile glisse en drift le long de l'arc vers le coin droit, 4 monte du coin gauche vers l'aile gauche et 5 reste au dunker spot.",
+      "defense": "D1 est débordé ; D2 hésite à aider dans la peinture et se retrouve pris entre fermer le couloir et suivre 2 vers le coin.",
+      "regard_du_coach": "2 ne coupe surtout pas dans la raquette : son glissement au coin élargit l'angle de passe dans le champ de vision de 1."
+    },
+    {
+      "temps": "4",
+      "attaque": "1 fixe D2 et lâche le kick-out vers 2 au coin droit. D4 ou D5 sort en urgence sur 2 : 2 tire si la sortie est courte ou enchaîne en extra-pass vers 4 monté à l'aile.",
+      "defense": "La défense est forcée à une rotation longue de la peinture vers le coin puis vers l'aile opposée.",
+      "regard_du_coach": "Toute l'équipe vit avec le ballon : la sortie de balle de 1 devient immédiatement une nouvelle occasion ouverte."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de lancer la première percussion dans l'intervalle central ou latéral tête haute pour forcer le second rideau à s'engager. Il doit lire en une fraction de seconde entre finition au cercle, kick-out au coin et dump-off au grand.",
+    "arriere": "Demande au 2 de garder les yeux sur le coin et le côté faible pendant ses drives, et de lâcher la balle avant de sauter sous le cercle. Sans ballon côté fort, il glisse en drift au coin pour élargir l'angle ou se tient prêt à punir le kick-out.",
+    "ailier": "Demande au 3 à l'aile ou dans le coin faible d'être le métronome de l'espacement : il glisse au coin quand on attaque son côté, remonte à l'aile quand le haut se vide et enchaîne l'extra-pass si la rotation arrive vite.",
+    "ailier_fort": "Demande au 4 d'étirer le périmètre côté faible pour dissuader son défenseur d'aider, ou de plonger vers le dunker spot si le poste 5 s'est écarté au large.",
+    "pivot": "Demande au 5 de se placer côté faible près de la ligne de fond au dunker spot, hors du couloir du porteur, les mains prêtes pour recevoir le dump-off et finir proprement près du cercle."
+  },
+  "points_observation": [
+    "Le porteur pénètre en ligne droite tête haute et observe le second rideau avant la raquette.",
+    "Lorsqu'il choisit de passer, le porteur garde les deux pieds au sol au lieu de sauter en l'air.",
+    "Aucune aide ne vient : le porteur va finir avec détermination jusqu'au cercle.",
+    "Aide extérieure : kick-out rapide dans la fenêtre ouverte, suivi si besoin d'une extra-pass.",
+    "Aide de l'intérieur : dump-off court au joueur placé au dunker spot côté faible.",
+    "Les sans-ballon vivent avec le ballon par des glissements au coin (drift) et des remontées (lift) sans boucher la raquette."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur dribble tête baissée et saute sous le cercle face à deux défenseurs.",
+      "cause": "Il décide d'aller au tir avant même d'avoir regardé si l'aide s'engage.",
+      "correction_coach": "Impose un arrêt simultané à deux mètres du cercle lorsque deux défenseurs se présentent, puis demande d'annoncer le joueur libre avant la passe."
+    },
+    {
+      "erreur": "Le joueur sans ballon côté balle coupe droit dans la raquette pendant le drive.",
+      "cause": "Il veut recevoir près du panier mais amène son défenseur dans la zone de finition.",
+      "correction_coach": "Place des plots au coin et à l'aile et impose de glisser le long de l'arc côté balle ; toute coupe vers le porteur entraîne un changement d'équipe."
+    },
+    {
+      "erreur": "Le porteur passe trop tôt avant que le défenseur d'aide n'ait quitté son joueur.",
+      "cause": "Il craint le contact et se débarrasse du ballon avant de créer l'avantage.",
+      "correction_coach": "Rappelle la règle « fixe le torse » : le défenseur d'aide doit mettre au moins un pied dans la raquette avant que la passe ressortie ne parte."
+    },
+    {
+      "erreur": "L'intérieur reste pile devant le panier sur le chemin du dribbleur.",
+      "cause": "Il ne bouge pas vers le dunker spot côté faible lorsque le ballon perce côté fort.",
+      "correction_coach": "Matérialise les deux dunker spots au sol avec des plots plats et exige que l'intérieur se trouve toujours du côté opposé à la pénétration."
+    }
+  ],
+  "retenir": [
+    "Pénètre tête haute et garde les appuis au sol pour fixer le torse du défenseur d'aide.",
+    "Pas d'aide : finis au cercle ; aide extérieure : kick-out ; aide intérieure : dump-off.",
+    "Sans ballon, glisse au coin côté balle et remonte côté opposé sans entrer dans le couloir.",
+    "Si la défense tourne vite après le kick-out, enchaîne par la passe supplémentaire."
+  ],
+  "quiz": [
+    {
+      "question": "Ton meneur perce l'intervalle jusqu'au cœur de la raquette et le pivot adverse monte devant lui en laissant son attaquant seul près de la ligne de fond gauche. Quelle passe attends-tu ?",
+      "options": [
+        "Une passe en cloche vers le milieu de terrain pour relancer à zéro",
+        "Un dump-off court vers l'intérieur placé au dunker spot gauche",
+        "Un tir forcé par-dessus le pivot adverse pour chercher la faute",
+        "Une passe lobée risquée par-dessus trois défenseurs vers l'aile opposée"
+      ],
+      "bonne": 1,
+      "explication": "L'aide vient du défenseur intérieur : c'est donc le joueur au dunker spot qui est complètement libre près du cercle pour un panier à très haut pourcentage."
+    },
+    {
+      "question": "Pendant que ton meneur attaque le couloir droit en dribble, que doit faire ton ailier placé à l'aile droite derrière l'arc ?",
+      "options": [
+        "Couper dans la raquette devant le meneur pour lui demander la balle",
+        "Rester immobile dans le dos du défenseur qui vient aider",
+        "Glisser en drift le long de l'arc vers le coin droit pour élargir l'angle de passe",
+        "Venir poser un écran dans la peinture en pleine course"
+      ],
+      "bonne": 2,
+      "explication": "Le drift vers le coin droit sort du champ d'interception de l'aide, laisse le couloir libre et offre une fenêtre de kick-out propre au porteur."
+    },
+    {
+      "question": "À l'entraînement, tu remarques que ton arrière passe systématiquement au coin avant même que le défenseur du coin n'ait fait un pas d'aide. Que corriges-tu ?",
+      "options": [
+        "Tu lui demandes d'attaquer davantage le torse du défenseur d'aide jusqu'à ce qu'il s'engage dans la raquette",
+        "Tu lui interdis de passer dans le coin pendant tout l'exercice",
+        "Tu demandes au joueur du coin de couper au cercle avant le dribble",
+        "Tu réduis le nombre de passes autorisées à une par possession"
+      ],
+      "bonne": 0,
+      "explication": "Si le défenseur d'aide n'est pas encore fixé, il peut revenir facilement sur le passe-et-tire : il faut d'abord attaquer pour le forcer à quitter son attaquant."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pénétrations où le porteur saute sans cible ou perd la balle dans la raquette, à réduire d'une mi-temps à l'autre.",
+    "Nombre de paniers faciles ou tirs ouverts obtenus juste après un dump-off au dunker spot ou un kick-out vers un coéquipier qui a glissé au coin.",
+    "Proportion de drives où les sans-ballon dégagent le couloir (drift ou lift) au lieu de rester figés."
+  ],
+  "duree_presentation_min": 10
+}

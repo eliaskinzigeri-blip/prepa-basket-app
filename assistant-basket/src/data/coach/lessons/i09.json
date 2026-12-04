@@ -1,0 +1,136 @@
+{
+  "id": "i09",
+  "level": "intermediaire",
+  "theme": "Écrans sans ballon",
+  "title": "Le cross screen et l'enchaînement screen-the-screener",
+  "resume": "Tu enseignes à ton équipe l'écran horizontal à travers la raquette pour créer une réception profonde au poste bas, puis la remontée immédiate du poseur en screen-the-screener pour garder l'espace et menacer à 3 points.",
+  "objectif_equipe": "Sur un cross screen, le poseur reste immobile au contact puis ressort sans délai derrière un écran au coude, le coupeur verrouille son défenseur au poste bas (post seal) et le passeur choisit entre entrée intérieure et renversement extérieur.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le cross screen est un écran horizontal posé à travers la raquette, le plus souvent d'un poste bas à l'autre, pour libérer un partenaire près du cercle en position de post seal. Mais son efficacité collective repose sur la continuité appelée screen-the-screener (écran sur le poseur), très utilisée dans l'attaque Flex : dès que le poseur a libéré le joueur intérieur, il reçoit lui-même un écran descendant au coude pour ressortir tirer à 3 points. Tu entraînes ainsi tout le cinq : un passeur patient à l'aile, un coupeur qui ancre sa prise de position, un premier poseur qui libère la peinture et un second poseur qui crée une deuxième menace extérieure."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe une structure simple de jeu Flex sur demi-terrain : le meneur (1) à l'aile gauche avec la balle, l'arrière (2) au bloc gauche, le pivot (5) au bloc droit, l'ailier fort (4) au coude gauche et l'ailier (3) dans le coin opposé. Au signal, le 2 traverse la peinture à l'horizontale et s'arrête solidement sur la hanche de D5. Le 5 feinte vers la ligne de fond, frôle le 2 et s'installe au bloc gauche face au ballon. Aussitôt, le 4 descend du coude pour poser un écran descendant au 2, qui remonte à l'aile droite. Commence sans défense, puis ajoute D2, D4 et D5 avant de passer au 5 contre 5."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Vérifie d'abord la solidité et l'immobilité du 2 sur son cross screen : s'il glisse avec D5 dans la raquette, il commet une faute offensive. Observe ensuite la prise de position du 5 : il doit verrouiller (post seal) son défenseur dans son dos en montrant une main cible loin de l'adversaire. Regarde surtout la suite du mouvement du 2 : s'il reste planté dans la peinture à regarder la balle, il détruit l'espace et amène D2 en aide. Il doit enchaîner sans temps mort sur l'écran du 4 vers l'arc à 3 points. Enfin, vérifie que le 1 lit les deux options : entrée intérieure ou renversement."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Résume l'enchaînement par une règle claire : « Personne ne campe dans la raquette après un écran ! » Montre d'abord l'écran horizontal seul pour faire comprendre comment le coupeur gagne l'intérieur, puis ajoute tout de suite la remontée du poseur derrière le deuxième écran. Explique au coupeur que sa feinte vers la ligne de fond ou le haut ouvre le passage serré contre son coéquipier. Insiste auprès des deux poseurs sur la stabilité des appuis : un écran immobile protège tout le monde. Termine en rappelant au passeur qu'il a deux cibles à quelques secondes d'intervalle : le post seal en bas, puis le tireur qui ressort."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 tient le ballon à l'aile gauche. Le 2 part du bloc gauche pour traverser la raquette horizontalement vers D5. Le 5 attend au bloc droit, le 4 au coude et le 3 dans le coin gauche.",
+      "defense": "D1 contrôle le porteur. D2 suit le 2 dans la peinture. D5 surveille le 5 côté faible. D4 et D3 gardent leurs repères d'aide.",
+      "regard_du_coach": "Le 2 arrive-t-il à l'arrêt complet sur la hanche de D5 avant que le 5 ne déclenche sa coupe ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 5 feinte vers la ligne de fond puis rase le dos du 2 pour traverser la raquette vers le bloc gauche. En parallèle, le 4 descend au coude droit pour préparer le second écran.",
+      "defense": "D5 se heurte au cross screen ou tente de passer au-dessus. D2 est attiré par le jeu intérieur près du bloc gauche. D4 suit la descente du 4.",
+      "regard_du_coach": "Le 2 reste-t-il parfaitement immobile pendant le passage du 5 ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 5 ancre son post seal au bloc gauche face au 1 pour demander la passe intérieure. Aussitôt, le 2 utilise l'écran descendant du 4 pour remonter vers l'aile droite derrière l'arc.",
+      "defense": "D5 lutte derrière le 5 ou change avec D2. D4 et D2 doivent gérer le second écran alors que leurs regards sont tournés vers la raquette.",
+      "regard_du_coach": "Le 2 quitte-t-il immédiatement la raquette sans camper au poste bas ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Le 1 lit la défense : s'il a l'angle, il sert le 5 en post seal ; si la peinture se ferme avec l'aide, il renverse par une passe tendue vers le 2 ouvert à l'aile droite.",
+      "defense": "D4 et D2 resserrent pour empêcher l'entrée intérieure au 5 ou sortent en retard sur le 2. En cas de switch sur le cross screen, D2 se retrouve face au 5 près du cercle.",
+      "regard_du_coach": "Le 1 choisit-il avec calme entre la passe au 5 et le renversement vers le 2 ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur à l'aile de rester patient et de lire successivement les deux fenêtres : d'abord l'entrée intérieure vers le post seal au bloc gauche, puis le renversement rapide vers le tireur qui remonte à l'aile droite.",
+    "arriere": "Demande à l'arrière d'ancrer solidement ses appuis sur le cross screen sans bouger au contact, puis de sortir immédiatement de la peinture derrière l'écran descendant au coude pour menacer à 3 points et rétablir l'espace.",
+    "ailier": "Demande à l'ailier dans le coin d'étirer la défense pour empêcher son défenseur de venir aider au poste bas. Lorsqu'il est impliqué dans la continuité depuis le coin, il sait poser un cross screen solide puis ressortir vers l'arc.",
+    "ailier_fort": "Demande à l'ailier fort de descendre avec justesse au coude pour poser le second écran (screen-the-screener), en restant immobile au contact avant de s'ouvrir vers le poste haut ou de rouler sur switch.",
+    "pivot": "Demande au pivot de feinter vers la ligne de fond avant de raser l'épaule du poseur, puis d'ancrer ses deux appuis au poste bas côté ballon (post seal) en réclamant la balle avec une main cible loin du défenseur."
+  },
+  "points_observation": [
+    "Le poseur du cross screen est arrêté et stable avant la coupe du partenaire.",
+    "Le coupeur feinte légèrement vers le fond ou le haut puis rase l'écran sans laisser de couloir.",
+    "Le coupeur verrouille son défenseur au poste bas (post seal) face à l'aile passeuse.",
+    "Le premier poseur libère immédiatement la raquette après le contact en remontant sur le second écran.",
+    "Le second poseur s'immobilise à son tour puis s'écarte ou roule selon la défense.",
+    "Le porteur lit la double menace : entrée intérieure si ouverte, renversement si l'aide ferme."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le poseur glisse avec le défenseur dans la raquette et commet une faute offensive.",
+      "cause": "Il cherche à suivre le défenseur qui esquive au lieu de garder ses appuis plantés.",
+      "correction_coach": "Place deux plots au niveau de ses pieds et oblige-le à compter « un » immobile avant de bouger après le passage."
+    },
+    {
+      "erreur": "Le premier poseur reste immobile dans la peinture après le cross screen.",
+      "cause": "Il regarde l'entrée de balle au poste bas et oublie d'enchaîner vers l'extérieur.",
+      "correction_coach": "Déclenche un sifflet ou retire un point si le poseur reste plus de deux secondes dans la raquette après le passage du coupeur."
+    },
+    {
+      "erreur": "Le coupeur part trop tôt avant l'arrivée du poseur.",
+      "cause": "Il veut recevoir vite au poste bas sans synchroniser sa feinte avec son partenaire.",
+      "correction_coach": "Impose au coupeur une feinte d'un pas vers la ligne de fond jusqu'à entendre le signal verbal du poseur arrêté."
+    },
+    {
+      "erreur": "Le passeur force l'entrée au poste bas malgré deux défenseurs déjà resserrés.",
+      "cause": "Il reste focalisé sur la première option et oublie la remontée du poseur.",
+      "correction_coach": "Fais-lui verbaliser à haute voix « intérieur fermé, renverse ! » dès que le défenseur d'aide ferme la raquette."
+    }
+  ],
+  "retenir": [
+    "Ancre un cross screen immobile pour éviter toute faute offensive.",
+    "Le coupeur feinte, rase l'écran puis verrouille son défenseur en post seal.",
+    "Le premier poseur libère aussitôt la peinture via le screen-the-screener.",
+    "Le passeur lit deux cibles : d'abord le poste bas, puis le tireur qui remonte."
+  ],
+  "quiz": [
+    {
+      "question": "Juste après que le pivot ait franchi son cross screen pour aller au poste bas, que doit faire immédiatement l'arrière qui a posé l'écran ?",
+      "options": [
+        "Rester près du cercle pour prendre un éventuel rebond",
+        "Suivre le pivot au même poste bas",
+        "Sortir immédiatement de la raquette via l'écran descendant au coude (screen-the-screener)",
+        "Aller chercher la balle des mains du meneur"
+      ],
+      "bonne": 2,
+      "explication": "Rester dans la peinture détruit le spacing et permet au défenseur de l'arrière d'aider sur le pivot. Remonter sur l'écran au coude libère la peinture et punit le relâchement défensif."
+    },
+    {
+      "question": "Sur le cross screen, les deux défenseurs changent : le plus petit défenseur se retrouve sur le pivot au bloc gauche. Quelle est la priorité immédiate ?",
+      "options": [
+        "Le pivot ressort vite derrière la ligne à 3 points",
+        "Le pivot ancre un post seal solide dans son dos pour recevoir près du cercle",
+        "Le meneur dribble vers le coin opposé",
+        "L'ailier fort pose un autre cross screen"
+      ],
+      "bonne": 1,
+      "explication": "Le switch crée un avantage de taille près du panier. Le pivot doit tout de suite verrouiller le plus petit défenseur dans son dos pour recevoir face au cercle."
+    },
+    {
+      "question": "La défense resserre dans la raquette et ferme la passe au poste bas vers le pivot. Que doit observer le meneur ?",
+      "options": [
+        "Il tente quand même la passe à travers deux bras levés",
+        "Il garde le ballon cinq secondes sans bouger",
+        "Il renverse rapidement vers le premier poseur qui remonte ouvert à l'aile opposée",
+        "Il tire sans équilibre depuis la ligne de touche"
+      ],
+      "bonne": 2,
+      "explication": "Lorsque la défense aide dans la raquette pour bloquer le poste bas, elle laisse l'extérieur opposé grand ouvert pour le tireur issu du screen-the-screener."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de cross screens posés à l'arrêt complet sans faute offensive.",
+    "Temps mis par le premier poseur pour libérer la peinture vers l'arc après le passage du coupeur.",
+    "Alternance réussie entre passes au poste bas (post seal) et tirs ouverts après screen-the-screener."
+  ],
+  "duree_presentation_min": 10
+}

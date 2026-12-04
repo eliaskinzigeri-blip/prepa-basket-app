@@ -1,0 +1,257 @@
+[
+  {
+    "id": "i20-e1",
+    "lesson_id": "i20",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Passe au coude, main-à-main court et back-door guidé",
+    "resume": "Sans opposition, les duos extérieur-intérieur travaillent la synchronisation du main-à-main « get » au coude et la coupe back-door au signal du coach.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille en deux ateliers sur un demi-terrain (aile droite-coude droit et aile gauche-coude gauche). Chaque atelier comprend un joueur au coude avec un plot d'appui et une file d'extérieurs à l'aile à trois points. L'extérieur passe au coude puis court vers son partenaire ; l'intérieur pivote face au panier et tend la balle pour un main-à-main court, ou garde la balle et passe vers le cercle si tu lèves la main pour signaler un défenseur trop haut. Change les joueurs au coude toutes les quatre répétitions.",
+    "deroulement": [
+      {"etape": "Posture au coude et main-à-main simple", "duree_min": 3, "description": "Passe au coude, l'intérieur pivote face au panier, l'extérieur ralentit au contact puis accélère après avoir repris la balle pour finir à mi-distance ou au cercle."},
+      {"etape": "Lecture du signal back-door", "duree_min": 3, "description": "Au moment où l'extérieur approche du coude, tu lèves le bras une fois sur deux : l'extérieur plante un pied et coupe au cercle pour recevoir de l'intérieur."},
+      {"etape": "Enchaînement avec écran porteur court", "duree_min": 2, "description": "L'extérieur passe, feinte le main-à-main puis reprend en dribble autour d'un écran posé en place par l'intérieur."}
+    ],
+    "consignes_coach": [
+      "Intérieur : pivote toujours face au cercle dès que tu attrapes la balle au coude.",
+      "Extérieur : ralentis à la hauteur de ton partenaire puis explose dès que tu as le ballon.",
+      "Sur le signal back-door, plante fort ton pied extérieur et coupe droit vers le cercle.",
+      "Ne lâche pas la balle trop tôt sur le main-à-main : attends que l'extérieur touche la balle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 passages sur 10, l'intérieur s'oriente face au panier avant d'offrir le main-à-main.",
+      "La réaction au signal back-door est nette et rapide dans 8 répétitions sur 10.",
+      "Aucune passe perdue ou bousculade lors du transfert main-à-main."
+    ],
+    "erreurs_frequentes": [
+      "L'intérieur reste dos au panier et ne voit pas la coupe dans son dos.",
+      "L'extérieur sprinte trop vite et arrache le ballon avant la prise d'appui.",
+      "La coupe back-door est trop arrondie loin du panier."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un seul côté (aile droite-coude droit) avec quatre à cinq joueurs en rotation continue.",
+      "plus_de_joueurs": "Maintiens les deux files symétriques avec deux joueurs au coude de chaque côté qui tournent toutes les trois passes."
+    },
+    "variante_plus_facile": "Annonce « main-à-main » ou « back-door » dès le départ de la passe au coude.",
+    "variante_plus_difficile": "Un joueur passif placé entre l'aile et le coude varie sa position (haut ou reculé) pour remplacer ton signal.",
+    "progression": "L'exercice suivant oppose deux attaquants à deux vrais défenseurs sur un côté ouvert."
+  },
+  {
+    "id": "i20-e2",
+    "lesson_id": "i20",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 côté fort : get, écran porteur et lecture du drop",
+    "resume": "En 2c2 sur un côté dégagé, le duo extérieur-intérieur alterne main-à-main au coude et écran porteur en lisant les choix des deux défenseurs.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un côté du demi-terrain (aile droite et coude droit), tout l'espace à gauche restant libre comme s'il était étiré. Un duo d'attaquants (extérieur à l'aile, intérieur au coude ou en poste haut) affronte deux défenseurs. Les autres paires attendent au milieu du terrain. Au coup de sifflet, le duo joue au choix un main-à-main get au coude ou un écran porteur sur l'aile, avec huit secondes pour conclure. Les défenseurs passent ensuite en attaque pendant qu'une nouvelle paire entre en défense.",
+    "deroulement": [
+      {"etape": "Mise en place des deux entrées", "duree_min": 2, "description": "Rappelle la règle : en 2c2, on lit d'abord le défenseur de l'extérieur (dessus, dessous, sur-jeu) puis celui de l'intérieur (drop ou sortie)."},
+      {"etape": "Série axée sur le main-à-main get", "duree_min": 4, "description": "Chaque paire commence par une passe au coude pour lire la reprise, le back-door ou le tir extérieur si le défenseur passe dessous."},
+      {"etape": "Série mixte get ou écran porteur", "duree_min": 4, "description": "Le duo choisit librement entre passe au coude et écran porteur en adaptant sa réponse au recul (drop) ou au changement."}
+    ],
+    "consignes_coach": [
+      "Ralentissez pour poser l'écran ou le main-à-main proprement, puis accélérez ensemble.",
+      "Si ton défenseur passe sous l'écran ou le main-à-main, punis au tir derrière l'arc.",
+      "Si le défenseur du grand recule en drop, arrête-toi au tir à mi-distance ou au floater.",
+      "Si les défenseurs changent sur l'écran, grand au poste bas et petit au large pour jouer le duel."
+    ],
+    "regles_et_score": "Chaque duo joue six possessions de huit secondes. Panier marqué : 2 points (3 points derrière l'arc). Bonus de 1 point pour un panier marqué sur coupe back-door après sur-jeu du défenseur, sur tir mi-distance face à un drop, ou après avoir exploité un changement défensif dedans. Perte de balle sur faute offensive ou mauvais transfert : -1 point. La paire au meilleur score gagne.",
+    "criteres_reussite": [
+      "Au moins 4 lectures sur 6 correspondent à la vraie réaction des deux défenseurs.",
+      "Zéro faute d'écran en mouvement grâce à un tempo maîtrisé.",
+      "Les intérieurs s'orientent face au panier après chaque passe au coude."
+    ],
+    "erreurs_frequentes": [
+      "Foncer sur le défenseur grand en drop jusqu'à se faire contrer près du cercle.",
+      "Partir avant que l'écran ne soit fixé au sol.",
+      "Oublier de couper back-door quand le défenseur ferme l'accès au main-à-main."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à quatre ou cinq joueurs sur un seul côté en changeant le duo en défense toutes les deux actions.",
+      "plus_de_joueurs": "Alterne droite et gauche en lançant une action à gauche dès que la paire de droite a fini son tir."
+    },
+    "variante_plus_facile": "Annonce au défenseur grand de rester en drop pendant toute la première série pour stabiliser la lecture du tir intermédiaire.",
+    "variante_plus_difficile": "Autorise les défenseurs à varier librement entre passage dessous, passage dessus, drop et changement à chaque action.",
+    "progression": "L'exercice suivant ajoute la sortie haute (hedge) et un troisième attaquant au coin opposé pour travailler le roulement court et le renversement."
+  },
+  {
+    "id": "i20-e3",
+    "lesson_id": "i20",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 hedge et roulement court avec coin opposé",
+    "resume": "Face à une sortie haute (hedge) sur le jeu à deux, le porteur recule d'un dribble pour trouver le roulement court ou renverser au coin faible.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise le demi-terrain avec trois attaquants (arrière à l'aile droite, intérieur au coude ou sur écran porteur, ailier dans le coin gauche) contre trois défenseurs. Un autre trio attend hors du terrain. Dès que le jeu à deux s'engage à droite, D5 sort fort en hedge devant le porteur pendant que D2 essaie de revenir et que D3 choisit au coin gauche de rester collé ou d'aider dans la raquette. Après deux passages offensifs, les trios tournent.",
+    "deroulement": [
+      {"etape": "Travail du dribble de recul face au hedge", "duree_min": 4, "description": "D5 sort systématiquement devant le porteur : celui-ci recule d'un dribble et sert l'intérieur arrêté en roulement court aux lancers francs."},
+      {"etape": "Lecture de l'aide au coin opposé", "duree_min": 4, "description": "Une fois servi aux lancers francs, l'intérieur lit D3 : si D3 reste dans la raquette, passe longue au coin gauche ; si D3 reste au coin, finition ou attaque de la peinture."},
+      {"etape": "Enchaînement avec défense libre", "duree_min": 4, "description": "D5 choisit librement entre reculer en drop ou sortir en hedge, obligeant le trio à lire en temps réel."}
+    ],
+    "consignes_coach": [
+      "Dès que tu vois le grand sortir en hedge devant toi, ne fonce pas : recule d'un dribble pour voir ton partenaire.",
+      "Intérieur : freine vite aux lancers francs en roulement court, mains ouvertes face au porteur.",
+      "Une fois la balle aux lancers francs, regarde le coin opposé avant d'attaquer.",
+      "Ailier au coin gauche : reste collé à ton spot derrière l'arc jusqu'au renversement."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 sorties hautes (hedge) sur 10, le porteur recule d'un dribble sans foncer dans la prise à deux.",
+      "L'intérieur s'arrête équilibré aux lancers francs et capte la passe dans 8 actions sur 10.",
+      "Lorsque D3 aide dans la raquette, le renversement vers le coin gauche part dans les deux secondes."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur essaie de contourner le grand en courant vers la touche et s'enferme.",
+      "L'intérieur roule trop profondément sous le panier sans offrir de cible courte.",
+      "L'ailier côté faible coupe vers la raquette et gâche l'angle de renversement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 en enlevant le défenseur du coin opposé au début pour automatiser le roulement court puis la passe au coin.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un demi-terrain toutes les deux possessions."
+    },
+    "variante_plus_facile": "D5 reste à mi-chemin sans doubler fort le porteur, laissant une fenêtre de passe plus large vers les lancers francs.",
+    "variante_plus_difficile": "D5 sort très haut jusqu'à piéger le porteur, forçant une passe rapide de dégagement vers le roulement court.",
+    "progression": "L'exercice suivant passe en 3c3 avec compteur de points et liberté d'enchaîner plusieurs actions de 2-man game."
+  },
+  {
+    "id": "i20-e4",
+    "lesson_id": "i20",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 à tempo : alterner get et pick-and-roll",
+    "resume": "En 3c3 avec un étireur côté opposé, le duo doit varier ses entrées à chaque possession et punir les trois étages défensifs.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 3c3 en demi-terrain entre trois équipes en rotation toutes les trois possessions. Deux attaquants (un extérieur et un intérieur) se placent sur le côté droit pour jouer le 2-man game, tandis que le troisième attaquant s'étire dans le coin gauche derrière un plot d'interdiction de coupe précoce. La défense choisit sa couverture librement (passage dessous, hedge, drop ou switch). L'équipe en attente arbitre et compte les points.",
+    "deroulement": [
+      {"etape": "Rappel des trois étages", "duree_min": 2, "description": "Rappelle la règle d'alternance : une possession démarre en main-à-main au coude, la suivante en écran porteur à l'aile."},
+      {"etape": "Manche 1 : alternance imposée", "duree_min": 5, "description": "Les équipes jouent jusqu'à 10 points en alternant les deux entrées du jeu à deux."},
+      {"etape": "Manche 2 : lecture et enchaînement libre", "duree_min": 5, "description": "Si la première action est bien contenue, le duo rejoue un deuxième jeu à deux ou renverse côté faible pour reprendre."}
+    ],
+    "consignes_coach": [
+      "Ne répétez jamais deux fois la même entrée de suite : gardez la défense dans le doute.",
+      "Prenez le temps de lire le premier défenseur avant d'accélérer.",
+      "Si le troisième défenseur ferme la peinture, renversez immédiatement dans le coin gauche.",
+      "Défenseurs : communiquez vos choix (« je passe dessous », « change », « aide coin »)."
+    ],
+    "regles_et_score": "Possession de quatorze secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus de 2 points pour tout panier marqué sur back-door, roulement court aux lancers francs ou tir ouvert dans le coin opposé après renversement. Perte de balle sur mauvaise passe de main-à-main ou oubli du côté faible ouvert : -1 point. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Les équipes alternent efficacement entre get et pick-and-roll sans précipitation.",
+      "Au moins 3 paniers bonifiés par manche grâce à une vraie lecture de l'aide ou du sur-jeu.",
+      "Le joueur au coin opposé reste discipliné jusqu'au déclenchement de l'aide."
+    ],
+    "erreurs_frequentes": [
+      "Jouer en force sur l'écran porteur au lieu d'utiliser la menace de passe au coude.",
+      "Ignorer un petit défenseur coincé au poste bas avec l'intérieur après changement.",
+      "Envoyer des passes lobées trop molles vers le coin opposé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 côté fort avec un passeur fixe dans le coin gauche qui ne peut que tirer s'il reçoit un renversement.",
+      "plus_de_joueurs": "Fais tourner quatre trios toutes les deux possessions en conservant le score de chaque équipe."
+    },
+    "variante_plus_facile": "Annonce aux défenseurs de ne pas changer sur les écrans pour garder des lectures plus stables au début.",
+    "variante_plus_difficile": "Permets aux défenseurs de changer ou de piéger (trap) à tout moment et limite la possession à dix secondes.",
+    "progression": "L'exercice suivant passe en 4c4 avec deux étireurs côté faible pour préparer les espaces du 5c5."
+  },
+  {
+    "id": "i20-e5",
+    "lesson_id": "i20",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : côté fort ouvert et deux étireurs à l'opposé",
+    "resume": "En 4c4 demi-terrain, deux joueurs jouent le 2-man game à droite tandis que deux partenaires étirent l'aile et le coin gauches pour punir toute aide.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Organise un 4c4 en demi-terrain séparé virtuellement en deux zones par la ligne médiane du panier. À droite, un extérieur et un intérieur jouent le 2-man game ; à gauche, deux joueurs occupent l'aile et le coin. Ces deux étireurs n'ont pas le droit de traverser à droite tant que le jeu à deux n'a pas provoqué une aide. Rotation toutes les trois possessions avec une troisième équipe en attente qui note les bonnes lectures.",
+    "deroulement": [
+      {"etape": "Mise en place de l'espace à quatre", "duree_min": 2, "description": "Matérialise l'axe vertical avec deux plots : le duo reste à droite, les deux étireurs maintiennent la largeur à gauche."},
+      {"etape": "Manche 1 : punir l'aide côté faible", "duree_min": 5, "description": "Les équipes jouent jusqu'à 10 points en valorisant les renversements vers l'aile ou le coin gauche suivis d'une extra-pass."},
+      {"etape": "Régulation coach", "duree_min": 2, "description": "Tu corriges le timing des coupes à gauche (coupe si l'aide s'endort, écartement sinon) et l'exploitation des mismatches."},
+      {"etape": "Manche 2 : changement de côté en cours d'action", "duree_min": 5, "description": "Si le jeu à deux à droite est bloqué, le renversement à gauche permet de relancer aussitôt un second jeu à deux côté gauche."}
+    ],
+    "consignes_coach": [
+      "Côté gauche, restez larges et prêts à tirer : c'est votre gravité qui libère le jeu à deux.",
+      "Si ton défenseur à gauche s'enfonce aider sur le rouleur, appelle vite le renversement.",
+      "Duo à droite, si la défense change, fixez tout de suite le mismatch dedans ou au large.",
+      "Si rien ne s'ouvre après le premier écran, renversez à gauche et rejouez à deux de l'autre côté."
+    ],
+    "regles_et_score": "Possession de seize secondes. Panier marqué vaut 2 points (3 points derrière l'arc). Bonus de 2 points pour un tir ouvert côté faible après renversement depuis le jeu à deux, pour un panier sur roulement court ou sur mismatch post-changement. Malus de 1 point si un étireur côté faible pénètre dans le côté fort avant que le ballon n'entre dans la raquette. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Le côté du duo reste dégagé dans au moins 8 possessions sur 10.",
+      "Au moins 3 paniers par manche viennent d'une lecture du troisième étage (aide côté faible).",
+      "Lorsque les défenseurs changent sur l'écran, le duo attaque le mismatch dans les trois secondes."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs à gauche s'avancent vers le sommet et rétrécissent le terrain.",
+      "Le duo s'obstine à droite malgré deux défenseurs déjà en position idéale.",
+      "Les étireurs à gauche restent passifs et ne s'ajustent pas entre aile et coin sur le renversement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul étireur côté faible sur les mêmes règles de zone interdite.",
+      "plus_de_joueurs": "Passe en 5c5 avec un troisième étireur en pointe gauche ou fais tourner trois quatuors."
+    },
+    "variante_plus_facile": "Interdis à la défense de changer sur les écrans et impose au coin faible de venir aider à chaque roulement pour faciliter la lecture du renversement.",
+    "variante_plus_difficile": "Autorise toutes les aides et trappes et limite le jeu à deux à quatre secondes pour déclencher avant le renversement.",
+    "progression": "Le match à thème final installe l'équipe complète en 5c5 avec les trois étireurs à l'opposé du duo."
+  },
+  {
+    "id": "i20-e6",
+    "lesson_id": "i20",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : jeu à deux et punition à l'opposé",
+    "resume": "Match 5c5 en demi-terrain où toute l'équipe s'organise autour d'un 2-man game côté ouvert et d'un triangle d'étirement à l'opposé.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 en demi-terrain entre deux équipes en chasubles (ou trois équipes de cinq en rotation toutes les quatre minutes). Les remplaçants notent avec toi les séquences de 2-man game réussies. Chaque attaque installe trois joueurs côté opposé et deux joueurs côté ballon pour lancer un main-à-main au coude ou un écran porteur. Tu annonces en direct les bonus de lecture et réalises un ajustement tactique entre les deux mi-temps.",
+    "deroulement": [
+      {"etape": "Briefing du dispositif à cinq", "duree_min": 2, "description": "Rappelle le placement (deux côté fort, trois étirés à l'opposé) et les trois niveaux de lecture récompensés."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match 5c5 avec liberté défensive (drop, hedge, changement) et décompte en direct des points bonus."},
+      {"etape": "Retour collectif au banc", "duree_min": 2, "description": "Tu montres comment exploiter le meilleur étage de lecture contre la défense observée en première mi-temps."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Seconde mi-temps avec score cumulé et défense plus agressive sur les mains-à-mains."},
+      {"etape": "Bilan et perspectives", "duree_min": 2, "description": "Fais le point sur la variété des solutions trouvées (back-door, short roll, mismatch, renversement) et annonce le gagnant."}
+    ],
+    "consignes_coach": [
+      "Tant que le jeu à deux travaille d'un côté, les trois autres étirent au maximum le côté opposé.",
+      "Ralentissez ensemble pour lire le premier rideau, puis accélérez sans hésiter.",
+      "Punis chaque défense : dessous tu tires, sur-jeu tu coupes back-door, hedge tu trouves le roulement court.",
+      "Si le coin faible aide sur le rouleur, la balle doit voler tout de suite vers les trois tireurs."
+    ],
+    "regles_et_score": "Deux mi-temps de six minutes, possession de dix-huit secondes. Panier intérieur : 2 points, tir à trois points : 3 points. Bonus thème : +2 points pour tout panier résultant directement d'une lecture juste du 2-man game (back-door après passe au coude, tir sur drop, passe au roulement court après hedge, ou attaque du mismatch après changement) ; +2 points également pour un panier à trois points côté opposé après renversement sur aide du rouleur. Malus : -1 point si un joueur côté opposé vient encombrer le côté du 2-man game avant la passe. L'équipe au score cumulé le plus élevé gagne.",
+    "criteres_reussite": [
+      "Au moins 4 séquences de 2-man game par mi-temps aboutissent à un panier bonifié ou un tir grand ouvert.",
+      "Moins de 2 possessions par mi-temps où le côté du jeu à deux est encombré par un partenaire.",
+      "Les équipes varient entre jeu main-à-main au coude, écran porteur et renversement vers le côté opposé."
+    ],
+    "erreurs_frequentes": [
+      "Oublier le côté faible lorsque la défense ferme la raquette sur le rouleur.",
+      "Précipiter l'écran ou le main-à-main avant que l'intérieur ne soit stabilisé.",
+      "Rester figé après un changement défensif au lieu d'attaquer immédiatement le mismatch."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec deux joueurs côté fort et deux étireurs à l'opposé en conservant le même barème.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les quatre minutes avec score individuel conservé."
+    },
+    "variante_plus_facile": "Retire le malus d'encombrement et impose à la défense une couverture annoncée (par exemple uniquement drop ou changement) par mi-temps.",
+    "variante_plus_difficile": "Passe sur tout le terrain en 5c5 réel afin d'enchaîner directement transition et jeu à deux en début d'attaque.",
+    "progression": "Bilan de la leçon i20 : après le jeu face à la défense individuelle, la leçon suivante aborde l'attaque collective d'une zone 2-3."
+  }
+]

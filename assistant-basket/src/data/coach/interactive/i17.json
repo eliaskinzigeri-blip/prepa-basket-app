@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Fais tenir le sommet à 1 et écarter 3 et 4 à gauche pendant que 2 passe à 5 au bloc bas droit. Dès que le ballon arrive dedans, D2 tourne la tête vers 5 pour aider. Demande alors à 2 de glisser en relocation vers le coin droit."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Observe le bloc complet : 1 reste en haut, 3 et 4 fixent D3 et D4 à gauche, et 2 arrive équilibré derrière l'arc dans le coin droit, mains prêtes. D2 est bloqué côté raquette sans voir le ballon ni 2. Sur cette relocation, 5 ressort la balle pour le tir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 attaque l'axe vers la gauche pendant que 3, 4 et 5 stabilisent leurs repères côté opposé et au bloc. Le haut droit se vide : demande à 2 un lift de son coin vers l'aile pour fill the gap et ouvrir une ligne de passe propre en retrait."
+    },
+    {
+      "type": "role",
+      "texte": "Voici ce que tu demandes au groupe : 3 tient le sommet, 4 et 5 fixent leurs défenseurs et 1 attaque la raquette. Exige de 2 qu'il applique la règle cut vs space : interdit de couper dedans, sa gravity fixe D2 derrière l'arc pour laisser le couloir libre."
+    },
+    {
+      "type": "erreur",
+      "texte": "Erreur collective classique : 2 coupe dans la raquette alors que 1 y pénètre déjà, pendant que 3, 4 et 5 tiennent leurs postes. 2 ramène D2 pile sur la trajectoire de 1 et ferme tout l'espace. Depuis le banc, crie à 2 de rester large derrière l'arc."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : après une passe à 5 au poste, exige une relocation dans l'angle mort de D2 pendant que 3 et 4 écartent à gauche. Sur drive, appliquez cut vs space : un lift pour fill the gap ou 1 en safety valve en haut."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "relocation",
+      "situation": "Ton ailier 2 donne la balle à 5 au poste bas droit et D2 tourne aussitôt la tête vers la raquette pour aider. Ordonne à 2 de ne pas rester figé et de glisser immédiatement dans le dos de D2 vers le coin."
+    },
+    {
+      "mot": "lift",
+      "situation": "Le meneur 1 perce l'axe vers la gauche alors que l'aile droite vient de se vider devant ton joueur de coin. Demande à 2 de remonter de quelques pas le long de l'arc pour offrir une ligne de passe propre en retrait."
+    },
+    {
+      "mot": "cut vs space",
+      "situation": "Ton porteur 1 attaque déjà l'intervalle central pendant que ses quatre partenaires se replacent autour de lui. Exige des joueurs sans ballon qu'ils restent écartés quand la raquette est attaquée au lieu d'y plonger inutilement."
+    },
+    {
+      "mot": "fill the gap",
+      "situation": "Après une pénétration ou une coupe vers le cercle, un couloir extérieur reste soudainement déserté à droite. Demande au coéquipier le plus proche de glisser en rythme dans cet espace vide pour préserver l'équilibre des cinq attaquants."
+    },
+    {
+      "mot": "gravity",
+      "situation": "Ton tireur d'élite 2 reste bien large à l'aile droite pendant que 1 joue son duel dans l'axe. Rappelle-lui que sa simple menace à trois points empêche D2 de quitter sa zone pour aider dans la raquette."
+    },
+    {
+      "mot": "safety valve",
+      "situation": "Ton attaquant s'enfonce dans la raquette mais se retrouve bloqué par deux défenseurs fermant le cercle. Assure-toi qu'un arrière reste toujours en retrait au sommet pour offrir une passe de sécurité simple et relancer le jeu."
+    }
+  ]
+}

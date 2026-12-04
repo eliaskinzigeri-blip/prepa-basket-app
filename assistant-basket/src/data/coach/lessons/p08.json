@@ -1,0 +1,137 @@
+{
+  "id": "p08",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Read & React : enseigner les réactions automatiques par couches",
+  "resume": "Tu fais travailler à toute l'équipe les quatre premières couches du Read & React pour que chaque passe, dribble-at ou pénétration déclenche une réaction collective coordonnée.",
+  "objectif_equipe": "En 5-out sur demi-terrain, les cinq joueurs enchaînent sans hésitation les réactions automatiques des couches 1 à 4 : passe-et-coupe avec remplacement, Laker cut après passe au poste, coupe dans le dos sur dribble-at et rotation en cercle sur pénétration.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Conçue par Rick Torbett, la méthode Read & React transforme le jeu libre en un langage collectif limpide et sans temps mort. Organisée le plus souvent en 5-out, elle s'apprend progressivement par couches (layers). Pour toi, coach, la force de ce système est sa simplicité : dès que le ballon bouge — par une passe ou par un dribble — les quatre joueurs sans ballon déclenchent une réaction géométrique obligatoire. Personne ne reste figé ni ne demande quel système est annoncé, car chaque geste du porteur dicte instantanément le déplacement des partenaires : couper au cercle, remplir un spot vide, plonger dans le dos ou tourner en cercle."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe ton groupe sur cinq plots en 5-out autour de l'arc : sommet, deux ailes, deux coins. Enseigne une couche à la fois avant de les enchaîner. Couche 1 (Pass & Cut) : toute passe sur le périmètre déclenche une coupe franche du passeur au cercle et un remplacement des spots libres (fill and replace). Couche 2 : ajoute un joueur au poste bas pour déclencher un Laker cut après passe intérieure. Couche 3 : montre le signal du dribble vers un coéquipier (dribble-at), qui coupe aussitôt dans le dos de son défenseur. Couche 4 : toute pénétration vers la raquette lance la rotation en cercle (circle movement)."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe du sommet pour juger le rythme des réactions sans ballon. Observe d'abord les passes au périmètre : le passeur coupe-t-il tout de suite vers le panier pendant que ses trois partenaires glissent en rythme, ou reste-t-il immobile à regarder la balle ? Sur le dribble-at, vérifie que l'ailier plonge sans la moindre hésitation dans le dos de son défenseur avant que la fenêtre ne se referme. Enfin, sur chaque pénétration vers la raquette, contrôle la rotation en cercle des quatre non-porteurs : le coin monte en lift vers l'aile et le sommet glisse pour ouvrir des lignes de passe propres."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Présente Read & React comme un jeu de réflexes simples : « Le ballon commande, les quatre autres réagissent ensemble ». Fais répéter les quatre règles avec des mots courts que toute l'équipe connaît : « Je passe, je coupe et vous remplissez » ; « Passe au poste, je coupe serré autour de lui » ; « Il dribble vers moi, je plonge dans son dos » ; « Il perce, on tourne tous en cercle ». Insiste sur le fait qu'un bon coupeur est d'abord un coéquipier généreux : même s'il ne reçoit pas la passe au cercle, sa coupe libère un espace ouvert pour les autres."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Couche 1 (Pass & Cut) : 1 au sommet passe à 2 à l'aile droite et coupe tout de suite vers le cercle. 3 remonte de l'aile gauche au sommet et 4 monte du coin gauche vers l'aile gauche (fill and replace).",
+      "defense": "D1 est battu par la coupe rapide s'il tourne la tête ; D2 contrôle le ballon à l'aile droite ; D3 et D4 doivent suivre le glissement des postes extérieurs.",
+      "regard_du_coach": "1 coupe au cercle sans regarder sa passe partir, et 3 comme 4 glissent avant même que 1 atteigne la raquette."
+    },
+    {
+      "temps": "2",
+      "attaque": "Couche 2 (Post Pass & Cut) : 5 est au poste bas droit. 2 passe à 5 puis déclenche un Laker cut serré vers le cercle devant D2 pendant que 1, 3 et 4 ajustent les postes hauts.",
+      "defense": "D2 suit 2 ou reste bloqué par le poste bas, D5 protège le un-contre-un de 5 tandis que D3 et D4 surveillent l'arc.",
+      "regard_du_coach": "La coupe autour du poste bas passe épaule contre épaule avec 5 pour que 2 soit servi ou libère l'aile."
+    },
+    {
+      "temps": "3",
+      "attaque": "Couche 3 (dribble-at) : D2 ferme la ligne de passe sur l'aile droite. 3, porteur au sommet, dribble directement vers 2. Dès que 3 franchit l'intervalle, 2 plante un appui et plonge en backdoor dans le dos de D2.",
+      "defense": "D2 tourne son regard vers le dribbleur qui approche et perd le contrôle du dos de 2, incapable d'empêcher la coupe au cercle.",
+      "regard_du_coach": "2 ne recule surtout pas au coin : il déclenche sa coupe dans le dos au premier dribble de 3 vers lui."
+    },
+    {
+      "temps": "4",
+      "attaque": "Couche 4 (circle movement) : 5 pénètre depuis l'aile droite vers la raquette. Les quatre joueurs sans ballon tournent ensemble en cercle : 2 monte du coin droit vers l'aile (lift), 3 glisse du sommet vers l'aile gauche et 4 vers le coin gauche.",
+      "defense": "D5 est battu, D2 doit choisir entre aider sur 5 ou suivre le lift de 2 vers l'arc ; D3 et D4 ferment puis récupèrent sur les extérieurs.",
+      "regard_du_coach": "Les quatre non-porteurs tournent dans le même sens en même temps et arrivent appuis équilibrés dans la fenêtre de passe."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de donner l'impulsion aux couches par des passes claires, de couper fort après chaque passe et de provoquer un dribble-at dès qu'un ailier est trop serré.",
+    "arriere": "Demande au 2 d'appliquer sans temps d'arrêt les quatre réflexes : couper au cercle après sa passe, faire le Laker cut autour du poste, plonger en backdoor sur dribble-at et monter en lift sur pénétration.",
+    "ailier": "Demande au 3 de garder la même rigueur dans les remplacements d'espaces et dans la rotation en cercle pour arriver équilibré à 3 points aux ailes et dans les coins.",
+    "ailier_fort": "Demande au 4 d'enchaîner fill and replace au périmètre en 5-out ou de servir de cible au poste haut/bas pour déclencher des coupes autour du ballon.",
+    "pivot": "Demande au 5 de maîtriser les deux visages du système : en 5-out, appliquer coupe, fill et rotation en cercle ; au poste bas, garder la balle protégée pour servir le Laker cut ou renverser."
+  },
+  "points_observation": [
+    "Chaque passe au périmètre est immédiatement suivie d'une coupe franche vers le cercle.",
+    "Les coéquipiers sans ballon remplissent les spots laissés vides sans attendre.",
+    "Après une passe au poste bas, le passeur déclenche un Laker cut serré autour du pivot.",
+    "Sur un dribble-at, le receveur visé coupe sans hésiter dans le dos de son défenseur.",
+    "Lors d'une pénétration, les quatre partenaires tournent ensemble en circle movement.",
+    "Aucun coupeur ne reste stationner dans la raquette s'il ne reçoit pas le ballon."
+  ],
+  "erreurs": [
+    {
+      "erreur": "L'ailier hésite ou recule quand le porteur dribble directement vers lui.",
+      "cause": "Il attend un main-à-main figé au lieu de lire le signal du dribble-at.",
+      "correction_coach": "Arrête l'action, rejoue le dribble-at en demandant au porteur de viser l'épaule du partenaire, et exige que l'ailier plante un appui et plonge dès le premier dribble."
+    },
+    {
+      "erreur": "Les quatre partenaires restent immobiles à regarder le porteur pendant une pénétration.",
+      "cause": "Ils ne déclenchent pas le circle movement dès que le dribbleur franchit la ligne à 3 points.",
+      "correction_coach": "Lance l'exercice sans ballon avec un coach qui pénètre en dribble : tant que les quatre joueurs ne tournent pas ensemble dans le même sens, la balle ne repart pas."
+    },
+    {
+      "erreur": "Un joueur remplit un spot vacant trop tôt et amène son défenseur dans la voie du porteur.",
+      "cause": "Il court vers le haut ou le milieu avant que la coupe ou la pénétration ait libéré l'espace.",
+      "correction_coach": "Place des plots sur les 5 spots et donne la règle : on glisse uniquement vers le spot que son voisin vient de quitter, toujours le long de l'arc."
+    },
+    {
+      "erreur": "Le passeur s'arrête de courir au milieu de la raquette après son Pass & Cut.",
+      "cause": "Il attend la passe tardive et bloque l'espace pour la pénétration suivante.",
+      "correction_coach": "Exige que chaque coupeur touche la ligne sous le cercle puis sorte immédiatement vers le coin libre côté opposé au ballon."
+    }
+  ],
+  "retenir": [
+    "En Read & React, chaque mouvement du ballon déclenche une réaction automatique sans ballon.",
+    "Couche 1 : je passe, je coupe au cercle, les autres remplissent les spots.",
+    "Couche 2 : après la passe au poste, je coupe serré autour du pivot (Laker cut).",
+    "Couche 3 : le porteur dribble vers moi, je plonge immédiatement dans son dos.",
+    "Couche 4 : toute pénétration lance la rotation en cercle des quatre partenaires."
+  ],
+  "quiz": [
+    {
+      "question": "En Read & React (couche 3), D2 ferme la ligne de passe sur ton arrière à l'aile droite. Quel signal collectif demandes-tu au meneur pour punir cette défense ?",
+      "options": [
+        "Appeler un écran double au sommet",
+        "Dribbler directement vers l'arrière (dribble-at) pour déclencher sa coupe dans le dos",
+        "Lancer immédiatement un tir lointain contesté",
+        "Envoyer l'arrière s'asseoir dans le coin opposé"
+      ],
+      "bonne": 1,
+      "explication": "En couche 3, le dribble-at vers un joueur surveillé de près force son défenseur à regarder le ballon et déclenche une coupe backdoor directe vers le cercle."
+    },
+    {
+      "question": "En couche 1 (Pass & Cut), ton ailier passe au sommet et reste figé à l'aile. Quels deux problèmes cela provoque-t-il ?",
+      "options": [
+        "Il perd une faute technique et ralentit le chrono",
+        "Il supprime la menace de coupe au cercle et empêche le fill and replace fluide des partenaires",
+        "Il oblige le pivot à sortir du terrain",
+        "Cela force la défense à passer en presse tout terrain"
+      ],
+      "bonne": 1,
+      "explication": "Sans coupe après la passe, le défenseur du passeur reste en aide dans la raquette et le mouvement en chaîne des cinq joueurs s'arrête aussitôt."
+    },
+    {
+      "question": "Pendant un 5c5, ton joueur du coin droit reste planté sur place alors que le meneur pénètre côté droit. Quelle couche n'est pas appliquée ?",
+      "options": [
+        "La couche 4 (circle movement), qui demande un lift du coin vers l'aile en rythme avec la pénétration",
+        "La couche 2 (Laker cut autour du poste)",
+        "Le drag screen de transition",
+        "L'écran dans le dos sur le défenseur du pivot"
+      ],
+      "bonne": 0,
+      "explication": "En couche 4, toute pénétration lance la rotation en cercle des quatre non-porteurs : côté balle devant le dribbleur, le coin remonte en lift vers l'aile pour ouvrir la ligne de passe à 3 points."
+    }
+  ],
+  "indicateurs_match": [
+    "Pourcentage de passes au périmètre immédiatement suivies d'une coupe franche vers le panier et d'un fill.",
+    "Nombre de paniers ou fautes obtenus sur coupe backdoor après dribble-at ou sur Laker cut après passe au poste.",
+    "Fluidité du circle movement lors des pénétrations : présence d'un tireur démarqué dans la fenêtre de passe ouverte."
+  ],
+  "duree_presentation_min": 12
+}

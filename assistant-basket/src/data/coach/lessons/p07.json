@@ -1,0 +1,137 @@
+{
+  "id": "p07",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "La Dribble-Drive Motion : percuter les intervalles et jouer key or 3",
+  "resume": "Tu fais travailler à toute l'équipe la percussion en ligne droite dans les doubles intervalles, les glissements synchronisés sans ballon et la lecture entre cercle, dump-off et tir à 3 points.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain en 4-out/1-in, l'équipe installe des double-gaps grâce aux coins profonds, attaque en ligne droite vers le cercle et enchaîne dump-off au 5, drift sur l'arc ou skip pass à 3 points sans jamais se contenter d'un mi-distance contesté.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Créée par l'entraîneur Vance Walberg, la Dribble-Drive Motion est une attaque en 4-out/1-in gouvernée par une règle simple : la raquette ou le tir à 3 points (key or 3), en bannissant les tirs contestés à mi-distance. Le dispositif place le 1 et le 2 dans les deux couloirs hauts (slots), le 3 et le 4 très écartés dans les coins profonds, et le 5 côté faible près du bloc ou du short corner. Pour toi, coach, l'objectif est d'ouvrir de larges intervalles (double-gaps) entre deux défenseurs pour que tes extérieurs percutent en ligne droite vers le cercle, pendant que les quatre autres se placent en relais."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain avec quatre repères au sol : deux plots dans les couloirs hauts pour 1 et 2, deux plots profonds dans les coins pour 3 et 4, et place 5 au short corner opposé au ballon. Démarre à trois contre zéro puis à cinq contre cinq. Demande au porteur d'attaquer son duel en ligne droite dans le double-gap, sans zigzaguer. Dès qu'il franchit la ligne à 3 points, déclenche les déplacements synchrones des quatre autres : côté balle, le coin glisse en drift ou remonte selon l'angle ; côté opposé, l'autre arrière remplace le haut et le 5 se montre pour le dump-off."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe depuis le prolongement du sommet pour voir à la fois l'intervalle attaqué et l'origine de l'aide défensive. Vérifie d'abord la trajectoire du porteur : attaque-t-il en ligne droite vers le cercle, tête levée, sans s'arrêter à mi-distance ? Regarde ensuite les deux joueurs des coins : restent-ils collés derrière l'arc pour créer le double-gap, ou rentrent-ils trop tôt dans la raquette ? Observe le timing du drift sur l'arc et le placement du 5 au short corner : dès que D5 monte fermer le cercle, la passe courte de finition (dump-off) part-elle instantanément ? Contrôle enfin la vitesse de la passe transversale (skip pass)."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne à ton équipe le slogan clé à répéter dès l'échauffement : « Raquette ou 3 points ! » Explique que le tir contesté à mi-distance est un cadeau fait à la défense. Utilise l'image de la vague : quand un porteur perce un intervalle, tout le monde réagit ensemble — le côté balle dérive (drift), le côté opposé ouvre l'angle de renversement (skip pass) et le pivot attend près du cercle pour le dump-off. Insiste sur la discipline des coins : en restant très bas derrière la ligne à 3 points, les joueurs des coins fabriquent à eux seuls le double-gap qui permet à leurs coéquipiers de marquer."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 et 2 sont placés dans les deux couloirs hauts (slots), 3 et 4 collent les coins profonds derrière l'arc, et 5 se tient au short corner côté opposé au ballon (côté droit). Un large double-gap s'ouvre devant 1.",
+      "defense": "D1 contrôle le ballon haut, D2 protège l'axe, D3 et D4 restent étirés très bas dans les coins, et D5 surveille 5 dans la zone proche du panier.",
+      "regard_du_coach": "Les coins profonds sont tenus au millimètre pour créer un vrai double-gap sur l'aile gauche."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 attaque son duel en ligne droite dans l'intervalle gauche selon la règle key or 3. 3 reste bas ou ajuste son angle, 2 commence à glisser sur l'arc et 5 reste prêt côté opposé.",
+      "defense": "D1 est débordé sur son appui extérieur, D5 commence à quitter le short corner pour protéger le cercle, tandis que D2 hésite à s'enfoncer en aide.",
+      "regard_du_coach": "1 attaque en ligne droite sans dribbler latéralement et garde la tête haute pour lire D5 et D2."
+    },
+    {
+      "temps": "3",
+      "attaque": "Option A : D5 monte fermer l'accès au cercle. 1 glisse une passe courte (dump-off) au 5 qui se démarque sous le panneau. Option B : D2 s'enfonce dans la raquette, 2 glisse en drift vers l'aile droite pour recevoir la skip pass.",
+      "defense": "D5 s'engage sur le dribbleur en laissant 5 libre près du bloc ; si c'est D2 qui aide, le couloir haut et l'aile droite s'ouvrent derrière lui.",
+      "regard_du_coach": "1 ne freine pas à mi-distance : il choisit tout de suite entre finir, servir 5 ou renverser sur 2."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 reçoit la skip pass à l'aile droite face au retour de D2 en close-out. Si D2 est court, 2 tire à 3 points ; si D2 sort trop fort, 2 attaque aussitôt le nouveau double-gap pendant que 5 traverse vers le bloc opposé.",
+      "defense": "D2 court en close-out sur 2, D4 est bloqué dans le coin droit et toute la défense est en retard sur la deuxième vague d'attaque.",
+      "regard_du_coach": "L'attaque enchaîne sans temps mort (« attack, attack, skip ») et refuse le tir contesté."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 depuis son couloir haut de lancer la première percussion en ligne droite, tête haute pour lire l'aide de D5 ou le renversement rapide vers le 2.",
+    "arriere": "Demande au 2 dans l'autre couloir haut de glisser en drift ou d'ouvrir l'angle pour recevoir la skip pass, puis de sanctionner immédiatement à 3 points ou de relancer la pénétration.",
+    "ailier": "Demande au 3 de rester collé à la ligne de fond dans le coin profond pour étirer D3 et créer le double-gap, puis de sanctionner à 3 points ou d'ajuster son angle si le ballon arrive vers lui.",
+    "ailier_fort": "Demande au 4 de tenir exactement la même discipline dans le coin opposé : écarter D4 au maximum sans couper dans la raquette pendant les percussions des extérieurs.",
+    "pivot": "Demande au 5 de rester au short corner ou près du bloc côté faible pour libérer le couloir du dribbleur, puis de se montrer face au ballon pour recevoir le dump-off dès que D5 aide."
+  },
+  "points_observation": [
+    "Les joueurs des coins restent bas et collés à la ligne de fond pour ouvrir les double-gaps.",
+    "Le porteur percute en ligne droite vers le cercle au lieu de dribbler latéralement.",
+    "Aucun tir contesté à mi-distance n'est pris : la règle key or 3 est respectée.",
+    "Dès la pénétration, les partenaires sans ballon glissent en drift sur l'arc pour offrir une passe claire.",
+    "Le 5 reste hors du couloir de dribble jusqu'à ce que son défenseur aide, puis se démarque pour le dump-off.",
+    "Après un renversement (skip pass), le receveur tire en rythme ou relance tout de suite une deuxième vague."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur freine à 4 ou 5 mètres pour prendre un tir contesté à mi-distance.",
+      "cause": "Il est intimidé par l'aide de D5 et ne voit pas ses relais autour de lui.",
+      "correction_coach": "Interdis le tir à 2 points hors de la raquette dans l'exercice : oblige le joueur à finir près du cercle, à glisser le dump-off au 5 ou à ressortir à 3 points."
+    },
+    {
+      "erreur": "Le joueur du coin remonte à mi-hauteur de l'aile avant la pénétration.",
+      "cause": "Il veut se rapprocher du ballon et réduit sans le voir le double-gap devant le porteur.",
+      "correction_coach": "Pose deux plots dans les coins profonds et impose aux joueurs 3 et 4 de garder un pied près de la ligne jusqu'au premier dribble."
+    },
+    {
+      "erreur": "Un partenaire sans ballon reste figé et caché derrière son défenseur pendant la pénétration.",
+      "cause": "Il regarde l'action au lieu de glisser en drift dans la ligne de vue du porteur.",
+      "correction_coach": "Fige l'action à mi-pénétration et demande au porteur de montrer qu'il ne voit pas d'angle de passe ; fais glisser le partenaire le long de l'arc pour ouvrir la fenêtre."
+    },
+    {
+      "erreur": "Le 5 coupe devant le dribbleur dans la raquette au lieu d'attendre côté opposé.",
+      "cause": "Il cherche la balle trop tôt et amène D5 sur le porteur.",
+      "correction_coach": "Place le 5 au short corner opposé et interdis-lui de traverser la ligne médiane de la raquette tant que le dribbleur n'a pas passé la ligne des lancers francs."
+    }
+  ],
+  "retenir": [
+    "Priorité absolue du système : raquette ou tir à 3 points (key or 3).",
+    "Les coins profonds fabriquent les double-gaps indispensables aux percussions.",
+    "Le porteur attaque en ligne droite, tête levée pour lire D5 et les aides.",
+    "Sans ballon, on glisse en drift le long de l'arc pour ouvrir l'angle de skip pass.",
+    "Attaquer, attaquer, renverser : chaque vague met la défense un temps en retard."
+  ],
+  "quiz": [
+    {
+      "question": "En Dribble-Drive Motion, pourquoi demandes-tu aux ailiers (3 et 4) de rester très bas dans les coins profonds ?",
+      "options": [
+        "Pour être plus proches du banc et entendre les consignes",
+        "Pour éloigner leurs défenseurs et ouvrir de larges double-gaps devant les joueurs des couloirs hauts",
+        "Pour empêcher le meneur de prendre un tir à 3 points",
+        "Pour préparer uniquement le rebond offensif"
+      ],
+      "bonne": 1,
+      "explication": "En collant les coins profonds derrière l'arc, 3 et 4 étirent leurs défenseurs vers la ligne de fond et libèrent un large intervalle pour attaquer en ligne droite."
+    },
+    {
+      "question": "Pendant que ton meneur perce dans l'intervalle gauche, D5 quitte le short corner pour protéger le cercle. Que dois-tu observer ?",
+      "options": [
+        "Le meneur s'arrête à mi-distance pour tirer par-dessus D5",
+        "Le 5 reste immobile hors du jeu derrière le panneau",
+        "Le meneur glisse un dump-off court au 5 démarqué près du cercle",
+        "Les deux joueurs des coins courent vers la raquette"
+      ],
+      "bonne": 2,
+      "explication": "Quand D5 monte fermer l'accès au cercle, son attaquant (5) devient libre près du bloc pour une passe courte de finition (dump-off)."
+    },
+    {
+      "question": "En match d'entraînement, tu remarques que tes extérieurs prennent souvent des tirs contestés à 4 mètres après un dribble. Quelle règle appliques-tu immédiatement ?",
+      "options": [
+        "Tu interdits les tirs à 3 points",
+        "Tu appliques la règle key or 3 : tout tir contesté à mi-distance annule les points et rend la balle",
+        "Tu demandes au pivot de poser trois écrans par possession",
+        "Tu imposes de rester statique à l'aile"
+      ],
+      "bonne": 1,
+      "explication": "La Dribble-Drive Motion bannit le tir contesté à mi-distance. Sanctionner ce choix en entraînement oblige les joueurs à finir au cercle ou à ressortir à 3 points."
+    }
+  ],
+  "indicateurs_match": [
+    "Pourcentage de tirs pris dans la raquette ou à 3 points par rapport aux tirs pris à mi-distance contestés.",
+    "Nombre de paniers ou fautes provoquées sur dump-off au 5 après une percussion dans l'intervalle.",
+    "Nombre de tirs ouverts à 3 points obtenus sur drift ou skip pass en deuxième vague d'attaque."
+  ],
+  "duree_presentation_min": 12
+}

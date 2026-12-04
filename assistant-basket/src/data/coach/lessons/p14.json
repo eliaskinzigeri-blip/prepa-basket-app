@@ -1,0 +1,131 @@
+{
+  "id": "p14",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "Box-and-1 et triangle-and-2 : attaquer les défenses combinées",
+  "resume": "Apprends à ton équipe à garder son calme face aux défenses mixtes en utilisant les joueurs ciblés comme poseurs d'écran et en punissant la zone réduite.",
+  "objectif_equipe": "Identifier immédiatement une box-and-1 ou une triangle-and-2, inverser le ballon au moins deux fois, fixer le poste haut ou les coins et utiliser le joueur chassé en écranneur pour libérer des tirs ouverts.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Les défenses combinées, aussi appelées défenses mixtes, mélangent une zone protégée autour de la raquette et un marquage individuel strict. En box-and-1, quatre défenseurs forment un carré devant le panier pendant qu'un chasseur colle ton meilleur scoreur sans jamais aider ailleurs. En triangle-and-2, trois joueurs défendent en triangle pendant que deux chasseurs verrouillent tes deux menaces principales. L'objectif adverse est autant psychologique que tactique : frustrer tes leaders pour les pousser à forcer des tirs difficiles et obliger les autres joueurs à prendre leurs responsabilités. Si ton équipe reste lucide, cette organisation affaiblit fortement la couverture défensive sur tout le reste du terrain."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise ton attaque en quatre contre quatre ou trois contre trois élargi tout en transformant le joueur chassé en poseur d'écran prioritaire. Demande à tes joueurs d'inverser le ballon au moins deux fois d'une aile à l'autre pour étirer la zone réduite. Contre une box-and-1, place un joueur prêt à flasher au cœur du carré, au niveau de la ligne des lancers francs, pour fixer les quatre défenseurs et ouvrir les ailes ou la ligne de fond. Contre une triangle-and-2, surcharge un côté puis renverse vite vers les coins laissés vides par une zone à trois. Utilise systématiquement des écrans du joueur ciblé pour piéger son chasseur qui refuse de changer."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord la géométrie défensive dans les cinq premières secondes de la possession : repère qui tourne le dos au ballon en face-guard et où se placent les défenseurs de zone. Vérifie que le joueur ciblé ne s'isole pas immobile à neuf mètres, mais enchaîne démarquages en V, mains-à-main en dribble et écrans solides sur les défenseurs des partenaires libres. Surveille la vitesse des renversements : si le ballon reste bloqué du même côté, le carré ou le triangle se referme sans difficulté. Regarde enfin le rebond offensif après chaque tir : la séparation entre chasseurs et défenseurs de zone rend leurs écrans de retard très vulnérables."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique au joueur chassé qu'être suivi partout est une marque de respect, jamais une punition : sa mission change simplement au service du groupe. Dis-lui : « Ne force aucun tir à neuf mètres ; pose des écrans, car ton défenseur s'accroche à toi et va créer des brèches énormes pour tes coéquipiers. » Aux joueurs laissés libres par la zone, donne confiance et autorisation de tirer dès que le tir est en rythme : « Si vous êtes ouverts après deux renversements, prenez le tir sans hésiter. » Insiste auprès des cinq joueurs sur un message simple : gardez votre sang-froid, faites vivre la balle des deux côtés et foncez au rebond offensif."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le meneur 1 porte le ballon au sommet. L'arrière 2 (ciblé) est à l'aile droite, l'ailier 3 à l'aile gauche, l'ailier fort 4 dans le coin gauche et le pivot 5 au bloc droit.",
+      "defense": "En box-and-1, D1 et D3 gardent les deux sommets du carré aux coudes, D4 et D5 tiennent les blocs bas, tandis que D2 colle 2 en face-guard à l'aile droite sans regarder le ballon.",
+      "regard_du_coach": "Vérifie que l'équipe identifie vite le carré à quatre et que 1 enclenche une première passe vers 3 sans chercher à forcer sur 2."
+    },
+    {
+      "temps": "2",
+      "attaque": "3 reçoit à l'aile gauche pendant que 5 flashe au cœur du carré (poste haut). Simultanément, 2 remonte de l'aile droite vers le sommet pour poser un écran non porteur ou porteur pour 1.",
+      "defense": "D1 et D3 resserrent vers 5 au niveau des lancers francs ; D2 reste collé à 2 et refuse tout changement défensif avec D1.",
+      "regard_du_coach": "Observe l'écran de 2 : il doit entraîner D2 dans la course pour piéger la défense, pendant que 5 demande le ballon au milieu du carré."
+    },
+    {
+      "temps": "3",
+      "attaque": "Contre une box-and-1, 3 sert 5 au poste haut pour fixer la zone avant de ressortir vers 1 qui coupe à l'aile droite libre. Contre une triangle-and-2 (D1 sur 1, D2 sur 2), 3 renverse rapidement vers 4 dans le coin gauche pendant que 5 plonge au cercle.",
+      "defense": "Les défenseurs de zone (D3, D4, D5) s'effondrent sur le poste haut ou arrivent en retard dans le coin gauche ; D2 et D1 restent isolés sur leurs cibles.",
+      "regard_du_coach": "Contrôle que 4 ou 1 prend le tir ouvert sans hésiter et que les autres joueurs sans ballon attaquent immédiatement le rebond offensif face à des écrans de retard désorganisés."
+    }
+  ],
+  "roles": {
+    "meneur": "Prends les commandes avec calme dès l'annonce de la défense combinée : inverse le ballon deux fois pour étirer la zone, utilise les écrans du joueur ciblé et alimente le poste haut.",
+    "arriere": "Si tu es chassé, transforme-toi en meilleur poseur d'écran de l'équipe et utilise des démarquages en V ou des mains-à-main sans forcer de tirs ; si tu es libre, punis immédiatement aux ailes et aux coins.",
+    "ailier": "Flashe au poste haut au cœur du carré contre une box-and-1 pour fixer et distribuer, ou écarte-toi dans les coins contre une triangle-and-2 pour sanctionner après deux renversements.",
+    "ailier_fort": "Occupe le coin côté faible ou alterne les plongées ligne de fond avec le poste haut pour étirer le triangle ou le carré, puis charge agressivement le rebond offensif sur chaque tir.",
+    "pivot": "Flashe avec autorité aux lancers francs contre la box-and-1 pour casser le milieu de la zone, pose des écrans solides en triangle-and-2 et domine le rebond offensif face à une défense divisée."
+  },
+  "points_observation": [
+    "L'équipe reconnaît le dispositif (box-and-1 ou triangle-and-2) en moins de cinq secondes.",
+    "Le ballon change au moins deux fois de côté avant la prise de tir.",
+    "Le joueur chassé pose des écrans porteurs ou non porteurs pour piéger son chasseur.",
+    "Un attaquant attaque systématiquement le cœur du carré au poste haut contre la box-and-1.",
+    "Les joueurs libres prennent les tirs ouverts aux coins et aux ailes avec confiance.",
+    "Trois joueurs chargent le rebond offensif dès le déclenchement du tir."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le joueur ciblé force des tirs contestés à neuf mètres ou réclame le ballon loin de l'arc.",
+      "cause": "Frustration face au marquage strict et envie de résoudre le problème seul.",
+      "correction_coach": "Rappelle-lui qu'un tir forcé valide le plan adverse et demande-lui de poser deux écrans par possession pour libérer ses coéquipiers."
+    },
+    {
+      "erreur": "Le joueur chassé reste immobile dans un coin pour laisser ses partenaires jouer à quatre contre quatre.",
+      "cause": "Croyance qu'il suffit de s'écarter pour créer de l'espace.",
+      "correction_coach": "Exige qu'il entre dans l'action comme poseur d'écran ou en démarquage en V : un chasseur qui refuse de changer se fait piéger dès qu'il y a écran."
+    },
+    {
+      "erreur": "L'attaque joue trop lentement sur un seul côté sans jamais renverser la balle.",
+      "cause": "Peur de perdre le ballon face au chasseur ou manque de repères collectifs.",
+      "correction_coach": "Impose la règle des deux renversements rapides avant de chercher l'intérieur ou le tir extérieur."
+    },
+    {
+      "erreur": "Les quatre joueurs ne vont pas au rebond offensif après un tir extérieur.",
+      "cause": "Habitude de replier trop tôt en défense contre une zone classique.",
+      "correction_coach": "Explique que les chasseurs tournent le dos au cercle : envoie les postes 3, 4 et 5 au rebond sur chaque tir."
+    }
+  ],
+  "retenir": [
+    "Une défense combinée affaiblit la zone sur le reste du terrain : garde ton calme collectif.",
+    "Transforme toujours le joueur chassé en poseur d'écran pour piéger son défenseur.",
+    "Vise le poste haut contre une box-and-1 et les coins après deux renversements contre une triangle-and-2.",
+    "Utilise des démarquages en V et des mains-à-main si le chasseur joue en face-guard.",
+    "Charge agressivement le rebond offensif face à des écrans de retard désorganisés."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un match, l'adversaire passe en box-and-1 sur ton arrière scoreur qui commence à forcer des tirs à neuf mètres. Quelle consigne donnes-tu au temps mort ?",
+      "options": [
+        "Lui demander de poser des écrans porteurs et non porteurs pour piéger son chasseur pendant qu'un partenaire flashe au poste haut.",
+        "L'envoyer rester immobile dans le coin opposé sans bouger pendant toute la possession.",
+        "Lui demander de dribbler davantage depuis le milieu de terrain pour battre son défenseur en un-contre-un.",
+        "Arrêter de prendre des tirs à 3 points et jouer uniquement en isolation au poste bas."
+      ],
+      "bonne": 0,
+      "explication": "Comme le chasseur refuse de changer, utiliser le joueur ciblé en poseur d'écran crée des décalages immédiats tandis que le flash au poste haut fait s'effondrer le carré défensif."
+    },
+    {
+      "question": "Contre une triangle-and-2, quel principe collectif ouvre le plus sûrement des tirs de qualité ?",
+      "options": [
+        "Garder la balle du même côté et tirer dès la première passe.",
+        "Surcharger un côté puis inverser la balle deux fois pour trouver les coins et les ailes ouverts.",
+        "Remonter les cinq joueurs derrière la ligne médiane.",
+        "Ignorer complètement le rebond offensif pour éviter les contre-attaques."
+      ],
+      "bonne": 1,
+      "explication": "Avec seulement trois défenseurs en zone, deux renversements rapides étirent le triangle et libèrent inévitablement un tireur dans un coin ou sur une aile."
+    },
+    {
+      "question": "Pourquoi dois-tu insister sur le rebond offensif face à une box-and-1 ou une triangle-and-2 ?",
+      "options": [
+        "Parce que les arbitres ne sifflent pas les fautes au rebond contre une zone.",
+        "Parce que la séparation entre chasseurs en face-guard et défenseurs de zone complique leurs écrans de retard.",
+        "Parce que la zone n'a pas le droit de sauter dans la raquette.",
+        "Parce que le chasseur doit obligatoirement sortir du terrain après un tir."
+      ],
+      "bonne": 1,
+      "explication": "Les chasseurs surveillent uniquement leur cible et les défenseurs de zone sont souvent déplacés par les renversements : leurs écrans de retard deviennent très vulnérables."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de possessions où l'équipe réalise au moins deux renversements ou touche le poste haut contre une défense mixte.",
+    "Nombre d'écrans utiles posés par le(s) joueur(s) ciblé(s) générant un avantage collectif.",
+    "Pourcentage de rebonds offensifs captés sur les séquences jouées contre box-and-1 ou triangle-and-2."
+  ],
+  "duree_presentation_min": 10
+}

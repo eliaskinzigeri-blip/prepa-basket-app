@@ -1,0 +1,137 @@
+{
+  "id": "p10",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Les sets Elbow, 1-4 high et Chicago/Pistol : trois lancements majeurs",
+  "resume": "Tu fais travailler à toute l'équipe les trois grands lancements offensifs modernes (Elbow, 1-4 high, Pistol et Chicago/Zoom) en insistant sur la vitesse d'enchaînement et les lectures.",
+  "objectif_equipe": "Sur 5c5 en transition puis demi-terrain, l'équipe lance proprement la coupe UCLA depuis 1-4 high, le jeu à deux autour du coude (Elbow), le Pistol enchaîné et le Zoom (pin-down + main-à-main) sans casser la course, tout en sachant s'adapter à une zone 2-3.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Ces trois familles de lancements offensifs figurent dans presque tous les cahiers de jeu modernes. Le set Elbow place un intérieur bon passeur (4 ou 5) au coude de la raquette pour créer des coupes et des écrans à deux loin du cercle. L'alignement 1-4 high dispose quatre joueurs sur la ligne des lancers francs prolongée (deux aux coudes, deux hauts aux ailes) pour vider complètement les blocs bas. Enfin, Pistol et Chicago (souvent appelé Zoom) misent sur la vitesse : passe vers l'avant (pitch-ahead), écran descendant (pin-down) et main-à-main en dribble (DHO). Pour toi, coach, l'objectif est d'enchaîner sans pause pour punir chaque choix défensif."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe d'abord le 1-4 high et le set Elbow sur demi-terrain avec plots aux deux coudes et aux deux ailes. Fais répéter l'entrée à l'aile suivie de la coupe UCLA du 1 le long de l'écran du 5 au coude, puis le relais au coude avec jeu d'écran à deux (split action) entre 1 et 2. Enchaîne ensuite sur le demi-terrain ou tout terrain avec Pistol (passe avant à l'aile, suivi pour main-à-main et écran porteur du suiveur) puis Chicago/Zoom (écran descendant du 5 pour le 2 qui remonte à pleine vitesse dans le main-à-main du 4). Termine toujours à 5 contre 5."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi latéralement à hauteur de la ligne des lancers francs pour juger deux éléments clés : la vitesse d'enchaînement et l'espacement sous le panneau. En 1-4 high, vérifie que la raquette reste déserte avant l'écran au coude et qu'aucun joueur ne reste statique si l'adversaire passe en zone 2-3. Sur le set Elbow, observe si le passeur sort tout de suite couper ou poser un écran après avoir servi le coude. Enfin, sur Pistol et Chicago, surveille la vitesse de sortie du tireur entre le pin-down et le main-à-main : s'il ralentit d'une seconde, le défenseur repasse devant et casse l'avantage."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne un repère simple par lancement pour que l'équipe ne confonde pas les trois familles. « 1-4 high : quatre alignés en haut, raquette vide pour couper fort vers le cercle ; Elbow : passe au coude puis jeu à deux autour du grand ; Pistol et Zoom : on attaque sans freiner entre passe, écran et main-à-main ». Insiste sur la lecture du défenseur à chaque sortie : s'il anticipe en passant devant, on coupe dans son dos ; s'il passe sous le main-à-main, on tire tout de suite ; s'il poursuit dans le dos, on attaque le couloir libéré vers le cercle."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1-4 high : 4 et 5 sont aux deux coudes, 2 et 3 hauts aux deux ailes pour vider les blocs bas. 1 passe à 2 à l'aile droite puis coupe verticalement au cercle sur l'écran dans le dos du 5 au coude (coupe UCLA).",
+      "defense": "D1 tente de suivre la coupe, D5 surveille l'écran au coude, D2 contrôle le ballon et D3/D4 restent hauts.",
+      "regard_du_coach": "La raquette est complètement vide sous les lancers francs pour récompenser la coupe UCLA de 1 ou préparer un relais haut."
+    },
+    {
+      "temps": "2",
+      "attaque": "Set Elbow : 5 reçoit au coude droit. 1 dans le coin droit et 2 à l'aile droite déclenchent une split action devant 5 : 2 pose un écran pour 1 qui sort à l'aile, ou 2 coupe vers le cercle si D2 suit.",
+      "defense": "D5 reste entre le ballon et le cercle, D1 et D2 doivent décider s'ils changent ou poursuivent sur l'écran à deux.",
+      "regard_du_coach": "5 tient le ballon protégé au coude avec patience et lit si l'écran à deux ouvre le tir, le backdoor ou le main-à-main court."
+    },
+    {
+      "temps": "3",
+      "attaque": "Lancement Pistol : 2 pousse la transition et fait une passe pitch-ahead à 1 à l'aile droite, puis suit aussitôt sa passe pour un main-à-main pendant que le 4 arrive en suiveur pour poser un écran porteur.",
+      "defense": "D1 est pris sur le main-à-main rapide, D2 et D4 doivent gérer deux écrans enchaînés en pleine course pendant que 3 et 5 étirent le côté opposé.",
+      "regard_du_coach": "Aucune pause entre la passe avant, le main-à-main et l'écran porteur : la vitesse empêche la défense de se replacer."
+    },
+    {
+      "temps": "4",
+      "attaque": "Lancement Chicago (Zoom) : 4 tient le ballon près du coude droit, 5 descend poser un pin-down sur D2, et 2 remonte du coin droit à pleine vitesse pour prendre le main-à-main en dribble du 4 sans ralentir.",
+      "defense": "D2 se heurte au pin-down puis doit suivre 2 à travers le DHO de 4 : s'il passe dessous, 2 tire à 3 points ; s'il poursuit dessus, 2 attaque l'axe pendant que 4 roule.",
+      "regard_du_coach": "2 ne trottine jamais entre le pin-down et le main-à-main : il frotte l'épaule du 5 puis la hanche du 4 d'un seul élan."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de donner le rythme de chaque entrée : passer à l'aile et plonger en coupe UCLA en 1-4 high, couper ou poser l'écran autour du coude en Elbow, ou accélérer la passe pitch-ahead en Pistol.",
+    "arriere": "Demande au 2 d'être décisif sans ralentir : servir la coupe UCLA depuis l'aile en 1-4 high, animer la split action en Elbow, ou sortir à pleine vitesse du pin-down vers le main-à-main en Chicago/Zoom.",
+    "ailier": "Demande au 3 de compléter le jeu à deux côté faible en Elbow et 1-4 high, de plonger vers le coin court si l'adversaire défend en zone 2-3, et d'étirer le coin opposé en Pistol et Chicago.",
+    "ailier_fort": "Demande au 4 de jouer en relais passeur au coude, de poser l'écran porteur en suiveur sur Pistol ou de délivrer le main-à-main en dribble en Chicago tout en menaçant ensuite par le roulement ou l'écartement.",
+    "pivot": "Demande au 5 de poser des écrans immobiles (au coude pour la coupe UCLA, en pin-down pour Chicago), de passer proprement depuis le coude en Elbow et de punir les changements défensifs près du cercle."
+  },
+  "points_observation": [
+    "En 1-4 high, les blocs bas sont complètement vides avant la coupe UCLA ou la sortie d'écran.",
+    "Face à une zone 2-3, l'alignement 1-4 high ne reste pas figé : des joueurs flashent aux coudes et coins courts.",
+    "En set Elbow, les extérieurs enchaînent immédiatement passe, coupe et split action autour du coude.",
+    "Dans Pistol, la passe pitch-ahead, le main-à-main et l'écran porteur s'enchaînent sans aucun arrêt.",
+    "Dans Chicago/Zoom, le tireur ne ralentit jamais entre l'écran descendant et le main-à-main.",
+    "À la sortie de chaque main-à-main, le receveur lit s'il doit tirer (dessous) ou percer l'axe (poursuite)."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le tireur ralentit entre l'écran descendant et le main-à-main dans Chicago/Zoom.",
+      "cause": "Il trottine pour ajuster ses appuis au lieu de frotter l'épaule du 5 puis le DHO d'un seul trait.",
+      "correction_coach": "Chronomètre ou compte à voix haute « un-deux ! » entre les deux contacts et recommence l'action si le défenseur repasse devant."
+    },
+    {
+      "erreur": "L'équipe reste figée en ligne 1-4 high face à une zone 2-3.",
+      "cause": "Les joueurs appliquent mécaniquement l'alignement sans lire la défense de zone.",
+      "correction_coach": "Annonce « Zone ! » dès la montée de balle et exige qu'un joueur plonge au coin court pendant qu'un autre flash au coude opposé."
+    },
+    {
+      "erreur": "Le joueur qui sert le coude en set Elbow reste immobile à regarder le pivot.",
+      "cause": "Il attend que l'intérieur joue un duel au lieu de lancer la split action.",
+      "correction_coach": "Impose la règle : dès que le ballon touche le coude, les deux extérieurs côté ballon doivent se croiser en split action dans la seconde."
+    },
+    {
+      "erreur": "En 1-4 high, la coupe UCLA passe trop loin de l'écran du coude.",
+      "cause": "Le coupeur regarde le ballon au lieu de fixer son défenseur et de frotter l'épaule du 5.",
+      "correction_coach": "Place un plot contre l'épaule du 5 au coude et demande au 1 de raser le plot avant d'ouvrir les mains vers le cercle."
+    }
+  ],
+  "retenir": [
+    "Le 1-4 high vide les blocs bas pour la coupe UCLA ; face à une zone 2-3, on attaque coudes et coins courts.",
+    "Le set Elbow lance coupes et split actions autour d'un intérieur passeur au coude.",
+    "Pistol enchaîne passe vers l'avant, main-à-main et écran porteur du suiveur en transition.",
+    "Chicago (Zoom) combine écran descendant et main-à-main sans jamais casser la vitesse.",
+    "Chaque lecture du défenseur dicte la sortie : tir s'il passe dessous, axe s'il suit, backdoor s'il anticipe."
+  ],
+  "quiz": [
+    {
+      "question": "Ton équipe s'installe en 1-4 high, mais l'adversaire se place en zone 2-3. Quelle consigne donnes-tu tout de suite ?",
+      "options": [
+        "Rester parfaitement immobiles sur la ligne des lancers francs prolongée pour tirer de loin",
+        "Faire plonger ou flasher des joueurs vers les coudes et les coins courts pour étirer les trois défenseurs bas",
+        "Rassembler quatre joueurs du même côté sans bouger",
+        "Supprimer toutes les passes intérieures"
+      ],
+      "bonne": 1,
+      "explication": "Rester statique en 1-4 high face à une 2-3 laisse les trois défenseurs bas verrouiller la raquette. Faire flasher des joueurs aux coudes et aux coins courts casse l'alignement de la zone."
+    },
+    {
+      "question": "Sur l'action Chicago (Zoom), tu constates que ton arrière trottine entre le pin-down du 5 et le main-à-main du 4. Quel est l'effet immédiat ?",
+      "options": [
+        "Il garde plus d'énergie pour défendre",
+        "Son défenseur a le temps de repasser devant lui et d'annuler tout l'avantage du Zoom",
+        "Le pivot est obligé de prendre un tir à 3 points",
+        "La défense doit changer en zone 1-3-1"
+      ],
+      "bonne": 1,
+      "explication": "L'efficacité du Zoom repose sur l'absence totale de pause entre les deux écrans : freiner entre le pin-down et le DHO laisse le poursuivant reprendre sa place devant le tireur."
+    },
+    {
+      "question": "Dans un set Elbow, le 5 reçoit au coude et ton arrière et ton meneur s'arrêtent sur l'aile à le regarder. Que corriges-tu ?",
+      "options": [
+        "Tu leur demandes de déclencher aussitôt une split action (écran et coupe à deux) devant le passeur au coude",
+        "Tu demandes au 5 de reculer jusqu'au milieu de terrain",
+        "Tu interdits les passes au coude",
+        "Tu demandes à tout le monde de rentrer au rebond offensif"
+      ],
+      "bonne": 0,
+      "explication": "Le set Elbow fonctionne grâce à l'activité des deux extérieurs autour du passeur au coude (split action), créant des fenêtres de tir, de backdoor ou de main-à-main court."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de paniers faciles ou fautes provoquées sur coupe UCLA en 1-4 high ou sur split action autour du coude.",
+    "Qualité de vitesse dans l'enchaînement Pistol et Chicago/Zoom : tirs ouverts ou pénétrations dans l'axe après le DHO.",
+    "Capacité de l'équipe à briser une zone 2-3 en quittant l'alignement statique 1-4 high vers les coudes et coins courts."
+  ],
+  "duree_presentation_min": 12
+}

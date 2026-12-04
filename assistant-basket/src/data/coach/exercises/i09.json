@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i09-e1",
+    "lesson_id": "i09",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Cross screen et remontée au coude sans défense",
+    "resume": "Les joueurs répètent la mécanique de l'écran horizontal, le post seal du coupeur et la remontée sans pause du premier poseur derrière un écran au coude.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille sur un demi-terrain avec quatre postes actifs : un passeur à l'aile gauche avec deux ballons, un premier poseur au bloc gauche, un coupeur au bloc droit et un second poseur au coude droit. Place un plot devant le bloc droit pour figurer le défenseur à bloquer. Les autres joueurs attendent derrière l'aile gauche. Après chaque séquence, tout le monde décale d'un poste dans le sens des aiguilles d'une montre.",
+    "deroulement": [
+      {"etape": "Mise en place au ralenti", "duree_min": 2, "description": "À blanc, le premier poseur traverse et s'arrête devant le plot, le coupeur feinte et passe au bloc gauche, puis le premier poseur remonte au coude."},
+      {"etape": "Option 1 : passe au post seal", "duree_min": 4, "description": "Le passeur délivre la balle au coupeur ancré au poste bas pendant que le premier poseur sort proprement à l'aile droite."},
+      {"etape": "Option 2 : screen-the-screener", "duree_min": 3, "description": "Le passeur feinte l'entrée intérieure puis renverse vers le premier poseur sorti derrière l'arc à droite pour un tir en rythme."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Valide l'arrêt complet des deux poseurs et la vitesse de libération de la raquette."}
+    ],
+    "consignes_coach": [
+      "Premier poseur, plante tes appuis à l'arrêt devant le plot avant que le coupeur démarre.",
+      "Coupeur, feinte d'un pas vers la ligne de fond puis rase l'épaule et réclame au poste bas.",
+      "Dès que le coupeur est passé, libère la peinture sans attendre derrière le second écran.",
+      "Passeur, regarde d'abord en bas puis enchaîne vite sur le renversement."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les deux poseurs sont parfaitement immobiles au contact dans 9 passages sur 10.",
+      "Le premier poseur quitte la raquette en moins de 2 secondes après le passage du coupeur.",
+      "Les tirs en remontée à l'aile droite sont pris en équilibre dans 7 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur traverse la raquette trop tôt avant l'arrêt du premier poseur.",
+      "Le premier poseur reste dans la peinture à regarder la passe au poste bas.",
+      "Le passeur envoie une passe trop basse vers le poste bas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise 4 joueurs actifs qui enchaînent 4 passages avant d'inverser les côtés.",
+      "plus_de_joueurs": "Mets en place deux ateliers sur deux demi-terrains ou fais passer un groupe en tir aux lancers pendant l'attente."
+    },
+    "variante_plus_facile": "Travaillez seulement le cross screen et le post seal pendant 4 minutes avant d'ajouter la remontée au coude.",
+    "variante_plus_difficile": "Alterne un tour côté gauche et un tour côté droit en demandant au passeur de décider en temps réel l'option servie.",
+    "progression": "Dans l'exercice 2, tu introduis deux défenseurs actifs sur le cross screen pour travailler le verrouillage au poste bas."
+  },
+  {
+    "id": "i09-e2",
+    "lesson_id": "i09",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 attaquants contre 2 défenseurs : post seal ou ressortie",
+    "resume": "Un jeu réduit 3 contre 2 sans défenseur sur le porteur pour maîtriser la pose d'écran horizontal immobile et la libération de la peinture.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 3 attaquants (passeur à l'aile gauche, premier poseur au bloc gauche, coupeur au bloc droit) contre 2 défenseurs qui gardent le poseur et le coupeur. Le passeur n'est pas défendu et ne peut que passer ou se décaler de deux dribbles pour trouver l'angle de passe. Les joueurs en attente comptent les points. Inverse les rôles toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en route semi-active", "duree_min": 2, "description": "Deux possessions guidées pour montrer comment le coupeur bloque le défenseur dans son dos en post seal."},
+      {"etape": "Séquences en opposition", "duree_min": 6, "description": "Les attaquants déclenchent le cross screen puis choisissent l'entrée au poste bas ou la ressortie extérieure du poseur."},
+      {"etape": "Retour collectif", "duree_min": 2, "description": "Fais nommer par les joueurs ce qui a permis de gagner l'intérieur ou d'ouvrir le tir extérieur."}
+    ],
+    "consignes_coach": [
+      "Poseur, garde les deux pieds plantés dans le sol pendant tout le passage du coupeur.",
+      "Coupeur, verrouille ton défenseur dans ton dos avec des appuis larges au bloc gauche.",
+      "Dès que ton partenaire arrive au bloc, sors vite vers l'arc opposé pour créer de l'espace.",
+      "Passeur, utilise un dribble d'ajustement si la ligne de passe intérieure est gênée."
+    ],
+    "regles_et_score": "Chaque possession commence par le cross screen. Panier marqué par le coupeur après réception en post seal : 3 points. Tir à 3 points ou panier après ressortie du poseur : 2 points. Faute d'écran en mouvement ou poseur qui reste plus de 2 secondes dans la peinture après le passage : 0 point et perte de balle. La paire qui cumule le plus de points sur deux passages gagne.",
+    "criteres_reussite": [
+      "Aucune faute d'écran mobile sur au moins 3 possessions sur 4.",
+      "Le coupeur maintient son post seal bras écartés et main cible vers l'extérieur.",
+      "Le poseur quitte systématiquement la raquette après l'écran."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur bouge les hanches pour suivre le défenseur du coupeur.",
+      "Le coupeur tourne le dos au ballon et perd la vision de la passe.",
+      "Le passeur lance une passe lobée trop molle au-dessus du poste bas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 1 avec un seul défenseur sur le coupeur pour réussir le post seal.",
+      "plus_de_joueurs": "Ouvre un second atelier similaire sur l'autre demi-terrain."
+    },
+    "variante_plus_facile": "Interdis aux défenseurs de changer sur l'écran lors de la première série.",
+    "variante_plus_difficile": "Autorise un deuxième défenseur à aider fort dans la raquette pour forcer le renversement vers le poseur.",
+    "progression": "Dans l'exercice 3, tu ajoutes le second poseur au coude et deux défenseurs supplémentaires pour travailler le screen-the-screener complet."
+  },
+  {
+    "id": "i09-e3",
+    "lesson_id": "i09",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lecture à 4 contre 4 : double menace intérieur-extérieur",
+    "resume": "À 4 contre 4, l'attaque enchaîne cross screen puis écran au coude en lisant si la défense ferme le poste bas ou abandonne le tireur.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 4 attaquants : meneur à l'aile gauche, arrière au bloc gauche, pivot au bloc droit et ailier fort au coude droit, face à 4 défenseurs. Avant chaque action, tu donnes une consigne discrète à la défense : soit suivre au poste bas pour contester l'entrée intérieure, soit aider avec D2 dans la peinture, soit changer sur le cross screen. Inverse les équipes toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Présentation des trois cas", "duree_min": 2, "description": "Rappelle la lecture du meneur : passe au post seal, punition du switch ou renversement vers l'écran au coude."},
+      {"etape": "Lectures guidées", "duree_min": 4, "description": "Les défenseurs appliquent la couverture annoncée à voix basse ; l'attaque doit identifier et jouer l'avantage."},
+      {"etape": "Lectures libres", "duree_min": 5, "description": "La défense choisit librement entre fermeture intérieure, contestation et switch ; l'attaque s'adapte en temps réel."},
+      {"etape": "Débriefing", "duree_min": 1, "description": "Vérifie avec les meneurs le moment exact où ils décident de passer dedans ou de renverser."}
+    ],
+    "consignes_coach": [
+      "Meneur, regarde d'abord le poste bas : s'il n'y a qu'un petit sur le pivot, donne dedans.",
+      "Si le défenseur du premier poseur reste en aide dans la peinture, renverse aussitôt sur la remontée.",
+      "Second poseur au coude, descends dès que l'écran horizontal est posé et reste immobile.",
+      "Pivot, garde ton verrou bas si la passe tarde une seconde, puis libère si la balle ressort."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'équipe enchaîne le cross screen et l'écran au coude sans temps mort dans 7 possessions sur 10.",
+      "Le meneur choisit la cible réellement ouverte (poste bas ou ailier qui remonte) dans 7 possessions sur 10.",
+      "Sur switch, le coupeur verrouille son défenseur ou le poseur glisse vers le panier dans 3 cas sur 4."
+    ],
+    "erreurs_frequentes": [
+      "Le second poseur descend trop tard au coude, obligeant le premier poseur à patienter dans la peinture.",
+      "Le meneur attend trop longtemps avant de renverser, laissant D2 revenir sur l'arc.",
+      "Le second poseur s'écarte avant que le tireur soit passé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en utilisant le coach comme second poseur fixe au coude.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 4 : l'équipe en attente annonce à voix haute quelle couverture défensive a été jouée."
+    },
+    "variante_plus_facile": "Limite la pression sur le meneur à une distance d'un bras.",
+    "variante_plus_difficile": "Ajoute la contrainte de passer à l'aile droite en maximum deux passes après l'écran au coude.",
+    "progression": "Dans l'exercice 4, tu valorises particulièrement la lecture du changement défensif et du slip en jeu réduit 3 contre 3."
+  },
+  {
+    "id": "i09-e4",
+    "lesson_id": "i09",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 avec switch sur cross screen et punition du mismatch",
+    "resume": "Un jeu réduit 3 contre 3 conçu pour punir les changements défensifs sur cross screen grâce au post seal, au slip ou à la ressortie.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, forme deux équipes de 3 (un joueur à l'aile gauche avec la balle, un au bloc gauche et un au bloc droit) et place des plots sur les deux coudes pour repérer les zones de remontée. Les défenseurs ont pour consigne de changer sur le cross screen à la moitié des possessions et de lutter à travers l'écran sur l'autre moitié. Les équipes changent d'attaque toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Rappelle les deux punitions du switch : verrouiller le plus petit au poste bas ou glisser tôt (slip) si la défense anticipe le changement."},
+      {"etape": "Manche 1 : punir le switch", "duree_min": 4, "description": "La défense change systématiquement sur le cross screen ; l'attaque cherche le post seal, le slip ou l'isolation."},
+      {"etape": "Manche 2 : défense libre", "duree_min": 5, "description": "La défense alterne librement switch et poursuite ; l'attaque garde une menace double dedans-dehors."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Fais le point sur la patience au poste bas et la qualité des passes d'entrée."}
+    ],
+    "consignes_coach": [
+      "Si les défenseurs crient switch trop tôt, poseur glisse (slip) tout de suite vers le panier.",
+      "Si le switch a lieu au contact, coupeur ancre fort ton défenseur au bloc gauche.",
+      "Porteur, décale d'un dribble vers le coin si le défenseur passe devant le poste bas.",
+      "Une fois la balle entrée dedans, les deux extérieurs s'écartent pour interdire la prise à deux."
+    ],
+    "regles_et_score": "Chaque action commence par un cross screen dans la raquette. Panier marqué par le coupeur sur post seal ou mismatch après switch : 3 points. Panier du poseur servi sur slip avant le contact : 3 points. Tir extérieur marqué après remontée du poseur : 2 points. Faute d'écran en mouvement ou balle perdue sur entrée forcée : 1 point pour la défense. La première équipe à 12 points gagne la manche.",
+    "criteres_reussite": [
+      "Le passeur décale son angle vers la ligne de fond dès que le poste bas est défendu devant.",
+      "Le poseur déclenche au moins 2 slips ou ressorties propres lorsque la défense anticipe le switch.",
+      "Zéro encombrement autour du poste bas une fois le ballon entré à l'intérieur."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur reste figé à l'aile et essaie de passer par-dessus un défenseur qui conteste devant.",
+      "Le poseur reste collé près du poste bas au lieu de s'écarter après le switch.",
+      "Le coupeur pousse avec les bras au lieu d'ancrer avec ses hanches et ses jambes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2 contre 2 avec un passeur neutre fixe à l'aile.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 3 sur le demi-terrain."
+    },
+    "variante_plus_facile": "Interdis au défenseur du poseur de contester devant le poste bas après le switch.",
+    "variante_plus_difficile": "Autorise la défense à faire prise à deux sur la réception au poste bas pour forcer la ressortie extérieure.",
+    "progression": "Dans l'exercice 5, tu fais tourner l'attaque en continuité à 4 contre 4 d'un côté à l'autre du terrain."
+  },
+  {
+    "id": "i09-e5",
+    "lesson_id": "i09",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : continuité Flex avec sorties à 3 points",
+    "resume": "Un 4 contre 4 continu où l'équipe enchaîne cross screen puis screen-the-screener d'un côté à l'autre jusqu'à obtenir un tir ouvert ou une réception intérieure.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4 contre 4 sur demi-terrain avec quatre repères : une aile gauche, un poste bas droit, un poste bas gauche et un coude opposé. Quand le ballon est à l'aile, l'attaque déclenche le cross screen suivi de l'écran au coude ; si le passeur renverse la balle vers le joueur qui remonte à l'autre aile sans tir ouvert, l'équipe répète exactement le même cycle de l'autre côté. Inverse attaque et défense toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Rappel du cycle continu", "duree_min": 2, "description": "Montre comment un renversement sans tir lance immédiatement le cycle miroir de l'autre côté."},
+      {"etape": "Manche 1 : rythme et précision", "duree_min": 5, "description": "4 contre 4 avec continuité obligatoire : au moins un cycle complet avant tout tir extérieur."},
+      {"etape": "Manche 2 : attaque des décalages", "duree_min": 5, "description": "Liberté totale dès qu'un avantage apparaît (post seal, tir en sortie de screen-the-screener ou drive)."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Évalue la fatigue défensive créée par deux cycles enchaînés et la propreté du spacing."}
+    ],
+    "consignes_coach": [
+      "Ne campez jamais dans la peinture : écran horizontal puis sortie au coude sans pause.",
+      "Si le renversement ne donne pas un tir ouvert immédiat, relance le cross screen côté opposé.",
+      "Regardez toujours le poste bas avant de remonter la balle.",
+      "Défenseurs, parlez sur chaque écran et ne lâchez pas la communication au deuxième cycle."
+    ],
+    "regles_et_score": "Chaque possession dure 16 secondes maximum et doit débuter par le cycle cross screen + écran au coude. Panier marqué au poste bas ou sur back-door/slip : 3 points. Tir à 3 points ouvert marqué après screen-the-screener : 4 points. Autre panier après continuité au deuxième cycle : 3 points. Faute d'écran mobile ou joueur stagnant plus de 2 secondes dans la peinture : 0 point et perte de balle. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "L'équipe enchaîne proprement deux cycles consécutifs sans confusion de placement dans 6 possessions sur 10.",
+      "Au moins 5 tirs ouverts à 3 points ou réceptions proches du cercle sur une manche de 5 minutes.",
+      "Moins de 2 fautes d'écran mobile par équipe sur l'ensemble du jeu."
+    ],
+    "erreurs_frequentes": [
+      "Après le renversement, le joueur qui vient de poser l'écran au coude oublie de se replacer pour le cycle suivant.",
+      "Le porteur dribble trop longtemps au lieu de passer rapidement vers l'aile ou dedans.",
+      "Deux joueurs coupent dans la peinture au même moment."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 sur un demi-terrain avec un seul côté actif puis replacement rapide.",
+      "plus_de_joueurs": "Ajoute le cinquième joueur dans le coin côté ballon pour jouer en 5 contre 5 complet."
+    },
+    "variante_plus_facile": "Autorise un seul cycle avant de jouer librement sans limite de temps.",
+    "variante_plus_difficile": "Impose deux cycles complets minimum avant de pouvoir prendre un tir extérieur.",
+    "progression": "Dans l'exercice 6, tu mets le cross screen et le screen-the-screener en situation réelle de match à 5 contre 5."
+  },
+  {
+    "id": "i09-e6",
+    "lesson_id": "i09",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir l'intérieur et le screen-the-screener",
+    "resume": "Un 5 contre 5 sur demi-terrain où les équipes utilisent la continuité cross screen + écran au coude pour équilibrer menace intérieure et tirs extérieurs.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain (deux équipes de 5, ou trois équipes avec rotation toutes les 3 minutes ou après 2 paniers). Sur chaque attaque placée, l'équipe s'organise avec un passeur à l'aile, un joueur dans le coin opposé et l'action cross screen + screen-the-screener dans la raquette. Les remplaçants comptent les points bonifiés et surveillent la règle des 2 secondes dans la peinture.",
+    "deroulement": [
+      {"etape": "Briefing tactique", "duree_min": 2, "description": "Rappelle le décompte des points et les deux options prioritaires : post seal puis remontée du poseur."},
+      {"etape": "Première période", "duree_min": 6, "description": "Match en 5 contre 5 avec déclenchement obligatoire d'un cross screen sur chaque attaque placée."},
+      {"etape": "Temps-mort coaching", "duree_min": 2, "description": "Corrige avec les capitaines l'immobilité des poseurs, la patience des passeurs et le replacement extérieur."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "Reprise du match : liberté d'enchaîner deux cycles ou d'attaquer un close-out après la remontée du poseur."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce les scores et compare l'équilibre entre paniers intérieurs et tirs à 3 points ouverts."}
+    ],
+    "consignes_coach": [
+      "Poseurs, plantez vos pieds à l'arrêt avant le passage, comptez un, puis ressortez vite.",
+      "Passeurs, ne forcez jamais dans deux défenseurs : renversez vers le tireur qui remonte.",
+      "Dans le coin côté ballon, gardez votre défenseur écarté pour ouvrir la peinture.",
+      "Défenseurs, annoncez le cross screen puis le second écran au coude sans relâcher la concentration."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier marqué directement sur post seal après cross screen (ou slip sur switch) : 3 points. Tir à 3 points ouvert marqué après screen-the-screener : 4 points. Panier à 2 points après attaque d'un close-out issu de la remontée du poseur : 3 points. Faute d'écran mobile ou poseur resté plus de 2 secondes dans la peinture après le passage : perte de balle et -1 point. L'équipe totalisant le plus de points à la fin des deux périodes gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des attaques placées exécutent un cross screen suivi d'une sortie du poseur.",
+      "Chaque équipe marque au moins 3 fois grâce au post seal et 2 fois grâce au screen-the-screener.",
+      "Maximum 2 écrans en mouvement sifflés par équipe sur le match."
+    ],
+    "erreurs_frequentes": [
+      "L'équipe oublie de regarder l'intérieur et ne joue que pour le tir à 3 points.",
+      "Le premier poseur reste figé dans la peinture dès que le ballon bouge.",
+      "Les défenseurs changent sur le cross screen sans aider ni communiquer sur la remontée."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant l'attaquant dans le coin côté ballon.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par séquences de 3 minutes."
+    },
+    "variante_plus_facile": "Supprime les points négatifs et autorise le poseur à sortir librement sans second écran obligatoire.",
+    "variante_plus_difficile": "Impose un chrono de 14 secondes par possession et valide uniquement les paniers issus d'un avantage créé par l'enchaînement.",
+    "progression": "Après le cross screen horizontal, la leçon suivante aborde les écrans doubles et décalés (stagger) pour enchaîner deux lectures consécutives."
+  }
+]

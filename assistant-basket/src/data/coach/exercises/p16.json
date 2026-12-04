@@ -1,0 +1,393 @@
+[
+  {
+    "id": "p16-e1",
+    "lesson_id": "p16",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "2 contre 2 : lire show, drop et ice à la sortie d'écran",
+    "resume": "Automatiser le choix technique du duo porteur-poseur selon la couverture choisie par les deux défenseurs.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme des groupes de quatre joueurs (deux attaquants et deux défenseurs) qui travaillent successivement à l'aile droite puis au sommet. Place des plots au niveau des lancers francs pour repérer la zone d'arrêt du roulement court. Les autres groupes attendent derrière la ligne médiane et entrent après deux passages en inversant les rôles attaque-défense.",
+    "deroulement": [
+      {
+        "etape": "Répétition du show avec dribble de recul",
+        "duree_min": 3,
+        "description": "Le défenseur du poseur sort haut : le porteur pose un dribble de recul et sert le poseur arrêté entre les plots des lancers francs."
+      },
+      {
+        "etape": "Répétition du drop et du tir ouvert",
+        "duree_min": 3,
+        "description": "Le défenseur du poseur recule bas dans la raquette : le porteur attaque la sortie d'écran et prend un tir en suspension ou un flotteur."
+      },
+      {
+        "etape": "Lecture libre entre show, drop et ice",
+        "duree_min": 4,
+        "description": "Les deux défenseurs annoncent à voix basse avant le contact leur choix parmi les trois couvertures et le duo offensif sanctionne."
+      }
+    ],
+    "consignes_coach": [
+      "« Défenseur du poseur, crie ton choix avant que l'écran ne touche ton partenaire ! »",
+      "« Porteur, si deux défenseurs sortent sur toi, recule d'un pas en dribble pour ouvrir la ligne de passe ! »",
+      "« Poseur, sur show ou blitz, arrête ton roulement aux lancers francs, mains levées vers le ballon. »",
+      "« Sur ice à l'aile, rejette immédiatement vers la ligne de fond avant que le grand ne monte ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le porteur effectue un dribble de recul sans perdre le ballon sur au moins quatre show sur cinq.",
+      "Le poseur s'arrête proprement entre les plots sur le roulement court face au show.",
+      "Sur ice, le rejet vers la ligne de fond est déclenché en moins d'une seconde."
+    ],
+    "erreurs_frequentes": [
+      "Foncer tête baissée entre les deux défenseurs lorsque l'intérieur sort en show haut.",
+      "Courir jusqu'au fond de la raquette au lieu de s'arrêter en roulement court face à la prise à deux."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, deux attaquants restent en place sur quatre passages pendant que deux paires défensives tournent.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, utilise les deux côtés du demi-terrain ou les deux paniers en parallèle."
+    },
+    "variante_plus_facile": "Annonce toi-même à voix haute la couverture choisie avant le départ de l'écran pour guider le porteur.",
+    "variante_plus_difficile": "Limite le porteur à trois dribbles maximum après la sortie d'écran pour accélérer la prise de décision.",
+    "progression": "Ajoute un troisième attaquant et un troisième défenseur pour jouer le surnombre après le roulement court."
+  },
+  {
+    "id": "p16-e2",
+    "lesson_id": "p16",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 + roulement court : punir la rotation arrière",
+    "resume": "Transformer un roulement court aux lancers francs en tir ouvert au coin ou finition au cercle face à l'aide côté faible.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 9,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme des équipes de trois joueurs. En attaque : un porteur au sommet, un poseur d'écran et un tireur dans le coin droit (ou gauche selon le côté). Les deux défenseurs du haut sortent obligatoirement en prise à deux (blitz) sur le porteur dès l'écran posé, laissant le troisième défenseur seul entre la raquette et le coin. Si le groupe dépasse six joueurs, une troisième équipe attend hors du terrain et remplace l'équipe battue.",
+    "deroulement": [
+      {
+        "etape": "Mise en route du blitz imposé",
+        "duree_min": 2,
+        "description": "Le porteur recule d'un dribble face à la prise à deux et sert le poseur arrêté en roulement court aux lancers francs."
+      },
+      {
+        "etape": "Duel à deux contre un dans la raquette",
+        "duree_min": 5,
+        "description": "Le poseur lit le troisième défenseur : s'il reste bas vers le coin, le poseur attaque le cercle ; s'il monte le freiner, il ressort vers le tireur du coin."
+      },
+      {
+        "etape": "Enchaînement avec retour des trappeurs",
+        "duree_min": 5,
+        "description": "Dès la passe au roulement court, les deux défenseurs qui ont fait blitz sprintent pour aider et contester le tir final."
+      }
+    ],
+    "consignes_coach": [
+      "« Porteur, élargis ton angle par un dribble arrière : pas de passe sautée au-dessus des bras ! »",
+      "« Poseur au milieu de la raquette, attrape face au cercle : vois le dernier défenseur avant de bouger. »",
+      "« Joueur dans le coin, reste bien collé derrière la ligne à 3 points pour allonger la course du défenseur ! »",
+      "« Défenseur du coin, fais semblant d'aider sur le milieu puis ferme sur le tireur dès le départ de passe. »"
+    ],
+    "regles_et_score": "1 point par panier marqué normalement ; +2 points bonus si l'attaque marque grâce à une passe au roulement court suivie d'une passe au coin ou d'une finition dans la raquette avant le retour des deux trappeurs. 2 points pour la défense si elle intercepte la passe de sortie du blitz ou force une perte de balle. Manche en 10 points.",
+    "criteres_reussite": [
+      "La passe au roulement court réussit au moins quatre fois sur cinq sans perte de balle.",
+      "Le tireur du coin prend un tir ouvert ou attaque une sortie défensive en retard sur au moins deux actions sur trois.",
+      "Le défenseur arrière contrôle le cercle avant que les deux trappeurs ne reviennent."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur du coin coupe dans la raquette et encombre l'espace du roulement court.",
+      "Le porteur attend trop longtemps avant de lâcher le ballon et se fait piéger contre l'écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, joue à trois contre trois en continu en changeant attaque et défense toutes les trois actions.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, utilise les deux paniers avec deux terrains de trois contre trois en parallèle."
+    },
+    "variante_plus_facile": "Les deux trappeurs restent gelés deux secondes après la passe au roulement court pour faciliter la lecture à deux contre un.",
+    "variante_plus_difficile": "Ajoute un quatrième attaquant à l'aile opposée et un quatrième défenseur pour travailler la double passe après roulement court.",
+    "progression": "Passe à l'organisation défensive coordonnée à quatre contre quatre sur l'écran latéral en couverture ice."
+  },
+  {
+    "id": "p16-e3",
+    "lesson_id": "p16",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4 contre 4 : verrouiller l'écran latéral en couverture ice",
+    "resume": "Coordonner l'annonce précoce, la fermeture de l'épaule haute sur l'aile, le recul du pivot et l'aide côté faible face à un écran porteur latéral.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, quatre attaquants (un meneur au sommet, un arrière porteur à l'aile droite, un ailier dans le coin gauche et un pivot au coude droit) affrontent quatre défenseurs. Dès que l'arrière reçoit à l'aile, le pivot monte poser un écran porteur latéral. La défense applique obligatoirement la couverture ice. S'il y a plus de huit joueurs, les remplaçants entrent par paires toutes les deux actions.",
+    "deroulement": [
+      {
+        "etape": "Calage de l'annonce et des appuis",
+        "duree_min": 3,
+        "description": "Au moment de la passe à l'aile, le défenseur du pivot crie « Ice ! » et son coéquipier saute côté haut pour fermer l'axe."
+      },
+      {
+        "etape": "Containment sur le rejet ligne de fond",
+        "duree_min": 5,
+        "description": "L'attaquant rejette l'écran vers la ligne de fond : le défenseur du porteur reste sur son épaule haute pendant que l'intérieur contient sans faire faute."
+      },
+      {
+        "etape": "Aide côté faible et rebond",
+        "duree_min": 4,
+        "description": "Si le porteur fixe l'intérieur ou renverse vers le sommet, les défenseurs côté faible contrôlent le coupeur et ferment l'écran de retard."
+      }
+    ],
+    "consignes_coach": [
+      "« Défenseur du pivot, crie Ice avant que ton attaquant arrive au contact ! »",
+      "« Défenseur sur porteur, ton pied haut doit couper la ligne vers le sommet : interdiction qu'il passe sur l'écran ! »",
+      "« Pivot défensif, recule à deux mètres du cercle pour freiner sa course sans tendre les bras ! »",
+      "« Aide côté faible, mets un pied dans la raquette pour contrôler la plongée du pivot attaquant. »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'annonce vocale « Ice ! » retentit avant chaque contact sur au moins quatre séquences sur cinq.",
+      "Le porteur de balle ne parvient pas à prendre l'axe central par-dessus l'écran.",
+      "La défense termine la séquence par un rebond défensif ou un tir contesté hors de la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Rester face au porteur au lieu de monter bloquer son épaule haute avant l'arrivée du poseur.",
+      "L'intérieur sort trop haut en ice et laisse un couloir libre derrière lui vers le cercle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, travaille alternativement côté droit puis côté gauche en inversant attaque et défense toutes les trois minutes.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner les paires défensives ou offensives toutes les deux possessions."
+    },
+    "variante_plus_facile": "Limite l'attaque à deux passes maximum après le rejet pour concentrer la défense sur le contrôle de la ligne de fond.",
+    "variante_plus_difficile": "Autorise le poseur d'écran à déclencher un faux écran ou une ouverture au large à 3 points si le pivot défensif recule trop bas.",
+    "progression": "Enchaîne avec le jeu réduit à quatre contre quatre contre le blitz et le switch coordonnés."
+  },
+  {
+    "id": "p16-e4",
+    "lesson_id": "p16",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : punir blitz et switch dans les trois secondes",
+    "resume": "Adapter instantanément le jeu à quatre contre quatre selon que la défense piège le porteur en blitz ou échange les joueurs en switch.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, quatre attaquants (deux extérieurs, un ailier au coin et un pivot) affrontent quatre défenseurs (si plus de huit joueurs, rotation d'un groupe ou de paires toutes les deux actions). Avant chaque action, les deux défenseurs concernés par l'écran porteur se mettent d'accord en secret entre blitz et switch. Dès l'écran posé en tête de raquette ou à l'aile, l'attaque lit et exploite l'avantage.",
+    "deroulement": [
+      {
+        "etape": "Rappel des deux sanctions offensives",
+        "duree_min": 2,
+        "description": "Blitz égale dribble de recul et roulement court ; switch égale attaque immédiate du grand au large ou passe au poste bas sur le petit."
+      },
+      {
+        "etape": "Alternance blitz et switch",
+        "duree_min": 6,
+        "description": "La défense choisit librement l'une des deux couvertures et les deux défenseurs arrière assurent la protection du cercle et des coins."
+      },
+      {
+        "etape": "Contrôle du timing offensif",
+        "duree_min": 6,
+        "description": "Après un switch ou un roulement court, l'attaque doit déclencher une action décisive dans les trois secondes."
+      }
+    ],
+    "consignes_coach": [
+      "« Défenseurs, criez Switch fort pour ne jamais vous retrouver à deux sur le porteur par accident ! »",
+      "« En attaque sur blitz, recule d'un pas et trouve le roulement court en moins de deux secondes. »",
+      "« Sur switch, si le grand est devant toi au large, attaque tout de suite ses appuis sans attendre ! »",
+      "« Pivot, si tu as un petit dans ton dos après le changement, scelle-le tout de suite dans la raquette ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si l'attaque marque après un roulement court contre blitz ou après une attaque de duel déséquilibré dans les trois secondes suivant un switch. 2 points pour la défense si elle récupère le ballon sur la trappe ou force l'attaque à dépasser seize secondes sans tir ouvert. Manche en 12 points.",
+    "criteres_reussite": [
+      "Sur switch, le duel favorable est attaqué ou servi au poste bas en moins de trois secondes.",
+      "Sur blitz, aucune perte de balle directe entre les deux trappeurs.",
+      "En défense, les rotations arrière coupent d'abord la raquette avant de sortir sur les coins."
+    ],
+    "erreurs_frequentes": [
+      "Rester à dribbler sur place cinq secondes après un switch, laissant la défense se replacer.",
+      "Oublier de communiquer le changement défensif, offrant un couloir libre au porteur et au rouleur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, joue en quatre contre quatre continu avec changement de camp après trois arrêts ou dix minutes.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner les joueurs en attente toutes les deux séquences sur les postes extérieurs et intérieurs."
+    },
+    "variante_plus_facile": "Maintiens la même couverture (blitz puis switch) pendant quatre actions de suite avant d'alterner.",
+    "variante_plus_difficile": "Autorise les trois défenseurs à lancer un faux blitz qui bascule en switch au dernier moment.",
+    "progression": "Réunit les cinq couvertures dans un jeu à cinq contre cinq sur demi-terrain avec codes secrets."
+  },
+  {
+    "id": "p16-e5",
+    "lesson_id": "p16",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : code couverture secret et contre-mesure",
+    "resume": "Exécuter collectivement les cinq couvertures défensives sur écran porteur et les punir en attaque à cinq contre cinq.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq joueurs s'opposent sur séries de cinq possessions (avec deux à cinq remplaçants qui entrent à chaque série). Avant chaque attaque, le coach annonce à voix basse à la défense le code du schéma à appliquer sur le premier écran porteur : ice, show, blitz, drop ou switch. L'attaque doit jouer un écran porteur dans les huit premières secondes et lire la couverture.",
+    "deroulement": [
+      {
+        "etape": "Briefing sur les cinq codes",
+        "duree_min": 2,
+        "description": "Le coach rappelle la règle d'or de chaque couverture en défense et sa sanction prioritaire en attaque."
+      },
+      {
+        "etape": "Séries de cinq possessions par équipe",
+        "duree_min": 8,
+        "description": "Chaque équipe défend cinq fois de suite en variant les couvertures avant d'inverser les rôles."
+      },
+      {
+        "etape": "Enchaînement avec écran secondaire",
+        "duree_min": 6,
+        "description": "Si le premier écran est bien contenu par la défense, l'attaque enchaîne aussitôt avec un renversement et un deuxième écran côté opposé."
+      }
+    ],
+    "consignes_coach": [
+      "« Défense, la voix de l'intérieur et des aides doit partir avant l'écran ! »",
+      "« Porteur, si tu vois drop, arrête-toi proprement pour le tir en suspension ; si tu vois blitz, recule et cherche le milieu ! »",
+      "« Joueurs aux coins, gardez les deux pieds derrière l'arc pour étirer les rotations ! »",
+      "« Si le premier écran ne donne rien, renversez vite sans forcer ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +1 point bonus pour l'attaque si le panier découle directement de la bonne lecture (roulement court sur blitz/show, rejet sur ice, tir sur drop ou duel sur switch). 2 points pour la défense si elle exécute la couverture imposée avec annonce précoce ET obtient un stop sans faute. Premier à 14 points.",
+    "criteres_reussite": [
+      "Les cinq défenseurs parlent et appliquent la couverture demandée sur au moins quatre possessions sur cinq.",
+      "L'attaque identifie et joue la bonne contre-mesure sans perte de balle sur la sortie d'écran.",
+      "Les joueurs sans ballon maintiennent l'espacement aux coins lors des aides défensives."
+    ],
+    "erreurs_frequentes": [
+      "Mélanger deux couvertures entre le défenseur du porteur et le défenseur du poseur.",
+      "Oublier de contrôler le rouleur côté faible quand l'intérieur sort en show ou blitz."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, reste en cinq contre cinq continu avec inversion attaque-défense toutes les cinq possessions.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, remplace deux joueurs par équipe à la fin de chaque série de cinq possessions."
+    },
+    "variante_plus_facile": "Limite les choix défensifs à trois couvertures (drop, show, switch) pendant la première série.",
+    "variante_plus_difficile": "Réduis l'horloge de possession à quatorze secondes par attaque.",
+    "progression": "Prépare le match complet tout-terrain avec liberté tactique sur tous les écrans porteurs."
+  },
+  {
+    "id": "p16-e6",
+    "lesson_id": "p16",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : bataille des écrans porteurs en 5 contre 5",
+    "resume": "Mettre en œuvre en match réel les couvertures défensives coordonnées et leurs contre-mesures offensives sur chaque écran porteur.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier (ou demi-terrain si besoin), deux équipes de cinq disputent deux périodes de huit minutes (rotations libres toutes les deux minutes si douze à quinze joueurs). Consigne obligatoire : en attaque placée, chaque possession doit comporter au moins un écran porteur dans les seize premières secondes ; en défense, les équipes doivent annoncer à haute voix la couverture choisie avant chaque contact.",
+    "deroulement": [
+      {
+        "etape": "Plan de jeu des deux équipes",
+        "duree_min": 2,
+        "description": "Chaque équipe choisit sa couverture prioritaire sur l'axe et sur l'aile, ainsi que son mot d'annonce."
+      },
+      {
+        "etape": "Première mi-temps dirigée",
+        "duree_min": 8,
+        "description": "Match en continu avec validation des annonces défensives et des lectures offensives sur écrans porteurs."
+      },
+      {
+        "etape": "Ajustement tactique et deuxième mi-temps",
+        "duree_min": 8,
+        "description": "À la pause, chaque équipe change une couverture pour s'adapter à l'attaque adverse et repart pour huit minutes."
+      },
+      {
+        "etape": "Débriefing collectif",
+        "duree_min": 2,
+        "description": "Bilan des annonces défensives, des roulements courts trouvés et de la gestion des changements défensifs."
+      }
+    ],
+    "consignes_coach": [
+      "« Je veux entendre les annonces défensives depuis le banc avant chaque écran ! »",
+      "« En attaque, ne vous contentez pas de poser l'écran : lisez la réaction des deux défenseurs ! »",
+      "« Protégez toujours la raquette sur le rouleur avant de courir vers les coins. »",
+      "« Punissez tout changement défensif dans les trois secondes ! »"
+    ],
+    "regles_et_score": "Score normal de match (2 points intérieur, 3 points derrière l'arc, 1 point par lancer franc) PLUS bonus thématiques : +2 points à l'attaque sur tout panier inscrit directement après un roulement court contre show/blitz, un rejet contre ice ou une punition rapide sur switch ; +2 points à la défense sur tout arrêt défensif où l'annonce vocale a été entendue avant l'écran et la couverture correctement coordonnée. Un écran porteur sans aucune annonce défensive offre 1 point de pénalité à l'attaque.",
+    "criteres_reussite": [
+      "Quatre-vingts pour cent des écrans porteurs donnent lieu à une annonce vocale défensive audible avant le contact.",
+      "Au moins la moitié des couvertures blitz ou show sont battues par un roulement court propre.",
+      "Aucune brèche plein axe n'est concédée sur une couverture ice latérale."
+    ],
+    "erreurs_frequentes": [
+      "Se taire sous l'effet de la fatigue en fin de match et subir les écrans sans annonce.",
+      "Oublier le repli défensif après un tir manqué suite à une isolation sur switch."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, accorde une minute de récupération au milieu de chaque période.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, effectue des rotations toutes les deux minutes et confie aux remplaçants la mission de noter les annonces réussies."
+    },
+    "variante_plus_facile": "Limite les défenses autorisées à deux couvertures par équipe (par exemple drop au centre et ice sur l'aile).",
+    "variante_plus_difficile": "Interdis de répéter la même couverture deux possessions de suite pour forcer une communication permanente.",
+    "progression": "Consolide les automatismes défensifs et offensifs sur écran porteur pour la compétition."
+  }
+]

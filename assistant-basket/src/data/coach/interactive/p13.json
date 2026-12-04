@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Analyse cette zone matchup devant ton équipe : elle démarre en forme de zone 2-3, mais D1, D2, D3, D4 et D5 passent en homme à homme dès qu'un de tes cinq joueurs entre dans leur secteur. Fais circuler vite entre 1, 2 et 3 pour les forcer à communiquer."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D2 colle le 2 en denial à l'aile droite pour couper la passe. Demande au 1 de renverser vite vers le 3 à gauche pendant que le 2 coupe au sommet pour provoquer des switches entre D1 et D2, tandis que 4 et 5 tiennent le côté gauche."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 3, le 1, le 5 au coude et le 4 créent des surcharges à gauche jusqu'aux short corners. Comme D1 à D5 se compriment tous côté ballon, demande au 2 de ressortir libre vers l'aile droite pour punir sur la passe transversale du 3."
+    },
+    {
+      "type": "role",
+      "texte": "Demande au 2 de perturber D1 et D2 avec des ghost screens pendant que le 3, le 4 et le 5 occupent les secteurs gauches : le 2 passe au 1 au sommet, sprinte vers lui comme pour poser un écran puis fuit aussitôt derrière l'arc."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : tes cinq joueurs appliquent une attaque de zone statique à l'arrêt. Sans coupes ni renversements, D1, D2 et D3 verrouillent chaque ligne de passe en individuelle. Depuis le banc, exige des mouvements croisés incessants et au moins trois renversements rapides."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe face à une zone matchup : multiplie les renversements face au denial, et enchaîne surcharges, déplacements aux short corners et ghost screens pour saturer la communication adverse et piéger leurs switches."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "zone matchup",
+      "situation": "En montée de balle, ton équipe découvre quatre défenseurs alignés comme une zone 2-3, mais chaque défenseur prend un joueur au contact dès qu'il entre dans son secteur. Explique à tes joueurs qu'il s'agit d'une zone matchup et impose des coupes croisées suivies de renversements."
+    },
+    {
+      "mot": "denial",
+      "situation": "L'ailier droit est collé par son défenseur qui tend un bras en denial dans la ligne de passe pour lui interdire la réception. Demande au porteur de renverser à l'opposé et à l'ailier bloqué de couper pour déplacer les repères."
+    },
+    {
+      "mot": "switches",
+      "situation": "Tes attaquants traversent la raquette d'un secteur à l'autre pour forcer les défenseurs à crier et effectuer des switches incessants. Enchaîne trois renversements rapides jusqu'à ce qu'un échange défensif arrive en retard."
+    },
+    {
+      "mot": "short corners",
+      "situation": "La défense adaptative ferme le périmètre et suit chaque extérieur. Envoie un joueur glisser derrière le rideau défensif vers l'un des short corners afin d'attirer le grand défenseur près de la ligne de fond et libérer un tireur."
+    },
+    {
+      "mot": "ghost screens",
+      "situation": "Ton arrière est suivi de près par son défenseur de secteur. Fais-lui utiliser des ghost screens en sprintant vers le porteur comme pour poser un écran avant de fuir à trois points sans contact pour créer une hésitation sur l'échange."
+    },
+    {
+      "mot": "surcharges",
+      "situation": "Lorsque les défenseurs contrôlent bien les passes classiques d'une aile à l'autre, crée des surcharges en plaçant trois ou quatre attaquants du même côté. Dès que toute la défense glisse là-bas, renverse vers le tireur resté seul à l'opposé."
+    }
+  ]
+}

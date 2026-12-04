@@ -1,0 +1,131 @@
+{
+  "id": "p25",
+  "level": "pro",
+  "theme": "Postes et rôles",
+  "title": "Le rôle « 3-and-D » : gravité offensive, jeu sans ballon et défense extérieure",
+  "resume": "Tu formes tes extérieurs à peser collectivement sans monopoliser le ballon grâce au tir extérieur, aux déplacements sans ballon le long de l'arc et à une défense rigoureuse sur les tireurs adverses.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, les joueurs sans ballon maintiennent leur gravité derrière l'arc, appliquent la lecture « couper ou s'écarter », décident en une demi-seconde à la réception sur sortie défensive, et réalisent en défense des sorties contrôlées avec contestation verticale.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Trop de jeunes joueurs pensent qu'on ne pèse sur un match qu'en gardant le ballon vingt secondes pour dribbler. Pour toi, coach, développer des joueurs sans ballon fiables en tir extérieur et en défense dure transforme toute l'équipe. En attaque, un ailier ou arrière menaçant derrière l'arc crée une véritable gravité : son défenseur n'ose plus venir aider dans la raquette, ce qui ouvre des couloirs aux dribbleurs même quand il ne touche pas la balle. S'il maîtrise en plus le replacement le long de l'arc, les coupes dans le dos et la décision rapide à la réception, il devient très rentable. En défense, il stoppe le meilleur tireur adverse par des sorties contrôlées."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place des séquences en demi-terrain autour de deux axes complémentaires. En attaque, fais pénétrer un meneur ou un ailier pendant que les joueurs sans ballon s'entraînent à lire « couper ou s'écarter » : tenir fermement le coin côté opposé quand le défenseur reste proche, glisser le long de l'arc dans son angle mort quand il regarde la balle, ou couper sèchement dans son dos s'il s'enfonce trop. Exige à la réception une décision en moins d'une demi-seconde. En défense, travaille la sortie défensive contrôlée : sprint sur les deux premiers tiers, petits pas de freinage à la fin, main haute et saut vertical sans envahir la zone d'atterrissage du tireur."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, vérifie d'abord l'espacement des joueurs sans ballon pendant les pénétrations : coupent-ils dans la raquette au mauvais moment en ramenant leur défenseur sur le dribbleur, ou gardent-ils l'arc étiré ? Observe ensuite les mains et les genoux des receveurs avant même l'arrivée de la balle : doivent-ils baisser le ballon pour armer leur tir, ou déclenchent-ils en rythme ? Sur sortie défensive, regarde si ton attaquant attaque bien le pied avancé d'un défenseur qui arrive lancé. Côté défensif, contrôle trois points précis : passage au-dessus sur la hanche face aux shooteurs, freinage propre en fin de sortie et contestation strictement verticale."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Valorise l'impact invisible dès l'échauffement : montre qu'un tireur placé au coin, même immobile, oblige son défenseur à rester loin de la raquette et offre un panier facile au meneur. Donne deux règles simples en attaque : « ne coupe jamais devant un partenaire qui attaque ton côté » et « décide en une demi-seconde : tir, attaque du pied avant ou passe ». En défense, utilise une consigne imagée pour les sorties : « cours vite, freine petit, saute tout droit ». Rappelle enfin qu'entrer sous les pieds d'un tireur coûte trois lancers francs faciles et qu'un vrai défenseur extérieur bloque toujours au rebond."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 pénètre depuis le sommet pendant que 2 reste ancré au coin droit, 3 à l'aile gauche, 4 au coin gauche et 5 au bloc bas gauche.",
+      "defense": "D1 tente de contenir 1, D2 reste collé près de 2 au coin droit par crainte de son tir à 3 points, D3, D4 et D5 ferment le côté gauche.",
+      "regard_du_coach": "2 ne coupe pas inutilement vers la raquette : sa gravité fixe D2 loin du ballon et laisse le couloir ouvert à 1."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 fixe au milieu puis renverse ou ressort ; si D2 tourne la tête vers la balle, 2 glisse le long de l'arc vers l'aile droite dans l'angle mort de D2 (ou coupe dans le dos si 3 attaque à gauche et D2 s'enfonce).",
+      "defense": "D2 perd brièvement le contact visuel avec 2 en aidant d'un pas vers la peinture, puis doit déclencher une sortie défensive rapide sur la passe ressortie.",
+      "regard_du_coach": "2 bouge au bon moment en restant mains prêtes, pieds fléchis, et reçoit sans baisser le ballon sous la hanche."
+    },
+    {
+      "temps": "3",
+      "attaque": "Sur la sortie de D2, 2 décide en une demi-seconde : tir à 3 points si D2 freine loin, ou attaque en ligne droite sur le pied avancé de D2 s'il arrive lancé hors de contrôle.",
+      "defense": "En miroir défensif, D2 sprinte sur les deux tiers de la distance, freine par petits pas et conteste verticalement sans entrer sous les pieds de 2, puis bloque au rebond.",
+      "regard_du_coach": "Le choix offensif est instantané et le défenseur freine proprement sans concéder de faute sur la retombée du tireur."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de récompenser la gravité des tireurs en attaquant les couloirs ouverts et, lorsqu'il joue sans ballon après sa passe, de se replacer derrière l'arc comme soupape de sécurité tout en pressant le porteur adverse en défense.",
+    "arriere": "Demande au 2 d'étirer les coins ou de glisser le long de l'arc dans l'angle mort de son défenseur, de décider en une demi-seconde sur sortie défensive et de chasser le meilleur shooteur adverse au-dessus des écrans.",
+    "ailier": "Demande au 3 d'assumer pleinement la polyvalence défensive sur plusieurs postes extérieurs, de couvrir les rotations côté faible et de sanctionner chaque passe ressortie ou coupe dans le dos.",
+    "ailier_fort": "Demande au 4 d'écarter le jeu au coin opposé quand il joue au large, ou de poser des écrans de sortie solides aux tireurs tout en protégeant l'axe défensif.",
+    "pivot": "Demande au 5 de profiter des couloirs ouverts par la gravité des extérieurs pour plonger fort au cercle et de communiquer les aides pour guider les sorties défensives des ailiers."
+  },
+  "points_observation": [
+    "Les joueurs sans ballon tiennent leur écartement dans les coins quand leur défenseur respecte leur tir.",
+    "Dès qu'un défenseur tourne la tête ou s'enfonce dans la peinture, l'attaquant glisse le long de l'arc ou coupe dans son dos selon la règle « couper ou s'écarter ».",
+    "À la réception, la décision (tir, attaque du pied avant ou passe) est prise en moins d'une demi-seconde.",
+    "En défense sur les écrans de sortie, le défenseur passe au-dessus sur la hanche du shooteur.",
+    "Les sorties défensives combinent sprint initial, petits pas de freinage et main haute.",
+    "La contestation du tir est strictement verticale sans jamais envahir la zone d'atterrissage."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un ailier coupe dans la raquette au moment où le porteur attaque son côté.",
+      "cause": "Il veut toucher le ballon au lieu de comprendre que son écartement crée déjà de l'espace pour le partenaire.",
+      "correction_coach": "Pose des plots dans les deux coins : interdis de quitter le plot vers l'intérieur tant que le dribbleur attaque du même côté."
+    },
+    {
+      "erreur": "Le tireur reçoit la balle debout, la baisse à la taille puis hésite avant de tirer ou dribbler.",
+      "cause": "Il ne prépare ni ses genoux ni ses mains pendant le trajet de la passe et laisse la sortie défensive arriver.",
+      "correction_coach": "Exige le repère « mains prêtes, genoux fléchis pendant que la balle vole » et chronomètre à voix haute « un ! » à la réception."
+    },
+    {
+      "erreur": "En défense, le joueur passe sous un écran devant un bon shooteur extérieur.",
+      "cause": "Il cherche la facilité ou a peur d'être battu sur le trajet autour du poseur.",
+      "correction_coach": "Annonce le statut « shooteur ! » avant l'écran et demande au défenseur de coller la hanche de l'attaquant en se mettant de profil."
+    },
+    {
+      "erreur": "Le défenseur saute en avant sous les pieds du tireur au moment de contester.",
+      "cause": "Il arrive trop vite en fin de sortie défensive sans petits pas de freinage.",
+      "correction_coach": "Trace une ligne au sol à un mètre devant le tireur : tout contact au-delà de cette ligne donne automatiquement trois lancers francs à l'attaque."
+    }
+  ],
+  "retenir": [
+    "Même sans toucher le ballon, ta menace de tir ouvre des couloirs à toute l'équipe.",
+    "Couper ou s'écarter : tiens ton espace si le porteur attaque vers toi, glisse ou coupe si ton défenseur t'oublie.",
+    "Sur sortie défensive, décide en une demi-seconde : tir en rythme, attaque du pied avant ou passe.",
+    "En défense sur shooteur, passe au-dessus des écrans sur la hanche.",
+    "Sortie contrôlée : cours vite, freine par petits pas et conteste verticalement hors de la zone d'atterrissage."
+  ],
+  "quiz": [
+    {
+      "question": "Ton meneur pénètre côté gauche vers le cercle et le défenseur de ton ailier au coin gauche reste collé à lui. Que doit faire ton ailier ?",
+      "options": [
+        "Couper tout droit devant le meneur vers le milieu de la raquette",
+        "Remonter en courant jusqu'au sommet pour demander un main-à-main",
+        "Tenir fermement son espace au coin derrière l'arc pour préserver le couloir ouvert",
+        "S'approcher à deux mètres du meneur pour l'aider"
+      ],
+      "bonne": 2,
+      "explication": "Tant que son défenseur respecte sa menace à trois points, tenir fermement le coin empêche l'aide et garantit une voie dégagée au porteur."
+    },
+    {
+      "question": "En défense, ton arrière sort en retard sur un tireur au coin et risque de sauter sous ses pieds. Quel ajustement lui demandes-tu ?",
+      "options": [
+        "Accélérer encore sur le dernier pas et sauter vers son torse",
+        "Sprinter au départ puis freiner par petits pas avant de contester strictement à la verticale",
+        "Rester dans la raquette et laisser le tir ouvert",
+        "Tendre le pied sous l'attaquant pour le déséquilibrer"
+      ],
+      "bonne": 1,
+      "explication": "Le freinage par petits pas sur le dernier tiers de la course permet de contrôler son élan, de contester verticalement sans faute à trois lancers francs et d'empêcher l'attaque du pied avant."
+    },
+    {
+      "question": "Un attaquant reçoit au coin sur une passe ressortie et voit le défenseur arriver lancé à pleine vitesse hors de contrôle. Quelle est la lecture idéale en une demi-seconde ?",
+      "options": [
+        "Attaquer en ligne droite le pied avancé du défenseur vers la raquette ou ressortir si une aide ferme",
+        "Attendre deux secondes que le défenseur s'arrête puis tirer",
+        "Reculer derrière la ligne médiane",
+        "Prendre un tir déséquilibré en reculant immédiatement"
+      ],
+      "bonne": 0,
+      "explication": "Face à une sortie défensive hors de contrôle, attaquer directement le pied avant du défenseur bat son élan et crée un surnombre immédiat vers le cercle."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de tirs pris en réception en moins d'une demi-seconde ou suivis d'une attaque franche du pied avant.",
+    "Nombre de fautes évitées sur tireur à trois points grâce aux sorties défensives contrôlées et verticales.",
+    "Qualité de l'espacement sans ballon : absence de coupes encombrant les couloirs de pénétration et réussite des remplacements le long de l'arc."
+  ],
+  "duree_presentation_min": 12
+}

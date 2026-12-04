@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Regarde l'alignement Horns de ton équipe : le 1 tient la balle en tête de raquette face à D1, le 4 et le 5 occupent les deux elbows face à D4 et D5, tandis que le 2 et le 3 fixent D2 et D3 dans les coins. Toute la peinture reste ouverte."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 5 monte de son elbow poser un pick and roll en tête pour le 1, tandis que le 4 reste haut à gauche pour étirer D4. Tu demandes au 2 et au 3 de rester ancrés très bas dans les coins pour fixer D2 et D3."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D1 et D5 contiennent le premier couloir à droite, le 5 roule fort vers l'anneau et tu fais enchaîner le 4 avec un re-écran de l'autre côté en Horns Twist. Le 1 attaque alors l'axe à gauche pendant que le 2 et le 3 restent larges dans les coins."
+    },
+    {
+      "type": "role",
+      "texte": "Consigne précise pour les deux joueurs des coins, le 2 et le 3 : restez patients sans remonter ! Dès que le 4 roule vers le cercle et que D2 rentre dans la raquette pour faire le tag, le 1 fixe l'aide et renvoie au 2 pour un tir ouvert à trois points."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 remonte trop tôt depuis son coin droit pendant le pick and roll haut. Il ramène D2 près de l'action, ce qui ferme le roulement du 4 et permet à D2 de contester la passe. Depuis le banc, bloque le 2 et le 3 dans leurs coins."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe en Horns : le 4 et le 5 partent aux elbows, le 2 et le 3 restent ancrés dans les coins. Le 1 enchaîne pick and roll ou Horns Twist avec re-écran, et tes tireurs punissent chaque tag à trois points."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "Horns",
+      "situation": "Sur demi-terrain, ton meneur annonce Horns en levant deux doigts au-dessus de la tête. Tes deux ailiers filent s'ancrer dans les coins tandis que tes deux intérieurs montent aux angles de la raquette, ouvrant tout l'axe central pour jouer à deux."
+    },
+    {
+      "mot": "elbows",
+      "situation": "En début d'action, place ton ailier fort et ton pivot face à face sur les deux elbows. En encadrant ainsi le meneur des deux côtés, ils empêchent son défenseur de l'orienter sur une seule main et gardent la peinture vide."
+    },
+    {
+      "mot": "pick and roll",
+      "situation": "Depuis l'alignement en cornes, fais monter ton pivot vers le meneur en tête de raquette pour déclencher un pick and roll. Le meneur contourne l'écran vers le cercle pendant que le pivot plonge dans l'axe, forçant la défense à choisir."
+    },
+    {
+      "mot": "Horns Twist",
+      "situation": "Ton meneur prend le premier écran du pivot à droite, mais les défenseurs contiennent bien le couloir. Demande aussitôt à l'ailier fort de poser un second écran dans l'autre sens en Horns Twist pour prendre la défense à contre-pied et provoquer les aides."
+    },
+    {
+      "mot": "tag",
+      "situation": "Pendant le jeu à deux dans l'axe, le pivot plonge fort vers l'anneau et le défenseur du coin rentre dans la peinture pour effectuer le tag. Exige que ton ailier reste immobile dans le coin, mains prêtes, pour punir cette aide par un tir ouvert."
+    },
+    {
+      "mot": "re-écran",
+      "situation": "En tête de raquette, le meneur prend un premier écran vers la gauche mais la défense lui barre la route. Fais intervenir le second intérieur pour poser immédiatement un re-écran et renvoyer le porteur vers le côté droit grand ouvert."
+    }
+  ]
+}

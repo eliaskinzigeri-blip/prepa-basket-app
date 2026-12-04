@@ -1,0 +1,131 @@
+{
+  "id": "p23",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Exploiter les intervalles des défenses de zone",
+  "resume": "Tu enseignes à toute l'équipe à se placer dans les intervalles d'une défense de zone, à renverser rapidement le ballon et à fendre les coutures en ligne droite pour faire s'effondrer le bloc.",
+  "objectif_equipe": "Sur 5c5 face à une défense de zone (2-3, 3-2, 1-3-1 ou 1-2-2), l'équipe respecte la parité en tête, glisse dans les intervalles à chaque passe tendue et attaque les coutures en ligne droite après renversement pour provoquer la convergence de deux défenseurs et libérer un tir ouvert ou le coin court.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Beaucoup d'équipes attaquent une défense de zone en faisant tourner la balle lentement autour de l'arc sans jamais menacer la raquette. Pour toi, coach, l'objectif est d'enseigner à tes cinq joueurs à vivre et attaquer dans les intervalles entre deux défenseurs, plutôt que de rester alignés derrière eux. Tu installes d'abord la règle de parité : un seul joueur en tête face à un front pair comme une deux-trois, deux extérieurs en tête face à un front impair comme une trois-deux ou une un-trois-un. Ensuite, la vitesse des passes tendues crée un léger retard de coulissement. Dès qu'un attaquant fend cet intervalle en ligne droite, deux défenseurs convergent sur lui et libèrent aussitôt le tireur ou le partenaire au coin court."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un demi-terrain en 5c5 contre une défense de zone deux-trois, puis fais varier vers une trois-deux et une un-trois-un au fil de la séance. Commence par placer des plots dans les intervalles entre les défenseurs pour montrer à tes joueurs où se positionner à chaque passe. Demande ensuite deux à trois renversements rapides par passes tendues, sans passe en cloche, avec des réceptions en mouvement face au panier. Sur le renversement, donne la consigne au receveur d'attaquer en ligne droite vers la raquette dès la première ou deuxième touche. Place un intérieur mobile entre le poste haut et le coin court opposé, et exige une passe ressortie immédiate dès que deux défenseurs se referment."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe derrière tes joueurs pour voir l'alignement de la zone et les coutures qui s'ouvrent. Vérifie d'abord la règle de parité dès la montée de balle et le positionnement dans les intervalles : aucun joueur sans ballon ne doit se cacher derrière un défenseur. Observe ensuite la trajectoire du dribble après un renversement : ton attaquant fend-il l'espace en ligne droite vers le cercle, ou dérive-t-il latéralement le long de l'arc ? Regarde enfin la réaction collective à la fixation. Dès que deux défenseurs convergent dans la peinture, le porteur doit lâcher la balle sans sur-dribbler pendant que les tireurs préparent leurs mains et que le poste haut se rend disponible."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Utilise une image simple pour tes jeunes : « Ne jouez pas contre un défenseur, jouez entre deux défenseurs ». Montre sur le terrain qu'une passe lente en cloche laisse la zone se replacer, alors que deux passes tendues rapides ouvrent une porte entre deux défenseurs. Donne trois consignes claires : « cherche la couture », « attaque droit devant », « deux sur toi, tu lâches ». Face à une un-trois-un, insiste sur un danger précis avec une phrase facile : « l'aile est un piège, ne t'y arrête jamais ». Apprends aux intérieurs à communiquer entre le poste haut et le coin court pour offrir deux relais simples à chaque pénétration."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Face au front pair d'une zone 2-3, 1 reste seul au sommet avec la balle, 2 et 3 sont dans les intervalles aux ailes, 4 est dans le coin gauche et 5 au coin court droit.",
+      "defense": "D1 et D2 forment la ligne haute de la 2-3, D3 et D4 protègent les ailes basses et les coins, D5 contrôle le milieu de la peinture.",
+      "regard_du_coach": "La parité est respectée et chaque attaquant se tient exactement entre deux défenseurs, jamais aligné derrière un adversaire."
+    },
+    {
+      "temps": "2",
+      "attaque": "La balle circule par deux passes tendues de 3 vers 1 puis vers 2 qui entre en mouvement à l'aile droite. 5 glisse vers le coin court droit ou monte brièvement au poste haut si la peinture se ferme.",
+      "defense": "D1, D2 et D4 coulissent côté droit avec un léger temps de retard, laissant un intervalle ouvert entre D2 et D4.",
+      "regard_du_coach": "Aucune passe en cloche : 2 reçoit face au panier, mains prêtes, avant que D2 et D4 ne referment la couture."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 attaque en ligne droite l'intervalle entre D2 et D4 pour provoquer l'effondrement du bloc, puis sert 5 au coin court ou renverse vers 3 ou 4 à l'opposé. 1 se décale en sécurité.",
+      "defense": "D2, D4 et D5 convergent dans la raquette sur 2 ; D3 doit choisir entre fermer la peinture et sortir sur le coin gauche.",
+      "regard_du_coach": "2 ne sur-dribble pas devant deux défenseurs : la balle ressort vite vers l'espace libéré où 3, 4 et 5 sont déjà prêts à conclure."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'annoncer le type de zone dès la montée de balle pour ajuster la parité en tête, et d'imposer le rythme des passes tendues sans passe en cloche.",
+    "arriere": "Demande au 2 de glisser en permanence dans l'intervalle entre deux défenseurs, de fendre la couture en ligne droite après renversement et d'éviter tout arrêt sur l'aile face à une 1-3-1.",
+    "ailier": "Demande au 3 d'étirer la zone au coin opposé ou de plonger ligne de fond vers le coin court dès que le porteur attaque l'intervalle côté ballon.",
+    "ailier_fort": "Demande au 4 d'alterner poste haut au lancer franc contre une 2-3 et coin profond contre une 3-2 ou 1-3-1 pour punir le dos de la défense.",
+    "pivot": "Demande au 5 de naviguer entre le poste haut et le coin court opposé, d'appeler la balle mains hautes et de renverser aussitôt à l'opposé dès que le pivot de zone sort sur lui."
+  },
+  "points_observation": [
+    "L'équipe identifie le front pair ou impair et applique la règle de parité en tête.",
+    "Les quatre joueurs sans ballon glissent dans les intervalles à chaque passe au lieu de rester cachés derrière un défenseur.",
+    "Les renversements s'enchaînent par passes tendues rapides, sans passe haute en cloche.",
+    "Les receveurs entrent en mouvement face au panier et attaquent les coutures en ligne droite nord-sud.",
+    "Face à deux défenseurs qui convergent, le porteur ressort immédiatement vers le coin court, le poste haut ou l'arc opposé.",
+    "Face à une 1-3-1, aucun porteur ne conserve la balle à l'arrêt sur l'aile."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les joueurs font circuler le ballon lentement autour de l'arc sans jamais entrer dans la raquette.",
+      "cause": "Ils restent statiques devant les défenseurs et envoient des passes molles en cloche.",
+      "correction_coach": "Interdis les passes en cloche pendant 5 minutes et impose une attaque en ligne droite dès le deuxième renversement rapide."
+    },
+    {
+      "erreur": "Le receveur dérive latéralement le long des trois points au lieu de fendre l'intervalle.",
+      "cause": "Il craint le contact entre deux défenseurs et contourne l'obstacle au lieu de le traverser.",
+      "correction_coach": "Trace deux couloirs avec des plots entre les défenseurs et exige que chaque premier pas pointe directement vers l'arceau."
+    },
+    {
+      "erreur": "Un joueur reste piégé à l'arrêt sur l'aile face à une zone 1-3-1.",
+      "cause": "Il reçoit dos au jeu ou hésite trop longtemps avant de choisir entre tir, milieu ou coin profond.",
+      "correction_coach": "Donne la règle des « deux secondes maximum sur l'aile » : au coup de sifflet à deux secondes, la possession est perdue."
+    },
+    {
+      "erreur": "L'intérieur reste immobile au milieu de la raquette au lieu de bouger entre poste haut et coin court.",
+      "cause": "Il ne sait pas quelle zone faible attaquer selon le système défensif adverse.",
+      "correction_coach": "Attribue deux plots au 5 (lancers francs et coin court) et demande-lui de changer de plot à chaque renversement."
+    }
+  ],
+  "retenir": [
+    "Respecte la parité : un joueur en tête contre front pair, deux contre front impair.",
+    "Place-toi toujours dans l'intervalle entre deux défenseurs, jamais derrière l'un d'eux.",
+    "Renverse vite par passes tendues, puis fends l'intervalle en ligne droite.",
+    "Dès que deux défenseurs convergent, ressors la balle vers le coin court, le poste haut ou l'opposé.",
+    "Contre une 1-3-1, ne garde jamais la balle à l'arrêt sur l'aile."
+  ],
+  "quiz": [
+    {
+      "question": "L'adversaire passe en zone 2-3 (front pair) et tu vois deux de tes extérieurs côte à côte au sommet. Que corriges-tu ?",
+      "options": [
+        "Tu demandes à un seul meneur de se placer en tête et aux deux ailiers d'occuper les ailes dans les intervalles",
+        "Tu ajoutes un troisième joueur au sommet pour faire plus de passes",
+        "Tu demandes aux deux extérieurs de rester au sommet sans bouger",
+        "Tu interdis les passes vers le poste haut"
+      ],
+      "bonne": 0,
+      "explication": "Contre un front pair (2-3), un meneur seul en tête attaque l'intervalle central entre les deux défenseurs hauts et libère les deux ailes dans les coutures."
+    },
+    {
+      "question": "Sur un renversement rapide contre une zone 2-3, ton ailier reçoit dans l'intervalle entre deux défenseurs en retard, mais dérive le long de l'arc. Quel problème cela crée-t-il ?",
+      "options": [
+        "Il provoque trop vite la convergence de trois défenseurs",
+        "Il laisse tout le temps à la zone de coulisser sans s'effondrer et termine sur un tir contesté",
+        "Il ouvre trop facilement le coin court",
+        "Il force le pivot adverse à monter au lancer franc"
+      ],
+      "bonne": 1,
+      "explication": "Un dribble latéral ne menace pas le cercle : les défenseurs n'ont pas besoin de converger, ce qui empêche toute ouverture pour le coin court ou le tireur opposé."
+    },
+    {
+      "question": "Face à une zone 1-3-1, ton équipe multiplie les pertes de balle sur les ailes. Quelle consigne collective règle ce problème ?",
+      "options": [
+        "Demander au porteur d'attendre trois secondes sur l'aile que l'intérieur vienne l'aider",
+        "Faire uniquement des passes lentes en cloche d'une aile à l'autre",
+        "Ne jamais garder la balle à l'arrêt sur l'aile : attaquer vite l'intervalle central ou renverser vers les coins profonds",
+        "Placer les cinq attaquants au-dessus de la ligne des trois points"
+      ],
+      "bonne": 2,
+      "explication": "La zone 1-3-1 cherche précisément à piéger l'ailier avec une trappe sur l'aile ; jouer vite vers le milieu ou vers les coins profonds brise cette prise à deux."
+    }
+  ],
+  "indicateurs_match": [
+    "Temps d'adaptation de l'équipe pour ajuster la parité en tête lors d'un passage en zone adverse.",
+    "Nombre d'attaques d'intervalles en ligne droite après deux passes tendues rapides par quart-temps.",
+    "Nombre de tirs ouverts obtenus au poste haut, au coin court ou à trois points à l'opposé après convergence de la zone."
+  ],
+  "duree_presentation_min": 12
+}

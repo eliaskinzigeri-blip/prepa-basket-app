@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Le Spain, aussi appelé Stack pick and roll, coordonne trois joueurs dans l'axe central pendant que le 3 et le 4 étirent les coins. Le 5 monte poser l'écran porteur au 1 au sommet pendant que le 2 glisse préparer l'écran dans le dos."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 1 contourne l'écran haut vers la gauche et le 5 plonge en roller vers le cercle. Comme D5 défend en drop devant la raquette, demande au 2 de se planter exactement dans le dos de D5 pendant que 3 et 4 fixent D3 et D4."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D5 reste bloqué derrière l'écran du 2. Le 5 file seul vers le cercle tandis que le 2 exécute un pop rapide vers la pointe droite derrière l'arc. Le 1 lit D2 entre la passe lobée au 5 ou le renversement au 2."
+    },
+    {
+      "type": "role",
+      "texte": "Demande au 5 et au 2 d'ajuster selon la couverture : si D1 et D5 piègent le 1, le 5 s'arrête en short roll aux lancers francs pour servir le 2 sur son pop. Si D1, D2 et D5 changent, fais attaquer aussitôt le mismatch créé."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 pose son écran dans le dos trop tard et percute le 5 dans la raquette, laissant D5 bloquer le cercle tranquillement. Depuis le banc, exige que le 2 s'ancre aux lancers francs avant que le 5 n'atteigne D5."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne à retenir pour ton équipe sur le Stack pick and roll : ancre toujours le 3 et le 4 dans les coins, fais bloquer par le 2 le défenseur en drop du roller, puis exige un pop rapide pour punir chaque mismatch ou short roll."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "Stack pick and roll",
+      "situation": "Face à une défense qui protège fort la peinture, appelle le Stack pick and roll pour piéger trois défenseurs dans l'axe. Fais monter ton pivot poser l'écran sur le porteur tandis que ton arrière glisse aux lancers francs dans le dos du pivot adverse."
+    },
+    {
+      "mot": "roller",
+      "situation": "Ton pivot pose l'écran haut au meneur et devient le roller en plongeant vers l'anneau. C'est sur son défenseur que ton arrière vient poser un écran dans le dos pour ouvrir le lob direct vers le panier."
+    },
+    {
+      "mot": "pop",
+      "situation": "Dès que ton arrière a bloqué le défenseur du pivot dans la peinture, il ne doit pas rester dans la raquette. Demande-lui un pop à pleine vitesse derrière la ligne à trois points pour punir si la défense aide sur le cercle."
+    },
+    {
+      "mot": "drop",
+      "situation": "Sur l'écran porteur haut, le pivot adverse choisit la couverture drop et recule sous les lancers francs. Profite de cette position reculée pour envoyer ton arrière poser l'écran juste dans son dos et le forcer à choisir entre le lob et le tir."
+    },
+    {
+      "mot": "mismatch",
+      "situation": "Pour neutraliser l'écran dans le dos, les trois défenseurs impliqués décident de changer d'attaquant. Ton équipe obtient alors un pivot face à un petit ou un meneur face à un grand : demande de ralentir une seconde pour attaquer ce mismatch."
+    },
+    {
+      "mot": "short roll",
+      "situation": "La défense sort agressivement à deux sur ton meneur à neuf mètres en sortie d'écran. Apprends à ton pivot à ne pas courir jusqu'au cercle et à s'arrêter en short roll aux lancers francs pour servir de relais vers les tireurs."
+    }
+  ]
+}
