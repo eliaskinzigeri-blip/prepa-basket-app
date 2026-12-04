@@ -1,0 +1,98 @@
+# APK Android de l'édition « ami » (ailier fort) : sans rameur, balance connectée, ceinture cardio, sommeil ni NoteFlow.
+# Lancement à la main seulement (onglet Actions → « APK Android (ami) » → Run workflow).
+# N'influence ni le site, ni l'IPA, ni SideStore : la version publiée n'est pas marquée « latest ».
+name: APK Android (ami)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      APP_VERSION: 1.0.${{ github.run_number }}
+      APP_BUILD: ${{ github.run_number }}
+      VITE_EDITION: ami
+      CAP_APP_ID: fr.prepabasket.ami
+      CAP_APP_NAME: Prépa Basket
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Dépendances
+        run: |
+          npm ci
+          # Plateforme Android : seulement ici, package.json (et donc l'IPA) ne change pas
+          npm install --no-save @capacitor/android@^7.6.10
+
+      - name: Compilation de l'app web (édition ami)
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+        run: npx vite build
+
+      - name: Projet Android (Capacitor)
+        run: |
+          npx cap add android
+          npx cap sync android
+
+      - name: Autorisations et version Android
+        run: |
+          MANIFEST=android/app/src/main/AndroidManifest.xml
+          python3 - "$MANIFEST" <<'PY'
+          import sys
+          p = sys.argv[1]
+          s = open(p, encoding="utf-8").read()
+          perms = [
+              "android.permission.CAMERA",
+              "android.permission.RECORD_AUDIO",
+              "android.permission.MODIFY_AUDIO_SETTINGS",
+              "android.permission.POST_NOTIFICATIONS",
+              "android.permission.USE_BIOMETRIC",
+              "android.permission.VIBRATE",
+          ]
+          add = "".join(f'    <uses-permission android:name="{x}" />\n' for x in perms if x not in s)
+          add += '    <uses-feature android:name="android.hardware.camera" android:required="false" />\n'
+          s = s.replace("</manifest>", add + "</manifest>")
+          open(p, "w", encoding="utf-8").write(s)
+          PY
+          GRADLE=android/app/build.gradle
+          sed -i "s/versionCode [0-9]*/versionCode $APP_BUILD/; s/versionName \"[^\"]*\"/versionName \"$APP_VERSION\"/" "$GRADLE"
+          grep -n "versionCode\|versionName" "$GRADLE"
+          for k in CAMERA POST_NOTIFICATIONS; do grep -q "android.permission.$k" "$MANIFEST" || { echo "Autorisation manquante : $k"; exit 1; }; done
+
+      - name: Compilation de l'APK (signé avec la clé de debug, installable directement)
+        working-directory: android
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Paquet APK
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk PrepaBasket-ami.apk
+          ls -lh PrepaBasket-ami.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PrepaBasket-ami-apk
+          path: PrepaBasket-ami.apk
+          retention-days: 30
+
+      - name: Version GitHub (pas « latest », l'IPA garde la main)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "ami-android-$APP_VERSION" PrepaBasket-ami.apk --title "APK Android (ami) $APP_VERSION" \
+            --notes "APK Android pour l'édition ailier fort. Autorise l'installation d'apps inconnues sur le téléphone, puis ouvre le fichier." \
+            --prerelease --latest=false

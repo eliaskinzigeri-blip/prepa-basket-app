@@ -9,6 +9,7 @@ import { Spinner } from "./components/ui";
 import { ErrorBoundary } from "./components/ErrorBoundary";
 import { ActiveWorkoutBar } from "./components/ActiveWorkoutBar";
 import { isNative } from "./native";
+import { FEATURES } from "./lib/edition";
 
 // Écrans secondaires et vues caméra chargés à la demande (MediaPipe ne pèse que là où il sert).
 const Onboarding = lazy(() => import("./screens/onboarding/Onboarding"));
@@ -115,16 +116,16 @@ export function App() {
           <Route path="/shoot/:sessionId" element={<ShootAnalysis />} />
           <Route path="/shoot/joueur/:key" element={<ShootPlayer />} />
           <Route path="/shoot/historique" element={<ShootHistory />} />
-          <Route path="/rameur" element={<RowerConnect />} />
-          <Route path="/rameur/diagnostic" element={<RowerDiagnostic />} />
-          <Route path="/rameur/test" element={<RowerTestIntro />} />
-          <Route path="/rameur/apercu/:kind" element={<RowerPreview />} />
-          <Route path="/rameur/seance" element={<RowerLive />} />
+          {FEATURES.rower ? <Route path="/rameur" element={<RowerConnect />} /> : null}
+          {FEATURES.rower ? <Route path="/rameur/diagnostic" element={<RowerDiagnostic />} /> : null}
+          {FEATURES.rower ? <Route path="/rameur/test" element={<RowerTestIntro />} /> : null}
+          {FEATURES.rower ? <Route path="/rameur/apercu/:kind" element={<RowerPreview />} /> : null}
+          {FEATURES.rower ? <Route path="/rameur/seance" element={<RowerLive />} /> : null}
           <Route path="/tests" element={<TestsHub />} />
           <Route path="/test/navette" element={<Navette />} />
           <Route path="/test/chrono" element={<Chrono />} />
-          <Route path="/test/fc-repos" element={<RestingHeart />} />
-          <Route path="/sommeil" element={<SleepScreen />} />
+          {FEATURES.heartBelt ? <Route path="/test/fc-repos" element={<RestingHeart />} /> : null}
+          {FEATURES.sleep ? <Route path="/sommeil" element={<SleepScreen />} /> : null}
           {/* Leçons de stratégie : réservées à l'app iPhone (Capacitor), absentes du site. */}
           {isNative() ? <Route path="/lecons" element={<Lessons />} /> : null}
           {isNative() ? <Route path="/lecons/:id" element={<LessonDetail />} /> : null}
@@ -135,11 +136,11 @@ export function App() {
           <Route path="/recap/:sessionId" element={<Recap />} />
           <Route path="/progres" element={<Progress />} />
           <Route path="/mesures" element={<Body />} />
-          <Route path="/pesee" element={<Scale />} />
+          {FEATURES.scale ? <Route path="/pesee" element={<Scale />} /> : null}
           <Route path="/nutrition" element={<Nutrition />} />
           <Route path="/nutrition/scan" element={<MealScan />} />
           <Route path="/nutrition/idees" element={<MealIdeas />} />
-          <Route path="/nutrition/pronote" element={<PronoteLink />} />
+          {FEATURES.noteflow ? <Route path="/nutrition/pronote" element={<PronoteLink />} /> : null}
           <Route path="/profil" element={<Profile />} />
           <Route path="/profil/:section" element={<Settings />} />
           <Route path="/connexion" element={<Navigate to="/" replace />} />

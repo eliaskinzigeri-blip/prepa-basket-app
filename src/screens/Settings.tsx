@@ -6,6 +6,7 @@ import { Icon } from "../components/Icon";
 import { BackButton, BottomAction, Notice, Sheet } from "../components/ui";
 import { ffbb, regenerateProgram, replaceSlots, updateProfile } from "../lib/data";
 import { supabase } from "../lib/supabase";
+import { FEATURES } from "../lib/edition";
 import { TrackfitGuide } from "../components/TrackfitGuide";
 import { addDays, ago, mondayOf, today } from "../lib/format";
 import { clearVideos } from "../vision/media";
@@ -25,7 +26,7 @@ const SECTIONS: Record<string, Section> = {
 
 export default function Settings() {
   const { section = "" } = useParams();
-  if (section === "trackfit") return <TrackfitSettings />;
+  if (section === "trackfit" && FEATURES.scale) return <TrackfitSettings />;
   if (section === "compte") return <AccountSettings />;
   if (section === "notifications") return <Navigate to="/profil#notifications" replace />;
   const def = SECTIONS[section];

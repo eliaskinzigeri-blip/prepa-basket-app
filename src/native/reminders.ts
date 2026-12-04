@@ -3,6 +3,7 @@
 import { isHoliday } from "../data/catalog";
 import { addDays, parse, today, weekday } from "../lib/format";
 import { clockOf } from "../lib/sleep";
+import { FEATURES } from "../lib/edition";
 import type { CalEvent, Profile } from "../lib/types";
 import type { LocalReminder } from "./index";
 
@@ -15,7 +16,7 @@ export function buildReminders(p: Profile, events: CalEvent[], start = today(), 
   for (let k = 0; k < 7; k++) {
     const day = addDays(start, k);
     const planned = events.filter((e) => e.date === day && e.status === "planned");
-    if (p.notif_morning !== false) {
+    if (FEATURES.sleep && p.notif_morning !== false) {
       const workout = planned.find((e) => e.type === "test" || (e.type === "workout" && e.payload.template !== "recup"));
       out.push({ id: id++, at: at(day, schoolDay(day, p) ? p.wake_school_min ?? 420 : wakeFree), title: "Avant de te lever : mesure ta VFC",
         body: workout ? `3 min allongé avec ta ceinture cardio. « ${workout.title} » s'adaptera à ta forme.` : "3 min allongé avec ta ceinture cardio, toujours dans la même position.",
@@ -23,7 +24,7 @@ export function buildReminders(p: Profile, events: CalEvent[], start = today(), 
     }
     if (p.notif_session !== false) {
       for (const e of planned.filter((x) => ["workout", "basket", "test"].includes(x.type) && x.start_min != null)) {
-        out.push({ id: id++, at: at(day, e.start_min! - 30), title: `Dans 30 min : ${e.title}`, body: "Ouvre l'app : ta séance s'adapte à ta forme du jour. Mets ta ceinture cardio.", url: `/evenement/${e.id}` });
+        out.push({ id: id++, at: at(day, e.start_min! - 30), title: `Dans 30 min : ${e.title}`, body: FEATURES.heartBelt ? "Ouvre l'app : ta séance s'adapte à ta forme du jour. Mets ta ceinture cardio." : "Ouvre l'app : ta séance t'attend.", url: `/evenement/${e.id}` });
       }
     }
     if (p.notif_match !== false) {

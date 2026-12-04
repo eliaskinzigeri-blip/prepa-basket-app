@@ -1,5 +1,6 @@
 // Ce que le rameur apporte au basket : séances, zones et règles de sécurité. Sans Bluetooth : ce fichier reste léger.
 // Les durées et la résistance 2-3 sont un choix de prudence, pas des chiffres d'étude.
+import { FEATURES } from "../edition";
 import type { CalEvent, Profile } from "../types";
 
 export type ZoneId = "ut2" | "ut1" | "seuil" | "intense";
@@ -32,7 +33,7 @@ export const ageOf = (p: Pick<Profile, "birth_date"> | null | undefined) =>
 export const isJunior = (age: number) => age < 16;
 export const needsParentConsent = (age: number) => age < 15;
 
-export const hasRower = (p: Pick<Profile, "home_equipment"> | null | undefined) => Boolean(p?.home_equipment?.includes("rameur"));
+export const hasRower = (p: Pick<Profile, "home_equipment"> | null | undefined) => FEATURES.rower && Boolean(p?.home_equipment?.includes("rameur"));
 
 export interface RowInterval { label: string; work: boolean; seconds: number; zone: ZoneId | null; spm: [number, number]; resistance: number; isTest?: boolean }
 export interface RowerPlan { kind: RowerKind; title: string; lead: string; intervals: RowInterval[]; seconds: number }

@@ -15,6 +15,7 @@ import { isPartial, PLACE_LABEL, startPath } from "../lib/nav";
 import type { CalEvent } from "../lib/types";
 import { freeIntervals, WARMUP_MIN } from "../lib/program";
 import { HeartButton } from "../components/HeartButton";
+import { FEATURES } from "../lib/edition";
 import { testsFor } from "../lib/goals";
 import { rowerOffer, rowerPlan, ZONES } from "../lib/rower/plans";
 
@@ -163,7 +164,7 @@ function SessionDetail({ e }: { e: CalEvent }) {
       {e.payload.deload && e.status === "planned" ? <div style={{ marginTop: 14 }}><Notice>Semaine allégée : une série de moins sur chaque exercice. Ton corps assimile le travail des 3 semaines précédentes, c'est là que tu progresses.</Notice></div> : null}
       <ReadinessBanner e={e} />
       {e.payload.note && e.payload.template === "recup" ? <p className="pb-muted" style={{ margin: "10px 0 0", fontSize: 14 }}>{e.payload.note}</p> : null}
-      {e.status === "planned" && e.type !== "rest" && e.type !== "club" ? <div style={{ marginTop: 14 }}><HeartButton hint="Mets ta ceinture avant de commencer : ta FC est enregistrée avec la séance." /></div> : null}
+      {FEATURES.heartBelt && e.status === "planned" && e.type !== "rest" && e.type !== "club" ? <div style={{ marginTop: 14 }}><HeartButton hint="Mets ta ceinture avant de commencer : ta FC est enregistrée avec la séance." /></div> : null}
       {e.type === "rest" ? <p className="lead" style={{ marginTop: 16 }}>Jour de repos : laisse tes muscles et tes articulations récupérer. Marche, étirements doux, sommeil.</p> : null}
       {rowerSession ? (
         <>

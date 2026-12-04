@@ -3,8 +3,9 @@
 import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: "fr.prepabasket.app",
-  appName: "Prépa Basket",
+  // CAP_APP_ID / CAP_APP_NAME : seulement dans le workflow Android (édition « ami »), jamais pour l'IPA.
+  appId: process.env.CAP_APP_ID ?? "fr.prepabasket.app",
+  appName: process.env.CAP_APP_NAME ?? "Prépa Basket",
   webDir: "dist",
   ios: { contentInset: "never", backgroundColor: "#050a1f" },
   plugins: {

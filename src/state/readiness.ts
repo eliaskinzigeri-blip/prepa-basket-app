@@ -7,6 +7,7 @@ import { readinessFor, redStreak, type ReadinessResult } from "../lib/sleep";
 import { today } from "../lib/format";
 import type { CalEvent } from "../lib/types";
 import { useApp } from "./app";
+import { FEATURES } from "../lib/edition";
 
 const KEY = (d: string) => `pb.ready.keep.${d}`;
 const read = (d: string) => { try { return localStorage.getItem(KEY(d)) === "1"; } catch { return false; } };
@@ -17,7 +18,7 @@ export function useReadiness(day = today()): ReadinessResult & { keep: boolean; 
   const sleepLogs = useMemo(() => [] as typeof app.sleepLogs, []);
   const measurements = app.measurements;
   const hrv = useMemo(() => (measurements ?? []).filter((m) => m.kind === "hrv").map((m) => ({ value: Number(m.value), measured_at: m.measured_at })), [measurements]);
-  const r = useMemo(() => readinessFor(day, sleepLogs, hrv), [day, sleepLogs, hrv]);
+  const r = useMemo(() => (FEATURES.sleep ? readinessFor(day, sleepLogs, hrv) : { level: null, reasons: [] as string[] }), [day, sleepLogs, hrv]);
   const streak = useMemo(() => (r.level === "rouge" ? redStreak(day, sleepLogs, hrv) : 0), [r.level, day, sleepLogs, hrv]);
   const [keep, setKeepState] = useState(() => read(day));
   const setKeep = useCallback((v: boolean) => {

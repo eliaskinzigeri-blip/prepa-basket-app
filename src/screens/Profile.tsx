@@ -11,6 +11,7 @@ import { updateProfile } from "../lib/data";
 import { ago } from "../lib/format";
 import { EXPERIENCES, HOME_EQUIPMENT, LEVELS, POSITIONS, skill } from "../data/catalog";
 import { hasRower } from "../lib/rower/plans";
+import { FEATURES, IS_AMI } from "../lib/edition";
 import { pendingCount } from "../lib/data";
 
 export default function Profile() {
@@ -39,18 +40,20 @@ export default function Profile() {
 
       <div className="lbl section">Connexions</div>
       <div className="pb-glass" style={{ padding: "4px 0" }}>
+        {FEATURES.scale ? (
         <Row to="/profil/trackfit" tile="scale" color="var(--success)" title="TrackFit" sub={p.trackfit_connected ? `Synchro ${ago(p.trackfit_synced_at)}` : "Non connecté"}
           right={<span className="pill-sm" style={{ color: p.trackfit_connected ? "var(--success)" : "var(--ink-muted)" }}>{p.trackfit_connected ? "Connecté" : "Connecter"}</span>} />
-        {hasRower(p) ? <Row to="/rameur" tile="rower" color="var(--primary-bright)" title="Rameur" sub="Connexion, test de niveau, diagnostic" /> : null}
+        ) : null}
+        {FEATURES.rower && hasRower(p) ? <Row to="/rameur" tile="rower" color="var(--primary-bright)" title="Rameur" sub="Connexion, test de niveau, diagnostic" /> : null}
         <Row to="/profil/ffbb" tile="ball" color="var(--cat-match)" title="FFBB" sub={p.ffbb_club ? `${p.ffbb_club.name}${p.ffbb_team ? ` · ${p.ffbb_team.label.split(" · ")[0]}` : ""}` : "Non licencié · matchs à la main"} />
       </div>
 
       <div className="lbl section">Programme</div>
       <div className="pb-glass" style={{ padding: "4px 0" }}>
         <Row to="/objectifs" icon="target" title="Mes objectifs" sub="Ils choisissent tes tests et orientent ton programme" />
-        <Row to="/sommeil" icon="heart" title="VFC du matin" sub="Ta zone normale et la tendance sur 7 jours" />
+        {FEATURES.sleep ? <Row to="/sommeil" icon="heart" title="VFC du matin" sub="Ta zone normale et la tendance sur 7 jours" /> : null}
         <Row to="/profil/tests" icon="timer" title="Fréquence des tests" sub={`Toutes les ${p.test_every_weeks ?? 4} semaines`} />
-        {isNative() ? <Row to="/lecons" icon="ball" title="Leçons de stratégie" sub="Des bases aux systèmes pros, pensées pour l'arrière" /> : null}
+        {isNative() ? <Row to="/lecons" icon="ball" title="Leçons de stratégie" sub={IS_AMI ? "Des bases aux systèmes pros, pensées pour l'ailier fort" : "Des bases aux systèmes pros, pensées pour l'arrière"} /> : null}
         <Row to="/exercices" icon="dumbbell" title="Bibliothèque d'exercices" sub="Pliométrie, renfo, cardio, mobilité…" />
         <Row to="/profil/priorites" icon="target" title="Priorités" sub={p.priorities_high.concat(p.priorities_low).map((s) => skill(s)?.short).join(", ")} />
         <Row to="/profil/lieux" icon="house" title="Lieux & matériel" sub={`${places}${p.home_equipment.length ? ` · ${p.home_equipment.map((e) => HOME_EQUIPMENT.find((h) => h.id === e)?.label).join(", ")}` : ""}`} />
@@ -60,9 +63,9 @@ export default function Profile() {
 
       <div className="lbl section" id="notifications">Notifications</div>
       <div className="pb-glass" style={{ padding: "4px 0" }}>
-        {isNative() ? <div className="pb-li"><div className="t">Rappels programmés sur ce téléphone<small>Recalculés à chaque ouverture de l'app, pour les 7 prochains jours</small></div></div> : <PushRow />}
+        {isNative() ? <div className="pb-li"><div className="t">Rappels programmés sur ce téléphone<small>Recalculés à chaque ouverture de l'app, pour les 7 prochains jours</small></div></div> : FEATURES.noteflow ? <PushRow /> : null}
         <div className="pb-li"><div className="t">Séance dans 30 min<small>Avec ta forme du jour : normale, allégée ou récupération</small></div><Toggle on={p.notif_session} onChange={(v) => { set({ notif_session: v }); askNotif(v); }} label="Rappel 30 min avant séance" /></div>
-        <div className="pb-li"><div className="t">Le matin<small>Mesure ta VFC avant de te lever, à ton heure de lever prévue par NoteFlow</small></div><Toggle on={p.notif_morning ?? true} onChange={(v) => set({ notif_morning: v })} label="Rappels du matin" /></div>
+        {FEATURES.sleep ? (<div className="pb-li"><div className="t">Le matin<small>Mesure ta VFC avant de te lever, à ton heure de lever prévue par NoteFlow</small></div><Toggle on={p.notif_morning ?? true} onChange={(v) => set({ notif_morning: v })} label="Rappels du matin" /></div>) : null}
         <div className="pb-li"><div className="t">Rappel de match</div><Toggle on={p.notif_match} onChange={(v) => { set({ notif_match: v }); askNotif(v); }} label="Rappel de match" /></div>
       </div>
 

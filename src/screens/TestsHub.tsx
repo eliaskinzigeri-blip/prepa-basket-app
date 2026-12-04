@@ -4,6 +4,7 @@ import { Icon } from "../components/Icon";
 import { BackButton, BottomAction, Delta } from "../components/ui";
 import { TESTS } from "../data/catalog";
 import { hasRower } from "../lib/rower/plans";
+import { FEATURES } from "../lib/edition";
 import { goalTitle, metricOf, testsFor } from "../lib/goals";
 import { num, today } from "../lib/format";
 import { supabase } from "../lib/supabase";
@@ -68,6 +69,7 @@ export default function TestsHub() {
           );
         })}
       </div>
+      {FEATURES.heartBelt ? (<>
       <div className="lbl section">Cœur</div>
       <div className="pb-glass" style={{ padding: "4px 0" }}>
         {(() => {
@@ -82,7 +84,8 @@ export default function TestsHub() {
           );
         })()}
       </div>
-      {hasRower(profile) ? (
+      </>) : null}
+      {FEATURES.rower && hasRower(profile) ? (
         <>
           <div className="lbl section">Rameur</div>
           <div className="pb-glass" style={{ padding: "4px 0" }}>

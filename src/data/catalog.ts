@@ -1,4 +1,5 @@
 import type { Experience, Level, Position } from "../lib/types";
+import { FEATURES } from "../lib/edition";
 
 export const POSITIONS: { id: Position; label: string }[] = [
   { id: "meneur", label: "Meneur" },
@@ -41,7 +42,7 @@ export const WORKOUT_PLACES = [
   { id: "salle", label: "Autre salle de sport" },
   { id: "maison", label: "Maison" },
 ];
-export const HOME_EQUIPMENT = [
+const HOME_EQUIPMENT_ALL = [
   { id: "halteres", label: "Haltères" },
   { id: "kettlebell", label: "Kettlebell" },
   { id: "kettlebell_x2", label: "2 kettlebells" },
@@ -56,6 +57,7 @@ export const HOME_EQUIPMENT = [
   { id: "swiss_ball", label: "Swiss ball" },
   { id: "rouleau", label: "Rouleau de massage" },
 ];
+export const HOME_EQUIPMENT = FEATURES.rower ? HOME_EQUIPMENT_ALL : HOME_EQUIPMENT_ALL.filter((e) => e.id !== "rameur");
 // Matériel standard d'un club Basic-Fit (US17) : machines et poids libres.
 export const GYM_EQUIPMENT = ["machines", "barre", "halteres", "kettlebell", "kettlebell_x2", "elastiques", "barre_traction", "banc", "box", "corde", "medecine_ball", "swiss_ball", "rouleau"];
 

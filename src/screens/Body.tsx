@@ -6,6 +6,7 @@ import { LineChart } from "../components/LineChart";
 import { BackButton, Chip, Delta, Notice, Stat } from "../components/ui";
 import { supabase } from "../lib/supabase";
 import { updateProfile } from "../lib/data";
+import { FEATURES } from "../lib/edition";
 import { addDays, ago, num, parse, today } from "../lib/format";
 import { INDICATORS, series } from "../lib/indicators";
 
@@ -48,6 +49,7 @@ export default function Body() {
   return (
     <main className="pb-page screen no-nav">
       <div className="hdr"><BackButton /><h1 className="t" style={{ fontSize: 22 }}>Mesures corporelles</h1></div>
+      {FEATURES.scale ? (<>
       <div className="pb-glass" style={{ padding: "4px 0", marginTop: 12 }}>
         <div className="pb-li">
           <div className="t">TrackFit<small>{profile?.trackfit_connected ? `Synchro ${ago(profile.trackfit_synced_at)}` : "Non connecté · saisie manuelle"}</small></div>
@@ -55,6 +57,7 @@ export default function Body() {
         </div>
       </div>
       <Link to="/pesee" className="pb-btn primary block" style={{ marginTop: 12 }}><Icon name="scale" size="sm" />Me peser avec ma balance</Link>
+      </>) : null}
       <div className="grid2 fill-last" style={{ marginTop: 12 }}>
         {KINDS.map((k) => {
           const l = latest(measurements, k);

@@ -2,6 +2,7 @@ import { samePath, useActiveWorkout } from "../lib/activeWorkout";
 import { useLight, useReadiness } from "../state/readiness";
 import { ReadyDot } from "../components/Readiness";
 import { VfcCard } from "./Sleep";
+import { FEATURES } from "../lib/edition";
 import { STAGE_LABEL, levelIndex } from "../lib/progression";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
@@ -81,9 +82,9 @@ export function Home() {
           : <QuickTile icon="hoop" title="Session shoot" sub="Sur un terrain" onClick={() => nav("/shoot")} />}
       </div>
       <Link to="/shoot/historique" className="pb-btn block" style={{ marginTop: 10 }}><Icon name="play" size="sm" />Mes sessions de shoot : analyses et replays</Link>
-      <Link to="/pesee" className="pb-btn block" style={{ marginTop: 10 }}><Icon name="scale" size="sm" />Me peser avec ma balance</Link>
+      {FEATURES.scale ? <Link to="/pesee" className="pb-btn block" style={{ marginTop: 10 }}><Icon name="scale" size="sm" />Me peser avec ma balance</Link> : null}
 
-      <VfcCard />
+      {FEATURES.sleep ? <VfcCard /> : null}
 
       {hero ? <HeroCard e={hero} onStart={() => nav(startPath(hero))} /> : (
         <div className="pb-glass hero empty" style={{ marginTop: 14 }}>
