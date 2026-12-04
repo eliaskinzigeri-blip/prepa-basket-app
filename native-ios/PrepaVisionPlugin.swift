@@ -64,8 +64,9 @@ public class PrepaVisionPlugin: CAPPlugin, CAPBridgedPlugin {
             return
         }
         let trials = call.getInt("trials") ?? 3
+        let heightM = (call.getDouble("heightCm") ?? 0) / 100
         DispatchQueue.main.async {
-            let vc = Jump3DViewController(trials: trials) { result in call.resolve(result) }
+            let vc = Jump3DViewController(trials: trials, heightM: Float(heightM)) { result in call.resolve(result) }
             vc.modalPresentationStyle = .fullScreen
             self.bridge?.viewController?.present(vc, animated: true)
         }
@@ -175,6 +176,7 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
     private enum Phase { case placing, steady, countdown, flight, done }
 
     private let trials: Int
+    private let heightM: Float // taille réelle du joueur (profil) : sert de repère d'échelle
     private let onDone: ([String: Any]) -> Void
     private let arView = ARSCNView(frame: .zero)
     private let label = UILabel()
@@ -189,9 +191,15 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
     private var results: [Any] = []
     private var reasons: [Any] = []
     private var stature: Float = 0
+    private var footY: Float? // hauteur du pied le plus bas (monde ARKit), mise à jour à chaque image
+    private var footBase: Float = 0 // hauteur du pied au sol, debout, avant le saut
+    private var footPeak: Float = -.infinity // point haut du pied le plus bas pendant le saut
+    private var statureBase: Float = 0 // taille tête → pieds mesurée debout
+    private var scale: Float = 1 // correction d'échelle tirée de la taille réelle
     private var finished = false
 
-    init(trials: Int, onDone: @escaping ([String: Any]) -> Void) {
+    init(trials: Int, heightM: Float, onDone: @escaping ([String: Any]) -> Void) {
+        self.heightM = heightM
         self.trials = max(1, min(5, trials))
         self.onDone = onDone
         super.init(nibName: nil, bundle: nil)
@@ -291,6 +299,9 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
             let sk = body.skeleton
             if let head = sk.modelTransform(for: .head), let lf = sk.modelTransform(for: .leftFoot), let rf = sk.modelTransform(for: .rightFoot) {
                 stature = head.columns.3.y - (lf.columns.3.y + rf.columns.3.y) / 2
+                // hauteur monde des deux pieds : l'écart pied-sol est la vraie détente (le bassin, lui, plie et se tend)
+                let lw = (body.transform * lf).columns.3.y, rw = (body.transform * rf).columns.3.y
+                footY = min(lw, rw)
             }
         }
         switch phase {
@@ -304,6 +315,9 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
                 if phase == .placing {
                     phase = .countdown
                     baseline = recent.sorted()[recent.count / 2]
+                    footBase = footY ?? 0
+                    statureBase = stature
+                    scale = Jump3DViewController.scaleFor(heightM: heightM, stature: statureBase)
                     countdown()
                 }
             } else {
@@ -315,7 +329,7 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
             if body.isTracked && abs(y - baseline) > 0.06 { phase = .placing; show("Ne bouge plus", "Attends le « saute ! »") }
         case .flight:
             seen += 1
-            if body.isTracked { tracked += 1; peak = max(peak, y) }
+            if body.isTracked { tracked += 1; peak = max(peak, y); if let f = footY { footPeak = max(footPeak, f) } }
             if now - goAt > 3.0 { endTrial() }
         case .done:
             break
@@ -333,6 +347,7 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
                     self.phase = .flight
                     self.goAt = CACurrentMediaTime()
                     self.peak = -.infinity
+                    self.footPeak = -.infinity
                     self.tracked = 0
                     self.seen = 0
                 }
@@ -340,9 +355,18 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
         }
     }
 
+    /// Facteur d'échelle : la taille tête → pieds mesurée par ARKit doit valoir environ 0,90 × la taille réelle.
+    /// Limité à ±10 % : au-delà, la mesure est suspecte et on ne corrige pas plus.
+    static func scaleFor(heightM: Float, stature: Float) -> Float {
+        guard heightM > 1.2, stature > 0.8 else { return 1 }
+        return min(1.1, max(0.9, heightM * 0.90 / stature))
+    }
+
     private func endTrial() {
         phase = .done
-        let rise = (peak - baseline) * 100
+        // détente = écart entre les pieds et le sol, corrigé par la taille réelle ; repli sur la montée du bassin
+        let footRise = footPeak.isFinite && footBase != 0 ? footPeak - footBase : peak - baseline
+        let rise = footRise * scale * 100
         var value: Double? = nil
         var reason = ""
         if seen == 0 || Double(tracked) / Double(seen) < 0.6 { reason = "Je t'ai perdu de vue pendant le saut : reste bien dans l'image." }
@@ -370,7 +394,7 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
         guard !finished else { return }
         finished = true
         phase = .done
-        let out: [String: Any] = ["cancelled": cancelled, "trials": results, "reasons": reasons, "statureM": stature]
+        let out: [String: Any] = ["cancelled": cancelled, "trials": results, "reasons": reasons, "statureM": stature, "scale": scale]
         releaseAudio()
         dismiss(animated: true) { self.onDone(out) }
     }

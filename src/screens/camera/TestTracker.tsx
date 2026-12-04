@@ -241,10 +241,10 @@ export default function TestTracker() {
   const last = trials.at(-1);
 
   async function run3D() {
-    const r = await jump3D(3).catch((e: Error) => { setError(e.message); return null; });
+    const r = await jump3D(3, profile?.height_cm ?? 0).catch((e: Error) => { setError(e.message); return null; });
     if (!r || r.cancelled) return;
     setNative3d(true);
-    supabase.from("debug_traces").insert({ kind: "jump3d", data: { trials: r.trials, reasons: r.reasons, statureM: r.statureM, height } }).then(() => undefined, () => undefined);
+    supabase.from("debug_traces").insert({ kind: "jump3d", data: { trials: r.trials, reasons: r.reasons, statureM: r.statureM, scale: r.scale, height } }).then(() => undefined, () => undefined);
     setTrials(r.trials.map((value, i) => ({ value, blob: null, reason: value == null ? r.reasons[i] || "Essai non mesuré" : undefined })));
     S.current.phase = "result";
     setPhase("result");

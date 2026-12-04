@@ -11,7 +11,7 @@ interface PrepaVisionPlugin {
   stopLive(): Promise<void>;
   teachBall(o: { x: number; y: number }): Promise<{ ok: boolean }>;
   addListener(e: "liveFrame", fn: (f: LiveFrame) => void): Promise<PluginListenerHandle>;
-  jump3D(o: { trials: number }): Promise<{ cancelled: boolean; trials: (number | null)[]; reasons: string[]; statureM: number }>;
+  jump3D(o: { trials: number; heightCm: number }): Promise<{ cancelled: boolean; trials: (number | null)[]; reasons: string[]; statureM: number; scale?: number }>;
   beginFile(o: { ext: string }): Promise<{ ok: boolean }>;
   appendFile(o: { data: string }): Promise<void>;
   analyzeTrajectories(): Promise<{ frames: number; duration: number; trajectories: Trajectory[] }>;
@@ -82,7 +82,7 @@ export async function startNativeLive() {
   };
 }
 
-export const jump3D = (trials = 3) => PrepaVision.jump3D({ trials });
+export const jump3D = (trials = 3, heightCm = 0) => PrepaVision.jump3D({ trials, heightCm });
 
 /** Envoie la vidéo au module natif par morceaux (le pont Capacitor ne transporte que du texte), puis l'analyse. */
 export async function appleTrajectories(video: Blob, onProgress?: (p: number) => void) {
