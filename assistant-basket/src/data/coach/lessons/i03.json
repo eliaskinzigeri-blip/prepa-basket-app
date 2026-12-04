@@ -1,0 +1,121 @@
+{
+  "id": "i03",
+  "level": "intermediaire",
+  "theme": "Écrans sur le porteur",
+  "title": "Pick and pop et slip : punir une défense qui recule ou qui sort",
+  "resume": "Tu apprends à ton équipe à varier la fin de l'écran : le poseur s'écarte au tir (pick and pop) si la défense recule, ou file au cercle avant le contact (slip) si elle sort fort. Les autres joueurs gardent l'espace ouvert.",
+  "objectif_equipe": "À la fin de la séance, le poseur choisit pop ou slip selon la position de son défenseur sur 7 actions sur 10, et le porteur sert au bon moment après avoir fixé deux défenseurs.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un écran sur le porteur ne se termine pas toujours par une plongée du poseur. Si son défenseur recule dans la raquette, le poseur s'écarte derrière l'arc : c'est le pick and pop. Si ce défenseur sort très haut ou annonce un changement, le poseur esquive l'écran et file au cercle : c'est le slip. Pour l'équipe, ces deux variantes empêchent la défense de deviner l'action et libèrent des tirs ouverts ou des paniers faciles. Le vrai point collectif : le porteur doit menacer d'attaquer pour fixer deux défenseurs, et les trois autres attaquants doivent rester écartés pour que l'aide ne puisse pas venir sans coût."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain. Le meneur (1) porte le ballon en haut, le 4 est le poseur, les 2 et 3 sont dans les coins et le 5 est sur le côté faible près de la raquette. Commence avec un grand défenseur (D4) qui recule systématiquement : le 4 doit pop. Puis demande à D4 de sortir fort : le 4 doit slip. Ensuite laisse le choix libre. Impose au porteur deux dribbles agressifs avant la passe. Demande au poseur de vendre l'écran à pleine vitesse avant de décrocher. Change les postes toutes les quatre actions pour que chacun vive porteur, poseur et écarteur."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord la position du défenseur du poseur avant l'écran : recule-t-il vers la raquette, sort-il haut, annonce-t-il un changement ? Le poseur doit lire ce signe avant d'arriver. Observe la vitesse de son approche : un trot ne force aucune réaction, il faut sprinter. Vérifie que le porteur menace vraiment d'attaquer avec deux dribbles avant de passer. Regarde la position des pieds du poseur au pop : il reçoit prêt à tirer, appuis fléchis. Sur le slip, vérifie qu'il décroche juste avant le contact pour éviter la faute. Enfin, regarde les écarteurs : si un défenseur d'écarteur aide sur le slip, l'écarteur est trop près."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique avec une image : l'écran est un faux signal. On fait semblant de bloquer, puis on choisit la sortie. Donne deux repères simples : « défenseur qui recule : je sors tirer » et « défenseur qui sort fort : je file au cercle ». Insiste sur un détail : pour tromper la défense, il faut d'abord vendre un vrai écran à pleine vitesse. Pour le porteur, dis : « tes deux dribbles forcent deux défenseurs à te regarder, c'est ça qui libère le poseur. » Fais une démonstration lente avec deux volontaires et trois placés. Pose enfin une question par passage : « Où était ton défenseur ? Qu'as-tu choisi ? » pour entraîner la lecture."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 porte en haut, le 4 monte vers l'écran à pleine vitesse, le 2 et le 3 sont dans les coins, le 5 est côté faible.",
+      "defense": "D1 est sur le porteur, D4 est sur le poseur, D2, D3 et D5 restent en position d'aide.",
+      "regard_du_coach": "Tu vois la position de D4 : recule-t-il ou sort-il ? C'est le signal pour le poseur."
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 1 attaque en deux dribbles agressifs. Le 4 arrive à pleine vitesse puis choisit pop ou slip.",
+      "defense": "D1 poursuit le porteur. D4 recule pour protéger le panier ou sort pour freiner le porteur.",
+      "regard_du_coach": "Tu vois si le poseur vend un vrai écran avant de choisir."
+    },
+    {
+      "temps": "3",
+      "attaque": "Sur pop : le 4 recule derrière l'arc, appuis prêts. Sur slip : le 4 pivote avant le contact et plonge au cercle.",
+      "defense": "Sur pop, D4 est loin du tireur. Sur slip, D4 est encore à hauteur de l'écran et personne ne suit le 4.",
+      "regard_du_coach": "Tu vois si le poseur choisit correctement selon D4."
+    },
+    {
+      "temps": "4",
+      "attaque": "Le 1 sert le poseur : passe dans la poche de tir sur pop, passe lobée ou à terre vers le cercle sur slip. Les 2, 3 et 5 restent écartés.",
+      "defense": "D5 ou un autre défenseur essaie d'aider, les autres tournent pour retrouver leurs joueurs.",
+      "regard_du_coach": "Tu vois le timing de la passe et si l'aide est arrivée trop tard."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de garder la tête haute, de menacer d'attaquer en deux dribbles, puis de délivrer la passe au bon moment au poseur. Il décale l'angle si D4 monte tôt.",
+    "arriere": "Demande-lui d'alterner porteur et poseur. En poseur, il vend l'écran à pleine vitesse puis décroche vers l'arc ; en porteur, il attaque franchement avant de ressortir.",
+    "ailier": "Demande-lui de tenir sa largeur dans le coin pour empêcher son défenseur d'aider sur le slip. Il peut aussi poser un écran d'arrière à arrière.",
+    "ailier_fort": "Demande-lui de devenir le poseur principal : ancrer l'écran, puis ouvrir vers l'arc si D4 recule ou plonger si D4 sort.",
+    "pivot": "Demande-lui de rester côté faible, bien placé pour rebondir, et de ne pas encombrer la raquette quand le poseur slip."
+  },
+  "points_observation": [
+    "Le poseur approche à pleine vitesse, jamais en trottinant.",
+    "Le choix pop ou slip correspond à la position de son défenseur.",
+    "Le porteur attaque en deux dribbles avant la passe.",
+    "Au pop, le poseur reçoit prêt à tirer, appuis fléchis.",
+    "Au slip, le décrochage se fait juste avant le contact, sans faute.",
+    "Les écarteurs restent à distance et empêchent l'aide de venir."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le poseur trottine vers l'écran.",
+      "cause": "Il considère l'écran comme un simple placement.",
+      "correction_coach": "Demande un sprint sur les deux derniers mètres, comme pour bloquer vraiment."
+    },
+    {
+      "erreur": "Le porteur passe au poseur sans avoir attaqué.",
+      "cause": "Il veut aller vite et oublie de fixer les défenseurs.",
+      "correction_coach": "Impose deux dribbles agressifs obligatoires avant la passe."
+    },
+    {
+      "erreur": "Le poseur lâche l'écran trop tôt au pop.",
+      "cause": "Il veut recevoir vite et crée un écran mobile.",
+      "correction_coach": "Fais compter un temps d'arrêt avant d'ouvrir vers l'arc."
+    },
+    {
+      "erreur": "Le poseur choisit pop alors que D4 sort fort.",
+      "cause": "Il ne lit pas son défenseur et applique toujours la même sortie.",
+      "correction_coach": "Fais annoncer le choix de D4 à haute voix, puis le poseur répond."
+    }
+  ],
+  "retenir": [
+    "Défenseur du poseur qui recule : pick and pop.",
+    "Défenseur du poseur qui sort fort ou change : slip.",
+    "Vends d'abord un vrai écran à pleine vitesse.",
+    "Fixe deux défenseurs avant de passer."
+  ],
+  "quiz": [
+    {
+      "question": "D4 recule profondément dans la raquette. Que demandes-tu au poseur ?",
+      "options": ["Pop derrière l'arc", "Slip au cercle", "Rester immobile", "Poser un deuxième écran"],
+      "bonne": 0,
+      "explication": "Le recul laisse un boulevard derrière l'arc : le pop sanctionne au tir."
+    },
+    {
+      "question": "D4 sort très haut et annonce un changement. Quelle réponse collective ?",
+      "options": ["Slip vers le cercle avant le contact", "Pop derrière l'arc", "Arrêt du jeu", "Tir du porteur sous pression"],
+      "bonne": 0,
+      "explication": "Le slip brise la défense : personne ne suit le poseur qui plonge."
+    },
+    {
+      "question": "Pourquoi demander deux dribbles au porteur avant la passe ?",
+      "options": ["Pour fixer deux défenseurs et libérer le poseur", "Pour user le chrono", "Pour fatiguer le défenseur", "Pour éviter la passe"],
+      "bonne": 0,
+      "explication": "La menace d'attaque oblige les défenseurs à s'occuper du porteur, ce qui libère le poseur."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pops et de slips tentés selon le comportement du défenseur du poseur.",
+    "Nombre de tirs ouverts obtenus après pop.",
+    "Nombre de paniers faciles obtenus après slip."
+  ],
+  "duree_presentation_min": 10
+}

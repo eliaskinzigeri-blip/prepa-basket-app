@@ -1,0 +1,258 @@
+[
+  {
+    "id": "d02-e1",
+    "lesson_id": "d02",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Les cinq plots : passe, coupe et remplacement",
+    "resume": "Sans défenseur, cinq joueurs enchaînent passes, coupes vers le cercle et remplacements sur les cinq repères extérieurs.",
+    "duree_min": 8,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain et place cinq plots derrière la ligne à trois points : un au sommet, deux aux ailes à hauteur des lancers francs et deux dans les coins à un mètre des lignes. Mets cinq joueurs sur les plots avec un ballon au sommet, et les autres joueurs en attente derrière la ligne médiane. Dès qu'un joueur passe et coupe, le partenaire voisin vient prendre le plot libéré. Après cinq passes et un double-pas, les cinq joueurs sortent et les cinq suivants entrent. Tu te places au milieu du terrain pour voir tous les plots.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Sans ballon, nomme chaque plot à voix haute et fais trottiner les joueurs d'un repère à l'autre au signal pour mémoriser les cinq places."},
+      {"etape": "Passe, coupe et remplacement guidé", "duree_min": 3, "description": "Cinq joueurs se passent la balle avec coupe au cercle après chaque passe ; à ton signal « remplace », le voisin vient prendre le plot vide."},
+      {"etape": "Enchaînement à vitesse de match", "duree_min": 3, "description": "Sans ton signal, les cinq joueurs enchaînent cinq passes, coupent fort au cercle, ressortent vers le coin libre et terminent par un tir ou un double-pas."}
+    ],
+    "consignes_coach": [
+      "Ne laisse jamais un plot du sommet ou d'une aile vide plus de deux secondes.",
+      "Après ta passe, coupe droit au cercle puis ressors vite vers le coin libre.",
+      "Crie « je remplace » dès que tu quittes ton plot pour prendre celui du coupeur.",
+      "Garde les deux pieds derrière la ligne à trois points quand tu attends la balle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 5 passes enchaînées, au moins 4 remplacements se font en moins de 2 secondes.",
+      "Aucun joueur ne stationne plus de 2 secondes dans la raquette.",
+      "Les deux joueurs ne se retrouvent jamais sur le même plot."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur oublie de ressortir vers le coin et reste sous le panier.",
+      "Le joueur voisin attend que la coupe soit finie avant de commencer à remplacer.",
+      "Deux joueurs partent en même temps vers le même plot vide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise quatre plots sans un coin et tourne à quatre joueurs avec un ballon.",
+      "plus_de_joueurs": "Installe le même dispositif de cinq plots sur l'autre demi-terrain pour faire tourner deux groupes en parallèle."
+    },
+    "variante_plus_facile": "Supprime les coupes dans les coins et travaille uniquement à trois postes : sommet et deux ailes.",
+    "variante_plus_difficile": "Impose un temps limite de 15 secondes pour réussir cinq passes, cinq coupes et un panier.",
+    "progression": "L'exercice suivant reprend ces repères mais ajoute deux défenseurs pour travailler l'écartement quand un coéquipier attaque en dribble."
+  },
+  {
+    "id": "d02-e2",
+    "lesson_id": "d02",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 sur l'écartement : glisser ou remonter",
+    "resume": "Trois attaquants sur un côté face à deux défenseurs apprennent à s'écarter le long de l'arc dès que le porteur pénètre.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain et place trois plots pour l'attaque : sommet, aile droite et coin gauche. Trois attaquants démarrent sur ces plots avec un ballon au sommet, face à deux défenseurs placés devant le sommet et dans l'axe de la raquette. Les autres joueurs attendent en ligne derrière la médiane par groupes. Le sommet dribble vers la raquette : l'aile droite doit glisser au coin droit et le coin gauche remonte à l'aile gauche. Après l'action, les deux défenseurs sortent, deux attaquants passent en défense et le groupe suivant entre.",
+    "deroulement": [
+      {"etape": "Démonstration des déplacements", "duree_min": 2, "description": "Montre au ralenti où vont l'aile droite (glissement au coin) et le coin gauche (remontée à l'aile) quand le sommet pénètre."},
+      {"etape": "Passages côté droit", "duree_min": 4, "description": "Les trios attaquent uniquement vers la droite pour automatiser le glissement vers le coin droit et la remontée à gauche."},
+      {"etape": "Passages côté libre", "duree_min": 4, "description": "Le porteur choisit de pénétrer à droite ou à gauche ; ses deux partenaires réagissent selon le côté attaqué."}
+    ],
+    "consignes_coach": [
+      "Quand le porteur vient vers ton côté, glisse vite dans le coin, ne viens pas vers lui.",
+      "Si tu es à l'opposé du ballon, remonte vers l'aile pour offrir une passe de renversement.",
+      "Porteur : lève les yeux pendant ton dribble pour voir quel défenseur sort sur toi.",
+      "Défenseurs : bloquez d'abord l'axe de la raquette avant de sortir sur le tireur."
+    ],
+    "regles_et_score": "Chaque trio joue 4 possessions d'affilée avec un maximum de 4 dribbles pour le porteur initial. 2 points pour un panier marqué après un glissement ou une remontée réussie, 3 points si le tir vient d'une passe après avoir attiré l'aide, 0 point si un attaquant sans ballon s'approche à moins de 3 mètres du porteur. Le trio avec le plus de points sur deux tours gagne.",
+    "criteres_reussite": [
+      "Au moins 3 actions sur 4 montrent un écartement clair vers le coin ou l'aile pendant la pénétration.",
+      "Aucun attaquant ne coupe dans le couloir de dribble du porteur.",
+      "La passe vers le partenaire démarqué part avant que le porteur ne soit bloqué."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier s'arrête au lieu de glisser jusqu'au coin.",
+      "Le joueur du coin opposé reste immobile et hors de la ligne de vision du porteur.",
+      "Le porteur force son tir dans les deux défenseurs sans lire la passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c1 avec seulement le sommet et une aile pour travailler le glissement au coin.",
+      "plus_de_joueurs": "Organise un second atelier identique sur l'autre panier pour doubler le temps de jeu."
+    },
+    "variante_plus_facile": "Le deuxième défenseur reste dans un cercle de plots au milieu de la raquette sans pouvoir sortir au-delà.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur au rebond qui entre dès la première passe pour contester le tir.",
+    "progression": "L'exercice suivant passe à quatre contre trois avec des coupes et des remplacements en plus des pénétrations."
+  },
+  {
+    "id": "d02-e3",
+    "lesson_id": "d02",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c3 sur demi-terrain : garder les quatre zones ouvertes",
+    "resume": "Quatre attaquants contre trois défenseurs maintiennent l'écartement sur quatre plots en combinant coupes, remplacements et pénétrations.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 11, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain et place quatre plots derrière l'arc : sommet, deux ailes et un coin, en changeant le coin d'une manche à l'autre. Quatre attaquants occupent ces plots face à trois défenseurs qui protègent d'abord la raquette et sortent sur les passes. Les joueurs restants forment une équipe en attente sur la ligne de fond. L'attaque a 16 secondes pour trouver un tir ouvert en gardant toujours les quatre zones occupées après chaque coupe ou dribble. À chaque arrêt de jeu, trois attaquants deviennent défenseurs et la relève entre.",
+    "deroulement": [
+      {"etape": "Installation et règles", "duree_min": 2, "description": "Rappelle aux quatre attaquants la règle : couper libère une zone qu'un partenaire doit remplacer aussitôt."},
+      {"etape": "Série avec passe et coupe obligatoire", "duree_min": 5, "description": "Les attaquants doivent réaliser au moins deux passes et deux coupes avec remplacement avant de pouvoir tirer."},
+      {"etape": "Série avec choix libre", "duree_min": 5, "description": "Les attaquants choisissent librement entre passe-et-coupe et pénétration selon le placement des trois défenseurs."}
+    ],
+    "consignes_coach": [
+      "Dès qu'un partenaire coupe vers le panier, prends sa place avant qu'il ne touche la ligne de fond.",
+      "Si tu as la balle, attends que tes coéquipiers soient écartés avant de poser un dribble.",
+      "Défenseurs : parlez entre vous pour savoir qui ferme le milieu et qui sort sur le ballon.",
+      "Gardez la raquette vide quand personne ne coupe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 6 possessions, au moins 5 tirs sont pris sans défenseur à moins d'un mètre.",
+      "Les quatre plots sont réoccupés après au moins 80 % des coupes.",
+      "Aucune action ne montre deux attaquants à moins de 3 mètres l'un de l'autre."
+    ],
+    "erreurs_frequentes": [
+      "Le quatrième joueur reste spectateur dans le coin sans participer aux remplacements.",
+      "Les attaquants se précipitent et tirent contestés avant que le décalage soit créé.",
+      "Un joueur coupe à moitié vitesse et ne déplace aucun défenseur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 sur trois plots (sommet et deux ailes) avec les mêmes règles de remplacement.",
+      "plus_de_joueurs": "Utilise deux demi-terrains en 4c3 ou fais tourner deux groupes de défenseurs toutes les 3 actions."
+    },
+    "variante_plus_facile": "Limite les défenseurs à une zone dans les deux mètres autour de la raquette tant qu'il n'y a pas eu deux passes.",
+    "variante_plus_difficile": "Réduis l'horloge à 12 secondes et demande au défenseur le plus proche du ballon de couper la ligne de passe.",
+    "progression": "L'exercice suivant passe à égalité numérique en 4c4 avec un barème qui sanctionne tout regroupement."
+  },
+  {
+    "id": "d02-e4",
+    "lesson_id": "d02",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : trois mètres minimum entre attaquants",
+    "resume": "En 4c4 en demi-terrain, les attaquants jouent avec la règle stricte d'écartement minimal et de passes sans embouteillage.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec quatre attaquants, quatre défenseurs et une équipe de quatre joueurs en attente derrière la ligne de fond. Place cinq plots en 5 extérieurs comme repères visuels. Un joueur de l'équipe en attente fait l'arbitre du spacing avec toi : dès que deux attaquants sont à moins de 3 mètres l'un de l'autre ou restent à deux dans la raquette, il siffle. L'attaque démarre au sommet. Après 3 possessions ou 2 paniers marqués, la défense passe en attaque et la relève entre en défense.",
+    "deroulement": [
+      {"etape": "Mise au point", "duree_min": 2, "description": "Montre concrètement la distance de trois mètres entre deux joueurs et explique quand le sifflet arrête l'action."},
+      {"etape": "Manche 1 : priorité au remplacement", "duree_min": 5, "description": "Les équipes jouent avec 18 secondes par possession et règle stricte des 3 mètres."},
+      {"etape": "Manche 2 : pénétration limitée à 2 dribbles", "duree_min": 5, "description": "Chaque joueur a droit à deux dribbles maximum par prise de balle pour forcer le mouvement sans ballon."}
+    ],
+    "consignes_coach": [
+      "Regardez vos coéquipiers avant de bouger : gardez vos trois mètres de distance.",
+      "Deux dribbles maximum : si la raquette est fermée, ressors vite vers le joueur libre.",
+      "Défenseurs : fermez la raquette quand le porteur attaque pour tester leur spacing.",
+      "Parlez pour signaler les zones vides : « Coin libre ! », « Sommet ! »."
+    ],
+    "regles_et_score": "Chaque panier marqué vaut 2 points (3 points derrière l'arc). Bonus de +1 point si le tir part après une passe de ressortie vers un joueur resté à plus de 3 mètres de ses partenaires. Pénalité immédiate : si deux attaquants sont à moins de 3 mètres l'un de l'autre ou stationnent dans la raquette plus de 2 secondes, la balle est rendue à la défense et l'attaque perd 1 point. La première équipe à 10 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 coups de sifflet pour mauvais écartement par équipe et par manche.",
+      "Au moins la moitié des tirs sont pris derrière l'arc ou au cercle après un décalage.",
+      "Les attaquants utilisent au moins deux passes de renversement par manche."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs se rapprochent du porteur dès que la défense presse fort.",
+      "Un joueur dribble sur place au lieu de passer et de couper.",
+      "Les joueurs s'arrêtent de bouger après deux passes et subissent la défense."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes règles de 3 mètres et 2 dribbles maximum.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre sur un terrain, ou ouvre un second terrain si tu as 16 joueurs."
+    },
+    "variante_plus_facile": "Autorise 4 dribbles par joueur et tolère une seconde d'ajustement avant de siffler les 3 mètres.",
+    "variante_plus_difficile": "Interdis tout dribble sur les deux premières passes pour obliger l'équipe à créer le premier décalage par le mouvement sans ballon.",
+    "progression": "L'exercice suivant passe à cinq contre cinq sur demi-terrain avec l'ensemble des cinq repères en mouvement."
+  },
+  {
+    "id": "d02-e5",
+    "lesson_id": "d02",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 en 5 extérieurs : raquette interdite à l'arrêt",
+    "resume": "En 5c5 sur demi-terrain, les cinq joueurs attaquent en 5 extérieurs en gardant la raquette vide sauf pour couper ou finir.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des chasubles de deux couleurs. Si tu as plus de 10 joueurs, place les remplaçants derrière la ligne de fond avec un changement toutes les 3 possessions. Les cinq attaquants démarrent sur les cinq positions extérieures derrière l'arc. Aucun attaquant sans ballon n'a le droit de s'arrêter dans la raquette : il ne peut que la traverser en coupant vers le cercle ou en ressortant. Tu te tiens sur la touche face aux lancers francs pour compter les 2 secondes dans la raquette et corriger les espacements.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Place les cinq attaquants en 5 extérieurs et rappelle les mouvements : coupe, remplacement, glissement et remontée."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Les équipes jouent 5 minutes avec la règle de la raquette interdite à l'arrêt."},
+      {"etape": "Pause coaching", "duree_min": 2, "description": "Corrige les erreurs vues : oubli du coin côté faible ou lenteur des remplacements au sommet."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Inversion des rôles ou revanche sur 5 minutes en gardant le décompte des points."}
+    ],
+    "consignes_coach": [
+      "Tenez vos cinq postes derrière l'arc tant que personne ne coupe.",
+      "Si tu coupes sans recevoir la balle, sors tout de suite vers le coin opposé.",
+      "Quand un coéquipier pénètre, élargissez les angles : ne fermez jamais son couloir.",
+      "Annoncez « Aide ! » en défense et « Renverse ! » en attaque."
+    ],
+    "regles_et_score": "Possession de 16 secondes maximum. Panier normal : 2 points (3 points derrière l'arc). Bonus de +1 point si le panier suit une pénétration avec passe de ressortie vers un coin ou une aile, ou une passe dans la coupe après un remplacement réussi. Perte de balle immédiate et -1 point si un attaquant s'arrête dans la raquette ou si deux joueurs restent dans le même couloir plus de 2 secondes. L'équipe qui atteint 14 points ou mène à la fin des deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des attaques conservent un joueur dans chaque coin au moment des pénétrations.",
+      "Moins de 2 pertes de balle par manche pour mauvais placement dans la raquette.",
+      "Au moins 3 tirs ouverts créés par passe de ressortie ou coupe dans la raquette vide."
+    ],
+    "erreurs_frequentes": [
+      "Les deux joueurs des coins montent trop haut vers les ailes et rétrécissent le terrain.",
+      "Le porteur force dans la raquette alors que l'aide est venue et que le coin est seul.",
+      "Le pivot ou l'ailier fort reste campé près du bloc bas par habitude."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les mêmes règles, en laissant un coin vide au départ qui sert de cible aux sorties de coupe.",
+      "plus_de_joueurs": "Organise un tournoi à trois équipes de cinq : manches courtes de 4 minutes avec l'équipe qui attend au comptage des points bonus."
+    },
+    "variante_plus_facile": "Retire le malus de -1 point et accorde 20 secondes par possession pour laisser le temps de lire.",
+    "variante_plus_difficile": "Impose au moins un renversement de balle d'un côté à l'autre avant tout tir extérieur.",
+    "progression": "Le dernier exercice place ce travail d'écartement dans un match complet avec arbitrage et système de score complet."
+  },
+  {
+    "id": "d02-e6",
+    "lesson_id": "d02",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : l'espace crée des points",
+    "resume": "Match 5c5 où l'écartement constant, les glissements au coin et les remplacements rapides rapportent des points décisifs.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise le terrain entier (ou un demi-terrain selon le nombre de joueurs) pour un match en 5c5 avec deux équipes en chasubles de couleurs différentes et des remplaçants éventuels sur le banc. Un joueur sur le banc tient le tableau de score et note les bonus de spacing annoncés par toi. Les défenses jouent en individuel avec aide autorisée, sans zone. Chaque possession doit installer les cinq joueurs en 5 extérieurs ou avec quatre extérieurs et un coupeur actif. Tu donnes un retour court entre les manches.",
+    "deroulement": [
+      {"etape": "Briefing du thème", "duree_min": 3, "description": "Explique le barème qui valorise les coins occupés, les passes de ressortie et les remplacements rapides."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match de 6 minutes en continu avec annonces des bonus à voix haute dès qu'une action est réussie."},
+      {"etape": "Ajustement tactique", "duree_min": 2, "description": "Tu donnes à chaque équipe un ajustement concret sur l'occupation des coins ou la vitesse des remplacements."},
+      {"etape": "Mi-temps 2", "duree_min": 5, "description": "Reprise du match avec rotations des remplaçants toutes les 2 minutes pour garder l'intensité."},
+      {"etape": "Bilan collectif", "duree_min": 2, "description": "Annonce le score total (paniers + bonus) et félicite l'équipe la plus disciplinée dans son spacing."}
+    ],
+    "consignes_coach": [
+      "Avant de pénétrer, vérifie que les deux coins sont occupés.",
+      "Dès que la balle attaque la raquette, les autres s'écartent le long de l'arc.",
+      "Un joueur qui coupe libère sa place : le voisin la prend sans attendre.",
+      "Cherchez la passe supplémentaire vers le coin opposé quand l'aide tourne."
+    ],
+    "regles_et_score": "Deux périodes de jeu continu avec règles normales de match et chronomètre de possession de 24 secondes (ou 16 secondes sur demi-terrain). Panier à 2 points = 2 points, à 3 points = 3 points, lancer franc ou faute sur tir = 2 points automatiques. Bonus thème : +2 points pour tout panier marqué depuis un coin ou après un double-pas créé par une raquette vide avec quatre coéquipiers derrière l'arc ; +1 point pour un tir ouvert obtenu après une passe de ressortie ou une passe-et-coupe avec remplacement complet. Malus : -1 point si deux attaquants se gênent dans la même zone ou stationnent ensemble dans la raquette au moment d'un tir.",
+    "criteres_reussite": [
+      "Au moins 4 bonus de spacing obtenus sur l'ensemble du match.",
+      "Moins de 3 malus pour regroupement par équipe sur les deux mi-temps.",
+      "Au moins 60 % des tirs sont pris en rythme depuis le cercle ou derrière l'arc sans défenseur collé."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs oublient de tenir les coins sous la fatigue de la fin de manche.",
+      "Les porteurs baissent la tête et oublient la passe vers le côté faible.",
+      "Les intérieurs reviennent automatiquement s'installer dans la raquette sans couper ni ressortir.",
+      "Deux joueurs courent vers le même espace au moment de la transition."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain avec les mêmes bonus et un seul arbitre assistant sur le banc.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq sur des manches de 4 minutes : l'équipe gagnante reste, la troisième observe et compte les bonus."
+    },
+    "variante_plus_facile": "Supprime les malus et ajoute 1 point bonus dès que la balle touche un coin avant le tir.",
+    "variante_plus_difficile": "Exige que les cinq joueurs touchent au moins trois zones différentes sur la possession avant d'avoir le droit de tirer à trois points.",
+    "progression": "Ce match valide la maîtrise de l'espace : tu peux maintenant enchaîner sur les cinq postes et leurs complémentarités."
+  }
+]

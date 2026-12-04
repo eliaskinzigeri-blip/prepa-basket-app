@@ -1,0 +1,326 @@
+[
+  {
+    "id": "d14-e1",
+    "lesson_id": "d14",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Sortie rapide à trois : attraper dans le filet et bouger sur la ligne",
+    "resume": "Un exercice analytique à trois joueurs pour automatiser la prise de balle sans rebond, le déplacement sur la ligne de fond et le sprint en couloir.",
+    "duree_min": 10,
+    "effectif": { "min": 6, "ideal": 9, "max": 15 },
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots"],
+    "organisation": "Utilise un demi-terrain (ou le terrain entier) avec un trio en action et les autres joueurs en attente par trios derrière la ligne de fond. Un joueur (pivot) attend sous le panier avec un ballon qu'il fait passer dans le filet pour simuler un panier encaissé. Deux extérieurs démarrent à hauteur des lancers francs. Deux plots rouges marquent les deux coins à éviter, et un plot central à la ligne médiane fixe la cible de sortie. Les trios tournent à chaque passage.",
+    "deroulement": [
+      {
+        "etape": "Sortie directe sans déplacement latéral",
+        "duree_min": 3,
+        "description": "Le pivot attrape le ballon à sa sortie du filet sans le laisser rebondir, sort derrière la ligne et passe en moins de 2 secondes au meneur."
+      },
+      {
+        "etape": "Déplacement sur la ligne de fond",
+        "duree_min": 4,
+        "description": "Au cri « Pressé ! » du coach, le pivot fait deux grands pas latéraux derrière la ligne avant de passer à l'arrière venu se démarquer face au jeu."
+      },
+      {
+        "etape": "Relance vers l'avant et course du suiveur",
+        "duree_min": 3,
+        "description": "Le receveur lève les yeux et passe vers l'avant au coureur parti sur l'aile, pendant que le pivot sprinte plein axe jusqu'à la ligne médiane."
+      }
+    ],
+    "consignes_coach": [
+      "« Attrape la balle sous le filet avant qu'elle ne touche le parquet ! »",
+      "« Deux pieds derrière la ligne de fond, puis glisse à droite ou à gauche si je crie 'Pressé !' »",
+      "« Receveurs, interdiction de toucher les coins rouges : démarquez-vous face à la balle ! »",
+      "« Dès que tu as passé, rentre sur le terrain et sprinte en suiveur jusqu'au plot central ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le ballon ne touche jamais le sol entre le passage dans le filet et la passe de remise en jeu.",
+      "La remise en jeu part en moins de 2 secondes en situation normale et sous 4 secondes avec déplacement latéral.",
+      "Les trois joueurs franchissent la ligne médiane en moins de 6 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Laisser le ballon tomber par terre ou le faire rebondir une fois avant de sortir derrière la ligne.",
+      "Oublier de sortir entièrement les deux pieds hors des limites du terrain avant de passer.",
+      "Rester planté hors du terrain après la remise au lieu de rentrer sprinter en suiveur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, deux trios s'enchaînent sans pause en changeant de poste à chaque passage.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, utilise les deux paniers du gymnase en même temps pour faire travailler 2 trios simultanément."
+    },
+    "variante_plus_facile": "Pose le ballon dans les mains du pivot déjà placé derrière la ligne de fond pour qu'il travaille uniquement le mouvement latéral et la passe.",
+    "variante_plus_difficile": "Place un coach ou un défenseur passif avec un grand bâton en mousse ou les bras levés devant le passeur pour l'obliger à se décaler.",
+    "progression": "Passe à d14-e2 pour ajouter deux défenseurs actifs qui gênent la première passe et le franchissement."
+  },
+  {
+    "id": "d14-e2",
+    "lesson_id": "d14",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 2 : casser le premier rideau après panier",
+    "resume": "Un jeu réduit à trois attaquants contre deux défenseurs pour réussir une remise rapide et remonter la balle avant que la défense ne ferme l'axe.",
+    "duree_min": 12,
+    "effectif": { "min": 6, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille sur la moitié défensive puis vers la ligne médiane (ou tout le terrain) avec trois attaquants contre deux défenseurs en chasubles. Un intérieur lance la balle dans le cercle pour déclencher l'action, sort derrière la ligne de fond et remet à l'un des deux extérieurs pendant que l'autre sprinte vers l'avant. Deux défenseurs gênent la remise puis essaient de freiner la montée de balle avant la ligne médiane. Rotation des deux défenseurs toutes les trois remises.",
+    "deroulement": [
+      {
+        "etape": "Remise rapide contre défense reculante",
+        "duree_min": 4,
+        "description": "Les deux défenseurs doivent toucher la ligne des lancers francs avant de défendre : le trio exploite les 2 secondes d'avance pour attaquer vite."
+      },
+      {
+        "etape": "Remise face à un défenseur sur porteur",
+        "duree_min": 4,
+        "description": "Un défenseur conteste le premier receveur dès le filet ; le passeur bouge sur la ligne de fond et utilise le deuxième extérieur en relais."
+      },
+      {
+        "etape": "Course chronométrée sous 6 secondes",
+        "duree_min": 4,
+        "description": "L'attaque doit passer la ligne médiane (ou marquer sur grand terrain) avant la fin des 6 secondes."
+      }
+    ],
+    "consignes_coach": [
+      "« Si le meneur est libre, passe courte tout de suite et l'autre extérieur sprinte devant ! »",
+      "« Si le meneur est pris, glisse derrière la ligne et sers l'arrière qui vient chercher la balle ! »",
+      "« Une passe vers l'avant va toujours plus vite que trois dribbles ! »",
+      "« Passeur, dès que tu lâches la balle, rentre courir en suiveur pour offrir un relais si besoin ! »"
+    ],
+    "regles_et_score": "L'attaque dispose de 5 secondes pour la remise en jeu et de 6 secondes au total pour franchir la ligne médiane avec contrôle du ballon (ou 8 secondes pour tirer sur grand terrain). Réussite de la traversée sans perte de balle ni dribble dans un coin piège = 2 points pour l'attaque (+1 point bonus si aucune passe n'a mis plus de 2 secondes à partir). Interception, violation des 5 s ou blocage dans un coin = 2 points pour la défense. Premier trio à 10 points gagne.",
+    "criteres_reussite": [
+      "Moins de 1 perte de balle sur 10 remises en jeu.",
+      "L'équipe franchit la ligne médiane en moins de 6 secondes sur 80 % des actions.",
+      "Le deuxième extérieur sprinte systématiquement dès qu'il voit que le premier receveur est libre."
+    ],
+    "erreurs_frequentes": [
+      "Les deux extérieurs viennent chercher la balle en même temps à deux mètres du passeur.",
+      "Le receveur dribble vers la ligne de touche au lieu d'attaquer l'espace libre au centre.",
+      "Le passeur attend immobile derrière le panier sans chercher un meilleur angle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, joue avec 3 attaquants et 2 défenseurs + 1 remplaçant qui entre en défense à chaque passage.",
+      "plus_de_joueurs": "À 14 ou 15 joueurs, fais tourner 3 équipes de 5 (3 contre 2 par vagues successives sur les deux paniers)."
+    },
+    "variante_plus_facile": "Les défenseurs n'ont pas le droit de contester le passeur derrière la ligne de fond ni d'intervenir à moins d'un mètre de la ligne.",
+    "variante_plus_difficile": "Interdis tout dribble au premier receveur pendant 2 secondes : il doit obligatoirement trouver une passe vers l'avant ou vers le passeur rentré sur le terrain.",
+    "progression": "Passe à d14-e3 pour passer à égalité numérique (3 contre 3) face à une vraie pression tout-terrain."
+  },
+  {
+    "id": "d14-e3",
+    "lesson_id": "d14",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3 contre 3 : démarquage en V et fuite des coins pièges",
+    "resume": "Une situation à égalité numérique pour apprendre aux receveurs à se démarquer en V face au passeur mobile derrière la ligne de fond.",
+    "duree_min": 14,
+    "effectif": { "min": 6, "ideal": 12, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, forme des équipes de trois joueurs en chasubles. Les trois attaquants (1 passeur derrière la ligne de fond, 2 receveurs autour de la raquette) affrontent trois défenseurs qui ferment la première passe et tentent de piéger les coins. Des plots délimitent les deux coins interdits près des lignes de fond et touche. Le coach compte les 5 secondes de remise à voix haute. À la perte de balle ou dès que le ballon dépasse la ligne médiane, les rôles s'inversent.",
+    "deroulement": [
+      {
+        "etape": "Démarquage en V synchronisé",
+        "duree_min": 4,
+        "description": "Les deux receveurs font un pas vers le haut pour fixer leurs défenseurs puis reviennent explosifs vers le centre ou la pointe libre."
+      },
+      {
+        "etape": "Mouvement du passeur et lecture des pièges",
+        "duree_min": 5,
+        "description": "Un défenseur peut venir gêner la remise à 1 mètre de la ligne de fond ; le passeur coulisse à gauche ou à droite pour trouver l'angle."
+      },
+      {
+        "etape": "Sortie sous pression vers la médiane",
+        "duree_min": 5,
+        "description": "Une fois la balle reçue, le passeur rentre offrir une passe retour si le porteur est pris à deux, afin de passer la médiane sous 8 secondes."
+      }
+    ],
+    "consignes_coach": [
+      "« Fixez d'abord votre défenseur vers le haut, puis explosez vers la balle face au passeur ! »",
+      "« Aucun appui dans les coins rouges ! Restez à l'intérieur des couloirs sûrs ! »",
+      "« Passeur, ne force jamais par-dessus les bras : bouge le long de la ligne pour changer l'angle ! »",
+      "« Dès que tu reçois sous pression, le passeur rentré derrière toi est ta sortie de secours ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "9 remises sur 10 effectuées en moins de 4 secondes sans violation des 5 secondes.",
+      "Zéro réception dans les zones de coins matérialisées par les plots.",
+      "Franchissement de la ligne médiane en moins de 8 secondes sur au moins 80 % des tentatives."
+    ],
+    "erreurs_frequentes": [
+      "Recevoir dos au terrain en regardant uniquement le passeur sans voir le deuxième défenseur arriver.",
+      "Faire un appel mou à vitesse uniforme sans vrai changement de rythme en V.",
+      "Paniquer à 3 secondes et lancer une passe lobée au milieu de la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, joue en deux trios sur un demi-terrain pendant 2 minutes avant d'inverser attaque et défense.",
+      "plus_de_joueurs": "À 12 ou 15 joueurs, fais tourner 4 ou 5 trios en enchaînant les passages toutes les 2 tentatives."
+    },
+    "variante_plus_facile": "Interdis aux défenseurs d'effectuer une prise à deux sur le premier receveur tant qu'il n'a pas posé de dribble.",
+    "variante_plus_difficile": "Autorise les défenseurs à déclencher une prise à deux agressive dès que le receveur attrape la balle, obligeant le passeur à rentrer vite en soutien.",
+    "progression": "Passe à d14-e4 pour élargir au 4 contre 4 avec un véritable panier marqué en ouverture d'action."
+  },
+  {
+    "id": "d14-e4",
+    "lesson_id": "d14",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : remise rapide après lancer ou panier marqué",
+    "resume": "Un jeu réduit en 4 contre 4 où chaque panier encaissé déclenche immédiatement une remise rapide avec choix entre jeu en profondeur et sortie de pressing.",
+    "duree_min": 14,
+    "effectif": { "min": 8, "ideal": 12, "max": 14 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise deux équipes de quatre joueurs sur la moitié arrière élargie jusqu'au rond central (ou sur tout le terrain). L'action débute par un tir de près ou un lancer franc marqué par l'équipe qui défend ensuite : immédiatement, l'intérieur adverse saisit le ballon avant qu'il ne touche le sol, passe derrière la ligne de fond et remet en jeu sous 5 secondes pendant que la défense choisit soit de reculer vite, soit de presser haut.",
+    "deroulement": [
+      {
+        "etape": "Lecture : défense qui recule ou défense qui presse",
+        "duree_min": 5,
+        "description": "La défense choisit secrètement à chaque action : si elle recule, l'attaque punit en profondeur ; si elle presse, l'attaque assure par un V-cut."
+      },
+      {
+        "etape": "Défi des 8 secondes sous pression",
+        "duree_min": 5,
+        "description": "L'équipe doit sortir le ballon, trouver un relais ou passer vers l'avant pour franchir la ligne médiane avant la fin des 8 secondes."
+      },
+      {
+        "etape": "Conclusion offensive sur demi-terrain opposé",
+        "duree_min": 4,
+        "description": "Sur grand terrain, l'action se poursuit jusqu'au tir (ou jusqu'au plot de finition à 3 points si demi-terrain)."
+      }
+    ],
+    "consignes_coach": [
+      "« Levez les yeux dès le panier encaissé : s'ils reculent, envoyez le ballon devant à toute vitesse ! »",
+      "« S'ils pressent fort, pas de panique : bougez sur la ligne de fond et jouez simple avec le relais ! »",
+      "« Zéro passe transversale devant votre propre panier ! »",
+      "« Passeur, deviens immédiatement le quatrième attaquant sur le parquet ! »"
+    ],
+    "regles_et_score": "L'attaque a 5 s pour remettre et 8 s pour passer la ligne médiane (décompte à voix haute du coach). Traversée réussie en moins de 5 secondes + tir ou finition dans la continuité = 3 points. Traversée réussie entre 5 et 8 secondes = 1 point. Violation des 5 s, des 8 s ou interception défensive = 2 points pour la défense. Première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "L'équipe identifie en moins de 2 secondes si la défense presse ou recule et adapte sa sortie.",
+      "Aucune passe dangereuse dans l'axe devant le propre panier sur toute la durée du jeu.",
+      "Respect à 100 % des règles des 5 secondes et 8 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Faire une passe lente devant son panier alors que deux défenseurs sont à l'affût.",
+      "Tenter de remonter seul en dribble face à une prise à deux au lieu de passer au coéquipier ouvert.",
+      "Oublier d'accélérer quand la défense recule en marchant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, les deux quatuors jouent en continu en inversant les rôles à chaque panier.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, forme trois équipes de 4 (avec 1 ou 2 remplaçants) qui tournent toutes les deux actions."
+    },
+    "variante_plus_facile": "Annonce à voix haute si la défense va presser ou reculer au moment où le tir initial rentre dans le cercle.",
+    "variante_plus_difficile": "Interdis la passe en arrière vers le passeur une fois qu'il est rentré sur le terrain, obligeant les trois autres à créer deux lignes de passe devant.",
+    "progression": "Passe à d14-e5 pour installer la pression tout-terrain à 5 contre 5 avec enchaînement complet."
+  },
+  {
+    "id": "d14-e5",
+    "lesson_id": "d14",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : attaquer le repli dès que le filet bouge",
+    "resume": "Un jeu réduit à 5 contre 5 (ou 4 contre 4) où chaque panier encaissé oblige la défense à presser ou se replier immédiatement face à une remise rapide chronométrée.",
+    "duree_min": 15,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Répartis le groupe en deux équipes de cinq joueurs (ou quatre contre quatre à 8-9 joueurs) sur tout le terrain, ou en aller-retour sur demi-terrain avec une zone de retournement matérialisée par des plots à la ligne médiane. Chaque panier marqué déclenche automatiquement une remise rapide obligatoire sous 5 secondes avec défense autorisée à presser tout-terrain dès la ligne de fond. Les remplaçants éventuels entrent toutes les 2 minutes pour maintenir une intensité constante de sprint.",
+    "deroulement": [
+      {
+        "etape": "Remise rapide obligatoire en moins de 3 secondes",
+        "duree_min": 5,
+        "description": "Le coach compte « 3, 2, 1 ! » après chaque panier : l'équipe qui vient d'encaisser doit avoir remis la balle en jeu avant « 1 »."
+      },
+      {
+        "etape": "Contraste pressing haut / repli",
+        "duree_min": 5,
+        "description": "La défense alterne librement entre pression tout-terrain immédiate et repli rapide pour tester la lecture des cinq attaquants."
+      },
+      {
+        "etape": "Transition directe vers le surnombre",
+        "duree_min": 5,
+        "description": "L'équipe qui casse le pressing ou lance la remise rapide doit enchaîner sans pause jusqu'au tir en moins de 10 secondes."
+      }
+    ],
+    "consignes_coach": [
+      "« Le ballon touche le filet : trois secondes maximum pour qu'il soit déjà dans les mains d'un extérieur ! »",
+      "« Trois coureurs vers l'avant dès la remise, pas cinq joueurs dans la moitié arrière ! »",
+      "« Si le meneur est bloqué, arrière en V-cut et pivot mobile sur la ligne de fond ! »",
+      "« Une fois la médiane franchie, enchaînez tout de suite dans vos couloirs de contre-attaque ! »"
+    ],
+    "regles_et_score": "Jeu continu à 5 contre 5. Panier normal = 2 ou 3 points. Si l'équipe réalise sa remise en moins de 3 secondes après un panier encaissé et marque à son tour en moins de 10 secondes (ou obtient un tir ouvert dans la raquette), elle marque +2 points bonus. Si l'équipe met plus de 3 secondes à remettre le ballon en jeu ou subit une violation des 5 s / 8 s, l'adversaire gagne 1 point et récupère le ballon. Première équipe à 18 points gagne.",
+    "criteres_reussite": [
+      "Au moins 80 % des remises après panier encaissé partent en moins de 3 secondes.",
+      "Zéro violation des 5 secondes ou des 8 secondes pendant toute la séquence.",
+      "Au moins deux joueurs sprintent déjà vers la moitié offensive avant même la passe de remise."
+    ],
+    "erreurs_frequentes": [
+      "Tout le monde reste dans la moitié défensive après le panier encaissé, bloquant les couloirs.",
+      "Le pivot met 3 secondes à ramasser le ballon par terre après le panier.",
+      "Le porteur qui reçoit la remise rapide s'arrête à la ligne médiane au lieu de pousser."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4 contre 4 (1 passeur, 2 extérieurs, 1 coureur profond) avec le même barème.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, constitue 3 équipes : celle qui marque ou provoque une perte de balle reste sur le terrain."
+    },
+    "variante_plus_facile": "Accorde 4 secondes pour remettre la balle en jeu et interdis à la défense d'exercer une prise à deux avant la ligne médiane.",
+    "variante_plus_difficile": "Exige que l'équipe ayant encaissé un panier ne puisse poser aucun dribble dans sa zone arrière (passes uniquement jusqu'à la ligne médiane).",
+    "progression": "Passe à d14-e6 pour jouer un match à thème complet avec règlement FIBA et points bonus."
+  },
+  {
+    "id": "d14-e6",
+    "lesson_id": "d14",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5 contre 5 : punir après chaque panier encaissé",
+    "resume": "Un match à thème en 5 contre 5 qui valorise la remise en jeu éclair après panier encaissé, la traversée sûre en 8 secondes et la finition rapide.",
+    "duree_min": 18,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Organise un match complet à 5 contre 5 (ou 4 contre 4 avec rotations) sur tout le terrain, ou sur demi-terrain en aller-retour si un seul panier est disponible. Chaque équipe porte des chasubles distinctes. Le coach arbitre et tient un double décompte à voix haute dès qu'un panier est marqué : les 2 premières secondes pour la remise rapide et les 8 secondes pour traverser la ligne médiane. Un tableau affiche les points normaux et les bonus de remise rapide.",
+    "deroulement": [
+      {
+        "etape": "Période 1 : réflexe de sortie rapide",
+        "duree_min": 6,
+        "description": "Match normal avec bonification immédiate dès qu'une remise en moins de 2 secondes crée une attaque rapide."
+      },
+      {
+        "etape": "Période 2 : adaptation au pressing tout-terrain",
+        "duree_min": 6,
+        "description": "Les équipes sont encouragées à alterner presse tout-terrain et repli pour obliger les relanceurs à lire le jeu et bouger sur la ligne."
+      },
+      {
+        "etape": "Période 3 : fin de match à haute intensité",
+        "duree_min": 6,
+        "description": "Dernier acte disputé avec application stricte des 5 s, des 8 s et du barème bonus."
+      }
+    ],
+    "consignes_coach": [
+      "« Chaque panier que vous prenez est votre signal de départ : attrapez la balle avant qu'elle ne rebondisse ! »",
+      "« Bougez le long de la ligne de fond si le premier receveur est fermé ! »",
+      "« Fuyez les coins pièges : V-cut vers le milieu et passe vers l'avant ! »",
+      "« Défense, si vous venez de marquer, ne célébrez pas : repliez-vous en sprintant ! »"
+    ],
+    "regles_et_score": "Règles FIBA officielles (5 s remise, 8 s zone arrière, 24 s / 14 s). Barème : panier normal = 2 ou 3 points. Tout panier marqué en moins de 8 secondes directement après une remise rapide effectuée sous 2 secondes suite à un panier encaissé rapporte +2 points bonus (et +1 point bonus même en cas de faute provoquée sur le tir). Toute perte de balle dans la zone arrière ou violation des 5 s / 8 s rapporte 1 point de pénalité à l'adversaire. L'équipe en tête après 18 minutes gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des remises après panier encaissé s'effectuent en moins de 3 secondes.",
+      "Moins de 2 balles perdues en zone arrière sur l'ensemble du match.",
+      "Les équipes marquent régulièrement dans les 8 secondes qui suivent un panier encaissé."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de sortir la balle vite en fin de match par fatigue.",
+      "Se faire piéger dans un coin de la ligne de fond en oubliant de bouger sur la ligne.",
+      "Célébrer un panier marqué et encaisser une remise rapide immédiate dans le dos."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 ou 9 joueurs, joue en 4 contre 4 sur tout le terrain en conservant les mêmes règles FIBA et bonus.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, réalise des changements fluides par paires toutes les 2 minutes pour maintenir la vitesse de transition."
+    },
+    "variante_plus_facile": "Accorde 3 secondes au lieu de 2 pour déclencher le bonus de remise rapide et 10 secondes pour conclure l'action.",
+    "variante_plus_difficile": "Donne -1 point à toute équipe qui laisse le ballon rebondir plus d'une fois après avoir encaissé un panier.",
+    "progression": "Enchaîne à la séance suivante avec d15 (La position de défense) pour travailler la posture défensive individuelle qui soutient toute la défense collective."
+  }
+]

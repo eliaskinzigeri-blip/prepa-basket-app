@@ -1,0 +1,259 @@
+[
+  {
+    "id": "d01-e1",
+    "lesson_id": "d01",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Réception, arrêt, regard : la ronde des postures",
+    "resume": "Tous les joueurs répètent l'arrêt fléchi face au cercle avec le ballon dans la poche de tir, sans défenseur.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Forme deux files à l'aile droite et à l'aile gauche, à environ 6 mètres du panier, et place un plot au sommet. Un joueur de chaque file est passeur au sommet, les autres sont receveurs. Les receveurs partent du plot, reçoivent la passe, s'arrêtent face au cercle et restent en posture 2 secondes. Après sa réception, le receveur devient passeur, le passeur va au bout de l'autre file. Tu te places derrière le panier pour voir les pieds, les genoux et la tête de tous les receveurs en même temps.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Sans ballon, chaque joueur s'arrête à trois reprises dans la posture : pieds largeur d'épaules, genoux fléchis, mains devant, yeux sur le cercle."},
+      {"etape": "Réception avec arrêt à deux temps", "duree_min": 3, "description": "Le receveur s'écarte, reçoit, fait un arrêt à deux temps, garde la posture 2 secondes, puis rend la balle."},
+      {"etape": "Réception en mouvement", "duree_min": 3, "description": "Le receveur part du plot en courant, reçoit en l'air et s'arrête simultanément. Tu annonces « tir », « passe » ou « dribble » : il fait le geste."}
+    ],
+    "consignes_coach": [
+      "Fléchis avant que la balle arrive : pieds, genoux, ballon, yeux.",
+      "Ramène le ballon dans la poche de tir, juste à la hanche, coudes écartés.",
+      "Lève la tête vers le cercle avant de rendre la balle.",
+      "Pas de dribble tant que je n'ai pas annoncé le geste."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "8 réceptions sur 10 avec arrêt équilibré, genoux fléchis et pointes vers le cercle.",
+      "Aucun dribble posé avant l'annonce du coach.",
+      "La tête est levée dans les 2 secondes qui suivent la réception."
+    ],
+    "erreurs_frequentes": [
+      "Recevoir jambes tendues et buste droit.",
+      "Regarder le ballon ou les pieds au lieu du cercle.",
+      "Tenir le ballon loin du corps, sans le protéger."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise une seule file avec un passeur fixe au sommet, et fais tourner les rôles toutes les 3 réceptions.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains ou ajoute une troisième file dans le coin, avec un passeur par file."
+    },
+    "variante_plus_facile": "Reste à l'arrêt : le passeur fait une passe de 3 mètres et le receveur ne bouge pas avant la balle.",
+    "variante_plus_difficile": "Le passeur fait une passe plus rapide, ou le receveur doit réceptionner après une coupe de 3 mètres.",
+    "progression": "L'exercice suivant garde cette posture mais ajoute un défenseur et un choix : tir, passe ou dribble."
+  },
+  {
+    "id": "d01-e2",
+    "lesson_id": "d01",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Le feu tricolore : 1c1 avec défenseur annoncé",
+    "resume": "Le receveur lit un défenseur dont tu annonces la pression (recule, colle) et choisit entre tir et dribble.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux postes de jeu, un sur chaque aile. À chaque poste, un attaquant, un défenseur et un passeur au sommet. Les autres attendent en file derrière. Le passeur envoie la balle au receveur sur l'aile. Avant la passe, tu annonces la couleur : vert (le défenseur recule à 2 mètres), orange (le défenseur reste à un bras), rouge (le défenseur colle). Le receveur doit lire, s'arrêter en triple menace, puis jouer. Après l'action, l'attaquant devient défenseur, le défenseur passeur, le passeur va en file.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre une réception avec chacune des trois couleurs et les choix attendus : vert = tir, orange = feinte, rouge = départ."},
+      {"etape": "Série vert, orange, rouge dans l'ordre", "duree_min": 3, "description": "Les couleurs sont annoncées dans l'ordre pour que les joueurs comprennent le lien entre pression et choix."},
+      {"etape": "Série aléatoire", "duree_min": 5, "description": "Tu changes les couleurs au hasard et le défenseur adapte sa pression. Le receveur doit lire avant de jouer."}
+    ],
+    "consignes_coach": [
+      "Arrête-toi d'abord, regarde ensuite : vert, tu tires ; rouge, tu pars.",
+      "Fais une feinte de départ avant de dribbler si le défenseur est à un bras.",
+      "Défenseur : respecte la couleur annoncée, ne change pas de pression.",
+      "Passeur : lève la main pour montrer la cible avant la passe."
+    ],
+    "regles_et_score": "Chaque attaquant joue 6 actions. 1 point pour un arrêt équilibré avec choix correct (tir sur vert, feinte ou départ sur orange et rouge), 1 point en plus si le tir est pris sans dribble. 0 point si dribble posé dès la réception. Le meilleur total de la file gagne. Les défenseurs ne peuvent ni voler ni couper la passe.",
+    "criteres_reussite": [
+      "Le choix correspond à la couleur dans au moins 4 actions sur 6.",
+      "Aucun dribble posé avant l'arrêt.",
+      "Le tir en vert est pris en moins de 2 secondes après la réception."
+    ],
+    "erreurs_frequentes": [
+      "Dribbler sans regarder la couleur ou le défenseur.",
+      "Tirer en rouge alors que le défenseur est collé.",
+      "Défenseur qui anticipe la passe et ne respecte pas la couleur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise un seul poste de jeu et fais tourner les trois rôles, attaquant, défenseur, passeur.",
+      "plus_de_joueurs": "Ouvre un troisième poste dans le coin et ajoute un observateur qui note les points."
+    },
+    "variante_plus_facile": "Annonce la couleur avant la passe et laisse le défenseur statique, sans bouger les pieds.",
+    "variante_plus_difficile": "Le défenseur choisit lui-même sa pression (recule ou colle) sans annonce et l'attaquant doit la lire.",
+    "progression": "Dans l'exercice suivant, un deuxième défenseur peut venir aider et la passe devient le troisième choix."
+  },
+  {
+    "id": "d01-e3",
+    "lesson_id": "d01",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lire l'aide : 3c2 sur le côté fort",
+    "resume": "Le receveur sur l'aile lit son défenseur puis l'aide : si l'aide arrive, il passe au coin ou au sommet.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit. Chaque groupe de cinq joueurs comprend trois attaquants (aile, coin, sommet) et deux défenseurs (D2 sur l'aile, D3 dans le coin). Un second groupe attend derrière la ligne de fond. Le sommet passe à l'aile, qui reçoit en triple menace. D2 défend sur le receveur, D3 peut aider si le receveur attaque en dribble. Après chaque action, les attaquants deviennent défenseurs, les défenseurs sortent, et le groupe suivant entre. Tu te places au sommet pour voir les trois joueurs et les deux défenseurs.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Explique les rôles et la règle espace, pression, aide ; fais une démonstration lente."},
+      {"etape": "Série sans compétition", "duree_min": 4, "description": "D3 reste dans le coin tant que l'attaquant n'a pas dribblé. L'aile choisit seule entre tir et dribble."},
+      {"etape": "Série avec aide", "duree_min": 6, "description": "D3 peut sortir dès que l'attaquant dribble. L'aile doit alors passer au coin ou au sommet, ou conclure si D3 ne vient pas."}
+    ],
+    "consignes_coach": [
+      "Reçois fléchi, lève la tête : qui reste sur ton défenseur, qui vient aider ?",
+      "Si D3 quitte le coin, passe-lui la balle tout de suite.",
+      "Attaquants sans ballon : écartez-vous de 2 mètres et appelez la balle.",
+      "Défenseurs : parlez, annoncez « j'aide » ou « je reste »."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'aile s'arrête équilibrée et lève la tête avant son premier dribble.",
+      "Quand D3 aide, la passe part dans les 2 secondes.",
+      "Sur 8 actions, au moins 6 décisions sont cohérentes avec la lecture."
+    ],
+    "erreurs_frequentes": [
+      "Dribbler dans l'aide sans lever la tête.",
+      "Le joueur du coin se rapproche du porteur et bouche l'espace.",
+      "Le sommet reste immobile et ne propose pas d'angle de passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c1 avec un seul défenseur qui choisit lui-même d'aider ou de rester.",
+      "plus_de_joueurs": "Ajoute un second terrain côté gauche ou fais entrer un quatrième attaquant côté faible."
+    },
+    "variante_plus_facile": "Annonce à l'avance si D3 aide ou reste pour que l'attaquant connaisse la solution.",
+    "variante_plus_difficile": "Ajoute un défenseur côté faible qui peut couper une passe longue vers le sommet.",
+    "progression": "L'exercice suivant garde la lecture de l'aide mais l'intègre à un jeu à quatre contre quatre avec points."
+  },
+  {
+    "id": "d01-e4",
+    "lesson_id": "d01",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 : pas de dribble avant d'avoir regardé",
+    "resume": "En 3c3 sur un demi-terrain, le premier dribble n'est autorisé qu'après un arrêt équilibré avec tête levée.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants, trois défenseurs et une équipe en attente. Les attaquants se placent sur l'aile, dans le coin opposé et au sommet. Le défenseur du porteur adapte sa pression librement. Les équipes rotent toutes les 3 possessions : l'équipe qui défend passe en attaque, l'attaque sort. Un arbitre, joueur de l'équipe en attente, juge l'arrêt et la tête levée. Tu te places derrière le panier et tu notes les dribbles réflexes. Le jeu démarre par une passe depuis le sommet.",
+    "deroulement": [
+      {"etape": "Rappel et démonstration", "duree_min": 2, "description": "Montre l'arrêt équilibré, le regard au cercle et les trois choix possibles."},
+      {"etape": "Manche 1 : consigne simple", "duree_min": 4, "description": "Les attaquants jouent six possessions avec la règle de l'arrêt avant dribble."},
+      {"etape": "Manche 2 : on inverse", "duree_min": 4, "description": "Les rôles changent et la règle reste identique. Tu notes les points."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Tu rappelles ce que chaque équipe a bien fait et ce qu'elle doit corriger."}
+    ],
+    "consignes_coach": [
+      "Premier contact : arrêt, genoux fléchis, tête levée.",
+      "Défenseurs : variez la pression, une fois proche, une fois en retrait.",
+      "Attaquants : si votre défenseur recule, tirez.",
+      "Parlez : appelez la balle et annoncez l'aide."
+    ],
+    "regles_et_score": "Chaque possession dure au plus 12 secondes. Un tir sans dribble après une réception équilibrée vaut le panier plus 1 point bonus. Un dribble réflexe, c'est-à-dire posé avant l'arrêt, retire 1 point. Une passe qui mène à un tir ouvert vaut 1 point. Un panier normal vaut 2 points. Le premier à 10 points gagne la manche. Le défenseur ne peut pas toucher le ballon avant l'arrêt du porteur.",
+    "criteres_reussite": [
+      "Au moins 70 % des réceptions sont suivies d'un arrêt équilibré.",
+      "Moins de 2 dribbles réflexes par équipe et par manche.",
+      "Au moins 2 tirs sans dribble pris avec espace."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur dribble pour gagner du temps.",
+      "Le joueur sans ballon reste statique et n'offre aucune solution.",
+      "Le défenseur ne varie pas sa pression."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 2c2 avec un seul coin et un porteur sur l'aile.",
+      "plus_de_joueurs": "Utilise deux demi-terrains en parallèle et fais tourner les équipes à chaque manche."
+    },
+    "variante_plus_facile": "Les défenseurs reculent de 2 mètres tant que l'attaquant n'a pas dribblé.",
+    "variante_plus_difficile": "Le défenseur peut sortir fort sur le receveur dès la réception.",
+    "progression": "L'exercice suivant passe à quatre contre quatre avec contraintes d'espacement et de passes."
+  },
+  {
+    "id": "d01-e5",
+    "lesson_id": "d01",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : trois réceptions avant le tir",
+    "resume": "En 4c4, l'équipe doit enchaîner trois réceptions en triple menace avant de tirer, avec des appuis qui bougent.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4. Les attaquants se placent sur les deux ailes, au sommet et dans un coin ; les défenseurs défendent en individuel. L'équipe qui attend est sur la ligne de fond et sert de relève. Sur chaque possession, chaque porteur doit s'arrêter, lever la tête et décider. L'équipe qui perd le ballon ou qui marque défend la possession suivante, la relève entre dans le jeu. Tu te places au sommet pour voir tous les placements, et un joueur remplaçant compte les réceptions en triple menace.",
+    "deroulement": [
+      {"etape": "Rappel", "duree_min": 2, "description": "Rappelle la règle espace, pression, aide et la consigne des trois réceptions."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Les équipes jouent jusqu'à 8 points avec la contrainte des trois réceptions."},
+      {"etape": "Pause et correction", "duree_min": 2, "description": "Tu corriges un point précis : arrêt, tête levée ou espacement des non-porteurs."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Les mêmes équipes rejouent avec les corrections, et tu notes le score final."}
+    ],
+    "consignes_coach": [
+      "Trois réceptions avant le tir : cherchez le meilleur tir, pas le premier tir.",
+      "Quand ton défenseur recule, tire ; quand il colle, feinte puis pars.",
+      "Les non-porteurs : écartez-vous, restez à 3 à 4 mètres du porteur.",
+      "Annoncez l'aide : « j'aide » ou « je reste » à voix haute."
+    ],
+    "regles_et_score": "Chaque équipe doit réaliser au moins trois réceptions avec arrêt équilibré avant de tirer, sinon le panier est refusé. Panier valable : 2 points, 3 points derrière l'arc. Panier suivi de trois réceptions bien arrêtées : +1 point. Un dribble réflexe : -1 point. Une perte de balle sur une passe pressée : 0 point. La première équipe à 12 points gagne. Les défenseurs ont l'interdiction de doubler le porteur avant son arrêt.",
+    "criteres_reussite": [
+      "Au moins 3 réceptions arrêtées par possession pour 70 % des possessions.",
+      "Au plus 2 dribbles réflexes par manche et par équipe.",
+      "Au moins la moitié des tirs sont ouverts, sans défenseur à moins d'un bras."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs forcent le tir au lieu de chercher la bonne option.",
+      "Les non-porteurs se rapprochent et réduisent l'espace.",
+      "Le groupe passe trop vite sans fixer le défenseur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec deux réceptions obligatoires avant le tir.",
+      "plus_de_joueurs": "Fais deux terrains en parallèle ou ajoute un joueur neutre qui joue toujours en attaque."
+    },
+    "variante_plus_facile": "Réduis à deux réceptions avant le tir et laisse un défenseur plus passif.",
+    "variante_plus_difficile": "Impose une passe côté faible avant le tir et limite la possession à 14 secondes.",
+    "progression": "Le dernier exercice remet cette lecture dans un vrai match avec un système de points qui récompense la triple menace."
+  },
+  {
+    "id": "d01-e6",
+    "lesson_id": "d01",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : la triple menace paie",
+    "resume": "Match 5c5 en demi-terrain où chaque réception équilibrée suivie d'un bon choix rapporte des points bonus.",
+    "duree_min": 18,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des équipes en chasubles de couleurs différentes et une équipe de relève. Chaque attaque commence par une passe depuis le sommet. Un joueur de la relève est arbitre du thème : il compte les arrêts équilibrés et les dribbles réflexes. Les équipes tournent après chaque manche de 5 minutes. Les défenseurs jouent en individuel avec aide autorisée. Tu notes le score au tableau et tu donnes un retour d'une phrase entre les manches, à voix haute, pour que toute l'équipe l'entende.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 3, "description": "Rappelle la règle espace, pression, aide et explique le barème des points."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Les deux équipes jouent avec l'arbitre du thème et le score affiché."},
+      {"etape": "Retour collectif", "duree_min": 2, "description": "Tu donnes un seul point de correction à chaque équipe."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Les rôles changent. Chaque équipe applique la correction."},
+      {"etape": "Bilan final", "duree_min": 3, "description": "Compte les points, désigne l'équipe gagnante et note les progrès."}
+    ],
+    "consignes_coach": [
+      "Reçois fléchi, lève la tête, décide : espace, pression ou aide.",
+      "Si l'aide arrive, la passe part tout de suite, sans dribble en plus.",
+      "Ne vous rapprochez pas du porteur : gardez les écarts de 3 à 4 mètres.",
+      "Communiquez : appelez la balle et annoncez les aides."
+    ],
+    "regles_et_score": "Match de 5 minutes par manche, possession limitée à 14 secondes. Panier normal : 2 points, derrière l'arc : 3 points. Bonus thème : +1 point si le tir suit une réception avec arrêt équilibré et sans dribble, +1 point pour une passe de sortie qui provoque un tir ouvert après une aide. Malus : -1 point par dribble réflexe constaté par l'arbitre du thème. Les défenseurs ne gagnent pas de point pour les ballons volés avant l'arrêt. L'équipe avec le plus de points sur les deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 60 % des réceptions sont suivies d'un arrêt équilibré.",
+      "Moins de 3 dribbles réflexes par équipe et par manche.",
+      "Au moins 2 tirs ouverts après une passe de sortie par manche."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs oublient le thème dès que le score devient serré.",
+      "Le porteur dribble pour gagner du temps au lieu de lire.",
+      "Les coéquipiers se rapprochent du porteur et figent l'attaque.",
+      "L'aide arrive sans que la passe de sortie soit jouée."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 ou 3c3 avec les mêmes bonus et malus et un seul arbitre du thème.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : chaque équipe joue une manche et la troisième arbitre le thème."
+    },
+    "variante_plus_facile": "Retire le malus du dribble réflexe et garde seulement les bonus.",
+    "variante_plus_difficile": "Réduis la possession à 12 secondes et double le bonus pour les tirs pris sans dribble face à un défenseur à moins d'un bras.",
+    "progression": "Ce match sert de bilan : reprends les points faibles observés pour la leçon suivante sur l'espacement."
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "id": "d11",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "La contre-attaque : organiser les trois couloirs et la deuxième vague",
+  "resume": "Tu apprends à toute l'équipe à lancer la contre-attaque dès le rebond par une passe de relance rapide, à tenir trois couloirs bien larges et à enchaîner avec les suiveurs.",
+  "objectif_equipe": "Après chaque rebond défensif ou panier encaissé, l'équipe déclenche une passe de relance en moins de deux secondes, occupe les trois couloirs (axe central et deux touches) sans converger au milieu, et cherche la passe vers l'avant ou l'enchaînement avec la deuxième vague.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Les paniers les plus faciles du basket se marquent avant que la défense soit replacée. Dès que ton équipe récupère un rebond défensif, réalise une interception ou même encaisse un panier, elle doit basculer instantanément en contre-attaque. Pour toi, coach, la vitesse sans organisation crée surtout des pertes de balle et des embouteillages dans l'axe. La solution est de répartir les cinq joueurs sur trois couloirs de course : le porteur remonte l'axe central, deux extérieurs sprintent au ras des deux lignes de touche, et les deux intérieurs suivent en deuxième vague. En gardant ces couloirs bien écartés et en privilégiant la passe vers l'avant, la défense ne peut plus tout couvrir."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Utilise toute la longueur du terrain avec cinq joueurs par vague, ou un grand espace jusqu'à la ligne médiane et au panier opposé. Lance chaque séquence par un rebond défensif provoqué sur un tir ou sur un lancer franc manqué. Le rebondeur sécurise à deux mains et déclenche aussitôt une passe de relance sur le côté vers le meneur qui s'engage ensuite dans le couloir central. Les deux coureurs extérieurs partent en sprint le long des lignes de touche, sans jamais mordre sur le milieu, jusqu'aux ailes ou aux coins. Les deux autres joueurs suivent en deuxième vague vers le sommet et le poste opposé pour enchaîner sans temps mort."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi latéralement près de la table de marque pour voir à la fois la passe de relance, la largeur des couloirs et la tête du porteur. Vérifie d'abord la rapidité de la première passe après le rebond : le rebondeur lève-t-il les yeux pour trouver une sortie latérale sans poser de dribble inutile ? Observe ensuite l'espacement en pleine course : les deux coureurs touchent-ils presque la ligne de touche à hauteur de l'arc, ou rentrent-ils vers le centre devant le porteur ? Regarde enfin le regard du meneur dans l'axe : envoie-t-il la passe vers l'avant dès qu'un partenaire a pris de l'avance, ou dribble-t-il tête baissée ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à l'équipe que la passe va toujours plus vite que n'importe quel dribble. Donne trois repères très concrets pour la course : « Un au centre, deux sur les touches, deux derrière en renfort ». Insiste sur la règle d'or des couloirs latéraux : montre avec deux joueurs et un défenseur que si l'ailier rentre vers le milieu, un seul défenseur bloque les deux attaquants ; s'il longe la touche jusqu'à l'arc, il oblige la défense à choisir. Rappelle enfin que jouer vite ne veut pas dire foncer dans un mur : si le panier facile est fermé, l'équipe enchaîne aussitôt avec la deuxième vague sans s'arrêter."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "5 capte le rebond défensif et protège la balle sous le menton. 1 s'ouvre en cible sur le côté de relance pour recevoir puis prendre l'axe, tandis que 2 et 3 démarrent leur sprint vers les touches droite et gauche, et 4 suit dans la raquette.",
+      "defense": "D5 tente de freiner la relance de 5 sans faute. D1, D2, D3 et D4 basculent en repli défensif vers leur panier.",
+      "regard_du_coach": "La passe de relance part en moins de deux secondes vers 1 sans dribble inutile de 5 ; 2 et 3 s'écartent tout de suite près des touches."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 pousse le ballon dans le couloir central tête haute. 2 longe la ligne de touche droite et 3 longe la ligne de touche gauche. 5 et 4 suivent en deuxième vague derrière 1.",
+      "defense": "D1 recule dans l'axe pour freiner 1 ; D2 et D3 sprintent vers le milieu de la raquette pour protéger le panier en priorité.",
+      "regard_du_coach": "Les trois couloirs sont bien distincts : ni 2 ni 3 ne rentre vers le milieu avant la ligne à trois points."
+    },
+    {
+      "temps": "3",
+      "attaque": "1 voit 2 légèrement devant D2 et déclenche une passe vers l'avant à l'aile droite. 3 continue large vers le coin gauche et 5 arrive lancé au sommet en suiveur, pendant que 4 plonge vers le côté opposé.",
+      "defense": "D2 doit sortir de la peinture pour contester 2, D1 couvre le centre et D4 et D5 ferment la raquette en retard.",
+      "regard_du_coach": "1 lâche la passe vers l'avant dès que 2 a l'avantage, sans dribbler jusqu'à se faire bloquer ; 2 reçoit en rythme à hauteur de l'arc."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si D2 recule, 2 finit en double-pas ou tire en rythme ; si la raquette est fermée, 2 garde le rythme et ressort vers 5 au sommet pour un renversement vers 3 ou un tir ouvert.",
+      "defense": "D2 et D4 ferment le double-pas de 2, laissant le sommet et l'aile gauche sous pression de repli.",
+      "regard_du_coach": "Aucun temps mort en haut de la raquette : si le double-pas est fermé, le ballon continue de bouger avec la deuxième vague."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de demander la passe de relance côté ouvert, de pousser la balle dans le couloir central tête haute et de toujours chercher la passe vers l'avant avant de dribbler longtemps.",
+    "arriere": "Demande au 2 de sprinter le long d'une ligne de touche dès le rebond sécurisé, de rester large jusqu'à l'arc et de ne couper vers le panier qu'au moment où l'angle de passe est net.",
+    "ailier": "Demande au 3 de remplir le couloir latéral opposé au 2, à pleine vitesse le long de la touche jusqu'au coin ou à l'aile, prêt à finir, tirer ou attaquer le rebond offensif.",
+    "ailier_fort": "Demande au 4, lorsqu'il capte le rebond, de déclencher la relance vite sans dribbler, puis de courir en deuxième vague vers le cercle opposé ou le sommet libre.",
+    "pivot": "Demande au 5 de sécuriser le rebond à deux mains, de trouver immédiatement la passe de relance vers un extérieur, puis de sprinter en suiveur dans l'axe pour prolonger l'action si la première vague est freinée."
+  },
+  "points_observation": [
+    "Le rebondeur protège la balle et déclenche la passe de relance en moins de deux secondes sans dribble inutile.",
+    "Les deux coureurs latéraux sprintent au ras des lignes de touche jusqu'à la ligne à trois points.",
+    "Le porteur occupe le couloir central et garde la tête levée pendant toute sa remontée.",
+    "La passe vers l'avant est préférée au dribble dès qu'un partenaire court devant son défenseur.",
+    "Si le panier facile est fermé, l'équipe enchaîne sans pause avec les suiveurs de la deuxième vague.",
+    "Les joueurs communiquent dès la récupération (« Relance ! », « Droite ! », « Gauche ! »)."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les coureurs latéraux convergent vers le milieu du terrain pendant la remontée.",
+      "cause": "Ils veulent se rapprocher du porteur pour recevoir une passe courte.",
+      "correction_coach": "Place des plots le long des deux touches à hauteur de la ligne médiane et de l'arc : impose aux ailiers de passer à l'extérieur des plots avant de couper."
+    },
+    {
+      "erreur": "Le porteur dribble tête baissée dans l'axe et oublie un partenaire seul devant.",
+      "cause": "Il est focalisé sur son dribble rapide au lieu de balayer le terrain.",
+      "correction_coach": "Fixe une règle de passe : sur chaque contre-attaque, le porteur a droit à trois dribbles maximum après la médiane s'il n'a pas encore fait de passe vers l'avant."
+    },
+    {
+      "erreur": "Le rebondeur pose un dribble sous son propre panier au lieu de passer tout de suite.",
+      "cause": "Les extérieurs ne se démarquent pas assez vite en cible sur les côtés de relance.",
+      "correction_coach": "Demande au rebondeur de crier « Cible ! » et aux deux extérieurs d'ouvrir leurs mains sur les côtés avant même que le rebondeur retombe au sol."
+    },
+    {
+      "erreur": "L'équipe s'arrête net en haut de la raquette dès que le premier tir est fermé.",
+      "cause": "Les joueurs attendent l'annonce d'un système au lieu d'utiliser la deuxième vague.",
+      "correction_coach": "Interdis de s'arrêter plus d'une seconde : si la première vague ne marque pas, le suiveur doit toucher la balle ou poser un écran dans les trois secondes."
+    }
+  ],
+  "retenir": [
+    "Rebond sécurisé égale passe de relance immédiate sur le côté.",
+    "Trois couloirs bien écartés : porteur au centre, deux ailiers au ras des touches.",
+    "Une passe vers l'avant va toujours plus vite que n'importe quel dribble.",
+    "Reste large jusqu'à l'arc avant de plonger vers le cercle.",
+    "Si la première vague est freinée, enchaîne aussitôt avec les suiveurs."
+  ],
+  "quiz": [
+    {
+      "question": "En contre-attaque, tu vois tes deux ailiers courir à deux mètres du meneur dans le couloir central. Quel est le problème collectif et comment le corriges-tu ?",
+      "options": [
+        "Ils courent trop vite : tu leur demandes de marcher jusqu'à la ligne médiane",
+        "Un seul défenseur peut contrôler deux attaquants : tu places des repères près des touches pour garder trois couloirs larges",
+        "Le meneur doit courir sur la touche et les ailiers au centre",
+        "Il faut interdire toutes les passes vers l'avant pendant l'entraînement"
+      ],
+      "bonne": 1,
+      "explication": "Quand les ailiers rentrent vers l'axe, ils détruisent l'écartement des trois couloirs : rester au ras des touches jusqu'à l'arc étire obligatoirement la défense."
+    },
+    {
+      "question": "Après un rebond défensif, ton pivot dribble trois fois dans sa propre raquette avant de chercher le meneur. Quelle consigne donnes-tu à l'équipe ?",
+      "options": [
+        "Demander au pivot d'attendre que tous ses partenaires aient franchi le milieu de terrain",
+        "Rappeler aux extérieurs d'ouvrir une cible rapide sur le côté pour une passe de relance sans dribble",
+        "Interdire au pivot de prendre les rebonds défensifs",
+        "Demander au meneur de venir dans la raquette chercher la balle dans les mains du pivot"
+      ],
+      "bonne": 1,
+      "explication": "La passe de relance déclenche la contre-attaque en moins de deux secondes : si les extérieurs offrent vite des cibles latérales, le rebondeur n'a pas besoin de dribbler."
+    },
+    {
+      "question": "La première vague arrive à l'arc mais la défense a fermé le double-pas. Que doivent faire les deux joueurs qui arrivent en deuxième vague (suiveurs) ?",
+      "options": [
+        "S'arrêter derrière la ligne médiane pour garder la balle en arrière",
+        "Courir tous les deux sous le panier en même temps que les ailiers",
+        "Poursuivre leur course vers le sommet et le côté opposé pour enchaîner par une passe de soutien ou un renversement sans pause",
+        "Demander un temps mort immédiat"
+      ],
+      "bonne": 2,
+      "explication": "La deuxième vague prolonge l'avantage de la transition : le suiveur au sommet ouvre un renversement ou un tir ouvert avant que la défense ne soit complètement organisée."
+    }
+  ],
+  "indicateurs_match": [
+    "Temps moyen entre la prise du rebond défensif et la passe de relance (objectif : moins de deux secondes).",
+    "Nombre de contre-attaques où les deux couloirs latéraux restent larges près des touches jusqu'à la ligne à trois points.",
+    "Nombre de paniers ou tirs ouverts obtenus en moins de sept secondes grâce à la passe vers l'avant ou à la deuxième vague."
+  ],
+  "duree_presentation_min": 10
+}

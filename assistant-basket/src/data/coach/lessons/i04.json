@@ -1,0 +1,121 @@
+{
+  "id": "i04",
+  "level": "intermediaire",
+  "theme": "Écrans sur le porteur",
+  "title": "Lire les couvertures d'écran : drop, hedge, ice, blitz",
+  "resume": "Tu apprends à ton équipe à reconnaître les quatre grandes couvertures du pick and roll et à appliquer la contre-mesure collective adaptée. Chaque couverture ferme une option et en ouvre une autre.",
+  "objectif_equipe": "À la fin de la séance, l'équipe identifie la couverture adverse en moins d'une seconde et applique la bonne réponse (tir, recul d'un dribble, retournement d'écran, rouleur court) sur 7 actions sur 10.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Au niveau intermédiaire, ton équipe ne joue plus seulement contre le défenseur du porteur, mais surtout contre celui du poseur. L'adversaire choisit entre quatre couvertures : le recul (drop), la sortie haute (hedge), le refus d'axe sur l'aile (ice) et la prise à deux (blitz). Aucune n'est parfaite : chaque choix ferme une option mais en ouvre mécaniquement une autre. Ton rôle de coach est de faire reconnaître ces couvertures par les cinq joueurs, pas seulement par le porteur. Les écarteurs doivent savoir où va l'aide, le poseur doit adapter sa course et le porteur doit appliquer une réponse précise en moins d'une seconde."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain avec un pick and roll en haut ou sur l'aile. Impose une couverture par série de quatre actions. Série 1 : drop, D5 recule et le porteur tire à mi-distance ou joue le floater. Série 2 : hedge, D5 sort haut et le porteur recule d'un dribble pour servir. Série 3 : ice sur l'aile, le porteur retourne l'écran ou attaque la ligne de fond. Série 4 : blitz, le porteur recule d'un pas et sert le rouleur court. Les trois autres attaquants restent écartés et prêts à tirer après le renversement. Annonce la couverture à voix haute au début, puis laisse la défense choisir."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord les pieds du défenseur du poseur : il recule, monte ou se place sur le côté ? C'est ton premier indice. Ensuite, observe la réaction du porteur : lève-t-il la tête, recule-t-il d'un dribble contre un hedge ou un blitz ? Contre le drop, prend-il l'espace libre ou fonce-t-il dans le mur ? Vérifie la course du poseur : roule-t-il au cercle contre un drop, s'arrête-t-il en roulement court contre un blitz ? Regarde les écarteurs : le défenseur qui aide sur le rouleur laisse-t-il son joueur libre, et ce dernier est-il prêt à tirer ? Enfin, compte les pertes de balle dans la prise à deux, qui montrent un manque de recul."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne un code à quatre mots que toute l'équipe connaît : drop, hedge, ice, blitz. Associe chaque mot à un geste : drop, « j'ai de l'espace, je tire » ; hedge, « je recule, je passe » ; ice, « je retourne l'écran ou je pars en fond » ; blitz, « jamais de dribble dans le piège, je sers le rouleur court ». Demande aux écarteurs de crier la couverture qu'ils voient, pour que les cinq lisent la même chose. Explique que chaque défense donne quelque chose : le drop donne le tir, le hedge donne la passe, l'ice donne le renversement, le blitz donne le 4 contre 3. Fais répéter ces quatre lignes à l'arrêt avant de jouer."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 porte en haut, le 5 vient poser l'écran, les 2, 3 et 4 sont écartés dans les coins et sur l'aile faible.",
+      "defense": "D1 est sur le porteur, D5 est sur le poseur, D2, D3 et D4 sont prêts à aider.",
+      "regard_du_coach": "Tu vois la position des pieds de D5 : recule, monte ou se place sur le côté."
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 1 joue l'écran. Le 5 adapte sa course selon la couverture : rouler, s'arrêter court, ou retourner l'écran.",
+      "defense": "D5 choisit drop, hedge, ice ou blitz. D1 poursuit ou participe à la prise à deux.",
+      "regard_du_coach": "Tu vois si le porteur a identifié la couverture avant de décider."
+    },
+    {
+      "temps": "3",
+      "attaque": "Réponse du porteur : tir sur drop, recul et passe sur hedge ou blitz, retournement d'écran ou ligne de fond sur ice.",
+      "defense": "Sur blitz, un défenseur quitte son joueur pour aider : la défense est à 3 contre 4 derrière.",
+      "regard_du_coach": "Tu vois si le porteur évite la trappe et si le rouleur est visible."
+    },
+    {
+      "temps": "4",
+      "attaque": "Le rouleur court reçoit au milieu et sert un écarteur libre. Les 2, 3 et 4 tirent ou attaquent la reprise défensive.",
+      "defense": "Les défenseurs tournent pour récupérer leurs joueurs, D5 se replace sur le rouleur.",
+      "regard_du_coach": "Tu vois la rapidité de la passe et si le tireur libre est prêt."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de ne jamais dribbler dans la prise à deux : reculer d'un dribble, élargir l'angle, puis servir le rouleur court. Il doit identifier la couverture avant l'écran.",
+    "arriere": "Demande-lui de scanner les pieds du défenseur du poseur et de choisir tir, floater ou recul selon la couverture. Sans ballon, il reste écarté pour sanctionner l'aide.",
+    "ailier": "Demande-lui de préparer ses appuis dès que son défenseur quitte le coin pour aider, afin de tirer ou d'attaquer la reprise défensive sur renversement.",
+    "ailier_fort": "Demande-lui de rester écarté et de s'ouvrir vers le porteur si son défenseur aide sur le rouleur. Il est la cible principale du renversement contre l'ice.",
+    "pivot": "Demande-lui d'adapter sa course : rouler au cercle contre un drop, s'arrêter en roulement court à la ligne des lancers francs contre un hedge ou un blitz."
+  },
+  "points_observation": [
+    "Le porteur identifie la couverture avant d'arriver à l'écran.",
+    "Contre le drop, il prend l'espace libre (tir à mi-distance ou floater).",
+    "Contre le hedge ou le blitz, il recule d'un dribble et lève la tête.",
+    "Le rouleur court s'arrête à la ligne des lancers francs pour recevoir.",
+    "Contre l'ice, l'écran est retourné ou la ligne de fond est attaquée tôt.",
+    "Les écarteurs sont prêts à tirer dès que leur défenseur aide."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur fonce en dribble dans le blitz.",
+      "cause": "Il n'a pas identifié la prise à deux ou veut forcer le passage.",
+      "correction_coach": "Fais reculer d'un pas obligatoire contre toute prise à deux, puis passe au rouleur court."
+    },
+    {
+      "erreur": "Le porteur attaque le cercle face à un drop.",
+      "cause": "Il veut finir au contact alors que l'espace à mi-distance est libre.",
+      "correction_coach": "Impose un tir ou un floater avant la zone de contre du grand."
+    },
+    {
+      "erreur": "Le porteur s'enferme contre la touche face à l'ice.",
+      "cause": "Il persiste à vouloir utiliser l'écran refusé.",
+      "correction_coach": "Demande de retourner l'écran, d'attaquer la ligne de fond avant le pivot, ou de renverser."
+    },
+    {
+      "erreur": "Les écarteurs ne sont pas prêts à tirer après l'aide.",
+      "cause": "Ils regardent l'action au lieu d'anticiper la passe.",
+      "correction_coach": "Demande de préparer les appuis dès que le défenseur quitte son joueur."
+    }
+  ],
+  "retenir": [
+    "Drop : le tir à mi-distance ou le floater est ouvert.",
+    "Hedge ou blitz : recule d'un dribble et sers le rouleur.",
+    "Blitz : jamais de dribble dans le piège, joue le 4 contre 3.",
+    "Ice : retourne l'écran, attaque le fond tôt ou renverse."
+  ],
+  "quiz": [
+    {
+      "question": "D5 recule très bas dans la raquette. Quelle réponse du porteur ?",
+      "options": ["Tir à mi-distance ou floater", "Pénétration jusqu'au cercle", "Dribble en arrière", "Passe au pivot dans le piège"],
+      "bonne": 0,
+      "explication": "Le drop ferme le cercle mais ouvre l'espace à mi-distance."
+    },
+    {
+      "question": "Deux défenseurs piègent ton porteur au sommet. Quelle consigne ?",
+      "options": ["Reculer d'un pas et servir le rouleur court", "Dribbler à travers", "Tirer immédiatement", "Reculer de cinq mètres"],
+      "bonne": 0,
+      "explication": "Le blitz laisse un 4 contre 3 derrière : le rouleur court est la solution."
+    },
+    {
+      "question": "Sur l'aile, D1 verrouille l'épaule haute (ice). Que fais-tu ?",
+      "options": ["Retourner l'écran ou attaquer la ligne de fond tôt", "Forcer l'axe central", "Dribbler sur place", "Quitter l'aile"],
+      "bonne": 0,
+      "explication": "L'ice ferme l'axe : on retourne l'écran ou on accepte la ligne de fond avant que le grand ne la ferme."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pertes de balle dans une prise à deux.",
+    "Nombre de tirs à mi-distance ou floaters pris contre un drop.",
+    "Nombre de passes de rouleur court réussies après hedge ou blitz."
+  ],
+  "duree_presentation_min": 10
+}

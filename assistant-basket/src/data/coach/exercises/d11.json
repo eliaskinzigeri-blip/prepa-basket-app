@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d11-e1",
+    "lesson_id": "d11",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Vague à quatre : relance, trois couloirs larges et suiveur",
+    "resume": "Sans défenseur, les joueurs répètent la passe de relance rapide, la course au ras des touches dans les trois couloirs et l'arrivée du suiveur.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise toute la longueur du terrain, avec des plots placés le long des deux touches à hauteur de la ligne médiane et de l'arc pour matérialiser les couloirs larges. Forme quatre colonnes derrière la ligne de fond : deux coureurs aux deux touches, un meneur et un rebondeur dans la raquette. Le rebondeur lance contre la planche, capte et passe au meneur qui prend l'axe, puis suit en deuxième vague. Sur un demi-terrain, fais l'aller vers la ligne médiane et le retour vers le panier. Rotation des rôles à chaque passage.",
+    "deroulement": [
+      {"etape": "Repérage des couloirs", "duree_min": 2, "description": "Montre à allure modérée la cible de relance sur le côté, la course à l'extérieur des plots et la finition en double-pas."},
+      {"etape": "Série avec passe vers l'avant", "duree_min": 3, "description": "Le meneur ne fait que trois dribbles maximum après la relance et envoie la passe vers l'avant sur l'ailier qui finit sans dribble ou un dribble."},
+      {"etape": "Série avec enchaînement suiveur", "duree_min": 3, "description": "L'ailier qui reçoit peut soit finir, soit renverser vers le rebondeur arrivé en deuxième vague au sommet pour un tir ou une passe à l'autre aile."}
+    ],
+    "consignes_coach": [
+      "Rebondeur : sécurise à deux mains, pivote vers le côté et passe en moins de deux secondes !",
+      "Coureurs latéraux : passez à l'extérieur des plots près des touches, jamais au milieu !",
+      "Meneur : tête levée dans l'axe central, cherche la passe vers l'avant avant de dribbler.",
+      "Suiveur : sprinte derrière eux jusqu'à la ligne à trois points pour prolonger l'action."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "9 passes de relance sur 10 partent sans que le rebondeur ne pose un seul dribble.",
+      "Les deux coureurs latéraux contournent bien les plots extérieurs sur toutes les vagues.",
+      "La remontée et le premier tir s'effectuent en moins de 6 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Poser un dribble après le rebond avant de passer au meneur.",
+      "Couper vers l'axe central avant la ligne à trois points.",
+      "S'arrêter en trottinant après la passe de relance au lieu de suivre en deuxième vague."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à trois joueurs (un rebondeur qui fait aussi le suiveur et deux coureurs) en continu aller-retour.",
+      "plus_de_joueurs": "Fais partir une nouvelle vague dès que la précédente franchit la ligne médiane."
+    },
+    "variante_plus_facile": "Supprime la contrainte du nombre de dribbles pour le meneur et fixe le receveur final à l'avance.",
+    "variante_plus_difficile": "Place-toi dans l'axe adverse avec deux bras levés ou un côté fermé pour obliger le meneur à lire de quel côté faire la passe vers l'avant.",
+    "progression": "L'exercice suivant ajoute un puis deux défenseurs en repli pour obliger à exploiter la largeur des couloirs."
+  },
+  {
+    "id": "d11-e2",
+    "lesson_id": "d11",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 en couloirs larges : punir le repli par la passe",
+    "resume": "Trois attaquants lancent une contre-attaque dans les trois couloirs face à deux défenseurs qui se replient dans la raquette.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise la longueur du terrain (ou le grand espace depuis la ligne médiane vers le panier opposé). Place trois attaquants en trois colonnes de départ (un meneur dans l'axe, deux ailiers près des touches) et deux défenseurs déjà placés dans la moitié de terrain opposée. Au signal, les trois attaquants partent en contre-attaque en passant à l'extérieur des plots de touche. Les défenseurs replient pour protéger d'abord la raquette. Les joueurs tournent entre attaque, défense et attente toutes les deux vagues.",
+    "deroulement": [
+      {"etape": "Mise en place et règle de largeur", "duree_min": 2, "description": "Rappelle qu'en restant près des touches jusqu'à l'arc, deux ailiers et un porteur étirent forcément deux défenseurs."},
+      {"etape": "Manche 1 (3c1 puis 3c2)", "duree_min": 4, "description": "Démarre avec un seul défenseur pendant deux minutes pour fixer la passe simple, puis passe à deux défenseurs."},
+      {"etape": "Manche 2 (avec limite de temps)", "duree_min": 4, "description": "L'attaque dispose de 6 secondes maximum après le coup de sifflet pour obtenir un tir ouvert ou un double-pas."}
+    ],
+    "consignes_coach": [
+      "Ailiers : restez collés aux touches jusqu'à la ligne à trois points avant de couper au cercle !",
+      "Porteur dans l'axe : avance vers la ligne des lancers francs pour obliger un défenseur à sortir.",
+      "Si un partenaire est libre devant toi, lâche la passe vers l'avant tout de suite.",
+      "Ne vous arrêtez pas : si la première passe ne marque pas, renversez à l'autre aile !"
+    ],
+    "regles_et_score": "Chaque trio joue 4 attaques. 2 points pour un panier marqué en moins de 6 secondes en respectant les trois couloirs larges (passage extérieur aux plots). 1 point bonus si le panier est marqué après une passe vers l'avant ou un renversement d'une aile à l'autre sans dribble inutile. 0 point si un ailier rentre dans l'axe avant l'arc. La défense marque 2 points par stop réussi.",
+    "criteres_reussite": [
+      "Au moins 75 % des vagues passent bien à l'extérieur des plots sur les deux ailes.",
+      "Les tirs sont pris en moins de 6 secondes avec un réel décalage.",
+      "Aucune passe risquée dans le trafic quand le porteur n'a pas encore fixé le défenseur."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier coupe vers le centre avant l'arc et réduit le 3c2 à un espace facile à défendre.",
+      "Le porteur passe trop tôt avant la ligne médiane sans avoir attiré le défenseur.",
+      "L'ailier à l'opposé s'arrête de courir au lieu d'offrir un renversement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à cinq joueurs en 3c2 en continu avec rotation du défenseur vers l'attaque après chaque vague.",
+      "plus_de_joueurs": "Lance deux vagues successives en aller-retour sur tout le terrain pour limiter les temps d'attente."
+    },
+    "variante_plus_facile": "Les deux défenseurs partent un mètre derrière la ligne à trois points adverse au coup de sifflet.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur qui part en poursuite deux mètres derrière le porteur de balle.",
+    "progression": "L'exercice suivant part d'un vrai tir et d'un rebond défensif pour travailler le déclenchement réel de la relance."
+  },
+  {
+    "id": "d11-e3",
+    "lesson_id": "d11",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c3 sur rebond réel : relance en deux secondes et trois couloirs",
+    "resume": "Après un tir manqué et un rebond défensif, quatre joueurs basculent en contre-attaque contre trois replis retardés.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise tout le terrain avec sept joueurs actifs sur le parquet (quatre en défense autour de la raquette, trois attaquants à l'arc) et les autres en attente derrière la ligne de fond. Tu fais une passe à l'un des trois attaquants qui prend un tir. Les quatre défenseurs verrouillent le rebond, déclenchent la passe de relance côté ouvert et partent en 4 contre 3 vers l'autre panier en trois couloirs plus un suiveur. Les trois tireurs doivent contourner un plot au sommet avant de replier. Rotation toutes les deux actions.",
+    "deroulement": [
+      {"etape": "Mise en place du basculement rebond-relance", "duree_min": 2, "description": "Explique le rôle de chacun dès la prise du rebond : le rebondeur pivote, le meneur s'ouvre sur le côté, deux ailiers sprintent aux touches."},
+      {"etape": "Série avec passe de relance guidée", "duree_min": 5, "description": "Tu comptes à voix haute « Un, deux ! » après le rebond pour exiger une passe de relance immédiate sur le côté."},
+      {"etape": "Série avec suiveur en deuxième vague", "duree_min": 5, "description": "Le rebondeur sprinte jusqu'à la ligne à trois points adverse pour jouer le surnombre à quatre si les trois défenseurs ferment la raquette."}
+    ],
+    "consignes_coach": [
+      "Au moment du tir : écran de retard d'abord, puis criez « Relance ! » dès le rebond capté.",
+      "Extérieurs : ouvrez une cible latérale avant même que le rebondeur retombe au sol.",
+      "Trois couloirs dès le départ : deux près des touches, un dans l'axe central.",
+      "Rebondeur : ne regarde pas ta passe ! Sprinte aussitôt en suiveur dans l'axe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "8 passes de relance sur 10 partent en moins de 2 secondes sans dribble préalable.",
+      "Les trois couloirs sont occupés dès le franchissement de la ligne médiane.",
+      "Le suiveur arrive dans la moitié adverse avant la fin de la septième seconde."
+    ],
+    "erreurs_frequentes": [
+      "Les deux ailiers restent dans la raquette au lieu de sprinter vers les touches après le rebond.",
+      "Le meneur se place derrière le rebondeur ou trop près de lui.",
+      "Le rebondeur s'arrête dans sa moitié de terrain après sa passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à sept joueurs fixes qui inversent les rôles toutes les trois vagues (ou en 3c2 avec six joueurs).",
+      "plus_de_joueurs": "Forme deux blocs de sept joueurs qui alternent à chaque action (un bloc attaque un panier, le second part dans l'autre sens)."
+    },
+    "variante_plus_facile": "Les trois tireurs doivent toucher la ligne de fond sous le panier avant de commencer leur repli.",
+    "variante_plus_difficile": "Supprime le plot de retard pour les trois défenseurs : ils replient dès que le tir part.",
+    "progression": "L'exercice suivant passe à égalité numérique 4c4 avec contraintes de vitesse et de couloirs."
+  },
+  {
+    "id": "d11-e4",
+    "lesson_id": "d11",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 chronométré : franchir l'arc en 5 secondes",
+    "resume": "En 4c4 tout-terrain, l'équipe qui récupère le ballon doit atteindre l'arc adverse en moins de 5 secondes en utilisant les trois couloirs.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise tout le terrain en 4c4 avec une troisième équipe de quatre en attente sur le côté (ou sur trois quarts de terrain depuis la ligne de fond). Chaque séquence part d'un tir volontairement manqué au lancer franc : l'équipe qui défend doit capter le rebond, faire une passe de relance en moins de deux secondes et atteindre la ligne à trois points opposée en moins de cinq secondes via les trois couloirs. Si le panier rapide est fermé, elle enchaîne avec le suiveur. Rotation toutes les deux actions.",
+    "deroulement": [
+      {"etape": "Explication du chrono et des couloirs", "duree_min": 2, "description": "Rappelle la règle : trois couloirs larges jusqu'à l'arc et au moins une passe vers l'avant avant de tirer si possible."},
+      {"etape": "Manche 1 (départ sur rebond)", "duree_min": 5, "description": "Tu comptes à voix haute jusqu'à 5 dès le rebond capté : si la balle franchit l'arc adverse à temps, l'attaque joue sa chance."},
+      {"etape": "Manche 2 (départ sur panier encaissé)", "duree_min": 5, "description": "L'action démarre par un tir réussi adverse : le rebondeur sort vite derrière la ligne de fond pour lancer la remise rapide et les trois couloirs."}
+    ],
+    "consignes_coach": [
+      "La passe va plus vite que le dribble : cherchez le partenaire déjà parti devant !",
+      "Coureurs latéraux : ouvrez la largeur près des touches pour étirer les quatre défenseurs.",
+      "Si la raquette est fermée au bout des 5 secondes, gardez le rythme avec le suiveur.",
+      "Même après un panier encaissé, sortez le ballon vite sans marcher !"
+    ],
+    "regles_et_score": "Chaque attaque a 5 secondes pour faire entrer le ballon dans la zone à trois points adverse, puis 7 secondes au plus pour finir. 2 points pour un panier marqué en transition (ou 3 points derrière l'arc). +1 point bonus si la montée s'est faite avec une passe de relance, une passe vers l'avant et deux coureurs ayant longé les touches. 0 point si la balle n'atteint pas l'arc en 5 secondes. Première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des remontées franchissent l'arc adverse en moins de 5 secondes.",
+      "Les deux couloirs latéraux restent à moins de 2 mètres des touches jusqu'à l'arc.",
+      "Les joueurs enchaînent sans arrêt après un panier encaissé."
+    ],
+    "erreurs_frequentes": [
+      "Remonter le ballon seul en dribble pendant 5 secondes alors que deux partenaires sprintent devant.",
+      "Prendre le temps de s'organiser derrière la ligne de fond après un panier encaissé.",
+      "S'arrêter à l'arc au lieu d'attaquer ou de renverser sur le suiveur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 tout-terrain avec trois couloirs purs (un axe, deux touches).",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre : l'équipe qui défend passe en relance, celle qui vient d'attaquer sort."
+    },
+    "variante_plus_facile": "Accorde 7 secondes pour franchir la ligne à trois points adverse.",
+    "variante_plus_difficile": "Interdis au porteur qui reçoit la passe de relance de faire plus de quatre dribbles avant de passer la balle vers l'avant.",
+    "progression": "L'exercice suivant passe à 5c5 en continu sur les deux paniers avec la deuxième vague complète."
+  },
+  {
+    "id": "d11-e5",
+    "lesson_id": "d11",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 aller-retour : trois couloirs et deuxième vague continue",
+    "resume": "En 5c5 tout-terrain en continu, chaque récupération ou panier encaissé déclenche les trois couloirs et la deuxième vague sans temps mort.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes sur le parquet et d'éventuels remplaçants sur le banc qui entrent toutes les deux minutes. Dès qu'une équipe capte un rebond défensif, intercepte ou encaisse un panier, elle lance immédiatement sa contre-attaque : un porteur dans l'axe, deux ailiers au ras des touches (matérialisées par des plots au milieu de terrain) et deux suiveurs en deuxième vague. Aucune pause en haut de la raquette n'est tolérée si un avantage existe. Manches de 5 minutes avec suivi du chrono.",
+    "deroulement": [
+      {"etape": "Mise en place des repères tout-terrain", "duree_min": 2, "description": "Rappelle le rôle des deux suiveurs en 5c5 : l'un au sommet dans l'axe, l'autre côté opposé au cercle."},
+      {"etape": "Manche 1 (transition de 8 secondes)", "duree_min": 5, "description": "Les équipes enchaînent les allers-retours avec obligation de tirer ou d'engager la deuxième vague dans les 8 premières secondes."},
+      {"etape": "Régulation coach", "duree_min": 2, "description": "Tu montres une séquence où les couloirs se sont écrasés et une autre où la passe vers l'avant a créé un panier facile."},
+      {"etape": "Manche 2 (jeu libre rapide)", "duree_min": 5, "description": "Même format en gardant les plots de touche comme repères visuels obligatoires."}
+    ],
+    "consignes_coach": [
+      "Premier réflexe au changement de possession : relance vite et cours aux touches !",
+      "Passe vers l'avant prioritaire sur le dribble dès qu'un ailier est devant son défenseur.",
+      "Si le double-pas est fermé, trouvez le suiveur au sommet sans arrêter le jeu !",
+      "En repli : protégez le panier puis le porteur, jamais d'abandon après un tir raté."
+    ],
+    "regles_et_score": "Deux manches de 5 minutes. Chaque attaque dispose de 16 secondes au total, dont 7 secondes maximum pour franchir la ligne médiane et entrer à l'arc en trois couloirs. Panier normal : 2 ou 3 points. Bonus de +1 point pour tout panier inscrit en moins de 7 secondes après la récupération ou la remise en jeu avec respect des trois couloirs larges. Malus : -1 point si le rebondeur pose un dribble dans sa raquette avant la passe de relance ou si un coureur coupe à l'intérieur des plots de touche. L'équipe au meilleur score total gagne.",
+    "criteres_reussite": [
+      "Au moins 4 paniers de transition bonifiés sur l'ensemble des deux manches.",
+      "Moins de 2 dribbles inutiles du rebondeur avant la passe de relance.",
+      "Les suiveurs franchissent la ligne médiane en courant sur au moins 80 % des possessions."
+    ],
+    "erreurs_frequentes": [
+      "Les deux coureurs de touche s'arrêtent dès que la défense est repliée au lieu d'aller jusqu'aux coins.",
+      "Oublier la sécurité défensive au moment où la contre-attaque se termine par un tir.",
+      "Baisser l'intensité de course après deux allers-retours."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain avec un seul suiveur derrière les trois couloirs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : l'équipe au repos note les bonus et prend la place de celle qui encaisse."
+    },
+    "variante_plus_facile": "Retire les malus et impose simplement trois joueurs dans trois couloirs distincts à la ligne médiane.",
+    "variante_plus_difficile": "Interdis tout tir si les cinq joueurs offensifs n'ont pas franchi la ligne médiane en moins de 6 secondes (récompense l'effort collectif des suiveurs).",
+    "progression": "Le match à thème final reprend ces repères en situation réelle d'arbitrage et de score."
+  },
+  {
+    "id": "d11-e6",
+    "lesson_id": "d11",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : la contre-attaque paie double",
+    "resume": "Match 5c5 tout-terrain où les passes de relance rapides, la largeur des trois couloirs et les paniers en transition rapportent des points bonus.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les deux minutes. Un joueur remplaçant ou assistant note le thème à côté de toi : temps de passe de relance, respect des couloirs larges près des touches et points bonus. Les deux équipes jouent selon les règles FIBA (8 secondes pour passer la médiane, 24 secondes de possession) et relancent vite même après un panier encaissé. Le match dure deux manches de 5 minutes avec bilan collectif.",
+    "deroulement": [
+      {"etape": "Briefing du thème et du barème", "duree_min": 3, "description": "Rappelle la structure des trois couloirs, le rôle de la deuxième vague et comment marquer des points bonus."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Match de 5 minutes tout-terrain avec suivi en direct des contre-attaques et annonce des bonus."},
+      {"etape": "Bilan intermédiaire coach", "duree_min": 2, "description": "Corrige un point collectif par équipe : vitesse de relance, largeur près des touches ou utilisation des suiveurs."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Deuxième manche de 5 minutes avec maintien du rythme de transition et gestion du score."},
+      {"etape": "Retour collectif final", "duree_min": 3, "description": "Analyse les paniers faciles obtenus en transition par rapport aux attaques arrêtées."}
+    ],
+    "consignes_coach": [
+      "Dès le rebond ou le panier encaissé : relance sur le côté en moins de deux secondes !",
+      "Trois couloirs bien larges : porteur au centre, deux fusées aux touches !",
+      "Cherchez la passe vers l'avant : passez avant de dribbler si un coéquipier est libre.",
+      "Si la première vague est freinée, enchaînez sans pause avec les suiveurs !"
+    ],
+    "regles_et_score": "Deux manches de 5 minutes en règles FIBA (8 secondes en zone arrière, 24 secondes de tir). Panier à 2 points : 2 points ; à 3 points : 3 points. Bonus thème : +1 point supplémentaire pour tout panier inscrit en moins de 7 secondes après le rebond défensif, l'interception ou la remise en jeu, à condition que les deux couloirs latéraux aient été tenus près des touches ; +1 point encore si une passe vers l'avant ou une passe au suiveur a directement amené le tir. Malus : -1 point si les deux ailiers convergent dans le couloir central pendant la remontée. L'équipe avec le plus haut score cumulé gagne.",
+    "criteres_reussite": [
+      "Au moins 60 % des rebonds défensifs déclenchent une passe de relance en moins de 2 secondes.",
+      "Au moins 3 paniers bonifiés en contre-attaque par équipe sur le match.",
+      "Les couloirs latéraux restent larges et lisibles jusqu'à l'arc tout au long des deux manches."
+    ],
+    "erreurs_frequentes": [
+      "Ralentir volontairement le jeu alors que la défense n'est pas replacée.",
+      "Oublier la deuxième vague et rester à quatre sur la ligne médiane.",
+      "Faire des passes vers l'avant forcées dans deux défenseurs au lieu de fixer ou de jouer avec le suiveur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain avec les mêmes règles et un joueur ou assistant qui note les bonus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : deux équipes jouent une manche de 4 minutes pendant que la troisième arbitre, note les bonus et assure la relève."
+    },
+    "variante_plus_facile": "Retire le malus de convergence et accorde le bonus jusqu'à 9 secondes après la récupération.",
+    "variante_plus_difficile": "Exige un repli immédiat : tout panier encaissé en moins de 6 secondes compte double pour récompenser à la fois la transition offensive et le repli défensif.",
+    "progression": "Ce match valide la structure de contre-attaque en trois couloirs et prépare les leçons suivantes sur le surnombre (2c1, 3c2) et le repli défensif."
+  }
+]

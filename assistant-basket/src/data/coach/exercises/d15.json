@@ -1,0 +1,306 @@
+[
+  {
+    "id": "d15-e1",
+    "lesson_id": "d15",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Miroir en pas glissés : suivre les hanches sans croiser",
+    "resume": "Un exercice analytique en binômes pour acquérir la position défensive basse, le regard sur la taille et la poussée latérale sans croiser les appuis.",
+    "duree_min": 8,
+    "effectif": { "min": 6, "ideal": 10, "max": 14 },
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["plots", "ballons"],
+    "organisation": "Sur un demi-terrain, répartis les joueurs en binômes face à face sur trois lignes (ligne de fond, ligne des lancers francs, ligne à trois points) avec un écart d'un mètre cinquante entre chaque paire. Place un plot à droite et un plot à gauche à trois mètres d'intervalle pour délimiter la zone de travail de chaque binôme. Un joueur joue le rôle du guide (avec ballon plus tard), l'autre celui du défenseur. Ils changent de rôle toutes les 20 secondes.",
+    "deroulement": [
+      {
+        "etape": "Posture statique et contrôle du coach",
+        "duree_min": 2,
+        "description": "Les défenseurs s'installent pieds larges, talons décollés, dos droit et hanches basses ; le coach passe vérifier chaque posture et l'écartement."
+      },
+      {
+        "etape": "Miroir latéral sans ballon",
+        "duree_min": 3,
+        "description": "Le guide se déplace à droite et à gauche entre ses deux plots ; le défenseur glisse en miroir mains derrière le dos pour ne pas croiser."
+      },
+      {
+        "etape": "Miroir avec feintes de ballon",
+        "duree_min": 3,
+        "description": "Le guide tient un ballon et multiplie feintes de tête, d'épaules et de départ avant de glisser ; le défenseur fixe la taille et lève une main."
+      }
+    ],
+    "consignes_coach": [
+      "« Talons légèrement décollés, poids sur l'avant des pieds, fesses assises comme sur une chaise ! »",
+      "« Pousse sur le pied opposé pour glisser : vos deux chevilles ne doivent jamais se toucher ! »",
+      "« Ne regarde ni ses yeux ni le ballon : verrouille ton regard sur sa ceinture ! »",
+      "« Tête toujours à la même hauteur, zéro rebond quand tu changes de direction ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Aucun croisement de pieds ni choc de chevilles sur toute la série de 20 secondes.",
+      "Le défenseur garde les genoux fléchis sans se relever lors des changements de direction.",
+      "Le défenseur ne réagit pas aux feintes de tête et de balle quand les hanches du guide ne bougent pas."
+    ],
+    "erreurs_frequentes": [
+      "Se relever dès le deuxième changement de direction par fatigue musculaire.",
+      "Rapprocher les deux pieds en glissant au lieu de garder une base plus large que les épaules.",
+      "Regarder le ballon pendant les feintes du guide et partir du mauvais côté."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, travaille sur une seule ligne de trois binômes pour corriger individuellement chaque joueur.",
+      "plus_de_joueurs": "À 12 à 14 joueurs, utilise toute la largeur du demi-terrain sur deux rangées en quinconce."
+    },
+    "variante_plus_facile": "Réduis la durée des passages à 12 secondes et demande au guide de n'effectuer que deux changements de direction lents.",
+    "variante_plus_difficile": "Demande au défenseur d'annoncer à voix haute « Gauche ! » ou « Droite ! » dès que les hanches du guide bougent, avec une balle tenue à deux mains.",
+    "progression": "Passe à d15-e2 pour appliquer cette posture face à un vrai dribbleur dans un couloir étroit."
+  },
+  {
+    "id": "d15-e2",
+    "lesson_id": "d15",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Duel en couloir : contenir le dribbleur sans faute de main",
+    "resume": "Un duel en 1 contre 1 dans un couloir balisé où le défenseur doit bloquer l'attaquant grâce à ses appuis bas sans jamais utiliser ses mains.",
+    "duree_min": 10,
+    "effectif": { "min": 6, "ideal": 10, "max": 14 },
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Trace deux couloirs latéraux de quatre mètres de large sur le demi-terrain à l'aide de plots posés le long de l'aile jusqu'à la ligne de fond (un couloir à gauche, un à droite). Les joueurs fonctionnent par groupes de trois à sept dans chaque couloir : un attaquant à 6,75 m avec ballon, un défenseur face à lui à distance d'un bras, et les autres en attente derrière la ligne de fond. Après chaque duel, le défenseur passe en attaque et l'attaquant sort.",
+    "deroulement": [
+      {
+        "etape": "Contenir dans le couloir à 3 dribbles max",
+        "duree_min": 4,
+        "description": "L'attaquant a 3 dribbles pour atteindre la ligne de fond ; le défenseur glisse en gardant son buste devant les hanches sans tendre les bras."
+      },
+      {
+        "etape": "Duel avec tir autorisé à l'intérieur",
+        "duree_min": 6,
+        "description": "L'attaquant a 5 secondes et 4 dribbles pour marquer dans le couloir ; le défenseur doit contester le tir verticalement sans faute."
+      }
+    ],
+    "consignes_coach": [
+      "« Reste bas sur l'avant des pieds avant que l'attaquant ne pose son premier dribble ! »",
+      "« Défends avec ton buste et tes jambes : si tu mets la main sur sa hanche, le duel est perdu ! »",
+      "« Une main haute dès qu'il ramasse son dribble, mais ne saute pas sur sa feinte ! »",
+      "« Coupe l'angle intérieur vers le plot central, laisse-le plutôt glisser vers la ligne de touche ! »"
+    ],
+    "regles_et_score": "Le défenseur marque 1 point s'il stoppe le dribbleur avant la ligne des lancers francs ou force un tir manqué sans faute ; +1 point bonus si le porteur met le pied hors du couloir sous pression. L'attaquant marque 2 points s'il marque au cercle ou obtient une faute de main du défenseur. Chaque joueur joue 4 duels en défense puis compte son total ; le plus haut score de chaque couloir gagne.",
+    "criteres_reussite": [
+      "Zéro faute de main commise par les défenseurs sur au moins 80 % des duels.",
+      "Le défenseur contient le premier pas sans se faire déborder dès le premier dribble.",
+      "Les pieds restent écartés et bas du début à la fin du duel."
+    ],
+    "erreurs_frequentes": [
+      "Tendre le bras devant le dribbleur pour chiper la balle et commettre une faute sur le poignet.",
+      "Se relever au moment où l'attaquant accélère en ligne droite.",
+      "Laisser le couloir côté milieu grand ouvert en reculant tout droit."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, utilise un seul couloir de 3 attaquants et 3 défenseurs en rotation continue.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, ouvre deux couloirs simultanés (droite et gauche) sur le demi-terrain pour que personne n'attende plus de 20 secondes."
+    },
+    "variante_plus_facile": "Fais tenir une chasuble dans chaque main du défenseur pour l'empêcher physiquement d'accrocher l'attaquant et le forcer à défendre avec ses jambes.",
+    "variante_plus_difficile": "Autorise l'attaquant à utiliser un pas de recul ou un changement de main libre sans limite de dribbles pendant 6 secondes.",
+    "progression": "Passe à d15-e3 pour enchaîner le positionnement défensif dès la passe sur les trois postes extérieurs."
+  },
+  {
+    "id": "d15-e3",
+    "lesson_id": "d15",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Fermer l'axe central dès la réception sur l'aile et au sommet",
+    "resume": "Une situation sur trois postes extérieurs pour apprendre aux défenseurs à arriver bas dès le vol de balle et à fermer le couloir central.",
+    "duree_min": 12,
+    "effectif": { "min": 6, "ideal": 10, "max": 14 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place trois postes d'attaque : sommet, aile droite et aile gauche, chacun occupé par un attaquant avec un défenseur devant lui. Un plot est posé sur chaque coude de la raquette pour matérialiser la porte centrale à fermer. Les joueurs restants forment deux files d'attente derrière la ligne médiane. La balle circule entre les trois attaquants sur deux passes rapides avant que le receveur désigné attaque son duel pendant que son défenseur ferme l'axe.",
+    "deroulement": [
+      {
+        "etape": "Ajustement pendant la passe et pied intérieur haut",
+        "duree_min": 4,
+        "description": "Sur deux passes entre sommet et ailes, chaque défenseur s'ajuste bas en fermant l'axe central (coude côté ballon)."
+      },
+      {
+        "etape": "Lecture du 1 contre 1 orienté vers la touche",
+        "duree_min": 8,
+        "description": "À la deuxième passe, le receveur joue un 1 contre 1 réel pendant 5 secondes ; les deux autres défenseurs restent bas en soutien."
+      }
+    ],
+    "consignes_coach": [
+      "« Bouge pendant que la balle vole pour arriver déjà bas devant ton joueur, pas après sa réception ! »",
+      "« Sur l'aile, ton pied haut ferme le coude de la raquette : interdit qu'il pénètre au milieu ! »",
+      "« Garde un bras haut si tu es proche, puis glisse sur son premier pas vers la touche ! »",
+      "« Les deux autres défenseurs, restez fléchis en position prête même sans ballon ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le défenseur arrive en position basse équilibrée au moment où le receveur attrape la balle.",
+      "Au moins 8 pénétrations sur 10 sur les ailes sont déviées vers l'extérieur ou stoppées avant le coude.",
+      "Aucune faute de main ou croisement de pieds sur les départs en dribble."
+    ],
+    "erreurs_frequentes": [
+      "Attendre que l'attaquant ait attrapé la balle pour fléchir les genoux.",
+      "Défendre trop carré face à l'aile, laissant la porte du milieu ouverte sur un simple départ croisé.",
+      "Sauter sur une feinte de tir dès l'arrivée devant le receveur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, les deux trios fixes enchaînent 4 séquences avant d'inverser attaque et défense.",
+      "plus_de_joueurs": "À 12 à 14 joueurs, fais tourner les trios à chaque panier ou stop défensif en gardant une rotation continue."
+    },
+    "variante_plus_facile": "Limite les passes à une seule (sommet vers aile droite ou gauche) et interdis les feintes de départ avant le dribble.",
+    "variante_plus_difficile": "Autorise l'attaquant à déclencher son duel sur n'importe quelle passe dès la première réception (y compris au sommet), obligeant les trois défenseurs à être prêts en permanence.",
+    "progression": "Passe à d15-e4 pour transformer cette lecture individuelle en défense collective à 3 contre 3."
+  },
+  {
+    "id": "d15-e4",
+    "lesson_id": "d15",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 : zone centrale interdite au dribble",
+    "resume": "Un jeu réduit à 3 contre 3 où les défenseurs doivent garder leurs postures basses ensemble pour interdire toute pénétration dans l'axe central.",
+    "duree_min": 14,
+    "effectif": { "min": 6, "ideal": 9, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois plots posés dans l'axe central (sommet et deux coudes) pour former une zone interdite au dribble. Oppose deux trios en chasubles : l'attaque cherche à marquer en moins de 12 secondes tandis que la défense doit contenir chaque duel avec ses jambes et orienter le porteur vers les touches. S'il y a plus de 6 joueurs, une troisième équipe attend derrière la ligne médiane et remplace l'équipe battue toutes les deux possessions.",
+    "deroulement": [
+      {
+        "etape": "Protection stricte de l'axe par les trois défenseurs",
+        "duree_min": 5,
+        "description": "Jeu libre sans écrans : chaque défenseur sur porteur coupe le milieu et les deux autres gardent leurs genoux fléchis prêts à aider."
+      },
+      {
+        "etape": "Ajout des coupes et renversements",
+        "duree_min": 9,
+        "description": "Les attaquants peuvent passer et couper ; la défense doit rester basse dans chaque duel et forcer des tirs contestés hors de la raquette."
+      }
+    ],
+    "consignes_coach": [
+      "« Personne ne pose un pied avec la balle entre les trois plots du milieu ! »",
+      "« Même quand tu n'as pas le ballon, garde tes hanches basses : si ton joueur reçoit, tu es déjà prêt ! »",
+      "« Poussez le dribbleur vers la touche avec vos appuis, zéro faute de main ! »",
+      "« Si le porteur lève la tête pour passer, mains hautes pour gêner la ligne de passe ! »"
+    ],
+    "regles_et_score": "Possessions de 12 secondes maximum. L'équipe en défense marque 2 points si elle réalise un stop sans laisser le dribbleur entrer dans la zone des trois plots centraux (ou sans tir dans la raquette), et 1 point sur un simple stop après entrée. Une faute de main sur le porteur donne immédiatement 1 point à l'attaque et remet le chrono à 12 secondes. L'attaque marque 2 points sur panier intérieur, 1 point sur tir extérieur. Première équipe à 10 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des possessions adverses sont repoussées vers les ailes et les coins hors de l'axe.",
+      "Les trois défenseurs maintiennent une posture active et basse sur toute la durée des 12 secondes.",
+      "Moins de 2 fautes de main sifflées sur l'ensemble du jeu réduit."
+    ],
+    "erreurs_frequentes": [
+      "Les défenseurs sans ballon se redressent dès que leur joueur lâche la balle.",
+      "Le défenseur sur porteur cède le milieu sur une simple feinte de départ.",
+      "Tenter des interceptions sur les passes en croisant les appuis et ouvrir toute la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, les deux trios jouent une série de 6 possessions en attaque puis 6 en défense.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, joue en deux demi-terrains simultanés ou en roi du terrain (le trio gagnant reste) à 3 ou 4 équipes."
+    },
+    "variante_plus_facile": "Limite l'attaque à 2 dribbles par réception pour diminuer la vitesse de débordement et faciliter la lecture des hanches.",
+    "variante_plus_difficile": "Autorise les écrans porteurs entre les trois attaquants, obligeant le défenseur à rester bas pour passer au-dessus ou orienter.",
+    "progression": "Passe à d15-e5 pour tester la défense sans faute à 4 contre 4 sur demi-terrain."
+  },
+  {
+    "id": "d15-e5",
+    "lesson_id": "d15",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : défense sans les mains et duel contenu",
+    "resume": "Un jeu réduit à 4 contre 4 sur demi-terrain où toute faute de main pénalise l'équipe, obligeant les quatre défenseurs à tenir tous leurs duels par les jambes.",
+    "duree_min": 15,
+    "effectif": { "min": 8, "ideal": 12, "max": 14 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Sur un demi-terrain, forme deux équipes de quatre joueurs (un meneur, deux ailiers, un poste haut/bas) avec chasubles distinctes, plus une troisième équipe en attente si l'effectif atteint 12 joueurs. L'attaque démarre en haut de la raquette avec un jeu en quatre extérieurs ou trois extérieurs et un intérieur. Les défenseurs jouent tous les duels en position basse, sans jamais commettre de faute de main ; en cas de faute de main, l'attaque obtient immédiatement un point et garde la balle.",
+    "deroulement": [
+      {
+        "etape": "Séquence « mains visibles »",
+        "duree_min": 5,
+        "description": "Défense à 4 contre 4 avec mains toujours visibles devant le buste ou en l'air (interdiction de toucher la taille ou les bras adverses)."
+      },
+      {
+        "etape": "Défi des trois stops consécutifs",
+        "duree_min": 10,
+        "description": "L'équipe en défense doit réussir 3 stops d'affilée (ou 2 stops sans faute) pour passer en attaque et marquer des points."
+      }
+    ],
+    "consignes_coach": [
+      "« Vos mains gênent les tirs et les passes, jamais le corps ni le poignet du dribbleur ! »",
+      "« Fixez la taille, poussez en pas glissés et gardez votre poitrine devant son épaule ! »",
+      "« Si un coéquipier est orienté vers la touche, soyez bas et prêts à fermer la raquette ! »",
+      "« Trois stops propres pour gagner le ballon : zéro cadeau au sifflet ! »"
+    ],
+    "regles_et_score": "Jeu sur demi-terrain avec possessions de 16 secondes. Chaque stop défensif propre (rebond défensif ou perte de balle adverse sans faute) donne 1 point à la défense ; réussir 3 stops consécutifs donne +2 points bonus et inverse les rôles. Tout panier marqué donne 2 points à l'attaque (3 points derrière l'arc). Toute faute de main donne +1 point immédiat à l'attaque et remet le compteur de stops à zéro. Première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "Les défenseurs enchaînent les pas glissés bas sur toute la durée de la possession de 16 secondes.",
+      "Moins de 2 fautes de main sur l'ensemble des 15 minutes.",
+      "L'attaque est repoussée hors de la raquette sur la majorité des duels en un contre un."
+    ],
+    "erreurs_frequentes": [
+      "Mettre une main réflexe sur le dribbleur en fin de possession sous l'effet de la fatigue.",
+      "Se relever sur les aides ou les déplacements sans ballon.",
+      "Sauter vers l'avant pour contester un tir au lieu de rester vertical."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 joueurs, les deux quatuors s'affrontent pendant 3 minutes en défense puis inversent.",
+      "plus_de_joueurs": "À 12 à 14 joueurs, fonctionne à trois quatuors (avec 1 à 2 remplaçants) : le quatuor qui réussit ses stops attaque l'équipe suivante."
+    },
+    "variante_plus_facile": "Ramène l'objectif de changement de statut à 2 stops consécutifs et accorde une faute de tolérance avant la pénalité.",
+    "variante_plus_difficile": "Exige que l'attaque ne puisse marquer que dans la raquette ou sur tir ouvert, et ajoute une pénalité de -1 point si un défenseur croise les pieds sur un duel visible.",
+    "progression": "Passe à d15-e6 pour valider cette discipline défensive en match à thème 5 contre 5."
+  },
+  {
+    "id": "d15-e6",
+    "lesson_id": "d15",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5 contre 5 : le mur bas sans faute",
+    "resume": "Un match à thème en 5 contre 5 où les équipes sont récompensées pour leurs stops défensifs propres, leur posture basse et l'absence de faute de main.",
+    "duree_min": 18,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Organise un match à 5 contre 5 (ou 4 contre 4 si 8-9 joueurs) sur tout le terrain ou en demi-terrain continu si une seule moitié est disponible. Chaque équipe porte des chasubles distinctes et dispose des cinq postes. Le coach arbitre avec une attention stricte sur les contacts des mains sur le dribbleur et sur l'orientation des duels loin de l'axe central. Les rotations s'effectuent toutes les 3 minutes pour conserver une posture défensive basse malgré la fatigue.",
+    "deroulement": [
+      {
+        "etape": "Période 1 : posture basse et zéro faute de main",
+        "duree_min": 6,
+        "description": "Match arbitré très strictement sur les contacts de mains à l'extérieur, valorisant les stops par le placement des jambes."
+      },
+      {
+        "etape": "Période 2 : fermer l'axe et pousser vers les touches",
+        "duree_min": 6,
+        "description": "Bonus accordé sur les stops où le dribbleur adverse est forcé vers les touches ou stoppé loin du cercle."
+      },
+      {
+        "etape": "Période 3 : fin de match haute intensité",
+        "duree_min": 6,
+        "description": "Dernier acte disputé avec conservation du barème à thème et bilan final sur les indicateurs de match."
+      }
+    ],
+    "consignes_coach": [
+      "« Défendez avec vos jambes et votre buste, pas avec vos bras ! »",
+      "« Restez assis sur vos appuis même quand votre joueur passe la balle : soyez prêts avant l'action ! »",
+      "« Fermez l'axe central sur l'aile et forcez chaque porteur à dribbler vers la touche ! »",
+      "« Une belle défense collective vaut autant qu'un panier : cherchez les stops sans faute ! »"
+    ],
+    "regles_et_score": "Règles FIBA officielles. Barème : panier marqué = 2 ou 3 points classiques. En défense, réussir un stop propre (rebond défensif ou 24 secondes ou perte de balle adverse sans avoir concédé de pénétration dans la raquette ni commis de faute) rapporte +1 point défensif immédiat. Toute faute de main commise loin du panier (à plus de 6 mètres) offre 1 point de bonus à l'attaque en plus de la remise en jeu ou des lancers francs en pénalité. L'équipe avec le score total le plus élevé au bout des 18 minutes gagne.",
+    "criteres_reussite": [
+      "Moins de 3 fautes de main extérieures sifflées par équipe sur les 18 minutes.",
+      "Au moins 50 % des possessions adverses sont contenues hors de la raquette grâce aux appuis bas.",
+      "Maintien d'une posture fléchie sur les duels même dans les 6 dernières minutes."
+    ],
+    "erreurs_frequentes": [
+      "Laisser la fatigue relever les joueurs en fin de match et se faire déborder plein axe.",
+      "Multiplier les fautes d'impatience loin du panier quand l'équipe est dans la pénalité.",
+      "Oublier de contester avec la main haute tout en gardant les pieds au sol."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 ou 9 joueurs, joue en 4 contre 4 sur demi-terrain ou tout terrain avec le même barème.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, effectue des rotations fréquentes de 2 joueurs toutes les 2 minutes pour maintenir la qualité physique de la posture basse."
+    },
+    "variante_plus_facile": "N'applique la pénalité de +1 point adverse qu'à partir de la troisième faute de main extérieure par période.",
+    "variante_plus_difficile": "Exige que toute faute de main extérieure envoie immédiatement l'adversaire tirer 1 lancer franc plus conservation de balle.",
+    "progression": "Enchaîne lors de la séance suivante avec d16 (Défendre en homme à homme : le triangle ballon-toi-joueur) pour relier cette posture individuelle au placement collectif sans ballon."
+  }
+]

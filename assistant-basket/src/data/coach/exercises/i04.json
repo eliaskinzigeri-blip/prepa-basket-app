@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i04-e1",
+    "lesson_id": "i04",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Quatre couvertures, quatre réponses",
+    "resume": "Par trois, le porteur apprend la réponse à chaque couverture contre un défenseur du poseur qui l'annonce.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Forme des trios sur quatre ateliers. Dans chaque trio : un porteur avec ballon, un défenseur du poseur, un poseur d'écran. Le défenseur annonce la couverture à voix haute (drop, hedge, ice, blitz) puis la joue sans contact. Le porteur applique la réponse. Rotation des rôles à chaque série de quatre actions, une action par couverture. Plots : un à la ligne des lancers francs pour le rouleur court, un à mi-distance pour le tir.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Révise les quatre noms et les gestes sans ballon."},
+      {"etape": "Drop et hedge", "duree_min": 3, "description": "Le porteur tire à mi-distance sur drop, recule d'un dribble et sert sur hedge."},
+      {"etape": "Ice et blitz", "duree_min": 3, "description": "Le porteur retourne l'écran sur ice, recule et sert le rouleur court sur blitz."},
+      {"etape": "Rotation et bilan", "duree_min": 2, "description": "Chaque trio refait une série complète."}
+    ],
+    "consignes_coach": [
+      "Drop : arrête-toi et tire dans l'espace libre.",
+      "Hedge : recule d'un dribble, lève la tête, sers.",
+      "Ice : retourne l'écran ou pars tôt vers la ligne de fond.",
+      "Blitz : jamais de dribble dans le piège, sers le rouleur court."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "La bonne réponse est appliquée sur 3 couvertures sur 4.",
+      "Le porteur recule d'un dribble sur hedge et blitz.",
+      "Le rouleur court s'arrête à la ligne des lancers francs."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur oublie le recul sur blitz.",
+      "Le tir n'est pas pris sur drop.",
+      "Le rouleur court dépasse la ligne des lancers francs."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en duos avec un plot comme défenseur du poseur.",
+      "plus_de_joueurs": "Ajoute un atelier ou un observateur par trio."
+    },
+    "variante_plus_facile": "Le défenseur annonce et répète la même couverture trois fois.",
+    "variante_plus_difficile": "Le défenseur change de couverture sans l'annoncer.",
+    "progression": "Dans l'exercice suivant, le défenseur du poseur joue en vrai dans un 3c3."
+  },
+  {
+    "id": "i04-e2",
+    "lesson_id": "i04",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 : drop ou hedge, je lis",
+    "resume": "En 3c3, la défense alterne drop et hedge, l'attaque punit chaque couverture.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 3c3 sur un demi-terrain : porteur, poseur, écarteur dans le coin. La défense joue deux couvertures seulement : drop ou hedge, au choix du défenseur du poseur. Quatre possessions puis inversion. Un plot marque la zone à mi-distance pour le tir, un autre la ligne des lancers francs pour le rouleur court. Les joueurs en attente observent et remplacent l'équipe qui perd.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre un drop et un hedge avec la réponse attendue."},
+      {"etape": "Couverture annoncée", "duree_min": 4, "description": "Le défenseur annonce sa couverture avant l'action."},
+      {"etape": "Couverture libre", "duree_min": 4, "description": "Le défenseur choisit sans annoncer."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande à quels indices les porteurs ont réagi."}
+    ],
+    "consignes_coach": [
+      "Drop : tire à mi-distance ou joue le floater.",
+      "Hedge : recule d'un dribble, sers le rouleur.",
+      "Regarde les pieds du grand avant l'écran.",
+      "Écarteur, prépare tes appuis."
+    ],
+    "regles_et_score": "Un panier après réponse correcte (tir sur drop, passe réussie sur hedge) vaut 2 points. Un panier après mauvaise réponse vaut 1 point. Un stop vaut 1 point pour la défense. Première équipe à 8 points.",
+    "criteres_reussite": [
+      "Au moins 6 réponses correctes sur 8.",
+      "Le porteur recule sur chaque hedge.",
+      "Le tir à mi-distance est pris sur chaque drop."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur attaque le cercle contre un drop.",
+      "Le porteur fonce dans le hedge.",
+      "L'écarteur n'est pas prêt."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 sans écarteur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains."
+    },
+    "variante_plus_facile": "Le défenseur répète la même couverture quatre fois.",
+    "variante_plus_difficile": "Ajoute l'ice comme troisième couverture possible.",
+    "progression": "L'exercice suivant se concentre sur la situation du blitz."
+  },
+  {
+    "id": "i04-e3",
+    "lesson_id": "i04",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Blitz : sortir de la trappe, jouer le 4 contre 3",
+    "resume": "En 4c4, la défense piège le porteur et l'attaque doit jouer le 4 contre 3 derrière.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. L'attaque : porteur en haut, poseur, deux écarteurs dans les coins. La défense piège le porteur avec les deux défenseurs concernés (blitz), les deux autres défenseurs gardent les coins. Un plot à la ligne des lancers francs pour le rouleur court. Trois séries de quatre actions, rotation des rôles à chaque série.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre le recul, le rouleur court et la passe vers le coin."},
+      {"etape": "Blitz annoncé", "duree_min": 4, "description": "La défense annonce le blitz avant le contact."},
+      {"etape": "Blitz surprise", "duree_min": 4, "description": "Tu désignes le blitz au dernier moment par un geste."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande ce qui a aidé à sortir du piège."}
+    ],
+    "consignes_coach": [
+      "Recule d'un pas dès que tu vois les deux défenseurs.",
+      "Rouleur court, arrête-toi au lancer franc et montre ta main.",
+      "Écarteurs, soyez prêts à tirer dès la passe.",
+      "Pas de dribble dans le piège."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Aucune perte de balle dans le piège sur 5 actions.",
+      "Le rouleur court reçoit au moins 4 fois sur 5.",
+      "Le 4 contre 3 débouche sur un tir ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur dribble dans le piège.",
+      "Le rouleur plonge au cercle au lieu de s'arrêter.",
+      "La passe est trop haute ou trop lente."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains ou ajoute un observateur."
+    },
+    "variante_plus_facile": "Le blitz est annoncé et mou, sans contact.",
+    "variante_plus_difficile": "Le blitz est actif, avec main sur le ballon sans contact sur le corps.",
+    "progression": "L'exercice suivant mélange les quatre couvertures dans un 4c4."
+  },
+  {
+    "id": "i04-e4",
+    "lesson_id": "i04",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : la défense change de couverture",
+    "resume": "En 4c4, la défense change de couverture à chaque possession et l'attaque doit réagir.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. L'attaque joue chaque possession avec un écran sur le porteur. La défense doit changer de couverture à chaque possession, dans l'ordre drop, hedge, ice, blitz, sans l'annoncer. L'attaque doit lire et répondre. Les équipes inversent après quatre possessions. Les joueurs en attente comptent les réponses correctes et remplacent l'équipe qui perd.",
+    "deroulement": [
+      {"etape": "Rappel", "duree_min": 2, "description": "Révise les quatre réponses."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 6 points."},
+      {"etape": "Ajustement", "duree_min": 2, "description": "Corrige un point précis."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 6 points."}
+    ],
+    "consignes_coach": [
+      "Lis les pieds du défenseur du poseur avant l'écran.",
+      "Contre le blitz, recule et sers le rouleur.",
+      "Contre le drop, tire à mi-distance.",
+      "Écarteurs, parlez : annoncez la couverture."
+    ],
+    "regles_et_score": "Un panier après réponse correcte vaut 2 points. Un panier après mauvaise réponse vaut 1 point. Une perte de balle dans un blitz donne 1 point à la défense. Si l'attaque annonce la bonne couverture avant l'écran, elle gagne 1 point bonus. Première équipe à 6 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 60 % de réponses correctes.",
+      "Moins de deux pertes de balle sur blitz.",
+      "Au moins une annonce correcte par équipe."
+    ],
+    "erreurs_frequentes": [
+      "L'attaque ne lit pas et joue toujours pareil.",
+      "Perte de balle dans la trappe.",
+      "Le rouleur court n'est pas disponible."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre."
+    },
+    "variante_plus_facile": "La défense annonce l'ordre des couvertures avant la manche.",
+    "variante_plus_difficile": "Ordre aléatoire choisi par le défenseur.",
+    "progression": "L'exercice suivant passe en 5c5 avec aide et renversement."
+  },
+  {
+    "id": "i04-e5",
+    "lesson_id": "i04",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : couverture imposée, punition collective",
+    "resume": "En 5c5, la défense joue une couverture imposée et l'attaque doit punir par la passe suivante.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 5c5 sur un demi-terrain. Tu désignes à la défense la couverture à jouer pendant trois possessions, puis tu changes. L'attaque pose un écran sur le porteur et doit répondre correctement. Après une réponse, l'attaque doit enchaîner une passe vers un écarteur libre avant de tirer, sauf tir ouvert immédiat. Les équipes alternent, les autres attendent.",
+    "deroulement": [
+      {"etape": "Placement", "duree_min": 2, "description": "Vérifie les placements et rappelle les quatre réponses."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 8 points."},
+      {"etape": "Correction", "duree_min": 3, "description": "Analyse une action clé avec le groupe."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 8 points."}
+    ],
+    "consignes_coach": [
+      "Identifie la couverture avant l'écran.",
+      "Réponse du porteur, puis une passe à l'écarteur libre.",
+      "Ailiers, restez prêts à tirer ou à attaquer la reprise.",
+      "Pivot, adapte ta course à la couverture."
+    ],
+    "regles_et_score": "Un panier après bonne réponse et passe suivante vaut 3 points. Un panier après bonne réponse seule vaut 2 points. Un tir ouvert immédiat vaut 2 points. Une perte de balle donne 1 point à la défense. Première équipe à 8 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 70 % de bonnes réponses.",
+      "Au moins trois passes d'enchaînement réussies par manche.",
+      "Moins de deux pertes de balle par manche."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur oublie la passe d'enchaînement.",
+      "Les écarteurs ne sont pas prêts.",
+      "Le pivot ne s'adapte pas à la couverture."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec un écarteur de moins.",
+      "plus_de_joueurs": "Utilise trois équipes avec rotation du perdant."
+    },
+    "variante_plus_facile": "La passe d'enchaînement est un bonus, pas une obligation.",
+    "variante_plus_difficile": "La défense change de couverture à chaque possession sur un signal de ta part.",
+    "progression": "Le match à thème applique ces règles dans un jeu complet."
+  },
+  {
+    "id": "i04-e6",
+    "lesson_id": "i04",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : lire et punir la couverture",
+    "resume": "Match 5c5 où chaque couverture adverse correctement punie rapporte des points.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "feuille de score"],
+    "organisation": "Joue un 5c5 sur demi-terrain ou terrain entier. Deux équipes de cinq. Les autres sont arbitres ou observateurs avec une feuille : un note la couverture jouée et la réponse, un autre les pertes de balle. Deux manches de huit minutes. La défense peut choisir sa couverture librement mais doit en jouer au moins deux différentes par manche. Pendant la pause, tu donnes un message à chaque équipe.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le barème."},
+      {"etape": "Manche 1", "duree_min": 8, "description": "Match à thème."},
+      {"etape": "Pause et message", "duree_min": 2, "description": "Un message par équipe."},
+      {"etape": "Manche 2", "duree_min": 8, "description": "Mêmes règles."}
+    ],
+    "consignes_coach": [
+      "Lis les pieds du grand avant l'écran.",
+      "Drop : tire. Hedge ou blitz : recule et sers.",
+      "Ice : retourne l'écran ou pars tôt.",
+      "Écarteurs, soyez prêts à tirer."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier après bonne réponse à la couverture : 2 points. Panier après bonne réponse et passe d'enchaînement : 3 points. Perte de balle dans une prise à deux : 1 point pour l'adversaire. La défense qui joue deux couvertures différentes dans une manche marque 1 point bonus. L'équipe avec le plus de points après deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 50 % des paniers viennent d'une bonne réponse à la couverture.",
+      "Moins de trois pertes de balle par manche.",
+      "Chaque équipe joue au moins deux couvertures différentes."
+    ],
+    "erreurs_frequentes": [
+      "Le match redevient libre sans lecture.",
+      "Les joueurs oublient les réponses.",
+      "La défense ne change pas de couverture."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec le même barème.",
+      "plus_de_joueurs": "Fais un tournoi à trois équipes."
+    },
+    "variante_plus_facile": "Retire la pénalité de perte de balle pendant la première manche.",
+    "variante_plus_difficile": "La défense doit jouer les quatre couvertures dans chaque manche.",
+    "progression": "Prochaine leçon : le changement défensif (switch) et le mismatch."
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "id": "d10",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Le rebond offensif et l'équilibre : qui attaque le cercle, qui sécurise",
+  "resume": "Tu organises l'équipe dès le départ du tir pour attaquer le rebond offensif à deux ou trois sans pousser dans le dos, tout en assurant la sécurité arrière contre la contre-attaque.",
+  "objectif_equipe": "Sur 5c5, dès que le tir quitte la main du tireur, deux à trois joueurs contournent l'écran de retard pour chasser le rebond (notamment côté opposé au tir) pendant qu'un ou deux extérieurs reculent immédiatement en sécurité dans l'axe.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Gagner un rebond offensif est un atout précieux : après un tir ayant touché l'anneau, la règle FIBA remet l'horloge des tirs à 14 secondes et offre une seconde chance près du cercle. Mais pour toi, coach, l'enjeu est l'équilibre de toute l'équipe. Si les cinq joueurs foncent sous l'arceau et perdent le duel, l'adversaire marque un panier facile en contre-attaque. À l'inverse, si personne n'attaque le rebond, tu donnes des possessions gratuites. Tu dois donc organiser une répartition claire dès que le ballon quitte les mains du tireur : deux ou trois joueurs attaquent la raquette, pendant qu'un ou deux joueurs verrouillent l'axe en sécurité arrière."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place tes cinq attaquants en demi-terrain autour d'un tireur (1 au sommet, 2 et 3 sur les ailes, 4 et 5 près des blocs bas ou l'un au coin côté faible). Dès le départ du tir, attribue des missions précises selon la position sur l'action. Le joueur le plus haut dans l'axe recule aussitôt vers le rond central pour couper la première passe de relance, épaulé par le tireur s'il vient de tirer à trois points. Les deux intérieurs et le joueur côté faible attaquent le rebond en contournant l'écran de retard sans pousser dans le dos. Enchaîne immédiatement en transition si la défense capte le rebond."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Au moment où le tir part, quitte le ballon des yeux pendant deux secondes et regarde tes cinq joueurs. Vois-tu immédiatement un ou deux extérieurs reculer face au jeu en sécurité arrière, ou les cinq courent-ils en troupeau sous le cercle ? Observe ensuite la course des rebondeurs offensifs : s'arrêtent-ils à regarder la trajectoire en espérant un rebond chanceux, ou feintent-ils pour contourner l'écran de retard dès le lâcher de balle ? Vérifie aussi qu'aucun joueur ne pousse dans le dos de son défenseur. Enfin, après un rebond capté, observe si le joueur finit proprement ou ressort vite vers un partenaire ouvert."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à ton groupe que le rebond offensif se joue dans la tête au moment exact où la balle quitte la main du tireur. Donne deux règles simples à retenir ensemble : « Trois dedans, deux derrière » ou « Si tu es haut, tu protèges le dos de l'équipe ». Montre concrètement la faute à éviter : pousser un défenseur dans le dos sur son écran de retard donne la balle à l'adversaire, alors qu'une feinte rapide permet de contourner et de sauter librement. Rappelle aussi l'horloge des 14 secondes après contact avec l'anneau : pas besoin de forcer un tir impossible sous trois bras, il reste du temps pour ressortir."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "3 arme un tir sur l'aile gauche. 1 est au sommet, 2 sur l'aile droite côté faible, 4 au bloc bas gauche et 5 au bloc bas droit.",
+      "defense": "D3 conteste le tir, D4 et D5 se retournent pour faire écran de retard, D2 ferme vers la raquette et D1 prépare la relance.",
+      "regard_du_coach": "Dès que le ballon quitte les mains de 3, chaque attaquant lit sa position avant même que le tir touche l'anneau."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 recule aussitôt vers l'axe central en sécurité ; 3 surveille les rebonds longs ou assure le second repli. 4, 5 et 2 attaquent la peinture en contournant leurs défenseurs.",
+      "defense": "D4 et D5 tiennent leur blocage près du cercle, D2 ferme sur 2 pour éviter qu'il plonge côté opposé, D1 appelle la relance.",
+      "regard_du_coach": "1 ne regarde pas le tir en restant planté : il recule face au terrain, prêt à couper la passe de relance."
+    },
+    {
+      "temps": "3",
+      "attaque": "5 feinte à l'intérieur puis contourne D5 côté opposé au tireur et capte le rebond offensif à deux mains ; 2 reste attentif aux rebonds longs à mi-distance.",
+      "defense": "D5 a été pris de vitesse par la feinte de 5 ; D4 et D2 se resserrent sur 5 dans la raquette.",
+      "regard_du_coach": "Aucun contact illégal dans le dos de D5 ; 5 sécurise la balle sous le menton et vérifie s'il est seul ou entouré."
+    },
+    {
+      "temps": "4",
+      "attaque": "Entouré par D4 et D5, 5 ressort proprement la balle vers 2 ouvert sur l'aile droite pour un tir à 14 secondes ; si la défense avait capté le rebond, 1 et 3 bloquaient l'axe.",
+      "defense": "D4 et D5 sont bloqués sous le cercle ; D2 est en retard pour sortir sur 2.",
+      "regard_du_coach": "L'équipe profite des 14 secondes avec lucidité au lieu de forcer sous trois défenseurs, tout en restant protégée derrière."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'assurer presque toujours le premier rôle de sécurité en haut de raquette : reculer dans l'axe dès le départ du tir pour couper la passe de relance, sauf si un rebond long lui tombe devant.",
+    "arriere": "Demande au 2 de lire sa hauteur sur le terrain : s'il est haut ou si le meneur a pénétré sous le panier, il recule en sécurité ; côté faible, il peut chasser les rebonds longs sur les tirs extérieurs.",
+    "ailier": "Demande au 3 de faire le lien entre rebond et sécurité : côté faible, il contourne son défenseur pour attaquer le rebond opposé au tir ; s'il est le plus haut sur l'action, il protège le milieu.",
+    "ailier_fort": "Demande au 4 de charger systématiquement le rebond offensif côté opposé au tireur, en feintant l'écran de retard adverse sans jamais pousser dans le dos.",
+    "pivot": "Demande au 5 de contrôler la zone proche du cercle, de capter la balle à deux mains au point haut puis de finir fort s'il est ouvert ou de ressortir vite sur un shooteur avec les 14 secondes."
+  },
+  "points_observation": [
+    "Au moins un ou deux joueurs extérieurs reculent immédiatement en sécurité dès le lâcher de balle.",
+    "Si le meneur a pénétré sous le cercle, un autre extérieur prend sa place en sécurité sans hésiter.",
+    "Les deux ou trois joueurs qui chargent attaquent tôt au départ du tir et non après le rebond sur l'anneau.",
+    "Les rebondeurs feintent et contournent l'écran de retard sans pousser dans le dos du défenseur.",
+    "Sur un tir lointain, le côté faible reste vigilant sur les rebonds longs.",
+    "Après un rebond offensif capté sous pression, le joueur ressort la balle au lieu de forcer dans trois défenseurs."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les cinq attaquants foncent vers le panier après le tir.",
+      "cause": "Personne ne se sent responsable de l'équilibre défensif arrière.",
+      "correction_coach": "Nomme à voix haute la règle : « Le plus haut et le tireur sécurisent ». Arrête et donne deux points à la défense si aucun attaquant n'est dans l'axe à la chute du ballon."
+    },
+    {
+      "erreur": "Les joueurs s'arrêtent pour regarder si le tir rentre avant de réagir.",
+      "cause": "Ils jugent le résultat du tir au lieu d'anticiper le rebond ou le repli.",
+      "correction_coach": "Crie « Tir ! » dès le lâcher de balle : tous doivent bouger vers l'arceau ou vers le rond central avant que la balle ne touche la planche ou l'anneau."
+    },
+    {
+      "erreur": "Un attaquant pousse le défenseur dans le dos sur son écran de retard.",
+      "cause": "Il court tout droit dans son dos sans faire de feinte ni de pas latéral.",
+      "correction_coach": "Montre le pas de feinte + contournement devant un défenseur immobile et sanctionne chaque poussée par une perte de balle immédiate."
+    },
+    {
+      "erreur": "Après un rebond offensif capté dans le trafic, le joueur force un tir impossible.",
+      "cause": "Il panique sous le cercle et oublie qu'il dispose d'une nouvelle horloge de 14 secondes.",
+      "correction_coach": "Rappelle la règle des 14 secondes et entraîne l'enchaînement rebond offensif suivi d'une passe ressortie directe vers l'arc."
+    }
+  ],
+  "retenir": [
+    "Équilibre obligatoire dès le départ du tir : deux ou trois au rebond, un ou deux en sécurité.",
+    "Le joueur le plus haut sur l'action protège toujours l'axe et coupe la relance.",
+    "Feinte puis contourne l'écran de retard, sans jamais pousser dans le dos.",
+    "Un tir à trois points donne souvent des rebonds longs côté opposé.",
+    "En FIBA, le rebond offensif après contact avec l'anneau remet l'horloge à 14 secondes."
+  ],
+  "quiz": [
+    {
+      "question": "Ton meneur a pénétré jusqu'au panier et rate son double-pas, tandis que l'arrière est resté en haut de la raquette. Qui doit assurer la sécurité arrière ?",
+      "options": [
+        "Le meneur, même s'il est tombé sous le panier",
+        "Le pivot qui était déjà au poste bas",
+        "L'arrière resté en haut de la raquette, car il est le joueur le plus haut sur l'action",
+        "Personne, les cinq attaquants doivent sauter au rebond"
+      ],
+      "bonne": 2,
+      "explication": "L'équilibre s'adapte à la position sur l'action : comme le meneur est profond sous le cercle, l'arrière le plus haut protège immédiatement l'axe."
+    },
+    {
+      "question": "Pendant le match, ton équipe perd souvent la balle pour faute offensive au rebond offensif. Quel point corriges-tu à l'entraînement ?",
+      "options": [
+        "Interdire totalement aux intérieurs d'aller au rebond offensif",
+        "Apprendre à feinter d'un côté puis contourner l'écran de retard sans mettre les mains dans le dos",
+        "Demander de sauter le plus tôt possible avant le tir",
+        "Faire reculer les cinq joueurs en défense après chaque tir"
+      ],
+      "bonne": 1,
+      "explication": "Les fautes au rebond viennent d'une course directe dans le dos du bloqueur : une feinte latérale suivie d'un contournement gagne la position légalement."
+    },
+    {
+      "question": "Selon les règles FIBA, de combien de temps dispose ton équipe après un rebond offensif sur un tir ayant touché l'anneau ?",
+      "options": [
+        "5 secondes",
+        "8 secondes",
+        "14 secondes",
+        "24 secondes complètes"
+      ],
+      "bonne": 2,
+      "explication": "Un rebond offensif après contact avec l'anneau remet l'horloge à 14 secondes, ce qui laisse le temps de ressortir la balle sur un partenaire ouvert si le cercle est fermé."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de contre-attaques faciles encaissées faute de joueur en sécurité arrière après un tir manqué.",
+    "Nombre de rebonds offensifs captés (et fautes évitées) par les joueurs chargés de l'attaque du cercle.",
+    "Qualité des secondes chances : proportion de rebonds offensifs transformés en finition propre ou en passe ressortie dans les 14 secondes."
+  ],
+  "duree_presentation_min": 10
+}

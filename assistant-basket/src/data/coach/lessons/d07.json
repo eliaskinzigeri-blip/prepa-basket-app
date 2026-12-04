@@ -1,0 +1,137 @@
+{
+  "id": "d07",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Lire son défenseur : proche ou loin sur la sortie défensive",
+  "resume": "Tu apprends à toute l'équipe à lire la distance, la vitesse et le pied haut du défenseur dès la réception pour choisir en une demi-seconde entre tir, attaque en ligne droite ou passe.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, après chaque passe vers l'extérieur, le receveur fléchi décide en moins d'une demi-seconde (tir si loin, attaque du pied haut si proche ou lancé, passe si aide), pendant que les quatre partenaires maintiennent l'écartement.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "La plupart des jeunes joueurs décident avant même de toucher la balle s'ils vont dribbler ou tirer. Pour toi, coach, l'objectif est d'inverser ce réflexe dans toute l'équipe : c'est la réaction du défenseur qui dicte le choix en une demi-seconde. Lorsqu'un renversement de balle arrive sur un joueur écarté, son vis-à-vis revient souvent en sortie défensive. Il ne peut jamais protéger à la fois le tir extérieur et l'attaque vers le cercle. Si tes cinq joueurs préparent leurs appuis avant la passe et restent bien écartés, chaque passe crée un avantage : tir immédiat si le défenseur reste loin, débordement sur son pied haut s'il arrive lancé, ou passe si l'aide ferme."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise un demi-terrain avec cinq attaquants placés autour de l'arc : 1 au sommet, 2 et 3 aux ailes, 4 et 5 dans les coins ou l'un au poste bas opposé. Au début, fais circuler la balle d'un côté à l'autre pour provoquer de vraies sorties défensives. Donne aux défenseurs une consigne claire à tour de rôle : rester court dans la raquette, fermer fort en sprint avec un pied haut bien marqué, ou passer à côté hors de contrôle. Demande à chaque receveur d'être fléchi avant l'arrivée du ballon, puis d'agir en moins d'une demi-seconde. Les quatre autres attaquants restent écartés derrière la ligne et s'ajustent dès qu'un partenaire attaque son couloir."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe derrière le sommet pour observer à la fois les pieds des défenseurs et les appuis des receveurs. Vérifie d'abord que le receveur fléchit avant que la passe n'arrive, sinon il perd une demi-seconde à se baisser. Regarde ensuite si sa décision suit vraiment le défenseur : s'il dribble alors que son vis-à-vis est à deux mètres, arrête et montre l'espace de tir. Lorsqu'un défenseur arrive lancé avec un pied avancé, observe si ton joueur attaque bien en ligne droite du côté de ce pied haut, ou s'il dribble dans le buste. Enfin, vérifie que les non-porteurs restent larges et prêts à recevoir si l'aide intervient."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à ton groupe qu'un défenseur qui court vers le ballon ne peut pas freiner et changer de direction en même temps. Utilise une règle simple à répéter ensemble : « Loin, je tire ; lancé, j'attaque son pied haut ; aide, je passe ». Montre concrètement ce qu'est le pied haut en te plaçant devant un joueur : s'il a le pied droit devant, attaquer à sa droite l'oblige à tourner complètement ses hanches. Insiste sur la notion de demi-seconde : hésiter redonne l'équilibre au défenseur. Rappelle enfin aux quatre autres qu'un joueur qui s'écarte fabrique la sortie défensive du porteur : sans espacement, le défenseur est déjà collé et il n'y a rien à lire."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 au sommet renverse la balle vers 2 sur l'aile droite. 3 tient le coin droit, 4 est sur l'aile gauche et 5 dans le coin gauche. Tous restent écartés.",
+      "defense": "D1 contrôle le sommet, D2 quitte sa position d'aide dans la raquette pour sprinter en sortie défensive sur 2. D3, D4 et D5 gardent un œil sur la balle et leurs joueurs.",
+      "regard_du_coach": "2 prépare ses appuis bas avant l'arrivée de la passe et fixe D2 dès que le ballon quitte les mains de 1."
+    },
+    {
+      "temps": "2",
+      "attaque": "Si D2 s'arrête court à plus d'un bras, 2 garde son dribble et déclenche son tir en réception. 3, 4 et 5 préparent le rebond ou le repli.",
+      "defense": "D2 freine trop loin pour contester le tir, bras bas. D3 et D5 restent dans la raquette prêts au rebond défensif.",
+      "regard_du_coach": "Aucun temps d'arrêt ni dribble réflexe : 2 monte au tir en équilibre dans la première demi-seconde."
+    },
+    {
+      "temps": "3",
+      "attaque": "Si D2 arrive lancé pied droit avancé pour fermer le tir, 2 fait une feinte de tir rapide puis attaque en ligne droite du côté de ce pied haut. 3 reste large dans le coin droit.",
+      "defense": "D2 passe à côté hors de contrôle ou doit pivoter ses hanches avec un temps de retard. D3 commence à quitter le coin droit pour fermer l'accès au cercle.",
+      "regard_du_coach": "2 attaque droit vers le cercle en dépassant l'épaule du pied haut, tête levée pour lire D3."
+    },
+    {
+      "temps": "4",
+      "attaque": "D3 ferme la raquette : 2 passe vite à 3 libre dans le coin droit, tandis que 1 et 4 ajustent leurs angles pour une éventuelle passe suivante.",
+      "defense": "D3 est engagé devant 2, D5 et D4 glissent en rotation vers la peinture et le côté faible.",
+      "regard_du_coach": "3 reçoit déjà fléchi et prêt à lire à son tour la sortie défensive de D3 ou D5."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de pousser la balle et d'envoyer des passes nettes vers les ailes pour provoquer de longues sorties défensives, et de lire la pression sur lui en haut de raquette : tirer si le défenseur recule, attaquer le pied avant s'il colle.",
+    "arriere": "Demande au 2 de préparer ses appuis avant chaque passe dans le coin ou sur l'aile, et de punir tout défenseur en retard par un tir immédiat ou une attaque du pied haut sans hésiter.",
+    "ailier": "Demande au 3 d'exploiter les renversements côté faible en lisant la vitesse de retour du défenseur : tir en rythme s'il freine court, débordement ligne de fond ou axe s'il sprinte trop fort.",
+    "ailier_fort": "Demande au 4 de tenir sa largeur à l'arc ou au coude, de garder les yeux sur son défenseur avant la réception et de sanctionner sans dribble si l'adversaire aide dans la raquette.",
+    "pivot": "Demande au 5, lorsqu'il s'écarte à mi-distance ou derrière l'arc, de lire s'il a de l'espace pour tirer ou s'il doit feinter un intérieur qui sort trop vite pour passer à un coupeur."
+  },
+  "points_observation": [
+    "Le receveur fléchit les genoux et oriente ses pieds avant que la passe n'arrive.",
+    "La décision (tir, attaque ou passe) est prise en moins d'une demi-seconde après la réception.",
+    "Face à un défenseur loin ou court, le tir part sans dribble inutile.",
+    "Face à un défenseur proche ou lancé, le porteur attaque le côté du pied haut en ligne droite.",
+    "En cas de sortie incontrôlée, la feinte de tir fait sauter le défenseur et ouvre le couloir.",
+    "Les quatre joueurs sans ballon restent écartés pour étirer la défense et offrir une passe sur l'aide."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le joueur décide avant de recevoir qu'il va dribbler, même quand le défenseur est à trois mètres.",
+      "cause": "Il joue par automatisme sans regarder où se trouve le défenseur pendant le vol de la passe.",
+      "correction_coach": "Demande au receveur d'annoncer « loin ! » ou « proche ! » pendant que la balle est en l'air, avant de la toucher."
+    },
+    {
+      "erreur": "Le joueur hésite plus d'une demi-seconde à la réception avant d'agir.",
+      "cause": "Il attend d'avoir la balle dans les mains pour fléchir et observer son défenseur.",
+      "correction_coach": "Raccourcis le temps d'action avec un chrono mental : compte « un ! » à la réception ; s'il n'a pas tiré ou démarré, balle perdue."
+    },
+    {
+      "erreur": "Le joueur dribble droit dans le buste du défenseur ou du côté où il l'oriente.",
+      "cause": "Il ne repère pas le pied avancé (pied haut) du défenseur au moment de la sortie.",
+      "correction_coach": "Fige l'action à la réception et demande au porteur de pointer du doigt le pied avancé du défenseur avant de partir."
+    },
+    {
+      "erreur": "Les partenaires se rapprochent du receveur ou coupent dans son couloir.",
+      "cause": "Ils ne laissent pas le porteur jouer son avantage et réduisent la distance des aides.",
+      "correction_coach": "Impose aux quatre non-porteurs de garder un pied sur la ligne à trois points tant que le porteur n'a pas passé la ligne des lancers francs."
+    }
+  ],
+  "retenir": [
+    "On prépare ses appuis avant la passe, on lit le défenseur en l'air.",
+    "Défenseur loin ou court : tir en réception immédiat.",
+    "Défenseur proche ou lancé : feinte puis attaque du pied haut en ligne droite.",
+    "Décider en une demi-seconde avant que le défenseur ne se rééquilibre.",
+    "Sans ballon, rester écarté crée les sorties défensives longues."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un renversement vers ton ailier, son défenseur sprinte vers lui avec le pied droit très avancé. Quelle consigne lui donnes-tu ?",
+      "options": [
+        "Prendre le tir à trois points malgré la pression",
+        "Attaquer en ligne droite côté pied droit du défenseur avant qu'il se replace",
+        "Poser deux dribbles en reculant vers le sommet",
+        "Contourner largement par la ligne de touche côté pied gauche"
+      ],
+      "bonne": 1,
+      "explication": "Attaquer le côté du pied avancé (pied haut) oblige le défenseur à pivoter complètement ses hanches et lui fait perdre un temps précieux."
+    },
+    {
+      "question": "Ton équipe hésite souvent une seconde après chaque passe sur l'aile. Quel ajustement de coaching est le plus efficace ?",
+      "options": [
+        "Interdire les tirs à trois points pendant toute la séance",
+        "Demander de dribbler tout de suite pour gagner du terrain",
+        "Travailler le placement bas avant la passe et la lecture dès que le ballon est en l'air",
+        "Rapprocher les quatre autres attaquants pour faciliter les passes courtes"
+      ],
+      "bonne": 2,
+      "explication": "L'hésitation vient d'une préparation tardive : préparer ses appuis et observer le défenseur pendant le trajet de la passe permet d'agir en une demi-seconde."
+    },
+    {
+      "question": "Pourquoi les quatre joueurs sans ballon doivent-ils rester écartés quand un partenaire reçoit sur une sortie défensive ?",
+      "options": [
+        "Pour éviter de fatiguer les intérieurs sous le panier",
+        "Pour allonger le trajet des défenseurs en aide et punir si l'aide ferme le couloir",
+        "Pour empêcher le meneur de pénétrer dans l'axe",
+        "Pour ralentir la circulation de balle entre les ailes"
+      ],
+      "bonne": 1,
+      "explication": "Un bon écartement oblige les défenseurs à couvrir plus de distance en sortie défensive et ouvre des tirs ouverts si une aide vient fermer la pénétration."
+    }
+  ],
+  "indicateurs_match": [
+    "Part des réceptions extérieures déclenchant un tir en rythme ou une attaque directe dans la première demi-seconde, sans hésitation.",
+    "Nombre de sorties défensives adverses punies par un débordement sur le pied haut ou une feinte sur sortie incontrôlée.",
+    "Nombre de dribbles inutiles posés alors que le défenseur était à plus de deux mètres à la réception."
+  ],
+  "duree_presentation_min": 10
+}

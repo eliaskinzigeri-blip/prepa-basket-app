@@ -1,0 +1,457 @@
+/* Prépa Basket — Extension du thème « relief » à tous les écrans (chargée après relief.css). */
+
+/* 1. Hiérarchie des rayons et ombres (hero > carte > ligne > pastille) */
+.pb-glass.hero {
+  border-radius: var(--radius-xl);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 6px 0 rgba(3, 8, 30, 0.66), 0 18px 36px rgba(3, 8, 30, 0.54), 0 4px 10px rgba(3, 8, 30, 0.35);
+}
+.pb-glass:not(.hero):not(.inset) {
+  border-radius: 20px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 0 rgba(3, 8, 30, 0.58), 0 12px 26px rgba(3, 8, 30, 0.45), 0 2px 6px rgba(3, 8, 30, 0.3);
+}
+.pb-glass.inset {
+  border-radius: 15px;
+  background-color: rgba(5, 10, 31, 0.42);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 2px 6px rgba(3, 8, 30, 0.55), 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+.pb-li {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  transition: background-color 0.14s ease, transform 0.1s ease;
+}
+.pb-li + .pb-li { border-top: 1px solid rgba(255, 255, 255, 0.09); }
+.row { gap: 10px; }
+.section { margin: 22px 0 10px; }
+.lbl { font-weight: 700; letter-spacing: 0.08em; color: var(--ink-muted); }
+.pb-num { font-variant-numeric: tabular-nums; }
+
+/* 2. Utilitaires réutilisables : accents colorés */
+.acc-basket { --acc: var(--cat-basket); --acc-rgb: 255, 138, 61; }
+.acc-club { --acc: var(--cat-club); --acc-rgb: 60, 196, 245; }
+.acc-match { --acc: var(--cat-match); --acc-rgb: 255, 201, 74; }
+.acc-success { --acc: var(--success); --acc-rgb: 61, 220, 151; }
+.acc-primary { --acc: var(--primary-bright); --acc-rgb: 122, 168, 255; }
+
+.pb-glass.acc-basket,
+.pb-glass.acc-club,
+.pb-glass.acc-match,
+.pb-glass.acc-success,
+.pb-glass.acc-primary {
+  background-image:
+    radial-gradient(85% 75% at 10% 0%, rgba(var(--acc-rgb), 0.22) 0%, transparent 64%),
+    linear-gradient(180deg, rgba(var(--acc-rgb), 0.11) 0%, rgba(255, 255, 255, 0.02) 48%, rgba(5, 10, 31, 0.12) 100%);
+  border-color: rgba(var(--acc-rgb), 0.36);
+  box-shadow: inset 0 2px 0 rgba(var(--acc-rgb), 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 0 rgba(3, 8, 30, 0.64), 0 14px 28px rgba(var(--acc-rgb), 0.14), 0 6px 14px rgba(3, 8, 30, 0.42);
+}
+
+.pb-glass.hero.acc-basket,
+.pb-glass.hero.acc-club,
+.pb-glass.hero.acc-match,
+.pb-glass.hero.acc-success,
+.pb-glass.hero.acc-primary {
+  background-image:
+    radial-gradient(90% 80% at 88% 0%, rgba(var(--acc-rgb), 0.28) 0%, transparent 62%),
+    linear-gradient(180deg, rgba(var(--acc-rgb), 0.14) 0%, rgba(255, 255, 255, 0.02) 52%, rgba(5, 10, 31, 0.14) 100%);
+  box-shadow: inset 0 2px 0 rgba(var(--acc-rgb), 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 6px 0 rgba(3, 8, 30, 0.68), 0 18px 36px rgba(var(--acc-rgb), 0.18), 0 8px 18px rgba(3, 8, 30, 0.46);
+}
+
+.acc-basket .pb-tile, .acc-club .pb-tile, .acc-match .pb-tile, .acc-success .pb-tile, .acc-primary .pb-tile,
+.acc-basket .pb-bump, .acc-club .pb-bump, .acc-match .pb-bump, .acc-success .pb-bump, .acc-primary .pb-bump {
+  color: var(--acc);
+  border-color: rgba(var(--acc-rgb), 0.42);
+  background-image: linear-gradient(180deg, rgba(var(--acc-rgb), 0.26) 0%, rgba(var(--acc-rgb), 0.09) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 3px 0 rgba(3, 8, 30, 0.65), 0 6px 12px rgba(var(--acc-rgb), 0.18);
+}
+
+.acc-basket.pb-stat .k, .acc-club.pb-stat .k, .acc-match.pb-stat .k, .acc-success.pb-stat .k, .acc-primary.pb-stat .k {
+  color: var(--acc);
+}
+
+.pb-btn.acc-match {
+  border-color: rgba(255, 201, 74, 0.48);
+  background: linear-gradient(180deg, rgba(255, 201, 74, 0.2) 0%, rgba(255, 201, 74, 0.08) 100%), rgba(13, 27, 77, 0.72);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 4px 0 rgba(3, 8, 30, 0.72), 0 8px 16px rgba(255, 201, 74, 0.16);
+}
+
+/* 3. Pastille 3D (.pb-bump), Stat (.pb-stat) et Anneau (.pb-ring) */
+.pb-bump {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.06) 100%), rgba(13, 27, 77, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.34), inset 0 -2px 0 rgba(3, 8, 30, 0.36), 0 3px 0 rgba(3, 8, 30, 0.68), 0 6px 12px rgba(3, 8, 30, 0.32);
+}
+.pb-bump.sm { width: 34px; height: 34px; }
+.pb-bump.lg {
+  width: 78px;
+  height: 78px;
+  border-width: 2px;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.38), inset 0 -3px 0 rgba(3, 8, 30, 0.32), 0 6px 0 rgba(3, 8, 30, 0.65), 0 14px 28px rgba(3, 8, 30, 0.45);
+}
+.pb-bump.acc-primary {
+  background: linear-gradient(180deg, #5b8dff 0%, #2f6bff 100%);
+  border-color: rgba(255, 255, 255, 0.32);
+  color: var(--ink);
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.38), 0 6px 0 #1a3fa8, 0 14px 28px rgba(47, 107, 255, 0.48);
+}
+.pb-bump.acc-success {
+  background: linear-gradient(180deg, #52ebb0 0%, #24b866 100%);
+  border-color: rgba(255, 255, 255, 0.38);
+  color: var(--bg-950);
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.42), 0 6px 0 #157544, 0 14px 28px rgba(61, 220, 151, 0.38);
+}
+.pb-bump.acc-match {
+  background: linear-gradient(180deg, #ffd86b 0%, #f5b324 100%);
+  border-color: rgba(255, 255, 255, 0.44);
+  color: var(--bg-950);
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.46), 0 6px 0 #9e6b00, 0 14px 28px rgba(255, 201, 74, 0.38);
+}
+
+.pb-stat { border-radius: 18px; gap: 6px; font-variant-numeric: tabular-nums; }
+.pb-stat .k { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+.pb-stat .v { font-variant-numeric: tabular-nums; font-weight: 700; text-shadow: 0 1px 2px rgba(5, 10, 31, 0.35); }
+
+/* Anneau de progression piloté par --p (0..100) et --ring */
+.pb-ring {
+  --p: 0;
+  --ring: var(--cat-basket);
+  --ring-size: 68px;
+  --ring-thick: 8px;
+  position: relative;
+  width: var(--ring-size);
+  height: var(--ring-size);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: conic-gradient(from 0deg, var(--ring) calc(var(--p) * 1%), rgba(255, 255, 255, 0.11) 0);
+  box-shadow: inset 0 2px 5px rgba(3, 8, 30, 0.56), 0 4px 12px rgba(3, 8, 30, 0.42);
+}
+.pb-ring::before {
+  content: "";
+  position: absolute;
+  inset: var(--ring-thick);
+  border-radius: 50%;
+  background: linear-gradient(180deg, #0b1640 0%, #060e2b 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 3px 6px rgba(3, 8, 30, 0.72), 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+.pb-ring::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--ring-thick);
+  height: var(--ring-thick);
+  margin-left: calc(var(--ring-thick) / -2);
+  border-radius: 50%;
+  background: var(--ring);
+  opacity: clamp(0, var(--p), 1);
+  transform-origin: 50% calc(var(--ring-size) / 2);
+  transform: rotate(calc(var(--p) * 3.6deg));
+  pointer-events: none;
+}
+.pb-ring > * { position: relative; z-index: 1; }
+.pb-ring.sm { --ring-size: 46px; --ring-thick: 6px; }
+.pb-ring.lg { --ring-size: 148px; --ring-thick: 14px; }
+
+/* 4. Calendrier : blocs pastel arrondis et jour courant surélevé */
+.cal-grid { border-radius: 16px; background: rgba(5, 10, 31, 0.34); box-shadow: inset 0 2px 8px rgba(3, 8, 30, 0.55); }
+.cal-col { border-radius: 10px; background: rgba(255, 255, 255, 0.02); }
+.cal-col.drop-ok { background: rgba(61, 220, 151, 0.14); outline: 2px dashed rgba(61, 220, 151, 0.68); box-shadow: inset 0 0 14px rgba(61, 220, 151, 0.22); }
+.cal-hour { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink-muted); padding-left: 4px; }
+.cal-line { border-top: 1px dashed rgba(255, 255, 255, 0.08); }
+
+.pb-ev {
+  border-radius: 13px;
+  border-width: 1px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 3px 0 rgba(3, 8, 30, 0.45), 0 6px 12px rgba(3, 8, 30, 0.24);
+}
+.pb-ev.c-workout {
+  background: linear-gradient(180deg, rgba(122, 168, 255, 0.38) 0%, rgba(47, 107, 255, 0.24) 100%);
+  border-color: rgba(122, 168, 255, 0.62);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 3px 0 rgba(26, 63, 168, 0.72);
+}
+.pb-ev.c-basket {
+  background: linear-gradient(180deg, rgba(255, 165, 102, 0.36) 0%, rgba(255, 138, 61, 0.22) 100%);
+  border-color: rgba(255, 138, 61, 0.62);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 3px 0 rgba(148, 60, 6, 0.72);
+}
+.pb-ev.c-club {
+  background: linear-gradient(180deg, rgba(115, 216, 255, 0.32) 0%, rgba(60, 196, 245, 0.18) 100%);
+  border-color: rgba(60, 196, 245, 0.56);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 3px 0 rgba(12, 82, 114, 0.72);
+}
+.pb-ev.c-rest {
+  background: linear-gradient(180deg, rgba(140, 156, 198, 0.26) 0%, rgba(100, 115, 156, 0.15) 100%);
+  border-color: rgba(140, 156, 198, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 2px 0 rgba(26, 36, 68, 0.65);
+}
+.pb-ev.match {
+  background: linear-gradient(180deg, #ffe082 0%, #ffc94a 100%);
+  border-color: rgba(255, 255, 255, 0.45);
+  color: var(--bg-950);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 3px 0 #a87600, 0 6px 14px rgba(255, 201, 74, 0.28);
+}
+.pb-ev.class {
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0 6px, rgba(255, 255, 255, 0.03) 6px 12px);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+.cal-ev { border-radius: 10px; }
+.cal-ev.selected { outline: 2px solid var(--ink); outline-offset: 1px; box-shadow: 0 0 0 4px rgba(122, 168, 255, 0.35), 0 6px 14px rgba(3, 8, 30, 0.5); }
+.cal-ev.dragging { opacity: 0.92; box-shadow: 0 12px 24px rgba(3, 8, 30, 0.62); }
+
+.month-grid { gap: 6px; }
+.month-day {
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.04) 100%);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 3px 0 rgba(3, 8, 30, 0.58), 0 6px 12px rgba(3, 8, 30, 0.24);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.month-day:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 1px 0 rgba(3, 8, 30, 0.58); }
+.month-day.today {
+  background: linear-gradient(180deg, rgba(122, 168, 255, 0.44) 0%, rgba(47, 107, 255, 0.28) 100%);
+  border-color: rgba(146, 177, 255, 0.85);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 4px 0 #1a3fa8, 0 8px 18px rgba(47, 107, 255, 0.42);
+  transform: translateY(-2px);
+}
+.month-day.out { box-shadow: none; background: rgba(255, 255, 255, 0.03); }
+
+/* 5. Barre de séance active en relief */
+.wo-bar {
+  top: calc(env(safe-area-inset-top) + 8px);
+  width: min(440px, calc(100% - 24px));
+  min-height: 54px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #5b8dff 0%, #2f6bff 100%);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 5px 0 #1a3fa8, 0 14px 28px rgba(3, 8, 30, 0.54);
+}
+.wo-bar.resting {
+  background: linear-gradient(180deg, #1b2f78 0%, #111f54 100%);
+  border-color: rgba(122, 168, 255, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 5px 0 #070f2e, 0 14px 28px rgba(3, 8, 30, 0.54);
+}
+.wo-bar-fill { background: linear-gradient(90deg, #5b8dff 0%, #7aa8ff 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32); }
+.wo-bar-txt b { text-shadow: 0 1px 1px rgba(5, 10, 31, 0.28); }
+
+/* 6. Barres de progression épaisses et creusées */
+.goal-bar, .navette-bar, .nu-bar, .rw-progress, .pb-heat {
+  position: relative;
+  height: 14px;
+  padding: 2px;
+  border-radius: 999px;
+  background: rgba(5, 10, 31, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  box-shadow: inset 0 2px 5px rgba(3, 8, 30, 0.74), 0 1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+.pb-heat { height: 12px; }
+.goal-bar::before, .navette-bar::before {
+  content: "";
+  display: block;
+  height: 100%;
+  width: calc(clamp(0, var(--p, 0), 1) * 100%);
+  border-radius: 999px;
+  transition: width 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.goal-bar::before {
+  background: linear-gradient(180deg, #65efb4 0%, #3ddc97 58%, #20b370 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.46), 0 0 10px rgba(61, 220, 151, 0.35);
+}
+.navette-bar::before {
+  background: linear-gradient(180deg, #ffa86e 0%, #ff8a3d 58%, #d95d16 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 0 10px rgba(255, 138, 61, 0.35);
+}
+.nu-bar > span, .rw-progress i, .pb-heat > span {
+  border-radius: 999px;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.38), inset 0 -2px 0 rgba(3, 8, 30, 0.2), 0 1px 6px rgba(3, 8, 30, 0.35);
+}
+.rw-progress i { background: linear-gradient(180deg, #86a8ff 0%, #4b7eff 58%, #2f6bff 100%); }
+.pb-steps i { height: 7px; background: rgba(5, 10, 31, 0.56); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: inset 0 1px 3px rgba(3, 8, 30, 0.65); }
+.pb-steps i.on { background: linear-gradient(180deg, #83a6ff 0%, #487cff 100%); border-color: rgba(255, 255, 255, 0.28); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36); }
+.pb-steps i.cur { background: linear-gradient(180deg, #ffa86e 0%, #ff8a3d 100%); border-color: rgba(255, 255, 255, 0.34); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 0 10px rgba(255, 138, 61, 0.45); }
+
+/* 7. Champs creusés et interrupteur en relief */
+.field { gap: 8px; }
+.input {
+  background-color: rgba(5, 10, 31, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 3px 6px rgba(3, 8, 30, 0.68), inset 0 1px 0 rgba(3, 8, 30, 0.42), 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+.input:focus, .input:focus-visible {
+  outline: none;
+  border-color: var(--primary-bright);
+  background-color: rgba(8, 18, 51, 0.72);
+  box-shadow: inset 0 2px 5px rgba(3, 8, 30, 0.62), 0 0 0 3px rgba(122, 168, 255, 0.3), 0 0 16px rgba(47, 107, 255, 0.36);
+}
+.input[aria-invalid="true"] { border-color: var(--danger); box-shadow: inset 0 2px 5px rgba(3, 8, 30, 0.62), 0 0 0 3px rgba(255, 107, 129, 0.24); }
+.input-unit span { font-weight: 600; }
+.num-field .input { height: var(--touch-field); border-radius: 16px; }
+
+.pb-toggle {
+  background: rgba(5, 10, 31, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 2px 5px rgba(3, 8, 30, 0.74), 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+.pb-toggle::after {
+  top: 2px;
+  left: 2px;
+  background: radial-gradient(circle at 34% 28%, #ffffff 0%, #e4eaf9 70%, #b3bddb 100%);
+  box-shadow: inset 0 -2px 3px rgba(5, 10, 31, 0.22), 0 2px 5px rgba(3, 8, 30, 0.65);
+}
+.pb-toggle.on {
+  background: linear-gradient(180deg, #5b8dff 0%, #2f6bff 100%);
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: inset 0 2px 4px rgba(26, 63, 168, 0.45), 0 0 14px rgba(47, 107, 255, 0.48);
+}
+.pb-toggle.on::after { left: 22px; }
+
+/* 8. Notices, Toast, Empty, Check-row, Vignettes, Vidéo */
+.notice {
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.04) 100%);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 3px 0 rgba(3, 8, 30, 0.52), 0 8px 18px rgba(3, 8, 30, 0.32);
+}
+.notice.ok {
+  background: linear-gradient(180deg, rgba(61, 220, 151, 0.18) 0%, rgba(61, 220, 151, 0.07) 100%);
+  border-color: rgba(61, 220, 151, 0.48);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 3px 0 rgba(16, 74, 48, 0.65), 0 8px 18px rgba(61, 220, 151, 0.14);
+}
+.notice.error {
+  background: linear-gradient(180deg, rgba(255, 107, 129, 0.2) 0%, rgba(255, 107, 129, 0.08) 100%);
+  border-color: rgba(255, 107, 129, 0.54);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 3px 0 rgba(96, 22, 34, 0.68), 0 8px 18px rgba(255, 107, 129, 0.16);
+}
+.toast .notice {
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(22, 41, 107, 0.96) 0%, rgba(13, 27, 77, 0.96) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 5px 0 rgba(3, 8, 30, 0.72), 0 16px 34px rgba(3, 8, 30, 0.65);
+}
+.empty {
+  padding: 32px 20px;
+  border-radius: var(--radius-xl);
+  background-image:
+    radial-gradient(75% 65% at 50% 20%, rgba(47, 107, 255, 0.18) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.03) 100%);
+}
+.check-row { gap: 12px; }
+.check-row .dotc { width: 24px; height: 24px; background: rgba(5, 10, 31, 0.55); border: 1px solid rgba(255, 255, 255, 0.2); box-shadow: inset 0 2px 4px rgba(3, 8, 30, 0.6); }
+.check-row.ok .dotc { background: linear-gradient(180deg, #52ebb0 0%, #24b866 100%); border-color: rgba(255, 255, 255, 0.4); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 2px 0 #157544, 0 4px 10px rgba(61, 220, 151, 0.35); }
+.lib-row { gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+.lib-thumb { border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.16); box-shadow: 0 3px 0 rgba(3, 8, 30, 0.58), 0 6px 12px rgba(3, 8, 30, 0.32); }
+.lib-thumb-empty { background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.05) 100%); }
+.ex-video { border-radius: inherit; }
+.ex-video-play { background: linear-gradient(180deg, #ff5454 0%, #d91c1c 100%); border: 2px solid rgba(255, 255, 255, 0.45); box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 5px 0 #7a0909, 0 12px 24px rgba(0, 0, 0, 0.5); }
+.ex-video-credit { border: 1px solid rgba(255, 255, 255, 0.18); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+
+/* 9. Chrono, Minuteurs, Rameur, Caméra, Spinner */
+.chrono-stop {
+  background: linear-gradient(180deg, #ffa366 0%, #ff7a29 100%);
+  color: var(--bg-950);
+  font-weight: 800;
+  border-color: rgba(255, 255, 255, 0.4);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.25);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.44), 0 6px 0 #a34105, 0 14px 28px rgba(255, 138, 61, 0.42);
+}
+.chrono-stop:not(:disabled):active { transform: translateY(5px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 1px 0 #a34105; }
+.countdown { font-variant-numeric: tabular-nums; color: var(--ink); text-shadow: 0 4px 0 rgba(26, 63, 168, 0.75), 0 0 36px rgba(255, 138, 61, 0.55), 0 10px 38px rgba(0, 0, 0, 0.7); }
+.rw-live { gap: 14px; }
+.rw-time b, .rw-pace b { font-variant-numeric: tabular-nums; text-shadow: 0 2px 8px rgba(3, 8, 30, 0.55); }
+.rw-target { border-radius: 18px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 0 rgba(3, 8, 30, 0.58), 0 10px 20px rgba(3, 8, 30, 0.34); }
+.rw-target.ok { background: linear-gradient(180deg, #52ebb0 0%, #3ddc97 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 0 #157544, 0 10px 22px rgba(61, 220, 151, 0.34); }
+.rw-target.low { background: linear-gradient(180deg, rgba(255, 138, 61, 0.2) 0%, rgba(255, 138, 61, 0.08) 100%); border-color: rgba(255, 138, 61, 0.65); color: var(--cat-basket); }
+.rw-target.high { background: linear-gradient(180deg, rgba(255, 107, 129, 0.22) 0%, rgba(255, 107, 129, 0.08) 100%); border-color: rgba(255, 107, 129, 0.65); }
+.rw-res { border-radius: 18px; }
+.scan-shots li { border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.18); box-shadow: 0 4px 0 rgba(3, 8, 30, 0.62), 0 8px 16px rgba(3, 8, 30, 0.35); }
+.scan-qty .input { height: 44px; border-radius: 12px; }
+.pb-target { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 0 0 8px rgba(122, 168, 255, 0.22), 0 0 28px rgba(122, 168, 255, 0.72); }
+.pb-target.hit { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 0 0 8px rgba(61, 220, 151, 0.25), 0 0 28px rgba(61, 220, 151, 0.72); }
+.spinner { border-color: rgba(255, 255, 255, 0.14); border-top-color: var(--primary-bright); box-shadow: 0 0 12px rgba(122, 168, 255, 0.35); }
+.confirm-badge { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3), 0 6px 0 rgba(3, 8, 30, 0.55), 0 14px 32px rgba(61, 220, 151, 0.32); }
+
+/* 10. Animations d'apparition et de remplissage */
+.rv:not(.rv-in):not(.rv-done).pb-stat { transform: translateY(14px) scale(0.97); }
+.rv:not(.rv-in):not(.rv-done).pb-ring { transform: scale(0.78); }
+.rv:not(.rv-in):not(.rv-done).pb-bump { transform: scale(0.45); }
+.rv:not(.rv-in):not(.rv-done).lib-row { transform: translateY(8px); }
+.nu-bar.rv:not(.rv-in):not(.rv-done) > span,
+.goal-bar.rv:not(.rv-in):not(.rv-done)::before,
+.navette-bar.rv:not(.rv-in):not(.rv-done)::before { transform: scaleX(0); transform-origin: left center; }
+
+.rv.rv-in:not(.rv-done).pb-stat { animation: pb-rv-up 0.46s cubic-bezier(0.2, 0.8, 0.2, 1) var(--rv-d, 0ms) both; }
+.rv.rv-in:not(.rv-done).pb-ring { animation: pb-rv-ring 0.54s cubic-bezier(0.2, 0.9, 0.25, 1.15) var(--rv-d, 0ms) both; }
+.rv.rv-in:not(.rv-done).pb-bump { animation: pb-rv-bump 0.5s cubic-bezier(0.2, 0.9, 0.25, 1.3) var(--rv-d, 0ms) both; }
+.rv.rv-in:not(.rv-done).lib-row { animation: pb-rv-fade 0.32s ease-out var(--rv-d, 0ms) both; }
+.rv.rv-in:not(.rv-done).cal-ev,
+.pb-glass .rv.rv-in:not(.rv-done).row,
+.rv.rv-in:not(.rv-done).goal-bar,
+.rv.rv-in:not(.rv-done).nu-bar,
+.rv.rv-in:not(.rv-done).navette-bar,
+.rv.rv-in:not(.rv-done).rw-progress { animation: pb-rv-opacity 0.32s ease-out var(--rv-d, 0ms) both; }
+
+.nu-bar.rv-in > span,
+.goal-bar.rv-in::before,
+.navette-bar.rv-in::before { transform-origin: left center; animation: pb-bar-fill 0.52s cubic-bezier(0.2, 0.8, 0.2, 1) var(--rv-d, 0ms) both; }
+.wo-bar { animation: pb-wobar-in 0.34s cubic-bezier(0.2, 0.85, 0.25, 1) both; }
+
+@keyframes pb-rv-ring { from { opacity: 0; transform: scale(0.78); } to { opacity: 1; transform: scale(1); } }
+@keyframes pb-rv-bump { 0% { opacity: 0; transform: scale(0.45); } 65% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes pb-rv-opacity { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pb-bar-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes pb-wobar-in { from { opacity: 0; transform: translateX(-50%) translateY(16px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+
+/* 11. Respect de prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .wo-bar, .nu-bar.rv-in > span, .goal-bar.rv-in::before, .navette-bar.rv-in::before { animation: none !important; transform: none !important; }
+  .wo-bar { transform: translateX(-50%) !important; }
+  .month-day, .input, .pb-li, .goal-bar::before, .navette-bar::before { transition: none !important; }
+}
+
+
+/* Calendrier : blocs lisibles, bilan de semaine, cartes du jour, mois coloré */
+.cal-ev{display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:9px!important;padding:4px 2px!important;
+  background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,0) 60%),var(--c,#2f6bff)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 2px 0 rgba(3,8,30,.55),0 5px 10px rgba(3,8,30,.35)!important;border:0!important}
+.cal-ev::before{display:none!important}
+.cal-ev.c-workout{--c:var(--cat-workout)}.cal-ev.c-basket{--c:var(--cat-basket)}.cal-ev.c-club{--c:var(--cat-club)}.cal-ev.match{--c:var(--cat-match)}
+.cal-ev .ev-ic{width:14px;height:14px;color:#fff;filter:drop-shadow(0 1px 0 rgba(0,0,0,.35))}
+.cal-ev.match .ev-ic,.cal-ev.match .ev-h{color:var(--bg-950);filter:none}
+.cal-ev .ev-h{font:700 9px/10px var(--font-display);color:#fff;letter-spacing:-.2px}
+.cal-ev:active{transform:translateY(2px)}
+.week-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.week-sum .pb-stat{padding:12px;display:grid;gap:2px}
+.week-sum .v{font-size:26px!important;font-weight:800}
+.week-sum .v small{font-size:13px;opacity:.7;margin-left:2px}
+.week-sum .bar{display:block;height:6px;border-radius:6px;background:rgba(3,8,30,.55);box-shadow:inset 0 1px 2px rgba(0,0,0,.5);overflow:hidden;margin-top:4px}
+.week-sum .bar i{display:block;height:100%;border-radius:6px;background:linear-gradient(180deg,#7ff0bd,var(--success))}
+.day-card .day-time{width:56px!important;height:56px!important;border-radius:16px!important;flex-direction:column;gap:2px;
+  background:linear-gradient(160deg,rgba(255,255,255,.3),rgba(255,255,255,0) 60%),var(--c)!important;color:#fff!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 4px 0 rgba(3,8,30,.55),0 8px 14px rgba(3,8,30,.35)!important}
+.day-card .day-time span{font:800 11px var(--font-display)}
+.day-card h4{font-size:16px}
+.month-day{border-radius:14px!important;box-shadow:0 2px 0 rgba(3,8,30,.5)}
+.month-day.has{background:linear-gradient(rgba(8,14,40,.66),rgba(8,14,40,.66)),var(--c)!important;border-color:var(--c)!important}
+.month-day.today{background:var(--primary)!important;color:#fff;box-shadow:0 4px 0 #1a3fa8,0 8px 16px rgba(47,107,255,.45)!important;transform:translateY(-2px)}
+.month-day .dots i{width:8px;height:8px;box-shadow:0 1px 0 rgba(0,0,0,.4)}
+.cal-grid{margin:20px 0 30px!important;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01))}
+@media (prefers-reduced-motion:reduce){.cal-ev:active{transform:none}}
+
+/* Calendrier : créneaux de fond (cours, club, repos) discrets et plats, les séances restent au premier plan */
+.cal-col > .pb-ev:not(.cal-ev){border:0!important;box-shadow:none!important;border-radius:5px!important;min-height:0}
+.cal-col > .pb-ev.class{background:rgba(255,255,255,.075)!important;left:2px!important;right:2px!important}
+.cal-col > .pb-ev.c-club{background:rgba(60,196,245,.22)!important;box-shadow:inset 2px 0 0 var(--cat-club)!important}
+.cal-col > .pb-ev.c-rest{background:rgba(140,156,198,.14)!important;border-radius:10px!important}
+.cal-col{background:rgba(255,255,255,.025)}
+.cal-hour{transform:translateY(-50%);z-index:1}

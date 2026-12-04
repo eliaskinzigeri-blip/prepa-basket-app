@@ -1,0 +1,258 @@
+[
+  {
+    "id": "d03-e1",
+    "lesson_id": "d03",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Le tour des 5 postes : vivre chaque mission",
+    "resume": "Sans défenseur, cinq joueurs enchaînent une séquence où chacun joue tour à tour meneur, arrière, ailier, ailier fort et pivot.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Place cinq plots sur un demi-terrain : 1 au sommet, 2 à l'aile droite, 3 à l'aile gauche, 4 au coude gauche, 5 au bloc bas droit. Cinq joueurs se placent sur les cinq postes avec un ballon en 1 ; les autres attendent derrière la ligne médiane. L'équipe réalise le circuit : 1 passe à 2, 4 s'écarte dans le coin gauche, 2 passe à 5 au bloc bas puis descend au coin droit, 3 coupe au cercle puis 5 ressort sur 2 pour le tir. Après l'action, chacun décale d'un numéro (1 va en 2, jusqu'à 5 qui sort et laisse un entrant en 1).",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Présente chaque plot et fais annoncer à voix haute le rôle de chaque poste par le joueur qui s'y trouve."},
+      {"etape": "Séquence lente guidée", "duree_min": 4, "description": "Fais tourner les joueurs une fois par poste au ralenti pour caler l'écartement de 4, la passe à 5 et la coupe de 3."},
+      {"etape": "Enchaînement à rythme réel", "duree_min": 4, "description": "Enchaîne les passages en continu avec changement de côté droit-gauche à mi-temps, sans oublier le rebond après le tir."}
+    ],
+    "consignes_coach": [
+      "Annonce ton poste à voix haute en prenant ta place : « 1 meneur ! », « 5 pivot ! ».",
+      "4, dès que la balle va à l'aile, écarte-toi dans le coin opposé pour ouvrir la raquette.",
+      "2, après ta passe au pivot, libère l'aile vers le coin et prépare tes mains au tir.",
+      "5, montre deux mains en cible au bloc bas puis ressort la passe devant toi."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Chaque joueur réalise au moins un passage à chacun des cinq postes.",
+      "Sur 6 séquences, au moins 5 respectent l'ordre : écartement du 4, passe au 5, libération du 2.",
+      "Les passes vers le poste bas et la ressortie arrivent à hauteur de poitrine sans rebond bloqué."
+    ],
+    "erreurs_frequentes": [
+      "Le 4 reste au coude gauche et bloque l'espace au lieu de s'écarter dans le coin.",
+      "Le 2 reste planté sur l'aile après avoir servi le pivot au poste bas.",
+      "Le 5 tourne le dos sans regarder la ressortie vers le coin."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec cinq joueurs fixes qui tournent sur eux-mêmes à chaque action sans file d'attente.",
+      "plus_de_joueurs": "Dédouble l'atelier sur le second demi-terrain pour que tout le monde passe sans attente."
+    },
+    "variante_plus_facile": "Supprime la coupe du 3 au cercle pour se concentrer uniquement sur la liaison 1-2-4-5.",
+    "variante_plus_difficile": "Inverse aléatoirement le côté de départ (2 à gauche, 5 à gauche) pour obliger les joueurs à lire la symétrie.",
+    "progression": "L'exercice suivant réduit à trois contre deux pour lire réellement la défense sur la liaison extérieur-intérieur."
+  },
+  {
+    "id": "d03-e2",
+    "lesson_id": "d03",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2 extérieur-intérieur : fixer le pivot et libérer",
+    "resume": "Meneur, arrière et pivot attaquent deux défenseurs pour apprendre quand servir l'intérieur et quand ressortir au tir.",
+    "duree_min": 10,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit. Place trois attaquants : 1 au sommet, 2 sur l'aile droite, 5 au bloc bas droit. Deux défenseurs démarrent sur 2 et sur 5 (D2 et D5). Les autres joueurs forment des trios en attente au milieu de terrain. 1 lance l'action en passant à 2 : l'attaque doit soit servir 5 au poste bas, soit attaquer l'espace si D2 aide trop bas. Après la passe au 5, 2 descend au coin et 1 se décale en soutien. Les deux défenseurs restent deux actions puis sortent.",
+    "deroulement": [
+      {"etape": "Mise en place et lecture", "duree_min": 2, "description": "Montre comment 5 scelle D5 au bloc bas et où 2 se replace au coin après la passe."},
+      {"etape": "Série passe au pivot obligatoire", "duree_min": 4, "description": "2 doit servir 5 puis libérer l'aile ; 5 finit face à D5 ou ressort à 2 ou 1 si D2 vient aider."},
+      {"etape": "Série lecture libre", "duree_min": 4, "description": "D2 peut refuser la passe intérieure ou venir aider : 2 et 5 lisent pour marquer en moins de 8 secondes."}
+    ],
+    "consignes_coach": [
+      "5, bloque ton défenseur dans ton dos et demande la balle à deux mains côté ligne de fond.",
+      "2, dès que tu passes à 5, descends dans le coin ou coupe si D2 te tourne le dos.",
+      "1, reste au sommet à hauteur de passe pour offrir une sortie et assurer le repli.",
+      "Défenseurs : communiquez pour venir aider sur le pivot puis ressortir vite sur le tireur."
+    ],
+    "regles_et_score": "Chaque trio joue 4 possessions de 10 secondes maximum. 2 points pour un panier marqué au poste bas par le 5 ; 3 points pour un tir réussi après une passe de ressortie du 5 vers le 2 ou le 1 ; 1 point pour une coupe décisive ; 0 point si 2 reste immobile à l'aile après sa passe au pivot. Le trio avec le meilleur total sur deux rotations gagne.",
+    "criteres_reussite": [
+      "Dans 3 actions sur 4, la balle touche le pivot ou crée un tir ouvert grâce à son ancrage.",
+      "Le passeur extérieur libère l'aile à chaque passe intérieure.",
+      "Le pivot ressort la balle dès que les deux défenseurs se resserrent sur lui."
+    ],
+    "erreurs_frequentes": [
+      "Le 2 envoie une passe lobée trop lente que D2 ou D5 intercepte.",
+      "Le 5 force un tir difficile contre deux défenseurs au lieu de ressortir vers 2.",
+      "Le 1 reste immobile loin de l'action et n'offre pas d'angle de sécurité."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise les cinq joueurs en continu en faisant tourner D2 et D5 avec deux des attaquants après chaque action.",
+      "plus_de_joueurs": "Ouvre un second atelier côté gauche sur l'autre panier avec des trios en parallèle."
+    },
+    "variante_plus_facile": "D2 n'a le droit d'aider sur le pivot qu'après que le pivot a posé un dribble.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur D1 au sommet qui presse le meneur dès l'entrée de balle.",
+    "progression": "L'exercice suivant intègre l'ailier et le jeu du pivot écarté pour lire la raquette ouverte ou fermée."
+  },
+  {
+    "id": "d03-e3",
+    "lesson_id": "d03",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c3 : pivot dedans ou pivot écarté (stretch)",
+    "resume": "Quatre attaquants contre trois défenseurs adaptent leurs déplacements selon que l'intérieur ancre la raquette ou s'écarte derrière l'arc.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 11, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec quatre attaquants (1 au sommet, 2 à droite, 3 à gauche, 5 intérieur) face à trois défenseurs. Un groupe en attente patiente derrière la ligne de fond. Juste avant la passe d'entrée, tu cries « Dedans ! » ou « Dehors ! ». Sur « Dedans ! », 5 s'ancre au bloc bas et les extérieurs écartent la défense pour le servir. Sur « Dehors ! », 5 s'écarte dans un coin derrière l'arc et les extérieurs doivent attaquer la raquette vidée par une coupe ou un dribble. Rotation toutes les 2 actions.",
+    "deroulement": [
+      {"etape": "Présentation des deux signaux", "duree_min": 2, "description": "Explique les réponses attendues sur « Dedans ! » (écartement et jeu intérieur) et sur « Dehors ! » (raquette libre pour couper)."},
+      {"etape": "Série avec annonce avant l'action", "duree_min": 5, "description": "Tu annonces le choix avant le début de la possession pour laisser l'équipe organiser ses quatre zones."},
+      {"etape": "Série avec changement en cours d'action", "duree_min": 5, "description": "5 commence dedans et sort en cours d'action à ton signal ; les extérieurs doivent aussitôt attaquer la peinture."}
+    ],
+    "consignes_coach": [
+      "Quand 5 sort dans le coin, la raquette devient libre : 3 ou 2, coupe tout de suite au cercle.",
+      "Quand 5 reste au bloc bas, tenez vos distances derrière l'arc pour empêcher D5 de recevoir de l'aide.",
+      "1, dirige tes partenaires à la voix : « Raquette vide, coupe ! ».",
+      "Défenseurs : ajustez votre aide selon la position de l'intérieur."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur « Dehors ! », au moins une coupe au cercle ou une pénétration est déclenchée dans les 3 secondes.",
+      "Sur « Dedans ! », aucun extérieur ne stationne dans la raquette.",
+      "Sur 8 situations, au moins 6 produisent un tir ouvert près du cercle ou derrière l'arc."
+    ],
+    "erreurs_frequentes": [
+      "Quand 5 s'écarte, les extérieurs restent figés derrière l'arc sans attaquer la raquette.",
+      "Un extérieur coupe dans le coin déjà occupé par 5.",
+      "Le 1 garde la balle trop longtemps sans lire le changement de place de 5."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 (1, 3 et 5) en alternant les deux signaux « Dedans ! » et « Dehors ! ».",
+      "plus_de_joueurs": "Fais tourner deux équipes de quatre attaquants et un groupe de trois défenseurs, ou utilise les deux paniers."
+    },
+    "variante_plus_facile": "Annonce uniquement « Dehors ! » sur une série puis « Dedans ! » sur la suivante sans alterner à chaque action.",
+    "variante_plus_difficile": "Laisse 5 choisir librement d'ancrer ou de s'écarter sans signal vocal pour forcer les extérieurs à observer son placement.",
+    "progression": "L'exercice suivant retire les postes prédéfinis en 4c4 : les joueurs doivent eux-mêmes prendre la fonction libre."
+  },
+  {
+    "id": "d03-e4",
+    "lesson_id": "d03",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 sans numéro fixe : prends la place qui manque",
+    "resume": "Quatre attaquants entrent dans le jeu dans le désordre et doivent s'organiser en 3 secondes pour remplir les fonctions manquantes.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec une équipe en attente derrière la ligne de fond. Au coup de sifflet, les quatre attaquants courent depuis la ligne de fond, contournent un plot au milieu de terrain et reçoivent la balle sur le joueur le plus proche. Sans numéro prédéfini, ils doivent en 3 secondes occuper quatre fonctions distinctes : un porteur au sommet, deux extérieurs écartés à droite et à gauche, et un intérieur (au bloc bas ou au coude). Après chaque action, la défense passe en attaque.",
+    "deroulement": [
+      {"etape": "Règle d'entrée", "duree_min": 2, "description": "Explique comment se répartir les quatre fonctions dès le retour du plot sans se marcher sur les pieds."},
+      {"etape": "Manche 1 : organisation libre", "duree_min": 5, "description": "Les équipes jouent 16 secondes par possession après leur mise en place de 3 secondes."},
+      {"etape": "Manche 2 : pression sur le porteur", "duree_min": 5, "description": "Un défenseur presse fort le joueur au sommet : un extérieur doit venir le relayer sans laisser le haut vide."}
+    ],
+    "consignes_coach": [
+      "Ne cherche pas ton poste habituel : regarde où vont tes trois partenaires et prends l'espace libre.",
+      "Parlez dès le contournement du plot : « J'ai le sommet ! », « Je vais dedans ! ».",
+      "Si le porteur est pressé, un coéquipier monte offrir une passe de relais.",
+      "Ne laissez jamais deux joueurs sur la même aile."
+    ],
+    "regles_et_score": "Chaque panier vaut 2 points (3 points derrière l'arc). Bonus de +1 point si les quatre joueurs occupent quatre zones distinctes en moins de 3 secondes et communiquent à voix haute ; bonus de +1 point si le panier implique à la fois un jeu extérieur et un écran ou un relais intérieur. Pénalité de -1 point et perte de balle si deux joueurs restent dans la même zone plus de 2 secondes. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Les quatre fonctions sont occupées en moins de 3 secondes sur au moins 75 % des possessions.",
+      "Moins de 2 regroupements dans une même zone par manche.",
+      "Au moins 3 actions avec relais au sommet ou écran posé par un joueur habituellement extérieur."
+    ],
+    "erreurs_frequentes": [
+      "Deux meneurs habituels montent tous les deux au sommet et s'étouffent.",
+      "Aucun joueur ne prend la fonction intérieure et personne ne pose d'écran.",
+      "Les joueurs restent silencieux pendant la transition vers le demi-terrain."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec trois fonctions obligatoires : sommet, une aile et un intérieur ou coin opposé.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre sur le demi-terrain : l'équipe gagnante reste."
+    },
+    "variante_plus_facile": "Accorde 5 secondes pour se placer avant que la défense ne puisse presser.",
+    "variante_plus_difficile": "Impose un changement de fonction à mi-possession : dès que la balle passe dans un coin, l'intérieur sort et un extérieur coupe.",
+    "progression": "L'exercice suivant réunit les cinq postes complets en 5c5 avec rotation systématique des rôles."
+  },
+  {
+    "id": "d03-e5",
+    "lesson_id": "d03",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 rotation des postes : tout le monde passe partout",
+    "resume": "En 5c5 sur demi-terrain, les cinq joueurs échangent leur numéro de poste à chaque séquence pour maîtriser chaque responsabilité collective.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5. Dans chaque équipe, attribue aux joueurs les dossards ou numéros 1 à 5 au départ. L'équipe attaque en 4 extérieurs et 1 intérieur (ou 5 extérieurs si le 4 s'écarte). Toutes les 2 possessions (ou à chaque rotation de remplaçants), tout le monde décale d'un poste : le 1 passe 2, le 2 passe 3, jusqu'au 5 qui devient 1. Tu notes les points sur le bord du terrain et tu vérifies que chaque joueur respecte le rôle de son nouveau poste.",
+    "deroulement": [
+      {"etape": "Rappel des 5 missions", "duree_min": 2, "description": "Fais résumer en une phrase par poste ce que le joueur doit faire quand il porte ce numéro."},
+      {"etape": "Série 1 (postes 1 et 2)", "duree_min": 4, "description": "Les équipes jouent deux séquences avant de décaler d'un poste à ton coup de sifflet."},
+      {"etape": "Série 2 (postes 3, 4 et 5)", "duree_min": 6, "description": "Enchaîne les rotations pour que chacun vive le rôle d'ailier, d'ailier fort et de pivot en jeu réel."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande aux joueurs quel poste a été le plus difficile à lire et pourquoi."}
+    ],
+    "consignes_coach": [
+      "Même si tu es grand et que tu joues 1 sur cette manche, annonce le jeu et organise l'équipe.",
+      "Même si tu es petit et que tu joues 5, va poser l'écran, tiens le poste bas et bataille au rebond.",
+      "4, regarde où est 5 pour choisir entre le coude opposé et le coin.",
+      "Communiquez les aides défensives quel que soit votre numéro."
+    ],
+    "regles_et_score": "Chaque panier vaut 2 points (3 points derrière l'arc). Bonus de +1 point si l'action aboutit par la mission du poste (passe décisive du 1 sur coupe du 3, tir ouvert du 2 en coin, écran ou rebond offensif du 4 ou 5 suivi d'un panier). Perte de balle ou -1 point si deux intérieurs restent dans la raquette ensemble ou si personne ne vient relayer le 1 sous pression. L'équipe en tête après les 5 rotations gagne.",
+    "criteres_reussite": [
+      "Aucun joueur ne refuse de tenir les responsabilités du poste attribué.",
+      "Moins de 2 encombrements dans la raquette sur l'ensemble des manches.",
+      "Chaque équipe crée au moins 2 paniers par manche grâce au jeu combiné extérieur-intérieur."
+    ],
+    "erreurs_frequentes": [
+      "Un joueur habituellement intérieur oublie de remonter au sommet quand il devient 1.",
+      "Un extérieur devenu 5 évite le contact et fuit la raquette au moment du rebond.",
+      "Le 4 et le 5 se retrouvent du même côté du panier et bloquent les coupes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les rôles 1, 2, 3 et 5 et la même rotation toutes les deux possessions.",
+      "plus_de_joueurs": "Intègre les remplaçants directement dans la boucle de rotation : le sortant laisse sa place au 1 et les autres décalent."
+    },
+    "variante_plus_facile": "Ne fais tourner les postes qu'une seule fois à mi-séance pour laisser le temps de s'adapter.",
+    "variante_plus_difficile": "Impose un switch de rôle en direct sur une contre-attaque : le premier dans la raquette joue 5, le dernier arrivé reste en sécurité 1.",
+    "progression": "Le dernier exercice place cette intelligence de rôle dans un match à thème complet."
+  },
+  {
+    "id": "d03-e6",
+    "lesson_id": "d03",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : l'équilibre des 5 fonctions",
+    "resume": "Match 5c5 tout-terrain où la complémentarité entre porteurs, tireurs, coupeurs et intérieurs rapporte des points bonus.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise le terrain entier en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui entrent toutes les 2 minutes. Les défenses pressent sur la remontée de balle puis se placent en individuel demi-terrain. Chaque joueur doit identifier à voix haute sa fonction sur l'action quand les remplaçants entrent. Un joueur sur le banc tient le score et note les bonus accordés par toi sur les actions collectives réussies.",
+    "deroulement": [
+      {"etape": "Briefing d'avant-match", "duree_min": 3, "description": "Rappelle les trois attentes clés : relais sur presse, un seul intérieur dans la raquette, et exploitation de l'espace si un grand s'écarte."},
+      {"etape": "Première mi-temps", "duree_min": 6, "description": "Jeu continu avec annonce immédiate des bonus de complémentarité."},
+      {"etape": "Temps mort coach", "duree_min": 2, "description": "Point rapide sur les ajustements observés après les remplacements."},
+      {"etape": "Deuxième mi-temps", "duree_min": 5, "description": "Match avec pression tout-terrain renforcée pour tester le relais du 2 et la polyvalence."},
+      {"etape": "Débriefing", "duree_min": 2, "description": "Annonce le score final et cite deux exemples concrets de bonne adaptation de rôle."}
+    ],
+    "consignes_coach": [
+      "Quand on presse le 1, 2 ou 3 vient tout de suite offrir un relais court.",
+      "Un seul joueur ancré près du cercle, l'autre intérieur écarte ou coupe.",
+      "Si deux joueurs du même profil entrent ensemble, ajustez vos zones immédiatement.",
+      "Sécurité arrière sur chaque tir extérieur : 1 ou 2 recule couper la relance."
+    ],
+    "regles_et_score": "Match en deux mi-temps avec règles de match classiques et horloge de 24 secondes. Panier à 2 points = 2 points, à 3 points = 3 points, faute sur tir = 2 points. Bonus thème : +1 point pour un panier marqué après passe au poste bas suivie d'une coupe ou d'une ressortie vers un tireur ouvert ; +1 point pour une passe de relais réussie contre la presse suivie d'une attaque organisée ; +1 point pour une coupe dans la raquette libérée par un pivot écarté. Malus : -1 point si deux intérieurs restent bloqués ensemble dans la raquette ou si la sécurité arrière est oubliée sur un tir extérieur.",
+    "criteres_reussite": [
+      "Moins de 2 pertes de balle sur la remontée de balle face à la presse grâce aux relais.",
+      "Au moins 4 actions bonus validées par complémentarité extérieur-intérieur.",
+      "Équilibre défensif respecté après au moins 80 % des tirs extérieurs."
+    ],
+    "erreurs_frequentes": [
+      "Sous pression tout-terrain, les extérieurs se cachent au lieu d'aider le meneur.",
+      "Les joueurs entrés en cours de match gardent leurs zones habituelles et se doublonnent.",
+      "Personne ne recule en sécurité lorsque les cinq joueurs cherchent à marquer.",
+      "Le pivot garde la balle tête baissée au lieu de lire la ressortie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain ou demi-terrain avec les mêmes bonus et un arbitre assistant.",
+      "plus_de_joueurs": "Organise trois équipes de cinq en rotations de 4 minutes, la troisième équipe tenant le score et observant les fonctions."
+    },
+    "variante_plus_facile": "Supprime la presse tout-terrain pour laisser la mise en place des cinq postes s'installer calmement.",
+    "variante_plus_difficile": "Interdis au meneur de départ de passer la ligne médiane en dribble : il doit obligatoirement utiliser un relais extérieur.",
+    "progression": "Une fois les postes compris, l'équipe est prête à travailler ensemble la qualité et la sélection des tirs."
+  }
+]

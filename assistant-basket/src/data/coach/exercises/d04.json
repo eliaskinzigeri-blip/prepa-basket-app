@@ -1,0 +1,258 @@
+[
+  {
+    "id": "d04-e1",
+    "lesson_id": "d04",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Feu vert ou passe : lire la contestation avant de tirer",
+    "resume": "Les joueurs enchaînent des réceptions face à un défenseur placé plus ou moins près pour décider entre tir en réception et passe supplémentaire.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place un passeur au sommet, un receveur sur l'aile droite, un partenaire fixe dans le coin droit et un défenseur dans la raquette devant l'aile. Les autres joueurs attendent en file au sommet. Dès que la balle part du sommet vers l'aile, le défenseur soit s'arrête à 2 mètres (bras bas), soit sprinte devant le receveur main levée. Le receveur doit crier « Ouvert ! » et tirer en équilibre, ou « Contesté ! » et faire la passe dans le coin. Rotation : sommet va à l'aile, aile au coin, coin en défense, défenseur en file.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Rappelle la règle des quatre feux verts et montre un tir ouvert équilibré puis un refus de tir contesté suivi d'une passe au coin."},
+      {"etape": "Série avec annonce du coach", "duree_min": 3, "description": "Tu fais signe au défenseur de rester loin ou de sortir fort ; le receveur identifie et annonce son choix à voix haute."},
+      {"etape": "Série avec lecture autonome", "duree_min": 3, "description": "Le défenseur choisit librement de s'arrêter loin ou de contester près du visage ; le receveur décide sans hésiter."}
+    ],
+    "consignes_coach": [
+      "Fléchis avant que la balle arrive pour être prêt à tirer dès le premier contact.",
+      "Si tu vois une main devant tes yeux, ne force pas : passe tout de suite dans le coin.",
+      "S'il reste à deux mètres, tire sans poser de dribble ni hésiter.",
+      "Crie « Ouvert ! » ou « Contesté ! » au moment même où tu attrapes la balle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 10 passages, au moins 8 choix correspondent à la distance réelle du défenseur.",
+      "Les tirs pris quand le défenseur est loin partent en moins de 1,5 seconde après réception.",
+      "Aucune hésitation suivie d'un tir pris en déséquilibre."
+    ],
+    "erreurs_frequentes": [
+      "Poser un dribble inutile quand le défenseur est loin et lui laisser le temps de revenir.",
+      "Tirer malgré la main du défenseur levée à moins d'un bras.",
+      "Regarder le ballon au lieu de regarder le défenseur et le coin avant la réception."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Garde 4 joueurs fixes sur l'atelier et fais tourner les rôles toutes les 4 passes.",
+      "plus_de_joueurs": "Installe un second atelier symétrique sur l'aile et le coin gauche."
+    },
+    "variante_plus_facile": "Place un plot à deux mètres de l'aile : si le défenseur le dépasse, le receveur passe ; s'il reste derrière, il tire.",
+    "variante_plus_difficile": "Le défenseur peut aussi feinter de sortir puis reculer, ou rester sur le receveur en fermant le coin selon l'action.",
+    "progression": "L'exercice suivant passe en 2c1 réel pour que les deux attaquants punissent le défenseur par le tir ou la passe supplémentaire."
+  },
+  {
+    "id": "d04-e2",
+    "lesson_id": "d04",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c1 aile-coin : trouver le tir parfait",
+    "resume": "Deux attaquants (aile et coin) affrontent un seul défenseur qui sort depuis la raquette pour apprendre à enchaîner tir ouvert ou passe supplémentaire.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit avec un passeur fixe au sommet (ou toi). Place un attaquant sur l'aile droite, un dans le coin droit et un seul défenseur au milieu de la raquette. Les autres joueurs attendent en binômes derrière le sommet. Le passeur envoie la balle à l'aile droite : dès que le ballon vole, le défenseur choisit soit de contester l'aile, soit de rester bas et de fermer le coin. Les deux attaquants doivent obtenir un tir non contesté en moins de deux passes. Après deux actions, le défenseur sort et un binôme entre.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Montre les deux réponses possibles du binôme : tir direct à l'aile si le défenseur reste bas, ou passe supplémentaire au coin s'il sort fort."},
+      {"etape": "Passages côté droit", "duree_min": 4, "description": "Les binômes enchaînent côté droit avec l'obligation de prendre un tir équilibré en moins de 5 secondes."},
+      {"etape": "Passages côté gauche", "duree_min": 4, "description": "Même dispositif côté gauche pour travailler les réceptions et passes des deux mains."}
+    ],
+    "consignes_coach": [
+      "Aile : si le défenseur sprinte vers toi, donne la passe dans le coin avant qu'il te touche.",
+      "Coin : garde tes appuis face au cercle et les mains prêtes avant même la passe.",
+      "Si le défenseur coupe la passe vers le coin en restant bas, tire tout de suite à l'aile.",
+      "Pas de tir déséquilibré : restez stables sur vos deux pieds à la réception."
+    ],
+    "regles_et_score": "Chaque binôme joue 5 actions (avec au plus 1 dribble autorisé sur l'ensemble de l'action). Un tir ouvert pris en équilibre (sans main adverse à moins d'un mètre) rapporte 1 point de décision, plus 2 points s'il rentre (ou 1 point bonus supplémentaire si le tir suit une passe supplémentaire au coin). Un tir contesté rapporte 0 point même s'il est réussi. Le binôme avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 4 actions sur 5 débouchent sur un tir non contesté et équilibré.",
+      "La passe supplémentaire part sans dribble inutile dès que le défenseur sort sur l'aile.",
+      "Les joueurs du coin sont orientés face au cercle avant de recevoir le ballon."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier pose un dribble vers le coin et réduit la distance avec le défenseur.",
+      "Le joueur du coin reste les jambes tendues et perd une seconde avant de tirer.",
+      "L'ailier force le tir face au défenseur qui arrive en sprint au lieu de passer."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner quatre joueurs en continu : passeur, aile, coin et défenseur.",
+      "plus_de_joueurs": "Utilise les deux côtés du même demi-terrain en alternant gauche et droite avec deux ballons."
+    },
+    "variante_plus_facile": "Interdis tout dribble aux attaquants et place le défenseur un peu plus loin sous le cercle.",
+    "variante_plus_difficile": "Ajoute un second défenseur qui part du coude opposé au moment où la balle touche l'aile pour accélérer la passe supplémentaire.",
+    "progression": "L'exercice suivant passe à trois contre deux avec une pénétration initiale pour créer le premier décalage."
+  },
+  {
+    "id": "d04-e3",
+    "lesson_id": "d04",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c2 après pénétration : refuser le moyen pour le parfait",
+    "resume": "Trois attaquants contre deux défenseurs doivent convertir une pénétration en un tir ouvert au cercle ou après une passe supplémentaire.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants (1 au sommet, 2 sur l'aile droite, 3 dans le coin droit) et deux défenseurs (D2 près du coude droit, D3 près du bloc bas droit). Les autres joueurs attendent en trios derrière la ligne médiane. 1 attaque le coude droit en dribble (3 dribbles maximum) pour attirer D2, puis passe ou finit au cercle si la voie est libre. Si D2 et D3 ferment et sortent sur le premier receveur, les attaquants doivent trouver le joueur totalement ouvert par une passe supplémentaire. Rotation toutes les 2 actions.",
+    "deroulement": [
+      {"etape": "Mise en situation", "duree_min": 2, "description": "Rappelle aux joueurs de ne pas s'arrêter au premier tir moyen si un partenaire est totalement libre à côté."},
+      {"etape": "Série avec défense contrôlée", "duree_min": 5, "description": "D2 sort obligatoirement sur le premier receveur extérieur ; le trio doit trouver la passe supplémentaire vers le coin ou le sommet."},
+      {"etape": "Série libre", "duree_min": 5, "description": "D2 et D3 choisissent librement qui reste dans la raquette et qui sort : les trois attaquants lisent et choisissent le meilleur tir."}
+    ],
+    "consignes_coach": [
+      "1, attaque le coude pour attirer un défenseur, ne passe pas trop tôt.",
+      "Premier receveur : si le défenseur sprinte sur toi, refuse le tir et joue vite sur le coéquipier ouvert.",
+      "Ne prenez pas un tir à deux points lointain avec une main devant le nez.",
+      "Si personne n'aide sur la pénétration de 1, finis simplement en double-pas."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 actions, au moins 6 se terminent par un double-pas ouvert ou un tir en réception sans main à moins d'un bras.",
+      "Moins de 2 tirs à mi-distance contestés sur l'ensemble de l'exercice.",
+      "Chaque passe supplémentaire part en moins d'une seconde après la réception."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur saute en l'air avant de savoir à qui passer.",
+      "Le deuxième attaquant regarde le défenseur qui arrive, hésite, puis tire contesté.",
+      "Le joueur du coin s'approche de l'aile au lieu de rester dans son coin pour ouvrir l'angle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Garde deux défenseurs fixes qui sortent toutes les 4 actions pour laisser les attaquants tourner.",
+      "plus_de_joueurs": "Ouvre un second atelier côté gauche sur l'autre panier."
+    },
+    "variante_plus_facile": "D2 et D3 doivent attendre que 1 atteigne la ligne des lancers francs avant de sortir vers l'aile.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur D1 qui court derrière 1 depuis le sommet dès le premier dribble.",
+    "progression": "L'exercice suivant passe en 4c4 où seuls les bons tirs comptent au score, même s'ils ne rentrent pas."
+  },
+  {
+    "id": "d04-e4",
+    "lesson_id": "d04",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 qualité du tir : la décision avant le résultat",
+    "resume": "En 4c4, tu attribues les points selon les quatre feux verts du tir (ouvert, équilibré, portée, moment), indépendamment de la réussite.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec une troisième équipe en attente derrière la ligne de fond (ou deux équipes de 4 qui s'opposent en manches). Tu te places sur la touche face aux lancers francs et tu joues le rôle de juge des tirs. Un joueur en attente note les points annoncés à voix haute. À chaque tir déclenché, tu cries aussitôt « Feu vert ! », « Feu orange ! » ou « Feu rouge ! » selon les quatre critères vus en leçon, avant même que le ballon touche le cercle. Rotation toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Étalonnage des feux", "duree_min": 2, "description": "Rappelle ce qui vaut vert (ouvert, équilibré, bonne distance), orange (fin d'horloge ou légère gêne) et rouge (contesté à deux points ou déséquilibré)."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Chaque équipe joue 6 possessions avec annonce en direct de la qualité de chaque tir pris."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Inversion ou rotation ; ajoute l'exigence de deux joueurs au rebond offensif et d'un joueur en sécurité."}
+    ],
+    "consignes_coach": [
+      "Ne regarde pas si le tir rentre : cherche les quatre feux verts avant de lâcher la balle.",
+      "Si tu as un feu rouge devant toi, lève les yeux pour trouver un feu vert côté faible.",
+      "Quand le tireur est en feu vert, les autres chargent le rebond ou reculent en sécurité.",
+      "Ne laissez jamais passer un tir ouvert par peur de rater."
+    ],
+    "regles_et_score": "Horloge de 18 secondes par possession. Chaque tir « feu vert » (ouvert, équilibré, dans la portée) vaut +1 point de qualité même s'il est raté, et +2 points supplémentaires (+3 au total) s'il est marqué. Un tir « feu orange » vaut 0 point s'il est raté et +1 point s'il rentre. Un tir « feu rouge » (contesté à mi-distance, déséquilibré ou hors portée) retire 1 point (-1) même s'il rentre ! Un double-pas ouvert vaut automatiquement +3 s'il rentre, +1 s'il est raté. L'équipe qui atteint 15 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des tirs de la manche 2 sont jugés « feu vert ».",
+      "Moins de 2 tirs « feu rouge » par équipe sur l'ensemble du jeu.",
+      "Les joueurs encouragent une passe supplémentaire qui libère un tir ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Un joueur prend un tir lointain à deux points sous pression en espérant marquer.",
+      "Un joueur ouvert refuse son feu vert et dribble dans l'aide défensive.",
+      "Personne ne recule en sécurité lorsque le tir part de l'aile."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 sur un côté du terrain avec les mêmes annonces vert/orange/rouge.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre (ou quatre trios en 3c3 sur deux paniers)."
+    },
+    "variante_plus_facile": "Retire les points négatifs sur les tirs orange et donne 24 secondes par possession.",
+    "variante_plus_difficile": "Demande à un joueur sur le banc d'annoncer les couleurs avec toi, et retire 1 point si un tir ouvert est refusé sans raison.",
+    "progression": "L'exercice suivant passe en 5c5 avec l'exigence collective de créer l'extra pass et d'organiser le rebond."
+  },
+  {
+    "id": "d04-e5",
+    "lesson_id": "d04",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : refuser le tir moyen pour la passe supplémentaire",
+    "resume": "En 5c5 sur demi-terrain, les tirs contestés ne comptent pas et seule l'alternance entre cercle et tirs ouverts après circulation fait marquer.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants derrière la ligne de fond qui tournent toutes les 2 possessions. L'attaque démarre depuis une remise en jeu ou au sommet avec 16 secondes par possession. Chaque tir à mi-distance contesté par une main à moins d'un bras est refusé au score et rend aussitôt la balle à la défense, même s'il rentre. Tu te tiens sur le côté pour juger la contestation et encourager les passes supplémentaires vers le coin côté faible.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Rappelle la valeur des zones : près du cercle ou tir ouvert équilibré après circulation."},
+      {"etape": "Manche 1 : tir mi-distance contesté annulé", "duree_min": 5, "description": "Les équipes jouent 5 minutes avec annulation immédiate des tirs contestés hors raquette."},
+      {"etape": "Correction rapide", "duree_min": 2, "description": "Montre deux actions où une passe supplémentaire de plus aurait ouvert un tir parfait."},
+      {"etape": "Manche 2 : bonus passe supplémentaire", "duree_min": 5, "description": "Reprise de 5 minutes avec bonus fort pour toute passe supplémentaire menant à un tir ouvert."}
+    ],
+    "consignes_coach": [
+      "Cherchez soit le panier près du cercle, soit le tir ouvert derrière l'arc.",
+      "Quand une aide sort sur toi, fais vivre la balle une passe de plus.",
+      "Tireur : prépare tes pieds avant la passe pour ne pas perdre ta fenêtre de tir.",
+      "Au moment du tir, deux joueurs au rebond, un ou deux en sécurité arrière."
+    ],
+    "regles_et_score": "Possession de 16 secondes. Double-pas ou finition près du cercle = 2 points ; tir ouvert derrière l'arc = 3 points ; tir à mi-distance ouvert et équilibré = 2 points. Bonus de +2 points si le tir ouvert ou le panier suit une passe supplémentaire (extra pass) qui traverse au moins un couloir. Tout tir contesté hors raquette (main adverse à moins d'un bras) rapporte 0 point même s'il rentre, et la possession change immédiatement. L'équipe en tête après les deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 3 paniers bonus marqués après passe supplémentaire sur l'ensemble des deux manches.",
+      "Moins de 2 tirs contestés annulés par équipe.",
+      "Équilibre rebond offensif / sécurité arrière respecté sur au moins 75 % des tirs."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs attendent les 3 dernières secondes de l'horloge pour chercher une solution.",
+      "L'ailier ou l'arrière oublie de se placer en réception prête dans le coin opposé.",
+      "Un joueur dribble après avoir reçu un renversement ouvert et ramène la défense sur lui."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain avec les mêmes règles d'annulation des tirs contestés.",
+      "plus_de_joueurs": "Organise trois équipes de cinq en rotations de 3 minutes : l'équipe qui attend juge les contestations avec toi."
+    },
+    "variante_plus_facile": "Accorde 20 secondes par possession et compte 1 point même si le tir ouvert après passe supplémentaire est raté.",
+    "variante_plus_difficile": "Interdis tout tir à deux points hors de la raquette : seuls les tirs dans la raquette et les tirs ouverts derrière l'arc peuvent marquer.",
+    "progression": "Le dernier exercice place cette discipline collective dans un match à thème complet avec arbitrage."
+  },
+  {
+    "id": "d04-e6",
+    "lesson_id": "d04",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : le contrat des quatre feux verts",
+    "resume": "Match 5c5 tout-terrain où les passes supplémentaires, les tirs en réception ouverts et les finitions au cercle dominent le score.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise le terrain entier en 5c5 avec deux équipes en chasubles de couleurs différentes et d'éventuels remplaçants sur le banc. Un joueur du banc note le score et les bonus/malus de sélection de tir que tu annonces en direct. Le match se joue avec les règles habituelles (24 secondes, fautes, transitions). Tu rappelles avant le coup d'envoi que l'équipe qui prend les meilleurs tirs l'emporte même si l'adresse varie sur une mi-temps.",
+    "deroulement": [
+      {"etape": "Briefing du barème", "duree_min": 3, "description": "Rappelle les quatre feux verts (ouvert, équilibré, portée, moment) et explique les bonus et malus du match."},
+      {"etape": "Première mi-temps", "duree_min": 6, "description": "Match continu de 6 minutes avec retour verbal immédiat sur la qualité de chaque tir pris."},
+      {"etape": "Bilan mi-temps", "duree_min": 2, "description": "Partage le ratio bons tirs / tirs forcés de chaque équipe et fixe un objectif pour la seconde période."},
+      {"etape": "Deuxième mi-temps", "duree_min": 5, "description": "Reprise de 5 minutes avec accent sur la passe supplémentaire et la gestion des 6 dernières secondes d'horloge."},
+      {"etape": "Débriefing final", "duree_min": 2, "description": "Annonce le score total et récompense l'équipe ayant pris le meilleur pourcentage de tirs « feu vert »."}
+    ],
+    "consignes_coach": [
+      "Ouvert, équilibré, ta distance, bon moment : si tu as les quatre, tire sans hésiter.",
+      "Si ton tir est contesté, fais la passe supplémentaire au coéquipier encore plus seul.",
+      "En contre-attaque, cherchez le double-pas ouvert avant de vous arrêter loin du cercle.",
+      "En fin d'horloge, organisez-vous pour ne pas forcer un tir impossible au buzzer."
+    ],
+    "regles_et_score": "Match en deux mi-temps de jeu continu, horloge de 24 secondes. Panier à 2 points = 2 points, à 3 points = 3 points, faute sur tir = 2 points. Bonus thème : +1 point pour tout panier marqué en double-pas ouvert ou sur un tir en réception sans main adverse à moins d'un bras ; +2 points si le tir ouvert (marqué) vient d'une passe supplémentaire qui refuse un tir contesté. Malus : -1 point (même si le ballon rentre) pour tout tir lointain à deux points pris avec une main devant le visage avant les 5 dernières secondes de possession, ou tout tir pris en déséquilibre manifeste.",
+    "criteres_reussite": [
+      "Au moins 75 % des tirs tentés par chaque équipe répondent aux quatre critères de qualité.",
+      "Au moins 3 passes supplémentaires décisives sur l'ensemble du match.",
+      "Moins de 3 malus pour tir forcé par équipe."
+    ],
+    "erreurs_frequentes": [
+      "Sous la pression du score en fin de match, les joueurs retombent dans des tirs précipités.",
+      "Les tireurs hésitent sur les tirs ouverts après avoir raté deux tentatives précédentes.",
+      "En contre-attaque à 3 contre 2, un joueur s'arrête à mi-distance contesté au lieu d'attaquer ou passer.",
+      "Personne ne communique le temps restant à l'horloge des 24 secondes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain ou tout-terrain avec les mêmes bonus et malus.",
+      "plus_de_joueurs": "Organise trois équipes de cinq en rotations de 4 minutes avec l'équipe au repos chargée de compter les feux verts et rouges."
+    },
+    "variante_plus_facile": "Supprime le malus de -1 point et attribue +1 point dès qu'un joueur réalise une passe supplémentaire vers un tir ouvert, même raté.",
+    "variante_plus_difficile": "Retire le droit de tirer dans les 6 premières secondes sauf sur double-pas en surnombre, pour forcer la construction d'un tir collectif.",
+    "progression": "Après la qualité du tir, l'équipe va travailler l'enchaînement fondamental pour créer ces tirs : passer puis bouger."
+  }
+]

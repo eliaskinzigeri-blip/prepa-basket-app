@@ -1,0 +1,258 @@
+[
+  {
+    "id": "d05-e1",
+    "lesson_id": "d05",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Le couloir droit : passe, coupe tendue et sortie",
+    "resume": "Sans opposition active, les joueurs automatisent le départ immédiat après la passe, la course en ligne droite entre deux plots et la sortie rapide.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux files : une au sommet avec les ballons, une sur l'aile droite sans ballon. Place deux plots espacés d'un mètre cinquante dans l'axe entre le sommet et le panier pour former un couloir étroit qui interdit les trajectoires arrondies. Le joueur au sommet passe à celui de l'aile, sprinte aussitôt entre les deux plots, reçoit la passe retour à terre ou tendue et finit en double-pas (ou sort dans le coin si tu lèves la main). Après l'action, chacun change de file.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Montre le départ dès le lâcher de balle, la course droite entre les plots et les deux mains prêtes en cible vers le passeur."},
+      {"etape": "Passe retour systématique", "duree_min": 3, "description": "Le receveur sur l'aile rend toujours la balle au coupeur dans la course pour un double-pas simple."},
+      {"etape": "Lecture de sortie au signal", "duree_min": 3, "description": "Tu te places près du cercle : si tes bras sont baissés, passe au coupeur ; si tu lèves les bras, il ressort vite dans le coin droit et le passeur tire."}
+    ],
+    "consignes_coach": [
+      "Démarre ta course pendant que la passe est encore en l'air.",
+      "Passe exactement entre les deux plots, jamais en boucle à l'extérieur.",
+      "Garde la tête tournée vers l'aile et les deux mains prêtes devant la poitrine.",
+      "Aile : garde ton dribble intact pour voir la coupe avant de bouger."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 10 passages, au moins 8 départs ont lieu avant que le receveur n'attrape la balle.",
+      "Aucun joueur ne contourne les plots par une courbe molle.",
+      "Les passes retour arrivent dans la course sans obliger le coupeur à freiner."
+    ],
+    "erreurs_frequentes": [
+      "Attendre que le partenaire sur l'aile ait attrapé la balle avant de commencer à courir.",
+      "Courir les yeux fixés sur le panier au lieu de regarder le porteur sur l'aile.",
+      "Envoyer la passe retour trop en arrière ou trop haute."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Garde les deux files avec 4 à 5 joueurs et enchaîne plus vite en changeant de côté à mi-exercice.",
+      "plus_de_joueurs": "Installe le même couloir de plots côté gauche sur l'autre demi-terrain."
+    },
+    "variante_plus_facile": "Supprime le signal de sortie et travaille uniquement la passe retour en double-pas.",
+    "variante_plus_difficile": "Demande à l'aile d'enchaîner elle-même une coupe vers le cercle après sa passe retour, pour travailler deux coupes de suite.",
+    "progression": "L'exercice suivant place un défenseur actif sur le coupeur pour choisir entre coupe devant et coupe dans le dos."
+  },
+  {
+    "id": "d05-e2",
+    "lesson_id": "d05",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c1 passe-et-va : devant ou dans le dos",
+    "resume": "Le passeur lit le seul défenseur qui le marque pour choisir entre coupe devant ou coupe dans le dos après sa passe à l'aile.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit (puis gauche). Place un attaquant 1 au sommet avec la balle, un attaquant 2 sur l'aile droite (sans défenseur) et un défenseur D1 devant 1. Les autres joueurs attendent en binômes au milieu de terrain. 1 passe à 2 puis doit couper pour recevoir et finir. D1 choisit soit de regarder la balle (1 coupe devant lui), soit de sauter sur la trajectoire devant 1 (1 coupe dans son dos). Après 2 actions, 1 passe en défense et D1 sort.",
+    "deroulement": [
+      {"etape": "Démonstration des deux lectures", "duree_min": 2, "description": "Montre comment lire les épaules de D1 : s'il tourne la tête vers l'aile, passe devant lui ; s'il barre la route, coupe dans son dos."},
+      {"etape": "Passages côté droit", "duree_min": 4, "description": "Chaque binôme attaque deux fois côté droit : 2 n'a droit à aucun dribble et lit la coupe de 1."},
+      {"etape": "Passages côté gauche", "duree_min": 4, "description": "Inverse le dispositif sur l'aile gauche ; autorise un seul dribble d'ajustement à 2 si la ligne de passe est fermée."}
+    ],
+    "consignes_coach": [
+      "1, regarde la tête et les hanches de D1 au moment où tu lâches ta passe.",
+      "S'il barre le chemin devant toi, plante ton pied haut et plonge dans son dos.",
+      "2, reste fléchi face au jeu et envoie une passe à terre ou tendue devant la course de 1.",
+      "Défenseur : varie tes choix pour forcer l'attaquant à vraiment lire."
+    ],
+    "regles_et_score": "Chaque binôme joue 4 actions offensives (2 à droite, 2 à gauche) avec un maximum de 5 secondes pour conclure après la passe initiale. 2 points pour un panier marqué sur coupe devant ou coupe dans le dos ; 1 point supplémentaire si la passe part sur le premier pas de la coupe sans hésitation ; 0 point si l'attaquant s'arrête plus d'une seconde après sa passe ou si le porteur dribble sans nécessité. Le meilleur binôme gagne.",
+    "criteres_reussite": [
+      "Au moins 3 coupes sur 4 choisissent le bon côté (devant ou dans le dos) selon l'attitude de D1.",
+      "La coupe démarre dans la demi-seconde qui suit la passe.",
+      "Les passes retour du joueur sur l'aile permettent de finir sans perte de rythme."
+    ],
+    "erreurs_frequentes": [
+      "L'attaquant décide avant la passe de couper devant et fonce dans D1 qui a barré la route.",
+      "La coupe dans le dos démarre sans vrai changement de direction sur le pied d'appui.",
+      "Le joueur sur l'aile tient le ballon trop bas ou attend que le coupeur soit sous le panneau pour passer."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner quatre joueurs en continu entre sommet, aile, défense et attente.",
+      "plus_de_joueurs": "Installe deux ateliers symétriques (un par demi-terrain) pour éviter toute file longue."
+    },
+    "variante_plus_facile": "Annonce discrètement à D1 de choisir un comportement fixe sur deux passages avant de varier.",
+    "variante_plus_difficile": "Ajoute un second défenseur D2 qui reste au départ dans le coin puis peut venir gêner la finition au cercle.",
+    "progression": "L'exercice suivant passe à trois contre deux pour intégrer le remplacement du poste libéré par le coupeur."
+  },
+  {
+    "id": "d05-e3",
+    "lesson_id": "d05",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c2 passe-et-coupe avec remplacement et sortie",
+    "resume": "Trois extérieurs contre deux défenseurs enchaînent passe, coupe au cercle, sortie au coin et remplacement au sommet pour créer un tir ouvert.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants (1 au sommet, 2 sur l'aile droite, 3 sur l'aile gauche) et deux défenseurs (D1 au sommet, D2 dans l'axe de la raquette). Les autres joueurs attendent en groupes derrière la médiane. 1 passe à 2 et coupe au cercle. 3 remplace aussitôt au sommet pendant que D1 et D2 choisissent de suivre le coupeur ou de protéger le panier. Si 1 n'est pas servi, il sort vite vers le coin droit ou gauche et 2 renverse vers 3 au sommet. Rotation toutes les 2 actions.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Rappelle le trio d'actions : 1 coupe, 3 remplace au sommet, et 1 ressort s'il n'est pas servi."},
+      {"etape": "Série avec deux passes minimum", "duree_min": 5, "description": "Si 1 n'est pas libre au cercle, il ressort en moins de 2 secondes et 2 renvoie à 3 pour trouver un second passe-et-coupe ou un tir."},
+      {"etape": "Série avec jeu libre", "duree_min": 5, "description": "L'attaque lit les deux défenseurs : finition directe sur la coupe de 1, ou renversement sur le remplacement de 3."}
+    ],
+    "consignes_coach": [
+      "1, si la passe n'arrive pas au cercle, sors tout de suite vers un coin, ne campe pas dessous.",
+      "3, dès que 1 passe à droite, monte prendre le sommet sans attendre.",
+      "2, regarde d'abord la coupe de 1, puis lève la tête vers 3 au sommet.",
+      "Défenseurs : communiquez pour savoir qui suit la coupe et qui reste protéger l'axe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 possessions, au moins 6 voient le remplacement de 3 au sommet avant que 1 n'atteigne le cercle.",
+      "Aucun coupeur ne reste plus de 2 secondes dans la raquette sans la balle.",
+      "Au moins 6 actions sur 8 produisent un tir ouvert au cercle ou derrière l'arc."
+    ],
+    "erreurs_frequentes": [
+      "Le 3 reste spectateur sur l'aile gauche et oublie de monter au sommet.",
+      "Le 1 revient sur ses pas vers le sommet au lieu de sortir vers un coin libre.",
+      "Le 2 dribble tout de suite sans regarder ni la coupe de 1 ni le remplacement de 3."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Utilise deux défenseurs fixes qui changent toutes les 4 actions.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur deux demi-terrains."
+    },
+    "variante_plus_facile": "Les défenseurs n'ont pas le droit de sortir derrière l'arc après le premier renversement vers 3.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur D3 qui défend 3 pour obliger 3 à se démarquer ou couper à son tour après le renversement.",
+    "progression": "L'exercice suivant passe à égalité numérique en 4c4 avec interdiction absolue de rester immobile après une passe."
+  },
+  {
+    "id": "d05-e4",
+    "lesson_id": "d05",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : interdiction de rester figé après la passe",
+    "resume": "En 4c4 sur demi-terrain, tout joueur qui passe doit couper immédiatement au cercle ou enchaîner sur un mouvement sous peine de perte de balle.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec une troisième équipe en attente derrière la ligne de fond (ou deux équipes en manches). Place quatre plots en repères (sommet, deux ailes, un coin). À chaque passe réalisée par l'attaque, le passeur doit immédiatement couper vers la raquette (devant ou dans le dos) pendant que ses partenaires remplacent les plots vides. Un joueur en attente compte « 1, 2 » à voix haute : si le passeur reste immobile plus d'une seconde, la balle est rendue à la défense. Rotation toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Explication de la règle", "duree_min": 2, "description": "Fais une séquence test où tu comptes « 1 » au lâcher de balle pour montrer la vitesse de départ attendue."},
+      {"etape": "Manche 1 : passe et coupe systématique", "duree_min": 5, "description": "Les équipes jouent 5 minutes : chaque passe impose une coupe franche et un remplacement."},
+      {"etape": "Manche 2 : dribble limité à 2 par joueur", "duree_min": 5, "description": "Limite à 2 dribbles maximum par possession de balle individuelle pour multiplier les passes et coupes."}
+    ],
+    "consignes_coach": [
+      "Dès que le ballon quitte tes mains, attaque le cercle : jamais de pause.",
+      "Receveur : garde ton dribble pour servir la coupe avant d'envisager autre chose.",
+      "Si ton défenseur saute devant ta coupe, plante ton pied et plonge dans son dos.",
+      "Les trois autres : tournez tout de suite pour remplacer le poste du coupeur."
+    ],
+    "regles_et_score": "Horloge de 18 secondes par possession. Panier normal = 2 points (3 points derrière l'arc). Bonus de +2 points si le panier est marqué directement sur la passe au coupeur (coupe devant ou dans le dos) ; +1 point si le tir ouvert arrive juste après une coupe qui a attiré l'aide et une sortie vers le coin. Sanction immédiate : balle perdue et -1 point si un passeur reste immobile plus d'une seconde après sa passe ou reste planté sous le panier sans ballon. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 sifflets par manche pour passeur immobile.",
+      "Au moins 3 paniers ou tirs ouverts créés directement par des coupes sur l'ensemble du jeu.",
+      "Les coupeurs sortent vers un coin libre en moins de 2 secondes lorsqu'ils ne reçoivent pas la balle."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs font de petites passes latérales sans intention puis coupent mollement.",
+      "Deux joueurs coupent au cercle en même temps et se bloquent.",
+      "Le porteur dribble vers le coupeur au lieu de le laisser traverser la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes règles sur un côté du terrain.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre sur un demi-terrain ou quatre équipes en 3c3 sur deux paniers."
+    },
+    "variante_plus_facile": "Tolère deux secondes d'arrêt après une passe et retire le malus de -1 point.",
+    "variante_plus_difficile": "Interdis tout tir extérieur tant que l'équipe n'a pas réussi au moins deux coupes au cercle suivies d'un remplacement.",
+    "progression": "L'exercice suivant passe à cinq contre cinq avec enchaînement continu de coupes et remplacements."
+  },
+  {
+    "id": "d05-e5",
+    "lesson_id": "d05",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 mouvement continu : deux coupes avant le tir extérieur",
+    "resume": "En 5c5 sur demi-terrain, l'équipe enchaîne les coupes franches et les remplacements pour punir la défense en mouvement.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 en organisation 5 extérieurs, avec remplaçants éventuels sur la ligne de fond qui tournent toutes les 3 possessions. L'équipe en attaque a 18 secondes pour marquer, mais n'a le droit de tirer de loin qu'après au moins deux passes suivies chacune d'une coupe franche vers le cercle. En revanche, tout tir près du cercle sur une passe au coupeur est valable dès la première passe. Tu arbitres les coupes et encourages les appels vocaux des défenseurs et des attaquants.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique l'exception qui encourage le jeu vers le panier : un double-pas sur coupe est toujours autorisé dès la première passe."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu de 5 minutes en 5c5 avec obligation des deux coupes avant un tir extérieur."},
+      {"etape": "Ajustement coach", "duree_min": 2, "description": "Corrige la qualité des coupes (ligne droite, lecture devant/dos) et la vitesse des remplacements côté faible."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Inversion ou poursuite du score sur 5 minutes en gardant la même intensité."}
+    ],
+    "consignes_coach": [
+      "Si ton coupeur est ouvert au cercle dès la première passe, sers-le tout de suite.",
+      "Sinon, sors vite vers un coin, remplace le poste libre et enchaîne la deuxième coupe.",
+      "Côté faible, ne dormez pas : votre remontée vers l'aile et le sommet fait tourner toute l'attaque.",
+      "Défenseurs : gardez votre triangle ouvert pour voir le ballon et votre joueur qui coupe."
+    ],
+    "regles_et_score": "Possession de 18 secondes. Panier sur coupe directe au cercle = 3 points ; tir ouvert après au moins deux coupes et remplacements = 2 points (3 points derrière l'arc). Tout tir extérieur pris avant deux séquences de passe-et-coupe est annulé et rend la balle à la défense. Un défenseur qui intercepte une passe sur coupe donne 1 point à son équipe. La première équipe à 14 points ou en tête après les deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des attaques enchaînent deux coupes fluides sans embouteillage.",
+      "Au moins 3 paniers marqués directement sur coupe devant ou coupe dans le dos.",
+      "Aucune équipe ne laisse deux joueurs arrêtés dans la raquette."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur ralentit dès qu'il entre dans la raquette en pensant ne pas recevoir la balle.",
+      "Les joueurs du côté faible oublient de remonter et coupent le rythme de la deuxième passe.",
+      "Les passes vers les coupeurs sont téléphonées et interceptées parce que le passeur ne feinte pas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les mêmes règles et un seul coin de sortie.",
+      "plus_de_joueurs": "Organise trois équipes de cinq sur des séquences de 4 minutes, la troisième équipe comptant les coupes réussies."
+    },
+    "variante_plus_facile": "Exige une seule coupe au cercle avant de pouvoir tirer de loin.",
+    "variante_plus_difficile": "Interdis tout dribble sur les deux premières passes pour imposer des coupes rapides et des passes tendues.",
+    "progression": "Le dernier exercice intègre le passer-et-couper dans un match complet avec toutes les situations de jeu."
+  },
+  {
+    "id": "d05-e6",
+    "lesson_id": "d05",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : l'attaque en mouvement permanent",
+    "resume": "Match 5c5 tout-terrain où les paniers après coupe devant, coupe dans le dos et remplacement collectif doublent leur impact au score.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise le terrain entier en 5c5 avec deux équipes en chasubles de couleurs différentes et des remplaçants éventuels qui tournent toutes les 2 minutes. Les défenses jouent en individuel sur tout le terrain ou sur demi-terrain avec aide. Un joueur sur le banc tient le tableau de score et note les points bonus accordés sur chaque panier né d'un passer-et-couper. Tu arbitres le rythme et encourages à voix haute les coupes franches dès que l'attaque s'installe.",
+    "deroulement": [
+      {"etape": "Briefing du thème", "duree_min": 3, "description": "Rappelle la règle d'or « passe égale action » et présente les bonus de coupe et de remplacement."},
+      {"etape": "Première mi-temps", "duree_min": 6, "description": "Jeu continu avec annonce immédiate des bonus dès qu'une coupe crée un panier ou un décalage."},
+      {"etape": "Mi-temps coaching", "duree_min": 2, "description": "Compare le nombre de passes suivies d'une coupe dans chaque équipe et donne un axe précis pour la seconde période."},
+      {"etape": "Deuxième mi-temps", "duree_min": 5, "description": "Reprise du match avec défense plus agressive sur les ailes pour provoquer les coupes dans le dos."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Proclame le vainqueur et souligne les meilleures lectures (coupe devant vs coupe dans le dos)."}
+    ],
+    "consignes_coach": [
+      "Ne restez jamais figés à regarder une passe : coupez ou remplacez tout de suite.",
+      "Si le défenseur barre la ligne de coupe, plongez dans son dos.",
+      "Porteur : garde ton dribble à la réception une demi-seconde pour voir ton coupeur.",
+      "Si la passe ne vient pas, vide la raquette en moins de deux secondes."
+    ],
+    "regles_et_score": "Match de deux mi-temps avec règles habituelles et horloge de 24 secondes. Panier à 2 points = 2 points, à 3 points = 3 points, faute sur tir = 2 points. Bonus thème : +2 points pour un panier marqué directement sur une passe au coupeur (coupe devant ou coupe dans le dos) ; +1 point pour un tir ouvert marqué après une coupe qui a forcé une aide et un remplacement complet des extérieurs. Malus : -1 point si un joueur reste spectateur plus de 2 secondes après sa passe alors que son équipe est en attaque placée sur demi-terrain.",
+    "criteres_reussite": [
+      "Au moins 4 paniers bonus validés sur des coupes franches pendant le match.",
+      "Moins de 3 malus pour passeur immobile par équipe.",
+      "Au moins 70 % des coupes non servies libèrent proprement la raquette."
+    ],
+    "erreurs_frequentes": [
+      "En fin de match, la fatigue pousse les joueurs à s'arrêter derrière l'arc en regardant le porteur.",
+      "Les coupes deviennent arrondies et lentes au lieu d'attaquer l'épaule du défenseur.",
+      "Les porteurs dribblent trop longtemps avant de lire les déplacements sans ballon.",
+      "Deux coéquipiers coupent en même temps vers le cercle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain ou tout-terrain avec les mêmes bonus et malus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq sur des manches de 4 minutes, la troisième équipe observant les coupes et tenant le score."
+    },
+    "variante_plus_facile": "Supprime le malus pour passeur immobile et accorde +1 point dès qu'un joueur touche un coupeur dans la raquette même s'il ressort ensuite.",
+    "variante_plus_difficile": "Interdis tout écran sur porteur pour obliger l'équipe à créer tous ses décalages uniquement par passer-et-couper.",
+    "progression": "Après le jeu sans écran après la passe, l'équipe va apprendre à se démarquer avant la passe sur l'aile (V-cut et coupe dans le dos)."
+  }
+]

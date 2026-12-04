@@ -1,0 +1,326 @@
+[
+  {
+    "id": "d13-e1",
+    "lesson_id": "d13",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Stop ballon : freiner l'axe et orienter vers la touche",
+    "resume": "Un face-à-face analytique pour apprendre au défenseur de couverture à reculer vite dans l'axe puis à canaliser le porteur vers la touche sans faute.",
+    "duree_min": 10,
+    "effectif": { "min": 6, "ideal": 10, "max": 14 },
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain ou trois quarts de terrain, forme deux colonnes derrière la ligne de fond : une file d'attaquants avec ballons et une file de défenseurs placés deux mètres plus haut face au jeu. Un plot matérialise la ligne à trois points dans l'axe, et deux autres plots marquent la zone de déviation sur les touches. Au coup de sifflet du coach, le défenseur court toucher le plot à trois points, se retourne en posture basse et vient contenir l'attaquant qui démarre en dribble vers l'autre moitié de terrain.",
+    "deroulement": [
+      {
+        "etape": "Recul et prise d'axe",
+        "duree_min": 3,
+        "description": "Sans ballon puis au trot, le défenseur recule dans l'axe les bras ouverts pour garder le porteur devant lui entre les deux plots."
+      },
+      {
+        "etape": "Duel de stop ballon vers la touche",
+        "duree_min": 4,
+        "description": "L'attaquant part à vitesse réelle dans le couloir central ; le défenseur freine à 6,75 m et l'oriente vers une ligne de touche sans tendre les mains."
+      },
+      {
+        "etape": "Duel avec consigne anti-faute par derrière",
+        "duree_min": 3,
+        "description": "Si l'attaquant prend un demi-pas d'avance, le défenseur doit sprinter devant lui vers le cercle sans jamais toucher son bras ni son dos."
+      }
+    ],
+    "consignes_coach": [
+      "« Recule en restant face au ballon, jamais dos au jeu avant d'avoir freiné le porteur ! »",
+      "« Ferme le milieu : force-le à prendre la ligne de touche entre tes appuis et le bord ! »",
+      "« Mains hautes et écartées, zéro tentative de vol de balle risquée ! »",
+      "« S'il te passe, sprinte plus fort devant lui jusqu'à la raquette, interdiction de le retenir ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le défenseur contient le porteur hors du couloir central avant la ligne à trois points sur au moins 8 duels sur 10.",
+      "Le défenseur garde ses appuis bas et ne croise pas les pieds au moment du freinage.",
+      "Aucune faute de main ou accrochage par derrière sur toute la durée de l'exercice."
+    ],
+    "erreurs_frequentes": [
+      "Se jeter sur le ballon dès le premier contact visuel et se faire éliminer sur un changement de main.",
+      "Laisser le porteur foncer plein axe en reculant trop passivement sous le cercle.",
+      "Accrocher le maillot ou le bras dès que le porteur prend de l'avance."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, alterne attaque et défense à chaque passage sans file d'attente.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais partir deux duos sur deux couloirs parallèles ou sur les deux moitiés de terrain."
+    },
+    "variante_plus_facile": "L'attaquant démarre en marchant sur les deux premiers mètres puis accélère à 75 % de sa vitesse.",
+    "variante_plus_difficile": "Donne un mètre d'avance à l'attaquant au départ pour obliger le défenseur à sprinter revenir devant lui avant la ligne à trois points.",
+    "progression": "Passe à d13-e2 pour travailler le repli à deux défenseurs contre trois attaquants et installer la protection du cercle."
+  },
+  {
+    "id": "d13-e2",
+    "lesson_id": "d13",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Repli en infériorité : 2 contre 3 protégé",
+    "resume": "Un jeu réduit à deux défenseurs contre trois attaquants où la défense doit protéger d'abord l'axe et le cercle pour empêcher le panier facile.",
+    "duree_min": 12,
+    "effectif": { "min": 7, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Utilise un demi-terrain élargi jusqu'à la ligne médiane avec trois attaquants prêts sur la ligne médiane (un meneur au centre avec ballon et deux ailiers sur les touches) contre deux défenseurs en chasubles : l'un est en sécurité dans l'axe aux lancers francs, l'autre part de la ligne à trois points face au porteur. Les joueurs en attente sur les côtés tournent par vagues toutes les deux séquences entre attaque, défense et repos.",
+    "deroulement": [
+      {
+        "etape": "Répartition des deux rôles défensifs",
+        "duree_min": 3,
+        "description": "Le défenseur haut ralentit le porteur à 6,75 m pendant que le défenseur bas protège le cercle et coupe la passe vers les deux coupes."
+      },
+      {
+        "etape": "Jeu en 2 contre 3 avec feintes de sortie",
+        "duree_min": 5,
+        "description": "Les trois attaquants cherchent un tir rapide ; les deux défenseurs feintent sur les ailes pour pousser l'attaque à hésiter au-delà de 6 secondes."
+      },
+      {
+        "etape": "Validation avec arrivée d'un troisième défenseur",
+        "duree_min": 4,
+        "description": "Après 4 secondes, un troisième défenseur parti d'un plot latéral rejoint la raquette pour égaliser le rapport de force."
+      }
+    ],
+    "consignes_coach": [
+      "« Défenseur bas, protège la peinture ! Ne sors pas sur une aile tant que le porteur n'est pas stoppé ! »",
+      "« Défenseur haut, crie 'Ballon !' et pousse le dribbleur loin de l'axe ! »",
+      "« Faites une feinte d'un pas vers le receveur pour le faire hésiter et gagner deux secondes ! »",
+      "« Aucun tir facile sous le cercle : acceptez un tir lointain contesté plutôt qu'un double-pas ! »"
+    ],
+    "regles_et_score": "L'attaque dispose de 8 secondes maximum pour marquer (1 seul tir, pas de rebond offensif). La défense marque 2 points si elle récupère le ballon, force un tir lointain raté ou empêche tout tir dans la raquette avant la fin des 8 secondes (ou l'arrivée du 3e défenseur). L'attaque marque 2 points sur panier dans la raquette, 1 point sur tir extérieur. L'équipe qui atteint 10 points en défense gagne.",
+    "criteres_reussite": [
+      "Moins de 30 % des séquences se concluent par un double-pas ouvert dans la raquette.",
+      "Les deux défenseurs communiquent à voix haute sur chaque action (« Ballon ! », « Panier ! »).",
+      "Le défenseur bas reste entre le ballon et le cercle sur 100 % des phases initiales."
+    ],
+    "erreurs_frequentes": [
+      "Les deux défenseurs courent ensemble sur le porteur et ouvrent la raquette.",
+      "Le défenseur bas sort trop vite sur la première passe et laisse le deuxième ailier seul sous le panier.",
+      "Le défenseur haut abandonne le porteur pour retrouver son vis-à-vis habituel."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 7 joueurs, garde 2 défenseurs en rotation toutes les 3 actions contre deux trios qui se relaient.",
+      "plus_de_joueurs": "À 14 ou 15 joueurs, utilise deux demi-terrains en parallèle ou fais tourner 3 équipes de 5 joueurs sur 2 séquences."
+    },
+    "variante_plus_facile": "Réduis l'attaque à un tir obligatoire à deux passes minimum avant d'entrer dans la raquette.",
+    "variante_plus_difficile": "Retarde l'arrivée du troisième défenseur à 6 secondes au lieu de 4 secondes et autorise un rebond offensif.",
+    "progression": "Passe à d13-e3 pour déclencher ce repli depuis une véritable perte de balle ou un tir manqué en 3 contre 3."
+  },
+  {
+    "id": "d13-e3",
+    "lesson_id": "d13",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Bascule instantanée 3 contre 3 après tir ou balle perdue",
+    "resume": "Une situation dynamique en 3 contre 3 qui force les trois joueurs offensifs à basculer en moins d'une seconde dès le tir ou l'interception.",
+    "duree_min": 14,
+    "effectif": { "min": 6, "ideal": 9, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille sur tout le terrain (ou sur un demi-terrain aller-retour avec retournement obligatoire au plot central) avec deux équipes de trois joueurs. Les trois attaquants démarrent en haut de la raquette et aux deux ailes contre trois défenseurs. Un coach placé sur la touche peut à tout moment crier « Perte ! » et faire lâcher la balle au porteur, ou laisser jouer le tir. Dès le rebond défensif, l'interception ou le cri du coach, les trois défenseurs relancent vite vers l'autre panier pendant que les trois anciens attaquants se replient.",
+    "deroulement": [
+      {
+        "etape": "Déclenchement sur signal de perte",
+        "duree_min": 4,
+        "description": "Au cri « Perte ! », le porteur pose le ballon au sol et les trois anciens attaquants doivent basculer immédiatement devant les relanceurs."
+      },
+      {
+        "etape": "Déclenchement sur tir réel",
+        "duree_min": 5,
+        "description": "Un joueur reste en sécurité haute au moment du tir ; les deux autres doivent sprinter vers leur raquette dès que le rebond est capté."
+      },
+      {
+        "etape": "Enchaînement continu sur deux allers-retours",
+        "duree_min": 5,
+        "description": "Chaque trio enchaîne attaque et repli sur deux allers-retours complets sans interruption."
+      }
+    ],
+    "consignes_coach": [
+      "« Zéro seconde perdue ! Personne ne regarde si le tir rentre ou sort, basculez tout de suite ! »",
+      "« Au moment du tir, celui qui est en haut recule déjà fermer l'axe central ! »",
+      "« Stoppez le ballon avant la ligne à trois points, les deux autres sprintent toucher la raquette ! »",
+      "« Parlez fort : qui a le ballon, qui ferme le panier, qui prend la troisième menace ? »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Temps de réaction inférieur à 1 seconde pour les trois joueurs au signal ou au rebond.",
+      "La sécurité arrière ferme le couloir central avant que le porteur adverse ne passe la ligne médiane.",
+      "Moins de 2 double-pas faciles concédés sur 10 transitions défensives."
+    ],
+    "erreurs_frequentes": [
+      "Les trois joueurs restent regarder la trajectoire du tir sous le panier.",
+      "Personne n'est resté haut en couverture arrière au départ du tir.",
+      "Un défenseur revient en trottinant parce qu'il pense que son coéquipier va récupérer la balle."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, joue exactement à 3 contre 3 avec 30 secondes de récupération toutes les 4 transitions.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fonctionne en rotation à trois ou quatre trios : le trio qui encaisse un panier rapide sort immédiatement."
+    },
+    "variante_plus_facile": "Oblige le rebondeur à passer au coach sur la touche avant de lancer la contre-attaque, donnant 1 seconde de plus pour la bascule.",
+    "variante_plus_difficile": "Lance l'action avec deux attaquants proches du panier au rebond offensif pour forcer un sprint de repli plus long.",
+    "progression": "Passe à d13-e4 pour augmenter la complexité des prises en charge à 4 contre 4 et travailler la communication dans la raquette."
+  },
+  {
+    "id": "d13-e4",
+    "lesson_id": "d13",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : rentrer dans la raquette puis prendre en charge",
+    "resume": "Un jeu réduit à 4 contre 4 sur demi-terrain ou grand terrain pour automatiser le retour vers la raquette avant de sortir sur les ailes à la voix.",
+    "duree_min": 14,
+    "effectif": { "min": 8, "ideal": 12, "max": 14 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur tout le terrain ou sur un demi-terrain avec plots au rond central, oppose deux quatuors en chasubles. Les quatre joueurs offensifs sont placés en attaque (1 haut, 2 ailes, 1 poste bas) ; au coup de sifflet du coach, deux d'entre eux doivent toucher la ligne de fond offensive pendant que les deux autres reculent déjà vers la ligne médiane, et le quatuor adverse démarre en attaque depuis la ligne médiane avec un ballon remis par le coach.",
+    "deroulement": [
+      {
+        "etape": "Protection de l'axe et retour dans la peinture",
+        "duree_min": 4,
+        "description": "Les deux joueurs en retard doivent sprinter toucher la raquette défensive avant d'avoir le droit de sortir défendre sur une aile."
+      },
+      {
+        "etape": "Prises en charge libres à la voix",
+        "duree_min": 6,
+        "description": "Les quatre défenseurs ne suivent pas leurs numéros habituels : chacun prend la menace prioritaire en annonçant son joueur à voix haute."
+      },
+      {
+        "etape": "Gestion de la transition vers la défense posée",
+        "duree_min": 4,
+        "description": "Une fois l'attaque ralentie, la défense tient la possession pendant 12 secondes sur demi-terrain jusqu'au tir."
+      }
+    ],
+    "consignes_coach": [
+      "« Premier réflexe des deux retardataires : sprintez toucher les deux pieds dans la raquette avant de ressortir ! »",
+      "« Ne cherchez pas votre joueur habituel : criez 'Ballon !', 'Cercle !', 'J'ai le coin !' ! »",
+      "« Celui qui arrive le dernier prend le joueur le plus éloigné du ballon ! »",
+      "« Stoppez la première vague, puis restez compacts jusqu'à la fin de la possession ! »"
+    ],
+    "regles_et_score": "Chaque séquence dure 15 secondes maximum (ou jusqu'au panier/rebond défensif). Défense réussie sans panier ni faute = 2 points ; communication audible validée par le coach avec zéro tir dans la raquette sur les 5 premières secondes = +1 point bonus. L'attaque marque 2 points sur panier intérieur, 1 point sur tir extérieur. Première équipe à 12 points gagne la manche.",
+    "criteres_reussite": [
+      "Les deux défenseurs en retard touchent systématiquement la raquette avant de sortir contester un extérieur.",
+      "Au moins trois annonces verbales claires sont entendues sur chaque repli.",
+      "Aucun attaquant ne reste démarqué sous le panier pendant les 5 premières secondes."
+    ],
+    "erreurs_frequentes": [
+      "Deux défenseurs sortent sur le même tireur à l'aile et oublient le joueur qui coupe au cercle.",
+      "Un joueur court sur la touche à la poursuite de son vis-à-vis habituel en laissant le milieu ouvert.",
+      "Silence total pendant le repli, créant de la confusion dès la première passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, alterne attaque et défense toutes les 2 séquences entre les deux quatuors.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner 3 quatuors : le vainqueur de la séquence reste sur le terrain."
+    },
+    "variante_plus_facile": "Un seul joueur touche la ligne de fond offensive au départ, réduisant le retard défensif.",
+    "variante_plus_difficile": "Interdis aux défenseurs de se parler avant que le porteur n'ait franchi la ligne à trois points, puis oblige-les à réagir en direct.",
+    "progression": "Passe à d13-e5 pour réunir l'équilibre du rebond offensif et le repli collectif à 5 contre 5."
+  },
+  {
+    "id": "d13-e5",
+    "lesson_id": "d13",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 avec contrainte d'équilibre et stop en 4 secondes",
+    "resume": "Un jeu réduit en 5 contre 5 (ou 4 contre 4) où l'équipe en attaque doit gérer son équilibre au tir puis contenir la relance adverse dans les 4 premières secondes.",
+    "duree_min": 15,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Organise deux équipes de cinq joueurs (ou quatre contre quatre à 8-9 joueurs) sur tout le terrain, ou en aller-retour sur demi-terrain avec passage obligatoire derrière un plot médian. L'attaque pose son jeu ; au départ du tir, deux joueurs désignés doivent rester au-dessus de la ligne des lancers francs (sécurité) tandis que les trois autres peuvent charger le rebond. Si la défense capte le rebond ou récupère la balle, elle lance aussitôt sa contre-attaque pendant que les cinq anciens attaquants se replient.",
+    "deroulement": [
+      {
+        "etape": "Contrôle de la sécurité au départ du tir",
+        "duree_min": 4,
+        "description": "Le coach vérifie qu'un ou deux extérieurs reculent dans l'axe dès que le tir quitte les mains du tireur."
+      },
+      {
+        "etape": "Repli collectif chronométré à 4 secondes",
+        "duree_min": 6,
+        "description": "Le coach compte « 4, 3, 2, 1 ! » à voix haute dès le rebond défensif : les cinq joueurs doivent être rentrés dans leur ligne à trois points avant le « 1 »."
+      },
+      {
+        "etape": "Enchaînement continu et gestion des fautes",
+        "duree_min": 5,
+        "description": "Jeu libre aller-retour en sanctionnant sévèrement toute faute inutile ou par derrière en transition."
+      }
+    ],
+    "consignes_coach": [
+      "« Dès que le tir part, le meneur et l'arrière haut verrouillent l'axe central avant même le rebond ! »",
+      "« Je compte 4 secondes : tout le monde sous sa propre ligne à trois points avant la fin du décompte ! »",
+      "« Stoppez le ballon haut, puis criez vos prises en charge depuis la raquette ! »",
+      "« Aucun tir facile concédé, mais aucune faute par derrière : utilisez vos jambes ! »"
+    ],
+    "regles_et_score": "Jeu en continu. Panier marqué normalement = 2 ou 3 points. Si l'équipe qui se replie ramène ses 5 joueurs dans sa propre zone à 3 points en moins de 4 secondes et stoppe la contre-attaque sans concéder de tir dans la raquette, elle gagne +1 point défensif immédiat. Toute faute par derrière sur joueur battu en transition donne 2 points et la conservation de balle à l'adversaire (rappel antisportive FIBA). Première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Les cinq joueurs reviennent dans leur demi-terrain défensif en moins de 4 secondes sur au moins 75 % des transitions.",
+      "Au moins un joueur est en sécurité arrière dès le départ de chaque tir.",
+      "Zéro faute antisportive ou accrochage par derrière pendant toute la durée du jeu."
+    ],
+    "erreurs_frequentes": [
+      "Les cinq attaquants regardent le ballon rebondir avant de reculer en sécurité.",
+      "Le premier joueur revenu en raquette oublie de parler et laisse un extérieur seul au coin.",
+      "Un joueur battu fait une faute de frustration au lieu de sprinter."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4 contre 4 avec 1 joueur fixe en sécurité haute et 3 au rebond/aile.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, forme trois équipes de 4 ou 5 joueurs qui tournent toutes les 2 possessions ou 3 minutes."
+    },
+    "variante_plus_facile": "Accorde 5 secondes pour revenir sous la ligne à trois points et oblige la relance à passer par un extérieur dans son couloir arrière.",
+    "variante_plus_difficile": "Autorise quatre joueurs à aller au rebond offensif en ne laissant qu'un seul joueur en sécurité arrière pour augmenter la difficulté du repli.",
+    "progression": "Passe à d13-e6 pour valider tous ces automatismes en match à thème avec arbitrage complet."
+  },
+  {
+    "id": "d13-e6",
+    "lesson_id": "d13",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5 contre 5 : verrouiller la transition adverse",
+    "resume": "Un match à thème en 5 contre 5 qui récompense directement les stops en transition défensive, la communication et l'absence de faute antisportive.",
+    "duree_min": 18,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Organise un match à 5 contre 5 (ou 4 contre 4 avec remplaçants) sur tout le terrain, ou en aller-retour sur demi-terrain si une seule moitié est disponible. Chaque équipe porte des chasubles de couleur distincte et le coach arbitre depuis la touche en suivant le tableau de score et le temps de repli. Les changements s'effectuent toutes les 3 minutes pour maintenir des sprints de repli à intensité maximale.",
+    "deroulement": [
+      {
+        "etape": "Période 1 : repli et stop ballon",
+        "duree_min": 6,
+        "description": "Match avec suivi prioritaire de la bascule rapide et du stop ballon avant la ligne à trois points."
+      },
+      {
+        "etape": "Période 2 : communication et prises en charge",
+        "duree_min": 6,
+        "description": "Bonus accordé aux équipes dont les joueurs revenus dans la raquette crient et répartissent les attaquants sans panier facile."
+      },
+      {
+        "etape": "Période 3 : fin de match serrée",
+        "duree_min": 6,
+        "description": "Dernière période à haute intensité avec application stricte du barème de match à thème."
+      }
+    ],
+    "consignes_coach": [
+      "« Premier objectif : zéro double-pas concédé en contre-attaque sur cette période ! »",
+      "« Bascule immédiate sur chaque tir manqué et chaque perte de balle : pas un mot vers l'arbitre ! »",
+      "« Protégez l'axe et le cercle d'abord, puis sortez sur les shooteurs en parlant ! »",
+      "« Jamais de faute par derrière quand vous êtes battus : sprintez pour revenir devant le cercle ! »"
+    ],
+    "regles_et_score": "Règles FIBA standard. Barème : panier normal marqué = 2 ou 3 points. En défense, chaque contre-attaque adverse stoppée (l'adversaire est obligé de poser son jeu sur demi-terrain plus de 6 secondes après la récupération, sans tir dans la raquette) rapporte +1 point défensif à l'équipe qui s'est repliée. Tout panier encaissé en contre-attaque directe (< 5 secondes) retire 1 point de bonus à la défense. Toute faute antisportive en repli donne 2 lancers francs + possession + 1 point de pénalité. L'équipe au score le plus élevé après 18 minutes gagne.",
+    "criteres_reussite": [
+      "Moins de 20 % des points encaissés proviennent de contre-attaques adverses.",
+      "Les cinq joueurs communiquent audiblement lors des replis difficiles.",
+      "Aucune faute antisportive ni accrochage par derrière commis pendant le match."
+    ],
+    "erreurs_frequentes": [
+      "Relâcher le sprint défensif dans les dernières minutes par fatigue.",
+      "Se concentrer sur la recherche de son joueur habituel plutôt que de fermer la raquette.",
+      "Oublier la sécurité arrière après un panier marqué ou un tir manqué."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 ou 9 joueurs, joue en 4 contre 4 sur tout le terrain en conservant exactement le même système de bonus défensif.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, effectue des rotations fréquentes par binômes toutes les 2 minutes pour garder de la fraîcheur dans les sprints."
+    },
+    "variante_plus_facile": "Accorde le bonus défensif si l'adversaire ne marque pas dans les 6 premières secondes, même s'il prend un tir contesté.",
+    "variante_plus_difficile": "Retire 2 points à l'équipe dont un joueur marche ou râle après un tir manqué au lieu de sprinter en repli.",
+    "progression": "Enchaîne à la séance suivante avec d14 (Après un panier encaissé : la remise rapide) pour travailler la situation inverse et attaquer vite avant que l'adversaire ne se replie."
+  }
+]

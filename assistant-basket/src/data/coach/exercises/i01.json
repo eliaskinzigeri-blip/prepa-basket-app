@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i01-e1",
+    "lesson_id": "i01",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Écran immobile, épaule contre hanche",
+    "resume": "Par trois, répéter le placement du poseur et le passage rasant du porteur sans défenseur.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain découpé en quatre ateliers côte à côte. Dans chaque atelier, trois joueurs : un porteur avec ballon, un poseur d'écran et un défenseur passif qui reste debout au plot. Le porteur part du haut, le poseur arrive à hauteur du lancer franc. À chaque série de cinq passages, les rôles tournent : porteur, poseur, défenseur. Les groupes de trois s'organisent autour d'un plot de départ et d'un plot d'arrivée à trois mètres du panier.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Le poseur marche vers l'écran et s'arrête, appuis larges. Le porteur passe lentement à côté sans ballon."},
+      {"etape": "Passages à vitesse lente avec ballon", "duree_min": 3, "description": "Le porteur fixe d'un pas opposé, attend l'arrêt, passe épaule contre hanche, finit en lay-up."},
+      {"etape": "Passages à vitesse réelle", "duree_min": 3, "description": "Même geste avec un dribble de lecture, puis accélération. Le défenseur passif n'intervient pas."},
+      {"etape": "Rotation et bilan", "duree_min": 2, "description": "Chaque trio fait deux séries par rôle. Tu valides les trois critères au bord du terrain."}
+    ],
+    "consignes_coach": [
+      "Poseur, tu t'arrêtes complètement, pieds plus larges que les épaules, avant que le porteur parte.",
+      "Porteur, ton épaule frôle la hanche du poseur : personne ne doit passer entre vous.",
+      "Avant d'accélérer, ralentis d'un dribble et lève la tête.",
+      "Après le passage, le poseur pivote face au ballon et montre sa main."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Le poseur est immobile sur 4 passages sur 5.",
+      "Aucun espace visible entre porteur et poseur sur 4 passages sur 5.",
+      "Le porteur lève la tête au moins une fois par passage."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur part avant l'arrêt du poseur.",
+      "Le porteur passe à un mètre de l'écran.",
+      "Le poseur reste de profil et ne pivote pas vers le ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais des duos : le porteur et le poseur, le défenseur est remplacé par un plot.",
+      "plus_de_joueurs": "Ouvre un cinquième atelier sur le deuxième panier ou passe à quatre joueurs par groupe avec un observateur qui compte les critères."
+    },
+    "variante_plus_facile": "Le porteur marche, sans ballon, pour sentir la trajectoire.",
+    "variante_plus_difficile": "Ajoute un défenseur actif qui passe dessus ou dessous sans contact, annoncé à voix haute.",
+    "progression": "Dans l'exercice suivant, on ajoute une vraie défense en 3c3 pour lire over et under."
+  },
+  {
+    "id": "i01-e2",
+    "lesson_id": "i01",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 : dessous je tire, dessus j'attaque",
+    "resume": "En 3c3, le défenseur du porteur annonce over ou under et l'attaque punit la bonne réponse.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue sur un demi-terrain avec trois attaquants (porteur, poseur, écarteur dans le coin) contre trois défenseurs. Les défenseurs portent des chasubles. Le défenseur du porteur annonce « over » ou « under » avant le départ. Les équipes jouent quatre possessions puis inversent attaque et défense. Les joueurs en attente forment une file derrière la ligne de fond et rentrent à la place des perdants. L'écarteur reste à plus de quatre mètres du ballon, marqué par un plot.",
+    "deroulement": [
+      {"etape": "Explication et démonstration", "duree_min": 2, "description": "Montre une action avec over, une avec under, et la bonne réponse de l'attaque."},
+      {"etape": "Défense annoncée", "duree_min": 4, "description": "Le défenseur annonce son choix avant l'écran. L'attaque applique la bonne réponse."},
+      {"etape": "Défense libre", "duree_min": 4, "description": "Le défenseur choisit sans annoncer, l'attaque doit lire et décider."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Rassemble les joueurs et demande ce qui a changé dans leur lecture."}
+    ],
+    "consignes_coach": [
+      "Défenseur qui passe dessous : tir en suspension tout de suite.",
+      "Défenseur qui passe dessus : prends l'angle vers le cercle.",
+      "Écarteur, ne dépasse pas le plot : reste loin du ballon.",
+      "Défenseurs, parlez : annonce l'écran à ton partenaire."
+    ],
+    "regles_et_score": "Un panier marqué sur la bonne réponse (tir si dessous, attaque si dessus) vaut 2 points. Un panier marqué sur la mauvaise réponse vaut 1 point. Un stop défensif vaut 1 point pour la défense. La première équipe à 8 points l'emporte. Le défenseur qui annonce correctement l'écran gagne 1 point bonus une fois par partie.",
+    "criteres_reussite": [
+      "Au moins 6 réponses sur 8 correspondent à la lecture.",
+      "Le poseur est arrêté avant chaque départ.",
+      "L'écarteur reste au-delà du plot à chaque action."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur attaque sans lire la réaction du défenseur.",
+      "L'écarteur se rapproche et gêne la pénétration.",
+      "Le défenseur du poseur oublie de communiquer."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 sans écarteur : le poseur et le porteur contre deux défenseurs.",
+      "plus_de_joueurs": "Utilise deux demi-terrains en parallèle ou ajoute un quatrième joueur sur chaque équipe en attente."
+    },
+    "variante_plus_facile": "Le défenseur annonce toujours son choix et reste sur ce choix pendant quatre actions.",
+    "variante_plus_difficile": "Le défenseur peut changer son choix après l'écran, le porteur doit corriger sa lecture.",
+    "progression": "Dans l'exercice suivant, on joue la lecture en situation avec une aide défensive et la passe de ressortie."
+  },
+  {
+    "id": "i01-e3",
+    "lesson_id": "i01",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c4 : l'aide arrive, je ressors",
+    "resume": "En situation, le porteur punit la défense puis ressort vers un écarteur si l'aide arrive.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Place quatre attaquants et quatre défenseurs sur un demi-terrain. Le porteur est en haut, le poseur à hauteur du lancer franc, deux écarteurs dans les coins. Les défenseurs sont positionnés avec D1 sur le porteur et D2 à D4 dans les couloirs. Quand le porteur franchit l'écran, tu désignes un des défenseurs écarteurs comme aide : il quitte son joueur. Le porteur doit voir cette aide et ressortir. Les équipes alternent attaque et défense toutes les six actions.",
+    "deroulement": [
+      {"etape": "Installation", "duree_min": 2, "description": "Montre le rôle de l'aide désignée et le geste de ressortie."},
+      {"etape": "Actions guidées", "duree_min": 4, "description": "Tu désignes l'aide avant l'action. Les attaquants lisent et ressortent."},
+      {"etape": "Actions libres", "duree_min": 4, "description": "Les défenseurs choisissent s'ils aident ou non. L'attaque s'adapte."},
+      {"etape": "Retour collectif", "duree_min": 2, "description": "Demande aux attaquants quel indice leur a montré l'aide."}
+    ],
+    "consignes_coach": [
+      "Si l'aide arrive, ressors la balle immédiatement vers l'écarteur libre.",
+      "Écarteur libre, prépare tes appuis avant même de recevoir.",
+      "Porteur, regarde la raquette avant de décider.",
+      "Si personne n'aide, finis toi-même."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Le porteur ressort sur au moins 4 aides sur 5.",
+      "L'écarteur reçoit prêt à tirer, appuis fléchis.",
+      "Le tir ou la passe suivante part en moins de deux secondes."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur s'obstine à finir malgré l'aide.",
+      "L'écarteur reste immobile, sans préparer ses appuis.",
+      "La passe de ressortie est trop lente ou trop haute."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais du 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Place deux groupes de quatre sur deux demi-terrains ou ajoute un observateur par équipe."
+    },
+    "variante_plus_facile": "Tu désignes l'aide à voix haute avant le départ.",
+    "variante_plus_difficile": "Deux aides possibles : le porteur doit choisir l'écarteur libre.",
+    "progression": "Dans l'exercice suivant, la défense choisit librement over ou under dans un jeu avec contrainte de passes."
+  },
+  {
+    "id": "i01-e4",
+    "lesson_id": "i01",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : un écran obligatoire avant de tirer",
+    "resume": "Chaque possession doit contenir un écran sur le porteur avant le tir.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. Chaque équipe a quatre joueurs et les autres attendent derrière la ligne de fond. L'attaque doit poser au moins un écran sur le porteur avant de pouvoir tirer. La défense choisit librement over ou under. Les équipes changent de rôle après trois possessions. Les joueurs en attente remplacent l'équipe qui perd la manche. Désigne un arbitre-joueur qui compte les écrans valides : poseur arrêté, porteur proche.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique l'écran obligatoire et ce qu'est un écran valide."},
+      {"etape": "Première manche", "duree_min": 5, "description": "Jeu en 4c4, premier à 6 points."},
+      {"etape": "Ajustement", "duree_min": 2, "description": "Rassemble le groupe, corrige un point précis (rythme, espacement)."},
+      {"etape": "Deuxième manche", "duree_min": 5, "description": "Rejoue avec les corrections, premier à 6 points."}
+    ],
+    "consignes_coach": [
+      "Pas de tir sans écran : cherche d'abord le poseur.",
+      "Poseur, arrête-toi avant que le porteur démarre.",
+      "Les deux autres, restez écartés pour étirer la défense.",
+      "Défenseurs, choisissez over ou under et tenez-vous-y."
+    ],
+    "regles_et_score": "Un panier après écran valide vaut 2 points. Un panier sans écran valide ne compte pas. Un panier après lecture correcte (tir si dessous, attaque si dessus) vaut 1 point bonus. Une faute offensive d'écran irrégulier donne 1 point à la défense. Première équipe à 6 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 70 % des possessions comportent un écran valide.",
+      "Moins de deux fautes d'écran par manche.",
+      "Au moins deux paniers avec bonus de lecture par équipe."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur bouge pendant l'écran et provoque une faute.",
+      "L'équipe tire trop vite sans chercher l'écran.",
+      "La défense ne communique pas sur l'écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre ou ajoute un second terrain."
+    },
+    "variante_plus_facile": "Les possessions sans écran valide sont rejouées sans pénalité.",
+    "variante_plus_difficile": "Chaque possession doit contenir un écran et au moins une passe de ressortie avant le tir.",
+    "progression": "Dans l'exercice suivant, on passe au 5c5 avec compte de passes et espacement imposé."
+  },
+  {
+    "id": "i01-e5",
+    "lesson_id": "i01",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : écran, lecture et espacement obligatoires",
+    "resume": "En 5c5, l'attaque doit jouer un écran, lire la défense et garder trois joueurs écartés.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 5c5 sur un demi-terrain. Deux équipes de cinq, les autres attendent. Marque quatre plots à quatre mètres du ballon sur les ailes et dans les coins. L'attaque doit placer trois joueurs au-delà de ces plots pendant l'écran. La défense choisit librement over, under ou aide. L'équipe qui marque garde le ballon, l'équipe qui perd passe en attente. Un joueur arbitre vérifie l'espacement et l'arrêt du poseur.",
+    "deroulement": [
+      {"etape": "Placement", "duree_min": 2, "description": "Place chaque joueur à son poste, vérifie les distances."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 8 points avec les contraintes d'espacement."},
+      {"etape": "Correction collective", "duree_min": 3, "description": "Rassemble les joueurs, analyse une action clé et corrige."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Rejoue, objectif : plus de ressorties vers un écarteur libre."}
+    ],
+    "consignes_coach": [
+      "Trois joueurs au-delà des plots pendant l'écran.",
+      "Porteur, annonce ta lecture : dessus ou dessous.",
+      "Si l'aide vient, ressors vers le tireur libre.",
+      "Poseur, après l'écran, roule vers le cercle avec une main cible."
+    ],
+    "regles_et_score": "Un panier après écran valide vaut 2 points. Un panier en 3 points après ressortie vaut 3 points. Un panier sans espacement valide (moins de trois joueurs écartés) ne vaut que 1 point. Une faute d'écran donne 1 point à la défense. Première équipe à 8 points gagne la manche.",
+    "criteres_reussite": [
+      "L'espacement est respecté sur 80 % des écrans.",
+      "Au moins trois ressorties vers un écarteur par manche.",
+      "Pas plus de deux fautes d'écran par manche."
+    ],
+    "erreurs_frequentes": [
+      "Les écarteurs se rapprochent du ballon.",
+      "Le porteur n'a pas le temps de lire la défense.",
+      "Le rouleur ne fixe pas l'aide et gêne la pénétration."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec deux écarteurs au lieu de trois.",
+      "plus_de_joueurs": "Utilise un système à trois équipes avec rotation du perdant."
+    },
+    "variante_plus_facile": "Réduis la distance des plots à trois mètres.",
+    "variante_plus_difficile": "Impose une limite de huit secondes pour tirer après l'écran.",
+    "progression": "Dans le match à thème, tu appliqueras ces règles dans un vrai jeu à score."
+  },
+  {
+    "id": "i01-e6",
+    "lesson_id": "i01",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : le pick and roll rapporte plus",
+    "resume": "Match 5c5 où les paniers après un écran et la bonne lecture sont mieux récompensés.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "feuille de score"],
+    "organisation": "Joue un 5c5 sur demi-terrain ou terrain entier. Deux équipes de cinq, les autres sont arbitres ou observateurs avec la feuille de score. Chaque observateur suit un critère : poseur immobile, espacement, lecture over/under. Les équipes jouent deux manches de huit minutes. Pendant la pause, tu donnes un seul message à chaque équipe. Tu n'arrêtes le jeu que pour une faute grave d'écran répétée ou un manque d'espacement évident.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le barème et les critères observés."},
+      {"etape": "Manche 1", "duree_min": 8, "description": "Match à thème, tu observes sans arrêter le jeu."},
+      {"etape": "Pause et message", "duree_min": 2, "description": "Un message par équipe basé sur les observations."},
+      {"etape": "Manche 2", "duree_min": 8, "description": "Mêmes règles, les équipes appliquent le message."}
+    ],
+    "consignes_coach": [
+      "Cherche l'écran avant le tir : c'est ce qui rapporte.",
+      "Lis la défense : dessous, tu tires ; dessus, tu attaques.",
+      "Restez écartés : chaque joueur collé au ballon coûte un point.",
+      "Après l'aide, ressortez : la bonne passe vaut plus qu'un tir forcé."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier après écran valide (poseur arrêté, porteur proche) : 2 points. Panier après écran et lecture correcte : 3 points. Passe de ressortie qui mène à un tir ouvert, panier ou non : 1 point bonus. Faute d'écran : 1 point pour l'adversaire. Joueur collé au ballon pendant l'écran (moins de quatre mètres) : 1 point pour l'adversaire. L'équipe avec le plus de points après deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 60 % des paniers viennent d'une possession avec écran.",
+      "Moins de trois fautes d'écran ou d'espacement par manche.",
+      "Chaque équipe réalise au moins deux ressorties réussies."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs oublient le barème et jouent comme un match libre.",
+      "L'écran est posé mais la lecture n'est pas faite.",
+      "Les écarteurs se regroupent près du ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec le même barème, un seul écarteur de moins.",
+      "plus_de_joueurs": "Fais un tournoi à trois équipes avec rotation à chaque panier ou chaque manche."
+    },
+    "variante_plus_facile": "Retire la pénalité d'espacement pour la première manche.",
+    "variante_plus_difficile": "Retire le bonus d'écran simple : seul l'écran avec lecture correcte rapporte plus d'un point.",
+    "progression": "Prochaine leçon : le snake dribble et le rejet, pour répondre quand la défense connaît l'écran."
+  }
+]

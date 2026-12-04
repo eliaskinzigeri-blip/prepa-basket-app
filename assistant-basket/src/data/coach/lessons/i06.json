@@ -1,0 +1,136 @@
+{
+  "id": "i06",
+  "level": "intermediaire",
+  "theme": "Écrans sans ballon",
+  "title": "Le down screen et le pin-down : faire sortir ton arrière à l'aile",
+  "resume": "Tu apprends à ton équipe à poser et à utiliser un écran descendant pour libérer un tireur à l'aile. Tu travailles aussi les lectures du défenseur : poursuite, passage dessous ou anticipation.",
+  "objectif_equipe": "Sur un down screen, le poseur reste immobile, le tireur prépare son défenseur, frôle l'épaule du poseur puis choisit curl, fade ou back-door, et le passeur délivre au bon moment.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le down screen est un écran posé par un joueur qui descend du coude ou du poste haut vers le poste bas, pour bloquer le défenseur d'un extérieur et le libérer vers l'aile ou le sommet. Quand il se joue côté faible, loin du ballon, on parle de pin-down. L'intérêt pour toi est collectif : un tir ouvert dès la réception (catch-and-shoot), mais aussi plusieurs sorties si la défense réagit mal. Tu fais travailler trois joueurs en même temps : le poseur, le tireur et le passeur. Les deux autres attaquants gardent l'espace pour que les défenseurs d'aide ne puissent pas venir gêner."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place le passeur (1) en pointe côté ballon, le poseur (4) au coude, le tireur (2) au bloc opposé et le 3 dans le coin pour étirer la défense. Sur ton signal, le 4 descend vers le poste bas et s'arrête complètement. Le 2 fait d'abord deux pas francs vers la raquette pour attirer son défenseur, puis remonte en frôlant l'épaule extérieure du poseur, sans laisser de couloir. Le 1 attend que le 2 lise son défenseur avant de passer. Commence sans défense, ajoute ensuite un défenseur sur le tireur, puis sur le poseur, puis les cinq défenseurs."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord le poseur : arrive-t-il à l'arrêt, avec un écran large et sans bouger au contact ? Regarde ensuite le tireur : prépare-t-il son défenseur par un setup vers la raquette, puis change-t-il de rythme ? Observe l'espace entre le tireur et le poseur : s'il reste un couloir, le défenseur suit sans effort. Note la lecture : défenseur dans le dos, le tireur enroule en curl ; défenseur dessous, il écarte en fade ; défenseur trop haut, il coupe back-door. Vérifie aussi le passeur, qui doit attendre la lecture, et le 3, qui doit garder l'espace en dehors de l'action."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Commence par une image simple : « Votre défenseur est collé à vous comme un aimant, l'écran sert à le décoller. » Montre l'action au ralenti avec quatre joueurs, puis arrête-toi sur trois mots : prépare, frôle, lis. Prépare : j'amène mon défenseur vers la raquette. Frôle : mon épaule touche celle du poseur. Lis : je regarde les hanches du défenseur pour décider. Fais répéter ces trois mots à voix haute avant chaque passage. Explique au poseur que son travail est tout aussi important : s'il bouge, l'écran est faute et le tireur est repris. Termine en demandant aux joueurs de te dire pourquoi ils ont choisi curl ou fade."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 tient le ballon en pointe gauche, le 3 s'écarte dans le coin gauche, le 5 reste en haut de la raquette. Le 4 descend du coude droit vers le poste bas et s'arrête. Le 2 est au bloc droit.",
+      "defense": "D1 reste sur le porteur. D4 suit le poseur. D2 colle le tireur au bloc. D3 et D5 restent en position d'aide, prêts à fermer la raquette.",
+      "regard_du_coach": "Le 4 est-il à l'arrêt complet, large, avant que le 2 ne démarre ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 2 fait deux pas francs vers le cercle pour piéger D2, puis remonte en frôlant l'épaule extérieure du 4. Le 1 regarde le 2 sans passer trop tôt.",
+      "defense": "D2 est entraîné vers la raquette et doit choisir son passage. D4 hésite entre rester sur le poseur et aider.",
+      "regard_du_coach": "Y a-t-il un couloir entre le 2 et le 4 ? Le setup est-il visible ?"
+    },
+    {
+      "temps": "3",
+      "attaque": "Si D2 poursuit dans le dos, le 2 enroule en curl vers la raquette et reçoit du 1 dans sa course. Si D2 passe dessous, le 2 s'écarte en fade vers l'aile droite et tire.",
+      "defense": "D2 suit en trail ou glisse sous l'écran. D5 monte ou reste bas selon la lecture. D3 reste sur le 3.",
+      "regard_du_coach": "Le 2 choisit-il la bonne sortie selon les hanches de D2 ? Le 1 passe-t-il à ce moment-là ?"
+    },
+    {
+      "temps": "4",
+      "attaque": "Si D2 anticipe par le haut avant l'écran, le 2 coupe back-door vers le cercle. Après son écran, le 4 reste disponible : il roule vers le panier ou s'écarte au poste haut.",
+      "defense": "D2 est battu dans le dos. D4 ou D5 doivent aider ou changer. Si les défenseurs changent, D4 se retrouve sur le tireur.",
+      "regard_du_coach": "Le poseur décroche-t-il vers le cercle sur un changement ? L'équipe reste-t-elle écartée ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au meneur d'attendre que le tireur ait lu son défenseur avant de passer. Il décale son angle par un dribble si besoin et livre la balle dans la poche de tir ou dans la course du curl.",
+    "arriere": "Demande à l'arrière de piéger son défenseur vers la raquette, de frôler l'épaule du poseur, puis de lire : curl, fade, tir direct ou back-door. Il garde les mains en cible.",
+    "ailier": "Demande à l'ailier de garder le coin ou l'aile opposée pour garder l'espace. Quand il pose l'écran à son tour, il s'immobilise au contact, puis décroche vers le cercle si la défense change.",
+    "ailier_fort": "Demande à l'ailier fort de descendre avec intention, de planter un écran large et immobile, puis de rouler au panier ou de s'écarter au poste haut après le contact.",
+    "pivot": "Demande au pivot de rester en haut de la raquette pour donner un point de passe et de ne pas gêner la coupe. Il peut aussi poser le down screen à la place du 4."
+  },
+  "points_observation": [
+    "Le poseur arrive à l'arrêt complet, avec un écran large et sans bouger au contact.",
+    "Le tireur fait un setup visible de deux pas vers la raquette avant de démarrer.",
+    "Le tireur frôle l'épaule du poseur, sans couloir entre eux.",
+    "Le tireur lit les hanches du défenseur et choisit curl, fade ou back-door.",
+    "Le passeur attend la lecture, puis délivre une passe tendue dans la poche de tir.",
+    "Les deux autres attaquants gardent l'espace et ne bouchent pas la raquette."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le tireur sprinte droit vers l'écran sans préparation.",
+      "cause": "Il cherche à aller vite et ne pense pas à attirer son défenseur.",
+      "correction_coach": "Fais refaire l'action au ralenti en imposant deux pas francs vers la raquette, puis un changement de rythme brutal à l'arrivée sur le poseur."
+    },
+    {
+      "erreur": "Un couloir reste ouvert entre le tireur et le poseur.",
+      "cause": "Le tireur passe trop loin de l'écran, par peur du contact.",
+      "correction_coach": "Place un plot contre le poseur et demande au tireur de le frôler avec l'épaule extérieure à chaque passage."
+    },
+    {
+      "erreur": "Le tireur sort toujours au même endroit, sans lire le défenseur.",
+      "cause": "Le mouvement est appris par cœur, sans regarder les hanches du défenseur.",
+      "correction_coach": "Fais annoncer à voix haute « curl », « fade » ou « back-door » par un défenseur, puis alterne pour forcer la lecture."
+    },
+    {
+      "erreur": "Le poseur bouge au contact ou part trop tôt.",
+      "cause": "Il veut déjà se placer pour la suite et oublie que l'écran doit être fixe.",
+      "correction_coach": "Demande-lui de compter « un » en silence au contact avant de rouler ou de s'écarter."
+    }
+  ],
+  "retenir": [
+    "Prépare toujours l'écran en attirant le défenseur vers la raquette.",
+    "Le tireur frôle l'épaule du poseur, sans couloir.",
+    "Défenseur dans le dos : curl. Défenseur dessous : fade.",
+    "Défenseur trop haut : coupe back-door immédiatement."
+  ],
+  "quiz": [
+    {
+      "question": "Ton arrière sprinte droit vers l'écran et son défenseur le suit sans être gêné. Quelle est la cause la plus probable ?",
+      "options": [
+        "Il n'a pas attiré son défenseur vers la raquette avant de démarrer",
+        "Le poseur est trop grand",
+        "Le passeur est trop près",
+        "Le 3 est dans le coin"
+      ],
+      "bonne": 0,
+      "explication": "Sans setup, le défenseur n'est pas piégé et suit la course sans heurter le poseur. Le préparer vers la raquette est la base de l'action."
+    },
+    {
+      "question": "Sur le pin-down, D2 passe sous l'écran pour fermer la raquette. Que demandes-tu au tireur ?",
+      "options": [
+        "Un curl serré dans la raquette",
+        "Un fade derrière l'arc pour un tir en rythme",
+        "Un écran sur le défenseur du passeur",
+        "Rester immobile sous le cercle"
+      ],
+      "bonne": 1,
+      "explication": "En passant dessous, D2 laisse l'extérieur ouvert : le fade donne un tir en rythme. Le curl irait dans le trafic qu'il vient de fermer."
+    },
+    {
+      "question": "Après le contact, D4 change sur le tireur. Que dois-tu voir de la part du poseur ?",
+      "options": [
+        "Il reste planté au poste bas",
+        "Il retourne au coude",
+        "Il décroche vers le cercle pour recevoir",
+        "Il pose un second écran sur le passeur"
+      ],
+      "bonne": 2,
+      "explication": "Sur un changement, le poseur se retrouve souvent avec un défenseur plus petit ou retardé : il glisse vers le panier et le passeur doit le voir."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de down screens posés à l'arrêt et nombre de tirs ouverts obtenus à la réception.",
+    "Choix de sortie du tireur (curl, fade, back-door) cohérent avec la réaction du défenseur.",
+    "Nombre de fautes d'écran ou d'écrans en mouvement sifflés."
+  ],
+  "duree_presentation_min": 10
+}

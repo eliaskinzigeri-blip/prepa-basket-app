@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d08-e1",
+    "lesson_id": "d08",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Pénétration, arrêt deux appuis et ressortie synchronisée",
+    "resume": "Les dribbleurs attaquent un plot d'aide tête haute, s'arrêtent sur deux pieds et ressortent vers des coéquipiers qui glissent au coin ou remontent à l'aile.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place deux colonnes de dribbleurs au sommet et à l'aile gauche, deux receveurs sans ballon sur l'aile droite et dans le coin droit, et deux plots dans la raquette représentant l'aide. Le dribbleur part en ligne droite vers le plot de son couloir, s'arrête sur deux appuis avant le plot et lève la tête. En même temps, l'ailier glisse au coin ou le coin remonte à l'aile pour recevoir la passe ressortie et enchaîner un tir. Rotation : le dribbleur remplace le receveur, le receveur va chercher son rebond et rejoint les dribbleurs.",
+    "deroulement": [
+      {"etape": "Mise en place du rythme sans balle", "duree_min": 2, "description": "Montre l'arrêt à deux temps devant le plot et le déplacement simultané de l'ailier vers le coin ou du coin vers l'aile."},
+      {"etape": "Série glissement au coin (drift)", "duree_min": 3, "description": "Le porteur part du sommet vers le coude droit ; l'ailier droit glisse jusqu'au coin pour recevoir la passe ressortie et tirer."},
+      {"etape": "Série remontée à l'aile (lift)", "duree_min": 3, "description": "Le porteur attaque depuis l'aile gauche vers la ligne de fond ou la peinture ; le joueur du coin droit remonte vers l'aile pour recevoir et tirer."}
+    ],
+    "consignes_coach": [
+      "Tête levée pendant le dribble : regarde le plot devant toi, pas le ballon.",
+      "Arrête-toi sur deux appuis solides avant le plot, sans jamais sauter pour passer.",
+      "Sans ballon, démarre ton glissement dès que le dribble part vers toi.",
+      "Passe tendue à hauteur de poitrine, dans les mains du tireur déjà fléchi."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "8 pénétrations sur 10 se terminent par un arrêt équilibré à deux pieds sans sauter.",
+      "Le joueur sans ballon se déplace pendant le dribble et non après l'arrêt du porteur.",
+      "Les passes ressorties arrivent dans les mains du receveur prêt à tirer."
+    ],
+    "erreurs_frequentes": [
+      "Sauter en l'air devant le plot avant de lâcher la balle.",
+      "Attendre que le porteur soit arrêté pour commencer à glisser vers le coin.",
+      "Faire une passe en cloche trop lente au lieu d'une passe tendue."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec une seule colonne de dribbleurs et un seul receveur sur le côté droit, puis inverse à gauche.",
+      "plus_de_joueurs": "Utilise les deux côtés du terrain en simultané (sommet vers aile droite et aile gauche vers coin gauche)."
+    },
+    "variante_plus_facile": "Le porteur effectue deux dribbles maximum à allure modérée et passe à l'arrêt complet.",
+    "variante_plus_difficile": "Place-toi face à la raquette avec un ou deux bras levés : bras levés = passe ressortie, bras baissés = finition en double-pas.",
+    "progression": "L'exercice suivant ajoute deux vrais défenseurs pour forcer le porteur à lire s'il doit finir ou ressortir."
+  },
+  {
+    "id": "d08-e2",
+    "lesson_id": "d08",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 lecture de l'aide : finir ou ressortir au coin",
+    "resume": "En 2c2, le porteur attaque un intervalle pendant que le partenaire s'écarte pour sanctionner si l'aide sort de la raquette.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers alternés (côté droit puis côté gauche), un groupe au travail et les autres en attente derrière la ligne médiane. Chaque séquence oppose deux attaquants (un porteur au sommet, un receveur sur l'aile) à deux défenseurs : le premier défend le porteur en retard d'un pas, le deuxième part avec un pied dans la raquette. Le porteur pénètre fort. Si l'aide sort devant lui, il ressort sur le partenaire qui a glissé au coin ; sinon il finit. Rotation toutes les deux actions.",
+    "deroulement": [
+      {"etape": "Explication et exemple", "duree_min": 2, "description": "Montre les deux cas de figure : aide qui reste = double-pas ; aide qui sort = arrêt deux appuis et passe au coin."},
+      {"etape": "Manche côté droit", "duree_min": 4, "description": "Les duos attaquent côté droit. Le deuxième défenseur décide librement d'aider ou de rester près du receveur."},
+      {"etape": "Manche côté gauche", "duree_min": 4, "description": "Même duel côté gauche pour obliger les porteurs à pénétrer et passer main gauche également."}
+    ],
+    "consignes_coach": [
+      "Porteur : attaque le buste du deuxième défenseur pour le forcer à choisir.",
+      "Si personne ne te barre la route, finis jusqu'au cercle sans chercher la passe.",
+      "Partenaire sans ballon : glisse au coin pour ne jamais rester caché derrière l'aide.",
+      "Défenseurs : parlez et décidez vite qui prend le ballon et qui couvre le coin."
+    ],
+    "regles_et_score": "Chaque duo joue 4 attaques puis passe en défense. 2 points pour un panier marqué sur finition directe sans aide, 3 points pour un panier marqué après passe ressortie sur aide engagée, 1 point pour un tir ouvert créé après ressortie même manqué. -1 point si le porteur saute pour passer ou si le non-porteur coupe dans son couloir. Le duo avec le plus de points après deux passages gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des actions produisent un choix cohérent avec la réaction du deuxième défenseur.",
+      "Aucune passe sautée sur l'ensemble des deux manches.",
+      "Le joueur sans ballon reste toujours derrière l'arc pendant la pénétration."
+    ],
+    "erreurs_frequentes": [
+      "Passer au coin alors que l'aide n'a pas bougé et que la voie vers le panier était libre.",
+      "S'arrêter trop loin du deuxième défenseur sans l'obliger à sortir.",
+      "Couper vers la raquette au moment où le porteur attaque."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Garde quatre joueurs en continu sur un seul côté en inversant attaque et défense toutes les deux actions.",
+      "plus_de_joueurs": "Ouvre un second demi-terrain pour faire tourner deux groupes de 2c2 en parallèle."
+    },
+    "variante_plus_facile": "Le premier défenseur part deux pas derrière le porteur et le deuxième défenseur ne peut pas faire de feinte d'aide.",
+    "variante_plus_difficile": "Le premier défenseur part devant le porteur et le receveur doit compter deux dribbles maximum pour lire la sortie défensive s'il ne tire pas.",
+    "progression": "L'exercice suivant passe à trois joueurs pour intégrer la rotation défensive et la passe supplémentaire."
+  },
+  {
+    "id": "d08-e3",
+    "lesson_id": "d08",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 avec brèche : passe ressortie et passe supplémentaire",
+    "resume": "Après une brèche initiale dans la raquette, les trois attaquants enchaînent passe ressortie, déplacement sans ballon et passe supplémentaire face aux rotations.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec des équipes de trois : trois attaquants (sommet, aile droite, coin gauche) face à trois défenseurs. Un autre trio attend au milieu de terrain pour relayer. Sur ta passe de lancement au sommet, le défenseur du sommet s'efface volontairement d'un pas sur le côté pour laisser une première pénétration. Les deux autres défenseurs doivent alors fermer la raquette puis effectuer une rotation sur la passe ressortie. L'attaque cherche la passe ressortie puis la passe supplémentaire. Rotation des trios toutes les trois actions.",
+    "deroulement": [
+      {"etape": "Mise en place des rotations", "duree_min": 2, "description": "Montre au ralenti la pénétration du sommet, le glissement de l'aile au coin et la remontée du côté opposé pour la passe supplémentaire."},
+      {"etape": "Série avec deux passes obligatoires", "duree_min": 5, "description": "Le porteur ressort la balle, et le premier receveur doit obligatoirement vérifier s'il peut donner la passe supplémentaire au troisième attaquant."},
+      {"etape": "Série lecture libre", "duree_min": 5, "description": "Le premier receveur tire s'il est ouvert, ou donne la passe supplémentaire si un défenseur sort fort sur lui."}
+    ],
+    "consignes_coach": [
+      "Premier porteur : attaque l'axe pour attirer les deux défenseurs de la raquette.",
+      "Non-porteurs : dès le départ en dribble, glissez pour offrir deux cibles opposées.",
+      "Premier receveur : si ton défenseur sprinte sur toi, passe tout de suite à ton partenaire seul !",
+      "Après ta passe ressortie, sors vite de la raquette pour libérer l'espace."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "À chaque pénétration, les deux non-porteurs se placent dans des angles de passe ouverts.",
+      "Au moins 6 actions sur 10 aboutissent à un tir ouvert sans défenseur à moins d'un bras.",
+      "Le porteur qui a ressorti le ballon libère aussitôt la raquette vers l'extérieur."
+    ],
+    "erreurs_frequentes": [
+      "Rester dans la raquette après avoir fait la passe ressortie et gêner la passe suivante.",
+      "Forcer un tir contesté après la première passe ressortie alors que le troisième joueur est grand ouvert.",
+      "Hésiter en attaque et laisser la défense récupérer toutes ses positions."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 en gardant seulement deux défenseurs qui doivent couvrir les trois attaquants.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur deux demi-terrains."
+    },
+    "variante_plus_facile": "Le premier défenseur ne revient pas en poursuite après avoir laissé la brèche initiale.",
+    "variante_plus_difficile": "Supprime la brèche initiale : l'attaque doit gagner son premier duel en 1c1 pour déclencher les rotations.",
+    "progression": "L'exercice suivant passe en jeu réduit compté avec obligation de pénétrer avant de tirer."
+  },
+  {
+    "id": "d08-e4",
+    "lesson_id": "d08",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 à l'arc : entrer dans la peinture pour ouvrir le tir",
+    "resume": "En 3c3, aucun tir extérieur n'est valable tant qu'un attaquant n'a pas posé les deux pieds dans la raquette et lu l'aide.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 3c3 avec des plots repères derrière l'arc (sommet, deux ailes, deux coins) et une équipe en attente. Aucun tir extérieur n'est autorisé tant qu'un porteur n'a pas posé les deux pieds dans la raquette en dribble. Dès qu'il pénètre, les deux autres attaquants doivent changer de repère (glisser au coin ou remonter vers l'aile et le sommet) pour ouvrir des passes. L'équipe qui défend passe en attaque après deux possessions, l'attaque sort.",
+    "deroulement": [
+      {"etape": "Présentation des règles et des repères", "duree_min": 2, "description": "Montre comment les plots aident les deux partenaires à rester larges pendant la pénétration."},
+      {"etape": "Manche 1 (14 secondes)", "duree_min": 5, "description": "Les équipes doivent toucher la peinture en dribble avant de pouvoir tirer à l'extérieur ou finir près du cercle."},
+      {"etape": "Manche 2 (enchaînement obligatoire)", "duree_min": 5, "description": "Si la première pénétration ne donne pas de tir immédiat, la passe ressortie doit enchaîner sur une passe supplémentaire ou une deuxième pénétration."}
+    ],
+    "consignes_coach": [
+      "Tant que personne n'a touché la raquette en dribble, pas de tir extérieur !",
+      "Pénètre pour attirer une aide, pas pour forcer contre deux défenseurs.",
+      "Partenaires : quittez votre plot pour prendre le plot libre dès que le dribble entre.",
+      "Parlez : criez « seul ! » quand votre défenseur vous abandonne pour aider."
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier près du cercle sans aide : 2 points. Panier à l'extérieur après passe ressortie depuis la peinture : 3 points (4 points si précédé d'une passe supplémentaire). Un tir extérieur pris avant qu'un dribbleur ait touché la raquette annule le panier et rend la balle. -1 point par passe sautée dans la peinture. Première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "100 % des tirs extérieurs suivent une pénétration ayant atteint la raquette.",
+      "Les non-porteurs changent de repère pendant le dribble dans au moins 70 % des actions.",
+      "Moins de 2 pertes de balle par équipe sur la manche."
+    ],
+    "erreurs_frequentes": [
+      "Dribbler juste à la limite de la raquette sans vraiment menacer le panier et sans attirer d'aide.",
+      "Oublier de bouger sans ballon une fois la pénétration lancée.",
+      "Forcer un tir difficile dans la peinture malgré l'arrivée de deux défenseurs."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 avec un passeur fixe au sommet qui ne peut pas tirer mais sert d'appui.",
+      "plus_de_joueurs": "Organise deux demi-terrains en parallèle ou quatre équipes de trois qui tournent toutes les deux possessions."
+    },
+    "variante_plus_facile": "Il suffit de franchir la ligne à trois points d'un pas en dribble pour valider la pénétration.",
+    "variante_plus_difficile": "Limite à 3 dribbles par joueur pour obliger à attaquer droit vers la peinture sans contourner.",
+    "progression": "L'exercice suivant passe à quatre contre quatre avec des espaces réduits et davantage d'aides à lire."
+  },
+  {
+    "id": "d08-e5",
+    "lesson_id": "d08",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 double avantage : pénétration, ressortie et passe bonus",
+    "resume": "En 4c4, l'équipe attaque vite un intervalle et enchaîne pénétrations et passes ressorties pour battre les rotations défensives.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec quatre postes derrière l'arc (sommet, deux ailes, un coin) et une équipe de quatre en relève sur la ligne médiane. Un porteur doit attaquer l'intervalle dans les six premières secondes. Dès qu'il fixe une aide, il doit effectuer une passe ressortie sur deux appuis au sol ; si un défenseur sort contester le receveur, celui-ci doit enchaîner par une passe supplémentaire ou une seconde pénétration. Les équipes tournent toutes les deux possessions, avec comptage des bonus par la relève.",
+    "deroulement": [
+      {"etape": "Rappel des principes", "duree_min": 2, "description": "Rappelle la règle des deux pieds au sol devant l'aide, du glissement au coin et de la passe supplémentaire."},
+      {"etape": "Manche 1 (14 secondes)", "duree_min": 5, "description": "Les équipes jouent avec les règles de pénétration rapide dans les six premières secondes."},
+      {"etape": "Régulation coach", "duree_min": 2, "description": "Arrête le jeu pour montrer une bonne séquence de double avantage et corriger les placements figés."},
+      {"etape": "Manche 2 (avec prise de décision rapide)", "duree_min": 5, "description": "Le jeu reprend en conservant la règle : tout receveur qui bloque la balle plus de deux secondes perd l'avantage."}
+    ],
+    "consignes_coach": [
+      "Attaquez le premier intervalle vite, pas après dix secondes de passes à l'arrêt.",
+      "Fixez le deuxième défenseur : ne passez pas avant qu'il quitte son attaquant.",
+      "Côté faible : soyez déjà prêts à punir ou à re-attaquer sur la passe supplémentaire.",
+      "Quand le porteur sort de la raquette sans ballon, il remplace l'espace libre derrière."
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier à 2 points : 2 points ; à 3 points : 3 points. Bonus : +1 point si le panier suit une passe ressortie depuis la raquette, +2 points s'il suit une passe ressortie puis une passe supplémentaire ou une deuxième pénétration sans perte de rythme. Malus : -1 point si le ballon reste bloqué au même joueur sans tir ni passe plus de deux secondes après une sortie. Première équipe à 18 points gagne.",
+    "criteres_reussite": [
+      "Au moins 4 paniers bonifiés par manche grâce aux passes ressorties ou supplémentaires.",
+      "Moins de 2 pertes de balle sur passe sautée ou interception dans la raquette.",
+      "Les 4 joueurs restent écartés à plus de 3 mètres les uns des autres pendant chaque pénétration."
+    ],
+    "erreurs_frequentes": [
+      "Ralentir la circulation après la première passe ressortie et laisser la défense se replacer.",
+      "Rester collé dans la raquette après avoir pénétré et passé.",
+      "Déclencher la passe ressortie trop tôt avant d'avoir réellement attiré l'aide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes bonus de passe ressortie et passe supplémentaire.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre sur un demi-terrain, ou passe à 5c5 avec un cinquième joueur dans le deuxième coin."
+    },
+    "variante_plus_facile": "Passe à 18 secondes par possession et autorise un joueur fixe dans le coin côté fort qui ne peut pas être aidé.",
+    "variante_plus_difficile": "Interdis tout tir sur la première pénétration : une passe ressortie minimum est obligatoire avant de marquer.",
+    "progression": "Le match à thème final applique ces automatismes en 5c5 avec un intérieur ou cinq extérieurs."
+  },
+  {
+    "id": "d08-e6",
+    "lesson_id": "d08",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : la raquette ouvre l'arc",
+    "resume": "Match 5c5 où chaque panier marqué après pénétration et passe ressortie rapporte des points bonus à l'équipe.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les deux minutes. Les attaquants s'organisent autour de la raquette (cinq extérieurs, ou quatre extérieurs et un intérieur qui libère le couloir opposé). Chaque possession démarre par une remise depuis le sommet. Un joueur remplaçant tient le rôle d'observateur du thème à côté de toi et compte les passes ressorties propres, les passes supplémentaires et les passes sautées. Deux manches de 5 minutes.",
+    "deroulement": [
+      {"etape": "Briefing du thème", "duree_min": 3, "description": "Explique les rôles des 5 joueurs pendant une pénétration et le barème des points bonus."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Match en 5c5 avec décompte en direct des bonus et annonce à voix haute des belles passes ressorties."},
+      {"etape": "Mise au point coach", "duree_min": 2, "description": "Corrige un point précis par équipe : arrêt sur deux appuis, glissement au coin ou circulation côté faible."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Reprise du match en mettant l'accent sur la passe supplémentaire après rotation défensive."},
+      {"etape": "Bilan et analyse collective", "duree_min": 3, "description": "Compare les points bonus entre les deux manches et fais verbaliser les joueurs sur ce qui a libéré les tirs."}
+    ],
+    "consignes_coach": [
+      "Pénétrez pour faire bouger l'aide, pas pour vous enfermer sous l'arceau.",
+      "Deux pieds au sol avant de passer : gardez le contrôle de votre pivot.",
+      "Les quatre sans ballon : élargissez l'espace, ne coupez jamais dans le dribble.",
+      "Après la passe ressortie, lisez la défense : tir ouvert ou passe supplémentaire !"
+    ],
+    "regles_et_score": "Deux manches de 5 minutes, possession de 16 secondes. Panier à 2 points : 2 points ; derrière l'arc : 3 points. Bonus thème : +1 point pour tout panier inscrit après une passe ressortie depuis la raquette ; +2 points si ce panier suit une passe ressortie puis une passe supplémentaire sans que le ballon ne s'arrête. Malus : -1 point par passe sautée en l'air dans la raquette. L'équipe totalisant le plus de points à la fin des deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 5 passes ressorties propres depuis la raquette par équipe et par manche.",
+      "Au plus 2 passes sautées en l'air sur tout le match.",
+      "Au moins 3 tirs ouverts créés à l'arc après pénétration par manche."
+    ],
+    "erreurs_frequentes": [
+      "Oublier l'écartement des cinq joueurs et entasser la raquette sous la pression du score.",
+      "Tenter des passes spectaculaires à travers deux défenseurs au lieu de ressortir simple.",
+      "Rester statique côté faible sans se préparer au tir ou à la passe supplémentaire."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain avec les mêmes règles et un coach ou joueur blessé qui note les bonus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : deux équipes jouent une manche de 4 minutes, la troisième arbitre, note les bonus et prend la relève."
+    },
+    "variante_plus_facile": "Retire le malus sur la passe sautée et accorde +1 point même si le tir ouvert après passe ressortie est manqué.",
+    "variante_plus_difficile": "Joue sur tout le terrain après panier ou rebond pour devoir enchaîner transition puis pénétration-ressortie en 16 secondes.",
+    "progression": "Ce match valide la lecture de l'aide en 5c5 et prépare la leçon suivante sur le jeu à deux avec écran sur porteur (pick and roll)."
+  }
+]

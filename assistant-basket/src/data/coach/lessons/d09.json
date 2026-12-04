@@ -1,0 +1,137 @@
+{
+  "id": "d09",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Le premier écran : pick and roll simple à deux et à cinq",
+  "resume": "Tu enseignes à l'équipe le timing d'un écran sur porteur immobile, la lecture simple à deux entre porteur et poseur, et l'écartement indispensable des trois autres joueurs.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, le poseur s'immobilise avant le départ du porteur qui le frôle épaule contre hanche, puis l'équipe exploite la réaction défensive (tir si dessous, attaque et passe au poseur ou au coin si dessus/sortie haute) avec trois partenaires restés larges.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "L'écran sur porteur, ou pick and roll, est l'action collective la plus utilisée au basket, mais elle ne fonctionne que si les cinq joueurs comprennent leur rôle. Deux joueurs collaborent directement : le poseur vient bloquer la course du défenseur du porteur, puis pivote vers le panier ou s'écarte au tir. Pour toi, coach, l'objectif est double. D'abord, installer un timing propre entre le porteur et le poseur pour éviter les écrans mobiles et les passes dans le trafic. Ensuite, apprendre aux trois autres joueurs à tenir leur largeur dans les coins et sur les ailes. Sans cet écartement collectif, le défenseur opposé aide sur la plongée au cercle et bloque toute l'action à deux."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain avec 1 au sommet, 2 et 3 dans les coins ou sur l'aile opposée, 4 dans le coin côté faible et 5 qui monte poser l'écran au sommet. Avant d'ajouter la pleine opposition, fais répéter deux repères précis sans faute : 5 s'arrête complètement pieds ancrés avant le départ de 1, et 1 fixe son défenseur à l'opposé avant de frôler la hanche de 5. Donne ensuite des consignes claires aux défenseurs : passer dessous, passer dessus, reculer bas dans la raquette ou sortir haut devant le porteur. Demande aux trois non-porteurs de rester immobiles derrière l'arc tant que la balle n'a pas été passée."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe ou sur le côté pour juger à la fois l'immobilité du poseur et la distance du porteur. Vérifie que 5 est arrêté avant que 1 ne démarre, et que 1 frôle bien l'épaule de 5 sans laisser passer le défenseur entre eux. Regarde ensuite les yeux du porteur : ralentit-il d'une fraction de seconde après l'écran pour lire les deux défenseurs, ou fonce-t-il tête baissée dans le mur ? Surveille enfin les trois joueurs sans ballon : si le joueur du coin monte ou coupe au moment où 5 plonge vers le cercle, arrête l'action pour montrer qu'il ferme le couloir de passe."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique aux jeunes qu'un écran est un mur immobile, jamais un coup d'épaule en mouvement. Donne deux mots-clés faciles à retenir : « Arrêt d'abord, épaule contre hanche ensuite ». Montre au porteur qu'il doit d'abord faire un pas de feinte à l'opposé de l'écran pour pousser son défenseur dedans, puis passer si près du poseur que leurs maillots se touchent. Pour la lecture, utilise deux phrases courtes : « S'il passe dessous, je tire ; s'il passe dessus, j'attaque et je regarde le grand qui roule ». Rappelle enfin aux trois extérieurs qu'en restant larges dans les coins, ils interdisent aux défenseurs d'aider sous le cercle."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient la balle au sommet pendant que 5 monte de la raquette pour poser l'écran. 2 est sur l'aile gauche, 3 dans le coin gauche et 4 dans le coin droit, bien larges.",
+      "defense": "D1 défend face à 1, D5 suit 5 en annonçant l'écran. D2, D3 et D4 restent dans leurs couloirs de surveillance côté aile et coins.",
+      "regard_du_coach": "1 patiente et fixe D1 d'un pas à gauche pendant que 5 s'arrête complètement sur ses deux pieds."
+    },
+    {
+      "temps": "2",
+      "attaque": "5 est immobile : 1 démarre à droite en frôlant l'épaule et la hanche de 5. 2, 3 et 4 maintiennent leurs appuis larges derrière l'arc.",
+      "defense": "Si D1 passe dessous l'écran, 1 a de l'espace derrière 5. Si D1 passe dessus, il reste bloqué ou en retard sur le dos de 1.",
+      "regard_du_coach": "Aucun espace entre 1 et 5 au passage de l'écran ; 5 ne bouge pas tant que D1 n'a pas heurté ou contourné l'écran."
+    },
+    {
+      "temps": "3",
+      "attaque": "D1 est passé dessus : 1 attaque vers le coude droit en gardant D1 dans son dos. 5 pivote face au ballon et plonge vite vers le cercle, mains prêtes.",
+      "defense": "D5 sort haut devant 1 pour freiner le dribble, laissant la raquette derrière lui. D4 hésite dans le coin droit entre 4 et la plongée de 5.",
+      "regard_du_coach": "5 ouvre ses hanches vers la balle en roulant et 1 garde son calme sans foncer dans D5."
+    },
+    {
+      "temps": "4",
+      "attaque": "1 lit la sortie haute de D5 et glisse la passe à 5 qui plonge au cercle ; si D4 vient fermer sur 5, 1 ou 5 renverse vers 4 ouvert dans le coin droit.",
+      "defense": "D5 est dépassé par la passe, D4 ferme la peinture au dernier moment et laisse 4 sans opposition à trois points.",
+      "regard_du_coach": "La passe est simple (tendue ou à terre) et les trois partenaires sans ballon sont restés disponibles derrière l'arc."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'attendre l'arrêt complet du poseur, de fixer son défenseur à l'opposé avant de frôler l'écran et de ralentir légèrement après le passage pour lire les deux défenseurs.",
+    "arriere": "Demande au 2, lorsqu'il utilise l'écran sur l'aile, de tirer si le défenseur passe dessous ou d'attaquer l'intervalle si le défenseur passe dessus ; sans ballon, il reste large dans le coin pour interdire l'aide.",
+    "ailier": "Demande au 3 de tenir l'aile ou le coin côté faible afin d'empêcher son défenseur d'aider sur la plongée au cercle, prêt pour le tir en réception si la défense ferme la peinture.",
+    "ailier_fort": "Demande au 4 de maintenir un écartement strict dans le coin opposé quand le 5 pose l'écran, et lorsqu'il pose lui-même un écran, de choisir entre plongée au cercle ou écartement au tir selon ses qualités.",
+    "pivot": "Demande au 5 de sprinter vers l'écran puis de s'arrêter net pieds larges et immobiles avant le passage, d'encaisser le contact sans bouger puis de pivoter face à la balle pour plonger mains prêtes vers le panier."
+  },
+  "points_observation": [
+    "Le poseur est complètement arrêté et équilibré avant que le porteur ne démarre.",
+    "Le porteur fixe son défenseur à l'opposé puis frôle l'écran épaule contre hanche.",
+    "Le poseur pivote face au ballon pour garder un contact visuel permanent en plongeant au cercle.",
+    "Si le défenseur passe dessous, le porteur s'arrête et prend un tir ouvert s'il est à sa distance.",
+    "Si le défenseur passe dessus et que le deuxième défenseur sort haut, la passe part vers le poseur ou le coin libre.",
+    "Les trois autres attaquants gardent la raquette libre en restant derrière l'arc aux ailes et dans les coins."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur démarre en dribble avant que le poseur soit arrêté.",
+      "cause": "Il est pressé de jouer l'écran et ne regarde pas l'installation du partenaire.",
+      "correction_coach": "Demande au poseur de crier « prêt ! » ou de taper dans ses mains quand ses deux pieds sont ancrés ; le porteur n'a pas le droit de bouger avant ce signal."
+    },
+    {
+      "erreur": "Le porteur passe à plus d'un mètre de l'épaule du poseur.",
+      "cause": "Il n'a pas fixé son défenseur à l'opposé et prend une trajectoire trop large.",
+      "correction_coach": "Place un plot au pied du poseur et impose au porteur de frotter sa hanche contre l'épaule du poseur, tout en faisant un pas de feinte opposé avant le départ."
+    },
+    {
+      "erreur": "Le porteur fonce tête baissée dans deux défenseurs ou s'enferme dans le trafic.",
+      "cause": "Il oublie de changer de rythme pour lire la position du défenseur du poseur.",
+      "correction_coach": "Fige l'action juste après l'écran et demande au porteur de dire à voix haute où est le grand défenseur (bas ou haut) avant de faire sa passe."
+    },
+    {
+      "erreur": "Un des trois autres joueurs coupe dans la raquette pendant l'action à deux.",
+      "cause": "Il veut toucher la balle et oublie qu'il protège l'espace de plongée du poseur.",
+      "correction_coach": "Donne une zone interdite : aucun autre joueur ne peut mettre un pied dans la raquette tant que l'écran porteur est en cours."
+    }
+  ],
+  "retenir": [
+    "Toujours attendre l'arrêt complet du poseur avant de démarrer.",
+    "Fixer le défenseur à l'opposé, puis passer épaule contre hanche.",
+    "Défenseur dessous : tir ; défenseur dessus : attaque de l'espace.",
+    "Lire le deuxième défenseur : recul = espace, sortie haute = passe au poseur.",
+    "Les trois autres attaquants tiennent les ailes et les coins."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant le 5c5, ton meneur part systématiquement en dribble avant que ton pivot ne soit immobile, ce qui provoque des fautes offensives. Que corriges-tu ?",
+      "options": [
+        "Tu demandes au pivot de courir en reculant avec le meneur",
+        "Tu demandes au meneur d'attendre le signal vocal ou l'arrêt complet des deux pieds du poseur après une feinte opposée",
+        "Tu supprimes les écrans et ne joues plus qu'en un contre un",
+        "Tu fais poser l'écran à deux mètres du défenseur pour éviter tout contact"
+      ],
+      "bonne": 1,
+      "explication": "L'écran doit être immobile au moment du passage : fixer d'abord le défenseur à l'opposé donne au poseur la demi-seconde nécessaire pour ancrer ses appuis."
+    },
+    {
+      "question": "Sur un écran au sommet, le défenseur du porteur passe dessous l'écran et le défenseur du pivot reste bas dans la raquette. Quel choix attends-tu du porteur ?",
+      "options": [
+        "Qu'il force un double-pas dans la raquette encombrée",
+        "Qu'il s'arrête derrière l'écran pour prendre son tir ouvert s'il est dans sa portée",
+        "Qu'il recule jusqu'à la ligne médiane sans regarder le panier",
+        "Qu'il passe immédiatement la balle au pivot déjà collé à son défenseur"
+      ],
+      "bonne": 1,
+      "explication": "Passer dessous et reculer ferme l'accès au cercle mais laisse un tir ouvert derrière l'écran : il faut sanctionner au tir ou attaquer ensuite s'il sort trop tard."
+    },
+    {
+      "question": "Pendant un écran porteur entre 1 et 5 au sommet, pourquoi exiges-tu que 2, 3 et 4 restent larges dans les coins et sur l'aile opposée ?",
+      "options": [
+        "Pour qu'ils économisent leur énergie pour le repli",
+        "Pour éviter toute passe de soutien",
+        "Pour vider la raquette devant la plongée de 5 et empêcher leurs défenseurs d'aider sans laisser un tir ouvert",
+        "Pour forcer les arbitres à siffler les trois secondes"
+      ],
+      "bonne": 2,
+      "explication": "Si les trois non-porteurs restent écartés derrière l'arc, la raquette reste libre pour le roulement du poseur et toute aide défensive libère un shooteur."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de fautes d'écran en mouvement sifflées par match (objectif : tendre vers zéro).",
+    "Nombre d'écrans passés épaule contre hanche où le poseur pivote face au ballon pour rouler.",
+    "Part des actions sur écran porteur produisant soit un tir ouvert (dessous), soit un avantage pour le poseur ou un extérieur démarqué (dessus/sortie haute)."
+  ],
+  "duree_presentation_min": 10
+}

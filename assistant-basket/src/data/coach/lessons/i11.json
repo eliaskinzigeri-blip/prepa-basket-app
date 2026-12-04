@@ -1,0 +1,136 @@
+{
+  "id": "i11",
+  "level": "intermediaire",
+  "theme": "Écrans sans ballon",
+  "title": "Le hand-off (DHO) : enseigner le main-à-main à l'équipe",
+  "resume": "Tu apprends à ton équipe à utiliser le main-à-main en dribble pour faire arriver un joueur lancé, à protéger la transmission et à punir les défenseurs qui anticipent par un back-door ou un keep.",
+  "objectif_equipe": "À la fin, chaque duo donneur-receveur réalise un DHO épaule contre épaule sans perte de balle, et l'équipe choisit la bonne réponse (tir, prise d'angle, back-door ou keep) selon la réaction des défenseurs, pendant que les trois autres joueurs écartent le jeu.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le main-à-main en dribble (DHO) associe une remise courte et un écran dans un seul geste : le porteur dribble vers un partenaire, lui dépose le ballon dans les mains et fait obstacle avec son corps devant le défenseur du receveur. Pour ton équipe, l'intérêt est collectif : le receveur arrive lancé, sans temps mort, et les trois autres joueurs occupent l'espace pour empêcher les aides. Tu fais donc travailler un duo qui crée l'action et trois joueurs qui écartent le jeu. Tu apprends aussi à l'équipe à punir les défenseurs qui anticipent la remise, par un back-door ou par un keep, c'est-à-dire le donneur qui garde le ballon et attaque l'espace libéré."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Commence sur une aile avec un duo : le 5 au coude avec le ballon, le 2 au coin. Les trois autres (1, 3, 4) se placent derrière l'arc, loin de l'action, pour garder les défenseurs à leur côté. Demande au 5 de dribbler vers l'aile, de s'arrêter en protégeant le ballon côté extérieur, avec une prise nord-sud (une main dessus, une dessous). Le 2 fixe d'abord son défenseur vers le coin, puis revient épaule contre épaule avec une prise est-ouest (mains sur les côtés). Impose zéro espace entre les deux joueurs. Ajoute ensuite un défenseur actif, puis les cinq défenseurs, en changeant les duos à chaque série."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord l'espace entre donneur et receveur : si un défenseur peut se glisser au milieu, la remise est mal faite. Observe la prise de mains, car deux joueurs qui tiennent le ballon de la même manière se heurtent les doigts. Repère ensuite la lecture du receveur selon son défenseur : s'il passe dessous, le tir à 3 points doit partir sans hésiter ; s'il suit par-dessus, le receveur doit tourner l'épaule vers le cercle (turn the corner). Si le défenseur saute sur la ligne de remise, cherche le back-door ou le keep. Enfin, vérifie que les trois autres joueurs ne viennent pas encombrer l'aile et restent espacés."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Utilise une image simple : le DHO, c'est une passe qui sert aussi d'écran. Dis aux joueurs que la balle est déposée, jamais jetée, à hauteur de la poche de tir. Fais retenir une règle de lecture en trois phrases : défenseur dessous, je tire ; défenseur dessus, je tourne l'angle vers le cercle ; défenseur qui saute sur la remise, je coupe back-door ou le donneur garde. Montre-le d'abord à vitesse lente sans défense, puis demande à deux joueurs de refaire le geste devant le groupe. Termine en rappelant que les trois autres joueurs sont aussi importants : sans écart, l'aide arrive trop tôt."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 5 tient le ballon au coude droit et dribble vers l'aile ; le 2 est au coin droit ; le 1 à la pointe gauche, le 3 au coin gauche, le 4 côté faible derrière l'arc.",
+      "defense": "D5 reste entre le ballon et le panier, D2 suit le 2, D1 et D3 gardent leur joueur en gardant un œil sur le ballon, D4 reste en aide côté faible.",
+      "regard_du_coach": "Le 5 dribble avec la tête haute et protège le ballon côté extérieur ; les trois autres joueurs sont bien écartés."
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 5 s'arrête et présente le ballon en prise nord-sud ; le 2 feinte un pas vers le fond puis frôle l'épaule du 5 et reçoit en prise est-ouest.",
+      "defense": "D2 tente de suivre son joueur, D5 est gêné par le corps du 5 qui fait écran ; D1, D3 et D4 restent en position d'aide.",
+      "regard_du_coach": "Aucun espace entre donneur et receveur, ballon déposé et non lancé, receveur déjà lancé à la prise de balle."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 2 lit son défenseur : tir à 3 points si D2 passe dessous, turn the corner et dribble de contrôle vers le cercle si D2 passe dessus. Le 5 roule ou s'écarte.",
+      "defense": "D2 choisit de passer dessous ou dessus ; D5 décide de changer ou de rester sur le 5 ; D4 arrive en aide si le 2 pénètre.",
+      "regard_du_coach": "Le receveur décide en moins d'une seconde et le duo ne ralentit pas ; le 1, le 3 et le 4 restent écartés."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si D2 saute sur la ligne de remise, le 2 coupe back-door vers le cercle ou le 5 garde le ballon (keep) et attaque le couloir libre ; les autres écartent davantage.",
+      "defense": "D2 se retrouve dans le dos du receveur, D5 est surpris et ne peut plus fermer le couloir ; D1 et D3 doivent décider de l'aide.",
+      "regard_du_coach": "L'équipe punit l'anticipation au lieu de forcer la remise ; le coupeur garde les yeux sur le porteur."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui d'initier le DHO en transition ou depuis le haut, de dribbler avec contrôle, de lire la feinte de keep et d'écarter derrière l'arc après la remise.",
+    "arriere": "Demande-lui de fixer son défenseur avant de venir raser l'épaule du donneur, puis de tirer si le défenseur passe dessous, de tourner l'angle s'il suit dessus et de couper back-door s'il saute.",
+    "ailier": "Demande-lui d'utiliser le DHO sur l'aile pour lancer une pénétration ou un tir rapide, et de garder un espacement strict dans le coin opposé quand il n'est pas dans l'action.",
+    "ailier_fort": "Demande-lui de s'écarter derrière l'arc côté faible pour attirer son défenseur, et de donner une option de passe ou de ressortie si l'aide arrive sur la prise d'angle.",
+    "pivot": "Demande-lui d'être un bon donneur : ballon tenu loin du défenseur, écran légal avec le corps, puis roule au cercle si la défense change ou sort fort."
+  },
+  "points_observation": [
+    "Le donneur s'arrête en protégeant le ballon avec une prise nord-sud.",
+    "Le receveur prépare son défenseur par un pas à l'opposé avant de venir.",
+    "Aucun espace entre donneur et receveur au moment de la remise.",
+    "Le ballon est déposé dans les mains, pas lancé.",
+    "Le receveur lit son défenseur : tir s'il passe dessous, angle s'il passe dessus.",
+    "Les trois autres joueurs restent écartés derrière l'arc."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un couloir reste ouvert entre donneur et receveur.",
+      "cause": "Le receveur arrive en courbe ou trop tôt, le donneur s'arrête trop loin.",
+      "correction_coach": "Demande aux deux joueurs de se frôler épaule contre épaule et reprends l'exercice sans défense en comptant à voix haute jusqu'au contact."
+    },
+    {
+      "erreur": "Le donneur lâche ou jette le ballon trop tôt.",
+      "cause": "Le donneur regarde le défenseur au lieu du receveur et manque de contrôle.",
+      "correction_coach": "Dis-lui de déposer le ballon à hauteur de la poche de tir et fais répéter dix remises lentes avec un défenseur passif."
+    },
+    {
+      "erreur": "L'équipe force la remise alors que D2 saute déjà sur la ligne de passe.",
+      "cause": "Les joueurs ne lisent pas le défenseur et exécutent un schéma appris par cœur.",
+      "correction_coach": "Annonce un défenseur qui saute et exige un back-door ou un keep ; donne un point pour chaque punition réussie."
+    },
+    {
+      "erreur": "Les prises de mains sont identiques et provoquent un choc ou une perte de balle.",
+      "cause": "Le donneur et le receveur n'ont pas réparti les rôles nord-sud et est-ouest.",
+      "correction_coach": "Fais répéter la remise au ralenti : le donneur montre le ballon en nord-sud, le receveur ouvre les mains sur les côtés."
+    }
+  ],
+  "retenir": [
+    "Remise épaule contre épaule : aucun défenseur ne doit passer au milieu.",
+    "Donneur en prise nord-sud, receveur en prise est-ouest.",
+    "Défenseur dessous : tir ; défenseur dessus : turn the corner.",
+    "Si la défense saute sur la remise, on punit par un back-door ou un keep."
+  ],
+  "quiz": [
+    {
+      "question": "Sur un DHO à l'aile, D2 passe sous l'action et laisse de l'espace derrière l'arc. Que demandes-tu à ton receveur ?",
+      "options": [
+        "Tirer à 3 points en rythme",
+        "Rendre le ballon au donneur",
+        "Pénétrer dans le pivot adverse",
+        "Attendre que D5 revienne"
+      ],
+      "bonne": 0,
+      "explication": "Un défenseur qui passe dessous abandonne l'espace derrière l'arc : le tir en rythme est la réponse la plus simple et la plus efficace."
+    },
+    {
+      "question": "D2 saute devant la ligne de remise pour couper le DHO. Quelle consigne est la meilleure pour l'équipe ?",
+      "options": [
+        "Insister pour obtenir la remise",
+        "Faire un back-door ou un keep",
+        "Passer à un joueur du côté faible sans bouger",
+        "Faire un écran de plus"
+      ],
+      "bonne": 1,
+      "explication": "Quand un défenseur anticipe, il laisse un espace dans son dos : le back-door du receveur ou le keep du donneur punit cette agressivité."
+    },
+    {
+      "question": "Depuis le banc, tu vois le défenseur du receveur glisser entre donneur et receveur. Quelle erreur corriges-tu ?",
+      "options": [
+        "Le tir est trop haut",
+        "Il y avait un couloir ouvert entre les deux joueurs",
+        "Le donneur n'a pas dribblé assez vite",
+        "Le coin faible est trop écarté"
+      ],
+      "bonne": 1,
+      "explication": "Si un défenseur peut passer entre les deux joueurs, c'est qu'il restait de l'espace : il faut serrer épaule contre épaule."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de DHO sans perte de balle ni couloir ouvert.",
+    "Nombre de fois où l'équipe punit une anticipation par un back-door ou un keep.",
+    "Nombre de tirs ouverts ou de prises d'angle obtenus après un DHO."
+  ],
+  "duree_presentation_min": 10
+}

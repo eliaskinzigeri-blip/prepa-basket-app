@@ -1,0 +1,136 @@
+{
+  "id": "d16",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Défendre en homme à homme : installer le triangle collectif",
+  "resume": "Tu apprends à toute ton équipe à défendre en homme à homme sans ballon grâce au triangle ballon-toi-joueur, à la vision périphérique ouverte et au déplacement pendant le temps de passe.",
+  "objectif_equipe": "Sur toute circulation de balle adverse, les quatre défenseurs sans ballon gardent une posture ouverte en triangle (ballon et attaquant visibles), s'ajustent dès le départ de chaque passe et coupent les coupes au cercle sans se faire prendre dans le dos.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "En défense individuelle, beaucoup de jeunes pensent que défendre signifie coller son joueur sur tout le terrain en lui tournant la tête vers lui. Résultat : un coéquipier battu ne reçoit aucune aide, et celui qui regarde uniquement le ballon oublie son attaquant qui coupe librement dans son dos. Cette séance installe la règle collective du triangle défensif (ballon-toi-joueur). Dès que le ballon circule entre les cinq attaquants, tes quatre défenseurs sans ballon ouvrent leur posture vers le jeu pour voir à la fois le porteur et leur vis-à-vis. L'équipe respire ensemble, bloque les coupes au cercle et protège la raquette."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place d'abord des situations en jeu ralenti à 3 contre 3 puis à 5 contre 5 sur demi-terrain pour que les joueurs prennent leurs repères visuels. Place le ballon au sommet puis fais circuler sur les ailes et les coins. Demande à chaque défenseur sans ballon d'adopter une posture ouverte, en recul vers le panier afin de former un triangle dont il est le sommet. Utilise l'exercice des « pistolets » : une main pointe le ballon, l'autre pointe l'attaquant. Exige surtout le « saut vers le ballon » pendant le vol de la passe, afin que les cinq défenseurs ajustent leur triangle ensemble."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, vérifie en un coup d'œil la posture des quatre défenseurs qui ne sont pas sur le porteur. S'ils tournent le dos au ballon pour fixer leur adversaire, ils ne verront aucune pénétration. À l'inverse, si leurs deux yeux sont rivés sur le dribbleur et qu'ils ignorent leur attaquant dans le coin ou sur l'aile, une coupe dans le dos va marquer sous ton cercle. Observe aussi le timing de déplacement : les cinq défenseurs doivent bouger dès que la passe quitte les mains du passeur, jamais une fois que le receveur a déjà attrapé la balle."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes le concept de la « vision des deux yeux » avec l'image des deux pistolets : « Si tu pointes un doigt vers le ballon et un doigt vers ton joueur, tu dois toujours voir tes deux mains sans tourner la tête à droite ni à gauche. » Montre-leur ensuite que si tu as le dos tourné au ballon, tu es aveugle pour aider tes copains, et que si tu oublies ton joueur, il passe dans ton dos comme un voleur. Pour le timing, donne une consigne sonore claire : « La balle décolle, tes pieds décollent ! » Tout le monde bouge pendant que la balle vole."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient la balle au sommet ; 2 et 3 sont aux deux ailes ; 4 est au coin gauche et 5 au bloc droit.",
+      "defense": "D1 défend le porteur en coupant un côté ; D2 et D3 ouvrent leur triangle à une passe en voyant 1 et leur ailier ; D4 recule vers la peinture ; D5 défend en trois quarts face au ballon devant 5.",
+      "regard_du_coach": "Vérifie que D2, D3, D4 et D5 peuvent tous pointer du doigt à la fois le ballon en 1 et leur propre attaquant sans tourner la tête."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe à 3 sur l'aile gauche et commence à couper ; 2 reste à l'aile droite ; 4 garde le coin gauche et 5 change de côté.",
+      "defense": "Pendant le vol de la passe, D3 arrive devant 3 pour fermer l'axe ; D1 fait immédiatement un saut vers le ballon pour couper la coupe devant de 1 ; D2 et D5 reculent en triangle dans la raquette.",
+      "regard_du_coach": "Observe que les pieds des cinq défenseurs bougent pendant que le ballon est en l'air, jamais après la réception de 3."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 garde le ballon à gauche pendant que 2 coupe dans le dos vers le panier depuis l'aile droite ; 1 traverse vers le coin droit et 4 remonte.",
+      "defense": "D2 garde sa vision dissociée sur 3 et 2 : voyant le mouvement de 2, il coupe sa trajectoire avec son buste et ses bras ouverts sans jamais tourner la tête à l'aveugle ; D5 protège le cercle.",
+      "regard_du_coach": "Assure-toi que D2 ne s'est pas laissé piéger à regarder uniquement 3 (ball-watching) et qu'il accompagne la coupe de 2 en gardant le ballon en vue."
+    },
+    {
+      "temps": "4",
+      "attaque": "3 renverse la balle par le sommet vers 4 remonté à droite ; 2 ressort vers l'aile droite.",
+      "defense": "Les cinq défenseurs (D1 à D5) ajustent ensemble leur triangle sur chaque passe, ferment la raquette et restent prêts à contester sur l'aile.",
+      "regard_du_coach": "Vérifie la cohésion collective : tout le bloc défensif coulisse comme relié par des ficelles à la position du ballon."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui d'exercer une pression active sur le porteur en haut de la raquette pour gêner les angles de passe. Dès qu'il lâche la balle vers une aile, il fait son saut vers le ballon pour couper devant son attaquant et rester ouvert au jeu.",
+    "arriere": "Demande-lui de garder un triangle ouvert en permanence face aux joueurs actifs sans ballon sur l'aile ou dans le coin. Dès que le ballon s'éloigne de son côté, il recule vers la peinture pendant le temps de passe tout en surveillant les coupes dans son dos.",
+    "ailier": "Demande-lui d'avoir un triangle plus profond près de la raquette quand le ballon est à l'opposé. En gardant le ballon et son attaquant dans sa vision périphérique, il bloque les coupes venant du coin et arrive tôt en aide intérieure.",
+    "ailier_fort": "Demande-lui de maintenir ses « pistolets » actifs entre la périphérie et la raquette lorsqu'il défend un poste 4 mobile. Il s'ajuste à chaque passe pour fermer l'intervalle vers le cercle sans perdre de vue son adversaire derrière l'arc.",
+    "pivot": "Demande-lui d'être le repère arrière du triangle collectif près de la raquette. Face au jeu, il surveille à la fois le porteur extérieur et son pivot près du cercle, tout en annonçant à voix haute les coupes dans le dos de ses coéquipiers."
+  },
+  "points_observation": [
+    "Les défenseurs sans ballon gardent une posture ouverte (torse vers la balle et le cercle, jamais dos au ballon).",
+    "Test des pistolets validé : chaque défenseur voit à la fois le ballon et son attaquant dans son champ visuel.",
+    "Déplacement déclenché pendant le temps de passe (« saut vers le ballon »), pas après la réception.",
+    "Lorsqu'un attaquant passe et coupe, son défenseur saute vers la balle et coupe sa course devant lui.",
+    "Aucune coupe dans le dos (backdoor) facile n'est concédée par défaut de vigilance.",
+    "Sur porteur, le défenseur coupe l'axe central et oriente vers la ligne de touche."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le défenseur fixe uniquement le ballon (ball-watching) et perd son attaquant des yeux.",
+      "cause": "Il tourne la tête complètement vers le porteur et relâche sa posture ouverte.",
+      "correction_coach": "Fige l'action au sifflet et fais tendre les deux bras (« pistolets ») : tout joueur qui ne voit plus son attaquant doit reculer d'un pas vers le panier."
+    },
+    {
+      "erreur": "Le défenseur tourne le dos au ballon pour coller son vis-à-vis sur l'aile.",
+      "cause": "Il a peur que son joueur reçoive la balle et oublie l'équipe.",
+      "correction_coach": "Demande-lui de poser toujours les deux épaules face à la ligne de touche opposée au ballon ou vers la raquette, et fais pénétrer un coéquipier pour montrer qu'il ne peut pas aider."
+    },
+    {
+      "erreur": "Le défenseur attend que l'attaquant ait attrapé la passe avant de bouger ses pieds.",
+      "cause": "Manque d'anticipation et d'explosivité au moment où la balle quitte les mains du passeur.",
+      "correction_coach": "Fais taper dans les mains ou crier « Vole ! » par les joueurs sur le banc au moment exact où la passe part pour déclencher le saut vers le ballon."
+    },
+    {
+      "erreur": "Le défenseur laisse son attaquant passer devant lui après une passe et coupe.",
+      "cause": "Il reste immobile à regarder la balle au lieu de sauter vers la ligne de passe.",
+      "correction_coach": "Exige un saut vif en direction du ballon dès que son vis-à-vis lâche la balle, en tendant le bras côté balle pour lui barrer la coupe devant."
+    }
+  ],
+  "retenir": [
+    "En homme à homme sans ballon, forme toujours le triangle ballon-toi-joueur.",
+    "Garde une posture ouverte pour voir le ballon et ton adversaire en même temps.",
+    "Bouge dès que la passe quitte les mains du passeur (saut vers le ballon), jamais après.",
+    "Ne tourne jamais le dos au ballon et ne regarde jamais uniquement le ballon."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'une attaque à 5 contre 5, ton ailier défenseur colle son adversaire dans le coin opposé en tournant le dos au porteur. Quel risque majeur fait-il courir à l'équipe ?",
+      "options": [
+        "Il risque une violation des 3 secondes défensives",
+        "Il ne voit plus le ballon, ne peut pas aider sur une pénétration ni anticiper les mouvements collectifs",
+        "Il empêche son propre pivot de prendre le rebond offensif",
+        "Il commet automatiquement une faute antisportive"
+      ],
+      "bonne": 1,
+      "explication": "Tourner le dos au ballon rend le défenseur aveugle à l'action principale : si le porteur bat son vis-à-vis, aucune aide ne peut venir du côté faible."
+    },
+    {
+      "question": "Pendant le jeu, un attaquant au sommet passe vers l'aile droite et coupe aussitôt au panier devant son défenseur, qui est resté immobile. Quelle action du défenseur manquait juste au départ de la passe ?",
+      "options": [
+        "Un écran de retard (box-out) vers la ligne médiane",
+        "Un saut d'ajustement vers le ballon dès le départ de la passe pour couper sa trajectoire",
+        "Un changement de poste avec le pivot sous le cercle",
+        "Une sortie haute en sprint derrière la ligne à trois points"
+      ],
+      "bonne": 1,
+      "explication": "Le saut vers le ballon (jump to the ball) pendant le vol de la passe place le défenseur dans la ligne de coupe et empêche l'attaquant de passer devant lui."
+    },
+    {
+      "question": "Pour corriger des U13 qui se font battre par des coupes dans le dos (backdoor) parce qu'ils regardent trop le ballon, quel repère concret utilises-tu à l'entraînement ?",
+      "options": [
+        "Leur demander de fermer un œil quand le ballon est à l'opposé",
+        "Leur demander de courir tout droit sous le cercle à chaque passe",
+        "Le repère des deux « pistolets » : pointer une main vers le ballon et une vers son joueur, sans tourner la tête",
+        "Leur demander de ne plus regarder le ballon du tout tant que leur joueur n'a pas la balle"
+      ],
+      "bonne": 2,
+      "explication": "L'image des deux pistolets matérialise immédiatement la vision dissociée (split-vision) et oblige le défenseur à reculer en triangle jusqu'à voir à la fois le ballon et son attaquant."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de paniers encaissés sur coupe dans le dos (backdoor) par défaut de vigilance sans ballon.",
+    "Capacité de l'équipe à bloquer les coupes après passe (face cuts) grâce au saut vers le ballon.",
+    "Cohésion du positionnement côté opposé au ballon (posture ouverte des défenseurs sans ballon)."
+  ],
+  "duree_presentation_min": 10
+}

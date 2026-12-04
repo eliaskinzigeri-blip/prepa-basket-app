@@ -1,0 +1,137 @@
+{
+  "id": "d02",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Le spacing collectif : occuper tout le terrain en 5 extérieurs",
+  "resume": "Tu apprends à toute l'équipe à occuper cinq repères écartés derrière l'arc et à ajuster ses déplacements lors des coupes et pénétrations pour ouvrir la raquette.",
+  "objectif_equipe": "En 5c5 sur demi-terrain, les cinq attaquants tiennent et remplacent en permanence les cinq postes extérieurs sans jamais se rapprocher du porteur qui pénètre ni encombrer la raquette.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Au basket, bien attaquer commence sans ballon par la maîtrise du spacing, c'est-à-dire la répartition des cinq attaquants sur tout le demi-terrain. Ton objectif de coach est d'empêcher l'équipe de se regrouper autour du porteur. Quand les joueurs sont trop proches, un seul défenseur couvre deux attaquants et la raquette devient un mur impossible à traverser. Avec un bon écartement en cinq extérieurs derrière la ligne à trois points, tu crées des couloirs de pénétration nets et des lignes de passe simples. Chaque défenseur est alors placé devant un choix : rester collé à son joueur ou aider dans la raquette au risque de laisser un tir ouvert. Le spacing transforme ainsi des joueurs moyens en une attaque fluide et dangereuse."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe cinq plots derrière l'arc à trois points pour matérialiser l'attaque à cinq extérieurs : un au sommet face au cercle, deux aux ailes à hauteur de la ligne des lancers francs, et deux dans les coins à un mètre de la touche et de la ligne de fond. Fais d'abord circuler la balle à cinq sans défenseur avec passe et coupe, en exigeant que les partenaires remplacent aussitôt le poste libéré. Introduis ensuite cinq défenseurs pour travailler les réactions sur pénétration : le joueur côté fort glisse vers le coin libre, et celui du coin côté faible remonte à l'aile. Ce cadre donne à toute l'équipe des repères visuels simples et permanents."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi dans l'axe derrière le milieu de terrain ou sur la ligne de touche pour embrasser les cinq positions d'un coup d'œil. Vérifie d'abord la distance entre les joueurs : aucun attaquant ne doit se trouver à moins de trois mètres d'un coéquipier ni stationner dans la raquette. Regarde ensuite les réactions dès qu'un joueur dribble vers le cercle : les coéquipiers s'écartent-ils le long de l'arc ou courent-ils vers le porteur ? Observe enfin la vitesse du remplacement après une coupe : si le sommet ou l'aile reste vide plus de deux secondes, la passe de sécurité disparaît et toute la circulation de balle se bloque."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Montre d'abord l'erreur par le vécu : place quatre joueurs regroupés près de la raquette face à deux défenseurs et demande au porteur de pénétrer, puis écarte-les derrière l'arc pour qu'il essaie de nouveau. Laisse les jeunes constater que le chemin s'ouvre tout seul. Donne ensuite trois mots simples à retenir et à crier sur le terrain : « écarte » quand quelqu'un pénètre, « remplace » quand un partenaire coupe, et « glisse » pour aller au coin ou remonter à l'aile. Rappelle régulièrement une image claire aux U13 et U15 : chaque plot est une place assise dans le bus, et une place vide doit toujours être reprise."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Les cinq joueurs sont répartis derrière l'arc : 1 au sommet avec la balle, 2 sur l'aile droite, 3 sur l'aile gauche, 4 dans le coin gauche et 5 dans le coin droit. La raquette est vide.",
+      "defense": "D1 contrôle 1 au sommet ; D2 et D3 surveillent les ailes à un pas vers l'axe ; D4 et D5 ferment la raquette côté opposé.",
+      "regard_du_coach": "Les cinq attaquants touchent leurs repères, à plus de trois mètres les uns des autres, et aucun ne piétine dans la raquette."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe à 3 sur l'aile gauche et coupe en ligne droite vers le cercle puis ressort dans le coin droit. 2 remonte au sommet pour remplacer 1 (fill), pendant que 5 monte à l'aile droite.",
+      "defense": "D1 suit la coupe de 1 vers la raquette puis vers le coin ; D2 recule vers le sommet ; D3 sort sur 3.",
+      "regard_du_coach": "Le remplacement au sommet démarre dès que 1 coupe, sans attendre qu'il soit sorti de la raquette."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 attaque en dribble la ligne de fond côté gauche. 4 reste très large ou ajuste dans le coin gauche, 2 glisse légèrement côté balle au sommet, 5 remonte du côté faible vers le haut si besoin.",
+      "defense": "D3 est débordé ; D4 hésite entre aider dans la raquette et rester sur 4 ; D2 et D5 resserrent vers la peinture.",
+      "regard_du_coach": "Aucun partenaire ne court vers 3 : chacun ouvre un angle de passe propre derrière l'arc."
+    },
+    {
+      "temps": "4",
+      "attaque": "D4 vient aider dans la raquette : 3 passe à 4 démarqué ou ressort à 2 au sommet, qui renverse vers 5 à l'aile droite.",
+      "defense": "D4 sprinte en retard sur 4, D2 et D5 doivent couvrir tout le périmètre dans l'urgence.",
+      "regard_du_coach": "La passe trouve un joueur équilibré, prêt à tirer ou à enchaîner sur une défense en retard."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de lancer le jeu depuis le sommet en lisant les quatre partenaires écartés, et de couper franchement après sa passe pour déclencher les remplacements.",
+    "arriere": "Demande au 2 de tenir sa largeur sur l'aile ou dans le coin, de résister au réflexe d'approcher le porteur et de remplacer vite le sommet quand le meneur coupe.",
+    "ailier": "Demande au 3 d'occuper l'aile ou le coin opposé au ballon, de remonter du coin vers l'aile quand un partenaire pénètre côté fort et d'offrir une sortie fiable.",
+    "ailier_fort": "Demande au 4 de garder les coins ou les ailes bien ouverts derrière l'arc en 5 extérieurs, sans rentrer dans la raquette tant qu'elle doit rester libre.",
+    "pivot": "Demande au 5 d'accepter de s'écarter dans le coin ou sur l'aile pour sortir le grand défenseur adverse de la raquette, et de couper avec timing quand le côté est libre."
+  },
+  "points_observation": [
+    "Les cinq joueurs maintiennent au moins 3 à 4 mètres d'écart sur demi-terrain.",
+    "La raquette reste libre dès qu'aucun joueur n'est en train de couper ou de pénétrer.",
+    "Lors d'une pénétration, les joueurs proches s'écartent vers le coin ou remontent à l'aile au lieu de se rapprocher.",
+    "Après chaque coupe vers le cercle, un coéquipier remplace le poste libre en moins de 2 secondes.",
+    "Chaque joueur sans ballon reste orienté face au jeu et offre des mains prêtes.",
+    "Les joueurs communiquent à voix haute pour annoncer les remplacements."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un joueur sans ballon court vers le porteur qui pénètre pour réclamer la balle.",
+      "cause": "Il veut se rendre disponible à courte distance sans penser qu'il amène son défenseur avec lui.",
+      "correction_coach": "Arrête l'action, montre la distance entre les deux défenseurs et impose la règle : si le porteur vient vers toi, tu glisses dans le coin ou tu t'écartes le long de l'arc."
+    },
+    {
+      "erreur": "Deux attaquants se retrouvent dans la même zone sur l'aile ou au sommet.",
+      "cause": "Ils ne regardent pas où sont leurs partenaires avant de se déplacer.",
+      "correction_coach": "Place cinq plots de couleur au sol et interromps le jeu dès que deux joueurs partagent la même zone : « Deux sur un plot, balle perdue »."
+    },
+    {
+      "erreur": "Le coupeur reste planté sous le panier quand il ne reçoit pas la balle.",
+      "cause": "Il espère un rebond offensif ou une passe tardive dans le trafic.",
+      "correction_coach": "Compte deux secondes à voix haute dès qu'il entre dans la raquette : il doit en être sorti vers le coin opposé avant « deux »."
+    },
+    {
+      "erreur": "Les joueurs du côté faible restent figés et n'assurent pas le remplacement après une coupe.",
+      "cause": "Ils regardent le ballon et oublient de lire l'espace libéré derrière eux.",
+      "correction_coach": "Exige que le joueur qui remplace crie « J'y vais ! » en quittant son plot et donne un point bonus sur chaque tir après un remplacement réussi."
+    }
+  ],
+  "retenir": [
+    "Cinq repères derrière l'arc : sommet, deux ailes, deux coins.",
+    "Plus le porteur pénètre vers toi, plus tu t'écartes sur l'arc.",
+    "Un poste libéré après une coupe doit être remplacé aussitôt.",
+    "Ne laisse jamais deux attaquants dans la même zone.",
+    "L'espace vide dans la raquette attire des tirs faciles."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un 5c5, ton meneur pénètre depuis le sommet vers l'aile droite. Que dois-tu exiger de l'ailier placé sur l'aile droite ?",
+      "options": [
+        "Qu'il fasse deux pas vers le meneur pour recevoir une passe courte",
+        "Qu'il coupe au milieu de la raquette devant le meneur",
+        "Qu'il glisse vers le coin droit le long de la ligne à trois points",
+        "Qu'il traverse la raquette vers l'aile gauche en passant devant le cercle"
+      ],
+      "bonne": 2,
+      "explication": "En glissant vers le coin droit (drift), il emmène son défenseur loin du couloir de pénétration ou punit toute aide par un tir ouvert dans le coin."
+    },
+    {
+      "question": "Quel est le signe le plus clair depuis le banc que ton équipe a perdu son spacing ?",
+      "options": [
+        "Les joueurs se font beaucoup de passes rapides derrière l'arc",
+        "Un seul défenseur parvient à gêner deux attaquants en même temps",
+        "Les attaquants utilisent les deux coins du terrain",
+        "Le pivot ressort vite vers la ligne à trois points"
+      ],
+      "bonne": 1,
+      "explication": "Dès que deux attaquants sont trop proches ou dans le même couloir, un seul défenseur suffit à les contrôler, ce qui bloque pénétrations et passes."
+    },
+    {
+      "question": "Le meneur passe à l'ailier gauche et coupe au cercle sans recevoir la balle. Comment l'équipe garde-t-elle son équilibre en 5 extérieurs ?",
+      "options": [
+        "Le coupeur reste sous le panier et les autres ne bougent pas",
+        "Le joueur de l'aile droite remplace le sommet et le meneur ressort vers le coin libre",
+        "Les deux joueurs des coins montent ensemble au sommet",
+        "L'ailier gauche renvoie la balle au pivot dans la raquette"
+      ],
+      "bonne": 1,
+      "explication": "Le remplacement (fill) garde le sommet occupé comme passe de sécurité pendant que le coupeur libère la raquette vers le coin libre."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de possessions où la raquette reste libre pour une pénétration ou une coupe sans embouteillage.",
+    "Nombre de tirs ouverts obtenus après une passe de ressortie vers un coin ou une aile correctement écartée.",
+    "Nombre de fois où deux joueurs se gênent dans la même zone ou s'approchent du porteur qui attaque."
+  ],
+  "duree_presentation_min": 10
+}

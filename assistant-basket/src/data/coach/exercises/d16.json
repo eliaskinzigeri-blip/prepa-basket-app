@@ -1,0 +1,306 @@
+[
+  {
+    "id": "d16-e1",
+    "lesson_id": "d16",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Les pistolets et le saut vers le ballon à trois",
+    "resume": "Un exercice analytique à trois contre trois guidé pour installer les deux « pistolets » (vision dissociée) et le déplacement pendant le temps de passe.",
+    "duree_min": 10,
+    "effectif": { "min": 6, "ideal": 9, "max": 15 },
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place trois attaquants sur le périmètre (sommet, aile droite, aile gauche) avec un ballon au sommet, et trois défenseurs devant eux. Des plots indiquent les trois zones défensives du triangle dans et autour de la raquette. Les joueurs restants observent sur la ligne médiane et entrent par trios toutes les 90 secondes. L'exercice débute en passes lentes entre les trois attaquants pendant que les défenseurs pointent leurs deux mains en « pistolets ».",
+    "deroulement": [
+      {
+        "etape": "Posture ouverte et test des pistolets",
+        "duree_min": 3,
+        "description": "Les attaquants se passent lentement la balle ; chaque défenseur sans ballon pointe une main vers le ballon et une vers son joueur et gèle au sifflet."
+      },
+      {
+        "etape": "Saut vers le ballon au départ de la passe",
+        "duree_min": 4,
+        "description": "Dès que la balle quitte les mains du passeur, les trois défenseurs crient « Bouge ! » et sautent en posture ouverte avant la réception."
+      },
+      {
+        "etape": "Contrôle des coupes après passe",
+        "duree_min": 3,
+        "description": "Le passeur fait deux pas de coupe devant son défenseur après la passe ; le défenseur saute vers la ligne pour lui barrer la trajectoire."
+      }
+    ],
+    "consignes_coach": [
+      "« Deux pistolets ouverts : un doigt sur le ballon, un doigt sur ton attaquant sans tourner la tête ! »",
+      "« Si tu dois tourner la tête pour voir ton joueur, recule d'un pas vers le panier ! »",
+      "« La balle décolle, tes pieds décollent : arrive déjà placé avant que le receveur attrape la balle ! »",
+      "« Quand ton joueur passe la balle, saute vers elle pour couper son chemin devant toi ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Au coup de sifflet aléatoire du coach, les 3 défenseurs voient leurs deux « pistolets » sans tourner la tête.",
+      "Les déplacements défensifs démarrent pendant le vol de la passe sur au moins 9 passes sur 10.",
+      "Aucun défenseur ne tourne le dos au porteur lorsque le ballon est à l'opposé."
+    ],
+    "erreurs_frequentes": [
+      "Attendre que la passe soit attrapée avant de bouger ses appuis.",
+      "Coller son attaquant à l'opposé du ballon en lui tournant le dos au porteur.",
+      "Regarder uniquement le ballon et oublier son attaquant qui se déplace vers la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, travaille avec un seul trio en attaque et un en défense qui inversent toutes les 90 secondes.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, utilise les deux demi-terrains ou fais passer 4 à 5 trios en rotation rapide."
+    },
+    "variante_plus_facile": "Fige 1 seconde après chaque passe pour laisser le temps aux défenseurs de vérifier leurs appuis et leurs pistolets.",
+    "variante_plus_difficile": "Accélère le rythme des passes (1 seconde par joueur) et autorise une coupe réelle vers le cercle après chaque passe.",
+    "progression": "Passe à d16-e2 pour jouer un vrai 3 contre 3 sans dribble qui teste les coupes devant et dans le dos."
+  },
+  {
+    "id": "d16-e2",
+    "lesson_id": "d16",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 sans dribble : fermer les coupes et les backdoors",
+    "resume": "Un jeu réduit en 3 contre 3 sans dribble où les défenseurs doivent conserver leur triangle ouvert pour empêcher toute coupe devant ou dans le dos.",
+    "duree_min": 12,
+    "effectif": { "min": 6, "ideal": 9, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Travaille sur un demi-terrain avec deux trios en chasubles : trois attaquants (sommet et deux ailes) affrontent trois défenseurs. Un troisième ou quatrième trio attend derrière la ligne médiane si l'effectif est de 9 à 12 joueurs (ou deux groupes sur deux paniers à 14-15 joueurs). Les attaquants jouent uniquement en passer-couper et remplacement sans poser de dribble, obligeant les trois défenseurs à sauter vers la balle sur chaque passe et à voir les deux côtés.",
+    "deroulement": [
+      {
+        "etape": "Jeu de passes et coupes en triangle",
+        "duree_min": 5,
+        "description": "L'attaque cherche à marquer par passer-couper ou coupe dans le dos en moins de 14 secondes, sans aucun dribble."
+      },
+      {
+        "etape": "Défi défensif des deux triangles fermés",
+        "duree_min": 7,
+        "description": "La défense marque des points bonus à chaque fois qu'elle oblige un coupeur à ressortir sans avoir pu recevoir dans la raquette."
+      }
+    ],
+    "consignes_coach": [
+      "« Zéro dribble en attaque : ça veut dire que tout le danger vient du jeu sans ballon, ouvrez vos triangles ! »",
+      "« Dès que ton joueur passe, saute vers la balle pour lui couper la porte devant ! »",
+      "« À l'opposé du ballon, recule dans la peinture pour voir le porteur et ton joueur ! »",
+      "« Parlez-vous sur les coupes : annonce 'Coupe !' si tu vois un attaquant plonger dans le dos d'un copain ! »"
+    ],
+    "regles_et_score": "L'attaque dispose de 14 secondes et n'a pas le droit de dribbler (tout dribble rend la balle à la défense). Panier marqué sur coupe devant ou coupe dans le dos = 2 points (+1 point bonus sur backdoor). Stop défensif complet (tir manqué hors raquette, 14 s expirées ou interception) = 2 points pour la défense (+1 point si aucune coupe n'a reçu dans la raquette). Premier trio à 12 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 paniers concédés sur coupe directe au cercle sur 10 possessions.",
+      "Les défenseurs sautent systématiquement vers le ballon au départ de chaque passe.",
+      "Les trois défenseurs maintiennent leur posture ouverte même lors des remplacements (fill) sur le périmètre."
+    ],
+    "erreurs_frequentes": [
+      "Fixer le porteur sans ballon (ball-watching) et laisser son joueur couper seul au cercle.",
+      "Rester collé derrière la ligne à trois points côté opposé au ballon au lieu de reculer dans le triangle.",
+      "Tourner la tête à l'aveugle quand l'attaquant coupe au lieu de garder le ballon en vision périphérique."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 joueurs, alterne toutes les 4 possessions entre les deux trios.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, joue en roi du terrain à 3 ou 4 trios : le trio qui réalise un stop reste en défense ou passe en attaque."
+    },
+    "variante_plus_facile": "Limite l'attaque à 10 secondes et interdit les coupes dans le dos depuis l'aile opposée au ballon.",
+    "variante_plus_difficile": "Autorise un seul dribble d'attaque au porteur pour forcer les défenseurs sans ballon à surveiller à la fois la pénétration et les coupes.",
+    "progression": "Passe à d16-e3 pour ajouter un quatrième attaquant et gérer les triangles à quatre postes (avec le coin)."
+  },
+  {
+    "id": "d16-e3",
+    "lesson_id": "d16",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4 contre 4 : bloquer le backdoor et bouger au temps de passe",
+    "resume": "Une situation à quatre contre quatre qui met l'accent sur la réaction pendant le vol de la passe et l'interception des coupes dans le dos.",
+    "duree_min": 14,
+    "effectif": { "min": 8, "ideal": 12, "max": 14 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, installe quatre attaquants autour de la ligne à trois points (sommet, deux ailes, un coin) face à quatre défenseurs en chasubles. Un ballon circule sur le périmètre ; au signal discret du coach (ou sur toute fermeture de ligne de passe), un attaquant sans ballon tente une coupe dans le dos vers le cercle ou une coupe devant après passe. Les quatuors tournent toutes les 4 possessions entre attaque, défense et attente.",
+    "deroulement": [
+      {
+        "etape": "Passes rapides + coupes dans le dos déclenchées",
+        "duree_min": 5,
+        "description": "Le porteur et ses trois partenaires enchaînent deux passes puis un attaquant côté ballon ou côté opposé plonge en backdoor."
+      },
+      {
+        "etape": "Enchaînement libre avec droit de pénétration",
+        "duree_min": 9,
+        "description": "L'attaque peut désormais dribbler 2 fois maximum par réception, obligeant la défense à tenir son triangle sur les pénétrations et les passes."
+      }
+    ],
+    "consignes_coach": [
+      "« Sur une aile à une passe, ne colle pas trop haut si tu perds le cercle des yeux : garde ton triangle ouvert ! »",
+      "« Si ton attaquant plonge dans ton dos, ouvre tes hanches face au ballon et accompagne-le avec le bras côté balle ! »",
+      "« À deux passes dans le coin, un pied dans la raquette : tu vois le porteur et ton joueur ! »",
+      "« Bougez ensemble pendant que la balle traverse le terrain ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Au moins 80 % des coupes dans le dos sont contenues ou obligent l'attaquant à ressortir sans réception.",
+      "Les défenseurs côté opposé restent en triangle (un pied proche de la raquette) sur toutes les passes vers l'aile.",
+      "Aucun défenseur ne regarde uniquement le porteur au point de perdre son vis-à-vis."
+    ],
+    "erreurs_frequentes": [
+      "Monter trop haut sur la ligne de passe en oubliant de surveiller l'espace derrière son dos.",
+      "Rester figé dans le coin opposé quand la balle est sur l'autre aile.",
+      "Arriver en retard en sortie après une longue passe transversale."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, les deux quatuors alternent toutes les 3 séquences.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, trois quatuors (ou deux quatuors + remplaçants) tournent toutes les 3 actions."
+    },
+    "variante_plus_facile": "Annonce le côté de la coupe (« Coupe côté faible ! ») pendant les 3 premières minutes pour éduquer le regard périphérique.",
+    "variante_plus_difficile": "Supprime la limite de 2 dribbles pour le porteur afin de tester le triangle défensif face à de vraies pénétrations vers la raquette.",
+    "progression": "Passe à d16-e4 pour transformer ces critères en jeu réduit scoré à 4 contre 4."
+  },
+  {
+    "id": "d16-e4",
+    "lesson_id": "d16",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : prime aux coupes bloquées et aux lignes fermées",
+    "resume": "Un jeu réduit à 4 contre 4 où la défense est récompensée chaque fois qu'elle coupe l'accès au panier sans ballon grâce au triangle défensif.",
+    "duree_min": 14,
+    "effectif": { "min": 8, "ideal": 12, "max": 14 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Organise deux équipes de quatre joueurs (1 sommet, 2 ailes, 1 coin) sur un demi-terrain, avec chasubles distinctes et éventuel troisième quatuor en attente. L'attaque a le droit de dribbler, de passer, de couper devant ou dans le dos pendant 16 secondes. Les défenseurs jouent en homme à homme avec priorité au triangle ballon-toi-joueur et au saut vers le ballon. Le coach siffle immédiatement tout ballon reçu sur coupe dans le dos.",
+    "deroulement": [
+      {
+        "etape": "Pression sur porteur et triangle sans ballon",
+        "duree_min": 6,
+        "description": "L'attaque joue librement en 4-out ; la défense tente de forcer un tir extérieur contesté ou les 16 secondes en gardant les triangles ouverts."
+      },
+      {
+        "etape": "Bonus sur passe refusée et coupe avortée",
+        "duree_min": 8,
+        "description": "Chaque coupe au cercle qui ne reçoit pas la balle et oblige l'attaquant à ressortir rapporte 1 point immédiat au tableau de la défense."
+      }
+    ],
+    "consignes_coach": [
+      "« Défenseurs, gagnez des points sans même voler la balle : fermez les coupes par votre placement ! »",
+      "« Dès que le ballon vole, les quatre défenseurs glissent ensemble vers la nouvelle position ! »",
+      "« On garde la pression sur le porteur pour qu'il ne voie pas facilement les coupes ! »",
+      "« Si un coupeur part dans ton dos, crie 'Coupe !' et coupe-lui l'accès au cercle ! »"
+    ],
+    "regles_et_score": "Possessions de 16 secondes. L'attaque marque 2 points sur panier intérieur (3 points sur panier après backdoor réussi ou tir derrière l'arc). La défense marque 2 points sur stop défensif (rebond, interception ou 16 secondes) et +1 point bonus à chaque coupe vers le cercle repoussée sans passe réussie (validé à voix haute par le coach). Première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des coupes offensives ne débouchent sur aucune réception près du cercle.",
+      "Les quatre défenseurs maintiennent la posture ouverte tout au long des 16 secondes.",
+      "Communication vocale active sur les coupes côté faible."
+    ],
+    "erreurs_frequentes": [
+      "Se concentrer sur le dribbleur au point d'oublier son attaquant dans le coin.",
+      "Laisser le passeur passer facilement au coupeur devant soi faute de saut vers le ballon.",
+      "Oublier de contester le tir extérieur en fin de possession après avoir bien défendu les coupes."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 joueurs, alterne attaque et défense toutes les 3 possessions.",
+      "plus_de_joueurs": "À 12 à 14 joueurs, fais tourner 3 quatuors : celui qui encaisse un panier sur coupe laisse sa place."
+    },
+    "variante_plus_facile": "Limite les attaquants à un maximum de 3 dribbles par possession pour réduire la difficulté d'aide et de triangle simultanés.",
+    "variante_plus_difficile": "Place un pivot attaquant au poste bas à la place du coin pour forcer un des défenseurs à défendre le triangle près de la raquette.",
+    "progression": "Passe à d16-e5 pour passer en 5 contre 5 sur demi-terrain avec contrôle aléatoire du coach."
+  },
+  {
+    "id": "d16-e5",
+    "lesson_id": "d16",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 sur demi-terrain : le gel « pistolets » du coach",
+    "resume": "Un jeu réduit en 5 contre 5 sur demi-terrain où le coach peut figer le jeu à tout moment pour vérifier la vision périphérique et le triangle des cinq défenseurs.",
+    "duree_min": 15,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Sur un demi-terrain, oppose deux équipes de cinq joueurs en chasubles (ou quatre contre quatre à 8-9 joueurs) dans un dispositif à cinq extérieurs ou quatre extérieurs et un pivot. Le coach se tient sous le cercle ou sur l'aile avec un sifflet : à tout moment, il peut figer le jeu d'un coup de sifflet pour vérifier si les quatre défenseurs sans ballon voient encore la balle et leur attaquant sans tourner la tête. Changement de statut après trois stops.",
+    "deroulement": [
+      {
+        "etape": "5 contre 5 avec gels surprise du coach",
+        "duree_min": 7,
+        "description": "Toutes les 2 ou 3 passes, le coach siffle « Gel ! Pistolets ! » : chaque défenseur sans ballon doit pointer balle et joueur instantanément."
+      },
+      {
+        "etape": "5 contre 5 continu en trois stops",
+        "duree_min": 8,
+        "description": "Jeu fluide sur 20 secondes par possession : l'équipe en défense doit réussir 3 stops (ou 2 stops + 1 interception sur passe) pour inverser."
+      }
+    ],
+    "consignes_coach": [
+      "« Au mot 'Gel !', personne ne bouge : montrez-moi tout de suite vos deux pistolets ! »",
+      "« Si je vois un dos tourné au ballon ou un joueur perdu dans le coin, c'est un point pour l'attaque ! »",
+      "« Les cinq bougent ensemble quand la balle est en l'air : aucun retardataire ! »",
+      "« Défendez vos coupes devant et parlez au pivot sur les coupes dans le dos ! »"
+    ],
+    "regles_et_score": "Possessions de 20 secondes à 5 contre 5. Panier normal = 2 ou 3 points. Chaque stop défensif propre vaut 1 point (+1 point bonus si la passe de l'attaque est interceptée sur une coupe ou un renversement grâce au saut vers le ballon). Lors d'un « Gel ! » du coach, si les 4 défenseurs sans ballon sont en triangle ouvert avec pistolets valides, la défense gagne +1 point ; si au moins un défenseur tourne le dos au ballon ou perd son joueur de vue, l'attaque gagne +1 point et repart à 20 secondes. Première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "Au moins 80 % des « Gels » du coach montrent les 4 défenseurs sans ballon en triangle ouvert valide.",
+      "Zéro panier encaissé sur coupe dans le dos non annoncée.",
+      "Réaction simultanée des cinq défenseurs pendant le vol des passes longues."
+    ],
+    "erreurs_frequentes": [
+      "Perdre la discipline du triangle dès qu'un pivot poste bas attire les regards.",
+      "Oublier le saut vers le ballon quand un joueur passe du sommet vers l'aile.",
+      "Rester collé à un ailier à deux passes du ballon par peur de son tir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 ou 9 joueurs, joue en 4 contre 4 avec la même mécanique de « Gel ! Pistolets ! ».",
+      "plus_de_joueurs": "À 12 à 15 joueurs, constitue 3 équipes : les 2 équipes sur le terrain changent dès qu'une équipe atteint 3 stops ou encaisse 2 paniers."
+    },
+    "variante_plus_facile": "Limite les « Gels » aux fins de passe entre le sommet et l'aile avant toute pénétration en dribble.",
+    "variante_plus_difficile": "Supprime l'avertissement verbal avant le « Gel ! » et ajoute des écrans sans ballon pour tester la poursuite avec triangle ouvert.",
+    "progression": "Passe à d16-e6 pour valider toute la leçon en match à thème 5 contre 5."
+  },
+  {
+    "id": "d16-e6",
+    "lesson_id": "d16",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5 contre 5 : le triangle inviolable",
+    "resume": "Un match à thème en 5 contre 5 qui récompense la défense collective en homme à homme (interceptions sur coupe, stops sans backdoor) et sanctionne le ball-watching.",
+    "duree_min": 18,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Organise un match à thème en 5 contre 5 (ou 4 contre 4 avec rotations) sur tout le terrain ou en demi-terrain continu si un seul panier est disponible. Chaque équipe porte des chasubles distinctes. Le coach arbitre depuis la touche en suivant particulièrement le jeu sans ballon : les coupes dans le dos concédées, les coupes après passe stoppées par le saut vers le ballon et la qualité du triangle côté opposé. Rotations toutes les 3 minutes.",
+    "deroulement": [
+      {
+        "etape": "Période 1 : rigueur sur le triangle et zéro backdoor",
+        "duree_min": 6,
+        "description": "Match normal où chaque coupe dans le dos réussie double la valeur du panier ou retire un bonus défensif."
+      },
+      {
+        "etape": "Période 2 : prime au saut vers le ballon et aux interceptions",
+        "duree_min": 6,
+        "description": "Valorisation immédiate des passes déviées ou interceptées sur les coupes grâce au déplacement pendant le temps de passe."
+      },
+      {
+        "etape": "Période 3 : match libre à haute intensité",
+        "duree_min": 6,
+        "description": "Dernière période disputée à intensité de match avec maintien du barème collectif et bilan final."
+      }
+    ],
+    "consignes_coach": [
+      "« Vos yeux voient toujours le ballon et votre joueur : personne ne se fait prendre dans son dos ! »",
+      "« Sautez vers le ballon dès que la passe part pour bloquer toutes les coupes devant ! »",
+      "« Le porteur reste sous pression pour gêner ses passes, les quatre autres tiennent le triangle ! »",
+      "« Parlez fort depuis la peinture pour protéger les coupes dans le dos de vos partenaires ! »"
+    ],
+    "regles_et_score": "Règles FIBA officielles. Barème : panier normal = 2 ou 3 points. En défense, réussir un stop complet sur jeu posé (rebond défensif, 24 s ou perte de balle sans faute) rapporte +1 point défensif ; intercepter ou dévier une passe vers un coupeur grâce au saut vers le ballon rapporte +2 points bonus immédiats. En revanche, tout panier marqué directement sur une coupe dans le dos (backdoor) vaut +2 points supplémentaires pour l'attaque (soit 4 points). L'équipe en tête au bout des 18 minutes gagne.",
+    "criteres_reussite": [
+      "Moins de 2 paniers encaissés sur coupe dans le dos sur l'ensemble des 18 minutes.",
+      "Les défenseurs sans ballon maintiennent une posture ouverte tout au long du match.",
+      "Nombre élevé de passes gênées ou déviées grâce au déplacement pendant le temps de passe."
+    ],
+    "erreurs_frequentes": [
+      "Retomber dans le ball-watching dès que le match devient serré ou rapide.",
+      "Relâcher le saut vers le ballon après les deux ou trois premières passes d'une possession.",
+      "Oublier de communiquer entre défenseurs côté faible quand deux attaquants croisent."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 ou 9 joueurs, joue en 4 contre 4 sur demi-terrain ou tout terrain en gardant le même barème.",
+      "plus_de_joueurs": "À 12 à 15 joueurs, fais tourner les remplaçants par binômes toutes les 2 minutes pour maintenir la lucidité défensive."
+    },
+    "variante_plus_facile": "N'applique le bonus de +2 points sur backdoor que s'il s'agit d'un double-pas non contesté.",
+    "variante_plus_difficile": "Ajoute un point bonus défensif uniquement si l'attaque est forcée à tirer dans les 6 dernières secondes des 24 secondes sans aucune coupe reçue dans la raquette.",
+    "progression": "Enchaîne lors de la séance suivante avec d17 (Côté ballon, côté aide) pour préciser la profondeur du triangle entre côté fort et côté faible."
+  }
+]

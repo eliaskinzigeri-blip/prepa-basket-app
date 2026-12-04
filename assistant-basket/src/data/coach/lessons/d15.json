@@ -1,0 +1,136 @@
+{
+  "id": "d15",
+  "level": "debutant",
+  "theme": "Défense",
+  "title": "Construire la position défensive et les pas glissés en équipe",
+  "resume": "Tu apprends à tous tes joueurs à adopter une posture défensive basse et équilibrée, à enchaîner les pas glissés sans croiser les pieds et à fermer collectivement l'axe central.",
+  "objectif_equipe": "Sur demi-terrain, les cinq défenseurs restent bas sur l'avant des pieds, suivent les hanches du porteur en pas glissés sans croiser les appuis, et orientent systématiquement le dribbleur hors de l'axe central vers les touches sans faute de main.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Une défense collective solide commence par la qualité individuelle de chaque duel : si le premier défenseur est battu en un pas, les quatre autres passent leur temps à courir en retard. Cette leçon apprend à toute ton équipe à construire une position de base défensive basse et équilibrée pour contenir le porteur de balle sans faute de main. En gardant les hanches assises, le poids sur l'avant des pieds et le regard fixé sur la taille de l'attaquant, chaque joueur enchaîne des pas glissés rapides sans croiser les appuis. L'objectif collectif est de fermer l'axe central du terrain et de canaliser le dribbleur vers les lignes de touche où l'aide est prête."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place un travail technique collectif en miroir puis des duels orientés vers la ligne de touche sur demi-terrain. Enseigne d'abord les quatre repères de la posture : pieds plus larges que les épaules, talons décollés sur l'avant des pieds, genoux fléchis avec dos droit et poitrine haute, une main levée vers le tir et l'autre basse active côté dribble. Fais travailler la poussée du pied opposé au déplacement afin que les pieds ne se touchent et ne se croisent jamais. Ensuite, ajoute la lecture collective : sur l'aile et au sommet, le défenseur sur porteur coupe le milieu pour pousser le dribbleur vers la touche."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, regarde la hauteur de tête de tes cinq défenseurs pendant les déplacements latéraux : si un joueur se redresse ou fait des petits sauts en l'air, il perd toute réactivité sur le changement de main adverse. Observe ensuite ses appuis : dès que les pieds se rapprochent ou se croisent, le premier pas de l'attaquant le laisse sur place. Vérifie enfin où va son regard et ce que font ses bras : s'il fixe le ballon, il mord à chaque feinte de tête ou d'épaule ; s'il défend en tendant la main sur la hanche de l'adversaire, il accumule les fautes inutiles."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Utilise des repères sensoriels simples pour les U13 et U15. Dis-leur : « Imaginez que vous êtes assis sur une chaise basse sous un plafond très bas : si vous levez la tête, vous vous cognez ! » Explique que les mains et les yeux de l'attaquant sont des menteurs qui servent à feinter, mais que « le nombril ou la ceinture ne mentent jamais : là où va la taille, là va le joueur ». Pour les pas glissés, demande-leur d'imaginer un élastique entre leurs deux chevilles qui les empêche de coller ou de croiser leurs pieds, tout en gardant une main haute devant les yeux et les pieds au travail."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient la balle au sommet ; 2 et 3 sont sur les ailes ; 4 est au coude gauche et 5 au bloc droit.",
+      "defense": "D1 s'installe en position de base basse devant 1 en fermant un côté pour l'orienter ; D2, D3, D4 et D5 sont prêts et fléchis autour de leurs zones.",
+      "regard_du_coach": "Vérifie que D1 est déjà bas sur l'avant des pieds avant que 1 ne démarre, sans attendre la première feinte."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe à 2 sur l'aile droite ; 4 s'écarte et 5 reste bas côté opposé ; 3 garde l'aile gauche.",
+      "defense": "D2 s'ajuste pendant la passe pour arriver bas devant 2, pied intérieur avancé pour couper l'axe central, une main haute sur le tir ; D1, D3, D4 et D5 ferment l'intérieur.",
+      "regard_du_coach": "Observe que D2 oriente clairement son buste pour fermer l'accès au milieu de la raquette dès la réception de 2."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 fait une feinte de départ vers le centre puis attaque en dribble vers la ligne de touche droite ; 3 et 4 maintiennent l'écartement.",
+      "defense": "D2 fixe la taille de 2 sans mordre à la feinte, pousse sur son pied gauche et glisse latéralement sans croiser les appuis ; D5 se tient prêt en aide près du cercle.",
+      "regard_du_coach": "Vérifie que la tête de D2 reste au même niveau horizontal tout au long des pas glissés et que ses mains restent dans son cylindre."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 bloqué près de la touche droite est contraint d'arrêter son dribble ou de repasser en arrière à 1.",
+      "defense": "D2 garde sa pression bras actifs (sans faute) sur 2 qui a arrêté son dribble ; D1 monte contester la passe retour ; D3, D4 et D5 restent fléchis et prêts à réagir.",
+      "regard_du_coach": "Confirme que le duel a poussé l'attaque loin du panier grâce aux jambes de D2 et au soutien collectif des quatre autres défenseurs."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de donner le ton défensif dès la ligne médiane ou le haut de la raquette en tenant une posture basse sur plusieurs pas glissés d'affilée. Son objectif est d'orienter le meneur adverse hors de l'axe central sans tendre les bras.",
+    "arriere": "Demande-lui d'arriver bas dès avant la réception sur l'aile ou le coin, une main haute sur le tir et l'autre active côté dribble. Il contient les feintes de tir ou de départ avec ses jambes pour fermer le couloir central.",
+    "ailier": "Demande-lui de garder cette même assise basse tout en étant prêt à encaisser le duel épaule contre épaule sur l'aile ou près de la ligne de fond. Ses appuis larges et son buste droit doivent l'empêcher de reculer sur le premier contact.",
+    "ailier_fort": "Demande-lui d'appliquer des pas glissés bas face à un adversaire mobile qui s'écarte derrière la ligne à trois points. Il garde le dos droit, fixe les hanches et résiste aux changements de direction rapides vers la raquette.",
+    "pivot": "Demande-lui de maintenir une base large et basse même loin du panier s'il sort sur un écran ou un intérieur adroit. Près de la raquette, sa posture fléchie lui permet de contenir les appuis adverses et de sauter droit sans faute."
+  },
+  "points_observation": [
+    "Pieds écartés au-delà de la largeur des épaules et talons légèrement décollés (avant des pieds).",
+    "Genoux et hanches fléchis avec le dos droit et la tête stable (aucun rebond vertical en glissant).",
+    "Les pieds ne se touchent et ne se croisent jamais pendant les déplacements latéraux.",
+    "Une main haute côté tir/passe et une main basse active sans toucher l'attaquant.",
+    "Le défenseur fixe la taille de l'attaquant et ne mord pas aux feintes de tête ou de balle.",
+    "L'axe central est fermé sur l'aile : le dribbleur est poussé vers la ligne de touche."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le défenseur se redresse pendant ses pas glissés ou sautille en déplaçant les pieds.",
+      "cause": "Fatigue des cuisses ou manque de poussée latérale sur le pied opposé.",
+      "correction_coach": "Réduis la durée des séquences à 15-20 secondes à intensité maximale et place une bande visuelle ou rappelle la consigne « tête sous le plafond bas »."
+    },
+    {
+      "erreur": "Le défenseur croise les pieds lors d'un changement de direction rapide.",
+      "cause": "Il part en retard ou ramène d'abord le pied intérieur vers l'autre pied au lieu de pousser.",
+      "correction_coach": "Travaille en pas glissés lents en exigeant que le pied côté déplacement parte toujours le premier et que l'écart minimum d'un ballon soit conservé entre les pieds."
+    },
+    {
+      "erreur": "Le défenseur regarde le ballon ou les yeux de l'attaquant et tombe dans chaque feinte.",
+      "cause": "Réflexe naturel de suivre la balle plutôt que le centre de gravité.",
+      "correction_coach": "En miroir 1 contre 1 sans contact, demande à l'attaquant d'enchaîner des feintes de ballon pendant que le défenseur annonce la direction des hanches."
+    },
+    {
+      "erreur": "Le défenseur tend le bras et pose la main sur la hanche ou le poignet du dribbleur.",
+      "cause": "Il compense un retard d'appuis avec ses mains au lieu de glisser avec ses jambes.",
+      "correction_coach": "Fais tenir une balle ou un petit plot dans une main (ou les mains derrière le dos en échauffement) pour forcer la défense par les jambes et le buste."
+    }
+  ],
+  "retenir": [
+    "Posture de base : pieds larges, poids sur l'avant des pieds, hanches basses, dos droit.",
+    "Regard fixé sur la taille de l'attaquant : les hanches ne mentent jamais.",
+    "Pas glissés en poussant sur le pied opposé, sans jamais croiser ni coller les pieds.",
+    "Une main haute sur le tir, une main basse active, et axe central fermé vers la touche."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'un 1 contre 1 sur l'aile, ton joueur se fait déborder deux fois de suite sur une feinte de départ avec le ballon. Quel repère visuel dois-tu lui corriger en priorité ?",
+      "options": [
+        "Lui demander de regarder le ballon dans les mains de l'attaquant",
+        "Lui demander de fixer les yeux de l'attaquant pour anticiper",
+        "Lui demander de fixer la taille et les hanches de l'attaquant sans regarder le ballon",
+        "Lui demander de regarder ses propres pieds pour ne pas les croiser"
+      ],
+      "bonne": 2,
+      "explication": "Un attaquant peut feinter avec la tête, les yeux, les épaules et le ballon, mais ses hanches dictent toujours sa vraie direction. Fixer la ceinture supprime les réactions inutiles."
+    },
+    {
+      "question": "Pendant tes exercices de défense, tu remarques que les joueurs se redressent et croisent les jambes dès que le dribbleur accélère vers l'axe. Quelle est la correction technique juste ?",
+      "options": [
+        "Baisser les hanches, rester sur l'avant des pieds et pousser sur le pied opposé sans jamais rapprocher les chevilles",
+        "Se mettre droit pour pouvoir sprinter en croisant les appuis dès le premier dribble",
+        "Mettre la main sur la hanche du dribbleur pour ralentir son départ",
+        "Reculer directement sous le cercle avec les talons collés au sol"
+      ],
+      "bonne": 0,
+      "explication": "Se relever ou croiser les appuis détruit l'équilibre latéral sur un changement de main ; garder les hanches basses et pousser sur le pied opposé maintient le buste devant le ballon sans faute."
+    },
+    {
+      "question": "Comment la posture individuelle s'intègre-t-elle dans la défense collective de l'équipe sur demi-terrain ?",
+      "options": [
+        "Chaque défenseur oriente le porteur vers le milieu de la raquette",
+        "Le défenseur sur porteur ferme l'axe central pour canaliser le dribbleur vers la ligne de touche où l'aide attend",
+        "Tous les défenseurs restent jambes tendues tant que le ballon n'est pas dans la raquette",
+        "Les défenseurs sans ballon croisent les pieds pour mieux regarder le porteur"
+      ],
+      "bonne": 1,
+      "explication": "La position basse permet au défenseur sur porteur de couper le couloir central et d'orienter le dribble vers la touche, ce qui rend le travail des quatre coéquipiers prévisible et efficace."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de pénétrations directes concédées plein axe sur premier pas face à un porteur immobile.",
+    "Nombre de fautes de mains sifflées à l'extérieur (bras tendus sur le dribbleur).",
+    "Capacité des extérieurs à forcer les dribbleurs adverses vers les lignes de touche plutôt que vers le coude."
+  ],
+  "duree_presentation_min": 10
+}

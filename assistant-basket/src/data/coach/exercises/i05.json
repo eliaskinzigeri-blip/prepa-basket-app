@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i05-e1",
+    "lesson_id": "i05",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Sceller et lire après le switch",
+    "resume": "Par trois, travailler le scellé du poseur et le premier regard du porteur après un changement annoncé.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Forme des trios sur quatre ateliers. Dans chaque trio : un porteur avec ballon, un poseur d'écran et un défenseur qui joue le petit ou le grand selon la série. Le défenseur annonce « switch » après l'écran. Le poseur plonge et scelle le défenseur dans son dos, base large et main cible. Le porteur regarde dedans et sert. Rotation des rôles toutes les quatre répétitions. Plot à trois mètres du panier pour marquer la zone de scellé.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Le poseur travaille le scellé sans ballon contre un défenseur passif."},
+      {"etape": "Passe dedans", "duree_min": 3, "description": "Le porteur regarde la raquette, sert le poseur qui scelle le défenseur."},
+      {"etape": "Duel au large", "duree_min": 3, "description": "Le défenseur est le grand : le porteur hésite, change de rythme ou fait un pas arrière."},
+      {"etape": "Rotation et bilan", "duree_min": 2, "description": "Chaque trio fait deux séries, valide les critères."}
+    ],
+    "consignes_coach": [
+      "Après le switch, regarde dedans avant de décider.",
+      "Poseur, base large, main cible loin du défenseur.",
+      "Contre un grand, change de rythme avant d'attaquer.",
+      "Passe tendue ou lobée selon la position du défenseur."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Le porteur regarde dedans sur 4 essais sur 5.",
+      "Le poseur montre une main cible sur 4 essais sur 5.",
+      "Le changement de rythme est visible avant l'attaque."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur attaque sans regarder dedans.",
+      "Le poseur ne scelle pas.",
+      "Le porteur fonce sur le grand."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en duos avec un plot comme défenseur.",
+      "plus_de_joueurs": "Ajoute un atelier ou un observateur."
+    },
+    "variante_plus_facile": "Le défenseur reste passif pendant le scellé.",
+    "variante_plus_difficile": "Le défenseur est actif et tente de contourner le scellé.",
+    "progression": "L'exercice suivant ajoute des défenseurs en 3c3 avec changement obligatoire."
+  },
+  {
+    "id": "i05-e2",
+    "lesson_id": "i05",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 : switch obligatoire, j'exploite",
+    "resume": "En 3c3, la défense change sur chaque écran et l'attaque exploite le duel.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 3c3 sur un demi-terrain : porteur, poseur, écarteur dans le coin. La défense change obligatoirement sur l'écran. Place un grand et un petit parmi les défenseurs quand c'est possible. L'attaque doit exploiter le duel en moins de huit secondes. Quatre possessions puis inversion. Les joueurs en attente observent et remplacent l'équipe qui perd.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre un switch avec deux options : scellé ou isolation."},
+      {"etape": "Switch annoncé", "duree_min": 4, "description": "La défense annonce le switch avant l'écran."},
+      {"etape": "Switch libre", "duree_min": 4, "description": "La défense change sans annoncer."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande ce que les joueurs ont vu après le switch."}
+    ],
+    "consignes_coach": [
+      "Regarde dedans en une demi-seconde.",
+      "Écarteur, reste dans le coin.",
+      "Tu as huit secondes pour exploiter le duel.",
+      "Si l'aide arrive, ressors."
+    ],
+    "regles_et_score": "Un panier en moins de huit secondes après le switch vaut 2 points. Un panier après huit secondes vaut 1 point. Un stop vaut 1 point pour la défense. Première équipe à 8 points.",
+    "criteres_reussite": [
+      "Au moins 6 possessions sur 8 sont jouées en moins de huit secondes.",
+      "Le premier regard va vers la raquette.",
+      "L'écarteur reste au coin."
+    ],
+    "erreurs_frequentes": [
+      "Le jeu s'éternise.",
+      "L'écarteur s'approche du ballon.",
+      "Le porteur oublie de regarder dedans."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 sans écarteur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains."
+    },
+    "variante_plus_facile": "Le switch est toujours annoncé.",
+    "variante_plus_difficile": "La limite passe à six secondes.",
+    "progression": "L'exercice suivant impose de ressortir quand l'aide arrive."
+  },
+  {
+    "id": "i05-e3",
+    "lesson_id": "i05",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Isolation du mismatch et ressortie sur aide",
+    "resume": "En 4c4, un joueur exploite le mismatch pendant que les autres restent écartés et ressortent si l'aide vient.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. Après un écran et un switch, un joueur attaque en isolation sur l'aile pendant que les trois autres attaquants restent écartés : deux dans les coins, un en haut. Tu désignes un défenseur qui aide ou non en levant le bras. Le porteur doit ressortir si l'aide arrive. Trois séries de quatre actions, rotation des rôles à chaque série.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre l'isolation et la ressortie sur aide."},
+      {"etape": "Aide désignée", "duree_min": 4, "description": "Tu désignes l'aide avant l'action. Le porteur doit ressortir."},
+      {"etape": "Aide libre", "duree_min": 4, "description": "Les défenseurs choisissent d'aider ou non."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande ce qui a indiqué l'aide."}
+    ],
+    "consignes_coach": [
+      "Écarteurs, ne regardez pas : restez prêts à tirer.",
+      "Si l'aide quitte son joueur, ressors tout de suite.",
+      "Porteur, varie ton rythme avant d'attaquer.",
+      "Pas plus de huit secondes."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "La ressortie part en moins d'une seconde après l'aide.",
+      "Les écarteurs sont prêts à tirer sur 4 actions sur 5.",
+      "L'isolation reste sous huit secondes."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur s'obstine malgré l'aide.",
+      "Les écarteurs regardent le duel.",
+      "Le tir de l'écarteur est précipité."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec deux écarteurs.",
+      "plus_de_joueurs": "Utilise deux demi-terrains ou un observateur par groupe."
+    },
+    "variante_plus_facile": "Tu désignes l'aide à voix haute.",
+    "variante_plus_difficile": "Deux défenseurs peuvent aider au choix.",
+    "progression": "L'exercice suivant mêle chasse au mismatch et ressortie dans un 4c4."
+  },
+  {
+    "id": "i05-e4",
+    "lesson_id": "i05",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : on choisit le poseur qui crée le mismatch",
+    "resume": "En 4c4, l'attaque choisit son poseur pour provoquer un switch avantageux, puis l'exploite.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. La défense change sur chaque écran. L'attaque doit choisir le poseur d'écran dont le défenseur est le maillon faible (le plus petit ou le plus lent), le meneur l'appelle à voix haute. Après le switch, l'attaque exploite le mismatch. Les équipes inversent après trois possessions. Les joueurs en attente notent si le bon poseur a été choisi, puis remplacent l'équipe qui perd.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique la chasse au mismatch."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 6 points."},
+      {"etape": "Ajustement", "duree_min": 2, "description": "Corrige un point précis."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 6 points."}
+    ],
+    "consignes_coach": [
+      "Meneur, appelle l'écran du maillon faible.",
+      "Après le switch, regarde dedans puis attaque.",
+      "Autres joueurs, restez écartés.",
+      "Pas de dribbles sur place."
+    ],
+    "regles_et_score": "Un panier après appel correct du poseur vaut 2 points. Un panier après exploitation en moins de huit secondes vaut 1 point bonus. Un panier sans appel vaut 1 point. Une perte de balle donne 1 point à la défense. Première équipe à 6 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 60 % des possessions commencent par un appel de poseur.",
+      "Au moins deux bonus de rapidité par équipe.",
+      "Moins de deux pertes de balle par manche."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur n'appelle pas de poseur.",
+      "L'attaque joue sur place après le switch.",
+      "Les écarteurs se rapprochent."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre."
+    },
+    "variante_plus_facile": "Tu désignes le poseur à utiliser.",
+    "variante_plus_difficile": "Le meneur doit appeler le poseur avant le franchissement de la ligne médiane.",
+    "progression": "L'exercice suivant passe en 5c5 avec aide complète."
+  },
+  {
+    "id": "i05-e5",
+    "lesson_id": "i05",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : switch sur tous les écrans",
+    "resume": "En 5c5, la défense change partout et l'attaque doit chasser le mismatch en gardant le jeu en mouvement.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 5c5 sur un demi-terrain. La défense doit changer sur tous les écrans. L'attaque doit poser au moins un écran, exploiter le mismatch en moins de huit secondes, et réaliser une ressortie vers un écarteur si une aide arrive. Trois plots aux coins et à l'aile faible marquent l'écartement. Les équipes alternent, les autres attendent.",
+    "deroulement": [
+      {"etape": "Placement", "duree_min": 2, "description": "Vérifie les placements et les règles."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 8 points."},
+      {"etape": "Correction", "duree_min": 3, "description": "Analyse une action clé avec le groupe."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 8 points."}
+    ],
+    "consignes_coach": [
+      "Appelle l'écran du maillon faible.",
+      "Exploite en moins de huit secondes.",
+      "Ressors dès que l'aide arrive.",
+      "Écarteurs, restez prêts à tirer."
+    ],
+    "regles_et_score": "Un panier en moins de huit secondes après switch vaut 2 points. Un panier à 3 points après ressortie vaut 3 points. Un panier après plus de huit secondes vaut 1 point. Une perte de balle donne 1 point à la défense. Première équipe à 8 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 60 % des possessions exploitent le mismatch en moins de huit secondes.",
+      "Au moins deux ressorties réussies par manche.",
+      "Moins de deux pertes de balle par manche."
+    ],
+    "erreurs_frequentes": [
+      "Les écarteurs s'arrêtent.",
+      "L'attaque dépasse huit secondes.",
+      "La ressortie arrive trop tard."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec un écarteur de moins.",
+      "plus_de_joueurs": "Utilise trois équipes avec rotation du perdant."
+    },
+    "variante_plus_facile": "La limite passe à dix secondes.",
+    "variante_plus_difficile": "La limite passe à six secondes.",
+    "progression": "Le match à thème applique ces règles dans un jeu complet."
+  },
+  {
+    "id": "i05-e6",
+    "lesson_id": "i05",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : le switch se paie",
+    "resume": "Match 5c5 où l'exploitation rapide d'un mismatch et la ressortie sur aide rapportent le plus de points.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "feuille de score"],
+    "organisation": "Joue un 5c5 sur demi-terrain ou terrain entier. Deux équipes de cinq. La défense change sur tous les écrans pendant la première manche, puis librement pendant la seconde. Les autres sont arbitres ou observateurs avec une feuille : un compte les mismatches exploités, un les ressorties, un chronomètre les huit secondes. Deux manches de huit minutes. Pendant la pause, tu donnes un message à chaque équipe.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le barème."},
+      {"etape": "Manche 1", "duree_min": 8, "description": "Match à thème avec switch obligatoire."},
+      {"etape": "Pause et message", "duree_min": 2, "description": "Un message par équipe."},
+      {"etape": "Manche 2", "duree_min": 8, "description": "Défense libre."}
+    ],
+    "consignes_coach": [
+      "Après le switch, regarde dedans.",
+      "Exploite le duel en moins de huit secondes.",
+      "Écarteurs, restez actifs et prêts à tirer.",
+      "Si l'aide arrive, ressors."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier après switch exploité en moins de huit secondes : 2 points. Panier après ressortie sur aide : 3 points. Perte de balle : 1 point pour l'adversaire. Possession où un non-porteur reste figé (constaté par l'observateur) : 1 point pour l'adversaire. L'équipe avec le plus de points après deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 50 % des paniers viennent d'un mismatch exploité.",
+      "Au moins deux ressorties réussies par équipe.",
+      "Moins de trois possessions où un joueur reste figé."
+    ],
+    "erreurs_frequentes": [
+      "L'équipe oublie le chronomètre.",
+      "Les non-porteurs regardent le duel.",
+      "L'attaque force le duel malgré l'aide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec le même barème.",
+      "plus_de_joueurs": "Fais un tournoi à trois équipes."
+    },
+    "variante_plus_facile": "Retire la pénalité de joueur figé pendant la première manche.",
+    "variante_plus_difficile": "Seuls les paniers en moins de six secondes rapportent le bonus.",
+    "progression": "Prochaine étape : revois les leçons i01 à i05 en match pour consolider la lecture des écrans sur le porteur."
+  }
+]

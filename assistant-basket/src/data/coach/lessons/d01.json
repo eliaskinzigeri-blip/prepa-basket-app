@@ -1,0 +1,137 @@
+{
+  "id": "d01",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "La triple menace : toute l'équipe réceptionne en position de force",
+  "resume": "Tu fais travailler à toute l'équipe une réception équilibrée face au cercle, sans dribble réflexe, puis une lecture simple du défenseur : espace = tir, pression = dribble, aide = passe.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, chaque joueur qui reçoit sans avoir dribblé s'arrête fléchi face au panier, lève la tête, puis choisit tir, dribble ou passe selon le défenseur, pendant que les quatre autres se placent pour offrir une passe.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "La triple menace est la posture de départ de tout joueur qui reçoit le ballon avant d'avoir dribblé : face au panier, fléchi, il garde trois options, tirer, passer ou dribbler. Pour toi, coach, l'enjeu est collectif. Quand tes cinq joueurs reçoivent ainsi, la défense ne peut plus anticiper : le défenseur du porteur doit respecter le tir, ses partenaires hésitent à aider, et les espaces s'ouvrent pour les coupeurs. À l'inverse, un dribble réflexe dès la réception supprime deux options, rassure la défense et fige l'attaque. Tu enseignes donc une règle commune à toute l'équipe : espace égale tir, pression égale dribble, aide égale passe."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain : 1 au sommet, 2 et 3 sur les ailes, 4 et 5 dans les coins ou près de la raquette. Commence sans défense pour fixer la posture : arrêt simultané ou à deux temps, pieds écartés largeur d'épaules, pointes vers le cercle, genoux fléchis, ballon dans la poche de tir à la hanche, yeux sur le panier. Ajoute ensuite cinq défenseurs et annonce toi-même leur pression : « recule » (ils laissent de l'espace), « colle » (ils sortent fort), « aide » (le voisin ferme le couloir). Les quatre joueurs sans ballon ajustent leur placement pour toujours offrir une ligne de passe dégagée."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi sur le côté pour voir les appuis et le regard de chaque receveur. Observe d'abord l'instant de la réception : le joueur s'arrête-t-il équilibré, pointes vers le cercle, ou pose-t-il un dribble machinal ? Regarde ensuite sa tête : lève-t-il les yeux vers le panier puis vers le défenseur avant de décider ? Vérifie que la décision colle à la situation : tir si le défenseur recule, départ ou feinte si la pression est forte, passe si une aide arrive. Enfin, regarde les quatre autres : ils doivent rester écartés, offrir une passe et ne pas se rapprocher du porteur, sinon ils ramènent leurs défenseurs sur lui."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Commence par un défi simple : demande à un joueur de recevoir et de dribbler tout de suite face à un défenseur qui colle, puis de recevoir fléchi en gardant son dribble. Laisse l'équipe constater la différence. Donne ensuite la formule à répéter à voix haute : « Espace, je tire ; pression, je dribble ; aide, je passe ». Explique que la triple menace ne sert pas à garder le ballon longtemps : c'est une demi-seconde pour lire. Rappelle aussi que ceux qui n'ont pas le ballon sont responsables de la passe suivante : ils s'écartent, ils parlent, ils restent prêts. Termine avec des mots simples comme « pieds, genoux, ballon, yeux »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 au sommet passe à 2 sur l'aile droite. 3 est dans le coin droit, 4 sur l'aile gauche, 5 au poste bas côté faible. Tous restent écartés.",
+      "defense": "D1 reste au sommet en position de passe, D2 se place devant 2, D3 en aide proche du coin, D4 et D5 gardent leurs joueurs côté faible.",
+      "regard_du_coach": "2 s'arrête équilibré face au cercle, ballon dans la poche de tir, sans dribbler, et lève la tête."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 est en triple menace. Si D2 recule, 2 tire en réception. 3 reste dans le coin, prêt à recevoir. 1, 4 et 5 gardent leur écartement.",
+      "defense": "D2 est resté à plus d'un bras de 2 : D3 et D5 restent près de leurs joueurs et ne peuvent pas aider sans laisser un tir ouvert.",
+      "regard_du_coach": "Le tir part sans dribble ni hésitation, et les trois autres se préparent au rebond ou à la ressortie."
+    },
+    {
+      "temps": "3",
+      "attaque": "D2 sort fort sur 2. 2 fait une feinte de départ puis attaque son appui avant en dribble vers la raquette. 1 et 3 gardent leur place pour offrir des solutions.",
+      "defense": "D2 est déséquilibré et suit 2. D3 quitte le coin pour fermer le couloir. D1 et D5 restent prêts à aider.",
+      "regard_du_coach": "Le premier pas est franc et le dribble n'est posé qu'après la lecture de D2 ; 2 garde la tête levée."
+    },
+    {
+      "temps": "4",
+      "attaque": "D3 est venu aider : 2 passe à 3 dans le coin, démarqué. 3 reçoit en triple menace à son tour. 1 et 4 se décalent pour offrir une deuxième passe.",
+      "defense": "D3 est en retard sur 3 ; D4 et D5 pivotent pour fermer l'axe. D1 communique et réajuste les placements.",
+      "regard_du_coach": "La passe part au bon moment, 3 reçoit fléchi, et toute l'équipe a changé de rôle sans perdre son placement."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de recevoir fléchi au sommet, de lire les deux ailes avant d'engager et de ne pas dribbler trop tôt. Il doit aussi annoncer le côté de la balle.",
+    "arriere": "Demande au 2 d'être une menace de tir immédiate sur l'aile ou dans le coin : pieds orientés vers le cercle, tir en réception si le défenseur recule, feinte de départ s'il sort fort.",
+    "ailier": "Demande au 3 de protéger le ballon avec les coudes et la poche de tir face à un défenseur plus grand, puis d'attaquer la ligne de fond ou de servir un intérieur démarqué.",
+    "ailier_fort": "Demande au 4 de rester écarté ou de se placer au coude pour offrir une passe, de recevoir face au cercle et de lire si le défenseur le laisse tirer ou non.",
+    "pivot": "Demande au 5 de recevoir près de la raquette les pieds fléchis, de faire un pivot face au panier et de regarder avant de jouer, puis de renvoyer la balle si l'aide arrive."
+  },
+  "points_observation": [
+    "À la réception, le joueur s'arrête sans dribble, pieds écartés largeur d'épaules, genoux fléchis.",
+    "Le ballon est protégé dans la poche de tir ou sous le menton, coudes écartés.",
+    "Le joueur lève les yeux vers le panier puis vers son défenseur avant de décider.",
+    "Le choix suit la lecture : tir si espace, dribble si pression, passe si aide.",
+    "Les quatre joueurs sans ballon restent écartés et offrent une ligne de passe.",
+    "L'équipe communique : appels de balle, annonce de l'aide, rythme de la ressortie."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le joueur pose un dribble réflexe dès la réception.",
+      "cause": "Il a peur de perdre le ballon ou veut sentir la balle avant d'avoir regardé le jeu.",
+      "correction_coach": "Fais rejouer l'action au ralenti : arrêt, regard au panier, puis décision. Interdis le dribble tant que le joueur n'a pas dit « espace » ou « pression » à voix haute."
+    },
+    {
+      "erreur": "Il reçoit jambes tendues, buste droit, et son premier pas est lent.",
+      "cause": "Il attend la balle debout au lieu de se préparer avant la passe.",
+      "correction_coach": "Demande aux joueurs de fléchir avant que le passeur lâche la balle. Répète « pieds, genoux, ballon, yeux » et refais l'exercice tant que les genoux ne sont pas fléchis."
+    },
+    {
+      "erreur": "Il tient le ballon loin du corps ou regarde ses pieds.",
+      "cause": "Il manque de confiance dans la prise de balle et de repères sur le terrain.",
+      "correction_coach": "Place un plot devant lui à hauteur des yeux et demande-lui de le fixer. Impose le ballon dans la poche de tir et vérifie les coudes."
+    },
+    {
+      "erreur": "Les coéquipiers se rapprochent du porteur et bouchent l'espace.",
+      "cause": "Ils veulent aider ou réclamer la balle, sans penser à l'espacement.",
+      "correction_coach": "Marque au sol des plots à l'arc ou à une distance fixe et exige que les non-porteurs restent dessus tant que le porteur n'a pas dribblé."
+    }
+  ],
+  "retenir": [
+    "On s'arrête équilibré face au cercle avant de dribbler.",
+    "Le ballon reste protégé dans la poche de tir, genoux fléchis.",
+    "Espace : je tire. Pression : je dribble. Aide : je passe.",
+    "Yeux levés, jamais sur les pieds ni sur le ballon.",
+    "Les quatre autres s'écartent pour offrir une passe."
+  ],
+  "quiz": [
+    {
+      "question": "Ton ailier reçoit sur l'aile et son défenseur est collé à lui. Quelle consigne lui donnes-tu ?",
+      "options": [
+        "Dribbler immédiatement pour sortir de la pression",
+        "S'arrêter fléchi, feinter, puis attaquer l'appui avant du défenseur ou passer",
+        "Tirer sans regarder pour aller plus vite",
+        "Renvoyer la balle au meneur sans lever les yeux"
+      ],
+      "bonne": 1,
+      "explication": "Face à la pression, le joueur garde son dribble, teste le défenseur par une feinte puis attaque son déséquilibre ou passe. Dribbler tout de suite réduit ses options."
+    },
+    {
+      "question": "Pendant un 5c5, le porteur est en triple menace et un deuxième défenseur vient aider. Que dois-tu voir côté faible ?",
+      "options": [
+        "Les joueurs qui se rapprochent du porteur pour l'aider",
+        "Les joueurs qui restent immobiles, jambes tendues",
+        "Un partenaire démarqué prêt à recevoir et à tirer ou à relancer",
+        "Un joueur qui s'éloigne du jeu en regardant le banc"
+      ],
+      "bonne": 2,
+      "explication": "Quand l'aide arrive, un attaquant devient libre. Les autres doivent être écartés et prêts pour que la passe soit possible et que le tir soit ouvert."
+    },
+    {
+      "question": "Tu constates que la plupart des joueurs dribblent dès la réception. Quelle est la meilleure intervention ?",
+      "options": [
+        "Arrêter le jeu, rejouer au ralenti avec arrêt, regard et décision annoncée à voix haute",
+        "Ajouter plus de défenseurs pour augmenter la pression",
+        "Dire aux joueurs de ne plus dribbler du tout",
+        "Attendre la fin du match pour en parler"
+      ],
+      "bonne": 0,
+      "explication": "Un arrêt court et un rejeu ralenti installent le bon réflexe. Interdire tout dribble ou augmenter la pression sans repère n'apprend pas la lecture."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de réceptions où le joueur dribble avant de lever la tête, à comparer d'un quart-temps à l'autre.",
+    "Nombre de tirs pris en réception avec un défenseur à plus d'un bras, par rapport aux tirs pris sous pression.",
+    "Nombre de passes de sortie quand une aide arrive, et nombre de pertes de balle juste après une réception."
+  ],
+  "duree_presentation_min": 10
+}

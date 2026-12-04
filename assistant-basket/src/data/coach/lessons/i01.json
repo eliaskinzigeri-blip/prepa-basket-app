@@ -1,0 +1,121 @@
+{
+  "id": "i01",
+  "level": "intermediaire",
+  "theme": "Écrans sur le porteur",
+  "title": "Le pick and roll : faire lire à toute l'équipe le over et le under",
+  "resume": "Tu apprends à ton équipe à jouer un écran sur le porteur avec le bon rythme et à punir collectivement un défenseur qui passe dessus ou dessous. Les quatre autres joueurs écartent le jeu pour rendre l'aide défensive coûteuse.",
+  "objectif_equipe": "À la fin de la séance, sur 8 écrans sur 10, le porteur choisit la bonne réponse (tir si le défenseur passe dessous, attaque de l'angle s'il passe dessus) et les trois autres attaquants restent écartés pour offrir une passe.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le pick and roll est une action à deux joueurs, mais c'est toute l'équipe qui la rend efficace. Le porteur amène son défenseur dans l'écran, ralentit pour lire sa réaction, puis accélère. Pendant ce temps, les trois autres attaquants écartent le jeu pour que l'aide défensive ne puisse pas venir sans payer. Le défenseur du porteur a deux grands choix : passer au-dessus de l'écran (over) ou en dessous (under). Ton rôle est d'apprendre à l'équipe à reconnaître chaque réaction et à la punir : tir en suspension si le défenseur passe dessous, attaque de l'angle s'il passe dessus, passe au rouleur ou à un tireur si l'aide arrive. L'idée clé à faire passer : lent pour lire, rapide pour punir."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain. Le meneur (1) est en haut de la raquette, le pivot (5) joue le poseur d'écran vers la ligne des lancers francs, les deux ailiers (2 et 3) sont dans les coins ou sur les ailes et le 4 est écarté sur l'aile forte. Commence avec des défenseurs qui annoncent « over » ou « under » avant l'action, puis passe au choix libre. Impose trois règles : le poseur s'arrête complètement avant le départ du porteur, le porteur frôle l'épaule du poseur sans laisser d'espace, les trois autres restent à plus de quatre mètres de l'action. Fais tourner les postes toutes les quatre actions. Place-toi en bout de terrain pour voir les dix joueurs d'un seul regard."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord le poseur : est-il totalement immobile, les pieds larges, avant que le porteur parte ? Sinon, la faute offensive menace. Ensuite, observe l'espace entre le porteur et l'écran : si un défenseur peut s'y glisser, l'écran est raté. Puis regarde la tête du porteur : lève-t-il les yeux pour lire le over ou le under, ou fonce-t-il tête baissée ? Enfin, compte les joueurs écartés : si un attaquant se rapproche du ballon, il amène son défenseur dans l'action et bouche la raquette. Note aussi le rythme : un départ explosif dès le premier dribble signale qu'il n'y a pas eu de temps de lecture. Garde en tête un seul critère par passage pour pouvoir corriger vite."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Utilise des images simples. Dis que l'écran est une porte : le porteur doit passer si près que personne ne peut s'y glisser. Explique le rythme avec deux vitesses : « tortue » pour lire, « lièvre » pour attaquer. Pour la lecture, donne une règle à retenir : « dessous, je tire ; dessus, j'attaque ». Fais répéter à voix haute par les joueurs qui attendent. Pour les écarteurs, utilise une phrase courte : « Si tu es collé au ballon, tu aides la défense. » Montre l'action une fois au ralenti avec deux volontaires et les trois autres placés, puis lance l'exercice. Termine chaque passage par une question : « Qu'a fait le défenseur ? Qu'as-tu décidé ? » pour ancrer la lecture."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 est en haut avec le ballon, le 5 monte poser l'écran, le 2 et le 3 sont écartés dans les coins, le 4 est sur l'aile forte.",
+      "defense": "D1 est sur le porteur, D5 est à hauteur de l'écran, D2, D3 et D4 restent près de leurs joueurs en position d'aide.",
+      "regard_du_coach": "Tu vois le placement initial : les 5 sont-ils à bonne distance et le poseur arrive-t-il vite à l'endroit prévu ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 5 s'arrête complètement. Le 1 fixe D1 d'un pas opposé à l'écran, puis part en frôlant l'épaule du 5.",
+      "defense": "D1 choisit de passer dessus ou dessous. D5 décide de rester en retrait ou de gêner le porteur.",
+      "regard_du_coach": "Tu vois si le poseur est immobile et s'il reste un espace entre le porteur et l'écran."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 1 lit D1 : tir en suspension si dessous, attaque de l'angle si dessus. Le 5 roule vers le cercle. Les 2, 3 et 4 restent écartés.",
+      "defense": "D5 recule pour protéger le cercle ou sort sur le porteur. Un aide (D2, D3 ou D4) peut quitter son joueur pour fermer la raquette.",
+      "regard_du_coach": "Tu vois si le porteur a levé la tête et si la bonne réponse a été choisie."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si un aide arrive, le 1 sert le rouleur (5) ou ressort vers le tireur libre qui était écarté (2, 3 ou 4).",
+      "defense": "La défense tourne pour retrouver ses joueurs : le défenseur ayant aidé sprinte vers son attaquant.",
+      "regard_du_coach": "Tu vois la passe de sortie : est-elle rapide, et le receveur est-il prêt à tirer ?"
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de gérer le rythme : fixer le défenseur, attendre l'arrêt du poseur, lire over ou under, puis décider vite. Il doit garder la tête haute pour voir les coins.",
+    "arriere": "Demande-lui de menacer le tir pour que son défenseur passe dessus, et de se lever en tir en rythme s'il passe dessous. Sans ballon, il doit rester écarté.",
+    "ailier": "Demande-lui d'écarter le jeu dans le coin ou à l'aile faible et de se décaler dans l'angle de vision du porteur si son défenseur aide sur le rouleur.",
+    "ailier_fort": "Demande-lui de rester écarté sur l'aile pour fixer son défenseur loin de la raquette. Il doit être prêt à tirer immédiatement sur une ressortie.",
+    "pivot": "Demande-lui d'arriver vite, de planter ses appuis immobiles avant le départ du porteur, puis de pivoter face au ballon et de rouler avec une main cible."
+  },
+  "points_observation": [
+    "Le poseur est complètement arrêté, appuis larges, avant le départ du porteur.",
+    "Le porteur frôle l'épaule du poseur : aucun espace pour le défenseur.",
+    "Le porteur lève la tête et ralentit pour lire over ou under.",
+    "La réponse correspond à la lecture : tir si dessous, attaque si dessus.",
+    "Les trois autres attaquants restent écartés à plus de quatre mètres du ballon.",
+    "Le rouleur donne une cible claire et la passe de ressortie est rapide."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur part avant que le poseur soit arrêté.",
+      "cause": "Il est pressé d'attaquer et ne regarde pas son partenaire.",
+      "correction_coach": "Fais compter « un » dans la tête : le porteur ne part qu'après avoir vu le poseur immobile."
+    },
+    {
+      "erreur": "Un espace reste entre le porteur et l'écran.",
+      "cause": "Le porteur s'écarte par peur du contact ou n'a pas fixé son défenseur.",
+      "correction_coach": "Demande à l'épaule du porteur de toucher la hanche du poseur ; fais refaire l'action au ralenti."
+    },
+    {
+      "erreur": "Le porteur accélère tête baissée sans lire le défenseur.",
+      "cause": "Le temps de lecture n'a pas été travaillé, le geste est automatique.",
+      "correction_coach": "Impose un dribble de lecture et fais annoncer à voix haute « dessus » ou « dessous » avant de continuer."
+    },
+    {
+      "erreur": "Les écarteurs se rapprochent du ballon.",
+      "cause": "Ils veulent participer à l'action et oublient que leur rôle est d'étirer la défense.",
+      "correction_coach": "Place des plots à quatre mètres du ballon et rappelle que celui qui les franchit aide la défense."
+    }
+  ],
+  "retenir": [
+    "Fixer le défenseur, attendre l'arrêt du poseur, frôler l'écran.",
+    "Défenseur dessous : tir en rythme. Défenseur dessus : attaque de l'angle.",
+    "Lent pour lire, rapide pour punir.",
+    "Trois attaquants écartés rendent l'aide défensive coûteuse."
+  ],
+  "quiz": [
+    {
+      "question": "Le défenseur du porteur passe en dessous de l'écran. Que demandes-tu au porteur ?",
+      "options": ["Un tir en suspension en rythme", "Un deuxième écran immédiat", "Une passe au poseur sans regarder", "Un dribble de recul"],
+      "bonne": 0,
+      "explication": "En passant dessous, le défenseur laisse de l'espace derrière l'arc : le porteur doit punir par un tir en rythme."
+    },
+    {
+      "question": "Pendant un écran, ton ailier se rapproche du ballon. Quelle conséquence collective ?",
+      "options": ["Il offre une meilleure passe", "Il amène son défenseur dans la raquette et bouche l'espace", "Il aide le poseur à rouler", "Aucune conséquence"],
+      "bonne": 1,
+      "explication": "Un attaquant proche du ballon attire son défenseur vers l'action et supprime l'espace de pénétration."
+    },
+    {
+      "question": "Le poseur est encore en mouvement quand le porteur démarre. Quel risque et quelle correction ?",
+      "options": ["Faute offensive ; faire attendre l'arrêt complet", "Aucun risque ; accélérer", "Faute défensive ; changer de poseur", "Perte de rythme ; ajouter un joueur"],
+      "bonne": 0,
+      "explication": "Un écran en mouvement est irrégulier et peut provoquer une faute offensive : le poseur doit être immobile."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre d'écrans joués avec arrêt complet du poseur et sans faute offensive.",
+    "Nombre de tirs ou d'attaques qui correspondent à la lecture over ou under.",
+    "Nombre de passes de ressortie vers un attaquant écarté après aide défensive."
+  ],
+  "duree_presentation_min": 10
+}

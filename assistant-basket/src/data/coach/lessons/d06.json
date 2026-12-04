@@ -1,0 +1,137 @@
+{
+  "id": "d06",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Se démarquer sur l'aile : démarquage en V et coupe dans le dos",
+  "resume": "Tu apprends à tes extérieurs à créer la séparation par un changement de rythme en V et à punir tout refus de passe par une coupe dans le dos synchronisée avec le porteur.",
+  "objectif_equipe": "En 5c5 sur demi-terrain face à une défense pressante, les joueurs sans ballon utilisent le démarquage en V pour recevoir proprement sur l'aile ou coupent dans le dos dès que la ligne de passe est fermée.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Face à une défense qui presse et ferme les lignes de passe, attendre le ballon sur l'aile les bras levés ne marche plus : tu provoques des passes téléphonées et des interceptions. Pour toi, coach, enseigner le jeu sans ballon (off-ball movement) est la condition pour que l'attaque respire. Le démarquage en V (V-cut) repose sur un principe simple : emmener d'abord son défenseur vers l'intérieur, puis changer brutalement de rythme et de direction pour ressortir explosif derrière l'arc. Et si le défenseur refuse carrément la passe en montant sur la ligne (deny), l'attaquant le punit aussitôt par une coupe dans le dos (backdoor) vers le panier. Tout le monde en profite : le porteur trouve des cibles nettes et la raquette s'ouvre."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place un passeur au sommet, un receveur sur l'aile droite et un second receveur côté opposé, avec des plots au niveau des blocs ou des coudes pour marquer le point d'appui intérieur. Fais d'abord travailler sans défenseur le changement de rythme : deux pas contrôlés vers le plot intérieur, pied planté, puis sprint explosif vers l'aile en présentant les deux mains en cible. Introduis ensuite des défenseurs avec deux consignes claires : soit ils suivent en restant un peu en retrait (le receveur termine son démarquage en V), soit ils coupent la ligne avec un bras avancé (le receveur plonge aussitôt dans leur dos). Ajoute enfin les coéquipiers côté faible pour libérer et remplacer."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis la ligne de touche, regarde d'abord les deux vitesses du receveur : si tout le déplacement se fait au même rythme moyen, le défenseur reste facilement collé. Le pas vers l'intérieur doit être patient et crédible, puis le retour vers l'arc explosif. Observe ensuite le contact entre les deux joueurs : un vrai démarquage en V approche le défenseur pour le fixer avant de se séparer, sans pousser des mains. Regarde enfin le timing avec le porteur de balle : le meneur doit avoir la tête levée et passer au moment exact où le receveur sort ou plonge dans le dos, et non deux secondes trop tard."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Utilise une image concrète pour les U13 et U15 : « Pour prendre une bonne porte de sortie, amène d'abord ton défenseur dans l'autre pièce ». Insiste sur le contraste de vitesse avec deux mots simples : « Lent dedans, explosif dehors ». Explique que le défenseur donne lui-même la réponse : s'il reste bas, sors fort sur l'aile et attrape face au jeu ; s'il monte pour barrer la passe, la porte de derrière est grande ouverte vers le panier. Rappelle aussi une règle de discipline collective : si le porteur ne peut pas te servir après ton appel, ne campe pas au milieu, libère tout de suite l'espace vers le coin opposé."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 tient la balle au sommet en triple menace ou en dribble de contrôle. 2 est sur l'aile droite, 3 sur l'aile gauche, 4 dans le coin gauche, 5 dans le coin droit ou au poste opposé.",
+      "defense": "D1 met la pression sur 1 ; D2 serre 2 sur la ligne de passe entre le sommet et l'aile ; D3, D4 et D5 sont en aide côté faible.",
+      "regard_du_coach": "2 vérifie d'abord que 1 le regarde et est disponible avant de lancer son démarquage en V ; la raquette est dégagée."
+    },
+    {
+      "temps": "2",
+      "attaque": "2 fait deux pas contrôlés vers la raquette (côté coude ou bloc haut) pour amener D2 à l'intérieur, plante fermement son pied intérieur et accélère vers l'aile droite.",
+      "defense": "D2 suit 2 à l'intérieur puis reste un demi-pas en retard sur l'accélération vers la ligne à trois points.",
+      "regard_du_coach": "Le changement de rythme est net (« lent dedans, explosif dehors ») et 2 présente les deux mains en cible côté extérieur."
+    },
+    {
+      "temps": "3",
+      "attaque": "Option A : D2 est en retard, 2 attrape la passe de 1 en allant vers le ballon, prêt en triple menace. Option B : D2 monte très haut en refus de passe (deny), 2 plante son pied haut et coupe dans son dos vers le cercle.",
+      "defense": "Sur l'option B, D2 a le dos au panier pour couper la ligne : il ne voit pas la plongée derrière lui ; D5 hésite dans le coin droit.",
+      "regard_du_coach": "1 lit la tête et le bras de D2 et lâche soit une passe tendue à l'extérieur, soit une passe à terre ou lobée dans le dos de D2."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si 2 coupe dans le dos sans être servi, il libère aussitôt la raquette vers le coin opposé pendant que 5 remonte à l'aile droite ou que 3 vient offrir une solution au sommet.",
+      "defense": "D2 suit 2 dans la raquette puis doit se réajuster ; D3 et D5 communiquent sur les rotations.",
+      "regard_du_coach": "La raquette reste propre en moins de 2 secondes et les cinq joueurs gardent leur écartement."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'utiliser le démarquage en V pour recevoir la première passe d'entrée sous pression, et de garder la tête levée au sommet pour lire les refus de passe sur les ailes.",
+    "arriere": "Demande au 2 de fixer son défenseur vers l'intérieur avant de ressortir explosif en V sur l'aile, ou de punir immédiatement tout refus de passe par une coupe dans le dos.",
+    "ailier": "Demande au 3 d'enchaîner les mêmes démarquages sur l'aile opposée et de libérer vite l'espace (clear out) vers le coin libre si la passe n'arrive pas.",
+    "ailier_fort": "Demande au 4 de maintenir l'écartement côté faible pendant que les ailes travaillent leur démarquage, puis de remonter en soutien dès qu'un joueur coupe dans le dos.",
+    "pivot": "Demande au 5 de ne pas encombrer la raquette quand une aile prépare une coupe dans le dos, et d'ouvrir l'espace au cercle ou au coude opposé."
+  },
+  "points_observation": [
+    "Le joueur regarde le porteur avant de démarrer son démarquage pour assurer le timing.",
+    "Le contraste de vitesse est visible : aller contrôlé vers la raquette, retour explosif vers l'arc.",
+    "Le pied intérieur se plante franchement sans grand virage arrondi.",
+    "Le receveur présente les deux mains en cible côté opposé au défenseur et va vers la passe.",
+    "Si le défenseur coupe la ligne de passe, la coupe dans le dos est immédiate et droite au cercle.",
+    "Si la balle n'arrive pas après une coupe dans le dos, le joueur libère la raquette vers un coin."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le joueur court à la même vitesse lente à l'aller et au retour du démarquage en V.",
+      "cause": "Il fait le geste mécaniquement sans chercher à tromper son défenseur.",
+      "correction_coach": "Fais marquer une vraie pause ou un pas lourd sur le plot intérieur, puis claque des mains au moment où il doit exploser vers l'arc."
+    },
+    {
+      "erreur": "Le receveur attend sur place ou recule vers la ligne médiane quand son défenseur coupe la ligne.",
+      "cause": "Il ne connaît que la réception à l'extérieur et force une passe risquée.",
+      "correction_coach": "Interdis au passeur d'envoyer une passe vers l'extérieur si le défenseur a un pied sur la ligne : impose la coupe dans le dos dès que tu cries « Porte ouverte ! »."
+    },
+    {
+      "erreur": "Le receveur reste statique sur l'aile à attendre le ballon en l'air au lieu d'aller vers la passe.",
+      "cause": "Il pense que s'être démarqué suffit et laisse le défenseur revenir sur la trajectoire.",
+      "correction_coach": "Demande au passeur d'envoyer la balle légèrement courte côté extérieur : le receveur doit faire deux pas vifs vers la balle pour la sécuriser."
+    },
+    {
+      "erreur": "Le passeur déclenche la passe trop tard, alors que le démarquage en V est déjà fini.",
+      "cause": "Le porteur garde les yeux sur son dribble ou hésite à passer.",
+      "correction_coach": "Travaille le lien visuel : le receveur ne démarre que lorsque le porteur le regarde et tient la balle à deux mains prêt à passer."
+    }
+  ],
+  "retenir": [
+    "Pas d'appel immobile : fixe d'abord ton défenseur vers l'intérieur.",
+    "Lent dedans, pied planté, puis sprint explosif vers l'arc.",
+    "Mains prêtes en cible et va toujours vers la passe.",
+    "Ligne de passe fermée : plonge tout de suite dans le dos vers le cercle.",
+    "Si la balle ne vient pas, libère l'espace vers le coin libre."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un jeu sur demi-terrain, ton arrière recule vers la ligne médiane pour recevoir la passe du meneur car son défenseur barre la ligne sur l'aile. Que lui dis-tu ?",
+      "options": [
+        "De reculer encore plus loin pour prendre de l'élan",
+        "De fixer son défenseur vers la raquette puis de plonger dans son dos vers le panier",
+        "De rester immobile sur l'aile en levant les deux mains",
+        "De venir prendre la balle directement des mains du meneur"
+      ],
+      "bonne": 1,
+      "explication": "Reculer vers le milieu éloigne l'attaque du panier et aide la défense. Quand le défenseur barre l'extérieur (deny), il faut le punir par une coupe dans le dos vers le cercle."
+    },
+    {
+      "question": "Tu observes que ton ailier fait son démarquage en V sans jamais réussir à se libérer de son défenseur. Quel détail technique vérifies-tu en premier ?",
+      "options": [
+        "S'il change vraiment de vitesse entre l'aller lent dedans et le sprint explosif dehors",
+        "S'il porte les bonnes chaussures",
+        "S'il dribble assez fort avant la passe",
+        "S'il reste dans le coin tout le match"
+      ],
+      "bonne": 0,
+      "explication": "Sans vrai changement de rythme entre la feinte vers l'intérieur et l'accélération vers l'arc, le défenseur suit sans effort et reste collé."
+    },
+    {
+      "question": "Ton ailier coupe dans le dos de son défenseur, mais le meneur est gêné et ne peut pas lui faire la passe. Que doit-il faire immédiatement ensuite ?",
+      "options": [
+        "Rester sous le cercle pendant 5 secondes en levant la main",
+        "Revenir en marchant au même endroit sur l'aile",
+        "Libérer rapidement la raquette vers le coin opposé pendant qu'un coéquipier remplace",
+        "Demander un écran au milieu de la raquette"
+      ],
+      "bonne": 2,
+      "explication": "Une coupe dans le dos non servie doit aussitôt se transformer en sortie vers un espace libre (clear out) pour ne pas boucher la raquette."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de passes interceptées sur les ailes par manque de démarquage actif ou faute d'aller vers le ballon.",
+    "Nombre de réceptions propres en triple menace obtenues après un démarquage en V face à une défense pressante.",
+    "Nombre de paniers ou d'occasions franches créées sur coupe dans le dos (backdoor) face au refus de passe."
+  ],
+  "duree_presentation_min": 10
+}

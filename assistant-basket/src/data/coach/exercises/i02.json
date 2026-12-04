@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i02-e1",
+    "lesson_id": "i02",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Rejet ou snake : le geste à deux",
+    "resume": "Par deux, travailler le rejet d'écran et le croisement du snake dribble contre un défenseur passif.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Forme des trios sur quatre ateliers. Dans chaque trio : un porteur avec ballon, un poseur d'écran immobile à hauteur du lancer franc, un défenseur passif. Le défenseur se place soit sur l'épaule haute (rejet), soit dans le dos du porteur après l'écran (snake). Tu annonces la consigne à chaque série. Les rôles tournent toutes les quatre répétitions. Marque l'arrivée avec un plot à la ligne des lancers francs pour le snake et un plot sur le couloir libre pour le rejet.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Le porteur marche le rejet puis le snake dribble sans ballon."},
+      {"etape": "Série rejet", "duree_min": 3, "description": "Le défenseur monte sur l'épaule haute, le porteur rejette et attaque le plot."},
+      {"etape": "Série snake", "duree_min": 3, "description": "Le porteur utilise l'écran, le défenseur colle dans le dos, le porteur croise et rejoint la ligne des lancers francs."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Tu valides les critères pour chaque trio avant la rotation."}
+    ],
+    "consignes_coach": [
+      "Regarde l'épaule du défenseur avant de choisir.",
+      "Snake : croise court, ballon protégé, défenseur dans ton dos.",
+      "Après le croisement, ralentis pour lire l'intérieur.",
+      "Rejet : pars tout de suite, sans toucher l'écran."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Le rejet part sans toucher l'écran sur 4 essais sur 5.",
+      "Le croisement du snake se fait près du défenseur.",
+      "Le porteur lève la tête après chaque action."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur rejette trop tard.",
+      "Le croisement est trop large.",
+      "Le porteur oublie de ralentir après le snake."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en duos : le défenseur est un plot.",
+      "plus_de_joueurs": "Ajoute un cinquième atelier ou passe à quatre joueurs avec un observateur."
+    },
+    "variante_plus_facile": "Le porteur marche et le défenseur annonce son choix.",
+    "variante_plus_difficile": "Le défenseur choisit sans annoncer, le porteur doit lire.",
+    "progression": "L'exercice suivant ajoute une opposition réelle en 3c3 avec choix libre."
+  },
+  {
+    "id": "i02-e2",
+    "lesson_id": "i02",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 : épaule haute, je rejette",
+    "resume": "En 3c3, le porteur lit l'épaule du défenseur et choisit rejet ou utilisation de l'écran.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 3c3 sur un demi-terrain : porteur sur l'aile, poseur au niveau du lancer franc, écarteur dans le coin opposé. Les défenseurs jouent en individuel. Le défenseur du porteur choisit librement entre refuser l'axe (épaule haute) ou passer par-dessus. Quatre possessions puis inversion. Les joueurs en attente se placent derrière la ligne de fond et remplacent l'équipe qui perd. Un plot marque le couloir libre côté ligne de fond.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre un rejet et une utilisation d'écran avec deux volontaires."},
+      {"etape": "Défense annoncée", "duree_min": 4, "description": "Le défenseur annonce « haut » ou « bas » avant l'action."},
+      {"etape": "Défense libre", "duree_min": 4, "description": "Le défenseur choisit sans annoncer."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande aux attaquants à quels indices ils ont réagi."}
+    ],
+    "consignes_coach": [
+      "Épaule haute fermée : rejette.",
+      "Défenseur par-dessus : utilise l'écran, épaule contre hanche.",
+      "Écarteur, change de place quand le ballon change de côté.",
+      "Défenseur, parle à ton coéquipier pendant l'écran."
+    ],
+    "regles_et_score": "Un panier après la bonne lecture (rejet si épaule haute, écran sinon) vaut 2 points. Un panier après mauvaise lecture vaut 1 point. Un stop vaut 1 point pour la défense. Une perte de balle dans le couloir vaut 1 point pour la défense. Premier à 8 points.",
+    "criteres_reussite": [
+      "Au moins 6 lectures correctes sur 8.",
+      "Pas de perte de balle sur les rejets.",
+      "L'écarteur se déplace à chaque changement de direction."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur force l'écran malgré l'épaule haute.",
+      "Le rejet est trop lent.",
+      "L'écarteur reste fixe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 sans écarteur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains ou une file d'attente avec rotation par panier."
+    },
+    "variante_plus_facile": "Le défenseur reste sur l'épaule haute pendant quatre actions.",
+    "variante_plus_difficile": "Le défenseur peut changer d'avis pendant l'écran.",
+    "progression": "L'exercice suivant travaille la situation du snake dribble face à un grand qui recule."
+  },
+  {
+    "id": "i02-e3",
+    "lesson_id": "i02",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Snake dribble contre un grand qui recule",
+    "resume": "Le porteur joue le snake dribble puis décide entre tir à mi-distance, floater et passe.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. Le porteur est sur l'aile, le poseur au lancer franc, deux écarteurs : un en haut, un dans le coin opposé. D2 défend par-dessus, D5 recule dans la raquette. Tu précises à D5 : recule ou monte, selon la série. Le porteur joue snake dribble vers la ligne des lancers francs, puis lit D5. Trois séries de quatre actions, puis rotation des postes à chaque série.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre le snake, le temps d'arrêt et les trois options."},
+      {"etape": "D5 recule", "duree_min": 4, "description": "D5 reste bas, le porteur tire à mi-distance ou finit en floater."},
+      {"etape": "D5 monte", "duree_min": 4, "description": "D5 monte sur le porteur, il sert le poseur qui roule."},
+      {"etape": "Libre", "duree_min": 2, "description": "D5 choisit, le porteur lit."}
+    ],
+    "consignes_coach": [
+      "Croise devant ton défenseur, garde-le dans ton dos.",
+      "Ralentis d'un dribble et regarde le grand.",
+      "Si D5 monte, sers le poseur qui roule.",
+      "Écarteurs, glissez pour ouvrir l'angle."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Le défenseur reste dans le dos du porteur sur 4 actions sur 5.",
+      "Le porteur choisit l'option correcte sur 4 actions sur 5.",
+      "Au moins un écarteur se déplace à chaque snake."
+    ],
+    "erreurs_frequentes": [
+      "Croisement trop large ou trop rapide.",
+      "Pas de lecture du grand.",
+      "Écarteurs immobiles."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais du 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains ou ajoute un observateur par groupe."
+    },
+    "variante_plus_facile": "D5 reste fixe pendant toute la série.",
+    "variante_plus_difficile": "Un aide peut quitter un écarteur sur le snake.",
+    "progression": "L'exercice suivant mélange rejet et snake dans un 4c4 avec contrainte."
+  },
+  {
+    "id": "i02-e4",
+    "lesson_id": "i02",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : une réponse au bon moment",
+    "resume": "Le 4c4 impose un rejet ou un snake avant chaque tir, selon la lecture de la défense.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. L'attaque doit jouer un écran sur le porteur avant de tirer. La défense choisit librement : refuser l'axe ou passer par-dessus. L'attaque doit répondre par un rejet ou un snake dribble avant d'avoir le droit de tirer. Les équipes changent de rôle toutes les trois possessions. Les joueurs en attente observent et comptent les lectures correctes, puis remplacent l'équipe qui perd.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le barème et les deux réponses."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 6 points."},
+      {"etape": "Ajustement", "duree_min": 2, "description": "Corrige un point précis avec le groupe."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 6 points avec corrections."}
+    ],
+    "consignes_coach": [
+      "Pas de tir sans rejet ou snake dribble.",
+      "Lis l'épaule du défenseur avant de choisir.",
+      "Après la réponse, cherche le tir ou la passe.",
+      "Les autres, déplacez-vous quand le ballon change de côté."
+    ],
+    "regles_et_score": "Un panier après rejet ou snake dribble vaut 2 points. Un panier sans réponse imposée ne compte pas. Une lecture correcte (rejet si épaule haute, snake si grand qui recule) donne 1 point bonus. Une perte de balle après rejet ou snake donne 1 point à la défense. Première équipe à 6 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 60 % des possessions comportent une réponse imposée.",
+      "Moins de deux pertes de balle par manche.",
+      "Au moins deux bonus de lecture par équipe."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs tirent trop vite sans réponse imposée.",
+      "Mauvaise lecture : snake alors que l'épaule est haute.",
+      "Perte de balle dans l'aide après le rejet."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre."
+    },
+    "variante_plus_facile": "Une possession sans réponse est rejouée sans pénalité.",
+    "variante_plus_difficile": "Une passe de ressortie est obligatoire avant le tir.",
+    "progression": "L'exercice suivant passe en 5c5 avec espacement et renversement obligatoires."
+  },
+  {
+    "id": "i02-e5",
+    "lesson_id": "i02",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : renversement après la réponse",
+    "resume": "En 5c5, la réponse du porteur doit être suivie d'un renversement ou d'un tir ouvert.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 5c5 sur un demi-terrain. L'attaque démarre sur une aile avec un écran sur le porteur. La défense peut refuser l'axe ou passer par-dessus avec un grand qui recule. L'attaque doit répondre par un rejet ou un snake dribble, puis réaliser au moins une passe vers le côté opposé avant de tirer, sauf si elle trouve un tir ouvert immédiat. Deux plots marquent l'aile faible. Les équipes alternent, les autres attendent.",
+    "deroulement": [
+      {"etape": "Placement", "duree_min": 2, "description": "Vérifie les placements de départ."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 8 points."},
+      {"etape": "Correction", "duree_min": 3, "description": "Tu montres une action sur le terrain et tu corriges un point précis."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 8 points avec correction."}
+    ],
+    "consignes_coach": [
+      "Réponse d'abord : rejet ou snake selon la lecture.",
+      "Ensuite, un regard côté faible.",
+      "Ailiers, remontez sur le renversement.",
+      "Pivot, roule ou écarte-toi pour libérer le porteur."
+    ],
+    "regles_et_score": "Un panier après réponse et passe vers le côté opposé vaut 3 points. Un panier après réponse seule vaut 2 points. Un tir ouvert immédiat sans passe vaut 2 points. Une perte de balle donne 1 point à la défense. Première équipe à 8 points gagne la manche.",
+    "criteres_reussite": [
+      "Au moins 70 % des possessions commencent par une réponse correcte.",
+      "Au moins trois renversements réussis par manche.",
+      "Moins de deux pertes de balle par manche."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur oublie le côté faible.",
+      "Les ailiers ne se déplacent pas.",
+      "Le pivot gêne la pénétration."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec un ailier de moins.",
+      "plus_de_joueurs": "Utilise trois équipes et la rotation par manche."
+    },
+    "variante_plus_facile": "Le renversement n'est pas obligatoire mais rapporte un point bonus.",
+    "variante_plus_difficile": "Le tir doit partir en moins de huit secondes.",
+    "progression": "Le match à thème applique ces règles dans un jeu complet."
+  },
+  {
+    "id": "i02-e6",
+    "lesson_id": "i02",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : refuser ou piéger",
+    "resume": "Match 5c5 qui récompense le rejet et le snake dribble au bon moment.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "feuille de score"],
+    "organisation": "Joue un 5c5 sur demi-terrain ou terrain entier. Deux équipes de cinq, les autres arbitrent ou observent avec une feuille de score : un observateur compte les rejets, un autre les snake dribbles, un troisième les pertes de balle. Deux manches de huit minutes. Pendant la pause, tu donnes un seul message à chaque équipe. Tu n'arrêtes le jeu que pour un défaut grave répété.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le barème et les points à observer."},
+      {"etape": "Manche 1", "duree_min": 8, "description": "Match à thème."},
+      {"etape": "Pause et message", "duree_min": 2, "description": "Un message par équipe d'après les observations."},
+      {"etape": "Manche 2", "duree_min": 8, "description": "Mêmes règles, avec le message."}
+    ],
+    "consignes_coach": [
+      "Épaule haute : rejette tout de suite.",
+      "Grand qui recule : serpente et lis l'intérieur.",
+      "Ne force jamais un écran refusé.",
+      "Quand le ballon change de côté, change de place."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier après rejet : 2 points. Panier après snake dribble : 2 points. Panier après bonne lecture suivie d'une passe vers le côté opposé : 3 points. Perte de balle sur rejet ou snake : 1 point pour l'adversaire. Écran forcé contre une défense qui refuse (constaté par l'observateur) : 1 point pour l'adversaire. L'équipe avec le plus de points après deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 50 % des paniers viennent d'un rejet ou d'un snake.",
+      "Moins de trois pertes de balle sur ces actions par manche.",
+      "Au moins deux renversements réussis par équipe."
+    ],
+    "erreurs_frequentes": [
+      "Le match devient un jeu libre sans réponse imposée.",
+      "Le rejet est tenté trop tard.",
+      "Le snake est fait sans lire l'intérieur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec le même barème.",
+      "plus_de_joueurs": "Fais un tournoi à trois équipes avec rotation par manche."
+    },
+    "variante_plus_facile": "Supprime les pénalités pendant la première manche.",
+    "variante_plus_difficile": "Seuls les paniers avec lecture correcte rapportent plus d'un point.",
+    "progression": "Prochaine leçon : le pick and pop et le slip, pour punir une défense agressive."
+  }
+]

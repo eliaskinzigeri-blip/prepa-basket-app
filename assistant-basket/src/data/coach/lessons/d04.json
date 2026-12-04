@@ -1,0 +1,137 @@
+{
+  "id": "d04",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "La sélection des tirs : distinguer bon tir et tir forcé en équipe",
+  "resume": "Tu donnes à l'équipe des critères objectifs pour évaluer la qualité d'un tir, prendre les tirs ouverts sans hésiter et enchaîner par une passe supplémentaire face à la contestation.",
+  "objectif_equipe": "En 5c5 sur demi-terrain, les joueurs prennent les tirs ouverts en équilibre dès la réception et refusent les tirs contestés à deux points lointains en réalisant une passe supplémentaire vers le coéquipier libre.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un bon tir n'est pas forcément un tir qui rentre, et un mauvais tir reste mauvais même s'il finit dedans. Pour toi, coach, la sélection du tir (shot selection) est une affaire collective avant d'être individuelle. La qualité d'un tir dépend de quatre critères simples : l'espace devant le tireur, l'équilibre sur ses deux pieds, sa vraie zone de portée, et le moment de l'horloge ou du placement de l'équipe. Quand tes joueurs refusent les tirs contestés à mi-distance pour faire la passe supplémentaire (extra pass) vers un coéquipier ouvert, toute l'équipe marque plus facilement. À l'inverse, hésiter sur un tir grand ouvert casse le rythme, laisse la défense revenir et débouche souvent sur une action forcée."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe des séquences de 4c4 ou 5c5 en demi-terrain où tu classes chaque tir à voix haute : « vert » pour un double-pas ouvert, un tir en équilibre dans la portée ou après une passe supplémentaire ; « orange » pour un tir légèrement gêné en fin d'horloge ; « rouge » pour un tir lointain à deux points sous pression ou pris en déséquilibre. Avant de défendre à pleine vitesse, lance d'abord des situations en surnombre (3c2 puis 4c3) pour que les jeunes ressentent quand le premier tireur est contesté et doit enchaîner sur le partenaire démarqué dans le coin. Exige toujours des appuis prêts avant la passe pour libérer le tir en réception sans hésitation."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, ne juge jamais la décision de ton joueur après avoir vu le ballon entrer ou ressortir : réagis au moment où il décolle du sol. Vérifie quatre points sur tout le terrain : le tireur est-il équilibré et face au cercle, ou tombe-t-il sur le côté ? Y a-t-il une main levée devant son visage à moins d'un bras ? Un partenaire était-il seul côté faible pour recevoir une passe supplémentaire ? Enfin, regarde les quatre autres joueurs au moment du tir : deux ou trois chargent-ils le rebond offensif pendant que le meneur ou l'arrière haut assure déjà le repli défensif ? Cette lecture globale montre si le tir était opportun."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Évite de crier « mauvais tir » sans explication : donne à tes jeunes U13 et U15 une grille claire qu'ils peuvent répéter eux-mêmes. Apprends-leur les quatre feux verts avant de tirer : « Ouvert, équilibré, ma distance, bon moment ». Explique ensuite le principe de la passe supplémentaire avec une image simple : transformer un tir correct en un tir parfait, c'est offrir un cadeau à un coéquipier encore plus seul. Insiste autant sur l'autre erreur fréquente : refuser un tir ouvert par manque de confiance. Dis clairement à ton équipe : « Si tu es ouvert, équilibré et dans ta portée, tu as toujours l'autorisation du coach de tirer »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 attaque le coude droit depuis le sommet. 2 est prêt dans le coin droit, 3 sur l'aile droite, 4 sur l'aile gauche et 5 près du bloc gauche.",
+      "defense": "D1 est battu d'un pas ; D3 aide sur le coude ; D2 se replie dans la peinture pour protéger le cercle ; D4 et D5 ferment côté faible.",
+      "regard_du_coach": "1 garde la tête levée en pénétrant, et 3 comme 2 préparent déjà leurs appuis derrière l'arc."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 fixe D3 et ressort vers 3 sur l'aile droite. 2 reste large dans le coin droit avec les mains prêtes en cible. 4 se décale côté faible.",
+      "defense": "D3 sprinte pour fermer 3, bras haut devant son visage. D2 hésite entre rester en aide dans la raquette et sortir vers 2.",
+      "regard_du_coach": "3 voit la sortie rapide de D3 dès la réception : ce tir serait contesté, il choisit de ne pas forcer."
+    },
+    {
+      "temps": "3",
+      "attaque": "3 refuse le tir contesté et déclenche aussitôt une passe supplémentaire (extra pass) vers 2 seul dans le coin droit. 5 et 4 se préparent au rebond offensif, 1 reste haut en sécurité.",
+      "defense": "D3 est dépassé par la passe ; D2 part en retard depuis la peinture, trop loin pour contester le tir de 2.",
+      "regard_du_coach": "La passe part vite sans dribble inutile ; 2 reçoit déjà fléchi et aligné face au cercle."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 déclenche son tir en réception en équilibre dans sa portée. 5 et 4 vont chercher le rebond offensif, 1 assure le repli défensif au centre.",
+      "defense": "D2 arrive après le lâcher de balle ; D4 et D5 cherchent à verrouiller le rebond défensif.",
+      "regard_du_coach": "Le tir est pris sans hésitation avec une main loin du visage et une équipe déjà organisée pour la suite."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de réguler le rythme et l'horloge des tirs, d'éviter les tirs précipités en début de possession et de reculer en sécurité dès qu'un tir extérieur part.",
+    "arriere": "Demande au 2 de sanctionner sans hésiter ses tirs ouverts en réception sur l'aile ou le coin, tout en refusant les tirs contestés à mi-distance.",
+    "ailier": "Demande au 3 d'enchaîner vite la passe supplémentaire après un renversement quand son défenseur sort fort, et d'aller au rebond offensif depuis l'aile opposée.",
+    "ailier_fort": "Demande au 4 de prendre uniquement les tirs dans sa vraie zone de confiance, de faire vivre le ballon quand il est gêné et de charger le rebond sur les tirs extérieurs.",
+    "pivot": "Demande au 5 de privilégier les finitions près du cercle ou de ressortir la balle s'il est pris à deux, et de sécuriser la raquette pour le rebond offensif."
+  },
+  "points_observation": [
+    "Le tireur est équilibré sur ses deux appuis au décollage, sans dériver sur le côté.",
+    "Aucun défenseur n'a la main levée à moins d'un bras au moment du lâcher.",
+    "Les tirs pris sont dans la vraie portée de chaque joueur (et non des tirs désespérés lointains).",
+    "Lorsqu'un défenseur sort fort sur un receveur, la passe supplémentaire part vers le partenaire libre.",
+    "Les joueurs ouverts tirent en réception sans poser de dribble inutile ni hésiter.",
+    "Au moment du tir, 2 joueurs chargent le rebond pendant qu'au moins 1 extérieur recule en sécurité."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Un joueur force un tir lointain à deux points avec un défenseur collé devant lui.",
+      "cause": "Il vient de rater un tir ou veut marquer vite sans lire la passe supplémentaire disponible.",
+      "correction_coach": "Arrête l'action au moment du tir, montre le partenaire démarqué et impose à l'entraînement qu'un tir contesté à deux points rapporte 0 point même s'il rentre."
+    },
+    {
+      "erreur": "Un joueur grand ouvert hésite deux secondes avant de tirer ou pose un dribble vers la raquette.",
+      "cause": "Il manque de confiance ou n'a pas préparé ses appuis avant la réception.",
+      "correction_coach": "Fais crier « Feu vert ! » par le passeur quand le receveur est seul et exige un tir en réception dès que les appuis sont prêts."
+    },
+    {
+      "erreur": "L'équipe félicite un mauvais tir en déséquilibre simplement parce qu'il est rentré avec de la chance.",
+      "cause": "Les jeunes jugent uniquement au résultat et non au processus de décision.",
+      "correction_coach": "Fais la distinction à voix haute : « Bien mis, mais mauvais choix : la prochaine fois on fait la passe au coin ». Récompense la qualité du tir même raté."
+    },
+    {
+      "erreur": "Un joueur tire en tout début de possession sans qu'aucun partenaire ne soit prêt au rebond ni en sécurité.",
+      "cause": "Il ne regarde ni l'horloge ni le placement de ses quatre coéquipiers.",
+      "correction_coach": "Demande au meneur d'annoncer le temps restant et instaure en match d'entraînement la règle d'au moins deux passes avant un tir extérieur."
+    }
+  ],
+  "retenir": [
+    "Un bon tir est ouvert, équilibré, dans ta portée et au bon moment.",
+    "Un tir contesté reste un mauvais choix même s'il rentre.",
+    "Ne refuse jamais un tir grand ouvert : appuis prêts, tire en confiance.",
+    "La passe supplémentaire transforme un tir moyen en tir parfait.",
+    "Juge la décision au moment du lâcher, jamais après le rebond."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un match d'entraînement, ton ailier prend un tir en déséquilibre avec deux mains devant son visage et marque par chance. Quelle est ta meilleure réaction de coach ?",
+      "options": [
+        "L'applaudir chaleureusement pour encourager sa confiance",
+        "Ne rien dire puisque le ballon est rentré",
+        "Saluer l'adresse mais rappeler calmement que le choix était mauvais et montrer la passe libre",
+        "Le sortir immédiatement du terrain sans explication"
+      ],
+      "bonne": 2,
+      "explication": "Tu dois évaluer la qualité de la décision (shot quality) indépendamment du résultat pour éviter que les joueurs ne répètent de mauvais tirs."
+    },
+    {
+      "question": "Sur un renversement vers l'aile gauche, l'ailier hésite, dribble deux fois sur place puis force un tir alors que son défenseur est revenu. Quel problème dois-tu corriger ?",
+      "options": [
+        "Le manque de prise de décision rapide et d'appuis préparés avant la passe",
+        "Un excès de passes supplémentaires dans l'équipe",
+        "Le manque d'écrans porteurs du pivot",
+        "Un problème de repli défensif du meneur"
+      ],
+      "bonne": 0,
+      "explication": "L'hésitation après réception laisse au défenseur le temps de revenir contester. Des appuis déjà orientés avant la passe permettent le tir en réception."
+    },
+    {
+      "question": "À 18 secondes restantes sur l'horloge des tirs, ton arrière reçoit sur l'aile avec un défenseur collé à lui pendant que l'ailier fort est seul dans le coin côté faible. Que doit-il faire ?",
+      "options": [
+        "Prendre un tir en reculant pour éviter le contre",
+        "Enchaîner par une passe supplémentaire vers le coin ou attaquer le déséquilibre",
+        "Attendre 10 secondes sur place pour user l'horloge",
+        "Renvoyer la balle au milieu de terrain"
+      ],
+      "bonne": 1,
+      "explication": "Avec du temps à l'horloge et un partenaire libre, refuser le tir contesté pour faire la passe supplémentaire crée un tir beaucoup plus rentable."
+    }
+  ],
+  "indicateurs_match": [
+    "Part des tirs pris en rythme (double-pas ouvert ou tir non contesté en équilibre) par rapport aux tirs contestés ou en déséquilibre.",
+    "Nombre de tirs obtenus après une passe supplémentaire (extra pass) vers un joueur démarqué.",
+    "Nombre de tirs refusés alors que le joueur était ouvert, obligeant l'équipe à forcer en fin de possession."
+  ],
+  "duree_presentation_min": 10
+}

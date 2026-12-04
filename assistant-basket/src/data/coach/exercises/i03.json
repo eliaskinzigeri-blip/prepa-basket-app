@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i03-e1",
+    "lesson_id": "i03",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Pop ou slip : le geste du poseur",
+    "resume": "Par trois, le poseur travaille l'approche à pleine vitesse puis le pop et le slip sans opposition.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Forme des trios sur quatre ateliers de demi-terrain. Dans chaque trio : un porteur avec ballon en haut, un poseur à trois mètres de l'écran, un défenseur passif qui se place soit en retrait (recule) soit en sortie haute. Le poseur sprinte vers l'écran. Tu annonces la consigne de série : pop ou slip. Le porteur attaque en deux dribbles puis passe. Rotation des trois rôles toutes les quatre répétitions. Plots à l'arc pour le pop, plot à 3 mètres du panier pour le slip.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Le poseur sprinte et freine devant le défenseur passif sans ballon."},
+      {"etape": "Série pop", "duree_min": 3, "description": "Le défenseur recule, le poseur écarte vers l'arc, reçoit et tire."},
+      {"etape": "Série slip", "duree_min": 3, "description": "Le défenseur sort, le poseur pivote avant le contact et plonge au cercle."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Valide les critères avant la rotation."}
+    ],
+    "consignes_coach": [
+      "Sprint sur les deux derniers mètres : vends l'écran.",
+      "Pop : écarte-toi face au ballon, appuis fléchis.",
+      "Slip : pivote juste avant le contact, plonge sans toucher.",
+      "Porteur, deux dribbles agressifs avant la passe."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Le poseur sprinte sur 4 essais sur 5.",
+      "La réception au pop se fait appuis fléchis.",
+      "Aucun contact au slip sur 4 essais sur 5."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur trotte vers l'écran.",
+      "Le porteur passe sans attaquer.",
+      "Le poseur pivote trop tard au slip."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en duos : le défenseur est un plot.",
+      "plus_de_joueurs": "Ajoute un atelier ou un observateur par trio."
+    },
+    "variante_plus_facile": "Le défenseur annonce son choix et reste fixe.",
+    "variante_plus_difficile": "Le défenseur choisit sans annoncer, le poseur doit lire.",
+    "progression": "L'exercice suivant ajoute des défenseurs actifs en 3c3."
+  },
+  {
+    "id": "i03-e2",
+    "lesson_id": "i03",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 : recule, je pop ; sors, je slip",
+    "resume": "En 3c3, le poseur choisit pop ou slip selon son défenseur.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 3c3 sur un demi-terrain : porteur en haut, poseur à trois mètres, écarteur dans un coin. Les défenseurs jouent en individuel. Le défenseur du poseur choisit librement : reculer ou sortir. Quatre possessions puis inversion. Les joueurs en attente se placent derrière la ligne de fond et remplacent l'équipe perdante. Marque un plot à l'arc et un plot près du cercle.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre un pop et un slip avec trois volontaires."},
+      {"etape": "Défense annoncée", "duree_min": 4, "description": "Le défenseur du poseur annonce son choix avant l'action."},
+      {"etape": "Défense libre", "duree_min": 4, "description": "Le défenseur choisit sans annoncer."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande aux poseurs ce qu'ils ont vu."}
+    ],
+    "consignes_coach": [
+      "Défenseur qui recule : pop.",
+      "Défenseur qui sort : slip.",
+      "Porteur, deux dribbles avant de passer.",
+      "Écarteur, reste dans le coin."
+    ],
+    "regles_et_score": "Un panier après pop sur défenseur qui recule vaut 2 points. Un panier après slip sur défenseur qui sort vaut 2 points. Un panier après mauvais choix vaut 1 point. Un stop vaut 1 point pour la défense. Première équipe à 8 points.",
+    "criteres_reussite": [
+      "Au moins 6 choix corrects sur 8.",
+      "Le porteur attaque en deux dribbles à chaque action.",
+      "Aucune faute d'écran mobile."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur choisit toujours la même sortie.",
+      "Le porteur passe sans attaquer.",
+      "L'écarteur se rapproche du ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 avec un porteur et un poseur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains ou une rotation par panier."
+    },
+    "variante_plus_facile": "Le défenseur du poseur annonce son choix.",
+    "variante_plus_difficile": "Le défenseur peut changer de comportement pendant l'approche.",
+    "progression": "L'exercice suivant travaille le slip contre un changement annoncé."
+  },
+  {
+    "id": "i03-e3",
+    "lesson_id": "i03",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Le slip contre une défense qui change",
+    "resume": "En 4c4, la défense annonce un changement sur écran et l'attaque punit par un slip.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. L'attaque : porteur en haut, poseur à trois mètres, deux écarteurs dans les coins. La défense a pour consigne de changer sur tout écran. Le poseur doit slipper avant le contact, le porteur doit servir. Trois séries de quatre actions. Rotation des postes à chaque série, les équipes inversent après chaque série.",
+    "deroulement": [
+      {"etape": "Démonstration", "duree_min": 2, "description": "Montre le slip face au changement et la passe vers le cercle."},
+      {"etape": "Changement annoncé", "duree_min": 4, "description": "Les défenseurs crient « change » avant le contact."},
+      {"etape": "Changement tardif", "duree_min": 4, "description": "Les défenseurs changent au contact : le poseur doit lire et choisir."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Demande aux poseurs quel signe les a avertis."}
+    ],
+    "consignes_coach": [
+      "Dès que tu entends « change », file au cercle.",
+      "Porteur, passe lobée ou à terre dès que le poseur plonge.",
+      "Écarteurs, restez dans les coins pour garder l'aide loin.",
+      "Poseur, évite le contact : pivote avant."
+    ],
+    "regles_et_score": "Pas de score : validation par critères.",
+    "criteres_reussite": [
+      "Le slip est déclenché sur 4 changements annoncés sur 5.",
+      "La passe arrive avant que l'aide ne ferme.",
+      "Aucune faute d'écran."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur attend le contact pour partir.",
+      "La passe est trop tardive.",
+      "Les écarteurs se rapprochent."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Utilise deux demi-terrains ou ajoute un observateur."
+    },
+    "variante_plus_facile": "Le changement est toujours annoncé.",
+    "variante_plus_difficile": "Les défenseurs alternent changement et poursuite.",
+    "progression": "L'exercice suivant impose pop ou slip avant chaque tir dans un 4c4."
+  },
+  {
+    "id": "i03-e4",
+    "lesson_id": "i03",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : pas de tir sans pop ou slip",
+    "resume": "En 4c4, chaque possession doit finir par un pop ou un slip.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 4c4 sur un demi-terrain. L'attaque doit utiliser un écran sur le porteur et le terminer par un pop (tir derrière l'arc ou au coude) ou un slip (panier près du cercle). La défense choisit librement : reculer ou sortir. Les équipes inversent après trois possessions. Les joueurs en attente comptent les choix corrects, puis remplacent l'équipe qui perd.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le barème et les deux fins d'écran."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 6 points."},
+      {"etape": "Ajustement", "duree_min": 2, "description": "Corrige un point précis."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 6 points avec corrections."}
+    ],
+    "consignes_coach": [
+      "Pas de tir sans pop ni slip.",
+      "Lis ton défenseur avant d'arriver à l'écran.",
+      "Porteur, attaque avant de passer.",
+      "Défenseurs, variez recul et sortie."
+    ],
+    "regles_et_score": "Un tir derrière l'arc ou au coude après pop vaut 3 points si réussi à 3 points, sinon 2 points. Un panier après slip vaut 2 points. Un choix correct (pop contre recul, slip contre sortie) donne 1 point bonus. Une faute d'écran donne 1 point à la défense. Première équipe à 6 points gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des possessions finissent par pop ou slip.",
+      "Au moins deux choix corrects bonus par équipe.",
+      "Moins de deux fautes d'écran par manche."
+    ],
+    "erreurs_frequentes": [
+      "Le poseur lâche l'écran trop tôt.",
+      "Mauvais choix : pop contre une sortie forte.",
+      "La passe au poseur est trop lente."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul écarteur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre."
+    },
+    "variante_plus_facile": "Une possession sans pop ni slip est rejouée sans pénalité.",
+    "variante_plus_difficile": "Le porteur doit attaquer en deux dribbles avant de passer.",
+    "progression": "L'exercice suivant ajoute le cinquième joueur et l'aide défensive."
+  },
+  {
+    "id": "i03-e5",
+    "lesson_id": "i03",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : écran fantôme et pop sur aide",
+    "resume": "En 5c5, l'équipe alterne pop, slip et écran fantôme sous aide défensive.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Joue en 5c5 sur un demi-terrain. L'attaque joue un écran sur le porteur avec trois écarteurs : deux dans les coins, un sur l'aile faible. La défense joue en individuel et peut aider. L'attaque doit terminer par un pop, un slip ou un écran fantôme (le poseur feinte l'écran et s'écarte sans contact). Une même sortie ne peut pas être jouée deux fois de suite. Les équipes alternent, les autres attendent.",
+    "deroulement": [
+      {"etape": "Placement", "duree_min": 2, "description": "Vérifie les placements et explique l'écran fantôme."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu à 8 points."},
+      {"etape": "Correction", "duree_min": 3, "description": "Tu analyses une action sur le terrain avec le groupe."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Jeu à 8 points avec correction."}
+    ],
+    "consignes_coach": [
+      "Varie tes sorties : pop, slip ou écran fantôme.",
+      "Porteur, fixe deux défenseurs avant de passer.",
+      "Si l'aide arrive, ressors vers l'écarteur libre.",
+      "Écarteurs, restez à plus de quatre mètres du ballon."
+    ],
+    "regles_et_score": "Un panier à 3 points après pop ou écran fantôme vaut 3 points. Un panier après slip vaut 2 points. Un panier après une sortie différente de la précédente vaut 1 point bonus. Une répétition de la même sortie deux fois de suite supprime le bonus. Une faute d'écran donne 1 point à la défense. Première équipe à 8 points gagne.",
+    "criteres_reussite": [
+      "Au moins trois sorties différentes sont jouées par manche.",
+      "Au moins deux tirs ouverts issus d'une ressortie.",
+      "Moins de deux fautes d'écran par manche."
+    ],
+    "erreurs_frequentes": [
+      "L'équipe répète la même sortie.",
+      "Le poseur ne vend pas l'écran avant l'écran fantôme.",
+      "Les écarteurs se regroupent."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec deux écarteurs.",
+      "plus_de_joueurs": "Utilise trois équipes avec rotation du perdant."
+    },
+    "variante_plus_facile": "L'écran fantôme est facultatif.",
+    "variante_plus_difficile": "La défense peut changer systématiquement sur un signal du coach.",
+    "progression": "Le match à thème applique les règles dans un jeu complet."
+  },
+  {
+    "id": "i03-e6",
+    "lesson_id": "i03",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : l'écran qui trompe",
+    "resume": "Match 5c5 qui récompense les paniers issus de pop, slip et écran fantôme.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "feuille de score"],
+    "organisation": "Joue un 5c5 sur demi-terrain ou terrain entier. Deux équipes de cinq, les autres sont arbitres ou observateurs avec une feuille : un compte les pops, un les slips, un les fautes d'écran. Deux manches de huit minutes. Pendant la pause, tu donnes un seul message à chaque équipe. Tu n'arrêtes le jeu que pour une faute répétée.",
+    "deroulement": [
+      {"etape": "Rappel des règles", "duree_min": 2, "description": "Explique le barème."},
+      {"etape": "Manche 1", "duree_min": 8, "description": "Match à thème."},
+      {"etape": "Pause et message", "duree_min": 2, "description": "Un message par équipe d'après les observations."},
+      {"etape": "Manche 2", "duree_min": 8, "description": "Mêmes règles, avec le message."}
+    ],
+    "consignes_coach": [
+      "Défenseur qui recule : sors tirer.",
+      "Défenseur qui sort : file au cercle.",
+      "Vends l'écran à pleine vitesse avant de choisir.",
+      "Fixe deux défenseurs avant de passer."
+    ],
+    "regles_et_score": "Panier normal : 1 point. Panier après pop : 2 points (3 points pour un tir à 3 points). Panier après slip : 3 points. Panier après écran fantôme : 3 points. Choix correct selon la défense : 1 point bonus. Faute d'écran : 1 point pour l'adversaire. L'équipe avec le plus de points après deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 50 % des paniers viennent d'un pop, d'un slip ou d'un écran fantôme.",
+      "Moins de trois fautes d'écran par manche.",
+      "Chaque équipe joue au moins deux types de sortie différents."
+    ],
+    "erreurs_frequentes": [
+      "Le match redevient un jeu libre.",
+      "Le poseur choisit sans lire son défenseur.",
+      "Les écarteurs se rapprochent du ballon."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec le même barème.",
+      "plus_de_joueurs": "Fais un tournoi à trois équipes."
+    },
+    "variante_plus_facile": "Retire la pénalité de faute d'écran pendant la première manche.",
+    "variante_plus_difficile": "Seuls les paniers avec choix correct rapportent plus d'un point.",
+    "progression": "Prochaine leçon : lire les couvertures drop, hedge, ice et blitz."
+  }
+]

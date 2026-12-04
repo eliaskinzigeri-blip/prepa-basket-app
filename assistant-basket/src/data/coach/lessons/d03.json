@@ -1,0 +1,137 @@
+{
+  "id": "d03",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Les cinq postes en équipe : missions et polyvalence sur le terrain",
+  "resume": "Tu enseignes à l'équipe les missions complémentaires des cinq postes (1 à 5) tout en habituant chaque joueur à lire et remplir la fonction libre sur l'action.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, les cinq joueurs se répartissent spontanément les fonctions extérieures et intérieures sans occuper la même zone, en adaptant leur jeu quand un intérieur s'écarte ou qu'un extérieur relaie.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Au basket, numéroter les cinq joueurs de 1 à 5 sert d'abord à organiser le collectif et à partager le même langage sur le terrain. Tu distingues trois postes extérieurs — meneur, arrière, ailier — et deux postes intérieurs — ailier fort et pivot. Pour toi, coach de jeunes en U13 ou U15, l'enjeu n'est pas d'enfermer chaque enfant dans une case définitive, mais de leur apprendre ce que l'équipe attend de chaque fonction à un instant donné. Quand les cinq joueurs comprennent qui remonte la balle, qui étire la défense, qui coupe et qui pose les écrans près du cercle, les embouteillages disparaissent. Ton équipe devient capable de s'adapter si un partenaire sort ou change de zone."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain en attribuant d'abord les zones classiques : 1 au sommet, 2 sur une aile, 3 sur l'aile opposée ou dans le coin, 4 au coude ou en coin côté faible, et 5 au poste bas près de la raquette. Fais jouer plusieurs séquences où chacun tient son rôle habituel : le 1 organise, le 2 menace au tir, le 3 coupe, le 4 lie les deux espaces et le 5 ancre le jeu près du cercle. Ensuite, mélange les placements à chaque remise en jeu pour obliger les joueurs à lire la fonction libre. Demande par exemple au 4 de s'écarter derrière l'arc et à l'arrière de relayer le meneur pressé."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le bord du terrain, observe d'abord l'équilibre entre les extérieurs et les intérieurs. Y a-t-il toujours un joueur au sommet pour sécuriser la passe de relance, des menaces sur les ailes ou les coins, et au plus un joueur à la fois dans la raquette ? Regarde ensuite si les joueurs restent bloqués sur leur étiquette : un pivot qui s'écarte ouvre la raquette aux coupes de l'ailier, et si deux meneurs sont sur le terrain, l'un doit glisser à l'aile. Vérifie enfin la communication : tes joueurs doivent savoir qui va au rebond offensif, qui sécurise l'arrière et qui appelle les écrans."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Compare les cinq postes à une équipe de chantier ou à des musiciens : chacun a sa spécialité, mais tout le monde aide quand un coéquipier est pris. Explique aux jeunes qu'un numéro sur la feuille n'est pas une prison : en U13 et U15, tout le monde doit savoir dribbler, passer, tirer et poser un écran. Donne une règle simple à retenir sur l'action : « Regarde où sont tes quatre coéquipiers et prends la place qui manque ». Si le sommet est vide, deviens meneur ; si la raquette est libre, coupe comme un ailier ; si un grand s'écarte au tir, attaque l'espace libéré sous le cercle."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 meneur tient le sommet avec la balle, 2 arrière est sur l'aile droite, 3 ailier sur l'aile gauche, 4 ailier fort au coude gauche, 5 pivot au bloc bas droit.",
+      "defense": "D1 défend 1 au sommet, D2 et D3 tiennent les ailes, D4 protège le coude gauche et D5 défend derrière ou sur le côté de 5 près de la raquette.",
+      "regard_du_coach": "Chaque poste occupe une zone distincte, aucun joueur ne chevauche son coéquipier et la liaison extérieur-intérieur est lisible."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 passe à 2 sur l'aile droite. Simultanément, 4 s'écarte dans le coin gauche pour étirer la défense (stretch) et libérer la raquette à 5.",
+      "defense": "D1 recule dans l'axe ; D2 sort sur 2 ; D4 doit choisir entre suivre 4 dans le coin ou rester aider dans la peinture.",
+      "regard_du_coach": "4 quitte le coude au bon moment pour ne pas laisser D4 bloquer l'espace de 5."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 passe à 5 au bloc bas droit puis descend vers le coin droit pour vider l'aile. 3 coupe depuis l'aile gauche vers le cercle si D3 regarde le ballon, ou reste en soutien.",
+      "defense": "D5 lutte face à 5 au poste bas ; D2 suit 2 vers le coin ou tente de fermer l'aide ; D3 surveille la coupe de 3.",
+      "regard_du_coach": "2 libère l'aile après sa passe et garde le défenseur du coin occupé ; 1 reste en sécurité au sommet."
+    },
+    {
+      "temps": "4",
+      "attaque": "D2 et D4 se resserrent sur 5 : 5 ressort la balle à 2 dans le coin droit ou vers 1 au sommet qui renverse sur 4 ouvert à gauche.",
+      "defense": "D2 sprinte pour contester 2 ; D4 revient tardivement sur 4 ; D5 se replace face au cercle.",
+      "regard_du_coach": "Les intérieurs et extérieurs collaborent : 5 fixe et passe, 2 et 4 sont prêts à tirer, 1 sécurise le repli."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'organiser le jeu depuis le sommet, d'annoncer le lancement choisi et d'être le premier garant de l'équilibre défensif lors des tirs extérieurs.",
+    "arriere": "Demande au 2 de menacer au tir sur l'aile ou dans le coin, de libérer l'aile après une passe intérieure et de venir relayer le 1 face à une presse.",
+    "ailier": "Demande au 3 d'apporter du mouvement polyvalent entre aile, coin faible, coupes au cercle et aide au rebond offensif des deux côtés.",
+    "ailier_fort": "Demande au 4 de faire le lien entre jeu extérieur et raquette : poser des écrans, aller au rebond et s'écarter au tir quand le pivot est près du cercle.",
+    "pivot": "Demande au 5 d'ancrer le jeu près du cercle par des écrans solides, une prise de position claire au poste bas, le rebond et la ressortie sous pression."
+  },
+  "points_observation": [
+    "Les cinq zones sont occupées sans que deux extérieurs ou deux intérieurs ne se gênent.",
+    "Quand 1 est pressé, un autre extérieur (souvent 2) vient proposer un relais clair.",
+    "Quand 5 occupe le poste bas, 4 s'écarte au coude ou dans le coin opposé.",
+    "Si 4 ou 5 sort derrière l'arc, un extérieur exploite la raquette libérée par une coupe.",
+    "Après une passe au poste bas, le passeur coupe ou descend au coin pour libérer le couloir.",
+    "Les rôles de rebond offensif et de sécurité arrière sont tenus à chaque tir."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les deux intérieurs 4 et 5 campent ensemble des deux côtés de la raquette.",
+      "cause": "Ils croient que leur numéro les oblige à rester toujours sous le panier.",
+      "correction_coach": "Installe la règle « un seul intérieur dans la raquette » : dès que 5 est au bloc bas, 4 monte au coude opposé ou va dans le coin."
+    },
+    {
+      "erreur": "Deux joueurs extérieurs se placent sur la même aile ou montent ensemble au sommet.",
+      "cause": "Ils gardent leurs réflexes de poste fixe sans regarder où sont les partenaires entrés avec eux.",
+      "correction_coach": "À chaque entrée en jeu, demande aux cinq joueurs de pointer du doigt et d'annoncer leur poste sur l'action avant l'engagement."
+    },
+    {
+      "erreur": "Le passeur extérieur reste immobile après avoir servi le pivot au poste bas.",
+      "cause": "Il regarde jouer son intérieur et laisse son défenseur aider facilement.",
+      "correction_coach": "Exige un déplacement immédiat après toute passe intérieure : coupe au cercle ou descente au coin pour étirer le défenseur."
+    },
+    {
+      "erreur": "Un joueur refuse de poser un écran ou d'aider au rebond sous prétexte qu'il est meneur ou arrière.",
+      "cause": "Il interprète son poste comme une liste d'interdictions au lieu d'une base de jeu.",
+      "correction_coach": "Fais tourner tous les joueurs sur les cinq postes pendant les séances U13-U15 et valorise les écrans et rebonds de tous."
+    }
+  ],
+  "retenir": [
+    "1 organise, 2 menace et relaie, 3 coupe et lie le jeu, 4 fait le pont, 5 ancre la raquette.",
+    "Un numéro est un point de départ, jamais une prison.",
+    "Un seul joueur à la fois reste installé près du cercle.",
+    "Regarde tes quatre partenaires pour prendre la fonction libre.",
+    "Tout le monde sait dribbler, passer, tirer, couper et aller au rebond."
+  ],
+  "quiz": [
+    {
+      "question": "Après des remplacements, tu as deux meneurs sur le terrain qui montent tous les deux au sommet pour prendre la balle. Que corriges-tu ?",
+      "options": [
+        "Tu leur demandes de se faire des passes courtes au sommet pendant 10 secondes",
+        "Tu demandes à l'un des deux de glisser sur l'aile ou dans le coin pour tenir le rôle d'arrière ou d'ailier",
+        "Tu fais sortir un des deux joueurs dès la première action",
+        "Tu demandes au pivot de monter au sommet avec eux"
+      ],
+      "bonne": 1,
+      "explication": "L'important est de remplir les cinq fonctions collectives : si le sommet est occupé, le second porteur s'écarte sur l'aile ou dans le coin pour garder l'équilibre."
+    },
+    {
+      "question": "Pendant l'attaque, ton pivot (5) s'écarte dans le coin derrière l'arc et attire son grand défenseur loin du cercle. Que dois-tu attendre de tes extérieurs ?",
+      "options": [
+        "Qu'ils s'approchent du pivot dans le coin",
+        "Qu'ils restent figés derrière la ligne à trois points",
+        "Qu'ils profitent de la raquette vidée pour couper vers le panier ou attaquer en dribble",
+        "Qu'ils demandent immédiatement au pivot de revenir au bloc bas"
+      ],
+      "bonne": 2,
+      "explication": "Lorsque l'intérieur étire la défense (stretch), la peinture s'ouvre : les extérieurs (2, 3) et le 1 doivent attaquer cet espace libre."
+    },
+    {
+      "question": "Ton arrière passe la balle au pivot posté au bloc bas droit. Quelle attitude collective dois-tu vérifier immédiatement ?",
+      "options": [
+        "Les quatre autres joueurs se rapprochent de la raquette pour le rebond",
+        "Le 4 reste dans le bloc bas gauche pour attendre une passe courte",
+        "Le passeur coupe ou descend au coin pendant que 4 s'écarte à l'opposé et que 1 reste en sécurité",
+        "Le meneur coupe dans les pieds du pivot"
+      ],
+      "bonne": 2,
+      "explication": "Pour laisser le pivot jouer ou fixer l'aide proprement, les autres libèrent la raquette et offrent des cibles écartées au périmètre et au sommet."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de possessions où la raquette est encombrée par deux intérieurs en même temps.",
+    "Nombre de fois où un relais au sommet fonctionne face à une presse sans perte de balle.",
+    "Nombre d'actions réussies après une adaptation de rôle (pivot écarté suivi d'une coupe extérieure, ou second porteur glissant au coin)."
+  ],
+  "duree_presentation_min": 10
+}

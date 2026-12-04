@@ -1,0 +1,326 @@
+[
+  {
+    "id": "d12-e1",
+    "lesson_id": "d12",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "2 contre 1 : fixer le défenseur avant la passe",
+    "resume": "Les joueurs apprennent à attaquer le dernier défenseur dans l'axe jusqu'à la ligne à trois points avant de passer au coureur large.",
+    "duree_min": 10,
+    "effectif": { "min": 6, "ideal": 10, "max": 14 },
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain ou les trois quarts du terrain avec deux files de départ à la ligne médiane : une colonne au centre avec ballons, une colonne large sur la touche droite, plus un défenseur placé en haut de la raquette. Un plot est posé à la ligne à trois points face à l'axe. Les deux attaquants partent ensemble vers le panier ; le défenseur réagit librement (sortie ou recul). Après chaque passage, le passeur devient défenseur, le receveur récupère son ballon et change de colonne, et le défenseur sort en attente.",
+    "deroulement": [
+      {
+        "etape": "Mise en route à 2 contre 0",
+        "duree_min": 2,
+        "description": "Sans défenseur, le porteur dribble droit jusqu'au plot à 6,75 m puis passe poitrine au coureur resté large pour un double-pas."
+      },
+      {
+        "etape": "Lecture avec défenseur guidé",
+        "duree_min": 4,
+        "description": "Le défenseur choisit clairement soit de sortir haut à la ligne à trois points (passe au coureur), soit de reculer sous le cercle (finition du porteur)."
+      },
+      {
+        "etape": "2 contre 1 libre droite et gauche",
+        "duree_min": 4,
+        "description": "Change le couloir latéral à gauche à mi-temps. Le porteur lit en direct le choix du défenseur sans jamais passer avant le plot."
+      }
+    ],
+    "consignes_coach": [
+      "« Dribble droit sur le nez du défenseur jusqu'à la ligne à trois points avant de lâcher la balle ! »",
+      "« Coureur large : garde tes pieds près de la touche et ne dépasse jamais le niveau du panier avant la passe. »",
+      "« S'il recule dans la raquette, garde la balle et va marquer toi-même en double-pas ! »",
+      "« Passe simple à deux mains ou à terre, zéro passe lobée par-dessus le défenseur. »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "9 passages sur 10 avec déclenchement de la passe uniquement après avoir atteint le plot à 6,75 m.",
+      "Le coureur sans ballon reste à moins de 1 m de la ligne de touche jusqu'à la hauteur du lancer franc.",
+      "Le porteur finit lui-même dans 100 % des cas où le défenseur reste sous l'arc du cercle."
+    ],
+    "erreurs_frequentes": [
+      "Passer dès la ligne médiane avant d'avoir fixé le défenseur.",
+      "Le coureur rentre vers l'axe central, permettant au défenseur de contrôler deux joueurs.",
+      "Le porteur arrête son dribble à 7 mètres au lieu d'attaquer la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, travaille en continu sur un seul côté sans temps mort entre deux passages.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, utilise deux paniers en parallèle (un groupe sur chaque demi-terrain) pour éviter les files d'attente."
+    },
+    "variante_plus_facile": "Limite le défenseur à deux choix annoncés à l'avance par le coach (sortie ou recul) et autorise 3 secondes pour conclure.",
+    "variante_plus_difficile": "Ajoute un second défenseur qui part de la ligne médiane 1 seconde après les attaquants pour mettre une pression arrière.",
+    "progression": "Une fois le 2 contre 1 maîtrisé, passe à l'exercice suivant (d12-e2) pour ajouter un troisième attaquant et lire deux défenseurs."
+  },
+  {
+    "id": "d12-e2",
+    "lesson_id": "d12",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 2 dans les trois couloirs",
+    "resume": "Un jeu réduit à trois attaquants contre deux défenseurs pour travailler l'écartement sur les deux touches et le renversement rapide.",
+    "duree_min": 12,
+    "effectif": { "min": 6, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain (ou trois quarts de terrain si toute la salle est libre), forme trois colonnes d'attaquants derrière la ligne médiane : un meneur au centre avec ballon et deux ailiers collés aux deux touches. Deux défenseurs en chasubles attendent dans l'axe, l'un à la ligne à trois points et l'autre aux lancers francs. Deux plots matérialisent les couloirs à contourner à hauteur des ailes. Chaque trio joue un 3 contre 2 jusqu'au panier ou au rebond défensif, puis deux nouveaux défenseurs entrent pendant que le trio sortant passe en défense au tour suivant.",
+    "deroulement": [
+      {
+        "etape": "Lancement et prise de couloirs",
+        "duree_min": 3,
+        "description": "Au signal, les ailiers contournent les plots de touche et le porteur attaque droit jusqu'à fixer le premier défenseur."
+      },
+      {
+        "etape": "Lecture à 3 contre 2 sans limite de passes",
+        "duree_min": 4,
+        "description": "Le trio doit marquer sans poser de dribble après la première passe sur l'aile, forçant un renversement si le défenseur bas sort."
+      },
+      {
+        "etape": "Défi chronométré à 6 secondes",
+        "duree_min": 5,
+        "description": "Les attaquants ont 6 secondes maximum pour prendre un tir ouvert ou près du cercle ; 1 dribble autorisé sur l'aile pour attaquer le cercle."
+      }
+    ],
+    "consignes_coach": [
+      "« Contournez les plots sur les touches pour garder le milieu grand ouvert ! »",
+      "« Si le défenseur haut sort sur le meneur, passe à l'aile ; si le défenseur bas sort sur l'aile, renverse vite de l'autre côté ! »",
+      "« Maximum deux passes pour trouver un double-pas ou un tir ouvert en moins de 6 secondes. »",
+      "« Défenseurs, parlez fort pour savoir qui prend le ballon et qui protège le panier ! »"
+    ],
+    "regles_et_score": "L'attaque dispose d'un seul tir (pas de rebond offensif). Panier marqué après fixation et passe = 2 points ; panier marqué après un renversement d'une aile à l'autre = 3 points. Si la défense stoppe l'attaque ou force une perte de balle avant 6 secondes, elle marque 2 points. Première équipe (ou trio) à 10 points gagne.",
+    "criteres_reussite": [
+      "Les deux ailiers contournent systématiquement les plots latéraux avant de couper ou tirer.",
+      "Au moins 70 % des attaques aboutissent à un tir en moins de 6 secondes sans tir forcé.",
+      "Aucune passe n'est interceptée par le défenseur haut grâce à une fixation préalable."
+    ],
+    "erreurs_frequentes": [
+      "Les deux ailiers coupent en même temps dans la raquette et ferment les espaces.",
+      "Le premier ailier servi force un tir contesté au lieu de renverser à l'opposé.",
+      "Les défenseurs ne communiquent pas et sortent tous les deux sur le porteur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 6 ou 7 joueurs, fais tourner deux trios et un duo fixe pendant 2 minutes avant d'inverser les rôles.",
+      "plus_de_joueurs": "À 14 ou 15 joueurs, joue en deux vagues enchaînées sur tout le terrain : le trio qui attaque revient défendre à 2 contre 3 dans l'autre sens."
+    },
+    "variante_plus_facile": "Supprime la limite des 6 secondes et oblige le défenseur bas à rester dans la raquette jusqu'à la première passe.",
+    "variante_plus_difficile": "Interdis tout dribble sur les ailes et ajoute un troisième défenseur qui part depuis la ligne médiane avec 2 secondes de retard.",
+    "progression": "Après le 3 contre 2 stabilisé, passe à d12-e3 pour intégrer la relance depuis la ligne de fond et l'arrivée d'un quatrième attaquant."
+  },
+  {
+    "id": "d12-e3",
+    "lesson_id": "d12",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Surnombre progressif : de la relance au 4 contre 3",
+    "resume": "Une situation partant d'une relance défensive pour enchaîner prise des trois couloirs, arrivée du suiveur et décision sous pression.",
+    "duree_min": 14,
+    "effectif": { "min": 8, "ideal": 11, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Place les joueurs en trois groupes : quatre attaquants prêts sous leur panier défensif après un tir volontairement manqué contre la planche, deux défenseurs dans la zone centrale et un troisième défenseur sur la touche au niveau du rond central. Des plots marquent les deux couloirs latéraux le long des touches. L'action démarre par un rebond suivi d'une passe de relance vers le meneur au centre : le quatuor remonte en 4 contre 2 puis en 4 contre 3 dès que le troisième défenseur contourne son plot pour revenir.",
+    "deroulement": [
+      {
+        "etape": "Relance et sprint dans les couloirs",
+        "duree_min": 4,
+        "description": "Le rebondeur prend la balle à deux mains, passe en moins de 2 secondes au meneur et sprinte dans l'axe en suiveur."
+      },
+      {
+        "etape": "Gestion du surnombre 4 contre 3",
+        "duree_min": 5,
+        "description": "Le troisième défenseur entre en jeu après avoir touché le plot médian. L'attaque lit le 3 contre 2 puis utilise le suiveur au sommet."
+      },
+      {
+        "etape": "Enchaînement avec deuxième passe au coin",
+        "duree_min": 5,
+        "description": "Les deux extérieurs remplissent aile et coin opposé ; si le panier facile est fermé, ils servent le suiveur qui renverse ou attaque."
+      }
+    ],
+    "consignes_coach": [
+      "« Rebondeur, passe de relance en moins de 2 secondes puis sprinte plein axe en suiveur ! »",
+      "« Passe vers l'avant dès qu'un coureur a pris de l'avance le long de la touche ! »",
+      "« Suiveur, ne reste pas derrière : arrive en haut de la raquette au moment où l'aile reçoit ! »",
+      "« S'il n'y a pas de double-pas direct, trouve le quatrième attaquant ou le coin opposé ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "La passe de relance part en moins de 2 secondes après le rebond défensif.",
+      "Le suiveur franchit la ligne à trois points offensive avant la fin de l'action sur au moins 80 % des séquences.",
+      "L'attaque conclut en moins de 7 secondes par un double-pas ou un tir ouvert sans perte de balle."
+    ],
+    "erreurs_frequentes": [
+      "Le rebondeur pose un dribble sous son panier avant de chercher la passe de relance.",
+      "Le suiveur regarde l'action depuis la ligne médiane au lieu d'arriver en soutien au sommet.",
+      "Le porteur central force dans deux défenseurs alors que le troisième défenseur arrive dans son dos."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, garde 4 attaquants et 3 défenseurs avec un seul remplaçant qui entre en troisième défenseur frais à chaque passage.",
+      "plus_de_joueurs": "Avec 14 à 15 joueurs, prépare deux vagues de 4 attaquants qui partent successivement pendant que 6 défenseurs tournent par trios."
+    },
+    "variante_plus_facile": "Retarde le troisième défenseur de 2 secondes supplémentaires au rond central pour donner plus de temps au 4 contre 2 initial.",
+    "variante_plus_difficile": "Demande que la relance se fasse obligatoirement vers une aile et que la balle ne touche plus le sol entre la ligne médiane et la ligne à trois points.",
+    "progression": "Passe à d12-e4 pour travailler spécifiquement le rôle du suiveur lorsque la première vague est contenue."
+  },
+  {
+    "id": "d12-e4",
+    "lesson_id": "d12",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 3 : exploiter le suiveur et l'écran en transition",
+    "resume": "Un jeu réduit à 4 contre 3 où le quatrième attaquant arrive en deuxième vague pour relancer l'attaque par un renversement ou un écran.",
+    "duree_min": 14,
+    "effectif": { "min": 8, "ideal": 12, "max": 14 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille sur un demi-terrain (ou grand terrain selon la salle) avec quatre attaquants contre trois défenseurs en chasubles. Trois attaquants s'alignent à la ligne médiane (un porteur au centre et deux coureurs aux touches), tandis que le quatrième attaquant, le suiveur, part avec deux secondes de retard depuis le rond central après un appui au plot. Les trois défenseurs se placent dans la raquette et au lancer franc pour protéger le panier. Les équipes tournent toutes les deux attaques entre attaque, défense et attente derrière la ligne de fond.",
+    "deroulement": [
+      {
+        "etape": "Première vague contenue",
+        "duree_min": 4,
+        "description": "Les trois défenseurs ferment la raquette sur la première vague ; le porteur fixe et ressort la balle vers une aile puis vers le suiveur."
+      },
+      {
+        "etape": "Relais du suiveur et écran en transition",
+        "duree_min": 6,
+        "description": "À la réception en haut de la raquette, le suiveur renverse aussitôt à l'opposé ou court poser un écran sur porteur en transition."
+      },
+      {
+        "etape": "Enchaînement libre avec chrono de 8 secondes",
+        "duree_min": 4,
+        "description": "L'attaque dispose de 8 secondes au total pour marquer en utilisant soit la première vague, soit le suiveur en relais ou en écran."
+      }
+    ],
+    "consignes_coach": [
+      "« Si la raquette est fermée, l'aile lève la tête vers le suiveur qui arrive au sommet ! »",
+      "« Suiveur, tu ne gardes pas la balle plus d'une seconde : renverse ou va poser l'écran en transition ! »",
+      "« Attaque l'épaule du poseur dès qu'il est arrêté, pendant que les deux autres tiennent les coins ! »",
+      "« Défenseurs, parlez sur l'écran en transition : annoncez tôt droite ou gauche ! »"
+    ],
+    "regles_et_score": "L'attaque a 8 secondes maximum pour tirer. Panier sur première vague = 2 points ; panier marqué après une passe au suiveur (renversement ou écran en transition) = 3 points. Si la défense force un tir au-delà des 8 secondes, un marché/perte de balle ou récupère le rebond défensif, elle marque 2 points. Le quatuor avec le meilleur total après 3 rotations remporte la manche.",
+    "criteres_reussite": [
+      "Le suiveur touche le ballon ou pose un écran utile sur au moins 75 % des actions où la première vague est contenue.",
+      "Les deux autres attaquants restent écartés aux coins ou à l'aile opposée sans encombrer le jeu à deux.",
+      "Moins de 2 pertes de balle sur 10 attaques."
+    ],
+    "erreurs_frequentes": [
+      "L'ailier forcé sur la touche tente un dribble impossible au lieu de jouer avec le suiveur.",
+      "Le suiveur pose son écran en mouvement parce qu'il arrive trop vite sans freiner ses appuis.",
+      "Les deux joueurs sans ballon restent dans la raquette et ramènent leurs défenseurs sur le jeu à deux."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue avec 4 attaquants fixes contre 3 défenseurs et 1 remplaçant qui entre en défense à chaque panier ou stop.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner trois groupes de 4 joueurs (un en attaque, un en défense, un en récupération sur le côté)."
+    },
+    "variante_plus_facile": "Interdis à la défense de sortir contester le suiveur au sommet avant qu'il n'ait touché le ballon, et augmente le chrono à 10 secondes.",
+    "variante_plus_difficile": "Impose que l'écran en transition soit posé à l'aile côté ballon avec deux choix obligatoires : plongée au cercle ou renversement au coin opposé.",
+    "progression": "Passe à d12-e5 pour retrouver un vrai 5 contre 5 avec un avantage temporaire de transition."
+  },
+  {
+    "id": "d12-e5",
+    "lesson_id": "d12",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 à handicap : transition en moins de 6 secondes",
+    "resume": "Un jeu réduit en 5 contre 5 (ou 4 contre 4) avec handicap de repli pour forcer les cinq postes à exploiter l'avantage numérique sans pause.",
+    "duree_min": 15,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Organise deux équipes de cinq joueurs (ou quatre contre quatre si l'effectif est limité à 8-9 joueurs) sur tout le terrain ou sur demi-terrain avec remise rapide après touche au coach. Les cinq attaquants ont des chasubles d'une couleur et les cinq défenseurs d'une autre. Au départ, un défenseur désigné doit obligatoirement toucher la ligne de fond offensive avant de revenir en repli, créant un 5 contre 4 temporaire pendant 4 secondes. Les joueurs en attente, s'il y en a, remplacent par vagues de deux possessions.",
+    "deroulement": [
+      {
+        "etape": "Déclenchement du 5 contre 4",
+        "duree_min": 4,
+        "description": "Au tir ou au rebond, le défenseur désigné touche sa ligne de fond pendant que les cinq attaquants sprintent dans leurs couloirs."
+      },
+      {
+        "etape": "Jeu avec contrainte de temps",
+        "duree_min": 6,
+        "description": "Les attaquants cherchent un tir en moins de 6 secondes en exploitant le côté du défenseur absent ; sinon le suiveur enchaîne."
+      },
+      {
+        "etape": "Aller-retour continu",
+        "duree_min": 5,
+        "description": "À chaque panier ou rebond, l'équipe qui récupère relance aussitôt dans l'autre sens avec le même handicap pour le tireur adverse."
+      }
+    ],
+    "consignes_coach": [
+      "« Le tireur adverse touche sa ligne de fond : vous avez 4 secondes à 5 contre 4, punissez vite ! »",
+      "« Couloirs de touche pleins, meneur plein axe, ailier fort au coin opposé, pivot suiveur ! »",
+      "« Ne cherchez pas à dribbler 5 fois : une passe vers l'avant, une fixation, une passe ou un tir ! »",
+      "« Si vous ne marquez pas en 6 secondes, le suiveur lance immédiatement l'écran en transition ! »"
+    ],
+    "regles_et_score": "Jeu en continu. Panier marqué avant la fin des 6 secondes (ou dans les 4 secondes de 5 contre 4) = 3 points ; panier marqué après 6 secondes sur jeu posé = 1 point ; panier sur passe au suiveur ou écran en transition = 2 points. Une perte de balle en transition donne 1 point à la défense. Première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Les cinq postes remplissent leurs couloirs (axe, 2 touches, coin opposé, suiveur) dans les 3 premières secondes.",
+      "Au moins 60 % des paniers sont marqués avant le retour complet du cinquième défenseur.",
+      "Aucune pause de jeu supérieure à 2 secondes entre la récupération et l'attaque."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur attend que ses partenaires soient replacés au lieu d'attaquer l'espace laissé par le cinquième défenseur.",
+      "Les cinq joueurs courent à la même hauteur, supprimant le rôle du suiveur.",
+      "Passes forcées dans l'axe encombré au lieu de servir les couloirs larges."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 ou 9 joueurs, joue en 4 contre 4 (1 meneur, 2 ailiers, 1 pivot suiveur) avec le même handicap de touche de ligne de fond.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, constitue trois équipes de 4 ou 5 joueurs : l'équipe qui marque reste sur le terrain, celle qui encaisse sort et est remplacée."
+    },
+    "variante_plus_facile": "Deux défenseurs doivent toucher la ligne de fond au départ (5 contre 3 initial) pour faciliter la lecture du surnombre.",
+    "variante_plus_difficile": "Impose un maximum de 3 dribbles collectifs sur toute la remontée de balle pour forcer les passes vers l'avant et le renversement.",
+    "progression": "Passe à d12-e6 pour évaluer tous les acquis en situation réelle de match à thème."
+  },
+  {
+    "id": "d12-e6",
+    "lesson_id": "d12",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5 contre 5 : prime au surnombre et deuxième vague",
+    "resume": "Un match à thème en 5 contre 5 où les paniers rapides issus d'un surnombre bien géré ou du relais du suiveur rapportent des points bonus.",
+    "duree_min": 18,
+    "effectif": { "min": 8, "ideal": 10, "max": 15 },
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "chasubles", "plots"],
+    "organisation": "Répartis le groupe en deux équipes équilibrées (5 contre 5, ou 4 contre 4 avec remplaçants tournants toutes les 3 minutes) sur tout le terrain, ou sur un demi-terrain aller-retour si tu n'as qu'un panier. Chaque équipe porte un jeu de chasubles distinct et dispose de tous les postes représentés. Le coach arbitre depuis la ligne de touche avec un tableau de score ou des plots de couleur pour compter les points normaux et les points bonus liés à la contre-attaque en surnombre.",
+    "deroulement": [
+      {
+        "etape": "Premier quart-temps : priorité à la relance et aux 3 couloirs",
+        "duree_min": 6,
+        "description": "Match normal avec bonification immédiate sur tout panier en contre-attaque après passe vers l'avant et couloirs respectés."
+      },
+      {
+        "etape": "Deuxième quart-temps : prime au renversement et au suiveur",
+        "duree_min": 6,
+        "description": "Les points bonus s'appliquent aux paniers marqués après fixation du défenseur ou après relais du suiveur en moins de 8 secondes."
+      },
+      {
+        "etape": "Fin de match libre et bilan",
+        "duree_min": 6,
+        "description": "Dernière période à haute intensité en conservant le barème à thème, suivie d'un débriefing collectif sur les indicateurs de match."
+      }
+    ],
+    "consignes_coach": [
+      "« Fixez avant de passer ! Chaque passe trop tôt vous fait perdre le bonus. »",
+      "« Trois couloirs larges sur chaque relance, et un suiveur prêt à relancer si le cercle est fermé ! »",
+      "« Jouez vite, mais pas précipités : je préfère un renversement propre qu'un tir forcé à deux contre trois. »",
+      "« Surveillez vos 8 secondes de traversée et votre repli quand vous perdez la balle ! »"
+    ],
+    "regles_et_score": "Règles FIBA standard (pas de faute antisportive en repli). Barème : panier normal sur demi-terrain (après plus de 8 secondes) = 2 ou 3 points classiques. Panier en contre-attaque (< 6 secondes) avec fixation du défenseur et respect des trois couloirs = +1 point bonus. Panier conclu après renversement d'une aile à l'autre ou relais du suiveur (< 8 secondes) = +1 point bonus. Perte de balle sur passe forcée dans le trafic = -1 point. L'équipe en tête au terme des 18 minutes gagne.",
+    "criteres_reussite": [
+      "Au moins la moitié des paniers marqués dans le match proviennent de transitions en moins de 8 secondes.",
+      "Chaque joueur identifie et tient son rôle (porteur central, coureur large, suiveur) sans confusion.",
+      "Taux de réussite supérieur à 60 % sur les situations de surnombre créées."
+    ],
+    "erreurs_frequentes": [
+      "Se précipiter pour obtenir le bonus en faisant des passes aveugles qui finissent en pertes de balle.",
+      "Oublier le repli défensif après un panier manqué en transition.",
+      "Laisser le suiveur inactif derrière la ligne médiane quand la première vague est contenue."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "À 8 ou 9 joueurs, joue en 4 contre 4 sur tout le terrain en conservant les mêmes bonus (1 meneur, 2 ailiers, 1 suiveur).",
+      "plus_de_joueurs": "À 12 à 15 joueurs, fais des rotations rapides de 2 joueurs toutes les 2 minutes pour maintenir une intensité maximale de sprint."
+    },
+    "variante_plus_facile": "Accorde 8 secondes au lieu de 6 pour obtenir le bonus de contre-attaque et réduis la pénalité sur perte de balle à 0.",
+    "variante_plus_difficile": "N'accorde aucun point si l'équipe met plus de 10 secondes à tirer sans avoir au moins renversé une fois le ballon d'un côté à l'autre.",
+    "progression": "Enchaîne lors de la séance suivante avec la leçon d13 (Le repli défensif) pour apprendre à l'équipe à défendre exactement ces transitions rapides."
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "id": "d05",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Passer puis bouger : enchaîner coupe franche, lecture et remplacement",
+  "resume": "Tu fais travailler à toute l'équipe le réflexe de couper en ligne droite dès chaque passe, de lire le défenseur (devant ou dans le dos) et de remplacer les postes libérés.",
+  "objectif_equipe": "En 5c5 sur demi-terrain, aucun passeur ne reste spectateur après sa passe : il coupe à pleine vitesse vers le cercle puis ressort, pendant que le porteur lit la coupe et que les partenaires remplacent les postes libres.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Passer puis bouger (pass and cut) est le moteur du jeu collectif sans écran. Dès qu'un joueur lâche le ballon, son défenseur a presque toujours le réflexe de tourner la tête vers la balle pendant une demi-seconde. Si ton équipe reste immobile à regarder chaque passe, la défense récupère facilement et ferme la raquette. À l'inverse, si le passeur coupe immédiatement et franchement vers le cercle pendant que ses coéquipiers tournent pour remplacer les postes libres, vous attaquez la défense avant qu'elle ne se réorganise. Tu obtiens soit un double-pas facile, soit une aide défensive qui libère un partenaire derrière l'arc."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place tes cinq joueurs derrière la ligne à trois points (sommet, deux ailes, deux coins) pour laisser la raquette complètement libre. Commence à cinq sans défenseur avec une règle simple : toute passe déclenche une coupe en ligne droite vers le cercle, mains en cible et yeux sur le porteur. Si le ballon n'arrive pas au coupeur, il ressort aussitôt vers le coin ou l'aile côté faible, tandis que les coéquipiers assurent le remplacement du poste laissé vide. Ajoute ensuite des défenseurs en leur demandant tantôt de regarder le ballon (coupe devant), tantôt de fermer la ligne de coupe (coupe dans le dos)."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le bord du terrain, observe d'abord le temps de réaction après la passe : le passeur démarre-t-il dès que le ballon quitte ses mains, ou reste-t-il figé une seconde ? Vérifie ensuite la trajectoire de la coupe : elle doit être tendue et droite vers le panier, jamais molle ni arrondie en banane, sinon le défenseur garde facilement la position. Regarde enfin l'ensemble des cinq joueurs : le porteur regarde-t-il son coupeur avant de dribbler ? Et quand la passe ne vient pas, le coupeur sort-il vite de la raquette pendant que ses partenaires remplacent le poste vide derrière l'arc ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne à ton groupe une règle d'or courte et facile à retenir : « Passe égale action, jamais pause ». Fais voir aux joueurs ce que fait leur défenseur au moment de la passe : s'il regarde le ballon, passe devant son nez vers le panier ; s'il saute devant toi pour bloquer la coupe, plante ton pied et plonge dans son dos. Explique aussi aux quatre autres qu'une coupe ne fonctionne que si tout le monde bouge ensemble : si le passeur part au cercle sans que personne ne le remplace, la passe de ressortie disparaît et la raquette reste encombrée."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 au sommet passe à 2 sur l'aile droite et déclenche aussitôt sa coupe vers le cercle. 3 est sur l'aile gauche, 4 dans le coin gauche et 5 dans le coin droit.",
+      "defense": "D1 tourne la tête vers la balle au moment de la passe ; D2 sort sur 2 ; D3, D4 et D5 surveillent le côté faible et le coin droit.",
+      "regard_du_coach": "1 démarre dès que la balle quitte ses mains, en ligne droite, yeux vers 2 et mains prêtes en cible."
+    },
+    {
+      "temps": "2",
+      "attaque": "D1 est en retard : 1 coupe devant D1 vers le panier. 2 reçoit en triple menace et regarde tout de suite la coupe de 1. 3 commence son remplacement vers le sommet.",
+      "defense": "D1 court derrière 1 ; D5 hésite dans le coin droit entre venir aider au cercle et rester sur 5.",
+      "regard_du_coach": "2 garde son dribble pour garder l'angle de passe sur 1, sans baisser les yeux."
+    },
+    {
+      "temps": "3",
+      "attaque": "D5 ferme la passe vers 1 sous le cercle : 1 sort aussitôt vers le coin droit ou le côté faible selon la place libre, pendant que 3 s'installe au sommet et que 4 remonte à l'aile gauche.",
+      "defense": "D5 reste près du cercle puis doit retrouver un joueur ; D1 suit la sortie ; D3 glisse vers le sommet.",
+      "regard_du_coach": "1 ne reste pas bloqué sous le panier plus d'une seconde ; le sommet et les deux ailes sont déjà réoccupés."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 passe à 3 au sommet et coupe immédiatement devant ou dans le dos de D2 selon sa réaction. 3 regarde la coupe de 2 tout en préparant le renversement vers 4 à gauche.",
+      "defense": "D2 saute sur la trajectoire pour empêcher la coupe devant : 2 plante son appui et coupe dans son dos vers le cercle.",
+      "regard_du_coach": "2 lit la position de D2 au lieu de forcer un seul trajet, et toute la rotation reste fluide."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de déclencher le mouvement en coupant franchement au cercle après sa passe à l'aile, puis de ressortir vite vers un coin si la balle ne vient pas.",
+    "arriere": "Demande au 2 de regarder d'abord le coupeur dès qu'il reçoit sur l'aile, et d'enchaîner sa propre coupe vers le cercle dès qu'il renvoie la balle au sommet ou au coin.",
+    "ailier": "Demande au 3 d'être très réactif au remplacement (remonter au sommet ou glisser à l'aile) dès qu'un partenaire coupe, puis de couper à son tour après une passe.",
+    "ailier_fort": "Demande au 4 de remonter du coin côté faible vers l'aile lors des rotations, ou de couper fort dans le dos d'un défenseur distrait qui regarde le ballon.",
+    "pivot": "Demande au 5 de libérer vite la raquette après une coupe s'il n'est pas servi, et d'offrir des cibles nettes dans les coupes courtes depuis le coin ou le poste."
+  },
+  "points_observation": [
+    "Le passeur démarre sa coupe immédiatement, sans temps d'arrêt après le lâcher de balle.",
+    "La trajectoire de coupe va en ligne droite vers le cercle, sans boucle arrondie.",
+    "Le coupeur garde les yeux sur le porteur et montre deux mains en cible.",
+    "Le porteur garde son dribble intact à la réception pour pouvoir servir la coupe.",
+    "Le coupeur non servi sort de la raquette en moins de 2 secondes vers un espace libre.",
+    "Les coéquipiers remplacent les postes libérés pour garder les cinq repères ouverts."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le passeur reste immobile à regarder sa passe pendant une ou deux secondes.",
+      "cause": "Il admire son geste ou attend de voir ce que fait le receveur avant de bouger.",
+      "correction_coach": "Impose la règle à l'entraînement : si le passeur n'a pas fait deux pas vers le cercle pendant que la balle vole, la possession s'arrête et change de camp."
+    },
+    {
+      "erreur": "Le joueur réalise une coupe molle et arrondie (banana cut) loin de son défenseur.",
+      "cause": "Il évite le contact ou part sans intention réelle de recevoir la balle.",
+      "correction_coach": "Place un plot entre l'aile et le panier pour matérialiser la ligne droite et demande au coupeur de frôler l'épaule du défenseur en ligne directe."
+    },
+    {
+      "erreur": "Le coupeur reste planté sous le panneau quand la passe n'arrive pas.",
+      "cause": "Il attend un rebond ou espère une passe tardive dans le trafic.",
+      "correction_coach": "Crie « Sors ! » dès qu'il atteint le cercle sans balle et interdis-lui de toucher le ballon tant qu'il n'a pas rejoint un coin ou une aile libre."
+    },
+    {
+      "erreur": "Le receveur dribble immédiatement sans regarder la coupe du passeur.",
+      "cause": "Il baisse les yeux à la réception ou décide de dribbler avant même d'attraper la balle.",
+      "correction_coach": "Interdis tout dribble pendant 2 secondes après la réception lors des situations à 3 contre 3 pour obliger le receveur à lire le coupeur."
+    }
+  ],
+  "retenir": [
+    "Dès que tu passes, tu bouges : jamais de passe immobile.",
+    "Coupe en ligne droite vers le cercle, yeux sur le ballon, mains prêtes.",
+    "Défenseur distrait : coupe devant ; défenseur devant toi : coupe dans le dos.",
+    "Pas servi au cercle : sors vite vers un coin libre.",
+    "Les coéquipiers remplacent aussitôt le poste laissé vide."
+  ],
+  "quiz": [
+    {
+      "question": "Ton meneur passe sur l'aile droite, mais s'arrête deux secondes au sommet pour regarder l'ailier avant de trottiner. Que fais-tu pour corriger cela à l'entraînement ?",
+      "options": [
+        "Tu lui demandes d'attendre encore plus longtemps pour ne pas gêner",
+        "Tu exiges qu'il attaque le cercle dès que le ballon quitte ses mains, sinon balle perdue",
+        "Tu lui interdis de couper et tu lui demandes de rester toujours au sommet",
+        "Tu demandes à l'ailier de lui rendre tout de suite la balle"
+      ],
+      "bonne": 1,
+      "explication": "L'effet de surprise du passer-et-couper vient du timing immédiat pendant que le défenseur tourne la tête vers le ballon."
+    },
+    {
+      "question": "Pendant un 5c5, l'ailier coupe après sa passe, mais le défenseur saute devant sa trajectoire pour l'empêcher de passer devant lui. Que doit faire ton joueur ?",
+      "options": [
+        "Continuer tout droit dans le buste du défenseur",
+        "S'arrêter au milieu de la raquette et demander une faute",
+        "Planter son appui et couper brusquement dans le dos du défenseur vers le panier",
+        "Revenir en arrière sur son aile de départ"
+      ],
+      "bonne": 2,
+      "explication": "Si le défenseur barre la coupe devant, il ouvre l'espace derrière lui : la coupe dans le dos (backdoor) punit aussitôt son anticipation."
+    },
+    {
+      "question": "En match, tes joueurs coupent bien après leurs passes, mais personne ne marque de panier facile sur les coupes. Quelle cause dois-tu vérifier en premier ?",
+      "options": [
+        "Le porteur pose un dribble réflexe tête baissée sans regarder le coupeur",
+        "Les joueurs coupent trop vite vers le panier",
+        "Il n'y a pas assez de joueurs dans la raquette",
+        "Le coupeur tend les mains vers le porteur"
+      ],
+      "bonne": 0,
+      "explication": "Si le receveur dribble tout de suite tête baissée au lieu de garder sa triple menace et de lire la coupe, il rate toutes les passes faciles au cercle."
+    }
+  ],
+  "indicateurs_match": [
+    "Pourcentage de passes extérieures immédiatement suivies d'une coupe franche vers le cercle ou d'une libération claire.",
+    "Nombre de paniers ou de fautes provoquées sur des passes à un coupeur devant ou dans le dos du défenseur.",
+    "Nombre de situations où un coupeur non servi libère la raquette en moins de 2 secondes et permet le remplacement."
+  ],
+  "duree_presentation_min": 10
+}

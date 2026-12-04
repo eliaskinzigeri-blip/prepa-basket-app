@@ -1,0 +1,52 @@
+import { describe, expect, it } from "vitest";
+import { buildPlan, targetTier, upcomingSessions } from "./planner";
+import type { CoachLesson, Exercise, ExerciseLog, Team } from "./types";
+
+const lesson = (id: string, theme = "Attaque"): CoachLesson => ({ id, level: "debutant", theme, title: `Leçon ${id}`, resume: "r", objectif_equipe: "o", sections: [], vue_terrain: [], roles: {}, points_observation: [], erreurs: [], retenir: [], quiz: [], indicateurs_match: [], duree_presentation_min: 8 });
+const exo = (lid: string, n: number, difficulte: Exercise["difficulte"], type: Exercise["type"], duree = 10): Exercise => ({
+  id: `${lid}-e${n}`, lesson_id: lid, difficulte, type, titre: `Exo ${lid}-${n}`, resume: "r", duree_min: duree, effectif: { min: 6, ideal: 10, max: 14 }, categories: ["U13", "U15"], materiel: [], organisation: "", deroulement: [],
+  consignes_coach: [], regles_et_score: "", criteres_reussite: [], erreurs_frequentes: [], adaptation_effectif: { moins_de_joueurs: "moins", plus_de_joueurs: "plus" }, variante_plus_facile: "", variante_plus_difficile: "", progression: "",
+});
+const exosOf = (lid: string) => [exo(lid, 1, "facile", "analytique", 8), exo(lid, 2, "facile", "jeu_reduit", 10), exo(lid, 3, "normal", "situation", 12), exo(lid, 4, "normal", "jeu_reduit", 12), exo(lid, 5, "difficile", "jeu_reduit", 14), exo(lid, 6, "difficile", "match_a_theme", 18)];
+const team: Team = { id: "t", name: "U15", category: "U15", division: null, level_score: 1, club: null, ffbb_team: null, matches: [], players: 10, objectives: [], objectives_note: null, trainings: [], ffbb_synced_at: null };
+const slot = { day: 1, start: "18:00", duration: 90 };
+const lessons = [lesson("d01"), lesson("d02", "Défense")];
+const exercises = [...exosOf("d01"), ...exosOf("d02")];
+
+describe("planificateur", () => {
+  it("ne dépasse jamais la durée du créneau et garde échauffement + retour au calme", () => {
+    for (const duration of [45, 60, 90, 120]) {
+      const p = buildPlan({ team, slot: { ...slot, duration }, date: "2026-12-08", lessons, exercises, seen: new Set(["d01"]), logs: [] });
+      expect(p.blocks.reduce((s, b) => s + b.duration, 0)).toBeLessThanOrEqual(duration);
+      expect(p.blocks[0].kind).toBe("echauffement");
+      expect(p.blocks.at(-1)!.kind).toBe("retour");
+    }
+  });
+  it("travaille les leçons vues et propose la présentation d'une leçon non vue", () => {
+    const seen = buildPlan({ team, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d02"]), logs: [] });
+    expect(seen.focus_lesson_ids[0]).toBe("d02");
+    expect(seen.blocks.some((b) => b.kind === "theorie")).toBe(false);
+    const none = buildPlan({ team, slot, date: "2026-12-08", lessons, exercises, seen: new Set(), logs: [] });
+    expect(none.blocks.some((b) => b.kind === "theorie")).toBe(true);
+  });
+  it("favorise l'axe choisi par le coach", () => {
+    const p = buildPlan({ team: { ...team, objectives: ["defense"] }, slot: { ...slot, duration: 60 }, date: "2026-12-08", lessons, exercises, seen: new Set(["d01", "d02"]), logs: [] });
+    expect(p.focus_lesson_ids[0]).toBe("d02");
+  });
+  it("adapte la difficulté aux retours du coach", () => {
+    const e = exosOf("d01");
+    const log = (id: string, feedback: ExerciseLog["feedback"], at: string): ExerciseLog => ({ id: at, exercise_id: id, lesson_id: "d01", feedback, note: null, done_at: at });
+    expect(targetTier(e, [], 1)).toBe("facile");
+    expect(targetTier(e, [log("d01-e1", "compris", "2026-01-02")], 1)).toBe("normal");
+    expect(targetTier(e, [log("d01-e3", "difficile", "2026-01-02")], 1)).toBe("facile");
+    expect(targetTier(e, [log("d01-e3", "moyen", "2026-01-02")], 1)).toBe("normal");
+  });
+  it("adapte au nombre de joueurs", () => {
+    const p = buildPlan({ team: { ...team, players: 4 }, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d01"]), logs: [] });
+    expect(p.blocks.some((b) => b.note?.startsWith("Avec 4 joueurs"))).toBe(true);
+  });
+  it("liste les prochaines séances", () => {
+    const s = upcomingSessions([{ day: 1, start: "18:00", duration: 90 }, { day: 4, start: "19:00", duration: 90 }], new Date(2026, 11, 7, 10), 3);
+    expect(s.map((x) => x.date)).toEqual(["2026-12-08", "2026-12-11", "2026-12-15"]);
+  });
+});

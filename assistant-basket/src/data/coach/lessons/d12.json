@@ -1,0 +1,136 @@
+{
+  "id": "d12",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "Qui fait quoi en contre-attaque : gérer le surnombre",
+  "resume": "Tu apprends à ton équipe à convertir un surnombre (2 contre 1, 3 contre 2, 4 contre 3) en attribuant un rôle précis au porteur central, aux coureurs de touche et aux suiveurs.",
+  "objectif_equipe": "Sur toute récupération défensive, les cinq joueurs occupent leurs couloirs à pleine vitesse, le porteur fixe le défenseur avant de passer à la ligne des lancers francs, et l'équipe obtient un tir ouvert près du cercle ou sur renversement en moins de 6 secondes.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Courir vite en contre-attaque ne suffit pas si tes joueurs s'entassent sous le panier ou passent trop tôt. Cette séance apprend à toute l'équipe à transformer un surnombre, comme un 2 contre 1 ou un 3 contre 2, en tir simple et à haut pourcentage. Sur tout le terrain, les cinq joueurs ont un rôle précis dès la récupération : le meneur fixe le premier défenseur dans l'axe central, deux coureurs extérieurs étirent la défense le long des touches jusqu'aux ailes ou aux coins, et les deux intérieurs suivent en deuxième vague. L'objectif collectif est de forcer chaque défenseur en repli à faire un choix perdant, puis de sanctionner immédiatement dans l'espace ouvert sans ralentir ni forcer dans le trafic."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place une progression simple du 2 contre 1 vers le 3 contre 2 puis le 5 contre 5 en transition. Place d'abord un coureur central qui pousse la balle droit vers la ligne des lancers francs pour fixer le défenseur, tandis que les deux ailiers sprintent à moins d'un mètre des touches jusqu'à hauteur des ailes. Exige que la passe parte seulement quand le défenseur s'engage franchement sur le porteur. Ajoute ensuite un quatrième et un cinquième joueur en deuxième vague : l'ailier fort file au coin opposé et le pivot suit dans l'axe pour offrir un renversement ou poser un écran en transition si la première vague est contenue."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, observe d'abord l'espacement entre les trois couloirs au franchissement de la ligne médiane. Si les ailiers rentrent vers le milieu, un seul défenseur protège deux attaquants. Regarde ensuite le point d'arrêt ou de passe du porteur central : s'il lâche la balle avant la ligne à trois points, la défense glisse facilement sur le receveur ; s'il attaque jusqu'à la ligne des lancers francs sans arrêter son dribble trop loin, le défenseur doit choisir. Vérifie enfin la lecture après la première passe sur l'aile : le receveur finit au cercle si le chemin est libre, sinon il renverse vite vers l'aile opposée ou le suiveur arrivé en haut de la raquette."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Parle aux jeunes avec des images concrètes qu'ils retiennent dans l'effort. Explique au porteur qu'il doit « foncer sur le défenseur comme un aimant » jusqu'à ce que ce dernier fasse un pas vers lui : tant que personne ne l'arrête, il va au panier. Dis aux coureurs extérieurs de « coller leurs baskets à la touche » pour ouvrir les portes du milieu, puis de montrer leurs mains en cible sans jamais dépasser le niveau du cercle avant la passe. Explique enfin au suiveur qu'il est « le relais d'urgence » : si la défense ferme le panier, c'est lui qui relance le jeu à l'opposé ou pose l'écran en transition sans jamais stopper l'attaque."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "5 sécurise le rebond défensif et passe vite à 1 en relance dans l'axe central ; 2 et 3 sprintent large le long des deux touches ; 4 part vers le coin opposé en deuxième vague.",
+      "defense": "D1 et D2 se replient en urgence dans l'axe central pour protéger le cercle ; D3, D4 et D5 sont en retard derrière le ballon.",
+      "regard_du_coach": "Vérifie que les trois couloirs restent écartés dès la sortie de zone arrière et que personne ne coupe la route centrale de 1."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 pousse le ballon jusqu'au haut de la raquette pour fixer D1 ; 2 et 3 arrivent à hauteur des ailes à 3 points ; 4 court vers le coin gauche et 5 suit dans l'axe en suiveur.",
+      "defense": "D1 sort haut à la ligne à trois points pour stopper 1 ; D2 protège la raquette ; D3, D4 et D5 sprintent vers la peinture.",
+      "regard_du_coach": "Assure-toi que 1 garde son dribble vivant jusqu'à ce que D1 s'engage franchement sur lui avant de déclencher sa passe vers 2."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 reçoit sur l'aile droite : si la voie est libre il attaque le cercle, sinon il renverse vite vers 3 ou vers 5 arrivé au sommet ; 4 tient le coin opposé.",
+      "defense": "D2 sort contester 2 sur l'aile droite ; D1 redescend vers l'axe ; D3 tente de fermer l'aile gauche.",
+      "regard_du_coach": "Observe la qualité de décision de 2 : zéro tir forcé face à D2, passe simple vers 3 ouvert ou vers 5 en soutien."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si la défense revient à 5, 5 enchaîne sans pause par un écran en transition pour 3 ou 2, pendant que 1 et 4 tiennent l'écartement derrière l'arc.",
+      "defense": "Les 5 défenseurs (D1 à D5) se réorganisent sur demi-terrain et communiquent sur l'écran en transition.",
+      "regard_du_coach": "Vérifie que l'équipe enchaîne fluide sans arrêter la balle ni attendre un coup de sifflet imaginaire pour annoncer un système."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui d'attaquer l'axe central tête haute jusqu'à la ligne des lancers francs pour fixer le premier défenseur avant de passer. Il ne doit jamais arrêter son dribble loin du cercle ni passer avant que le défenseur ne s'engage.",
+    "arriere": "Demande-lui de sprinter au ras de la touche droite jusqu'à l'aile, mains prêtes en cible, sans jamais dépasser la ligne de fond avant la passe. S'il est servi et qu'un défenseur sort sur lui, il renverse aussitôt vers l'opposé ou le suiveur.",
+    "ailier": "Demande-lui de tenir la largeur maximale côté opposé au ballon, prêt à couper fort au cercle ou à punir sur le renversement. Si le ballon part de l'autre côté, il reste disponible comme deuxième lame à l'aile ou au coin.",
+    "ailier_fort": "Demande-lui de lancer vite le premier passeur après rebond si le pivot est loin, puis de courir fort en deuxième vague vers le coin libre ou l'aile opposée. Il offre une cible de renversement et attaque le rebond offensif si le premier tir part.",
+    "pivot": "Demande-lui de sécuriser le rebond défensif et d'envoyer une passe de relance propre en moins de deux secondes, puis de sprinter dans l'axe en suiveur. Si la première vague est contenue, il arrive lancé pour finir ou poser un écran en transition."
+  },
+  "points_observation": [
+    "Les deux coureurs extérieurs restent à moins d'un mètre des lignes de touche jusqu'à la ligne à trois points.",
+    "Le porteur central fixe franchement le premier défenseur avant de lâcher la balle.",
+    "Aucun dribble n'est arrêté au-delà de la ligne à trois points face à un défenseur immobile.",
+    "Les passes en surnombre sont simples (poitrine ou à terre), sans passe acrobatique dans le trafic.",
+    "Le suiveur arrive en haut de la raquette au moment où l'aile est bloquée et enchaîne sans temps mort.",
+    "L'équipe convertit les situations de 2 contre 1 et 3 contre 2 par un double-pas ou un tir ouvert."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur passe le ballon dès la ligne médiane avant de fixer le défenseur.",
+      "cause": "Il craint la pression ou veut jouer trop vite sans lire le placement du défenseur.",
+      "correction_coach": "Trace une zone interdite de passe avant la ligne à trois points en exercice et demande-lui de toucher l'arc en dribble tant que le défenseur recule."
+    },
+    {
+      "erreur": "Les ailiers rentrent vers l'axe central pendant la remontée de balle.",
+      "cause": "Ils regardent le ballon et cherchent une passe courte en se rapprochant du porteur.",
+      "correction_coach": "Place des plots le long des touches à contourner obligatoirement avant de recevoir ou d'attaquer le cercle."
+    },
+    {
+      "erreur": "Le porteur saute ou arrête son dribble face à deux défenseurs regroupés.",
+      "cause": "Il baisse la tête sur le dribble et réagit trop tard au mur défensif dans la raquette.",
+      "correction_coach": "Fais-lui annoncer à voix haute le placement du défenseur haut avant de franchir les 6,75 m pour l'obliger à lever la tête."
+    },
+    {
+      "erreur": "L'attaque s'arrête complètement dès que le premier double-pas est bloqué.",
+      "cause": "Les joueurs de la deuxième vague trottinent loin derrière au lieu d'arriver en suiveurs.",
+      "correction_coach": "Exige que le suiveur passe la ligne médiane en moins de 4 secondes et déclenche une passe ou un écran en transition dès le blocage."
+    }
+  ],
+  "retenir": [
+    "En surnombre, le porteur attaque droit sur le défenseur pour le forcer à choisir.",
+    "Si le défenseur recule sous le cercle, le porteur va finir lui-même.",
+    "Les coureurs extérieurs gardent la largeur le long des touches jusqu'à hauteur des ailes.",
+    "Si la première vague est contenue, le suiveur enchaîne aussitôt sans casser le rythme."
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'un 2 contre 1 sur grand terrain, ton meneur passe à l'ailier dès la ligne médiane et le défenseur intercepte ou bloque le receveur. Quelle consigne donnes-tu en priorité ?",
+      "options": [
+        "Demander au meneur de dribbler jusqu'à la ligne à trois points pour fixer le défenseur avant de passer",
+        "Demander à l'ailier de courir au milieu devant le meneur pour recevoir plus près",
+        "Demander au meneur de faire une passe lobée par-dessus le défenseur dès la ligne médiane",
+        "Arrêter le jeu et installer un système à 5 joueurs à chaque fois"
+      ],
+      "bonne": 0,
+      "explication": "Une passe déclenchée trop tôt permet au défenseur isolé de glisser facilement sur le receveur. Le porteur doit attaquer l'axe pour l'obliger à s'engager avant de passer."
+    },
+    {
+      "question": "En 3 contre 2, les deux défenseurs s'empilent dans la raquette pour fermer le cercle et le porteur central arrive au haut de la raquette. Quelle réaction collective attends-tu ?",
+      "options": [
+        "Le porteur force un dribble entre les deux défenseurs pour obtenir une faute",
+        "Les deux ailiers coupent dans la raquette en même temps pour prendre le rebond",
+        "Le porteur passe à un ailier écarté derrière l'arc, qui attaque ou renverse immédiatement à l'opposé",
+        "Le porteur attend 5 secondes immobile que le pivot revienne poser un écran"
+      ],
+      "bonne": 2,
+      "explication": "Quand deux défenseurs ferment la raquette, les couloirs extérieurs sont libres : une passe rapide vers l'aile puis un renversement si le défenseur bas sort garantit un tir ouvert ou un double-pas."
+    },
+    {
+      "question": "La défense revient à temps pour stopper la première vague d'une contre-attaque à 5 contre 5. Quel rôle doit prendre le pivot suiveur ?",
+      "options": [
+        "Rester derrière la ligne médiane en sécurité",
+        "Arriver lancé au sommet pour recevoir le relais et enchaîner par un renversement ou un écran en transition",
+        "Se poster immobile dans la raquette pendant 5 secondes pour réclamer la balle",
+        "Demander un temps mort immédiat pour éviter de perdre la balle"
+      ],
+      "bonne": 1,
+      "explication": "Le suiveur (trailer) prolonge l'avantage de la contre-attaque sans pause, en offrant une cible de passe au sommet puis en créant un décalage sur une défense pas encore replacée."
+    }
+  ],
+  "indicateurs_match": [
+    "Part de surnombres (2c1 et 3c2) conclus par un tir ouvert ou près du cercle sans perte de balle.",
+    "Respect de l'écartement sur les deux touches lors des transitions rapides (aucun embouteillage dans l'axe).",
+    "Nombre de possessions où la deuxième vague (suiveur) relance le jeu en moins de 2 secondes quand la première vague est contenue."
+  ],
+  "duree_presentation_min": 10
+}

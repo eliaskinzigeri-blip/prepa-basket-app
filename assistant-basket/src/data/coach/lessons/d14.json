@@ -1,0 +1,136 @@
+{
+  "id": "d14",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "Relancer vite après un panier encaissé (remise rapide)",
+  "resume": "Tu apprends à ton équipe à déclencher immédiatement la transition après chaque panier encaissé grâce à une sortie rapide derrière la ligne de fond, des appuis mobiles et des receveurs face au jeu.",
+  "objectif_equipe": "Sur chaque panier encaissé, le joueur le plus proche sort le ballon en moins de 2 secondes en utilisant la ligne de fond, sert un extérieur démarqué loin des coins pièges, et l'équipe franchit la ligne médiane en moins de 8 secondes.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Beaucoup de jeunes équipes pensent que la contre-attaque démarre seulement après un rebond ou une interception. Dès que l'adversaire marque, elles baissent la tête, laissent rouler la balle et subissent une pression tout-terrain. Cette séance apprend à ton équipe à transformer chaque panier encaissé en opportunité de jeu rapide. En sortant le ballon sans attendre derrière la ligne de fond, tes joueurs attaquent des adversaires qui célèbrent encore ou se replient en marchant. Collectivement, l'équipe gagne deux secondes d'avance, casse le pressing avant qu'il ne s'installe et remonte le terrain en toute sécurité dans les huit secondes réglementaires. C'est une arme simple qui demande surtout de la réactivité."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place une organisation précise où chaque joueur connaît sa mission dès que le ballon traverse le filet. Le joueur le plus proche du panier, souvent le pivot ou l'ailier fort, attrape la balle sans la faire rebondir et sort derrière la ligne de fond. Rappelle la règle FIBA : après un panier marqué, le passeur dispose de cinq secondes et peut se déplacer latéralement le long de la ligne de fond pour ouvrir son angle de passe. Le meneur se montre côté ballon pour recevoir en courant ; s'il est pris de près, l'arrière décroche en démarquage en V loin des coins pendant que l'ailier et l'autre intérieur sprintent devant."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, chronomètre d'abord le temps entre le panier encaissé et la remise en jeu : s'il dépasse deux secondes sur une défense qui recule, tes intérieurs perdent de précieuses occasions. Observe ensuite l'angle et la sécurité des receveurs face à une pression tout-terrain : si un extérieur attend dos au jeu ou trop près du coin entre la ligne de touche et la ligne de fond, c'est un piège garanti. Vérifie enfin que le passeur utilise bien son droit de bouger derrière la ligne de fond, qu'il enchaîne en suiveur après la passe et que le ballon passe la ligne médiane en moins de huit secondes."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes que « le panier encaissé est déjà du passé : quand le filet bouge, notre attaque commence ». Donne au passeur une image claire : après un panier adverse, la ligne de fond est un rail sur lequel tu peux glisser à gauche ou à droite pour trouver une passe simple, jamais une passe aveugle. Aux extérieurs, dis fermement : « Fuyez les coins comme des pièges ! » Montre-leur qu'un démarquage en V vers l'axe face au ballon ouvre toujours un boulevard, et que recevoir face au panier adverse permet d'envoyer la passe vers l'avant avant même que l'adversaire soit replacé."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le ballon traverse le cercle ; 5 le saisit aussitôt et passe derrière la ligne de fond ; 1 se démarque côté ballon ; 2 s'écarte à l'opposé prêt à aider ou sprinter ; 3 et 4 sprintent dans les couloirs vers l'avant.",
+      "defense": "D4 et D5 viennent de marquer et reculent vers leur moitié de terrain ; D1 hésite entre presser 1 ou reculer ; D2 et D3 surveillent la profondeur.",
+      "regard_du_coach": "Vérifie que 5 ne laisse pas tomber le ballon au sol et que 1 est déjà disponible face à la ligne de fond en moins d'une seconde."
+    },
+    {
+      "temps": "2",
+      "attaque": "Si D1 bloque 1, 5 coulisse le long de la ligne de fond pendant que 2 fait un démarquage en V vers l'axe (loin du coin) pour recevoir ; 3 et 4 s'étirent le long des touches.",
+      "defense": "D1 conteste 1 ; D2 tente de fermer la passe vers 2 ; D3 et D4 reculent dans l'axe ; D5 reste près du cercle ou de la ligne médiane.",
+      "regard_du_coach": "Assure-toi que 5 bouge réellement ses appuis derrière la ligne de fond pour ouvrir l'angle et que 2 ne reçoit jamais coincé dans un angle mort."
+    },
+    {
+      "temps": "3",
+      "attaque": "2 (ou 1) attrape la passe courte face au terrain et lance la passe vers l'avant vers 3 ou 4 lancé, ou pousse dans le couloir central ; 5 rentre en jeu en sprintant dans l'axe en suiveur.",
+      "defense": "D1 et D2 essaient de contenir le porteur avant la ligne médiane ; D3, D4 et D5 ferment l'axe central en repli urgent.",
+      "regard_du_coach": "Observe que le receveur lève immédiatement les yeux devant lui et que le ballon franchit la ligne médiane bien avant la limite des 8 secondes."
+    },
+    {
+      "temps": "4",
+      "attaque": "L'équipe attaque en surnombre ou en transition rapide les 5 défenseurs pas encore replacés, avec 3 et 4 aux ailes/coins et 5 en suiveur.",
+      "defense": "D1 à D5 tentent de stopper la balle à la ligne à trois points et de communiquer les prises en charge.",
+      "regard_du_coach": "Vérifie que la remise rapide a permis de gagner un avantage net ou d'entrer proprement en attaque sans aucune panique."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui de se rendre immédiatement disponible côté ballon après un panier encaissé pour recevoir dans la course. S'il est bloqué par la pression, il libère vite l'espace vers l'avant pour laisser l'arrière recevoir dans l'axe.",
+    "arriere": "Demande-lui d'avoir deux réflexes : si le meneur est libre, il sprinte aussitôt dans son couloir latéral vers l'avant ; si le meneur est serré, il devient le deuxième receveur par un démarquage en V loin du coin.",
+    "ailier": "Demande-lui de sprinter dans le couloir latéral opposé pour menacer en profondeur et étirer la défense adverse. S'il est le joueur le plus proche du filet au moment du panier, c'est lui qui sort immédiatement la balle sans attendre le pivot.",
+    "ailier_fort": "Demande-lui d'être soit le premier passeur s'il est sous le panier, soit le coureur de profondeur côté ballon ou côté opposé selon l'organisation de l'équipe. Après la remise, il suit en deuxième vague pour soutenir la montée de balle.",
+    "pivot": "Demande-lui d'être le moteur numéro un de la remise rapide : dès que le filet bouge, il attrape le ballon, sort derrière la ligne de fond, utilise le déplacement latéral si besoin et sert proprement un extérieur avant de sprinter en suiveur."
+  },
+  "points_observation": [
+    "Le joueur le plus proche du cercle saisit le ballon immédiatement sans le laisser rebondir au sol.",
+    "La remise en jeu part en moins de 2 secondes sur une défense qui recule, et toujours sous les 5 secondes FIBA.",
+    "Le passeur se déplace latéralement le long de la ligne de fond si le premier receveur est contesté.",
+    "Aucun receveur ne s'arrête dans un coin piège près de la ligne de fond ou dos au terrain.",
+    "Les extérieurs effectuent un démarquage en V vers la balle et regardent vite vers l'avant dès la réception.",
+    "L'équipe traverse la ligne médiane en moins de 8 secondes en toute sécurité."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les joueurs laissent le ballon rouler ou rebondir après un panier encaissé.",
+      "cause": "Manque d'anticipation ou frustration après avoir encaissé un tir.",
+      "correction_coach": "À l'entraînement, chaque panier marqué doit être suivi d'une prise de balle en l'air ou au premier rebond sous peine de perdre la possession."
+    },
+    {
+      "erreur": "Le passeur reste immobile sous le panier face à un défenseur bras levés.",
+      "cause": "Il ignore qu'après un panier encaissé en FIBA il a le droit de marcher ou courir le long de la ligne de fond.",
+      "correction_coach": "Oblige le passeur à faire au moins deux grands pas latéraux derrière la ligne de fond avant de passer lors des exercices de sortie."
+    },
+    {
+      "erreur": "L'arrière ou le meneur reçoit la balle dans le coin, dos au terrain.",
+      "cause": "Il court vers la balle sans s'écarter des deux lignes qui forment un piège naturel.",
+      "correction_coach": "Pose des plots interdisant de recevoir à moins de 3 mètres des coins et travaille le démarquage en V vers l'axe central."
+    },
+    {
+      "erreur": "Le passeur tente une longue passe aveugle à travers tout le terrain qui finit interceptée.",
+      "cause": "Il confond jouer vite et se précipiter sans regarder le placement des défenseurs.",
+      "correction_coach": "Exige d'abord une passe courte et sûre au receveur face au jeu, qui utilisera ensuite sa vision vers l'avant."
+    }
+  ],
+  "retenir": [
+    "Un panier encaissé est une occasion immédiate de lancer une contre-attaque.",
+    "Le joueur le plus proche sort le ballon sans attendre derrière la ligne de fond.",
+    "Après un panier marqué, le passeur peut bouger librement le long de la ligne de fond pendant 5 secondes.",
+    "Recevoir loin des coins pièges, face au jeu, et traverser la médiane sous 8 secondes."
+  ],
+  "quiz": [
+    {
+      "question": "Après un panier encaissé en match FIBA, l'adversaire presse de près votre meneur près du panier. De quel avantage réglementaire dispose ton passeur derrière la ligne de fond ?",
+      "options": [
+        "Il a 10 secondes pour remettre la balle en jeu",
+        "Il doit rester immobile exactement à l'endroit où la balle est sortie",
+        "Il peut se déplacer librement le long de la ligne de fond pendant 5 secondes pour ouvrir un angle",
+        "Il peut rentrer en dribblant sur le terrain s'il ne trouve personne"
+      ],
+      "bonne": 2,
+      "explication": "Après un panier encaissé, la règle FIBA autorise le passeur à se déplacer latéralement le long de toute la ligne de fond durant les 5 secondes de remise, contrairement à une remise après sortie de balle normale."
+    },
+    {
+      "question": "Ton équipe encaisse un panier et ton arrière court recevoir la remise tout près de la jonction ligne de fond / ligne de touche, dos au terrain. Pourquoi dois-tu corriger cela ?",
+      "options": [
+        "Parce que c'est interdit par le règlement FFBB",
+        "Parce qu'il s'enferme volontairement dans un coin piège où deux défenseurs peuvent le bloquer facilement",
+        "Parce que le pivot doit toujours dribbler lui-même depuis la ligne de fond",
+        "Parce qu'il doit rester au niveau du rond central"
+      ],
+      "bonne": 1,
+      "explication": "Les coins sont des zones pièges idéales pour les trappes défensives (deux lignes agissent comme des défenseurs supplémentaires). Le receveur doit se démarquer en V loin des coins et face au terrain."
+    },
+    {
+      "question": "Ton pivot sort la balle en une seconde et trouve le meneur démarqué, mais l'arrière reste planté à deux mètres du meneur au lieu de sprinter devant. Quel conseil donnes-tu à l'arrière ?",
+      "options": [
+        "De rester toujours à deux mètres du meneur pour faire une passe en arrière",
+        "De sortir lui aussi derrière la ligne de fond",
+        "Dès que le meneur est servi, de sprinter dans son couloir latéral vers l'avant pour étirer la défense",
+        "De marcher jusqu'à la ligne médiane pour garder de l'énergie"
+      ],
+      "bonne": 2,
+      "explication": "Lorsque le premier receveur est déjà libre, l'autre extérieur devient immédiatement une menace en profondeur dans son couloir pour attaquer la défense avant son repli."
+    }
+  ],
+  "indicateurs_match": [
+    "Délai moyen entre le panier encaissé et la remise en jeu (< 2 secondes quand l'adversaire recule).",
+    "Nombre de ballons perdus sur remise en jeu après panier encaissé ou violation des 5 s / 8 s.",
+    "Nombre de paniers rapides ou surnombres créés directement après une remise rapide."
+  ],
+  "duree_presentation_min": 10
+}

@@ -1,0 +1,121 @@
+{
+  "id": "i05",
+  "level": "intermediaire",
+  "theme": "Écrans sur le porteur",
+  "title": "Le switch : exploiter le mismatch sans figer le jeu collectif",
+  "resume": "Tu apprends à ton équipe à reconnaître un changement défensif, à cibler le bon duel et à punir le déséquilibre sans que les quatre autres joueurs restent immobiles.",
+  "objectif_equipe": "À la fin de la séance, après un switch, l'équipe identifie le mismatch en moins d'une seconde, l'exploite en moins de huit secondes et ressort vers un tireur libre dès qu'une aide arrive, sur 7 actions sur 10.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Beaucoup d'équipes répondent aux écrans par un changement défensif (switch) : les deux défenseurs échangent leurs attaquants pour supprimer tout retard. En apparence, l'écran n'a rien donné. En réalité, le changement crée souvent un mismatch : ton porteur se retrouve face à un intérieur lent au large, ou ton grand est défendu par un extérieur plus petit près du cercle. L'objectif collectif est d'exploiter l'un de ces deux avantages avant que la défense ne puisse rééchanger. Attention au piège : si les quatre autres joueurs s'arrêtent pour regarder le duel, l'aide se referme. Le mismatch ne marche que si les autres restent actifs et écartés."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain. La défense doit changer sur tous les écrans. Pose un écran sur le porteur avec le 1 et le 5. Après le switch, l'attaque a deux options : donner la balle au grand qui scelle le petit défenseur près du cercle, ou isoler le porteur face au grand sorti en périphérie. Les trois autres attaquants restent écartés aux coins et à l'aile. Demande ensuite au meneur de choisir le poseur qui sera défendu par le maillon faible adverse : c'est la chasse au mismatch. Impose une limite de huit secondes pour exploiter l'avantage, puis fais tourner les rôles toutes les quatre actions."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord la réaction immédiate après le switch : le porteur regarde-t-il la raquette en une demi-seconde pour voir si le grand scelle ? Le poseur plonge-t-il vite en montrant une main cible loin du petit défenseur ? Contre un grand au large, le porteur utilise-t-il un changement de rythme, une hésitation, un pas arrière, au lieu de foncer sur son envergure ? Observe les écarteurs : bougent-ils pour garder leur défenseur loin du duel, ou se rapprochent-ils ? Enfin, surveille la ressortie : dès qu'un deuxième défenseur quitte son joueur, la passe vers le tireur libre part-elle immédiatement ? Compte les secondes perdues à dribbler sur place."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique qu'un switch n'est pas une défaite de l'attaque, c'est une occasion. Donne la règle en trois temps : « je regarde dedans, je choisis le duel, je bouge les autres. » Utilise l'image d'une balance : le switch penche le jeu d'un côté, il faut vite en profiter avant que la défense ne la rééquilibre. Pour les non-porteurs, insiste : « pendant un duel, je ne regarde pas, je reste écarté ou je coupe. » Rappelle le chronomètre : pas dix secondes de dribbles sur place. Fais une démonstration avec un grand et un petit visibles, puis demande aux joueurs de nommer le mismatch avant l'action. Termine chaque passage par : « qui était libre ? »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 1 porte en haut, le 5 vient poser l'écran. Les 2, 3 et 4 sont écartés dans les coins et sur l'aile.",
+      "defense": "D1 est sur le porteur, D5 sur le poseur, D2, D3 et D4 restent près de leurs joueurs.",
+      "regard_du_coach": "Tu vois si la défense annonce le switch et quelle taille ont les joueurs concernés."
+    },
+    {
+      "temps": "2",
+      "attaque": "Le 1 joue l'écran, le 5 plonge vers le cercle ou scelle le petit défenseur. Les autres restent écartés.",
+      "defense": "D1 et D5 échangent leurs attaquants. D5 sort sur le 1, D1 se retrouve sur le 5.",
+      "regard_du_coach": "Tu vois le mismatch : qui est le grand sorti, qui est le petit près du cercle."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le 1 sert le 5 qui scelle D1, ou attaque D5 en un contre un avec un pas arrière ou un changement de rythme.",
+      "defense": "D1 est scellé dans le dos du 5 ou D5 essaie de suivre le 1 au large. Une aide peut venir.",
+      "regard_du_coach": "Tu vois si le duel est exploité tout de suite ou si le jeu se fige."
+    },
+    {
+      "temps": "4",
+      "attaque": "Si une aide arrive, le porteur ressort vers l'écarteur libre qui tire ou attaque la reprise.",
+      "defense": "Le défenseur qui aide retourne vers son joueur, les autres tournent pour fermer.",
+      "regard_du_coach": "Tu vois la vitesse de la ressortie et la préparation de l'écarteur."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui d'orchestrer la chasse au mismatch en appelant l'écran du joueur défendu par le maillon faible, puis d'attaquer vite l'avantage sans perdre dix secondes.",
+    "arriere": "Demande-lui de regarder d'abord le poseur après le switch, puis d'attaquer le grand avec un pas arrière ou un changement de rythme, en gardant les autres écartés.",
+    "ailier": "Demande-lui de tenir son écartement pour empêcher son défenseur d'aider, ou de sceller un petit défenseur près du poste bas si le switch lui donne un mismatch.",
+    "ailier_fort": "Demande-lui de rester écarté et de préparer son tir dès que l'aide arrive, ou de plonger vers le cercle si son défenseur a quitté la raquette.",
+    "pivot": "Demande-lui de plonger vers la raquette après le switch, de sceller le petit défenseur sur ses hanches et de montrer une main cible loin de lui."
+  },
+  "points_observation": [
+    "Le porteur regarde la raquette dans la demi-seconde qui suit le switch.",
+    "Le grand scelle le petit défenseur et montre une main cible.",
+    "Contre un grand au large, le porteur varie le rythme (hésitation, pas arrière).",
+    "Les trois autres attaquants restent écartés pendant le duel.",
+    "La ressortie vers le tireur libre part dès qu'une aide quitte son joueur.",
+    "L'avantage est exploité en moins de huit secondes."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les non-porteurs s'arrêtent pour regarder le duel.",
+      "cause": "Ils pensent que leur rôle est terminé une fois l'écran posé.",
+      "correction_coach": "Applique la règle « je ne regarde pas, je reste écarté ou je coupe » et arrête l'action quand quelqu'un se fige."
+    },
+    {
+      "erreur": "Le porteur fonce sur le grand sans changer de rythme.",
+      "cause": "Il veut attaquer vite et oublie l'envergure de l'adversaire.",
+      "correction_coach": "Impose une hésitation ou un pas arrière avant d'attaquer."
+    },
+    {
+      "erreur": "Le poseur ne scelle pas le petit défenseur.",
+      "cause": "Il plonge sans placer ses hanches ni sa main cible.",
+      "correction_coach": "Fais répéter l'ancrage en analytique : base large, main loin du défenseur."
+    },
+    {
+      "erreur": "Le jeu s'éternise après le switch.",
+      "cause": "L'équipe joue sur place, sans plan.",
+      "correction_coach": "Impose huit secondes pour exploiter l'avantage, puis ressortie obligatoire."
+    }
+  ],
+  "retenir": [
+    "Switch : regarde d'abord dedans, choisis le duel.",
+    "Le grand scelle le petit, l'extérieur varie le rythme contre le grand.",
+    "Les autres restent écartés, ils ne regardent pas.",
+    "Dès qu'une aide arrive, ressors vers le tireur libre."
+  ],
+  "quiz": [
+    {
+      "question": "Après un switch, ton pivot scelle un petit défenseur près du cercle. Que fait le porteur ?",
+      "options": ["Il sert le pivot immédiatement", "Il dribble sur place", "Il tire de loin", "Il passe à l'aile faible"],
+      "bonne": 0,
+      "explication": "Le mismatch est exploité tout de suite, avant que la défense ne rééchange."
+    },
+    {
+      "question": "Ton porteur est face à un grand qui recule. Que lui demandes-tu ?",
+      "options": ["Un changement de rythme ou un pas arrière pour tirer", "Foncer droit sur lui", "Ne rien faire", "Passer à quelqu'un d'autre"],
+      "bonne": 0,
+      "explication": "Le grand protège son premier pas : un changement de rythme ou un pas arrière le prend à contre-pied."
+    },
+    {
+      "question": "Pendant l'isolation, un deuxième défenseur quitte son joueur. Quelle consigne ?",
+      "options": ["Ressortir immédiatement vers le tireur libre", "Forcer le duel", "Arrêter de bouger", "Dribbler en arrière"],
+      "bonne": 0,
+      "explication": "Quand une aide quitte son joueur, il y a un tireur libre : la ressortie rapide punit."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de switchs exploités en moins de huit secondes.",
+    "Nombre de ressorties vers un tireur libre après aide défensive.",
+    "Nombre de possessions où les non-porteurs restent figés pendant l'isolation."
+  ],
+  "duree_presentation_min": 10
+}

@@ -1,0 +1,80 @@
+# APK Android « Assistant basket » (app coach). Indépendant de Prépa Basket : ne touche ni au site, ni à l'IPA, ni aux autres APK.
+# Lancement : à la main (Actions → « APK Android (Assistant basket) » → Run workflow) ou par un push touchant assistant-basket/ sur la branche de travail.
+name: APK Android (Assistant basket)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/sleepy-sagan-vnf099]
+    paths: [assistant-basket/**, .github/workflows/assistant-basket-apk.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: assistant-basket
+    env:
+      APP_VERSION: 1.0.${{ github.run_number }}
+      APP_BUILD: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: assistant-basket/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Dépendances
+        run: npm ci
+
+      - name: Tests
+        run: npm test
+
+      - name: Compilation de l'app web
+        run: npm run build
+
+      - name: Projet Android (Capacitor)
+        run: |
+          npx cap add android
+          npx cap sync android
+
+      - name: Version Android
+        run: |
+          GRADLE=android/app/build.gradle
+          sed -i "s/versionCode [0-9]*/versionCode $APP_BUILD/; s/versionName \"[^\"]*\"/versionName \"$APP_VERSION\"/" "$GRADLE"
+          grep -n "versionCode\|versionName" "$GRADLE"
+          grep -q "android.permission.INTERNET" android/app/src/main/AndroidManifest.xml || { echo "Autorisation INTERNET manquante"; exit 1; }
+
+      - name: Compilation de l'APK (signé avec la clé de debug, installable directement)
+        working-directory: assistant-basket/android
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Paquet APK
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk AssistantBasket.apk
+          ls -lh AssistantBasket.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AssistantBasket-apk
+          path: assistant-basket/AssistantBasket.apk
+          retention-days: 30
+
+      - name: Version GitHub (préversion, pas « latest »)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "assistant-basket-$APP_VERSION" AssistantBasket.apk --title "Assistant basket $APP_VERSION" \
+            --notes "APK Android de l'assistant des coachs. Autorise l'installation d'apps inconnues sur le téléphone, puis ouvre le fichier." \
+            --prerelease --latest=false

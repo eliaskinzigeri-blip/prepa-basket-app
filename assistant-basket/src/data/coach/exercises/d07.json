@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d07-e1",
+    "lesson_id": "d07",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Sortie défensive guidée : loin, pied gauche ou pied droit",
+    "resume": "Chaque receveur s'arrête fléchi avant la passe et lit en une demi-seconde si le défenseur reste court ou avance un pied haut.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place deux files de passeurs au sommet et deux files de receveurs sur les ailes derrière la ligne à trois points, avec un plot 2 mètres devant chaque aile. Un défenseur par aile se tient au coude de la raquette. Dès que la passe part vers l'aile, le défenseur court vers le receveur en choisissant d'un geste : s'arrêter au plot, ou coller pied gauche ou pied droit avancé. Après l'action, l'attaquant devient défenseur, le défenseur passe en file de passeurs et le passeur devient receveur.",
+    "deroulement": [
+      {"etape": "Échauffement des appuis", "duree_min": 2, "description": "Sans ballon, les receveurs préparent leur position basse avant un signal sonore et annoncent « prêt ! »."},
+      {"etape": "Sorties lentes annoncées", "duree_min": 3, "description": "Le défenseur avance à mi-vitesse et bloque une posture claire (court au plot, ou pied haut marqué) pendant que le receveur déclenche tir ou premier pas."},
+      {"etape": "Sorties à vitesse réelle", "duree_min": 3, "description": "Le défenseur court vite dès le départ de la passe. Le receveur agit en moins d'une demi-seconde, tir ou débordement en deux dribbles maximum."}
+    ],
+    "consignes_coach": [
+      "Fléchis pendant que la balle est en l'air, pas après l'avoir attrapée.",
+      "Défenseur au plot : tire tout de suite sans poser de dribble.",
+      "Pied haut marqué : attaque en ligne droite du côté de ce pied avancé.",
+      "Annonce à voix haute « loin ! » ou « pied haut ! » dès la réception."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "8 receveurs sur 10 sont déjà fléchis et orientés vers le panier avant le contact du ballon.",
+      "Moins d'une demi-seconde d'hésitation avant le tir ou le premier pas.",
+      "Sur sortie avec pied haut, 7 départs sur 10 attaquent bien le côté du pied avancé."
+    ],
+    "erreurs_frequentes": [
+      "Attendre le ballon jambes tendues puis fléchir trop tard.",
+      "Dribbler sur place alors que le défenseur s'est arrêté au plot.",
+      "Contourner largement le défenseur au lieu d'attaquer son pied haut en ligne droite."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille sur une seule aile avec un passeur fixe et une rotation à trois joueurs.",
+      "plus_de_joueurs": "Ajoute deux ateliers supplémentaires dans les deux coins avec passes depuis les ailes."
+    },
+    "variante_plus_facile": "Le défenseur reste déjà positionné à l'avance au plot ou avec un pied haut immobile.",
+    "variante_plus_difficile": "Le défenseur peut feinter une sortie incontrôlée ou changer de pied au dernier moment.",
+    "progression": "L'exercice suivant passe en 1c1 réel avec opposition active et système de points."
+  },
+  {
+    "id": "d07-e2",
+    "lesson_id": "d07",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Duel à la carte : 1c1 sur sortie défensive cachée",
+    "resume": "Le défenseur applique une consigne visuelle secrète donnée par le coach et l'attaquant doit trouver la bonne réponse en duel.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux ateliers simultanés sur l'aile droite et le coin droit, puis côté gauche à mi-séance. À chaque atelier, un passeur fixe au sommet, un attaquant derrière l'arc et un défenseur dans la raquette. Tu tiens deux cônes de couleur derrière le panier : jaune pour sortie courte, rouge pour sortie rapide pied haut ou hors contrôle. Seul le défenseur te voit avant la passe et applique la consigne. L'attaquant lit et joue en deux dribbles maximum. Rotation : attaque, défense, file.",
+    "deroulement": [
+      {"etape": "Mise en route et repères", "duree_min": 2, "description": "Explique les deux codes couleur aux défenseurs et montre un exemple de tir direct et un de débordement sur pied haut."},
+      {"etape": "Manche côté droit", "duree_min": 4, "description": "Chaque joueur passe trois fois en attaque sur l'aile droite et dans le coin droit."},
+      {"etape": "Manche côté gauche", "duree_min": 4, "description": "Inverse les ateliers à gauche pour travailler les deux mains et les deux angles de passe."}
+    ],
+    "consignes_coach": [
+      "Lis ses pieds pendant que la passe voyage : ne regarde pas la balle arriver.",
+      "Si le défenseur passe à côté hors de contrôle, feinte puis attaque l'axe.",
+      "Deux dribbles maximum : gagne ton duel vite en ligne droite.",
+      "Défenseurs : sprintez fort sur les sorties rouges pour rendre la lecture réaliste."
+    ],
+    "regles_et_score": "Chaque attaquant joue 6 duels. 2 points pour une bonne décision prise en moins d'une demi-seconde avec panier marqué, 1 point pour une bonne lecture sans panier, 0 point en cas d'hésitation de plus d'une seconde ou de dribble inutile sur sortie courte. Le défenseur marque 1 point s'il oblige l'attaquant à s'arrêter sans tirer ni pénétrer. Le meilleur score après 6 passages gagne.",
+    "criteres_reussite": [
+      "Au moins 4 lectures sur 6 adaptées à la couleur sans temps d'arrêt.",
+      "Tous les tirs sur sortie courte sont pris sans poser de dribble.",
+      "Les débordements se concluent en deux dribbles maximum."
+    ],
+    "erreurs_frequentes": [
+      "Poser un dribble réflexe avant de regarder où s'arrête le défenseur.",
+      "Attaquer le côté fermé au lieu du pied avancé.",
+      "Tirer en déséquilibre quand le défenseur arrive déjà bras levés."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Garde un seul atelier sur l'aile avec un passeur fixe qui tourne toutes les trois actions.",
+      "plus_de_joueurs": "Place quatre ateliers sur tout le gymnase (deux paniers) avec un capitaine par panier qui montre les couleurs."
+    },
+    "variante_plus_facile": "Limite le défenseur à deux pas vers l'attaquant sur le cône rouge, sans contestation du tir.",
+    "variante_plus_difficile": "Supprime les cônes : le défenseur choisit librement son type de sortie et peut contester jusqu'au cercle.",
+    "progression": "L'exercice suivant ajoute un coéquipier sans ballon et un deuxième défenseur pour intégrer la passe sur aide."
+  },
+  {
+    "id": "d07-e3",
+    "lesson_id": "d07",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c2 côté fort : lire la sortie puis lire l'aide",
+    "resume": "Après une passe sur l'aile, le receveur lit son défenseur puis décide entre finir au cercle ou servir le coin si le deuxième défenseur aide.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Forme des groupes de cinq : trois attaquants placés au sommet, sur l'aile droite et dans le coin droit, face à deux défenseurs dans la raquette. Le reste du groupe attend en file derrière la ligne médiane. Le sommet passe sur l'aile et déclenche la sortie défensive du premier défenseur, pendant que le deuxième protège le coin et la raquette. L'ailier lit la sortie : tir, attaque du pied haut ou passe au coin si le deuxième aide. Rotation de tout le bloc toutes les deux actions.",
+    "deroulement": [
+      {"etape": "Mise en place et démonstration", "duree_min": 2, "description": "Montre les trois réponses attendues sur le côté fort et la place du joueur dans le coin."},
+      {"etape": "Aides guidées", "duree_min": 5, "description": "Tu fais signe au deuxième défenseur soit de rester dans le coin, soit de fermer la raquette lorsque l'aile pénètre."},
+      {"etape": "Aides libres et renversement", "duree_min": 5, "description": "Les deux défenseurs communiquent librement. Si le coin reçoit, il doit à son tour lire la reprise du défenseur en moins d'une demi-seconde."}
+    ],
+    "consignes_coach": [
+      "Sur l'aile : lis d'abord ton défenseur, puis lève les yeux vers la raquette.",
+      "Coin droit : reste collé à ton coin, ne monte pas vers le porteur qui pénètre.",
+      "Si le deuxième défenseur sort devant toi, passe tout de suite avant de sauter.",
+      "Sommet : replace-toi en sécurité derrière la balle pour offrir un soutien."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Dans 7 actions sur 10, l'ailier choisit la bonne option (tir, débordement ou passe) sans hésiter.",
+      "Le joueur dans le coin conserve son écartement et reçoit prêt à tirer en équilibre.",
+      "Aucune passe perdue en sautant devant l'aide défensive."
+    ],
+    "erreurs_frequentes": [
+      "Regarder ses pieds en attaquant le pied haut et ne pas voir l'aide qui arrive du coin.",
+      "Le joueur du coin coupe vers le cercle au mauvais moment et attire son défenseur sur le porteur.",
+      "Le receveur dans le coin hésite au lieu de tirer si la défense est en retard."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à cinq en continu avec changement attaque-défense toutes les trois possessions.",
+      "plus_de_joueurs": "Fais deux ateliers de 3c2 sur deux paniers, ou alterne côté droit et côté gauche avec deux groupes."
+    },
+    "variante_plus_facile": "Le défenseur du coin ne peut pas quitter son joueur avant que l'ailier n'ait posé son deuxième dribble.",
+    "variante_plus_difficile": "Ajoute un troisième défenseur au sommet pour couper la passe de retour et forcer une passe rapide dans le coin.",
+    "progression": "L'exercice suivant passe à égalité numérique en 3c3 avec des contraintes de distance pour multiplier les sorties défensives."
+  },
+  {
+    "id": "d07-e4",
+    "lesson_id": "d07",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3c3 pied dans la peinture : la demi-seconde décisive",
+    "resume": "En 3c3, chaque attaque démarre avec les défenseurs groupés dans la raquette pour enchaîner sorties défensives et lectures rapides.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 3c3 avec une troisième équipe de trois en attente au milieu de terrain. Les attaquants démarrent au sommet, sur une aile et dans le coin opposé. Les trois défenseurs commencent avec un pied dans la raquette. Au signal « Passe ! », le sommet renverse la balle sur l'aile pour provoquer une sortie défensive réelle. L'équipe joue deux possessions en attaque puis laisse sa place selon la rotation : défense passe en attaque, attaque sort. Tu chronomètres la demi-seconde au bord du terrain.",
+    "deroulement": [
+      {"etape": "Rappel des consignes", "duree_min": 2, "description": "Rappelle le principe : préparer les appuis avant la passe, décider en moins d'une demi-seconde, garder l'écartement."},
+      {"etape": "Manche 1 (12 secondes par possession)", "duree_min": 5, "description": "Les équipes enchaînent les duels à 3c3. Tu annonces « trop long ! » si un receveur fige la balle."},
+      {"etape": "Manche 2 (avec renversement obligatoire)", "duree_min": 5, "description": "Si le premier receveur passe, le suivant doit à son tour lire sa sortie défensive pour conclure ou ressortir."}
+    ],
+    "consignes_coach": [
+      "Appuis fléchis dès que la passe quitte les mains du sommet.",
+      "Tir ouvert en équilibre : n'attends pas que le bras adverse arrive dans tes yeux.",
+      "S'il arrive en sprint, attaque son pied avancé dès le premier appui.",
+      "Défenseurs : freinez à petits pas sur la sortie pour ne pas offrir un passage gratuit."
+    ],
+    "regles_et_score": "Possession de 12 secondes maximum. Panier marqué sur tir en réception ouvert ou après attaque directe du pied haut en moins d'une demi-seconde : 3 points (4 points si tir derrière l'arc). Panier après hésitation de plus d'une seconde : 1 point seulement. Dribble posé avant de regarder alors que le défenseur est à plus de deux mètres : -1 point. Première équipe à 15 points gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des réceptions déclenchent une action dans la demi-seconde.",
+      "Moins de 2 dribbles réflexes pénalisés par manche.",
+      "Les trois attaquants conservent au moins 4 mètres d'écartement."
+    ],
+    "erreurs_frequentes": [
+      "L'attaquant reçoit debout et perd son avantage pendant qu'il se baisse.",
+      "Les deux joueurs sans ballon restent passifs au lieu d'offrir un angle de passe.",
+      "Les défenseurs sautent sur la première feinte de tir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 avec un passeur neutre fixe au sommet et des rotations toutes les deux actions.",
+      "plus_de_joueurs": "Fais deux terrains de 3c3 en parallèle sur les deux moitiés du gymnase."
+    },
+    "variante_plus_facile": "Les défenseurs commencent avec les deux pieds dans la raquette pour allonger encore leur course de sortie.",
+    "variante_plus_difficile": "Réduis la possession à 10 secondes et n'accorde aucun point si le joueur pose plus de deux dribbles.",
+    "progression": "L'exercice suivant élargit l'espace à 4c4 pour lire simultanément plusieurs aides et plusieurs sorties."
+  },
+  {
+    "id": "d07-e5",
+    "lesson_id": "d07",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 : pénétration obligatoire vers l'aide, punition sur sortie",
+    "resume": "En 4c4, chaque pénétration force la défense à fermer la peinture afin de provoquer et d'exploiter des sorties défensives en chaîne.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 (sommet, deux ailes, un coin), avec une équipe de quatre en attente derrière la ligne médiane. Les équipes jouent en individuel, mais dès qu'un joueur pénètre dans la raquette, les défenseurs doivent resserrer au moins un pied dans la peinture. Cela crée de vraies sorties défensives lors des passes ressorties. À chaque arrêt de jeu ou panier, les gagnants restent en attaque au maximum deux possessions avant de passer en défense. Un joueur en attente note les tirs ouverts et les attaques du pied haut.",
+    "deroulement": [
+      {"etape": "Mise en place des repères", "duree_min": 2, "description": "Rappelle le placement à 4 extérieurs et la consigne de resserrement défensif dans la peinture."},
+      {"etape": "Série 1 : une passe ressortie minimum", "duree_min": 5, "description": "Le premier porteur pénètre pour attirer l'aide ; le receveur extérieur lit la sortie défensive pour tirer ou réattaquer."},
+      {"etape": "Pause correction collective", "duree_min": 2, "description": "Tu corriges un point précis observé : appuis prêts, attaque du pied haut ou écartement des coins."},
+      {"etape": "Série 2 : jeu libre à 14 secondes", "duree_min": 5, "description": "Toutes les options sont ouvertes, en conservant le bonus sur les bonnes lectures de sortie défensive."}
+    ],
+    "consignes_coach": [
+      "Sans ballon : soyez déjà fléchis et orientés face au cercle avant que la passe ressortie parte.",
+      "Si le défenseur sort en sprint, attaque son pied avancé tout de suite vers le panier.",
+      "S'il freine court, tire en équilibre sans baisser la balle.",
+      "Enchaînez deux avantages de suite : pénétration, passe, puis nouvelle lecture !"
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus de +1 point si le panier est inscrit soit directement en réception sur une sortie courte, soit après un débordement du pied haut en moins de deux dribbles à la suite d'une passe ressortie. Malus de -1 point si un joueur reçoit démarqué à plus de deux mètres et pose un dribble inutile. Première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Au moins 3 paniers bonifiés par manche grâce à la lecture immédiate de la sortie.",
+      "Moins de 2 malus pour dribble inutile par équipe.",
+      "Les quatre joueurs sans ballon gardent une largeur constante derrière l'arc."
+    ],
+    "erreurs_frequentes": [
+      "Rester statique jambes tendues pendant la pénétration du partenaire et subir la sortie défensive.",
+      "Oublier la lecture sur la deuxième passe et forcer un tir contesté.",
+      "S'agglutiner dans l'axe après une passe ressortie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Passe en 3c3 avec les mêmes bonus et un défenseur qui aide systématiquement sur la pénétration.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre, ou joue en 5c5 avec un cinquième joueur dans le deuxième coin."
+    },
+    "variante_plus_facile": "Limite à 3 défenseurs contre 4 attaquants pour rendre les sorties défensives plus longues et plus faciles à lire.",
+    "variante_plus_difficile": "Impose deux passes après la première pénétration avant d'avoir le droit de tirer.",
+    "progression": "Le dernier exercice place cette lecture dans un match à thème 5c5 complet avec arbitrage et tableau de score."
+  },
+  {
+    "id": "d07-e6",
+    "lesson_id": "d07",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : la demi-seconde gagnante",
+    "resume": "Match 5c5 où l'équipe est récompensée chaque fois qu'elle punit une sortie défensive par un tir en rythme ou une attaque du pied haut.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec deux équipes en chasubles de couleurs distinctes et jusqu'à cinq remplaçants sur le banc qui entrent toutes les deux minutes. Avant chaque attaque, les cinq défenseurs doivent toucher la raquette d'un pied pendant la première passe entre le sommet et l'aile, afin de lancer le jeu sur une vraie sortie défensive. Un joueur remplaçant tient le rôle de marqueur du thème à côté de toi et note les points bonus et les hésitations. Les manches durent 5 minutes avec bilan collectif.",
+    "deroulement": [
+      {"etape": "Briefing du thème et du barème", "duree_min": 3, "description": "Explique le départ de chaque possession, les critères de lecture et la façon dont le marqueur compte les points."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Match de 5 minutes avec décompte en direct des bonus et malus annoncés à voix haute."},
+      {"etape": "Mise au point coach", "duree_min": 2, "description": "Donne une consigne collective courte à chaque équipe sur les appuis, l'espacement ou l'attaque du pied haut."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Nouvelle manche de 5 minutes en conservant les repères et en encourageant la prise d'initiative sans hésiter."},
+      {"etape": "Bilan et retours", "duree_min": 3, "description": "Commente le total des points bonus et demande aux joueurs ce qui a fait la différence."}
+    ],
+    "consignes_coach": [
+      "Appuis fléchis avant la passe : préparez-vous pendant que la balle voyage.",
+      "Défenseur court : tir en confiance ! Défenseur lancé : attaque son pied haut !",
+      "Si l'aide arrive sur ta pénétration, ressortie immédiate vers le coin ou l'aile opposée.",
+      "Défenseurs : parlez fort, freinez à petits pas et gardez vos bras hauts sans sauter."
+    ],
+    "regles_et_score": "Deux manches de 5 minutes, possessions de 16 secondes. Panier à 2 points : 2 points ; derrière l'arc : 3 points. Bonus thème : +1 point pour un tir ouvert déclenché en moins d'une demi-seconde sans dribble après une passe, +1 point pour un panier ou une passe décisive obtenue après attaque directe du pied haut sur une sortie défensive. Malus : -1 point si un joueur reçoit seul et laisse le défenseur revenir sans agir. L'équipe au score cumulé le plus élevé gagne.",
+    "criteres_reussite": [
+      "Au moins 4 actions bonifiées par équipe sur l'ensemble du match.",
+      "Moins de 3 hésitations pénalisées par manche.",
+      "Au moins 60 % des sorties défensives sont suivies d'une réponse adaptée."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs oublient la lecture rapide quand le score se resserre.",
+      "Les non-porteurs oublient de s'écarter et ferment les couloirs de débordement.",
+      "Des tirs contestés sont pris alors qu'un partenaire est libre sur l'aide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les mêmes règles et un marqueur au bord du terrain.",
+      "plus_de_joueurs": "Organise trois équipes de cinq : deux équipes jouent la manche pendant que la troisième arbitre, note les bonus et assure la relève."
+    },
+    "variante_plus_facile": "Retire le malus d'hésitation et double la valeur des bonus sur les tirs en réception.",
+    "variante_plus_difficile": "Supprime l'obligation pour la défense de toucher la raquette au départ : les attaques doivent créer elles-mêmes les sorties par pénétrations et renversements.",
+    "progression": "Ce match valide la lecture individuelle en situation collective et prépare la leçon suivante sur la pénétration-ressortie (drive and kick)."
+  }
+]

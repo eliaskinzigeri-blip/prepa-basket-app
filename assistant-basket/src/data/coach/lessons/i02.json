@@ -1,0 +1,121 @@
+{
+  "id": "i02",
+  "level": "intermediaire",
+  "theme": "Écrans sur le porteur",
+  "title": "Snake dribble et rejet : répondre quand la défense connaît l'écran",
+  "resume": "Tu apprends à ton équipe deux réponses collectives à une défense qui anticipe l'écran : le rejet (refuser l'écran) et le snake dribble (verrouiller le défenseur dans le dos). Les quatre autres joueurs adaptent leur placement à chaque réponse.",
+  "objectif_equipe": "À la fin de la séance, le porteur choisit rejet ou snake dribble selon la lecture de son défenseur sur 7 actions sur 10, et les autres attaquants se replacent pour offrir une passe sur le côté où le jeu bascule.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Quand les défenses connaissent ton pick and roll, elles cherchent à casser le rythme de deux façons : le défenseur du porteur monte sur l'épaule haute pour refuser l'axe, ou il s'accroche par-dessus pendant que son grand recule dans la raquette. Ton équipe possède deux réponses. Le rejet : le porteur refuse l'écran et attaque le couloir libre. Le snake dribble : après l'écran, il croise devant son défenseur pour le garder dans son dos et reprendre l'axe central. Ces réponses ne concernent pas que deux joueurs : les trois autres attaquants doivent se déplacer pour ouvrir l'angle de passe sur le nouveau côté du jeu et empêcher l'aide de se refermer."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain avec un pick and roll sur l'aile : le 2 porteur, le 5 poseur, le 1 en haut, le 3 dans le coin opposé et le 4 sur l'aile faible. Demande d'abord à D2 de refuser l'axe en montant sur l'épaule haute : le 2 doit rejeter. Ensuite demande à D2 de passer par-dessus et à D5 de reculer : le 2 doit faire un snake dribble vers la ligne des lancers francs. Après quelques répétitions, laisse la défense choisir. Impose une consigne simple aux non-porteurs : chaque changement de direction du ballon déclenche un déplacement. Fais tourner les postes tous les quatre passages pour que chacun vive porteur, poseur et écarteur."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde les épaules et les hanches du défenseur du porteur avant le contact : s'il monte haut, le rejet doit partir tout de suite. Observe ensuite la profondeur du grand défenseur après l'écran : s'il recule, le snake dribble ouvre un deux contre un face à l'intérieur. Vérifie que le croisement se fait près du défenseur, sans lui laisser le temps de repasser devant. Regarde aussi le replacement des autres attaquants : le 1 a-t-il glissé vers l'aile opposée, le 3 est-il remonté en renversement ? Enfin, surveille la sortie du rejet : le porteur ne doit pas finir enfermé contre la ligne de fond ou dans l'aide sans solution de passe."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Présente les deux armes comme deux portes. Si la porte de l'écran est fermée, on prend l'autre : c'est le rejet. Si le défenseur colle dans le dos, on le piège : c'est le snake. Donne deux repères visuels : « épaule haute = je rejette » et « grand qui recule = je serpente ». Fais montrer l'action en lent avec deux joueurs, les trois autres placés. Pour les non-porteurs, utilise une phrase de rappel : « le ballon change de côté, je change de place. » Termine chaque passage par un mot du porteur sur ce qu'il a vu avant de décider. Insiste sur un point : ne jamais forcer un écran que la défense refuse ouvertement."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le 2 porteur sur l'aile, le 5 vient poser l'écran, le 1 est en haut, le 3 dans le coin opposé, le 4 sur l'aile faible.",
+      "defense": "D2 est sur le porteur, D5 près du poseur, D1, D3 et D4 sont placés en aide côté ballon.",
+      "regard_du_coach": "Tu vois la position des pieds de D2 : est-il sur l'épaule haute pour refuser l'axe ?"
+    },
+    {
+      "temps": "2",
+      "attaque": "Si D2 monte haut, le 2 rejette l'écran et attaque le couloir libre. Sinon il utilise l'écran en frôlant le 5.",
+      "defense": "D2 refuse l'axe ou passe par-dessus. D5 recule ou sort selon la couverture.",
+      "regard_du_coach": "Tu vois si le choix du porteur correspond à la position du défenseur."
+    },
+    {
+      "temps": "3",
+      "attaque": "Sur snake dribble : le 2 croise devant D2, reprend l'axe central. Le 1 glisse vers l'aile opposée, le 3 se décale pour ouvrir l'angle.",
+      "defense": "D2 est piégé dans le dos, D5 est loin dans la raquette. Un aide (D1 ou D3) peut monter.",
+      "regard_du_coach": "Tu vois si le croisement est près du défenseur et si les autres attaquants se replacent."
+    },
+    {
+      "temps": "4",
+      "attaque": "Le 2 tire à mi-distance, finit en floater, ou sert le 5 si D5 monte. Sur un rejet, il finit ou ressort côté faible.",
+      "defense": "La défense s'organise : l'aide retourne sur son joueur, D5 se replace sur le rouleur.",
+      "regard_du_coach": "Tu vois la décision finale : tir, passe ou perte de balle dans l'aide."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui d'orchestrer le tempo : garder le défenseur dans son dos sur le snake, puis servir le rouleur ou les coins. En haut, il doit changer de côté quand le ballon change de direction.",
+    "arriere": "Demande-lui de fixer les appuis de son défenseur avant d'engager : rejet si l'épaule haute est fermée, snake dribble si le grand recule. Il termine en tir à mi-distance ou floater.",
+    "ailier": "Demande-lui de réagir au changement de direction : reculer ou glisser dans le coin sur un snake, remonter vers l'aile sur un rejet pour offrir un renversement.",
+    "ailier_fort": "Demande-lui de rester écarté sur l'aile faible pour fixer son défenseur et d'être prêt à tirer sur une ressortie après l'aide.",
+    "pivot": "Demande-lui de garder les yeux sur le porteur : s'il rejette, rouler vers le cercle ou s'écarter pour libérer la pénétration."
+  },
+  "points_observation": [
+    "Le porteur regarde les épaules et les hanches du défenseur avant de choisir.",
+    "Le rejet part tout de suite dès que l'épaule haute est fermée.",
+    "Le croisement du snake se fait près du défenseur.",
+    "Après le snake, le porteur ralentit pour fixer l'intérieur avant de décider.",
+    "Les trois autres attaquants se déplacent quand le ballon change de côté.",
+    "Le porteur ne s'enferme pas contre la ligne de fond ou dans l'aide."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur force l'écran alors que le défenseur barre déjà l'axe.",
+      "cause": "Il s'est engagé à l'avance sans lire la position du défenseur.",
+      "correction_coach": "Fais annoncer « haut » ou « bas » avant de démarrer pour obliger la lecture."
+    },
+    {
+      "erreur": "Le croisement du snake est trop large ou trop rapide.",
+      "cause": "Le porteur est pressé et laisse au défenseur le temps de repasser devant.",
+      "correction_coach": "Demande un croisement court, ballon protégé, puis un temps d'arrêt avant de lire l'intérieur."
+    },
+    {
+      "erreur": "Le porteur pénètre tête baissée après le rejet.",
+      "cause": "Il veut finir à tout prix et ne voit pas l'aide.",
+      "correction_coach": "Impose une passe ou une ressortie quand un aide quitte son joueur."
+    },
+    {
+      "erreur": "Les non-porteurs restent figés pendant le changement de direction.",
+      "cause": "Ils regardent le duel sans penser à leur propre placement.",
+      "correction_coach": "Applique la règle « le ballon change de côté, je change de place » et fais arrêter l'action quand quelqu'un oublie."
+    }
+  ],
+  "retenir": [
+    "Épaule haute du défenseur : rejette l'écran.",
+    "Grand qui recule : snake dribble et lis l'intérieur.",
+    "Ne force jamais un écran refusé par la défense.",
+    "Quand le ballon change de côté, les autres changent de place."
+  ],
+  "quiz": [
+    {
+      "question": "D2 monte sur l'épaule haute du porteur avant l'écran. Que demandes-tu ?",
+      "options": ["Rejeter l'écran et attaquer le couloir libre", "Poser l'écran plus fort", "Attendre cinq secondes", "Passer au poseur sans bouger"],
+      "bonne": 0,
+      "explication": "Un défenseur qui refuse l'axe laisse l'autre côté libre : le rejet punit cette anticipation."
+    },
+    {
+      "question": "Après l'écran, D2 est collé dans le dos et D5 recule loin. Quelle réponse collective ?",
+      "options": ["Snake dribble vers l'axe puis lecture de l'intérieur", "Dribble en arrière jusqu'à la ligne médiane", "Tir immédiat contre D5", "Passer au 3 sans regarder"],
+      "bonne": 0,
+      "explication": "Le snake garde D2 dans le dos et crée un deux contre un face à l'intérieur qui recule."
+    },
+    {
+      "question": "Sur un snake dribble qui revient vers le centre, que fait l'ailier du coin ?",
+      "options": ["Glisse ou recule pour ouvrir l'angle de passe", "Reste immobile", "Va au ballon", "Tourne le dos à l'action"],
+      "bonne": 0,
+      "explication": "Se décaler ouvre une fenêtre de passe et empêche l'aide de se refermer."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de rejets déclenchés quand le défenseur refuse l'axe.",
+    "Nombre de snake dribbles suivis d'un tir ou d'une passe réussie.",
+    "Nombre de pertes de balle après un rejet ou un snake dribble."
+  ],
+  "duree_presentation_min": 10
+}

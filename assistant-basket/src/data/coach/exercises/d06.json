@@ -1,0 +1,258 @@
+[
+  {
+    "id": "d06-e1",
+    "lesson_id": "d06",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Le V au plot : rythme lent dedans, sortie explosive",
+    "resume": "Sans défenseur, les joueurs répètent le démarquage en V autour d'un plot intérieur puis la coupe dans le dos en allant vers la passe.",
+    "duree_min": 8,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place deux plots près du coude droit et du bloc haut droit, et un plot sur l'aile droite derrière l'arc. Forme une file de passeurs au sommet avec ballons et une file de receveurs dans le coin droit. Le receveur part en pas contrôlés vers le plot du coude, plante son pied intérieur et sprinte vers l'aile en montrant deux mains en cible, puis va vers la passe pour s'arrêter en triple menace et tirer ou finir au cercle. À mi-temps, passe à gauche.",
+    "deroulement": [
+      {"etape": "Échauffement de l'exercice", "duree_min": 2, "description": "Fais répéter sans ballon le changement de rythme : « lent-lent, plante, explose ! » autour du plot intérieur."},
+      {"etape": "Démarquage en V avec tir en réception", "duree_min": 3, "description": "Le receveur sort en V sur l'aile, va vers la passe du sommet, s'arrête équilibré et tire ou pose un dribble vers le cercle."},
+      {"etape": "Variante coupe dans le dos au signal", "duree_min": 3, "description": "Si tu lèves le bras quand le joueur touche l'aile, il plante son pied haut et plonge en ligne droite vers le cercle pour recevoir une passe à terre."}
+    ],
+    "consignes_coach": [
+      "Prends le temps d'amener ton défenseur imaginaire au plot : lent dedans, explosif dehors.",
+      "Plante franchement ton pied intérieur sans faire de grande boucle arrondie.",
+      "Montre les deux mains en cible côté extérieur et fais un pas vers le ballon.",
+      "Passeur : regarde ton receveur et lâche la balle juste au moment où il explose."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 10 passages, au moins 8 montrent une nette accélération entre le plot intérieur et l'aile.",
+      "Le receveur attrape la balle en avançant vers la passe avec les deux mains prêtes.",
+      "Sur le signal de coupe dans le dos, le changement de direction vers le cercle est franc et en ligne droite."
+    ],
+    "erreurs_frequentes": [
+      "Courir à vitesse constante sans différence entre l'aller et le retour.",
+      "Rester immobile sur l'aile à attendre le ballon au lieu d'aller à sa rencontre.",
+      "Déclencher la passe trop tôt ou trop tard par rapport à l'appui sur le plot."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille d'un seul côté avec 4 à 6 joueurs qui tournent entre passeur et receveur.",
+      "plus_de_joueurs": "Utilise les deux ailes simultanément (aile droite et aile gauche) avec deux files de passeurs au sommet."
+    },
+    "variante_plus_facile": "Supprime la coupe dans le dos au signal et travaille uniquement la sortie en V.",
+    "variante_plus_difficile": "Place un mannequin ou un coach passif sur l'aile qui avance ou recule un bras pour déclencher la lecture sans signal verbal.",
+    "progression": "L'exercice suivant met un vrai défenseur sur l'aile pour obliger le receveur à lire le refus de passe."
+  },
+  {
+    "id": "d06-e2",
+    "lesson_id": "d06",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "1c1 + passeur : démarquage en V ou porte de derrière",
+    "resume": "Un attaquant sur l'aile lit son défenseur pour recevoir par un V-cut derrière l'arc ou plonger en coupe dans le dos si la ligne est barrée.",
+    "duree_min": 10,
+    "effectif": {"min": 4, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain côté droit (puis gauche). Place un passeur fixe au sommet (ou un joueur en rotation), un attaquant près du bas de l'aile droite et un défenseur entre lui et la raquette. Les autres attendent en binômes derrière la ligne de fond. Le passeur n'a pas le droit de dribbler : l'attaquant a 5 secondes pour recevoir par un V-cut sur l'aile (puis jouer le 1c1) ou par une coupe dans le dos si le défenseur coupe la ligne. Rotation après 2 actions.",
+    "deroulement": [
+      {"etape": "Démonstration des deux cas", "duree_min": 2, "description": "Montre comment lire l'épaule du défenseur : s'il reste sous la ligne, sors en V ; s'il met un bras devant, plonge dans son dos."},
+      {"etape": "Série avec choix défensif imposé", "duree_min": 4, "description": "Le défenseur alterne une action en retrait et une action en refus de passe fort pour habituer l'attaquant à réagir."},
+      {"etape": "Série libre 1c1", "duree_min": 4, "description": "Le défenseur défend librement ; dès que l'attaquant attrape la balle (en V ou dans le dos), le 1c1 continue jusqu'au tir."}
+    ],
+    "consignes_coach": [
+      "Ne réclame jamais la balle à l'arrêt : va d'abord fixer ton défenseur vers la raquette.",
+      "S'il met le bras et le pied sur la ligne de passe, ne force pas dehors : plonge dans son dos.",
+      "Passeur : dès que tu vois la tête du défenseur tournée vers toi et loin du panier, passe dans le dos.",
+      "Receveur : va vers la passe pour ne pas te faire voler la balle."
+    ],
+    "regles_et_score": "Chaque attaquant joue 4 actions offensives (2 à droite, 2 à gauche). 1 point pour une réception propre sans interception dans les 5 secondes ; +2 points si le panier est marqué ensuite en 1c1 ; +1 point bonus si le panier vient d'une coupe dans le dos directe face à un refus de passe. Le défenseur marque 2 points s'il intercepte ou provoque une violation des 5 secondes sans passe possible. Le meilleur score gagne.",
+    "criteres_reussite": [
+      "Au moins 3 réceptions propres sur 4 sans perte de balle ni passe forcée.",
+      "Aucune tentative de passe vers l'extérieur lorsque le défenseur coupe clairement la ligne.",
+      "Le démarquage démarre uniquement quand le passeur regarde l'attaquant."
+    ],
+    "erreurs_frequentes": [
+      "L'attaquant recule vers le milieu de terrain au lieu d'aller vers le panier en coupe dans le dos.",
+      "Il pousse le défenseur avec les mains pour se dégager (faute offensive).",
+      "Le passeur lance une passe lobée trop molle par-dessus le refus de passe."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner quatre joueurs en continu entre passeur, attaquant, défenseur et attente.",
+      "plus_de_joueurs": "Ouvre un second poste identique sur l'aile gauche avec deux passeurs au sommet."
+    },
+    "variante_plus_facile": "Donne 7 secondes au passeur et autorise un dribble d'ajustement pour améliorer l'angle de passe.",
+    "variante_plus_difficile": "Ajoute un second défenseur qui presse le passeur au sommet pour rendre le timing de passe plus réaliste.",
+    "progression": "L'exercice suivant ajoute un deuxième attaquant sans ballon pour travailler la libération d'espace et le remplacement après la coupe."
+  },
+  {
+    "id": "d06-e3",
+    "lesson_id": "d06",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c2 sous refus de passe : V-cut, dos et sortie côté faible",
+    "resume": "Trois extérieurs contre deux défenseurs qui refusent les ailes enchaînent démarquages en V, coupes dans le dos et sorties vers le coin libre.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants (1 au sommet avec la balle, 2 sur l'aile droite, 3 sur l'aile gauche) et deux défenseurs (D2 sur 2, D3 sur 3). Un groupe en attente patiente derrière la médiane. D2 et D3 jouent en refus de passe agressif sur les deux ailes. 1 cherche à entrer la balle : 2 et 3 utilisent le V-cut ou la coupe dans le dos. Si un joueur coupe dans le dos sans recevoir, il ressort aussitôt vers le coin opposé pendant que l'autre aile remplace. Rotation toutes les 2 actions.",
+    "deroulement": [
+      {"etape": "Mise en place", "duree_min": 2, "description": "Rappelle la règle : si 2 coupe dans le dos sans être servi, il libère vers le coin libre et 3 attaque à son tour."},
+      {"etape": "Série avec entrée de balle obligatoire", "duree_min": 5, "description": "1 ne peut pas pénétrer directement : il doit servir 2 ou 3 via un V-cut ou une coupe dans le dos avant que le jeu ne continue."},
+      {"etape": "Série avec double menace", "duree_min": 5, "description": "Si 2 libère après une coupe dans le dos non servie, 1 peut soit servir 3 en V-cut soit attaquer l'espace laissé vide."}
+    ],
+    "consignes_coach": [
+      "Ne partez pas en V-cut tous les deux au hasard : regardez quand 1 est tourné vers votre côté.",
+      "Si D2 coupe la ligne, plonge dans son dos ; si la balle ne vient pas, file dans le coin opposé.",
+      "1, garde ton calme au sommet : pivote et montre la passe des deux côtés.",
+      "Défenseurs : barrez les lignes de passe avec le bras et le pied avancés."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 actions, au moins 6 voient la première passe entrer proprement sur l'aile ou en coupe dans le dos.",
+      "Aucune passe lobée à risque par-dessus un défenseur en refus de passe.",
+      "Lorsqu'une coupe dans le dos n'est pas servie, le joueur libère la raquette en moins de 2 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Les deux ailiers coupent dans le dos au même instant et se croisent sous le panier.",
+      "Le meneur s'agace et tente une passe impossible vers une aile fermée.",
+      "L'ailier battu sur son premier appel reste planté à lever les mains au lieu de changer de rythme."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner cinq joueurs en continu (3 attaquants, 2 défenseurs) en changeant les rôles toutes les 3 actions.",
+      "plus_de_joueurs": "Installe deux ateliers 3c2 sur les deux paniers."
+    },
+    "variante_plus_facile": "D2 et D3 n'ont le droit de refuser la passe que d'un seul côté à la fois (l'autre reste à un mètre).",
+    "variante_plus_difficile": "Ajoute un troisième défenseur D1 qui met la pression sur le meneur au sommet pour réduire son confort de passe.",
+    "progression": "L'exercice suivant passe à quatre contre quatre avec pression sur toutes les lignes de passe et score."
+  },
+  {
+    "id": "d06-e4",
+    "lesson_id": "d06",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 lignes fermées : zéro interception sur les ailes",
+    "resume": "En 4c4 sur demi-terrain, la défense barre toutes les lignes de passe extérieures pour forcer les V-cuts et les coupes dans le dos.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec une équipe en attente derrière la ligne de fond. Les attaquants se placent au sommet, aux deux ailes et dans un coin. La défense a pour consigne stricte de refuser la passe vers les deux ailes (bras et pied sur la ligne). L'attaque a 18 secondes pour marquer, mais doit obligatoirement réussir une passe sur l'aile (après V-cut) ou une passe dans le dos avant de pouvoir tirer. Après 3 possessions, la défense passe en attaque.",
+    "deroulement": [
+      {"etape": "Consigne défensive et offensive", "duree_min": 2, "description": "Explique aux défenseurs comment fermer l'aile et aux attaquants comment punir par le V-cut ou le dos."},
+      {"etape": "Manche 1 : entrée sur aile ou dos", "duree_min": 5, "description": "Jeu de 5 minutes : le porteur au sommet est peu pressé pour bien lire les deux ailes."},
+      {"etape": "Manche 2 : pression sur porteur et ailes", "duree_min": 5, "description": "Le défenseur du sommet presse aussi le porteur ; les trois autres attaquants doivent offrir V-cuts et coupes en chaîne."}
+    ],
+    "consignes_coach": [
+      "Pour recevoir sur l'aile : amène ton défenseur vers la raquette puis explose dehors.",
+      "S'il refuse trop fort, n'insiste pas dehors : plonge dans son dos vers le cercle.",
+      "Si tu coupes dans le dos sans recevoir, sors vite au coin pendant qu'un partenaire remonte.",
+      "Porteur : ne force jamais une passe dans un bras tendu, garde le ballon protégé."
+    ],
+    "regles_et_score": "Horloge de 18 secondes. Panier normal = 2 points (3 points derrière l'arc). Bonus de +2 points si le panier est marqué directement sur une coupe dans le dos ; +1 point si l'attaque marque après une réception propre sur l'aile issue d'un V-cut réussi. Côté défense : chaque interception sur une passe vers l'aile rapporte 2 points à l'équipe qui défend, et une violation des 5 secondes ou passe forcée perdue rapporte 1 point à la défense. Premier à 12 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 interceptions subies par équipe et par manche sur les passes extérieures.",
+      "Au moins 3 paniers ou tirs ouverts obtenus via un V-cut ou une coupe dans le dos.",
+      "Les attaquants libèrent la raquette dans les 2 secondes après chaque coupe dans le dos non servie."
+    ],
+    "erreurs_frequentes": [
+      "Un joueur recule près de la ligne médiane pour recevoir sans danger au lieu de couper dans le dos.",
+      "Les quatre attaquants restent statiques quand la première option est fermée.",
+      "Le porteur garde le ballon 5 secondes sans lever les yeux vers le côté opposé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 (sommet et deux ailes) avec les mêmes bonus et points défensifs.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre sur un demi-terrain, la troisième équipe comptant les bonus et interceptions."
+    },
+    "variante_plus_facile": "Autorise le porteur au sommet à poser deux dribbles pour raccourcir l'angle de passe vers l'aile.",
+    "variante_plus_difficile": "Interdis tout dribble au porteur du sommet tant qu'il n'a pas fait une passe vers une aile ou une coupe.",
+    "progression": "L'exercice suivant passe en 5c5 avec la pression défensive sur les cinq joueurs dès la première passe."
+  },
+  {
+    "id": "d06-e5",
+    "lesson_id": "d06",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : déclencher l'attaque contre le refus de passe",
+    "resume": "En 5c5 sur demi-terrain, les quatre non-porteurs utilisent V-cuts, coupes dans le dos et libérations d'espace pour démarrer chaque possession.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec des chasubles et d'éventuels remplaçants derrière la ligne de fond. Chaque possession commence par une remise en jeu au milieu de terrain ou au sommet face à une défense individuelle qui presse toutes les lignes de passe pendant les 6 premières secondes. L'équipe attaquante doit faire entrer la balle sur une aile ou punir dans le dos sans perdre la balle ni faire de faute offensive. Tu observes les deux ailes et le timing du porteur.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Rappelle aux extérieurs de s'organiser : une aile travaille à la fois ou les deux en alternance pour ne pas encombrer la raquette."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Jeu de 5 minutes : les défenseurs refusent agressivement les premières passes."},
+      {"etape": "Correction collective", "duree_min": 2, "description": "Arrête sur un exemple réel de bonne libération d'espace ou d'appel statique à corriger."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Reprise de 5 minutes en comptant les points bonus pour les démarrages d'attaque propres."}
+    ],
+    "consignes_coach": [
+      "Ne venez pas tous les deux couper dans la raquette en même temps : lisez le jeu.",
+      "Un pas franc vers l'intérieur, puis explose vers l'arc ou plonge dans son dos.",
+      "Porteur : garde ton pied de pivot, protège la balle et lis la tête des défenseurs.",
+      "Si ta coupe dans le dos n'est pas servie, file vite au coin opposé."
+    ],
+    "regles_et_score": "Horloge de 18 secondes. Panier normal = 2 points (3 points derrière l'arc). Bonus de +1 point si l'attaque déclenche sa première passe proprement vers une aile via un V-cut en moins de 5 secondes ; +2 points si le panier est marqué directement sur une coupe dans le dos contre le refus de passe. En défense, chaque ballon intercepté sur une ligne de passe ou chaque perte de balle sur refus de passe donne 1 point à l'équipe qui défend. Premier à 14 points ou meilleur score après les deux manches gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des possessions démarrent en moins de 5 secondes sans perte de balle.",
+      "Au moins 3 paniers bonus sur coupe dans le dos ou V-cut suivi d'une attaque.",
+      "Aucune collision de deux coupeurs dans la raquette pendant la recherche de démarquage."
+    ],
+    "erreurs_frequentes": [
+      "Les deux ailiers restent passifs pendant que le meneur s'épuise sous la pression.",
+      "Le joueur qui coupe dans le dos reste dans la raquette et gêne la pénétration suivante.",
+      "Les joueurs poussent de la main ou de l'avant-bras pour se démarquer au lieu de changer de rythme."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 avec les mêmes règles de pression pendant les 6 premières secondes.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq sur des manches de 4 minutes, la troisième équipe notant les bonus et interceptions."
+    },
+    "variante_plus_facile": "Limite le refus de passe agressif uniquement au côté droit sur la première manche, puis côté gauche sur la seconde.",
+    "variante_plus_difficile": "Démarre chaque possession par une remise en jeu sur la ligne de touche pour travailler aussi le démarquage sur remise en jeu.",
+    "progression": "Le dernier exercice transpose ce travail dans un match complet tout-terrain avec presse et jeu demi-terrain."
+  },
+  {
+    "id": "d06-e6",
+    "lesson_id": "d06",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : battre la défense pressante sans ballon",
+    "resume": "Match 5c5 tout-terrain où les V-cuts sur remise en jeu ou sur l'aile et les coupes dans le dos rapportent des points décisifs.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise le terrain entier en 5c5 avec deux équipes en chasubles de couleurs différentes et d'éventuels remplaçants sur le banc. Les défenses sont encouragées à presser sur les remises en jeu et à fermer les ailes sur demi-terrain (sans zone). Un joueur sur le banc tient le tableau de score et inscrit les points bonus accordés par toi sur chaque V-cut décisif ou coupe dans le dos réussie.",
+    "deroulement": [
+      {"etape": "Briefing du thème", "duree_min": 3, "description": "Rappelle comment utiliser le V-cut pour recevoir (remise en jeu, sommet, aile) et la coupe dans le dos face au refus de passe."},
+      {"etape": "Première mi-temps", "duree_min": 6, "description": "Match de 6 minutes avec annonce immédiate des bonus dès qu'un démarquage ouvre l'attaque."},
+      {"etape": "Temps mort tactique", "duree_min": 2, "description": "Bilan rapide des pertes de balle évitées et rappel de la règle de sortie rapide si la balle ne vient pas."},
+      {"etape": "Deuxième mi-temps", "duree_min": 5, "description": "Reprise de 5 minutes avec consigne renforcée de fermer les ailes côté ballon en défense."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce le score final et mets en avant deux séquences modèles de lecture entre passeur et receveur."}
+    ],
+    "consignes_coach": [
+      "Pas de réception immobile : fixez votre défenseur avant de sortir vers le ballon.",
+      "S'il vous empêche d'attraper sur l'aile, punissez tout de suite dans son dos.",
+      "Allez toujours vers la passe avec deux mains prêtes.",
+      "Si votre coupe n'est pas servie, libérez vite l'espace vers le coin libre."
+    ],
+    "regles_et_score": "Match de deux mi-temps avec règles habituelles et horloge de 24 secondes. Panier à 2 points = 2 points, à 3 points = 3 points, faute sur tir = 2 points. Bonus thème : +2 points pour tout panier marqué directement sur une coupe dans le dos (backdoor) face à un refus de passe ; +1 point pour un panier marqué sur une possession lancée par un démarquage en V réussi sur remise en jeu ou sur l'aile sans dribble inutile du passeur. Malus : -1 point par interception subie sur une passe téléphonée vers un joueur resté immobile.",
+    "criteres_reussite": [
+      "Moins de 2 interceptions subies par équipe sur les passes extérieures ou remises en jeu.",
+      "Au moins 3 paniers bonus validés sur des V-cuts nets ou des coupes dans le dos.",
+      "Toutes les coupes non servies libèrent la raquette sans bloquer le porteur."
+    ],
+    "erreurs_frequentes": [
+      "Sur remise en jeu ou sur l'aile, les joueurs lèvent les bras à l'arrêt au lieu de faire un V-cut.",
+      "Les joueurs courent vers le milieu de terrain dos au panier quand ils sont pressés.",
+      "Les passeurs hésitent et manquent la fenêtre de coupe dans le dos.",
+      "Les extérieurs oublient de libérer l'espace après un appel manqué."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain ou tout-terrain avec les mêmes bonus et malus.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq sur des manches de 4 minutes, l'équipe au repos comptant les bonus."
+    },
+    "variante_plus_facile": "Retire le malus sur interception et ajoute 1 point dès qu'une remise en jeu passe sans difficulté contre pression.",
+    "variante_plus_difficile": "Impose que chaque défense presse tout-terrain après panier marqué pour multiplier les démarquages en V dès la sortie de balle.",
+    "progression": "Après le démarquage pour recevoir, l'équipe enchaînera sur la lecture immédiate du défenseur à la réception (proche ou loin)."
+  }
+]

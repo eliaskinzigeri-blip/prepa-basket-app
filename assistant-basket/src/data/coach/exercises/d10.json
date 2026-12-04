@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d10-e1",
+    "lesson_id": "d10",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Feinte, contournement du blocage et ressortie à 14 secondes",
+    "resume": "Les rebondeurs apprennent à feinter et contourner l'écran de retard sans pousser dans le dos, puis à sécuriser la balle ou ressortir vers l'arc.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain. Place un tireur au sommet, deux défenseurs en écran de retard devant deux attaquants dans la raquette (à droite et à gauche), et deux receveurs derrière l'arc aux deux ailes. Au moment où tu annonces « Tir ! », le tireur déclenche un tir volontairement court. Les deux attaquants doivent feinter et contourner leur bloqueur sans le toucher dans le dos, capter le rebond à deux mains au point haut et finir ou ressortir vers une aile. Rotation : attaquants passent bloqueurs, bloqueurs aux ailes, ailes à l'attaque du rebond.",
+    "deroulement": [
+      {"etape": "Apprentissage du contournement", "duree_min": 2, "description": "Sans tir, montre le pas de feinte à gauche suivi du contournement rapide à droite autour du bloqueur sans poser les mains dans son dos."},
+      {"etape": "Rebond et finition simple", "duree_min": 3, "description": "Les deux rebondeurs contournent dès l'annonce « Tir ! », attrapent à deux mains sous le menton et finissent près du cercle."},
+      {"etape": "Rebond et passe ressortie", "duree_min": 3, "description": "Un bloqueur vient contester après le rebond : le rebondeur protège la balle et ressort vers l'aile ouverte qui déclenche un tir."}
+    ],
+    "consignes_coach": [
+      "Pars dès que la balle quitte la main du tireur, n'attends pas qu'elle touche l'anneau !",
+      "Feinte d'un côté, passe de l'autre : jamais les mains dans le dos du défenseur.",
+      "Attrape la balle à deux mains au point haut et ramène-la sous le menton.",
+      "Si deux bras sont devant toi, ressortie vers ton partenaire sur l'aile : tu as 14 secondes !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "9 contournements sur 10 exécutés sans faute ni poussée dans le dos.",
+      "Les rebondeurs démarrent leur course avant l'impact du tir sur l'anneau.",
+      "8 prises de balle sur 10 à deux mains suivies d'une finition équilibrée ou d'une passe propre."
+    ],
+    "erreurs_frequentes": [
+      "Courir tout droit dans le dos du défenseur et le pousser aux épaules.",
+      "Rester planté à regarder la trajectoire du ballon.",
+      "Tenter de claquer la balle à une main au lieu de la sécuriser à deux mains."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille d'un seul côté avec un bloqueur, un rebondeur et un receveur sur l'aile.",
+      "plus_de_joueurs": "Ajoute deux files sur les deux ailes pour enchaîner les vagues toutes les dix secondes."
+    },
+    "variante_plus_facile": "Les bloqueurs gardent les bras le long du corps et ne bougent plus les pieds après leur retournement.",
+    "variante_plus_difficile": "Les bloqueurs ont le droit de glisser latéralement pour suivre la feinte et obliger le rebondeur à enchaîner deux appuis.",
+    "progression": "L'exercice suivant met les deux duos en duel réel pour gagner le rebond ou lancer la relance."
+  },
+  {
+    "id": "d10-e2",
+    "lesson_id": "d10",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 bataille du rebond et passe de relance",
+    "resume": "Deux attaquants cherchent le rebond offensif contre deux défenseurs qui bloquent et tentent ensuite de relancer vers le milieu de terrain.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec deux duos face à face dans la raquette (deux attaquants au poste bas, deux défenseurs entre eux et le cercle), un tireur fixe au sommet et un joueur cible au milieu de terrain. Les autres attendent derrière la ligne de fond et tournent toutes les trois actions. Quand le tireur déclenche, les défenseurs font écran de retard et les attaquants cherchent à contourner proprement pour marquer la seconde chance. Si la défense capte le rebond, elle cherche la passe de relance vers la cible. Rotation toutes les trois actions.",
+    "deroulement": [
+      {"etape": "Mise en place et critères de faute", "duree_min": 2, "description": "Rappelle la règle : aucun contact dans le dos toléré ; le duel se gagne par les appuis et l'anticipation."},
+      {"etape": "Manche 1 (tirs de face)", "duree_min": 4, "description": "Le tireur tire depuis le sommet ; les deux rebondeurs attaquent l'anneau côté droit et gauche."},
+      {"etape": "Manche 2 (tirs des ailes)", "duree_min": 4, "description": "Le tireur se déplace sur une aile : l'attaquant côté opposé doit attaquer fortement le rebond long ou court opposé au tir."}
+    ],
+    "consignes_coach": [
+      "Lorsque le tir vient de l'aile, attaquez en priorité le côté opposé à la trajectoire !",
+      "Gardez vos mains libres pour contourner, jamais pour retenir le maillot ou pousser.",
+      "Défenseurs : contact avant-bras, pivot dos au joueur, puis attaquez le ballon à deux mains.",
+      "Si le rebond est pris en attaque, finis fort ou gagne la faute près du cercle."
+    ],
+    "regles_et_score": "Chaque duo joue 6 duels (3 en attaque, 3 en défense). En attaque : 2 points si rebond offensif capté et panier marqué sur la seconde chance, 1 point si rebond capté sans panier. -1 point si le coach siffle une poussée dans le dos. En défense : 1 point si rebond défensif capté suivi d'une passe de relance propre au joueur cible au milieu de terrain. Le duo avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 50 % des tirs venant de l'aile sont attaqués côté opposé par les rebondeurs.",
+      "Moins de 2 poussées dans le dos sifflées sur l'ensemble des deux manches.",
+      "Les défenseurs enchaînent prise à deux mains et passe de relance vers l'extérieur."
+    ],
+    "erreurs_frequentes": [
+      "Attaquer le rebond du même côté que le tireur là où la défense est déjà groupée.",
+      "Baisser les bras après le tir et laisser le défenseur prendre le ballon facilement.",
+      "Pousser dans le dos quand on est en retard sur l'écran de retard."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Garde quatre joueurs dans la raquette et fais tourner le rôle de tireur-cible avec un assistant ou un cinquième joueur.",
+      "plus_de_joueurs": "Ouvre deux ateliers simultanés sur les deux demi-terrains."
+    },
+    "variante_plus_facile": "Les attaquants commencent à un mètre devant la ligne des trois points et peuvent prendre de l'élan avant le tir.",
+    "variante_plus_difficile": "Le tireur peut aussi couper ou assurer la sécurité pour empêcher la passe de relance vers la cible.",
+    "progression": "L'exercice suivant ajoute la notion d'équilibre collectif : deux joueurs chargent pendant qu'un troisième recule protéger l'axe."
+  },
+  {
+    "id": "d10-e3",
+    "lesson_id": "d10",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 équilibre au tir : deux au rebond, un en sécurité",
+    "resume": "Dès que le tir part en 3c3, le joueur le plus haut recule couper la relance au rond central pendant que ses deux partenaires attaquent le cercle.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 3c3 avec une troisième équipe en attente derrière la ligne de fond. Les trois attaquants démarrent au sommet, sur l'aile droite et au bloc bas gauche (ou dans le coin opposé), face à trois défenseurs. Une passe puis un tir sont joués en moins de 6 secondes. Dès le lâcher de balle, le joueur le plus haut recule au rond central pour couper la relance, tandis que les deux autres chargent le rebond. Si la défense capte le rebond, elle tente de franchir la ligne médiane. Rotation toutes les trois actions.",
+    "deroulement": [
+      {"etape": "Rappel des rôles selon la position", "duree_min": 2, "description": "Montre deux cas : si le sommet tire, il sécurise ; si le sommet a pénétré, l'aile la plus haute prend sa place en sécurité."},
+      {"etape": "Série avec tir extérieur", "duree_min": 5, "description": "Les attaquants déclenchent depuis le sommet ou l'aile ; le joueur haut sécurise et les deux autres chassent le rebond offensif ou long."},
+      {"etape": "Série après pénétration", "duree_min": 5, "description": "Le joueur du sommet pénètre au cercle et tire : l'ailier le plus haut doit immédiatement reculer en sécurité à sa place."}
+    ],
+    "consignes_coach": [
+      "Au cri « Tir ! », le joueur le plus haut recule dos au cercle en regardant le jeu !",
+      "Les deux autres : attaquez le rebond côté opposé sans pousser dans le dos.",
+      "Si le rebond offensif est gagné, criez « 14 ! » et ressortez si le cercle est fermé.",
+      "Défenseurs : si vous captez le rebond, relancez vite vers la ligne médiane pour tester leur sécurité !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Dans 9 tirs sur 10, un attaquant est déjà en recul vers l'axe avant que le ballon ne touche l'anneau.",
+      "Lorsque le joueur du sommet pénètre, son partenaire extérieur prend sa place en sécurité sans hésiter.",
+      "La défense ne parvient pas à franchir la ligne médiane en passe longue sans contestation."
+    ],
+    "erreurs_frequentes": [
+      "Les trois attaquants regardent le tir en oubliant le repli de sécurité.",
+      "Le joueur de sécurité recule dos au ballon et ne voit pas la relance adverse.",
+      "Les deux rebondeurs courent au même endroit au lieu d'encadrer le panier."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à six en continu avec rotation attaque-défense toutes les trois actions.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur deux demi-terrains."
+    },
+    "variante_plus_facile": "Le tireur est toujours fixe au sommet et ne pénètre pas, ce qui rend le rôle de sécurité constant.",
+    "variante_plus_difficile": "Ajoute un quatrième défenseur en attente au milieu qui appelle la balle longue dès le rebond défensif.",
+    "progression": "L'exercice suivant passe en 4c4 avec décompte de points qui sanctionne tout oubli d'équilibre."
+  },
+  {
+    "id": "d10-e4",
+    "lesson_id": "d10",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : 14 secondes de seconde chance et sécurité payante",
+    "resume": "En 4c4, les rebonds offensifs offrent 14 secondes bonus et des points, mais la défense marque si elle relance vite sans joueur en sécurité.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 (deux extérieurs hauts, deux joueurs près des ailes ou postes bas) et une équipe de quatre en attente. Au moment de chaque tir, l'attaque doit garder au moins un joueur en sécurité au-dessus de la ligne à trois points face au jeu et envoyer deux joueurs au rebond. Si la défense capte le rebond, elle dispose de 5 secondes pour passer la ligne médiane en passe ou dribble vers la zone neutre. Rotation : deux possessions par équipe.",
+    "deroulement": [
+      {"etape": "Briefing des règles et du chrono", "duree_min": 2, "description": "Rappelle la remise à 14 secondes sur rebond offensif et la règle des 5 secondes pour la relance défensive."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Les équipes jouent deux possessions d'attaque chacune avant de passer en défense ou de sortir."},
+      {"etape": "Manche 2 (rebonds longs sur 3 points)", "duree_min": 5, "description": "Chaque panier inscrit de loin après un rebond offensif ressorti rapporte un bonus supplémentaire."}
+    ],
+    "consignes_coach": [
+      "Un joueur minimum reste au-dessus de l'arc pour fermer l'axe central : jamais zéro !",
+      "Deux joueurs au rebond, un troisième côté faible prêt pour le rebond long sur tir à trois points.",
+      "Si tu prends le rebond offensif entouré, ressors vite : vous avez 14 secondes pour un meilleur tir !",
+      "Défenseurs : dès le rebond capté, cherchez l'ouverture vers la ligne médiane en moins de 5 secondes."
+    ],
+    "regles_et_score": "Possession de 16 secondes au départ, remise à 14 secondes après rebond offensif ayant touché l'anneau. Panier normal : 2 points (3 points derrière l'arc). Bonus attaque : +1 point pour tout rebond offensif capté légalement, +2 points si un panier est marqué dans les 14 secondes de seconde chance. Bonus défense : +2 points si elle capte le rebond et franchit la ligne médiane en moins de 5 secondes sans être ralentie. Première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "Au moins 85 % des tirs sont couverts par un joueur en sécurité dans l'axe.",
+      "Au moins 2 secondes chances converties en points par équipe sur la séance.",
+      "Moins de 2 fautes de poussée dans le dos sur l'ensemble des manches."
+    ],
+    "erreurs_frequentes": [
+      "Oublier la sécurité arrière quand le score est serré et encaisser des relances en 3 secondes.",
+      "Forcer un tir juste sous le panier au lieu de ressortir vers l'arc.",
+      "Sauter trop tard au rebond parce qu'on a regardé si le ballon entrait."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un joueur en sécurité et deux au rebond.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre, ou joue en 5c5 avec deux joueurs en sécurité."
+    },
+    "variante_plus_facile": "Annonce « Tir ! » dès que le tireur arme son geste pour aider le joueur de sécurité à réagir à temps.",
+    "variante_plus_difficile": "Impose deux joueurs en sécurité arrière sur chaque tir extérieur à trois points (le plus haut et le tireur).",
+    "progression": "L'exercice suivant met l'accent sur la transition immédiate entre attaque du rebond et repli défensif sur un rythme intense."
+  },
+  {
+    "id": "d10-e5",
+    "lesson_id": "d10",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 rebond-repli : 14 secondes contre contre-attaque éclair",
+    "resume": "En 4c4, l'équipe en attaque gère à la fois la chasse au rebond offensif et l'arrêt immédiat de la relance adverse si le rebond est perdu.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 avec la ligne médiane comme ligne d'essai pour la relance, et une équipe en attente sur le côté. L'attaque joue en 4c4 classique. Dès qu'un tir part, le joueur le plus haut et le tireur assurent l'équilibre (un minimum au rond central, un en soutien) pendant que deux partenaires chargent le rebond. Si l'attaque capte le rebond offensif, elle rejoue 14 secondes. Si la défense capte le rebond, elle attaque la ligne médiane en 5 secondes. Rotation toutes les deux possessions.",
+    "deroulement": [
+      {"etape": "Mise en place des repères", "duree_min": 2, "description": "Rappelle la règle : dès le lâcher de balle, deux au rebond et deux en sécurité ou en contrôle des rebonds longs."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Les équipes enchaînent les possessions avec bonus sur rebonds offensifs ressortis et points défensifs si la relance passe librement."},
+      {"etape": "Ajustement coach", "duree_min": 2, "description": "Fige deux actions pour montrer comment le joueur en sécurité coupe la passe de relance sans faire faute."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Les équipes poursuivent en gardant le rythme élevé et en annonçant les 14 secondes dès la prise de balle."}
+    ],
+    "consignes_coach": [
+      "Tireur de trois points : si tu es haut, protège tout de suite ton repli !",
+      "Deux rebondeurs : contournez côté opposé et battez-vous pour la balle à deux mains.",
+      "Joueur de sécurité : bloque l'axe central, ne laisse aucune passe facile traverser le milieu.",
+      "Après le rebond défensif : stoppez la relance sans faute par derrière !"
+    ],
+    "regles_et_score": "Possession de 16 secondes, remise à 14 secondes sur rebond offensif. Panier normal : 2 ou 3 points. Bonus attaque : +2 points si panier marqué après rebond offensif et passe ressortie, +1 point si finition directe après rebond offensif sans faute. Bonus défense : +2 points si elle franchit la ligne médiane en moins de 5 secondes après rebond défensif sans opposition devant le ballon. Première équipe à 18 points gagne.",
+    "criteres_reussite": [
+      "Moins de 2 relances défensives libres à travers la ligne médiane sur toute la manche.",
+      "Au moins 3 secondes chances construites proprement par équipe.",
+      "Aucun joueur ne reste arrêté après avoir tiré de loin."
+    ],
+    "erreurs_frequentes": [
+      "Le tireur reste immobile à admirer son tir au lieu d'assurer l'équilibre ou de suivre un rebond long.",
+      "Les deux rebondeurs abandonnent après la première touche de balle au lieu de poursuivre l'action.",
+      "Le joueur de sécurité se jette sur une interception risquée au lieu de fermer l'axe central."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un seul joueur en sécurité et deux au rebond.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre : l'équipe qui encaisse un bonus ou rate sa relance cède sa place."
+    },
+    "variante_plus_facile": "La défense doit faire deux passes avant de franchir la ligne médiane après son rebond.",
+    "variante_plus_difficile": "Joue sur tout le terrain si disponible pour obliger le repli complet jusqu'au panier opposé.",
+    "progression": "Le match à thème final réunit les cinq joueurs sur tout le demi-terrain avec arbitrage des 14 secondes et des fautes au rebond."
+  },
+  {
+    "id": "d10-e6",
+    "lesson_id": "d10",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : maîtres des secondes chances",
+    "resume": "Match 5c5 avec gestion des 14 secondes sur rebond offensif et barème récompensant l'équilibre entre attaque du cercle et sécurité arrière.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Utilise un demi-terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les deux minutes. Chaque attaque dispose de 20 secondes, remises à 14 secondes après tout rebond offensif sur l'anneau. Au moment de chaque tir, l'équipe qui attaque doit garder au moins un joueur en sécurité dans l'axe central entre l'arc et la ligne médiane. Si la défense prend le rebond et franchit la ligne médiane en moins de 5 secondes, elle marque un bonus. Deux manches de 5 minutes.",
+    "deroulement": [
+      {"etape": "Briefing du thème", "duree_min": 3, "description": "Rappelle la répartition à cinq (trois au rebond dont le côté faible, deux en sécurité ou un fixe et le tireur) et le barème."},
+      {"etape": "Manche 1", "duree_min": 5, "description": "Match en 5c5 avec annonce à voix haute des « 14 secondes ! » à chaque rebond offensif et suivi de la sécurité."},
+      {"etape": "Mise au point coach", "duree_min": 2, "description": "Fais le point à chaque équipe sur les rebonds perdus par passivité ou sur les failles en sécurité arrière."},
+      {"etape": "Manche 2", "duree_min": 5, "description": "Reprise avec application des corrections et recherche de passes ressorties propres après rebond offensif."},
+      {"etape": "Bilan et enseignements", "duree_min": 3, "description": "Analyse les statistiques simples notées par le remplaçant (rebonds offensifs, paniers en seconde chance, relances encaissées)."}
+    ],
+    "consignes_coach": [
+      "Dès que le tir part : trois dedans, deux qui protègent l'axe et les rebonds longs !",
+      "Intérieurs et côté faible : feintez le bloqueur, ne poussez jamais dans son dos.",
+      "Rebond offensif sous pression : ressortez vite, vous avez 14 secondes pour un tir ouvert !",
+      "En défense : écran de retard d'abord, trouvez votre joueur avant de regarder le ballon !"
+    ],
+    "regles_et_score": "Deux manches de 5 minutes, attaques de 20 secondes remises à 14 secondes après contact avec l'anneau. Panier à 2 points : 2 points ; à 3 points : 3 points. Bonus thème : +1 point par rebond offensif légal capté au-delà du premier, +1 point supplémentaire si la seconde chance aboutit à un panier marqué proprement (ou +2 points après passe ressortie). Malus : -1 point par faute de poussée dans le dos au rebond, et +2 points pour la défense si elle passe la ligne médiane en moins de 5 secondes sans joueur de sécurité devant le ballon. Le meilleur score total gagne.",
+    "criteres_reussite": [
+      "Au moins 3 rebonds offensifs captés légalement par équipe sur l'ensemble du match.",
+      "Zéro situation à 5 joueurs sous le panier sans sécurité arrière.",
+      "Au moins 2 secondes chances converties en points ou en tir ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Oublier de reculer en sécurité lors des deux dernières minutes quand le score est serré.",
+      "Forcer un tir contré après un rebond offensif au lieu d'utiliser les 14 secondes.",
+      "Laisser le joueur côté faible immobile derrière l'arc au lieu d'attaquer l'opposé du tir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain avec les mêmes règles et un joueur ou assistant qui gère le chrono et les points.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : deux équipes jouent une manche de 4 minutes pendant que la troisième compte les rebonds et gère les 14 secondes."
+    },
+    "variante_plus_facile": "Limite la sécurité à un seul joueur désigné à l'avance (toujours le meneur) pour simplifier la répartition.",
+    "variante_plus_difficile": "Joue sur tout le terrain après chaque rebond défensif pour sanctionner directement tout retard de repli par un panier adverse.",
+    "progression": "Ce match conclut l'équilibre attaque-rebond et prépare la leçon suivante sur l'organisation de la contre-attaque en trois couloirs."
+  }
+]

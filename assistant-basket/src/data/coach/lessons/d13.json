@@ -1,0 +1,136 @@
+{
+  "id": "d13",
+  "level": "debutant",
+  "theme": "Transition",
+  "title": "Organiser le repli défensif collectif",
+  "resume": "Tu apprends à ton équipe à basculer instantanément de l'attaque à la défense pour verrouiller le panier et l'axe central, stopper le porteur sans prise de risque inutile et répartir les adversaires à la voix.",
+  "objectif_equipe": "À chaque perte de balle ou tir manqué, les cinq joueurs basculent en moins d'une seconde, protègent l'axe central et la raquette avant de sortir sur les ailes, et contiennent l'attaque adverse sur demi-terrain sans faute antisportive.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Un match se perd souvent sur les quatre secondes qui suivent un tir manqué ou une perte de balle. Cette leçon apprend à tes cinq joueurs à basculer mentalement et physiquement de l'attaque à la défense en un éclair. L'objectif n'est pas de courir chacun vers son adversaire habituel, mais de construire ensemble un mur qui protège d'abord le panier et le couloir central, puis ralentit le porteur de balle. Une équipe qui sprinte en parlant fort oblige l'adversaire à s'arrêter et à jouer sur demi-terrain, là où il marque beaucoup moins facilement. En installant des priorités collectives claires dès la catégorie U13, tu supprimes les paniers faciles encaissés en contre-attaque et tu donnes à ton groupe une vraie solidité."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place une règle simple à quatre priorités identifiées pour les cinq joueurs. Premièrement, dès le tir ou la perte de balle, personne ne râle ni ne regarde l'action : tout le monde bascule. Deuxièmement, le joueur désigné en sécurité arrière, souvent le meneur ou l'arrière le plus haut, recule immédiatement dans l'axe central pour protéger le cercle. Troisièmement, le défenseur le plus proche du ballon fait le « stop ballon » vers la ligne à trois points en orientant le porteur vers la touche, sans interception risquée. Quatrièmement, les trois autres sprintent vers la raquette puis ressortent prendre les attaquants dangereux en criant les prises en charge."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, juge d'abord la vitesse de réaction dans la première seconde qui suit un tir manqué ou une passe interceptée. Si un joueur lève les bras vers l'arbitre ou reste figé sous le panier, le repli commence déjà en infériorité. Vérifie ensuite que le premier rideau stoppe le porteur au moins à hauteur de la ligne à trois points et ferme l'axe central, sans jamais tenter un vol de balle qui ouvre un deux contre un. Observe enfin le bruit dans ta raquette : les joueurs revenus doivent crier « Ballon ! », « J'ai le cercle ! » et montrer du doigt les shooteurs sur les ailes pour éviter deux défenseurs sur le même attaquant."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes jeunes une règle très simple : « D'abord le panier, ensuite le ballon, puis mon joueur. » Dis-leur que l'équipe défend d'abord la maison — la raquette — avant d'aller chercher les visiteurs sur les ailes. Insiste sur l'attitude mentale : un tir raté fait partie du jeu, mais rester arrêté coûte deux points faciles. Pour les aider sur la règle FIBA, sois clair et ferme : si un attaquant te dépasse et file seul au cercle sans personne devant lui, tu as interdiction d'accrocher son bras ou son maillot par derrière, car cela donne deux lancers francs plus la possession à l'adversaire : tu sprintes pour revenir devant."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Après le rebond ou l'interception, 1 reçoit la balle dans l'axe ; 2 et 3 sprintent large sur les ailes ; 4 et 5 suivent dans la deuxième vague.",
+      "defense": "D1 (couverture arrière) recule immédiatement dans l'axe vers la ligne à trois points ; D2 (arrière haut) vient stopper le ballon ; D3, D4 et D5 déclenchent leur sprint plein axe vers la raquette.",
+      "regard_du_coach": "Vérifie qu'aucun des cinq défenseurs ne reste planté à regarder le tir ou la perte de balle et que D1 ferme la passe longue vers le cercle."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 pousse le ballon jusqu'au haut de la raquette pour attaquer ; 2 et 3 arrivent à hauteur de la ligne à trois points ; 4 court vers le coin et 5 suit au sommet.",
+      "defense": "D2 fait le stop ballon en basculant 1 vers la touche droite sans se jeter ; D1 protège l'entrée de la raquette et parle ; D4 sprinte prendre le cercle pendant que D3 et D5 ferment le milieu.",
+      "regard_du_coach": "Observe que D2 reste bas en pas glissés devant 1 et ne tend pas le bras pour une interception risquée."
+    },
+    {
+      "temps": "3",
+      "attaque": "1 ralenti sur l'aile droite cherche 2 au coin ou 3 à l'aile gauche ; 4 et 5 cherchent l'espace en mouvement.",
+      "defense": "D4 verrouille la raquette et crie « J'ai le panier ! » ; D1 et D3 prennent les menaces prioritaires (2 et 3) sur les ailes même si ce ne sont pas leurs vis-à-vis habituels ; D5 revient prendre 5.",
+      "regard_du_coach": "Écoute la communication verbale et vérifie que les cinq défenseurs couvrent le danger le plus proche du cercle sans laisser d'attaquant seul sous l'anneau."
+    },
+    {
+      "temps": "4",
+      "attaque": "L'attaque doit s'installer en jeu posé sur demi-terrain face à une défense replacée.",
+      "defense": "Les cinq défenseurs (D1 à D5) retrouvent leur organisation homme à homme stable ou choisissent de conserver les prises en charge jusqu'au prochain arrêt.",
+      "regard_du_coach": "Confirme que la contre-attaque adverse est stoppée avant tout tir facile et que l'équipe reste compacte et prête à défendre la possession."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande-lui d'être la première digue du repli dès le départ du tir ou la perte de balle. Il recule le premier dans l'axe central pour couper la relance longue et annonce à voix haute qui stoppe le ballon et qui protège le cercle.",
+    "arriere": "Demande-lui de partager la sécurité arrière avec le meneur lorsqu'un coéquipier tire ou pénètre. Il sprinte vers l'axe puis sort stopper le porteur adverse vers la ligne de touche sans jamais tenter un vol de balle risqué.",
+    "ailier": "Demande-lui de déclencher un sprint plein effort dès la perte de possession, surtout s'il était au rebond ou dans le coin. Il traverse d'abord vers la raquette pour fermer le deuxième rideau avant de sortir contester sur une aile.",
+    "ailier_fort": "Demande-lui d'abandonner le rebond offensif dès que la balle est sécurisée par l'adversaire pour courir en ligne droite vers sa propre raquette. Il doit protéger le couloir central et parler fort pour orienter les prises en charge.",
+    "pivot": "Demande-lui de sprinter immédiatement dans l'axe vers son propre cercle pour prendre en charge l'attaquant le plus profond. Une fois ancré sous l'anneau, il devient la voix de la défense pour guider ses extérieurs."
+  },
+  "points_observation": [
+    "Temps de bascule inférieur à 1 seconde pour les cinq joueurs après un tir manqué ou une balle perdue.",
+    "Présence systématique d'au moins un joueur en sécurité arrière au départ du tir offensif.",
+    "Le premier défenseur contient le porteur hors de l'axe central et le dévie vers une ligne de touche.",
+    "Les joueurs qui reviennent sprintent d'abord vers la raquette avant d'écarter vers les ailes.",
+    "Communication audible (« Ballon ! », « Panier ! », « J'ai le 3 ! ») pendant les prises en charge.",
+    "Zéro faute antisportive de frustration ou accrochage par derrière quand un attaquant est devant."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Des joueurs restent arrêtés sous le panier offensif après un tir manqué ou contestent une décision.",
+      "cause": "Frustration émotionnelle ou habitude de regarder la balle rebondir au lieu d'anticiper le changement de statut.",
+      "correction_coach": "Installe une règle à l'entraînement : tout joueur qui lève les bras ou marche sur le repli offre 1 point immédiat à l'équipe adverse."
+    },
+    {
+      "erreur": "Le défenseur le plus proche du ballon tente une interception risquée et se fait éliminer.",
+      "cause": "Il cherche le coup d'éclat individuel au lieu de ralentir le ballon pour donner du temps à ses coéquipiers.",
+      "correction_coach": "Demande-lui de garder les deux mains écartées et d'orienter le porteur vers la touche sans jamais tendre le bras devant lui."
+    },
+    {
+      "erreur": "Les défenseurs courent directement vers leur adversaire habituel sur les ailes en laissant l'axe vide.",
+      "cause": "Ils appliquent un réflexe de demi-terrain « chacun son joueur » au lieu de protéger d'abord le cercle.",
+      "correction_coach": "Trace au sol ou matérialise avec des plots le couloir de la raquette que chacun doit toucher en repli avant de ressortir sur une aile."
+    },
+    {
+      "erreur": "Un joueur battu retient l'attaquant par le maillot ou le bras en fin de contre-attaque.",
+      "cause": "Panique face au double-pas imminent et méconnaissance de la sanction FIBA.",
+      "correction_coach": "Rappelle la règle FIBA (faute antisportive = 2 LF + possession) et entraîne le sprint de poursuite pour revenir contester verticalement devant le cercle."
+    }
+  ],
+  "retenir": [
+    "Changement de statut immédiat : dès la perte ou le tir, les cinq deviennent défenseurs.",
+    "Priorité absolue au panier et au couloir central avant de chercher son adversaire habituel.",
+    "Stopper le ballon vers la touche sans jamais se jeter ni faire de faute par derrière.",
+    "Parler fort depuis la raquette pour répartir les attaquants dangereux."
+  ],
+  "quiz": [
+    {
+      "question": "Ton équipe manque un tir et quatre joueurs étaient près du cercle, mais ton arrière était en sécurité haute. L'adversaire capte le rebond et pousse vite dans l'axe. Que doit faire cet arrière en priorité ?",
+      "options": [
+        "Sprinter sur l'aile droite retrouver l'adversaire qui porte son numéro",
+        "Tenter une interception agressive dès le rond central",
+        "Reculer dans l'axe pour protéger la raquette puis stopper le porteur en l'orientant vers la touche",
+        "Attendre sous son propre panier sans bouger jusqu'au retour des intérieurs"
+      ],
+      "bonne": 2,
+      "explication": "En couverture arrière, il doit d'abord fermer le couloir central pour empêcher la passe facile au panier, puis contenir le porteur vers la ligne de touche afin d'offrir le temps du repli aux quatre autres joueurs."
+    },
+    {
+      "question": "Lors d'un repli en 3 contre 3, ton ailier et ton meneur courent tous les deux vers le porteur de balle et laissent un attaquant seul sous le panier. Quelle erreur collective observes-tu ?",
+      "options": [
+        "Un excès de vitesse en contre-attaque",
+        "Un manque de communication sur les prises en charge et l'oubli de la protection prioritaire du cercle",
+        "Un mauvais placement au rebond offensif",
+        "Une faute d'écran en mouvement"
+      ],
+      "bonne": 1,
+      "explication": "Sans communication (« Ballon ! », « Panier ! ») et sans la règle d'or qui oblige à verrouiller d'abord l'attaquant le plus proche du cercle, deux joueurs se retrouvent sur le même porteur."
+    },
+    {
+      "question": "Pendant le match, ton pivot est battu en contre-attaque et attrape le bras de l'attaquant par derrière alors qu'aucun coéquipier n'est devant lui. Que lui expliques-tu au temps mort ?",
+      "options": [
+        "Que c'est une bonne faute tactique pour éviter deux points faciles",
+        "Qu'en FIBA c'est une faute antisportive (2 lancers francs et possession) et qu'il doit sprinter sans accrocher",
+        "Que l'arbitre aurait dû siffler seulement une remise en jeu",
+        "Qu'il aurait dû tenter un plaquage avec les deux mains pour obtenir l'entre-deux"
+      ],
+      "bonne": 1,
+      "explication": "En règles FIBA, retenir par derrière ou couper illégalement une contre-attaque sans défenseur entre l'attaquant et le panier entraîne une faute antisportive, très coûteuse pour l'équipe."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de points encaissés sur contre-attaque directe ou double-pas non contesté.",
+    "Pourcentage de replis où la sécurité arrière stoppe le porteur avant la ligne à trois points.",
+    "Nombre de fautes antisportives ou de paniers + faute concédés par retard en transition."
+  ],
+  "duree_presentation_min": 10
+}

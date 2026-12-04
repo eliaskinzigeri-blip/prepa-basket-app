@@ -1,0 +1,137 @@
+{
+  "id": "d08",
+  "level": "debutant",
+  "theme": "Attaque",
+  "title": "Pénétrer puis passer (drive and kick) : attaquer et ressortir en équipe",
+  "resume": "Tu enseignes à l'équipe comment fixer l'aide défensive par une pénétration droite, tout en synchronisant le placement des quatre joueurs sans ballon pour ouvrir la passe ressortie et la passe supplémentaire.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, dès qu'un joueur pénètre dans la raquette tête haute, il finit au cercle sans aide ou s'arrête sur deux pieds pour ressortir vers un partenaire qui a glissé ou remonté derrière l'arc.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Pénétrer vers le panier ne sert pas uniquement à marquer en double-pas : c'est le moteur du jeu collectif. Dans l'action de pénétration-ressortie, le porteur attaque un intervalle pour forcer un deuxième défenseur à quitter son attaquant et venir fermer la raquette. Pour toi, coach, cette action n'existe que si les cinq joueurs réagissent ensemble. Dès que le porteur entre dans la peinture tête haute, les quatre autres attaquants doivent élargir les angles autour de l'arc au lieu de rester figés ou de couper dans ses pieds. Si aucune aide ne sort, le porteur termine au cercle ; si l'aide s'engage, la passe ressortie crée un tir grand ouvert ou une passe supplémentaire."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Place cinq attaquants derrière la ligne à trois points : 1 au sommet, 2 et 3 sur les ailes, 4 et 5 dans les coins. Installe cinq défenseurs en position d'aide dans la raquette et derrière les lignes de passe. Lance le jeu depuis le sommet ou une aile : le porteur attaque droit vers un couloir en gardant la tête haute et les deux pieds prêts à s'arrêter avant le choc. Demande aux non-porteurs côté ballon de glisser vers le coin si le dribble vient vers eux, ou de remonter du coin vers l'aile si le porteur attaque la ligne de fond. Côté opposé, les joueurs restent larges prêts pour la passe supplémentaire."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Observe d'abord la trajectoire et le regard du dribbleur : attaque-t-il droit vers la raquette avec la tête levée, ou contourne-t-il trop large en regardant ses mains ? Regarde ensuite son dernier appui : s'arrête-t-il sur deux pieds solides pour fixer l'aide avant de passer, ou saute-t-il en l'air à l'aveugle sous le panier ? Côté sans ballon, surveille les déplacements autour de l'arc. Si un joueur du côté fort se rapproche du dribbleur, arrête immédiatement l'action pour montrer qu'il amène son défenseur dans la raquette. Vérifie enfin que le receveur de la passe ressortie lit la rotation défensive pour tirer ou enchaîner par une passe supplémentaire."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à l'équipe que le dribbleur crée le deux contre un, mais que ses partenaires marquent le panier grâce à leur placement. Donne une règle simple pour le porteur : « Pas d'aide, je finis ; une aide devant moi, deux pieds au sol et je ressors ». Montre concrètement pourquoi sauter pour passer détruit l'action : en l'air, le joueur n'a plus de choix et perd la balle. Pour les non-porteurs, utilise une image simple : « Fuyez le dribble en restant derrière l'arc ». Précise que glisser au coin ou remonter à l'aile permet toujours au porteur de voir deux cibles dégagées sans se retourner."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 au sommet déborde D1 et pénètre fort dans l'axe vers le coude droit. 2 est sur l'aile droite, 5 dans le coin droit, 3 sur l'aile gauche et 4 dans le coin gauche.",
+      "defense": "D1 est battu sur la hanche de 1. D2 ferme l'aile, D5 s'enfonce en aide dans la raquette, D3 et D4 resserrent sur l'axe côté faible.",
+      "regard_du_coach": "1 garde la tête levée et attaque vers le cœur de la raquette, sans ralentir ni baisser les yeux sur son dribble."
+    },
+    {
+      "temps": "2",
+      "attaque": "D5 monte fermer la raquette devant 1. 5 remonte du coin droit vers le poste bas ou s'efface si 2 glisse, tandis que 2 glisse vers le coin droit et 3 remplace le sommet.",
+      "defense": "D1 poursuit 1, D5 sort devant lui pour provoquer un deux contre un, D2 hésite entre 2 au coin et l'aide, D3 et D4 restent dans la peinture.",
+      "regard_du_coach": "Les joueurs sans ballon bougent pendant le dribble pour dégager les lignes de passe, jamais vers le porteur."
+    },
+    {
+      "temps": "3",
+      "attaque": "1 s'arrête sur deux appuis avant D5 et déclenche la passe ressortie vers 2 grand ouvert dans le coin droit. 3 est au sommet, 4 remonte du coin gauche à l'aile gauche, 5 reste à l'opposé.",
+      "defense": "D5 est bloqué sur 1, D2 sprinte fort pour fermer le tir de 2, tandis que D3 pivote vers le sommet.",
+      "regard_du_coach": "1 n'a pas sauté avant de passer et 2 a déjà les pieds orientés vers le cercle pour décider en rythme."
+    },
+    {
+      "temps": "4",
+      "attaque": "D2 arrive trop près de 2 : 2 refuse le tir contesté et enchaîne une passe supplémentaire vers 3 au sommet ou 4 sur l'aile gauche, pendant que 1 libère l'espace.",
+      "defense": "D2 est dépassé par la passe, D3 et D4 courent en retard pour couvrir le renversement côté faible.",
+      "regard_du_coach": "Le ballon va plus vite que la défense : la passe supplémentaire crée un tir ouvert sans même re-dribbler."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'attaquer franchement l'intervalle depuis le sommet, tête haute, de fixer l'aide avant de lâcher la balle et de ne jamais sauter pour passer.",
+    "arriere": "Demande au 2 de glisser vers le coin quand le porteur pénètre sur son côté ou de remonter à l'aile si la ligne de fond est attaquée, prêt à tirer en réception ou à relancer vite.",
+    "ailier": "Demande au 3 d'occuper l'aile ou le coin côté faible, de remonter en soutien si besoin et de punir les rotations défensives par un tir ouvert ou une nouvelle pénétration.",
+    "ailier_fort": "Demande au 4, lorsqu'il joue à l'extérieur, d'élargir dans le coin pour ouvrir l'axe, et s'il est proche du cercle, de se placer à l'opposé du porteur pour recevoir une passe courte.",
+    "pivot": "Demande au 5 de libérer la raquette au moment du départ en dribble en glissant vers le coin court opposé au porteur, prêt à finir sur une passe courte si son défenseur sort aider."
+  },
+  "points_observation": [
+    "Le porteur pénètre en ligne droite avec la tête levée vers le deuxième rideau défensif.",
+    "S'il n'y a aucune aide devant lui, il conclut au cercle au lieu de passer inutilement.",
+    "Devant une aide, le porteur s'arrête sur deux pieds au sol avant de déclencher la passe ressortie.",
+    "Les non-porteurs s'écartent le long de l'arc (glissement au coin ou remontée à l'aile) sans jamais couper dans le dribble.",
+    "Le receveur de la passe ressortie lit immédiatement : tir ouvert si libre, ou passe supplémentaire si un défenseur sort fort.",
+    "Le groupe communique en annonçant les passes libres et la présence de l'aide."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le porteur dribble tête baissée et fonce dans l'aide sans voir ses partenaires démarqués.",
+      "cause": "Il est uniquement concentré sur son ballon ou sur la finition individuelle.",
+      "correction_coach": "Place-toi face à la raquette avec un chasuble levé ou baissé ; le dribbleur doit annoncer la couleur en pénétrant avant de passer."
+    },
+    {
+      "erreur": "Le porteur saute en l'air sous le panier avant d'avoir identifié son receveur.",
+      "cause": "Il cherche à finir trop loin puis panique devant l'aide qui ferme le cercle.",
+      "correction_coach": "Impose un arrêt à deux temps (un-deux au sol) avant la zone réservée dès qu'un défenseur aide ; toute passe sautée rend la balle à la défense."
+    },
+    {
+      "erreur": "Un coéquipier sans ballon coupe vers le porteur ou reste planté dans son couloir.",
+      "cause": "Il veut aider en se rapprochant, sans comprendre qu'il amène un défenseur supplémentaire.",
+      "correction_coach": "Matérialise les repères au sol avec des plots derrière l'arc et demande aux non-porteurs de toucher ou viser le plot libre dès que le dribble part."
+    },
+    {
+      "erreur": "Le receveur extérieur force un tir contesté au lieu de faire la passe supplémentaire.",
+      "cause": "Il pense que l'action est terminée après la première passe ressortie.",
+      "correction_coach": "Installe la règle « deux avantages » : si le défenseur sort vite sur toi après une passe ressortie, re-passe ou réattaque dans la seconde."
+    }
+  ],
+  "retenir": [
+    "Pénètre tête haute : pas d'aide égale finition au cercle.",
+    "Fixe l'aide sur deux pieds au sol avant de déclencher la passe ressortie.",
+    "Sans ballon, fuis le dribble en restant large derrière l'arc.",
+    "Glissement au coin ou remontée à l'aile ouvrent toujours la ligne de passe.",
+    "Face à une rotation rapide, enchaîne par une passe supplémentaire."
+  ],
+  "quiz": [
+    {
+      "question": "Ton meneur pénètre depuis le sommet vers l'aile droite. Que doit faire l'ailier placé sur l'aile droite ?",
+      "options": [
+        "Couper vers le panier devant le meneur pour recevoir une passe courte",
+        "Venir se placer au coude droit pour offrir un appui proche",
+        "Glisser vers le coin droit derrière l'arc pour ouvrir l'angle de passe",
+        "Rester immobile même si le meneur lui fonce dessus"
+      ],
+      "bonne": 2,
+      "explication": "En glissant vers le coin droit (drift), l'ailier s'éloigne du couloir du porteur, empêche son défenseur d'aider sans risque et reste dans le champ visuel du meneur."
+    },
+    {
+      "question": "Pendant la séance, tes joueurs sautent souvent en l'air sous l'arceau avant de chercher une passe. Quelle consigne corrige le problème ?",
+      "options": [
+        "Interdire complètement de pénétrer dans la raquette",
+        "Imposer un arrêt sur deux appuis au sol devant l'aide avant de lâcher la balle",
+        "Demander de sauter plus haut pour passer au-dessus des bras",
+        "Rapprocher tous les extérieurs dans la peinture"
+      ],
+      "bonne": 1,
+      "explication": "S'arrêter à deux pieds au sol permet de garder son pivot, de lire la réaction de l'aide et d'envoyer une passe précise sans marcher ni perte de balle."
+    },
+    {
+      "question": "Le joueur dans le coin reçoit la passe ressortie, mais un défenseur arrive déjà bras levés sur lui. Que dois-tu attendre de l'équipe ?",
+      "options": [
+        "Qu'il prenne un tir difficile pour ne pas casser l'action",
+        "Qu'il recule jusqu'au milieu de terrain pour recommencer",
+        "Qu'il enchaîne vite une passe supplémentaire vers le partenaire laissé libre par la rotation",
+        "Que tout le monde se jette au rebond offensif avant le tir"
+      ],
+      "bonne": 2,
+      "explication": "Quand un défenseur fait une rotation pour fermer le premier receveur, un autre attaquant devient libre : la passe supplémentaire exploite le décalage déjà créé."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de passes ressorties propres déclenchées avec les deux pieds au sol devant une aide défensive.",
+    "Nombre de pertes de balle sur passe sautée en l'air dans la raquette.",
+    "Nombre de tirs ouverts obtenus après une pénétration-ressortie ou une passe supplémentaire enchaînée."
+  ],
+  "duree_presentation_min": 10
+}
