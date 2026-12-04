@@ -6,7 +6,7 @@ import { buildPlan, swapExercise, upcomingSessions } from "../lib/planner";
 import { useStore } from "../lib/store";
 import type { CoachLesson, Exercise, Plan } from "../lib/types";
 
-const KIND: Record<string, string> = { echauffement: "Échauffement", theorie: "Leçon", exercice: "Exercice", retour: "Bilan" };
+const KIND: Record<string, string> = { echauffement: "Échauffement", theorie: "Leçon", exercice: "Exercice", match: "Match · conseillé", retour: "Bilan" };
 
 export function Trainings() {
   const { team, seen, logs, plans, savePlan, togglePlanDone } = useStore();

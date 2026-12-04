@@ -51,6 +51,9 @@ function lessonScore(l: CoachLesson, exos: Exercise[], team: Team, logs: Exercis
   return s;
 }
 
+/** U9 à U15 : la séance se termine par un match à conditions (conseillé, jamais imposé). */
+export const isYouth = (category: string | null) => /U\s?(9|1[0-5])\b/i.test(category ?? "");
+
 const WARMUP = "Échauffement progressif : mobilité, courses, puis passes en mouvement avec ballon (jeu à thème léger lié à la séance).";
 
 export interface PlanInput { team: Team; slot: Slot; date: string; lessons: CoachLesson[]; exercises: Exercise[]; seen: Set<string>; logs: ExerciseLog[] }
@@ -66,7 +69,9 @@ export function buildPlan({ team, slot, date, lessons, exercises, seen, logs }: 
   const warm = Math.min(10, Math.max(5, Math.round(slot.duration * 0.12)));
   const cool = slot.duration >= 60 ? 5 : 3;
   const blocks: PlanBlock[] = [{ kind: "echauffement", title: "Échauffement", duration: warm, note: WARMUP }];
-  let budget = slot.duration - warm - cool;
+  const youth = isYouth(team.category) && slot.duration >= 40;
+  const matchMin = youth ? Math.min(20, Math.max(10, Math.round(slot.duration * 0.2))) : 0;
+  let budget = slot.duration - warm - cool - matchMin;
   const focus: CoachLesson[] = [];
   const nFocus = slot.duration >= 90 ? 2 : 1;
 
@@ -83,7 +88,7 @@ export function buildPlan({ team, slot, date, lessons, exercises, seen, logs }: 
     const tier = targetTier(exos, logs, team.level_score);
     const doneIds = new Set(logs.map((x) => x.exercise_id));
     const dist = (e: Exercise) => Math.abs(TIERS.indexOf(e.difficulte) - TIERS.indexOf(tier));
-    const cand = [...exos].sort((a, b) => dist(a) - dist(b) || Number(doneIds.has(a.id)) - Number(doneIds.has(b.id)) || TYPE_ORDER[a.type] - TYPE_ORDER[b.type]);
+    const cand = [...exos].filter((e) => !youth || e.type !== "match_a_theme").sort((a, b) => dist(a) - dist(b) || Number(doneIds.has(a.id)) - Number(doneIds.has(b.id)) || TYPE_ORDER[a.type] - TYPE_ORDER[b.type]);
     const chosen: Exercise[] = [];
     for (const e of cand) {
       if (e.duree_min <= left - (chosen.length ? 0 : 0) && dist(e) <= 1) { chosen.push(e); left -= e.duree_min; }
@@ -98,9 +103,28 @@ export function buildPlan({ team, slot, date, lessons, exercises, seen, logs }: 
     budget -= lessonBudget - left;
     focus.push(l);
   }
+  if (youth) {
+    const usedIds = new Set(blocks.map((b) => b.exerciseId));
+    let pick: Exercise | undefined; let pickLesson: CoachLesson | undefined;
+    for (const l of focus) {
+      const exos = byLesson.get(l.id)!.filter((e) => e.type === "match_a_theme" && !usedIds.has(e.id));
+      if (!exos.length) continue;
+      const tier = targetTier(byLesson.get(l.id)!, logs, team.level_score);
+      const e = [...exos].sort((a, b) => Math.abs(TIERS.indexOf(a.difficulte) - TIERS.indexOf(tier)) - Math.abs(TIERS.indexOf(b.difficulte) - TIERS.indexOf(tier)))[0];
+      pick = e; pickLesson = l; break;
+    }
+    const tight = slot.duration < 60 || blocks.some((b) => b.kind === "theorie");
+    const advice = tight ? "Conseillé, mais la séance est chargée : écourte-le ou saute-le si le temps manque." : "Conseillé pour finir la séance : les joueurs remettent en jeu ce qu'ils viennent de travailler.";
+    const free = Math.max(0, budget) ;
+    const duration = matchMin + free;
+    blocks.push(pick && pickLesson
+      ? { kind: "match", title: pick.titre, duration, exerciseId: pick.id, lessonId: pickLesson.id, optional: true, note: `${advice} Pour marquer : ${pick.regles_et_score}` }
+      : { kind: "match", title: "Match à thème", duration, optional: true, note: `${advice} Joue en 5 contre 5 avec une condition liée à la séance : un panier ne compte que si l'équipe a réussi la notion du jour (ex. 2 passes avant de tirer, ou un panier marqué après un écran).` });
+    budget = 0;
+  }
   blocks.push({ kind: "retour", title: "Retour au calme et bilan", duration: cool, note: "Étirements, une question à l'équipe sur la notion du jour, puis note le retour sur chaque exercice dans l'app." });
   const total = blocks.reduce((s, b) => s + b.duration, 0);
-  if (total < slot.duration) { const ex = [...blocks].reverse().find((b) => b.kind === "exercice"); if (ex) ex.duration += Math.min(slot.duration - total, 5); }
+  if (total < slot.duration) { const ex = [...blocks].reverse().find((b) => b.kind === "match" || b.kind === "exercice"); if (ex) ex.duration += Math.min(slot.duration - total, 5); }
   return {
     plan_date: date, duration_min: slot.duration,
     title: focus.length ? `Séance : ${focus.map((f) => f.title).join(" + ")}` : "Séance libre",
@@ -111,18 +135,23 @@ export function buildPlan({ team, slot, date, lessons, exercises, seen, logs }: 
 /** Remplace l'exercice d'un bloc par un exercice de la même leçon, un cran plus facile ou plus difficile. */
 export function swapExercise(plan: Plan, blockIndex: number, direction: -1 | 1, exercises: Exercise[], players: number): Plan | null {
   const b = plan.blocks[blockIndex];
-  if (!b || b.kind !== "exercice" || !b.exerciseId || !b.lessonId) return null;
-  const sibs = exercises.filter((e) => e.lesson_id === b.lessonId);
+  if (!b || (b.kind !== "exercice" && b.kind !== "match") || !b.exerciseId || !b.lessonId) return null;
+  const sibs = exercises.filter((e) => e.lesson_id === b.lessonId && (b.kind === "match" ? e.type === "match_a_theme" : true));
   const cur = sibs.find((e) => e.id === b.exerciseId);
   if (!cur) return null;
   const tier = TIERS.indexOf(cur.difficulte) + direction;
   if (tier < 0 || tier > 2) return null;
   const used = new Set(plan.blocks.map((x) => x.exerciseId));
-  const slack = plan.duration_min - plan.blocks.reduce((t, x) => t + x.duration, 0) + b.duration;
-  const cands = sibs.filter((e) => e.difficulte === TIERS[tier] && !used.has(e.id) && e.duree_min <= slack);
+  const matchIdx = plan.blocks.findIndex((x) => x.kind === "match");
+  const shrink = b.kind === "exercice" && matchIdx >= 0 ? Math.max(0, plan.blocks[matchIdx].duration - 10) : 0; // le match rend du temps si besoin
+  const slack = plan.duration_min - plan.blocks.reduce((t, x) => t + x.duration, 0) + b.duration + shrink;
+  const cands = sibs.filter((e) => e.difficulte === TIERS[tier] && !used.has(e.id) && (b.kind === "match" || e.duree_min <= slack));
   const next = cands.sort((a, c) => Math.abs(a.duree_min - b.duration) - Math.abs(c.duree_min - b.duration))[0];
+  if (b.kind === "match" && !next) return null;
   if (!next) return null;
   const adapt = players < next.effectif.min ? next.adaptation_effectif.moins_de_joueurs : players > next.effectif.max ? next.adaptation_effectif.plus_de_joueurs : undefined;
-  const blocks = plan.blocks.map((x, i) => (i === blockIndex ? { ...x, title: next.titre, duration: next.duree_min, exerciseId: next.id, note: adapt ? `Avec ${players} joueurs : ${adapt}` : next.resume } : x));
+  const blocks = plan.blocks.map((x, i) => (i === blockIndex ? { ...x, title: next.titre, duration: b.kind === "match" ? b.duration : next.duree_min, exerciseId: next.id, note: b.kind === "match" ? `${b.note?.split(" Pour marquer :")[0] ?? ""} Pour marquer : ${next.regles_et_score}` : adapt ? `Avec ${players} joueurs : ${adapt}` : next.resume } : x));
+  const over = blocks.reduce((t, x) => t + x.duration, 0) - plan.duration_min;
+  if (over > 0 && matchIdx >= 0) blocks[matchIdx] = { ...blocks[matchIdx], duration: blocks[matchIdx].duration - over };
   return { ...plan, blocks };
 }

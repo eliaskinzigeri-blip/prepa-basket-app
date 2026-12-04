@@ -62,4 +62,22 @@ describe("planificateur", () => {
     }
     expect(swapExercise(p, 0, 1, exercises, 10)).toBeNull();
   });
+  it("U13/U15 : la séance finit par un match conseillé, avec les conditions pour marquer", () => {
+    const p = buildPlan({ team, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d01"]), logs: [] });
+    const m = p.blocks.at(-2)!;
+    expect(m.kind).toBe("match");
+    expect(m.optional).toBe(true);
+    expect(m.exerciseId).toBeTruthy();
+    expect(exercises.find((e) => e.id === m.exerciseId)!.type).toBe("match_a_theme");
+    expect(m.duration).toBeGreaterThanOrEqual(10);
+    expect(p.blocks.filter((b) => b.kind === "exercice").every((b) => exercises.find((e) => e.id === b.exerciseId)!.type !== "match_a_theme")).toBe(true);
+  });
+  it("séance courte ou chargée : le match reste conseillé mais peut être sauté", () => {
+    const p = buildPlan({ team, slot: { ...slot, duration: 45 }, date: "2026-12-08", lessons, exercises, seen: new Set(), logs: [] });
+    expect(p.blocks.some((b) => b.kind === "match" && /chargée/.test(b.note ?? ""))).toBe(true);
+  });
+  it("catégorie adulte : pas de match imposé", () => {
+    const p = buildPlan({ team: { ...team, category: "Seniors" }, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d01"]), logs: [] });
+    expect(p.blocks.some((b) => b.kind === "match")).toBe(false);
+  });
 });

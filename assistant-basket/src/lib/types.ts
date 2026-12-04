@@ -43,8 +43,10 @@ export interface Team {
 export interface ExerciseLog { id: string; exercise_id: string; lesson_id: string; feedback: Feedback; note: string | null; done_at: string }
 
 export interface PlanBlock {
-  kind: "echauffement" | "theorie" | "exercice" | "retour";
+  kind: "echauffement" | "theorie" | "exercice" | "match" | "retour";
   title: string; duration: number; note?: string; exerciseId?: string; lessonId?: string;
+  /** Conseillé mais pas obligatoire : à écourter ou sauter si la séance est trop chargée. */
+  optional?: boolean;
 }
 export interface Plan {
   id?: string; plan_date: string; duration_min: number; title: string; focus_lesson_ids: string[]; blocks: PlanBlock[]; done?: boolean;
