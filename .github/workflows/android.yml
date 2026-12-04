@@ -101,3 +101,4 @@ jobs:
           gh release create "ami-android-$APP_VERSION" PrepaBasket-ami.apk --title "APK Android (ami) $APP_VERSION" \
             --notes "APK Android pour l'édition ailier fort. Autorise l'installation d'apps inconnues sur le téléphone, puis ouvre le fichier." \
             --prerelease --latest=false
+# relance 1796390456

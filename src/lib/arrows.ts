@@ -4,7 +4,7 @@ import { dist, type FlecheType, type Pt } from "./practice";
 export const ARROW_STYLE: Record<FlecheType, { color: string; width: number; dash?: string }> = {
   passe: { color: "#ffffff", width: 0.9, dash: "2.2 1.6" },
   coupe: { color: "#7ad7ff", width: 1.1 },
-  dribble: { color: "#ffb054", width: 1.7 },
+  dribble: { color: "#ffb054", width: 1.0 },
   ecran: { color: "#ffd54a", width: 1.1 },
 };
 
@@ -18,7 +18,7 @@ export const ARROW_NAME: Record<FlecheType, string> = {
 export const SCREEN_BAR_HALF = 3.6;
 export const SCREEN_BAR_WIDTH = 1.8;
 
-const ZIGZAG_AMP = 1.6;
+const ZIGZAG_AMP = 1.3;
 const ZIGZAG_PERIOD = 3.2;
 const ZIGZAG_MIN_LEN = 4;
 
