@@ -141,7 +141,7 @@ input[type="time"].input,input[type="date"].input{color-scheme:dark}
 @keyframes slide{0%,100%{transform:translateX(-18px)}50%{transform:translateX(18px)}}
 /* Chips longues (équipes FFBB, compétitions) : retour à la ligne plutôt que débordement */
 .wrap .pb-chip{white-space:normal;height:auto;min-height:40px;padding-top:9px;padding-bottom:9px;line-height:18px;text-align:left;max-width:100%}
-html,body{overflow-x:hidden}
+html,body{overflow-x:clip}
 .screen{overflow-x:clip}
 input[type="time"].input::-webkit-calendar-picker-indicator{display:none}
 .pb-li .input{min-width:0}

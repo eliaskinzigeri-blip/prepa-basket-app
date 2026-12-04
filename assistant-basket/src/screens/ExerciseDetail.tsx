@@ -50,6 +50,7 @@ export function ExerciseDetail() {
           {sibs.filter((e) => e.difficulte === exo.difficulte).map((e, i) => <Chip key={e.id} active={e.id === exo.id} onClick={() => nav(`/exercice/${e.id}`, { replace: true })}>Variante {i + 1}</Chip>)}
         </div>) : null}
       {lesson ? <Link to={`/lecons/${lesson.id}`} className="link">Leçon : {lesson.title}</Link> : null}
+      <Link to={`/exercice/${exo.id}/jouer`} className="pb-btn primary lg" style={{ display: "flex", justifyContent: "center", margin: "12px 0 0" }}>Lancer l'exercice pas à pas</Link>
       <div className="stack" style={{ marginTop: 12 }}>
         {adapt ? <div className="pb-glass acc-match" style={{ padding: 14 }}><div className="lbl">Avec tes {players} joueurs</div><p className="body" style={{ margin: "4px 0 0" }}>{adapt}</p></div> : null}
         {steps.length ? (

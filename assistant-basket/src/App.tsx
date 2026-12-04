@@ -2,6 +2,7 @@ import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { BottomNav, Spinner } from "./components/ui";
 import { useStore } from "./lib/store";
 import { Auth } from "./screens/Auth";
+import { ExercisePlayer } from "./screens/ExercisePlayer";
 import { ExerciseDetail } from "./screens/ExerciseDetail";
 import { Home } from "./screens/Home";
 import { LessonDetail, LessonInteractive, Lessons } from "./screens/Lessons";
@@ -24,6 +25,7 @@ export function App() {
         <Route path="/lecons/:id" element={<LessonDetail />} />
         <Route path="/lecons/:id/interactif" element={<LessonInteractive />} />
         <Route path="/exercice/:id" element={<ExerciseDetail />} />
+        <Route path="/exercice/:id/jouer" element={<ExercisePlayer />} />
         <Route path="/entrainements" element={<Trainings />} />
         <Route path="/match" element={<MatchList />} />
         <Route path="/match/:id" element={<MatchStrategy />} />
@@ -31,7 +33,7 @@ export function App() {
         <Route path="/equipe/modifier" element={<Onboarding edit />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-      {pathname.endsWith("/interactif") ? null : <BottomNav />}
+      {pathname.endsWith("/interactif") || pathname.endsWith("/jouer") ? null : <BottomNav />}
     </div>
   );
 }

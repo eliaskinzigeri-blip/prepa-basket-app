@@ -52,6 +52,7 @@ export function Trainings() {
                   return (
                     <div key={i} style={{ marginBottom: 8 }}>
                       {to ? <Link to={to} className="pb-glass inset" style={{ display: "block", color: "inherit", textDecoration: "none" }}>{inner}</Link> : <div className="pb-glass inset">{inner}</div>}
+                      {cur ? <Link to={`/exercice/${cur.id}/jouer`} className="pb-btn primary" style={{ display: "flex", justifyContent: "center", marginTop: 6 }}>Lancer pas à pas</Link> : null}
                       {cur ? <div className="grid2" style={{ marginTop: 6 }}>
                         <button type="button" className="pb-btn" disabled={!can(-1)} onClick={() => swap(-1)}>Plus facile</button>
                         <button type="button" className="pb-btn" disabled={!can(1)} onClick={() => swap(1)}>Plus difficile</button>
