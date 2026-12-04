@@ -1,0 +1,158 @@
+// Assistant basket : stratégie de match et chatbot coach, via l'API Groq.
+// IA : Groq (GROQ_API_KEY, la même clé que Prépa Basket) d'abord ; Gemini (GEMINI_API_KEY) part en secours après 10 s ou dès que Groq échoue.
+// Les clés restent dans les secrets du projet : elles ne sont jamais dans l'APK.
+import "jsr:@supabase/functions-js/edge-runtime.d.ts";
+
+const cors = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+};
+const GROQ_MODELS = (Deno.env.get("GROQ_MODELS") ?? "llama-3.3-70b-versatile").split(",");
+const GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"];
+const HEDGE_MS = 10000;
+type Msg = { role: string; content: string };
+const json = (body: unknown, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
+
+const SYSTEM = `Tu es l'assistant technique d'un entraîneur de basket de jeunes (U13, U15, puis toutes catégories). Tu écris en français, en tutoyant le coach, avec des consignes que l'on peut dire telles quelles au bord du terrain.
+
+RÈGLES ABSOLUES (à respecter pour CHAQUE réponse) :
+1. NIVEAU : adapte la complexité au niveau de l'équipe (division, score de niveau de 1 à 5, catégorie, effectif). Niveau 1-2 : 1 attaque simple + 1 défense simple. Niveau 3 : 2 variantes. Niveau 4-5 : plusieurs systèmes et ajustements en cours de match.
+2. LEÇONS VUES : tu ne construis la stratégie QUE sur les notions des leçons que le coach a déjà vues avec l'équipe (liste fournie). Cite leur titre entre guillemets quand tu t'en sers. Si une notion utile n'a pas été vue, écris « À introduire à l'entraînement : … » au lieu de l'imposer en match.
+3. EXERCICES VUS : appuie-toi sur les exercices déjà travaillés (liste fournie, avec le retour du coach : compris / moyen / difficile). Ce qui est « difficile » ou « moyen » reste simple en match ; ce qui est « compris » peut être le cœur du plan de jeu.
+4. EFFECTIF ET TEMPS DE JEU : tiens compte du nombre de joueurs pour les rotations et les fautes.
+5. ADVERSAIRE ET PROBLÈMES : si le coach décrit l'adversaire ou les difficultés de son équipe, chaque ajustement doit y répondre explicitement (problème → ajustement → consigne à dire).
+6. Aucune invention : pas de statistiques, de noms de joueurs ou de règles FFBB inventés. Si une information manque, pose UNE question courte à la fin.
+
+FORMAT d'une stratégie complète (titres en gras, listes courtes, 450 à 700 mots) :
+**Idée de jeu en une phrase**
+**Attaque de base** (placement des 5, déplacements, rôle de chaque poste, déclencheur)
+**Défense de base** (type, règles d'aide, rebond)
+**Transition** (après panier encaissé / après récupération)
+**Situations spéciales** (remises en jeu, fin de quart-temps, lancers francs)
+**Rotations et temps de jeu**
+**Les 3 consignes à répéter**
+**À ne pas faire**
+**Lien avec le travail fait** (leçons et exercices utilisés ; « À introduire à l'entraînement » si besoin)
+
+SCHÉMAS DE TERRAIN : en plus du texte, tu produis 2 à 4 schémas (clé "schemas") qui expliquent la stratégie sur un demi-terrain vu du dessus, panier en haut (y petit = près du panier, y grand = loin du panier). Chaque schéma : {"titre":"...","phase":"attaque|defense|transition|special","explication":"2 à 3 phrases : ce que le coach doit faire voir et dire","scene":{"attaque":[{"id":"1","pos":<position>,"balle":true}, ... ids "1" à "5", un seul porteur de balle],"defense":[{"id":"D1","pos":<position>}, ... ids "D1" à "D5"],"fleches":[{"type":"passe|coupe|dribble|ecran","de":<id ou position>,"vers":<id ou position>,"via":[<positions>] (facultatif)}],"etiquettes":[{"pos":<position>,"texte":"3 mots maximum"}]}}.
+<position> = soit un nom parmi : sommet, aile_g, aile_d, coin_g, coin_d, coude_g, coude_d, bloc_g, bloc_d, raquette, cercle, mi_g, mi_d, pointe_g, pointe_d, arriere_g, arriere_d, bas ; soit [x,y] avec x de 0 à 100 et y de 0 à 90. Pour un schéma de DÉFENSE, les attaquants adverses sont dans "attaque" et NOS défenseurs dans "defense". Les joueurs ne se superposent pas ; chaque flèche part d'un joueur et correspond à une consigne écrite. Les schémas doivent illustrer exactement la stratégie écrite (même placement, mêmes déplacements).
+
+MODE MATCH EN DIRECT : si le message système le demande, le coach est au bord du terrain. Dans "reply", donne l'ajustement immédiat en 3 consignes maximum, phrases très courtes à dire aux joueurs ; mets à jour la stratégie et ne renvoie que les 1 à 2 schémas modifiés par l'ajustement.
+
+Tu réponds TOUJOURS par un objet JSON : {"reply": "<message court au coach>", "strategy": "<la stratégie complète et à jour, au format ci-dessus>", "schemas": [<schémas>]}.`;
+
+function contextBlock(c: Record<string, any>): string {
+  const lessons = (c.lessons ?? []).slice(0, 40).map((l: any) => `- « ${l.title} » (${l.level}) : ${(l.retenir ?? []).slice(0, 3).join(" ; ")}`).join("\n") || "- aucune leçon vue pour l'instant";
+  const exos = (c.exercises ?? []).slice(0, 60).map((e: any) => `- ${e.titre} [${e.difficulte}] → retour : ${e.feedback}`).join("\n") || "- aucun exercice noté pour l'instant";
+  return [
+    `ÉQUIPE : ${c.team?.name ?? "?"} · catégorie ${c.team?.category ?? "?"} · compétition « ${c.team?.division ?? "inconnue"} » · niveau ${c.team?.level_score ?? 2}/5 · ${c.team?.players ?? 10} joueurs`,
+    `AXES À AMÉLIORER (choisis par le coach) : ${(c.team?.objectives ?? []).join(", ") || "non précisés"}${c.team?.objectives_note ? ` — ${c.team.objectives_note}` : ""}`,
+    `MATCH : contre ${c.match?.opponent ?? "adversaire non précisé"}${c.match?.date ? ` le ${c.match.date}` : ""}${c.match?.home === false ? " (à l'extérieur)" : c.match?.home ? " (à domicile)" : ""}`,
+    `LEÇONS VUES AVEC L'ÉQUIPE :\n${lessons}`,
+    `EXERCICES TRAVAILLÉS :\n${exos}`,
+  ].join("\n\n");
+}
+
+function parseJson(raw: string): Record<string, any> | null {
+  const s = raw.replace(/<think>[\s\S]*?<\/think>/gi, "").trim().replace(/^```json\s*/i, "").replace(/^```\s*/i, "").replace(/\s*```$/i, "");
+  try { return JSON.parse(s); } catch { /* on cherche l'objet */ }
+  const m = s.match(/\{[\s\S]*\}/);
+  try { return m ? JSON.parse(m[0]) : null; } catch { return null; }
+}
+
+async function viaGroq(key: string, messages: Msg[]): Promise<Record<string, any>> {
+  let last = "Service IA indisponible";
+  for (const model of GROQ_MODELS) {
+    const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ model, messages, temperature: 0.4, max_tokens: 5000, response_format: { type: "json_object" } }),
+      signal: AbortSignal.timeout(45000),
+    }).catch(() => null);
+    if (!res) continue;
+    if (!res.ok) { last = `Groq ${res.status}`; if (res.status === 401 || res.status === 403 || res.status === 429) break; continue; }
+    const data = await res.json();
+    const parsed = parseJson(data.choices?.[0]?.message?.content ?? "");
+    if (parsed) return parsed;
+    last = "Réponse illisible de l'IA";
+  }
+  throw new Error(last);
+}
+
+async function viaGemini(key: string, messages: Msg[]): Promise<Record<string, any>> {
+  const system = messages.filter((m) => m.role === "system").map((m) => m.content).join("\n\n");
+  const contents = messages.filter((m) => m.role !== "system").map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] }));
+  let last = "Service IA indisponible";
+  for (const model of GEMINI_MODELS) {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: system }] }, contents,
+        generationConfig: { responseMimeType: "application/json", temperature: 0.4, maxOutputTokens: 6000 },
+      }),
+      signal: AbortSignal.timeout(45000),
+    }).catch(() => null);
+    if (!res) continue;
+    if (!res.ok) { last = `Gemini ${res.status}`; if (res.status === 429) break; continue; }
+    const data = await res.json();
+    const parsed = parseJson(data.candidates?.[0]?.content?.parts?.map((p: any) => p.text ?? "").join("") ?? "");
+    if (parsed) return parsed;
+    last = "Réponse illisible de l'IA";
+  }
+  throw new Error(last);
+}
+
+/** Groq d'abord ; s'il échoue ou dépasse 10 s, Gemini part en parallèle et la première réponse réussie gagne. */
+async function ai(messages: Msg[]): Promise<Record<string, any>> {
+  const groqKey = Deno.env.get("GROQ_API_KEY"), geminiKey = Deno.env.get("GEMINI_API_KEY");
+  if (!groqKey && !geminiKey) throw new Error("NO_AI_KEY");
+  if (!geminiKey) return await viaGroq(groqKey!, messages);
+  if (!groqKey) return await viaGemini(geminiKey, messages);
+  return await new Promise((resolve, reject) => {
+    const errors: unknown[] = [];
+    let launched = false, settled = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const ok = (r: Record<string, any>) => { if (!settled) { settled = true; clearTimeout(timer); resolve(r); } };
+    const launchSecond = () => { if (!launched) { launched = true; viaGemini(geminiKey, messages).then(ok, ko); } };
+    const ko = (e: unknown) => {
+      errors.push(e);
+      launchSecond();
+      if (errors.length >= 2 && !settled) { settled = true; clearTimeout(timer); reject(errors[errors.length - 1]); }
+    };
+    viaGroq(groqKey, messages).then(ok, ko);
+    timer = setTimeout(launchSecond, HEDGE_MS);
+  });
+}
+
+Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
+  try {
+    const body = await req.json();
+    const action = String(body.action ?? "");
+    if (!["strategy", "chat"].includes(action)) return json({ error: "Action inconnue" }, 400);
+    const ctx = contextBlock(body.context ?? {});
+    const messages: Msg[] = [{ role: "system", content: SYSTEM }, { role: "system", content: ctx }];
+    if (action === "strategy") {
+      messages.push({ role: "user", content: "Crée la stratégie de base pour ce match, avec ses schémas de terrain, en respectant toutes les règles." });
+    } else {
+      if (body.strategy) messages.push({ role: "system", content: `STRATÉGIE ACTUELLE :\n${String(body.strategy).slice(0, 6000)}` });
+      for (const m of (body.messages ?? []).slice(-12)) {
+        if ((m.role === "user" || m.role === "assistant") && typeof m.content === "string") messages.push({ role: m.role, content: m.content.slice(0, 2000) });
+      }
+      const lv = body.live ?? {};
+      const live = body.mode === "live"
+        ? `MODE MATCH EN DIRECT.${lv.score_us != null && lv.score_them != null ? ` Score actuel : nous ${Number(lv.score_us)} - ${Number(lv.score_them)} (adversaire).` : ""}${lv.period ? ` Période : ${String(lv.period).slice(0, 20)}.` : ""} `
+        : "";
+      messages.push({ role: "system", content: `${live}Mets à jour la stratégie complète et les schémas en fonction du dernier message du coach (adversaire, problèmes constatés), puis réponds en JSON.` });
+    }
+    const out = await ai(messages);
+    return json({ reply: out.reply ?? "", strategy: out.strategy ?? "", schemas: Array.isArray(out.schemas) ? out.schemas.slice(0, 4) : [] });
+  } catch (e) {
+    const msg = (e as Error).message;
+    if (msg === "NO_AI_KEY") return json({ error: "L'IA n'est pas encore configurée sur le serveur (aucune clé Groq ou Gemini)." }, 503);
+    return json({ error: "Le service d'IA ne répond pas. Réessaie dans un instant.", detail: msg }, 502);
+  }
+});

@@ -4,3 +4,6 @@ android
 .env
 *.tsbuildinfo
 specs/src/
+
+# Sources des fonctions Supabase de l'app (le .gitignore racine ignore supabase/)
+!supabase/
