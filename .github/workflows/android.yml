@@ -1,10 +1,15 @@
 # APK Android de l'édition « ami » (ailier fort) : sans rameur, balance connectée, ceinture cardio, sommeil ni NoteFlow.
-# Lancement à la main seulement (onglet Actions → « APK Android (ami) » → Run workflow).
+# Lancement : à la main (onglet Actions → « APK Android (ami) » → Run workflow) ou par un push de ce fichier sur la branche de travail.
 # N'influence ni le site, ni l'IPA, ni SideStore : la version publiée n'est pas marquée « latest ».
 name: APK Android (ami)
 
 on:
   workflow_dispatch:
+  # Tant que ce fichier n'est pas sur la branche principale, GitHub ne propose pas « Run workflow » :
+  # un push de ce fichier sur la branche de travail lance la compilation.
+  push:
+    branches: [claude/vigilant-mendel-rbjp23]
+    paths: [.github/workflows/android.yml]
 
 permissions:
   contents: write
