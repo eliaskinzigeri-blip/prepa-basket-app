@@ -237,6 +237,7 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
             close.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 16),
         ])
         arView.session.delegate = self
+        prepareAudio()
         show("Place-toi", "Pose le téléphone face à toi, écran vers le mur, à 3 m. Tout ton corps doit être dans l'image.")
         say("Place-toi à trois mètres, tout le corps dans l'image, et ne bouge plus.")
     }
@@ -260,10 +261,21 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
     private func show(_ big: String, _ small: String = "") {
         DispatchQueue.main.async { self.label.text = big; self.detail.text = small }
     }
+    /// Session audio en lecture : sans elle, la voix reste muette (interrupteur silencieux, session audio de la WebView).
+    private func prepareAudio() {
+        let session = AVAudioSession.sharedInstance()
+        try? session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+        try? session.setActive(true)
+    }
+    private func releaseAudio() {
+        speech.stopSpeaking(at: .immediate)
+        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+    }
     private func say(_ text: String) {
         let u = AVSpeechUtterance(string: text)
         u.voice = AVSpeechSynthesisVoice(language: "fr-FR")
         u.rate = 0.52
+        u.volume = 1.0
         speech.stopSpeaking(at: .immediate)
         speech.speak(u)
     }
@@ -359,6 +371,7 @@ final class Jump3DViewController: UIViewController, ARSessionDelegate {
         finished = true
         phase = .done
         let out: [String: Any] = ["cancelled": cancelled, "trials": results, "reasons": reasons, "statureM": stature]
+        releaseAudio()
         dismiss(animated: true) { self.onDone(out) }
     }
 }
