@@ -78,3 +78,12 @@ jobs:
           gh release create "assistant-basket-$APP_VERSION" AssistantBasket.apk --title "Assistant basket $APP_VERSION" \
             --notes "APK Android de l'assistant des coachs. Autorise l'installation d'apps inconnues sur le téléphone, puis ouvre le fichier." \
             --prerelease --latest=false
+
+      - name: Lien fixe « dernière version » (assistant-basket-latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete assistant-basket-latest --cleanup-tag --yes || true
+          gh release create assistant-basket-latest AssistantBasket.apk --title "Assistant basket (dernière version)" \
+            --notes "Toujours la dernière version de l'APK Android de l'assistant des coachs." \
+            --prerelease --latest=false
