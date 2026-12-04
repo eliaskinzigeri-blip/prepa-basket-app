@@ -18,12 +18,12 @@
       "category": "health",
       "versions": [
         {
-          "version": "1.0.15",
-          "buildVersion": "15",
-          "date": "2026-12-03T21:18:23Z",
-          "localizedDescription": "Compilation 15",
-          "downloadURL": "https://github.com/eliaskinzigeri-blip/prepa-basket-app/releases/download/v1.0.15/PrepaBasket.ipa",
-          "size": 65909744,
+          "version": "1.0.16",
+          "buildVersion": "16",
+          "date": "2026-12-04T06:13:05Z",
+          "localizedDescription": "Compilation 16",
+          "downloadURL": "https://github.com/eliaskinzigeri-blip/prepa-basket-app/releases/download/v1.0.16/PrepaBasket.ipa",
+          "size": 65982745,
           "minOSVersion": "14.0"
         }
       ],
