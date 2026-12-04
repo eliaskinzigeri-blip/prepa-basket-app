@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Session } from "@supabase/supabase-js";
 import { supabase } from "./supabase";
+import { levelFromCompetition } from "./level";
 import type { ExerciseLog, Feedback, MatchInfo, Plan, Team } from "./types";
 
 interface Store {
@@ -20,7 +21,7 @@ export const useStore = () => { const s = useContext(Ctx); if (!s) throw new Err
 const TEAM_COLS = "id,name,category,division,level_score,club,ffbb_team,matches,players,objectives,objectives_note,trainings,ffbb_synced_at";
 
 export async function ffbb<T = any>(body: Record<string, unknown>): Promise<T> {
-  const { data, error } = await supabase.functions.invoke("ffbb", { body });
+  const { data, error } = await supabase.functions.invoke("ab-ffbb", { body });
   if (error || data?.error) throw new Error(data?.error ?? "Le service FFBB ne répond pas. Réessaie plus tard.");
   return data as T;
 }
@@ -109,11 +110,16 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const refreshMatches = useCallback(async (force = false) => {
     if (!team?.club || !team.ffbb_team) return;
     const last = team.ffbb_synced_at ? Date.parse(team.ffbb_synced_at) : 0;
-    if (!force && Date.now() - last < 12 * 3600_000) return;
+    const oldId = !team.ffbb_team.id.includes("|"); // équipe enregistrée avec l'ancien connecteur : on la corrige tout de suite
+    if (!force && !oldId && Date.now() - last < 12 * 3600_000) return;
     setSyncing(true);
     try {
-      const r = await ffbb<{ matches: MatchInfo[] }>({ action: "preview", clubId: team.club.id, teamId: team.ffbb_team.id, teamLabel: team.ffbb_team.label });
-      await saveTeam({ matches: r.matches, ffbb_synced_at: new Date().toISOString() });
+      const r = await ffbb<{ matches: MatchInfo[]; competition: string | null; teamId: string | null }>({ action: "preview", clubId: team.club.id, teamId: team.ffbb_team.id, teamLabel: team.ffbb_team.label });
+      if (!r.teamId) return; // équipe introuvable : on garde ce qui est enregistré
+      // Phase la plus récente : le niveau suit la compétition actuelle
+      const patch: Partial<Team> = { matches: r.matches, ffbb_synced_at: new Date().toISOString(), ffbb_team: { id: r.teamId, label: `${team.ffbb_team.label.split(" · ")[0]} · ${r.competition ?? team.division ?? ""}` } };
+      if (r.competition) { patch.division = r.competition; patch.level_score = levelFromCompetition(r.competition).score; }
+      await saveTeam(patch);
     } catch { /* hors ligne ou service FFBB lent : on garde les matchs déjà enregistrés */ }
     setSyncing(false);
   }, [team, saveTeam]);

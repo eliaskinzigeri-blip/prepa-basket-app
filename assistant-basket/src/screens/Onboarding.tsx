@@ -45,7 +45,12 @@ export function Onboarding({ edit }: { edit?: boolean }) {
     setFt(t); setBusy(true); setErr(null);
     const [cat, ...rest] = t.label.split(" · ");
     setCategory(categoryFromLabel(cat) ?? ""); setDivision(rest.join(" · ").replace(/ \(équipe \d+\)$/, ""));
-    try { setMatches((await ffbb<{ matches: MatchInfo[] }>({ action: "preview", clubId: club!.id, teamId: t.id, teamLabel: t.label })).matches); } catch (e) { setErr((e as Error).message); }
+    try {
+      const r = await ffbb<{ matches: MatchInfo[]; competition: string | null; teamId: string | null }>({ action: "preview", clubId: club!.id, teamId: t.id, teamLabel: t.label });
+      setMatches(r.matches);
+      if (r.competition) setDivision(r.competition); // compétition de la phase la plus récente
+      if (r.teamId) setFt({ id: r.teamId, label: t.label });
+    } catch (e) { setErr((e as Error).message); }
     setBusy(false); setStep(3);
   }
 

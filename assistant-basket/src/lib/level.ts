@@ -19,7 +19,7 @@ export function levelFromCompetition(competition: string | null | undefined): { 
 }
 
 export function categoryFromLabel(label: string | null | undefined): string | null {
-  return /U\s?\d{2}/i.exec(label ?? "")?.[0].replace(/\s/g, "").toUpperCase() ?? (/senior/i.test(label ?? "") ? "Seniors" : null);
+  return /U\s?\d{1,2}\b/i.exec(label ?? "")?.[0].replace(/\s/g, "").toUpperCase() ?? (/senior/i.test(label ?? "") ? "Seniors" : null);
 }
 
 /** Niveau de leçons conseillé pour un niveau d'équipe. */
