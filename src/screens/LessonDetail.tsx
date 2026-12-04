@@ -3,7 +3,7 @@ import { IS_AMI } from "../lib/edition";
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { useApp } from "../state/app";
-import { BackButton, BottomNav, Notice, Spinner } from "../components/ui";
+import { BackButton, Notice, Spinner } from "../components/ui";
 import { Practice } from "../components/Practice";
 import { LessonPlayer } from "../components/LessonPlayer";
 import { useVocab } from "../components/VocabText";
@@ -27,19 +27,18 @@ function useLesson() {
 function Shell({ id, step, children }: { id: string; step: Step; children: ReactNode }) {
   const tabs: [Step, string, string][] = [["theorie", "Théorie", `/lecons/${id}`], ["pratique", "Pratique", `/lecons/${id}/pratique`], ["plus", "Aller plus loin", `/lecons/${id}/plus`]];
   return (
-    <main className="pb-page screen">
+    <main className="pb-page screen no-nav">
       <div className="hdr"><BackButton to="/lecons" label="Parcours" /></div>
       <nav className="pb-chips" aria-label="Étapes de l'unité" style={{ marginTop: 8 }}>
         {tabs.map(([s, label, to]) => <Link key={s} to={to} replace style={{ textDecoration: "none" }} className={`pb-chip${s === step ? " active" : ""}`} aria-current={s === step ? "step" : undefined}>{label}</Link>)}
       </nav>
       {children}
-      <BottomNav />
     </main>
   );
 }
 
 const Missing = ({ loading }: { loading: boolean }) => (
-  <main className="pb-page screen"><div className="hdr"><BackButton to="/lecons" label="Parcours" /></div>{loading ? <Spinner /> : <Notice>Leçon introuvable.</Notice>}<BottomNav /></main>
+  <main className="pb-page screen no-nav"><div className="hdr"><BackButton to="/lecons" label="Parcours" /></div>{loading ? <Spinner /> : <Notice>Leçon introuvable.</Notice>}</main>
 );
 
 function Title({ l }: { l: Lesson }) {

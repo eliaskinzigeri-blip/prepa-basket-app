@@ -419,8 +419,6 @@
   .month-day, .input, .pb-li, .goal-bar::before, .navette-bar::before { transition: none !important; }
 }
 
-/* Barre d'action posée au-dessus du menu du bas (leçons) */
-.bottom-action.above-nav{bottom:calc(env(safe-area-inset-bottom) + 96px)}
 
 /* Calendrier : blocs lisibles, bilan de semaine, cartes du jour, mois coloré */
 .cal-ev{display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:9px!important;padding:4px 2px!important;
