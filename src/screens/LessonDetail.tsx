@@ -1,13 +1,12 @@
 // Les trois cases d'une unité du parcours : Théorie, Pratique, Aller plus loin (facultatif).
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { Icon } from "../components/Icon";
 import { useApp } from "../state/app";
-import { BackButton, BottomAction, Notice, Spinner } from "../components/ui";
+import { BackButton, Notice, Spinner } from "../components/ui";
 import { Practice } from "../components/Practice";
-import { Court } from "../components/Court";
+import { LessonPlayer } from "../components/LessonPlayer";
 import { useVocab } from "../components/VocabText";
-import { bonusSet, loadEtapes, loadLessons, loadPlus, loadVocab, markBonus, markRead, POSTE_LABEL, type Etape, type EtapeType, type Lesson, type LessonVisuelle, type PlusSituation, type VocabEntry } from "../lib/lessons";
+import { bonusSet, loadEtapes, loadLessons, loadPlus, loadPlusEtapes, loadVocab, markBonus, markRead, POSTE_LABEL, type Etape, type Lesson, type LessonVisuelle, type PlusSituation, type VocabEntry } from "../lib/lessons";
 import type { Position } from "../lib/types";
 
 const ORDER: Position[] = ["meneur", "arriere", "ailier", "ailier_fort", "pivot"];
@@ -50,52 +49,24 @@ function Title({ l }: { l: Lesson }) {
   );
 }
 
-const ETAPE_LABEL: Record<EtapeType, string> = { idee: "L'idée", mecanique: "Pas à pas", role: "Ton rôle", erreur: "L'erreur classique", retenir: "À retenir" };
-
 /** Case 1 : la théorie, en écrans successifs sur un terrain (les joueurs bougent à chaque « Continuer »). */
 export default function LessonDetail() {
   const { id, all, lesson: l, vocab, visuel } = useLesson();
   const nav = useNavigate();
-  const [i, setI] = useState(0);
-  const v = visuel[id];
-  const { words, sheet } = useVocab(vocab[id] ?? [], v?.schemas);
-  useEffect(() => { setI(0); }, [id]);
   if (!l) return <Missing loading={!all} />;
-  const etapes: Etape[] = v?.etapes ?? [];
-  const e = etapes[Math.min(i, etapes.length - 1)];
-  const last = i >= etapes.length - 1;
+  const etapes: Etape[] = visuel[id]?.etapes ?? [];
   const toPractice = () => { markRead(l.id); nav(`/lecons/${l.id}/pratique`, { replace: true }); };
   return (
     <Shell id={id} step="theorie">
       <h1 className="t" style={{ margin: "14px 0 10px", fontSize: 22 }}>{l.title}</h1>
-      {e ? (
-        <>
-          <div className="lp-progress" role="progressbar" aria-valuemin={1} aria-valuemax={etapes.length} aria-valuenow={i + 1} aria-label={`Écran ${i + 1} sur ${etapes.length}`}>
-            {etapes.map((_, k) => <span key={k} className={k <= i ? "on" : ""} />)}
-          </div>
-          <Court scene={e.scene} stepKey={i} />
-          <div className="pb-glass lp-text" aria-live="polite">
-            <small className="lbl">{ETAPE_LABEL[e.type] ?? ""}</small>
-            <p>{words(e.texte)}</p>
-          </div>
-          <p className="pb-subtle" style={{ fontSize: 12.5, margin: "8px 4px 0" }}>Touche un mot en violet pour son explication.</p>
-          <div style={{ height: 96 }} />
-          <BottomAction>
-            <div style={{ display: "flex", gap: 10 }}>
-              {i > 0 ? <button className="pb-btn lg" aria-label="Écran précédent" onClick={() => setI(i - 1)}><Icon name="left" size="sm" /></button> : null}
-              {last
-                ? <button className="pb-btn primary lg" style={{ flex: 1 }} onClick={toPractice}>Passer à la pratique</button>
-                : <button className="pb-btn primary lg" style={{ flex: 1 }} onClick={() => setI(i + 1)}>Continuer</button>}
-            </div>
-          </BottomAction>
-        </>
+      {etapes.length ? (
+        <LessonPlayer resetKey={id} etapes={etapes} vocab={vocab[id] ?? []} schemas={visuel[id]?.schemas} finishLabel="Passer à la pratique" onFinish={toPractice} />
       ) : (
         <>
           <p className="lead">{l.resume}</p>
           <button className="pb-btn primary lg block" style={{ marginTop: 18 }} onClick={toPractice}>Passer à la pratique</button>
         </>
       )}
-      {sheet}
     </Shell>
   );
 }
@@ -118,12 +89,24 @@ export function LessonPlus() {
   const { profile } = useApp();
   const { words, sheet } = useVocab(vocab[id] ?? [], visuel[id]?.schemas);
   const [plus, setPlus] = useState<PlusSituation | null | undefined>(undefined);
+  const [pe, setPe] = useState<Etape[] | null | undefined>(undefined);
   const [done, setDone] = useState(() => bonusSet().has(id));
   const nav = useNavigate();
   useEffect(() => { loadPlus().then((p) => setPlus(p[id] ?? null)).catch(() => setPlus(null)); }, [id]);
+  useEffect(() => { loadPlusEtapes().then((p) => setPe(p[id]?.etapes ?? null)).catch(() => setPe(null)); }, [id]);
   if (!l) return <Missing loading={!all} />;
   const mine: Position = profile?.position && l.postes[profile.position] ? profile.position : "arriere";
   const others = ORDER.filter((p) => p !== mine && l.postes[p]);
+  const finish = () => { markBonus(l.id); setDone(true); nav("/lecons"); };
+  if (pe === undefined) return <Shell id={id} step="plus"><Spinner /></Shell>;
+  if (pe) {
+    return (
+      <Shell id={id} step="plus">
+        <h1 className="t" style={{ margin: "14px 0 10px", fontSize: 22 }}>{l.title}</h1>
+        <LessonPlayer resetKey={id} etapes={pe} vocab={vocab[id] ?? []} schemas={visuel[id]?.schemas} finishLabel={done ? "Retour au parcours" : "Terminé : retour au parcours"} onFinish={finish} />
+      </Shell>
+    );
+  }
   return (
     <Shell id={id} step="plus">
       <Title l={l} />
@@ -155,7 +138,7 @@ export function LessonPlus() {
 
       {sheet}
 
-      <button className="pb-btn primary lg block" style={{ marginTop: 22 }} onClick={() => { markBonus(l.id); setDone(true); nav("/lecons"); }}>
+      <button className="pb-btn primary lg block" style={{ marginTop: 22 }} onClick={finish}>
         {done ? "Retour au parcours" : "Terminé : retour au parcours"}
       </button>
     </Shell>

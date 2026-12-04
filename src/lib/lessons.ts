@@ -123,7 +123,7 @@ export function chaptersOf(lessons: Lesson[]): { theme: string; units: Lesson[] 
 
 
 /** Un écran de leçon visuelle : une scène sur le terrain + un court texte. */
-export type EtapeType = "idee" | "mecanique" | "role" | "erreur" | "retenir";
+export type EtapeType = "idee" | "mecanique" | "role" | "erreur" | "retenir" | "probleme" | "sortie" | "meneur" | "ailier" | "autre" | "conseil";
 export interface Etape { type: EtapeType; texte: string; scene: Scene }
 export interface LessonVisuelle { etapes: Etape[]; schemas?: Record<string, Scene> }
 const ETAPES: (() => Promise<{ default: Record<string, LessonVisuelle> }>)[] = [
@@ -135,4 +135,16 @@ let etapesCache: Promise<Record<string, LessonVisuelle>> | null = null;
 export function loadEtapes(): Promise<Record<string, LessonVisuelle>> {
   etapesCache ??= Promise.all(ETAPES.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
   return etapesCache;
+}
+
+/** « Aller plus loin » en écrans visuels : mauvaise situation, sortie pas à pas, autres postes, conseil. */
+const PLUS_ETAPES: (() => Promise<{ default: Record<string, { etapes: Etape[] }> }>)[] = [
+  () => import("../data/lessons/plusetapes-debutant-1.json") as never, () => import("../data/lessons/plusetapes-debutant-2.json") as never,
+  () => import("../data/lessons/plusetapes-intermediaire-1.json") as never, () => import("../data/lessons/plusetapes-intermediaire-2.json") as never,
+  () => import("../data/lessons/plusetapes-pro-1.json") as never, () => import("../data/lessons/plusetapes-pro-2.json") as never,
+];
+let plusEtapesCache: Promise<Record<string, { etapes: Etape[] }>> | null = null;
+export function loadPlusEtapes(): Promise<Record<string, { etapes: Etape[] }>> {
+  plusEtapesCache ??= Promise.all(PLUS_ETAPES.map((l) => l())).then((all) => Object.assign({}, ...all.map((m) => m.default)));
+  return plusEtapesCache;
 }

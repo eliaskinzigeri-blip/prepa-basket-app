@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { chaptersOf, findWord, LEVELS, loadEtapes, loadLessons, loadPlus, loadPractice, loadVocab } from "./lessons";
+import { chaptersOf, findWord, LEVELS, loadEtapes, loadLessons, loadPlus, loadPlusEtapes, loadPractice, loadVocab } from "./lessons";
 import { resolve } from "./practice";
 
 describe("leçons de stratégie", () => {
@@ -91,6 +91,24 @@ describe("leçons de stratégie", () => {
       const texte = v.etapes.map((e) => e.texte).join(" ");
       expect(mots.filter((m) => findWord(texte, m) >= 0).length, l.id).toBeGreaterThanOrEqual(3);
       for (const m of Object.keys(v.schemas ?? {})) expect(mots, `${l.id} schéma ${m}`).toContain(m);
+    }
+  });
+
+  it("ont un « aller plus loin » visuel : problème, sortie, meneur, ailier, conseil", async () => {
+    const [all, plus] = [await loadLessons(), await loadPlusEtapes()];
+    for (const l of all) {
+      const v = plus[l.id], types = v?.etapes.map((e) => e.type) ?? [];
+      expect(types.length, l.id).toBeGreaterThanOrEqual(5);
+      expect(types[0], l.id).toBe("probleme");
+      expect(types.at(-1), l.id).toBe("conseil");
+      for (const t of ["sortie", "meneur", "ailier"]) expect(types, `${l.id} ${t}`).toContain(t);
+      for (const [k, e] of v.etapes.entries()) {
+        const units = [...e.scene.attaque, ...e.scene.defense], ids = units.map((u) => u.id), at = `${l.id}+${k}`;
+        expect(new Set(ids).size, at).toBe(ids.length);
+        expect(units.filter((u) => u.toi).length, at).toBe(1);
+        for (const u of units) expect(resolve(u.pos), `${at} ${u.id}`).toBeTruthy();
+        for (const f of e.scene.fleches ?? []) for (const p of [f.de, f.vers, ...(f.via ?? [])]) expect(ids.includes(p as string) || resolve(p), `${at} flèche`).toBeTruthy();
+      }
     }
   });
 });
