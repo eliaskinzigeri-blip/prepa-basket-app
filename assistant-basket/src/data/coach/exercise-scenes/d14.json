@@ -1,0 +1,299 @@
+{
+  "d14-e1": [
+    {
+      "legende": "Le pivot attrape la balle sous le filet sans la laisser rebondir, pose les deux pieds derrière la ligne de fond et passe en moins de 2 secondes au meneur venu face à lui.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 5], "balle": true},
+          {"id": "2", "pos": [66, 32]},
+          {"id": "3", "pos": [34, 32]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "coin rouge"},
+          {"pos": "coin_g", "texte": "coin rouge"},
+          {"pos": [50, 84], "texte": "plot médian"}
+        ]
+      }
+    },
+    {
+      "legende": "Au cri « Pressé ! », le passeur glisse latéralement sur la ligne, sert l'arrière démarqué face au jeu qui relance vers l'avant, puis rentre sprinter en suiveur jusqu'au plot central.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 5], "balle": true},
+          {"id": "2", "pos": [68, 44]},
+          {"id": "3", "pos": [34, 32]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [44, 26]},
+          {"type": "passe", "de": "1", "vers": [44, 26]},
+          {"type": "coupe", "de": "1", "vers": [50, 82]},
+          {"type": "coupe", "de": "2", "vers": [84, 76]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 86], "texte": "suiveur < 6 s"}
+        ]
+      }
+    }
+  ],
+  "d14-e2": [
+    {
+      "legende": "En 3 contre 2, D1 conteste le premier receveur : le passeur glisse derrière la ligne de fond et sert le deuxième extérieur venu chercher la balle pendant que le premier sprinte devant.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [36, 5], "balle": true},
+          {"id": "2", "pos": [66, 32]},
+          {"id": "3", "pos": [34, 32]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [62, 25]},
+          {"id": "D2", "pos": [46, 40]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [36, 24]},
+          {"type": "passe", "de": "1", "vers": [36, 24]},
+          {"type": "coupe", "de": "2", "vers": [74, 74]}
+        ],
+        "etiquettes": [
+          {"pos": [36, 10], "texte": "glisse sur ligne"}
+        ]
+      }
+    },
+    {
+      "legende": "Le receveur lève les yeux et envoie la passe vers l'avant dans l'espace libre pendant que le passeur rentre offrir un relais pour franchir la médiane en moins de 6 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [36, 5]},
+          {"id": "2", "pos": [74, 74]},
+          {"id": "3", "pos": [36, 24], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 40]},
+          {"id": "D2", "pos": [42, 34]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": [44, 48]}
+        ],
+        "etiquettes": [
+          {"pos": [74, 80], "texte": "médiane < 6 s"}
+        ]
+      }
+    }
+  ],
+  "d14-e3": [
+    {
+      "legende": "En 3 contre 3 avec coins rouges pièges, les receveurs fixent leurs défenseurs vers le haut puis reviennent explosifs en V face au passeur qui coulisse derrière la ligne.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [36, 5], "balle": true},
+          {"id": "2", "pos": [68, 34]},
+          {"id": "3", "pos": [32, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 14]},
+          {"id": "D2", "pos": [64, 30]},
+          {"id": "D3", "pos": [36, 30]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [60, 26], "via": [[68, 44]]},
+          {"type": "coupe", "de": "3", "vers": [40, 26], "via": [[32, 44]]},
+          {"type": "passe", "de": "1", "vers": [40, 26]}
+        ],
+        "etiquettes": [
+          {"pos": "coin_g", "texte": "coin piège"},
+          {"pos": "coin_d", "texte": "coin piège"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le receveur est pris à deux, le passeur rentre immédiatement sur le terrain derrière le ballon pour offrir une passe retour de sécurité et passer la médiane sous 8 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [36, 5]},
+          {"id": "2", "pos": [62, 42]},
+          {"id": "3", "pos": [36, 28], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 24]},
+          {"id": "D2", "pos": [60, 36]},
+          {"id": "D3", "pos": [34, 34]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": [38, 16]},
+          {"type": "passe", "de": "3", "vers": [38, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [48, 16], "texte": "passe retour"}
+        ]
+      }
+    }
+  ],
+  "d14-e4": [
+    {
+      "legende": "En 4 contre 4 après panier encaissé, si la défense recule, le passeur remet vite en jeu et le receveur envoie aussitôt vers l'attaquant lancé en profondeur (< 5 s).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 5], "balle": true},
+          {"id": "2", "pos": [64, 30]},
+          {"id": "3", "pos": [34, 30]},
+          {"id": "4", "pos": [82, 54]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 38]},
+          {"id": "D2", "pos": [62, 46]},
+          {"id": "D3", "pos": [36, 46]},
+          {"id": "D4", "pos": [70, 62]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "4", "vers": [82, 82]},
+          {"type": "passe", "de": "2", "vers": [82, 82]}
+        ],
+        "etiquettes": [
+          {"pos": [82, 86], "texte": "profondeur < 5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Si la défense presse haut, le passeur se décale sur la ligne (zéro passe devant son panier), sert le V-cut au centre puis rentre offrir un relais sous 8 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [36, 5], "balle": true},
+          {"id": "2", "pos": [66, 32]},
+          {"id": "3", "pos": [34, 32]},
+          {"id": "4", "pos": [60, 60]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 15]},
+          {"id": "D2", "pos": [64, 28]},
+          {"id": "D3", "pos": [36, 28]},
+          {"id": "D4", "pos": [56, 52]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [42, 24], "via": [[34, 42]]},
+          {"type": "passe", "de": "1", "vers": [42, 24]},
+          {"type": "coupe", "de": "1", "vers": [42, 14]}
+        ],
+        "etiquettes": [
+          {"pos": [42, 10], "texte": "relais sûr"}
+        ]
+      }
+    }
+  ],
+  "d14-e5": [
+    {
+      "legende": "En 5 contre 5, dès que le filet bouge, la remise part en moins de 3 secondes pendant que trois coureurs sprintent déjà vers la moitié offensive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 5], "balle": true},
+          {"id": "2", "pos": [64, 28]},
+          {"id": "3", "pos": [34, 34]},
+          {"id": "4", "pos": [86, 56]},
+          {"id": "5", "pos": [14, 56]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 22]},
+          {"id": "D2", "pos": [60, 34]},
+          {"id": "D3", "pos": [36, 40]},
+          {"id": "D4", "pos": [76, 52]},
+          {"id": "D5", "pos": [24, 52]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "3", "vers": [50, 74]},
+          {"type": "coupe", "de": "4", "vers": [88, 82]},
+          {"type": "coupe", "de": "5", "vers": [12, 82]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 10], "texte": "remise < 3 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Le premier receveur casse le rideau par une passe vers l'avant vers l'axe ou l'aile pour enchaîner en contre-attaque en moins de 10 secondes (+2 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 26]},
+          {"id": "2", "pos": [64, 34], "balle": true},
+          {"id": "3", "pos": [50, 68]},
+          {"id": "4", "pos": [88, 78]},
+          {"id": "5", "pos": [12, 78]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 34]},
+          {"id": "D2", "pos": [60, 42]},
+          {"id": "D3", "pos": [46, 58]},
+          {"id": "D4", "pos": [74, 68]},
+          {"id": "D5", "pos": [24, 68]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "1", "vers": [50, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 74], "texte": "attaque < 10 s +2"}
+        ]
+      }
+    }
+  ],
+  "d14-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : dès le panier encaissé, le passeur bouge sur la ligne, évite les coins pièges et sert un V-cut vers le milieu en moins de 2 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 5], "balle": true},
+          {"id": "2", "pos": [64, 32]},
+          {"id": "3", "pos": [34, 34]},
+          {"id": "4", "pos": [86, 56]},
+          {"id": "5", "pos": [14, 56]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 14]},
+          {"id": "D2", "pos": [62, 28]},
+          {"id": "D3", "pos": [36, 30]},
+          {"id": "D4", "pos": [76, 52]},
+          {"id": "D5", "pos": [24, 52]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [48, 24], "via": [[64, 42]]},
+          {"type": "passe", "de": "1", "vers": [48, 24]},
+          {"type": "coupe", "de": "4", "vers": [88, 80]},
+          {"type": "coupe", "de": "5", "vers": [12, 80]}
+        ],
+        "etiquettes": [
+          {"pos": [38, 10], "texte": "remise < 2 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur franchit vite le premier rideau et envoie la passe vers l'avant au coureur large pour punir en moins de 8 secondes après le panier encaissé (+2 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [46, 30]},
+          {"id": "2", "pos": [50, 42], "balle": true},
+          {"id": "3", "pos": [34, 54]},
+          {"id": "4", "pos": [88, 78]},
+          {"id": "5", "pos": [12, 78]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 36]},
+          {"id": "D2", "pos": [54, 48]},
+          {"id": "D3", "pos": [38, 50]},
+          {"id": "D4", "pos": [74, 70]},
+          {"id": "D5", "pos": [24, 70]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [88, 84], "texte": "finition < 8 s +2"}
+        ]
+      }
+    }
+  ]
+}

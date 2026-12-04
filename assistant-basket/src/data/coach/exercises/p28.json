@@ -1,0 +1,255 @@
+[
+  {
+    "id": "p28-e1",
+    "lesson_id": "p28",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Arrêt sur image : juger la décision avant le tir",
+    "resume": "Sur des séquences figées au coup de sifflet avant le tir, joueurs et observateurs analysent l'espacement et la meilleure option sans juger le résultat.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants (sommet, aile droite, coin gauche) et deux défenseurs (un sur l'aile, un dans la peinture). Les autres joueurs sont assis sur la ligne de touche en « observateurs vidéo ». L'attaque passe et pénètre à vitesse réelle pendant deux secondes, puis tu siffles « arrêt sur image ! » juste avant le choix final. Tout le monde reste figé deux secondes pendant que les observateurs nomment la meilleure option (tir, passe au coin ou pénétration) avant que l'action reprenne.",
+    "deroulement": [
+      {"etape": "Comprendre l'arrêt sur image", "duree_min": 2, "description": "Fais une démonstration où un tir contesté pourrait rentrer, mais où l'arrêt sur image montre un partenaire totalement démarqué au coin gauche."},
+      {"etape": "Séries avec vote des observateurs", "duree_min": 5, "description": "À chaque coup de sifflet, les observateurs annoncent en une seconde le choix juste et pourquoi, puis les joueurs reprennent pour exécuter l'option."},
+      {"etape": "Auto-évaluation des attaquants", "duree_min": 3, "description": "Ce sont désormais les attaquants eux-mêmes qui justifient à voix haute leur choix ou leur erreur d'espacement juste après le sifflet."}
+    ],
+    "consignes_coach": [
+      "Au coup de sifflet « arrêt sur image ! », personne ne bouge plus d'un centimètre !",
+      "Observateurs : oubliez si le ballon allait rentrer ou non, regardez d'abord les aides et les espaces.",
+      "Porteur : où sont les deux défenseurs par rapport à tes partenaires ?",
+      "Joueurs sans ballon : votre placement à l'arrêt sur image offre-t-il une passe claire ?"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Au moins 8 arrêts sur image sur 10 donnent une analyse exacte de l'option prioritaire.",
+      "Les attaquants sans ballon identifient immédiatement quand leur espacement est mauvais.",
+      "La reprise après le coup de sifflet applique la bonne passe ou le bon tir."
+    ],
+    "erreurs_frequentes": [
+      "Bouger ou continuer à finir son tir après le coup de sifflet d'arrêt sur image.",
+      "Justifier un mauvais choix parce que « j'aurais marqué ».",
+      "Ne regarder que le porteur de balle en oubliant le placement des partenaires."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en 2c2 avec deux joueurs sur la touche qui observent et tournent à chaque passage.",
+      "plus_de_joueurs": "Fais tourner trois groupes de cinq (attaque, défense, observateurs) toutes les trois actions."
+    },
+    "variante_plus_facile": "Siffle plus tôt dès la première passe avant même la pénétration pour ralentir la lecture.",
+    "variante_plus_difficile": "Passe à 4c3 avec une aide côté faible qui feinte ou s'engage pour compliquer la lecture à l'arrêt sur image.",
+    "progression": "L'exercice suivant applique la lecture des profils individuels (main forte et tireur ou dribbleur) en 2c2."
+  },
+  {
+    "id": "p28-e2",
+    "lesson_id": "p28",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "2c2 : fermer la main forte et adapter au profil",
+    "resume": "À partir d'une consigne de préparation simple sur la main forte et le profil de chaque attaquant, les défenseurs ajustent leur distance et leur orientation.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille en 2c2 sur l'aile droite et le sommet d'un demi-terrain. Avant chaque série de quatre possessions, tu donnes aux défenseurs un mini rapport oral à deux repères sur le porteur principal : soit « shooteur pur, ferme sa main droite », soit « dribbleur rapide faible au tir, recule d'un pas et coupe sa gauche ». Les attaquants jouent naturellement avec un partenaire en soutien au coin ou à l'aile. Rotation des paires toutes les quatre actions. Tu observes depuis la ligne médiane.",
+    "deroulement": [
+      {"etape": "Profil 1 : shooteur pur à serrer", "duree_min": 3, "description": "Le défenseur garde la main haute proche du tireur, ferme sa main forte et refuse de lui laisser de l'espace derrière l'arc."},
+      {"etape": "Profil 2 : dribbleur faible au tir", "duree_min": 3, "description": "Le défenseur freine à un mètre et demi pour contenir la pénétration tout en orientant vers la main faible et l'aide."},
+      {"etape": "Lecture sans annonce préalable", "duree_min": 4, "description": "L'attaquant choisit discrètement son profil et le défenseur doit l'identifier dès la première action pour s'adapter ensuite."}
+    ],
+    "consignes_coach": [
+      "Ne défends pas tous les joueurs de la même façon : adapte ta distance à ce que tu sais de lui !",
+      "Décale tes appuis d'un demi-pas pour lui fermer sa main forte et le pousser sur sa main faible.",
+      "Contre le shooteur, sors main haute et ne passe jamais sous les écrans.",
+      "Contre le dribbleur, protège d'abord la raquette avec tes pieds sans te jeter sur ses feintes."
+    ],
+    "regles_et_score": "Chaque paire défend 6 actions (5 secondes par action pour déclencher l'attaque). 1 point pour la défense sur chaque tir contesté manqué ou porteur forcé à partir sur sa main faible ; 1 point bonus si le placement de distance correspond au profil annoncé. 2 points pour l'attaque sur panier marqué. La paire avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 5 orientations réussies sur 6 vers la main faible de l'attaquant ciblé.",
+      "Différence nette de distance défensive entre un profil shooteur et un profil dribbleur.",
+      "Adaptation visible dès la deuxième possession lorsque le profil n'est pas annoncé d'avance."
+    ],
+    "erreurs_frequentes": [
+      "Coller un dribbleur rapide à trois points et se faire déborder au premier pas.",
+      "Laisser deux mètres d'espace à un shooteur par peur du dribble.",
+      "Oublier de quel côté orienter l'attaquant dès que le jeu s'accélère."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Fais tourner trois duos sur le même côté du terrain.",
+      "plus_de_joueurs": "Ouvre un second atelier symétrique côté gauche."
+    },
+    "variante_plus_facile": "Annonce uniquement la main forte à fermer sur les deux premières manches.",
+    "variante_plus_difficile": "Ajoute un écran entre les deux attaquants pour obliger à communiquer et garder les repères de profil.",
+    "progression": "L'exercice suivant passe en 3c3 offensif pour apprendre à cibler un maillon faible et anticiper les aides."
+  },
+  {
+    "id": "p28-e3",
+    "lesson_id": "p28",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 : cibler le duel favorable et lire l'aide du coin",
+    "resume": "Informée par le rapport de préparation que D3 aide tôt depuis le coin et que D4 change facilement, l'attaque organise un écran pour punir ces deux tendances.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain en 3c3, donne une consigne secrète à deux défenseurs : D4 a pour mission de changer systématiquement sur l'écran (il figure le défenseur ciblé), et D3 doit quitter le coin gauche dès que le porteur entre dans la raquette. Avant de jouer, tu donnes à l'attaque le « mini-rapport d'avant-match » décrivant ces deux tendances. L'attaque essaie d'exploiter ces informations dès la première possession. Rotation des trios toutes les 3 actions.",
+    "deroulement": [
+      {"etape": "Exploitation du rapport annoncé", "duree_min": 5, "description": "L'attaque appelle l'écran du joueur gardé par D4 pour obtenir le duel favorable, puis anticipe la sortie de D3 pour servir le coin gauche."},
+      {"etape": "Inversion surprise des tendances", "duree_min": 4, "description": "Sans prévenir l'attaque, tu donnes de nouvelles consignes à D3 (reste collé au coin) et D4 (ne change plus) pour tester l'observation en direct."},
+      {"etape": "Bilan et prise de parole", "duree_min": 3, "description": "Les attaquants expliquent à quel moment ils ont repéré le changement défensif et comment ils ont ajusté leur choix."}
+    ],
+    "consignes_coach": [
+      "Dès la première possession, utilisez ce que vous savez : appelez le joueur gardé par D4 !",
+      "En pénétrant, regarde tout de suite le coin gauche : si D3 part comme prévu, passe avant qu'il s'arrête.",
+      "Si la défense change de plan en plein jeu, ne récite plus la fiche : lis ce que font tes adversaires !",
+      "Annonce à voix haute à tes partenaires dès que tu vois une nouvelle couverture."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur la première série, au moins 7 actions sur 10 exploitent directement le duel ciblé ou l'aide du coin.",
+      "Lorsque les consignes défensives changent sans prévenir, l'attaque s'adapte en moins de deux possessions.",
+      "Les attaquants communiquent clairement les ajustements défensifs observés."
+    ],
+    "erreurs_frequentes": [
+      "Oublier le rapport de préparation et jouer au hasard dès la première action.",
+      "Envoyer une passe aveugle vers le coin gauche alors que D3 n'a finalement pas aidé.",
+      "Garder le silence au lieu de prévenir le groupe que la défense a changé."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c2 en retirant le défenseur initial du porteur pour isoler la lecture du changement et de l'aide.",
+      "plus_de_joueurs": "Fais tourner quatre trios sur un terrain ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Annonce par un signal discret au banc à quel moment la défense change de plan.",
+    "variante_plus_difficile": "Autorise la défense à changer de couverture à chaque possession sans attendre la mi-série.",
+    "progression": "L'exercice suivant étend ce test d'adaptation en direct à du 4c4 avec points bonus."
+  },
+  {
+    "id": "p28-e4",
+    "lesson_id": "p28",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 : plan de départ contre ajustement surprise",
+    "resume": "En 4c4 demi-terrain, l'attaque démarre avec un rapport exact sur la défense sur écran, puis doit détecter et annoncer un changement surprise imposé par le coach.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 16},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4c4 en demi-terrain avec deux équipes qui s'affrontent sur des manches de 6 possessions chacune, et une troisième équipe qui observe depuis le banc. Avant le début de la manche, tu remets à l'attaque une fiche à deux infos sur la défense (ex. recul du pivot sur écran et passage dessous sur l'arrière). Après deux possessions, tu montres discrètement un carton de couleur à la défense pour lui faire basculer en sortie haute agressive ou changement total. L'attaque doit s'adapter.",
+    "deroulement": [
+      {"etape": "Exploitation du plan initial", "duree_min": 4, "description": "Les deux premières possessions valident la lecture annoncée (tir à trois points sur passage dessous, tir en cloche ou écran sur recul)."},
+      {"etape": "Changement tactique en direct", "duree_min": 5, "description": "La défense bascule sur ta consigne secrète ; le premier attaquant qui repère la nouvelle couverture l'annonce à voix haute à son équipe."},
+      {"etape": "Retour avec inversion des rôles", "duree_min": 3, "description": "L'équipe qui défendait passe en attaque face à une nouvelle fiche et un nouveau changement surprise."}
+    ],
+    "consignes_coach": [
+      "Sur les deux premières actions, frappez tout de suite là où le rapport vous l'a montré.",
+      "Dès que la couverture change devant vos yeux, criez-le à vos partenaires : « ils sortent haut ! ».",
+      "Contre une prise à deux surprise, recule d'un dribble et trouve le rouleur court.",
+      "Observateurs sur le banc : repérez en combien de secondes l'attaque identifie le changement."
+    ],
+    "regles_et_score": "Possessions de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point sur les deux premières possessions si le tir ou la passe punit exactement le plan annoncé ; +2 points bonus si l'attaque détecte, annonce à voix haute et punit proprement le changement défensif surprise dès la première ou deuxième possession après bascule. 0 point bonus en cas de perte de balle dans une trappe non lue. Meilleur cumul gagnant.",
+    "criteres_reussite": [
+      "Exploitation immédiate du rapport initial dès les deux premières actions.",
+      "Annonce audible et adaptation juste en moins de deux possessions après le changement surprise.",
+      "Moins de 2 pertes de balle dues à un jeu aveugle sur le plan initial."
+    ],
+    "erreurs_frequentes": [
+      "Continuer à attaquer comme si le pivot reculait alors qu'il sort désormais à deux sur le porteur.",
+      "Rester silencieux après avoir subi la nouvelle couverture défensive.",
+      "Prendre des tirs forcés sans impliquer le poseur d'écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec les mêmes fiches initiales et changements surprise sur écran porteur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre : l'équipe au repos joue les observateurs vidéo."
+    },
+    "variante_plus_facile": "Annonce vocalement « attention, ajustement ! » au moment où la défense change sans préciser lequel.",
+    "variante_plus_difficile": "Effectue deux changements défensifs surprise au cours de la même manche de six possessions.",
+    "progression": "L'exercice suivant passe en 5c5 complet avec une fiche de préparation à trois clés."
+  },
+  {
+    "id": "p28-e5",
+    "lesson_id": "p28",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 : appliquer une fiche de préparation à trois clés",
+    "resume": "En 5c5, chaque équipe prépare son jeu à partir d'une fiche de trois priorités simples et doit ajuster sa stratégie à la mi-manche.",
+    "duree_min": 15,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Organise un 5c5 sur tout le terrain ou en demi-terrain en deux manches de 6 minutes, avec un tableau sur le banc pour les remplaçants. Avant le coup d'envoi, chaque équipe reçoit une fiche courte avec exactement trois clés : une main forte à fermer sur le porteur adverse principal, un tireur à ne pas laisser seul derrière l'arc, et une couverture d'écran adversaire à attaquer. Entre les deux manches, les équipes échangent une consigne tactique secrète que l'autre doit découvrir.",
+    "deroulement": [
+      {"etape": "Briefing à trois clés", "duree_min": 2, "description": "Chaque équipe dispose de 90 secondes pour lire ses trois clés et se répartir les responsabilités sur le terrain."},
+      {"etape": "Manche 1 : exécution du plan", "duree_min": 6, "description": "Jeu réel en 5c5 où les remplaçants notent chaque application réussie des trois clés d'avant-match."},
+      {"etape": "Ajustement et manche 2", "duree_min": 7, "description": "Courte pause d'une minute où tu changes discrètement une consigne à chaque camp, suivie de 6 minutes d'adaptation en direct."}
+    ],
+    "consignes_coach": [
+      "Ne retenez que vos trois clés : ne compliquez pas le match avec dix règles.",
+      "Défenseurs : parlez dès le passage de la médiane pour rappeler qui ferme quelle main et qui serre le tireur.",
+      "En attaque, cherchez vos tirs ouverts et ne vous jugez pas sur la seule adresse : jugez la qualité du choix !",
+      "En seconde manche, trouvez vite ce que l'autre équipe a changé et dites-le au groupe."
+    ],
+    "regles_et_score": "Possessions de 20 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour un stop obtenu en fermant exactement la main forte ciblée ou en contestant sans tir ouvert du shooteur identifié ; +1 point pour un panier issu d'une attaque propre de la couverture d'écran adverse ou de l'ajustement repéré en seconde manche. L'équipe avec le plus de points cumulés gagne.",
+    "criteres_reussite": [
+      "Les cinq joueurs appliquent les trois clés dès les deux premières minutes.",
+      "Moins de 2 tirs ouverts concédés au shooteur identifié dans la fiche.",
+      "L'ajustement de la seconde manche est identifié et commenté par les joueurs eux-mêmes."
+    ],
+    "erreurs_frequentes": [
+      "Oublier la fiche d'avant-match dès que le rythme s'accélère.",
+      "Se concentrer uniquement sur un seul joueur et laisser les autres libres.",
+      "Subir la modification tactique de la seconde manche sans la communiquer."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 demi-terrain avec les mêmes fiches à trois clés.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : pendant que deux s'affrontent, la troisième observe et rédige la fiche à trois clés sur l'équipe gagnante."
+    },
+    "variante_plus_facile": "Affiche en grand les trois clés au bord du terrain pour que les joueurs puissent s'y référer à chaque arrêt.",
+    "variante_plus_difficile": "Demande aux joueurs de construire eux-mêmes les trois clés de préparation après deux minutes d'observation du camp opposé.",
+    "progression": "Le match à thème final met l'ensemble du groupe dans une rencontre complète avec auto-observation et adaptation tactique."
+  },
+  {
+    "id": "p28-e6",
+    "lesson_id": "p28",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : QI basket, décisions et adaptation",
+    "resume": "Match 5c5 en deux mi-temps avec observation active du banc, fiche de préparation à trois clés et ajustement tactique caché à la mi-temps.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 sur tout le terrain en deux mi-temps de 7 minutes. Les remplaçants de chaque équipe jouent le rôle de « cellule d'observation » sur le banc : ils notent les tendances adverses et repèrent les choix offensifs pris avant de regarder si le tir rentre. Entre les deux mi-temps, tu donnes une consigne tactique secrète de changement défensif ou offensif à chaque équipe (par exemple passage en zone 2-3 ou sortie haute sur écran). Tu arbitres et valides les bonus de QI basket.",
+    "deroulement": [
+      {"etape": "Préparation des trois clés", "duree_min": 2, "description": "Chaque camp valide ses trois priorités simples d'avant-match et distribue les missions à la cellule d'observation du banc."},
+      {"etape": "Première mi-temps", "duree_min": 7, "description": "Match réel en 5c5 avec bonus sur fermeture des mains fortes, choix collectifs justes et lecture des aides."},
+      {"etape": "Mi-temps d'auto-analyse et ajustement", "duree_min": 3, "description": "Les remplaçants partagent deux observations concrètes (qualité des choix, tendances adverses) et tu donnes un ajustement tactique secret par camp."},
+      {"etape": "Seconde mi-temps et bilan final", "duree_min": 8, "description": "Sept minutes d'adaptation en temps réel suivies d'une minute de retour collectif sur les meilleures lectures du match."}
+    ],
+    "consignes_coach": [
+      "Sur le terrain, jouez vos trois clés dès l'entre-deux puis gardez les yeux grands ouverts.",
+      "Sur le banc, observez les espaces et les aides avant le tir, pas seulement si le ballon rentre !",
+      "En seconde mi-temps, dès que l'adversaire change de défense, annoncez-le et adaptez votre attaque.",
+      "Faites toujours passer le bon choix collectif avant le résultat d'un tir isolé."
+    ],
+    "regles_et_score": "Deux mi-temps de 7 minutes. Panier normal : 2 points (3 points derrière l'arc). Bonus +1 point pour un panier issu d'un choix collectif parfaitement juste (passe ressortie sur aide anticipée, attaque d'un duel ciblé, ou tir ouvert en rythme), +1 point pour un stop défensif obtenu sur application d'une clé de préparation (main forte fermée ou tir contesté du shooteur ciblé), et +2 points en seconde mi-temps la première fois qu'une équipe identifie et punit proprement le changement tactique adverse. Le meilleur total l'emporte.",
+    "criteres_reussite": [
+      "Les observations de la mi-temps portent sur les décisions et l'espacement plutôt que sur l'adresse brute.",
+      "Au moins 4 bonus de QI basket et de préparation validés par équipe.",
+      "Les deux équipes identifient et s'adaptent au changement adverse en moins de trois possessions."
+    ],
+    "erreurs_frequentes": [
+      "Se contenter de dire « il faut mettre plus de tirs » à la mi-temps sans analyser les espaces.",
+      "Rester bloqué sur la stratégie de première mi-temps malgré l'ajustement adverse.",
+      "Oublier de communiquer entre le banc et les joueurs sur le terrain."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain ou demi-terrain avec un observateur fixe par équipe.",
+      "plus_de_joueurs": "Forme trois équipes de cinq : deux jouent pendant que la troisième assure la cellule d'observation pour préparer son entrée."
+    },
+    "variante_plus_facile": "Annonce le changement de tactique de la seconde mi-temps au bout de deux minutes si aucune équipe ne l'a encore repéré.",
+    "variante_plus_difficile": "Autorise chaque équipe à changer secrètement une seconde fois de défense à la troisième minute de la seconde mi-temps.",
+    "progression": "Ce match achève la série sur la lecture collective et la préparation tactique ; toutes les leçons peuvent désormais être réinvesties dans le cycle de compétition."
+  }
+]

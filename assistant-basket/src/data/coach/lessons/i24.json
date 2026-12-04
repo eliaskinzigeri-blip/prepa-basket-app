@@ -1,0 +1,136 @@
+{
+  "id": "i24",
+  "level": "intermediaire",
+  "theme": "Situations",
+  "title": "L'early offense : enchaîner la transition sans ralentir",
+  "resume": "Tu apprends à toute l'équipe à prolonger la contre-attaque sans pause au milieu du terrain grâce à des couloirs larges, des passes vers l'avant et le drag screen du suiveur.",
+  "objectif_equipe": "Sur 5c5 tout terrain, lorsque le lay-up direct est fermé, les cinq joueurs occupent immédiatement leurs couloirs larges et le suiveur enchaîne sans temps mort sur un drag screen, un tir ouvert en rythme ou la punition d'une erreur d'appariement.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Une bonne contre-attaque ne s'arrête pas simplement parce qu'il n'y a pas de lay-up direct sous le panier. L'attaque rapide en transition (early offense et son prolongement, le secondary break) consiste à attaquer sans pause dès les premières secondes de la possession, avant que la défense n'ait communiqué, corrigé ses duels ou installé sa zone. Plutôt que de freiner au milieu du terrain pour lever le poing et annoncer un système lent, ton équipe conserve sa vitesse et sa largeur afin d'obtenir un tir ouvert au cercle ou derrière l'arc contre une défense qui recule."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Organise les cinq couloirs dès le rebond défensif ou le panier encaissé : une passe de sortie rapide côté récupération, le meneur qui pousse l'axe central, deux extérieurs qui sprintent collés aux lignes de touche jusqu'aux ailes et aux coins en regardant par-dessus l'épaule, un pivot qui court fort vers le cercle et un second intérieur qui arrive lancé dans l'axe en deuxième vague (trailer). Si le tir rapide sur passe vers l'avant ne s'ouvre pas, fais enchaîner sans aucun arrêt de dribble un écran porteur en pleine course posé par le suiveur (drag screen) puis un renversement vers le coin."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord l'espacement en largeur lors du passage de la ligne médiane : tes deux extérieurs courent-ils vraiment près des touches jusqu'aux coins, ou se rapprochent-ils du centre en bouchant le couloir du meneur ? Vérifie ensuite le tempo au sommet : le porteur garde-t-il son dribble vivant jusqu'à l'arrivée du suiveur pour le drag screen, au lieu de stopper pour annoncer un système ? Observe enfin la qualité des choix : les joueurs repèrent-ils les erreurs d'appariement (cross-matches) créées par le repli et les tirs à trois points ouverts quand la défense recule dans la peinture ?"
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique que les meilleures défenses deviennent ordinaires si elles n'ont pas le temps de se parler. Fais comparer deux montées de balle : la première où le meneur freine aux neuf mètres et lève le doigt (les cinq défenseurs récupèrent leurs joueurs), et la seconde où chacun tient son couloir pour enchaîner passe vers l'avant puis drag screen du suiveur. Donne quatre repères simples : « Extérieurs collés à la touche », « Pivot au cercle, suiveur dans l'axe », « Ne t'arrête jamais devant le dragon du suiveur », « Tire en rythme si la défense recule dans la raquette »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Relance propre après rebond : 1 pousse le ballon dans l'axe central, 2 et 3 sprintent large près des touches droite et gauche, 5 court fort au cercle et 4 suit dans l'axe en trailer.",
+      "defense": "D5 protège la raquette en reculant, D1 contient l'axe, D2 et D3 reviennent en diagonale tandis que D4 court derrière le suiveur 4.",
+      "regard_du_coach": "2 et 3 restent vraiment près des lignes de touche en regardant la balle par-dessus l'épaule sans rentrer vers le centre."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 envoie une passe vers l'avant (pass ahead) à 2 à l'aile droite avant que la défense ne soit replacée. 3 file au coin gauche, 5 s'installe au bloc gauche et 4 arrive lancé au-dessus de l'arc.",
+      "defense": "D2 s'enfonce vers la peinture pour protéger l'accès au panier et laisse un espace ouvert derrière l'arc à droite.",
+      "regard_du_coach": "Si D2 est dans la raquette, 2 plante ses appuis derrière la ligne et prend le tir à trois points ouvert en rythme sans hésiter."
+    },
+    {
+      "temps": "3",
+      "attaque": "Si le tir direct est fermé, 2 rend ou laisse 1 attaquer : 2 glisse au coin droit, 3 tient le coin gauche et 4 arrive lancé en trailer poser un drag screen en course à 1 sans temps mort.",
+      "defense": "D1 et D4 se parlent en retard sur l'écran en course ; parfois un grand et un petit se retrouvent inversés en erreur d'appariement (cross-match).",
+      "regard_du_coach": "1 ne s'arrête pas de dribbler pour attendre 4 : il attaque l'épaule du drag screen pendant que 4 roule vers le cercle ou s'écarte."
+    },
+    {
+      "temps": "4",
+      "attaque": "1 perce sur le drag screen : 4 roule dans l'axe, 5 verrouille un petit défenseur dessous s'il y a cross-match, et 2 ou 3 restent larges dans les coins pour sanctionner toute aide sur renversement.",
+      "defense": "D2 ou D3 doit choisir entre fermer le roulement de 4 dans la raquette et rester sur le tireur dans le coin.",
+      "regard_du_coach": "En moins de huit secondes de possession, l'équipe obtient un tir au cercle, une passe sur cross-match ou un tir à trois points ouvert."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de pousser vite le ballon dans l'axe dès la relance sans jamais freiner à la médiane, de chercher d'abord la passe vers l'avant sur une aile puis d'enchaîner directement sur le drag screen du suiveur.",
+    "arriere": "Demande au 2 de sprinter collé à la ligne de touche jusqu'à l'aile puis au coin — jamais vers le centre — en regardant la balle par-dessus son épaule pour tirer en rythme si la défense s'enfonce ou attaquer un close-out.",
+    "ailier": "Demande au 3 de remplir le couloir latéral opposé à pleine vitesse jusqu'au coin profond pour étirer la défense en largeur, prêt à punir le renversement ou à couper derrière une aide sur le drag screen.",
+    "ailier_fort": "Demande au 4 en deuxième vague (trailer) d'arriver lancé dans l'axe pour poser aussitôt un écran en course au porteur, puis de rouler au cercle ou de s'écarter à trois points si la peinture est fermée.",
+    "pivot": "Demande au 5 de sprinter droit vers l'arceau dès le rebond défensif (rim run) pour menacer un panier facile, sceller immédiatement un petit défenseur sur erreur d'appariement ou libérer la raquette vers le bloc opposé."
+  },
+  "points_observation": [
+    "Après le rebond ou le panier encaissé, la passe de sortie part vite et le porteur pousse l'axe central.",
+    "Les deux extérieurs courent collés aux lignes de touche sans jamais couper au milieu avant les ailes.",
+    "Le premier intérieur court jusqu'au cercle pour fixer la protection de peinture ou punir un cross-match.",
+    "Si le tir direct n'est pas ouvert, l'équipe enchaîne sans arrêt sur le drag screen du suiveur.",
+    "Les erreurs d'appariement survenues en repli sont identifiées et attaquées immédiatement.",
+    "L'équipe refuse les tirs contestés à mi-distance en début de possession et privilégie cercle ou tir ouvert."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Le meneur ralentit balle en main à la ligne médiane pour annoncer un système.",
+      "cause": "Il croit la contre-attaque terminée parce qu'il n'y a pas de lay-up direct en un contre zéro.",
+      "correction_coach": "Interdis de lever la main pour annoncer un système avant dix secondes de possession : impose un drag screen automatique dès le passage des huit mètres."
+    },
+    {
+      "erreur": "Un extérieur court vers l'axe central au lieu de rester collé à sa ligne de touche.",
+      "cause": "Il cherche à se rapprocher du ballon mais bouche le couloir du meneur et permet à un défenseur d'en garder deux.",
+      "correction_coach": "Place des plots tout le long des deux bandes de touche : les extérieurs doivent contourner les plots par l'extérieur avant de toucher le ballon."
+    },
+    {
+      "erreur": "Le suiveur trottine derrière l'action et arrive trop tard pour poser son drag screen.",
+      "cause": "Il regarde le ballon partir devant lui au lieu de sprinter après le rebond.",
+      "correction_coach": "Donne un objectif de temps : le suiveur doit toucher la ligne à trois points adverse en moins de quatre secondes pour déclencher l'écran en course."
+    },
+    {
+      "erreur": "Un attaquant prend un tir contesté à mi-distance dès les trois premières secondes.",
+      "cause": "Il confond jouer vite et se précipiter sur le premier tir venu.",
+      "correction_coach": "Valorise uniquement au score les tirs près du cercle ou à trois points équilibrés sur défense en recul ; un tir contesté à mi-distance retire un point."
+    }
+  ],
+  "retenir": [
+    "Si le lay-up direct est fermé, prolonge la transition sans pause en early offense.",
+    "Sprinte large collé aux touches pour étirer le repli et ouvrir les passes vers l'avant.",
+    "Enchaîne sans arrêter le dribble avec le drag screen du suiveur dans l'axe.",
+    "Repère et punis vite les erreurs d'appariement et les tirs ouverts en rythme."
+  ],
+  "quiz": [
+    {
+      "question": "Votre contre-attaque directe est contenue près du cercle, mais la défense adverse recule encore en désordre pendant que ton poste 4 arrive lancé en deuxième vague. Quelle consigne donnes-tu ?",
+      "options": [
+        "Ralentir au milieu de terrain pour appeler un système posé à cinq",
+        "Enchaîner sans pause sur un drag screen du suiveur ou un renversement vers les coins",
+        "Prendre un tir forcé à mi-distance dès que le meneur franchit l'arc",
+        "Regrouper les deux extérieurs dans la raquette pour bloquer les intérieurs adverses"
+      ],
+      "bonne": 1,
+      "explication": "L'enchaînement immédiat par le drag screen empêche la défense en repli de communiquer et de corriger ses duels."
+    },
+    {
+      "question": "Après un rebond défensif, tu vois ton arrière courir en diagonale vers le centre du terrain devant ton meneur qui pousse la balle. Quel problème dois-tu corriger ?",
+      "options": [
+        "Il va recevoir trop près du panier",
+        "Il amène son défenseur dans l'axe du porteur, bouche le couloir et rétrécit le terrain",
+        "Il empêche le suiveur de courir dans le coin",
+        "Il prend trop d'avance sur la ligne de fond"
+      ],
+      "bonne": 1,
+      "explication": "Les extérieurs doivent sprinter collés aux touches pour ouvrir le couloir central du meneur et étirer le repli défensif sur toute la largeur."
+    },
+    {
+      "question": "En early offense, sur quoi ton équipe doit-elle porter son attention en priorité pendant que la défense adverse recule ?",
+      "options": [
+        "Les erreurs d'appariement (cross-matches) et les tirs ouverts derrière l'arc laissés par une défense qui s'enfonce",
+        "Faire au moins six passes autour de l'arc avant d'attaquer la raquette",
+        "Attendre que les cinq défenseurs soient dans la peinture pour jouer un un contre un",
+        "Toujours revenir au milieu du terrain avant d'engager l'écran porteur"
+      ],
+      "bonne": 0,
+      "explication": "Une défense en repli commet souvent des erreurs d'appariement et protège excessivement la raquette : punir tout de suite maximise la qualité des tirs."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de possessions où l'équipe enchaîne vers le drag screen ou le tir ouvert sans freiner à la ligne médiane (comparé aux arrêts pour annoncer un système).",
+    "Nombre de tirs à trois points ouverts en rythme ou de paniers près du cercle obtenus dans les huit premières secondes.",
+    "Respect des couloirs larges près des touches par les deux extérieurs à chaque relance."
+  ],
+  "duree_presentation_min": 10
+}

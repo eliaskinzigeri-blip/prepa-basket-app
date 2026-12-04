@@ -1,0 +1,361 @@
+[
+  {
+    "id": "p04-e1",
+    "lesson_id": "p04",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Mise en place du triangle latéral et coupe croisée à vide",
+    "resume": "À cinq sans défenseur, l'équipe automatise l'entrée vers l'aile, la coupe au coin, l'espacement à cinq mètres et la coupe croisée autour du poste bas.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 5,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, place trois plots côté droit à cinq mètres d'intervalle (coin, aile, poste bas) pour matérialiser le triangle latéral, et deux plots côté opposé (pointe gauche et coude gauche). Forme deux groupes de cinq : un cinq travaille pendant que le second observe depuis la médiane. Chaque cinq répète l'entrée côté droit puis côté gauche trois fois avant de changer de poste et de laisser la place au groupe suivant.",
+    "deroulement": [
+      {
+        "etape": "Entrée à l'aile et formation du triangle",
+        "duree_min": 3,
+        "description": "1 passe à 2 à l'aile droite puis file au coin droit pendant que 5 s'ancre au bloc droit et que 3 et 4 équilibrent la pointe et le coude gauches."
+      },
+      {
+        "etape": "Passe au poste bas et coupe croisée (split cut)",
+        "duree_min": 4,
+        "description": "2 sert 5 au bloc droit puis vient poser l'écran sur 1 qui remonte à l'aile pour tirer, ou 2 glisse en slip vers le cercle."
+      },
+      {
+        "etape": "Option de renversement vers le côté faible",
+        "duree_min": 3,
+        "description": "Au signal du coach « Aide ! », 5 ressort par une passe transversale tendue vers 3 en pointe gauche pour un tir immédiat ou une coupe de 4."
+      }
+    ],
+    "consignes_coach": [
+      "Respectez vos plots : coin, aile et poste bas forment un grand triangle à cinq mètres !",
+      "Meneur, dès que tu passes à l'aile, sprinte franchement jusqu'au coin !",
+      "Ailier, après ta passe dedans, ne regarde pas le pivot : déclenche tout de suite ton split cut !",
+      "Côté faible, mains prêtes pour punir l'aide sur la passe transversale !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le triangle latéral est formé en moins de trois secondes après la passe du meneur.",
+      "Les trois joueurs côté fort respectent les repères de cinq mètres sans se tasser.",
+      "La coupe croisée démarre dès que la balle touche les mains du pivot."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur s'arrête à mi-chemin au lieu d'aller jusqu'au coin.",
+      "L'ailier reste statique à regarder le pivot après sa passe intérieure."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 5 à 7 joueurs, garde un cinq fixe sur le terrain et fais tourner les remplaçants toutes les deux répétitions.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, organise trois groupes qui tournent toutes les deux minutes."
+    },
+    "variante_plus_facile": "Supprime la passe transversale au début pour ne travailler que le triangle côté fort.",
+    "variante_plus_difficile": "Enchaîne deux fois : si le tir est refusé, le jeu repart en triangle côté gauche.",
+    "progression": "Une fois la géométrie assimilée sans défenseur, on met le triangle côté fort en 3 contre 3 réel."
+  },
+  {
+    "id": "p04-e2",
+    "lesson_id": "p04",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Triangle côté fort à 3 contre 3 : poste bas et split cut",
+    "resume": "En 3 contre 3 côté fort, le trio travaille la passe au poste bas et les deux lectures de la coupe croisée (tir derrière l'arc ou slip au cercle).",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots"
+    ],
+    "organisation": "Sur un côté du demi-terrain (par exemple côté droit, la moitié gauche étant fermée par deux plots), oppose trois attaquants placés au coin, à l'aile et au bloc bas à trois défenseurs. Les autres trios attendent derrière la ligne médiane et entrent après deux possessions. Règle clé : l'ailier doit tenter de servir le poste bas ou jouer son duel si l'entrée est fermée, puis déclencher aussitôt le split cut.",
+    "deroulement": [
+      {
+        "etape": "Série avec entrée au poste bas et split cut",
+        "duree_min": 6,
+        "description": "Dès que le pivot reçoit au bloc, les deux extérieurs déclenchent la coupe croisée et lisent leurs défenseurs (tir en sortie ou slip au cercle)."
+      },
+      {
+        "etape": "Série libre avec contestation de la passe intérieure",
+        "duree_min": 6,
+        "description": "Le défenseur du pivot peut contester par-devant ; l'ailier et le coin communiquent pour passer par-dessus ou permuter avant la coupe."
+      }
+    ],
+    "consignes_coach": [
+      "Gardez votre triangle bien large : si vous vous rapprochez du pivot, il se fait prendre à deux !",
+      "Dès que le pivot touche la balle, croisez tout de suite devant lui !",
+      "Si vos deux défenseurs changent sur le split cut, poseur, plonge au cercle mains levées !",
+      "S'ils passent derrière l'écran, ressors vite à trois points prêt à tirer !"
+    ],
+    "regles_et_score": "Horloge de 12 secondes et espace limité au côté fort. Attaque : +2 points pour un panier marqué sur lecture du split cut (tir ouvert en sortie d'écran ou slip du poseur servi par le pivot), +1 point pour un autre panier marqué au poste bas ou en dribble. Défense : +2 points pour une interception, une prise à deux gagnante ou un arrêt défensif.",
+    "criteres_reussite": [
+      "Aucun extérieur ne reste figé près du poste bas après la passe.",
+      "Les deux extérieurs lisent la réaction défensive (tir extérieur vs slip au cercle) sur le split cut.",
+      "Le pivot garde le ballon protégé au menton pour voir le croisement devant lui."
+    ],
+    "erreurs_frequentes": [
+      "Le pivot baisse le ballon et dribble tout de suite dos au panier sans regarder le split cut.",
+      "Les deux extérieurs se croisent trop près de la raquette et gênent le pivot."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 ou 7 joueurs, joue en 3 contre 3 continu en inversant les rôles toutes les trois actions.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, utilise les deux côtés du demi-terrain simultanément (un 3c3 à droite, un 3c3 à gauche)."
+    },
+    "variante_plus_facile": "Interdis au défenseur de l'ailier de venir prendre à deux sur le pivot pendant les quatre premières minutes.",
+    "variante_plus_difficile": "Réduis l'horloge à 8 secondes pour exiger une lecture instantanée du split cut.",
+    "progression": "On réunit maintenant le triangle côté fort et le jeu à deux côté faible pour traiter le refus de passe à l'aile et les aides."
+  },
+  {
+    "id": "p04-e3",
+    "lesson_id": "p04",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lire le refus de passe à l'aile et l'aide du côté faible",
+    "resume": "À cinq contre cinq en situation dirigée, l'équipe résout deux problèmes majeurs : passe à l'aile fermée au départ et aide venant du côté faible.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place cinq attaquants dans la formation de départ du Triangle (meneur au sommet, deux ailiers, un au coude opposé, pivot au bloc) face à cinq défenseurs (ou quatre contre quatre sans l'un des extérieurs côté faible). Avant chaque série de trois possessions, tu indiques à la défense quelle option fermer en priorité : soit fermer la passe à l'aile côté fort, soit aider fort depuis le côté faible sur le poste bas.",
+    "deroulement": [
+      {
+        "etape": "Scénario 1 : passe à l'aile fermée au départ",
+        "duree_min": 6,
+        "description": "D2 coupe l'accès à l'aile : soit 2 coupe dans le dos le long de la touche, soit 1 renverse au coude opposé sur 4 pour reformer le triangle à gauche."
+      },
+      {
+        "etape": "Scénario 2 : aide agressive du côté faible sur le poste bas",
+        "duree_min": 6,
+        "description": "Une fois 5 servi en bas, D4 ou D3 plonge dans la peinture : 5 ressort vite par passe transversale vers le joueur libre à l'arc ou qui coupe dans le dos."
+      }
+    ],
+    "consignes_coach": [
+      "Si la passe à l'aile est fermée, n'insistez pas : passe au coude opposé ou coupe dans le dos !",
+      "Côté faible, dès que ton défenseur plonge dans la raquette, écarte-toi prêt à tirer ou plonge dans son dos !",
+      "Pivot, tête haute au poste bas : si tu vois deux maillots adverses, la passe transversale est grande ouverte !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur refus de passe à l'aile, l'attaque réagit en moins de deux secondes sans forcer la passe.",
+      "Lorsqu'une aide vient du côté faible, le pivot délivre la passe transversale avant d'être bloqué.",
+      "Le receveur côté faible tire en rythme ou attaque le close-out immédiatement."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur insiste cinq secondes pour passer à l'aile malgré le sur-marquage.",
+      "Le joueur côté faible reste trop proche de la raquette au lieu de s'écarter pour la passe transversale."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en gardant un seul joueur côté faible en pointe ou au coude.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner les remplaçants toutes les trois répétitions poste pour poste."
+    },
+    "variante_plus_facile": "Annonce à voix haute le scénario défensif choisi avant la mise en jeu.",
+    "variante_plus_difficile": "Laisse la défense choisir librement entre bloquer l'aile ou aider depuis le côté faible.",
+    "progression": "On passe à un jeu réduit à 4 contre 4 où la défense aide volontairement pour entraîner la passe transversale en rythme réel."
+  },
+  {
+    "id": "p04-e4",
+    "lesson_id": "p04",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 Triangle : exploiter le poste bas et la transversale",
+    "resume": "En 4 contre 4 demi-terrain, l'équipe enchaîne le triangle côté fort et le joueur côté faible pour punir chaque choix défensif.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, forme des équipes de quatre (triangle côté fort au coin, à l'aile et au bloc bas, plus un quatrième joueur côté faible en pointe ou au coude). Deux équipes s'affrontent en quatre contre quatre par blocs de quatre possessions (si dix joueurs ou plus, une troisième équipe attend derrière la médiane et entre à la place de l'équipe perdante). Chaque possession démarre par la mise en place du triangle côté fort.",
+    "deroulement": [
+      {
+        "etape": "Manche 1 : triangle côté fort puis choix libre",
+        "duree_min": 7,
+        "description": "Le porteur lance vers l'aile ou renverse au joueur côté faible ; une fois au poste bas, les deux du triangle déclenchent le split cut."
+      },
+      {
+        "etape": "Manche 2 : défense agressive en aide sur le poste bas",
+        "duree_min": 7,
+        "description": "Le quatrième défenseur a pour consigne d'aider fort dès l'entrée en bas, obligeant l'attaque à lire entre le split cut et la transversale."
+      }
+    ],
+    "consignes_coach": [
+      "Pas de passe au poste bas sans split cut immédiat derrière !",
+      "Quatrième joueur côté faible, bouge selon ton défenseur : s'il aide en bas, écarte-toi ; s'il ne te regarde pas, coupe au cercle !",
+      "Pivot, regarde d'abord les deux coupeurs devant toi puis l'opposé avant de poser un dribble !"
+    ],
+    "regles_et_score": "Horloge à 16 secondes et maximum 2 dribbles pour le pivot au poste bas avant de tirer ou passer. Attaque : +2 points pour un panier sur lecture du split cut (tir ou slip), sur coupe dans le dos côté faible ou sur tir ouvert après passe transversale du pivot, +1 point pour un autre panier marqué. Défense : +2 points par interception, balle perdue provoquée ou arrêt défensif.",
+    "criteres_reussite": [
+      "Les trois joueurs du triangle conservent leur écartement de cinq mètres jusqu'au déclenchement.",
+      "Le pivot passe la balle avant de s'enfermer contre une aide du côté faible.",
+      "Au moins deux paniers sur trois viennent d'un jeu à plusieurs plutôt que d'un duel isolé."
+    ],
+    "erreurs_frequentes": [
+      "Le pivot dribble trois fois dos au panier et perd de vue le joueur libre côté faible.",
+      "Le joueur du coin côté fort oublie de participer au split cut après l'entrée en bas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, reste en 4 contre 4 continu en changeant de rôle toutes les trois possessions.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner trois équipes de quatre toutes les deux possessions."
+    },
+    "variante_plus_facile": "Limite le défenseur côté faible à rester un pied dans la raquette sans sortir trop vite.",
+    "variante_plus_difficile": "Interdis tout dribble sur le périmètre avant la passe au poste bas ou le renversement.",
+    "progression": "On ajoute maintenant le cinquième joueur pour retrouver toute la richesse du 5 contre 5 (triangle + jeu à deux opposé)."
+  },
+  {
+    "id": "p04-e5",
+    "lesson_id": "p04",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 Triangle : jeu à deux côté faible et split cut",
+    "resume": "En 5 contre 5 demi-terrain, l'équipe enchaîne formation du triangle, coupe croisée, jeu à deux côté faible et changement de côté.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq s'opposent sur des séquences de quatre possessions offensives (rotations des remplaçants toutes les deux actions si plus de dix joueurs). Chaque possession commence avec le ballon en haut : l'attaque installe soit le triangle à droite soit le triangle à gauche après renversement, pendant que la défense varie librement entre refus de l'aile, changement sur split cut et prise à deux au poste bas.",
+    "deroulement": [
+      {
+        "etape": "Série avec triangle imposé côté droit puis côté gauche",
+        "duree_min": 8,
+        "description": "L'équipe alterne entrée côté droit et côté gauche, avec lecture du split cut ou du renversement vers le jeu à deux au coude opposé."
+      },
+      {
+        "etape": "Série libre à 20 secondes face à la défense adaptable",
+        "duree_min": 8,
+        "description": "Si le premier triangle ne donne pas de tir net, la balle renverse côté faible pour recréer immédiatement un nouveau triangle à l'opposé."
+      }
+    ],
+    "consignes_coach": [
+      "Cinq mètres côté fort, et deux joueurs actifs côté faible : ne dormez pas à l'opposé !",
+      "Si le poste bas est bloqué, renversez par la pointe ou le coude et recréez le triangle de l'autre côté !",
+      "Sur le split cut, lisez vos défenseurs : derrière l'écran égale tir, changement égale slip au cercle !"
+    ],
+    "regles_et_score": "Horloge à 20 secondes. Attaque : +2 points pour un panier issu d'une lecture juste du Triangle (split cut, slip, jeu à deux côté faible ou passe transversale sur aide), +1 point pour un autre panier, -1 point si un joueur du triangle casse l'espacement en venant se coller au poste bas sans écran. Défense : +2 points par stop défensif ou interception.",
+    "criteres_reussite": [
+      "L'attaque sait changer de côté par le jeu à deux côté faible lorsque le côté fort est bloqué.",
+      "Aucun attaquant côté fort ne vient s'immobiliser à moins de trois mètres du pivot.",
+      "Le jeu sans ballon côté faible (écran, coupe dans le dos ou écartement) reste vivant jusqu'au tir."
+    ],
+    "erreurs_frequentes": [
+      "Lorsque l'aile est fermée, l'équipe abandonne l'organisation et part en un-contre-un désordonné.",
+      "Le pivot garde le ballon trop longtemps au poste bas face à une prise à deux."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 avec un seul joueur côté faible.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les deux possessions."
+    },
+    "variante_plus_facile": "Accorde 24 secondes et limite les prises à deux sur le poste bas.",
+    "variante_plus_difficile": "Interdis tout tir à trois points qui ne vient pas d'une ressortie du poste bas, d'un split cut ou d'un jeu à deux côté faible.",
+    "progression": "On transfère maintenant toute la lecture du Triangle dans un match 5 contre 5 à thème sur tout le terrain."
+  },
+  {
+    "id": "p04-e6",
+    "lesson_id": "p04",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : jeu en Triangle et lectures collectives",
+    "resume": "En match 5 contre 5 tout terrain, chaque attaque placée s'organise en Triangle latéral et jeu à deux opposé avec bonification des lectures justes.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq disputent deux mi-temps de dix minutes (rotations toutes les trois minutes si l'effectif dépasse dix joueurs). La contre-attaque directe est jouée librement ; dès que la défense est repliée, l'attaque s'organise immédiatement en Triangle (coin, aile, poste bas côté fort + pointe et coude côté faible) et lit les choix adverses sans forcer de dribbles isolés.",
+    "deroulement": [
+      {
+        "etape": "Première mi-temps : installation systématique du triangle sur jeu placé",
+        "duree_min": 10,
+        "description": "Chaque jeu placé démarre par la passe à l'aile et coupe au coin (ou renversement au coude si l'aile est fermée) avec bonus sur les lectures."
+      },
+      {
+        "etape": "Deuxième mi-temps : rythme réel et contre-mesures défensives",
+        "duree_min": 10,
+        "description": "Les équipes enchaînent contre-attaque et Triangle placé en s'adaptant aux aides, changements et contestations défensives."
+      }
+    ],
+    "consignes_coach": [
+      "Sur attaque placée, formez le triangle en trois secondes avec cinq mètres entre vous !",
+      "Passe au poste bas égale coupe croisée tout de suite devant lui !",
+      "Côté faible, ne regardez pas le match : punissez chaque aide ou renversez le ballon !",
+      "Gardez le repli défensif assuré par les deux joueurs les plus hauts au moment du tir !"
+    ],
+    "regles_et_score": "Score normal de match (2 points / 3 points / lancers francs). Bonus liés au thème : +2 points bonus pour chaque panier marqué directement sur coupe croisée (split cut ou slip), sur passe transversale du poste bas vers le côté faible ou sur coupe dans le dos suite à un refus d'aile ; -1 point si une attaque placée se termine par une isolation sans aucune passe intérieure ni renversement côté faible.",
+    "criteres_reussite": [
+      "Les cinq joueurs trouvent rapidement la géométrie 3 + 2 sur chaque attaque placée.",
+      "L'espacement de 4,5 à 5 mètres est respecté côté fort tout au long du match.",
+      "Au moins quatre paniers du match proviennent directement des lectures du Triangle."
+    ],
+    "erreurs_frequentes": [
+      "Sous la fatigue, le meneur oublie de couper au coin après sa passe à l'aile et reste planté en haut.",
+      "Le poste bas force un tir difficile au lieu de ressortir vers le côté faible ouvert."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 tout terrain en gardant trois joueurs en triangle et un joueur actif côté faible.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les trois minutes et demande au banc d'observer l'espacement côté fort."
+    },
+    "variante_plus_facile": "Supprime la pénalité de -1 point et autorise le coach à crier le déclenchement du triangle en première mi-temps.",
+    "variante_plus_difficile": "Impose qu'au moins une passe au poste bas ou un jeu à deux côté faible soit joué sur chaque attaque placée avant tout tir extérieur.",
+    "progression": "En match officiel, le Triangle te servira particulièrement face aux défenses physiques qui contestent l'aile ou qui multiplient les aides côté faible."
+  }
+]

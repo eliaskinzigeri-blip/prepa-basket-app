@@ -1,0 +1,137 @@
+{
+  "id": "p05",
+  "level": "pro",
+  "theme": "Systèmes offensifs",
+  "title": "Déployer et varier l'alignement Horns",
+  "resume": "Tu structures l'alignement en Cornes (1-4 avec deux joueurs aux coudes et deux joueurs ancrés dans les coins) pour lancer écran porteur, Horns Twist et jeu au coude.",
+  "objectif_equipe": "L'équipe s'aligne vite en 1-4 Horns, maintient l'ancrage dans les deux coins pour interdire les aides gratuites et lit collectivement le pick and roll haut, le re-écran (Horns Twist) et l'entrée au coude.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Le set Horns, appelé aussi les Cornes, est un alignement symétrique en un-quatre utilisé pour lancer une grande variété d'actions collectives à partir d'une seule mise en place. Tu places ton meneur en tête de raquette, tes deux intérieurs aux deux coudes (elbows) et tes deux ailiers tout au fond dans les deux coins. Cette géométrie ouvre complètement l'axe de la raquette et empêche la défense sur porteur d'orienter le jeu d'un seul côté puisqu'un écran existe à gauche comme à droite. Depuis cette base unique, tu peux appeler un écran porteur direct, un double changement d'écran (Horns Twist) ou une passe au coude suivie de coupes dans le dos ou d'un main-à-main."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "À l'entraînement, tu installes la discipline d'espacement avant même les variantes : les deux joueurs des coins gardent les pieds dans leurs coins derrière l'arc tant que l'action haute se développe, et les deux intérieurs tiennent les deux coudes. Tu commences par deux options simples : d'abord l'écran porteur haut suivi d'un re-écran du second intérieur vers le côté opposé (Horns Twist), puis l'entrée de balle au coude pour lire la coupe dans le dos côté fort ou le main-à-main. Tu fais travailler aux intérieurs la qualité de passe depuis le coude, essentielle pour récompenser les joueurs des coins qui coupent ou s'ouvrent."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Depuis le banc, garde d'abord les yeux sur les deux joueurs dans les coins : s'ils remontent vers les ailes au moment où le meneur lance l'écran porteur haut, ils ramènent leurs défenseurs droit dans la raquette sur le rouleur. Regarde ensuite les appuis du défenseur sur le meneur : ton porteur doit choisir le côté d'écran opposé à l'orientation défensive ou profiter du re-écran en Horns Twist. Enfin, lorsque le ballon passe par un coude, observe si le joueur du coin lit correctement son défenseur : montée haute égale coupe dans le dos ligne de fond, recul égale main-à-main ou tir après écran d'écartement."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Explique à tes joueurs que le Horns fonctionne grâce à un piège simple : « Deux cornes aux coudes pour ouvrir la route du milieu, et deux ancres dans les coins pour interdire les aides ! » Demande aux joueurs des coins de rester collés à la ligne des trois points tout en gardant les mains prêtes : « Plus vous êtes patients dans le coin, plus vous aurez de tirs ouverts quand ils aideront sur le rouleur. » Aux deux intérieurs aux coudes, donne la consigne de poser des écrans solides en tête puis de garder la tête haute s'ils reçoivent le ballon pour servir immédiatement le côté faible ou la ligne de fond."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Alignement symétrique Horns (1-4) : 1 tient la balle au sommet, 4 et 5 se placent aux deux coudes (elbows), 2 et 3 restent ancrés dans les deux coins derrière l'arc.",
+      "defense": "D1 cadre 1 au sommet sans pouvoir l'orienter facilement ; D4 et D5 surveillent les deux coudes, D2 et D3 restent écartés dans les coins.",
+      "regard_du_coach": "Vérifie la symétrie exacte et l'ancrage profond de 2 et 3 dans les deux coins : toute la raquette doit être libre."
+    },
+    {
+      "temps": "2",
+      "attaque": "5 monte du coude droit poser un écran porteur haut pour 1 vers la droite puis roule vers l'anneau ; 4 reste prêt au coude gauche, 2 et 3 tiennent les coins.",
+      "defense": "D1 et D5 contiennent le premier couloir vers la droite ; D4 monte surveiller l'axe pendant que D2 et D3 hésitent à quitter les coins.",
+      "regard_du_coach": "Assure-toi que 2 reste collé au coin droit sans remonter à l'aile, pour ne pas ramener D2 sur la course du rouleur 5."
+    },
+    {
+      "temps": "3",
+      "attaque": "En Horns Twist : comme la première sortie à droite est contenue, 5 plonge vers le cercle et 4 vient poser un re-écran immédiat vers la gauche pour 1 qui change de direction.",
+      "defense": "D1 et D4 doivent gérer le deuxième écran d'affilée dans l'autre sens ; D2 rentre enfin dans la raquette pour couvrir le rouleur (tag).",
+      "regard_du_coach": "Observe l'enchaînement rapide entre le roulement de 5 et le re-écran de 4, puis le regard de 1 sur D2 qui vient faire le tag."
+    },
+    {
+      "temps": "4",
+      "attaque": "1 fixe la raquette à gauche et punit le tag de D2 par une passe ressortie vers 2 resté libre dans le coin droit (ou sert 4 au coude pour jouer le main-à-main ou la coupe ligne de fond).",
+      "defense": "D2 doit sprinter en fermeture tardive vers le coin droit ; D3 protège son coin et D5 récupère la peinture.",
+      "regard_du_coach": "Vérifie que 2 a préparé ses appuis dès l'aide de D2 pour tirer en rythme ou attaquer la fermeture, et que 3 assure le rebond ou l'équilibre."
+    }
+  ],
+  "roles": {
+    "meneur": "En n°1 au sommet, tu lis l'orientation des appuis de ton défenseur pour choisir l'écran de gauche ou de droite. Tu fixes ensuite l'aide défensive sur le rouleur pour servir le coin ouvert ou lancer le Horns Twist.",
+    "arriere": "En n°2 dans un coin, tu restes patient et ancré derrière l'arc pour empêcher ton défenseur d'aider dans la raquette. Tu punis à trois points dès qu'il aide sur le rouleur, ou tu coupes dans le dos ligne de fond si le ballon entre au coude et qu'il monte.",
+    "ailier": "En n°3 dans le coin opposé, tu maintiens la même discipline d'ancrage pour étirer la défense sur toute la largeur. Dès qu'une aide vient de ton côté ou que la balle entre au coude, tu sanctionnes au tir ou en coupe dans le dos.",
+    "ailier_fort": "En n°4 sur un coude, tu alternes pose d'écran porteur, re-écran en Horns Twist et écartement au tir (pop). Quand tu reçois le ballon au coude, tu gardes la tête haute pour servir les coupes des coins ou jouer le main-à-main.",
+    "pivot": "En n°5 sur l'autre coude, tu poses le premier écran porteur ou tu roules fort vers l'anneau pour attirer l'aide des coins (tag). À la passe depuis le coude, tu cherches d'abord la coupe ligne de fond puis l'écran d'écartement."
+  },
+  "points_observation": [
+    "L'équipe se place vite en 1-4 symétrique avec deux joueurs aux coudes et deux dans les coins.",
+    "Les joueurs dans les coins restent patients et ancrés derrière l'arc pendant le pick and roll haut.",
+    "Le porteur choisit le côté d'écran adapté à l'orientation défensive ou attaque le re-écran en Horns Twist.",
+    "Lorsque le défenseur du coin rentre aider sur le rouleur (tag), la passe ressortie vers le coin est immédiate.",
+    "Sur entrée au coude, le joueur du coin coupe dans le dos ligne de fond si son défenseur monte.",
+    "Les intérieurs aux coudes lèvent la tête et passent avec précision pour animer les extérieurs."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Les joueurs des coins remontent trop tôt vers les ailes pendant l'écran porteur en tête.",
+      "cause": "Impatience de toucher le ballon ou habitude d'un espacement à cinq larges sans ancrage.",
+      "correction_coach": "Place un plot dans chaque coin et interdis aux extérieurs de dépasser le plot vers le haut tant que l'écran porteur n'est pas joué."
+    },
+    {
+      "erreur": "Mauvaise qualité de passe ou précipitation des intérieurs lorsqu'ils reçoivent au coude.",
+      "cause": "Manque d'habitude des postes 4 et 5 à lire les coupes extérieures depuis le poste haut.",
+      "correction_coach": "Exige un arrêt en triple menace face au panier au coude pendant une seconde pour voir le coupeur ligne de fond ou le main-à-main."
+    },
+    {
+      "erreur": "Le meneur lance le premier écran sans observer de quel côté son défenseur l'oriente.",
+      "cause": "Application mécanique d'un seul côté préféré (toujours à droite) au lieu de profiter de la symétrie.",
+      "correction_coach": "Travaille en entraînement l'orientation défensive : oblige le meneur à appeler l'écran du côté où son défenseur lui barre la route."
+    },
+    {
+      "erreur": "Les deux joueurs aux coudes se gênent sur le Horns Twist en déclenchant le re-écran au même endroit.",
+      "cause": "Mauvais timing entre le roulement du premier poseur et l'arrivée du second intérieur.",
+      "correction_coach": "Impose au premier poseur de plonger vers le cercle dès que le second intérieur touche l'axe central."
+    }
+  ],
+  "retenir": [
+    "Horns place 1 en tête, 4 et 5 aux coudes, 2 et 3 ancrés dans les coins.",
+    "La symétrie interdit à la défense de fermer un seul côté du terrain.",
+    "Reste patient dans le coin : si ton défenseur aide sur le rouleur, le tir ouvert t'appartient.",
+    "En Horns Twist, le deuxième coude enchaîne un re-écran dès que le premier roule.",
+    "Depuis le coude, lis le coin : sur-jeu haut égale coupe ligne de fond, recul égale main-à-main ou tir."
+  ],
+  "quiz": [
+    {
+      "question": "Dans l'alignement Horns, ton meneur joue un pick and roll en tête avec le pivot pendant que ton arrière et ton ailier sont dans les coins. Pourquoi leur interdis-tu de remonter à l'aile avant la fin de l'écran porteur ?",
+      "options": [
+        "Parce qu'une règle FFBB interdit de sortir des coins en début de possession.",
+        "Parce que remonter trop tôt rapproche leurs défenseurs de la raquette, ce qui bloque le rouleur et facilite la défense à deux.",
+        "Parce que le pivot doit toujours tirer à trois points depuis le coude.",
+        "Parce que le meneur ne peut passer que vers l'arrière en zone arrière."
+      ],
+      "bonne": 1,
+      "explication": "L'ancrage profond dans les coins force chaque défenseur à faire un choix net : aider dans la raquette sur le rouleur (tag) et laisser un tir ouvert au coin, ou rester au coin et laisser le rouleur marquer."
+    },
+    {
+      "question": "Tu appelles un Horns Twist (re-écran). Le défenseur sur porteur contient le premier écran à droite. Que doit faire l'équipe immédiatement ?",
+      "options": [
+        "Tout arrêter et recommencer la montée de balle depuis la ligne médiane.",
+        "Faire rouler le premier poseur vers le cercle pendant que le second intérieur pose un re-écran vers la gauche.",
+        "Demander aux deux joueurs des coins de venir poser un double écran au sommet.",
+        "Tirer à trois points depuis neuf mètres sans fixer personne."
+      ],
+      "bonne": 1,
+      "explication": "Le principe du Horns Twist exploite la symétrie des deux coudes : dès que la défense bloque la première sortie, le roulement du premier grand et le re-écran du second inversent le jeu et prennent l'aide à contre-pied."
+    },
+    {
+      "question": "Le meneur passe au poste 4 au coude droit. Depuis le coin droit, le défenseur de ton arrière monte haut pour lui interdire le main-à-main vers l'aile. Quelle lecture offensive s'ouvre aussitôt ?",
+      "options": [
+        "Une coupe sèche de l'arrière dans le dos le long de la ligne de fond vers le cercle.",
+        "Une sortie de l'arrière vers la ligne médiane pour poser un dribble.",
+        "Un regroupement des deux grands au même coude droit.",
+        "Un tir immédiat du poste 4 les yeux fermés."
+      ],
+      "bonne": 0,
+      "explication": "Quand le défenseur du coin monte couper l'accès vers le coude ou l'aile, il découvre la ligne de fond dans son dos : une coupe sèche vers le cercle offre au joueur au coude une passe directe facile."
+    }
+  ],
+  "indicateurs_match": [
+    "Discipline d'ancrage des joueurs dans les coins pendant les écrans porteurs en tête (zéro remontée prématurée).",
+    "Nombre de tirs ouverts dans les coins ou de passes au rouleur obtenus après pick and roll ou Horns Twist.",
+    "Paniers marqués sur coupe ligne de fond ou main-à-main après une entrée de balle vers un intérieur au coude."
+  ],
+  "duree_presentation_min": 12
+}

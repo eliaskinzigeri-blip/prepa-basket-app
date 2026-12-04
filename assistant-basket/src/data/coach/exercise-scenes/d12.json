@@ -1,0 +1,293 @@
+{
+  "d12-e1": [
+    {
+      "legende": "En 2 contre 1, le porteur au centre dribble droit sur le défenseur jusqu'au plot à 6,75 m pendant que le coureur sans ballon reste large près de la touche droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 74], "balle": true},
+          {"id": "2", "pos": [90, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 32]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 48]},
+          {"type": "coupe", "de": "2", "vers": [90, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 52], "texte": "plot 6,75 m"},
+          {"pos": [90, 54], "texte": "coureur large"}
+        ]
+      }
+    },
+    {
+      "legende": "Arrivé au plot, le porteur fixe la sortie du défenseur avant de lâcher une passe simple vers le coureur large qui file au double-pas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 48], "balle": true},
+          {"id": "2", "pos": [90, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 40]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 35], "texte": "défenseur fixé"}
+        ]
+      }
+    }
+  ],
+  "d12-e2": [
+    {
+      "legende": "En 3 contre 2, les deux ailiers contournent les plots de touche pour ouvrir le milieu tandis que le porteur attaque droit le défenseur haut et passe à l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 74], "balle": true},
+          {"id": "2", "pos": [90, 74]},
+          {"id": "3", "pos": [10, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 48]},
+          {"id": "D2", "pos": [50, 32]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 54]},
+          {"type": "coupe", "de": "2", "vers": [88, 36], "via": [[92, 46]]},
+          {"type": "coupe", "de": "3", "vers": [12, 36], "via": [[8, 46]]},
+          {"type": "passe", "de": "1", "vers": [88, 36]}
+        ],
+        "etiquettes": [
+          {"pos": [84, 42], "texte": "plot touche"},
+          {"pos": [16, 42], "texte": "plot touche"}
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque le défenseur bas sort sur l'ailier droit, celui-ci renverse aussitôt vers l'aile gauche ouverte pour conclure en moins de 6 secondes (+3 points).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 54]},
+          {"id": "2", "pos": [86, 34], "balle": true},
+          {"id": "3", "pos": [14, 34]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 46]},
+          {"id": "D2", "pos": [76, 30]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [14, 28], "texte": "renversement +3"}
+        ]
+      }
+    }
+  ],
+  "d12-e3": [
+    {
+      "legende": "Après rebond défensif, le rebondeur relance en moins de 2 secondes au meneur et sprinte plein axe en suiveur tandis que le 3e défenseur contourne son plot pour revenir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 68]},
+          {"id": "2", "pos": [90, 68]},
+          {"id": "3", "pos": [10, 68]},
+          {"id": "4", "pos": [50, 82], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [50, 26]},
+          {"id": "D3", "pos": [92, 72]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "1"},
+          {"type": "coupe", "de": "4", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[92, 54]]},
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [[8, 54]]},
+          {"type": "coupe", "de": "D3", "vers": [68, 46]}
+        ],
+        "etiquettes": [
+          {"pos": [86, 72], "texte": "plot médian"}
+        ]
+      }
+    },
+    {
+      "legende": "En 4 contre 3, si le double-pas sur la première vague est fermé, l'aile sert le suiveur arrivé en haut de la raquette pour renverser vers le coin opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 38]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "sommet"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 32]},
+          {"id": "D2", "pos": [48, 22]},
+          {"id": "D3", "pos": [54, 40]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "relais suiveur"}
+        ]
+      }
+    }
+  ],
+  "d12-e4": [
+    {
+      "legende": "En 4 contre 3 avec suiveur retardé au rond central, la première vague est contenue : l'ailier droit lève la tête et sert le suiveur qui arrive au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [50, 72]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 34]},
+          {"id": "D2", "pos": [70, 32]},
+          {"id": "D3", "pos": [46, 20]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": "sommet"},
+          {"type": "passe", "de": "2", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 78], "texte": "plot suiveur"}
+        ]
+      }
+    },
+    {
+      "legende": "À la réception au sommet, le suiveur renverse aussitôt vers l'aile ou redonne à l'ailier et court poser un écran sur porteur en transition pendant que les autres tiennent l'écartement.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "sommet", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 34]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [46, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "2"},
+          {"type": "ecran", "de": "4", "vers": [72, 41]}
+        ],
+        "etiquettes": [
+          {"pos": [72, 47], "texte": "écran transition"}
+        ]
+      }
+    }
+  ],
+  "d12-e5": [
+    {
+      "legende": "En 5 contre 5 à handicap (D5 touche sa ligne de fond), les cinq attaquants remplissent vite leurs couloirs pour punir le 5 contre 4 en moins de 6 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 48], "balle": true},
+          {"id": "2", "pos": [90, 44]},
+          {"id": "3", "pos": [10, 44]},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [50, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 38]},
+          {"id": "D2", "pos": [72, 34]},
+          {"id": "D3", "pos": [28, 34]},
+          {"id": "D4", "pos": [46, 22]},
+          {"id": "D5", "pos": [50, 86]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "5", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 81], "texte": "D5 en retard"},
+          {"pos": [90, 38], "texte": "5c4 < 6 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le tir n'est pas pris dans les 6 premières secondes, le suiveur arrivé au sommet enchaîne aussitôt par un écran en transition sur le porteur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "sommet"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [32, 34]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [78, 19]},
+          {"id": "D4", "pos": [30, 19]},
+          {"id": "D5", "pos": [52, 42]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [72, 41]}
+        ],
+        "etiquettes": [
+          {"pos": [72, 47], "texte": "écran suiveur"}
+        ]
+      }
+    }
+  ],
+  "d12-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur transition, le porteur central fixe jusqu'à l'arc et sert un ailier resté large près de la touche pour le bonus en moins de 6 secondes (+1).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 48], "balle": true},
+          {"id": "2", "pos": [90, 38]},
+          {"id": "3", "pos": [10, 38]},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [50, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 39]},
+          {"id": "D2", "pos": [72, 32]},
+          {"id": "D3", "pos": [32, 30]},
+          {"id": "D4", "pos": [44, 20]},
+          {"id": "D5", "pos": [56, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [90, 32], "texte": "surnombre +1"}
+        ]
+      }
+    },
+    {
+      "legende": "Si l'aile droite est contenue, elle joue le relais vers le suiveur arrivé au sommet qui renverse aussitôt vers l'aile opposée en moins de 8 secondes (+1 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [45, 36]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "sommet"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 30]},
+          {"id": "D2", "pos": [75, 37]},
+          {"id": "D3", "pos": [34, 30]},
+          {"id": "D4", "pos": [36, 19]},
+          {"id": "D5", "pos": [52, 42]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "relais < 8 s +1"}
+        ]
+      }
+    }
+  ]
+}

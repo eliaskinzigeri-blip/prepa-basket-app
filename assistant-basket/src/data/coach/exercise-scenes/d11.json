@@ -1,0 +1,302 @@
+{
+  "d11-e1": [
+    {
+      "legende": "Après la passe de relance vers l'axe, le meneur remonte en trois dribbles maximum pendant que les deux ailiers sprintent à l'extérieur des plots de touche et que le rebondeur suit derrière.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 72], "balle": true},
+          {"id": "2", "pos": [90, 74]},
+          {"id": "3", "pos": [10, 74]},
+          {"id": "4", "pos": [50, 82]}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 52]},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[92, 60]]},
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [[8, 60]]},
+          {"type": "coupe", "de": "4", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [85, 68], "texte": "plot touche"},
+          {"pos": [15, 68], "texte": "plot touche"}
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier droit reçoit la passe vers l'avant près de l'aile et choisit soit de finir en double-pas, soit de renverser sur le suiveur arrivé en deuxième vague au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 52]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "sommet"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "suiveur 2e vague"}
+        ]
+      }
+    }
+  ],
+  "d11-e2": [
+    {
+      "legende": "En 3c2, le porteur attaque le couloir central vers la ligne des lancers francs pendant que les deux ailiers longent les touches à l'extérieur des plots.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 74], "balle": true},
+          {"id": "2", "pos": [90, 74]},
+          {"id": "3", "pos": [10, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 32]},
+          {"id": "D2", "pos": [50, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 38]},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[92, 54]]},
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [[8, 54]]}
+        ],
+        "etiquettes": [
+          {"pos": [85, 64], "texte": "plot touche"},
+          {"pos": [15, 64], "texte": "plot touche"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur fixe D1 aux lancers francs et lâche la passe vers l'avant sur l'ailier libre ; si D2 ferme, il renverse à l'autre aile en moins de 6 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 38], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [53, 33]},
+          {"id": "D2", "pos": [50, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "finition < 6 s"}
+        ]
+      }
+    }
+  ],
+  "d11-e3": [
+    {
+      "legende": "En 4c3 après rebond défensif, le rebondeur pivote et lance la passe de relance côté ouvert en moins de 2 secondes pendant que les deux ailiers sprintent aux touches.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [68, 72]},
+          {"id": "2", "pos": [90, 68]},
+          {"id": "3", "pos": [10, 68]},
+          {"id": "4", "pos": [50, 82], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 62]},
+          {"id": "D2", "pos": [58, 58]},
+          {"id": "D3", "pos": [50, 48]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "1"},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 87], "texte": "relance < 2 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur remonte dans l'axe, les ailiers tiennent la largeur et le rebondeur sprinte jusqu'à l'arc en suiveur pour jouer le surnombre à quatre.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 40], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 32]},
+          {"id": "D2", "pos": [64, 24]},
+          {"id": "D3", "pos": [42, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": "sommet"},
+          {"type": "passe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "suiveur 4c3"}
+        ]
+      }
+    }
+  ],
+  "d11-e4": [
+    {
+      "legende": "En 4c4 chronométré (rebond ou panier encaissé), la passe de relance part vite sur le côté et les deux coureurs latéraux filent à moins de deux mètres des touches.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [65, 72]},
+          {"id": "2", "pos": [92, 74]},
+          {"id": "3", "pos": [8, 74]},
+          {"id": "4", "pos": [50, 82], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 62]},
+          {"id": "D2", "pos": [70, 56]},
+          {"id": "D3", "pos": [30, 54]},
+          {"id": "D4", "pos": [50, 44]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "1"},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[92, 54]]},
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [[8, 54]]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 87], "texte": "arc en < 5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Le ballon franchit la ligne à trois points en moins de 5 secondes par la passe vers l'avant pendant que le suiveur arrive dans l'axe en soutien.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 42], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [50, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 34]},
+          {"id": "D2", "pos": [66, 28]},
+          {"id": "D3", "pos": [36, 28]},
+          {"id": "D4", "pos": [52, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "4", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "passe avant +1"}
+        ]
+      }
+    }
+  ],
+  "d11-e5": [
+    {
+      "legende": "En 5c5 continu, le rebondeur relance sans dribbler vers l'axe pendant que deux ailiers passent à l'extérieur des plots de touche et qu'un intérieur file au cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [62, 72]},
+          {"id": "2", "pos": [92, 74]},
+          {"id": "3", "pos": [8, 74]},
+          {"id": "4", "pos": [44, 62]},
+          {"id": "5", "pos": [50, 82], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 62]},
+          {"id": "D2", "pos": [74, 54]},
+          {"id": "D3", "pos": [28, 52]},
+          {"id": "D4", "pos": [46, 44]},
+          {"id": "D5", "pos": [54, 34]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "1"},
+          {"type": "coupe", "de": "2", "vers": "aile_d", "via": [[92, 56]]},
+          {"type": "coupe", "de": "3", "vers": "aile_g", "via": [[8, 56]]},
+          {"type": "coupe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [84, 64], "texte": "plot touche"},
+          {"pos": [16, 64], "texte": "plot touche"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le double-pas est fermé par le repli, le porteur enchaîne sans pause vers le suiveur arrivé au sommet en deuxième vague.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 38], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "bloc_g"},
+          {"id": "5", "pos": [50, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 31]},
+          {"id": "D2", "pos": [70, 32]},
+          {"id": "D3", "pos": [30, 32]},
+          {"id": "D4", "pos": [44, 19]},
+          {"id": "D5", "pos": [56, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "sommet"},
+          {"type": "passe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "2e vague continue"}
+        ]
+      }
+    }
+  ],
+  "d11-e6": [
+    {
+      "legende": "Match à thème 5c5 : dès le rebond défensif ou panier encaissé, la relance part côté ouvert en moins de 2 secondes et deux fusées sprintent aux touches.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [62, 72]},
+          {"id": "2", "pos": [92, 74]},
+          {"id": "3", "pos": [8, 74]},
+          {"id": "4", "pos": [44, 58]},
+          {"id": "5", "pos": [50, 82], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 62]},
+          {"id": "D2", "pos": [72, 52]},
+          {"id": "D3", "pos": [28, 50]},
+          {"id": "D4", "pos": [46, 38]},
+          {"id": "D5", "pos": [54, 30]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "1"},
+          {"type": "coupe", "de": "2", "vers": "coin_d", "via": [[92, 48]]},
+          {"type": "coupe", "de": "3", "vers": "coin_g", "via": [[8, 48]]},
+          {"type": "coupe", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [92, 43], "texte": "couloir large"},
+          {"pos": [8, 43], "texte": "couloir large"}
+        ]
+      }
+    },
+    {
+      "legende": "Dans l'axe central, le porteur déclenche la passe vers l'avant à l'ailier devant son défenseur (ou au suiveur) pour marquer en moins de 7 secondes (+2 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 44], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "bloc_g"},
+          {"id": "5", "pos": "sommet"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 34]},
+          {"id": "D2", "pos": [68, 30]},
+          {"id": "D3", "pos": [30, 24]},
+          {"id": "D4", "pos": [45, 19]},
+          {"id": "D5", "pos": [56, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "transition < 7 s +2"}
+        ]
+      }
+    }
+  ]
+}

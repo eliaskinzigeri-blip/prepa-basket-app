@@ -1,0 +1,306 @@
+{
+  "d21-e1": [
+    {
+      "legende": "Passage au-dessus (go over) : le défenseur du poseur annonce tôt « Écran droite ! » pendant que le défenseur du porteur baisse les hanches, se met de profil et passe son pied intérieur entre porteur et poseur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [60, 38] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [56, 51] },
+          { "type": "dribble", "de": "1", "vers": [70, 44] },
+          { "type": "coupe", "de": "D1", "vers": [66, 41], "via": [[55, 53]] }
+        ],
+        "etiquettes": [
+          { "pos": [60, 32], "texte": "Écran droite !" },
+          { "pos": [56, 58], "texte": "dessus de profil" }
+        ]
+      }
+    },
+    {
+      "legende": "Passage en dessous (go under) : au signal « Dessous ! », le défenseur du poseur recule d'un pas et le défenseur du porteur glisse vite derrière le poseur côté panier pour retrouver l'avant du porteur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [56, 51] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [58, 43] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [70, 44] },
+          { "type": "coupe", "de": "D2", "vers": [56, 36] },
+          { "type": "coupe", "de": "D1", "vers": [66, 41], "via": [[56, 43]] }
+        ],
+        "etiquettes": [
+          { "pos": [56, 30], "texte": "vite dessous" }
+        ]
+      }
+    }
+  ],
+  "d21-e2": [
+    {
+      "legende": "Profil « Shooteur ! » au sommet : le défenseur passe au-dessus de profil entre porteur et poseur pendant que le défenseur du poseur fait un pas pour freiner le dribbleur avant de suivre le roulement.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [59, 41] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [56, 51] },
+          { "type": "dribble", "de": "1", "vers": [72, 42] },
+          { "type": "coupe", "de": "D1", "vers": [67, 40], "via": [[55, 53]] },
+          { "type": "coupe", "de": "D2", "vers": [62, 45] },
+          { "type": "coupe", "de": "2", "vers": [52, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [55, 58], "texte": "Shooteur = dessus" }
+        ]
+      }
+    },
+    {
+      "legende": "Profil « Dribbleur ! » sur l'aile : le défenseur du poseur ouvre l'espace en reculant pour laisser son partenaire passer vite en dessous et fermer le chemin vers la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_d", "balle": true },
+          { "id": "2", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 38] },
+          { "id": "D2", "pos": [64, 34] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [75, 43] },
+          { "type": "dribble", "de": "1", "vers": [58, 52] },
+          { "type": "coupe", "de": "D2", "vers": [62, 34] },
+          { "type": "coupe", "de": "D1", "vers": [58, 46], "via": [[68, 38]] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 31], "texte": "Dribbleur = dessous" }
+        ]
+      }
+    }
+  ],
+  "d21-e3": [
+    {
+      "legende": "Écran sans ballon : le pivot pose un écran au bloc droit pour libérer l'arrière du coin vers l'aile droite ; le défenseur de l'arrière chasse collé à sa hanche (trail) pendant que la passe arrive.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coin_d" },
+          { "id": "3", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [76, 17] },
+          { "id": "D3", "pos": [60, 21] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "3", "vers": [77, 23] },
+          { "type": "coupe", "de": "2", "vers": "aile_d" },
+          { "type": "coupe", "de": "D2", "vers": [75, 38] },
+          { "type": "passe", "de": "1", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": [82, 28], "texte": "poursuite trail" }
+        ]
+      }
+    },
+    {
+      "legende": "Enchaînement sur pick and roll : le pivot remonte poser un écran porteur sur l'aile ; le défenseur passe au-dessus pendant que le défenseur côté faible pose un pied dans la raquette pour couvrir le roulement.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": [76, 25] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [75, 38] },
+          { "id": "D3", "pos": [65, 25] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "3", "vers": [75, 43] },
+          { "type": "dribble", "de": "2", "vers": [60, 49] },
+          { "type": "coupe", "de": "D2", "vers": [61, 43], "via": [[78, 45]] },
+          { "type": "coupe", "de": "3", "vers": [54, 22] },
+          { "type": "coupe", "de": "D1", "vers": [47, 30] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 24], "texte": "aide roulement" }
+        ]
+      }
+    }
+  ],
+  "d21-e4": [
+    {
+      "legende": "En 3 contre 3 avec écran obligatoire, l'attaquant monte poser un écran porteur au sommet : son défenseur annonce tôt le côté de l'écran et le défenseur côté faible rentre un pied dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [34, 34] },
+          { "id": "D3", "pos": [59, 38] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "3", "vers": [56, 51] },
+          { "type": "coupe", "de": "D2", "vers": [44, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [64, 42], "texte": "Écran droite !" }
+        ]
+      }
+    },
+    {
+      "legende": "Le porteur contourne l'écran vers la droite : son défenseur passe proprement de profil au-dessus pendant que le troisième défenseur freine le roulement du poseur dans la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [56, 51] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [44, 28] },
+          { "id": "D3", "pos": [59, 43] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [68, 44] },
+          { "type": "coupe", "de": "D1", "vers": [64, 41], "via": [[55, 53]] },
+          { "type": "coupe", "de": "3", "vers": [52, 22] },
+          { "type": "coupe", "de": "D2", "vers": [50, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [49, 18], "texte": "roulement bloqué" }
+        ]
+      }
+    }
+  ],
+  "d21-e5": [
+    {
+      "legende": "En 4 contre 4 sur pick and roll au sommet, le défenseur du porteur franchit l'écran pendant que le défenseur le plus bas côté faible vient fermer la peinture sur le roulement et que son partenaire surveille deux extérieurs.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "coude_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [59, 41] },
+          { "id": "D3", "pos": [38, 32] },
+          { "id": "D4", "pos": [40, 18] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [56, 51] },
+          { "type": "dribble", "de": "1", "vers": [68, 42] },
+          { "type": "coupe", "de": "D1", "vers": [64, 40], "via": [[55, 53]] },
+          { "type": "coupe", "de": "2", "vers": [54, 22] },
+          { "type": "coupe", "de": "D4", "vers": [50, 20] },
+          { "type": "coupe", "de": "D3", "vers": [31, 27] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 14], "texte": "aide sur roulement" }
+        ]
+      }
+    },
+    {
+      "legende": "Lorsque le porteur ressort la balle vers le coin opposé, l'ailier défenseur sort en close-out contrôlé main haute pendant que les autres défenseurs récupèrent.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [68, 42], "balle": true },
+          { "id": "2", "pos": [54, 22] },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [64, 40] },
+          { "id": "D2", "pos": [57, 25] },
+          { "id": "D3", "pos": [31, 27] },
+          { "id": "D4", "pos": [50, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "4" },
+          { "type": "coupe", "de": "D3", "vers": [20, 16] },
+          { "type": "coupe", "de": "D4", "vers": [30, 32] }
+        ],
+        "etiquettes": [
+          { "pos": [22, 24], "texte": "close-out bas" }
+        ]
+      }
+    }
+  ],
+  "d21-e6": [
+    {
+      "legende": "Match à thème 5 contre 5 : sur un écran porteur au sommet, le défenseur du grand annonce tôt le côté, l'extérieur passe de profil au-dessus et le défenseur le plus bas côté faible protège le roulement.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" },
+          { "id": "5", "pos": "coude_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [38, 32] },
+          { "id": "D3", "pos": [40, 18] },
+          { "id": "D4", "pos": [72, 37] },
+          { "id": "D5", "pos": [59, 41] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "5", "vers": [56, 51] },
+          { "type": "dribble", "de": "1", "vers": [66, 44] },
+          { "type": "coupe", "de": "D1", "vers": [63, 41], "via": [[55, 53]] },
+          { "type": "coupe", "de": "5", "vers": [54, 22] },
+          { "type": "coupe", "de": "D3", "vers": [49, 21] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 35], "texte": "annonce tôt" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe ressortie vers le coin gauche après le pick and roll, la défense côté faible sort en close-out sans faute et reste soudée pour sécuriser le stop.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [66, 44], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "aile_d" },
+          { "id": "5", "pos": [54, 22] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [63, 41] },
+          { "id": "D2", "pos": [34, 29] },
+          { "id": "D3", "pos": [49, 21] },
+          { "id": "D4", "pos": [74, 37] },
+          { "id": "D5", "pos": [57, 25] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [20, 16] },
+          { "type": "coupe", "de": "D2", "vers": [30, 35] }
+        ],
+        "etiquettes": [
+          { "pos": [26, 22], "texte": "rotation 5 joueurs" }
+        ]
+      }
+    }
+  ]
+}

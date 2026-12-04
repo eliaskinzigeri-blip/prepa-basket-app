@@ -1,0 +1,257 @@
+[
+  {
+    "id": "i24-e1",
+    "lesson_id": "i24",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Les cinq couloirs : passe vers l'avant et drag screen en course",
+    "resume": "Sans opposition active, les joueurs par cinq automatisent l'occupation des couloirs larges près des touches, la passe vers l'avant et l'arrivée du suiveur en drag screen.",
+    "duree_min": 8,
+    "effectif": {"min": 5, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Travaille en vagues de cinq joueurs d'un panier à l'autre (ou depuis la ligne médiane vers un seul panier si tu n'as qu'un demi-terrain). Place quatre plots le long des deux lignes de touche pour obliger les deux extérieurs à courir large par l'extérieur des plots. Le rebond défensif lance une passe de sortie rapide vers le meneur dans l'axe, le pivot court au cercle, le second intérieur suit en trailer pour poser un drag screen sans arrêt du porteur. Les cinq suivants partent dès que la vague précédente a tiré.",
+    "deroulement": [
+      {"etape": "Course des cinq couloirs et passe vers l'avant", "duree_min": 3, "description": "Relance propre côté récupération ; le meneur pousse l'axe et sert un extérieur à l'aile qui a sprinté collé à la touche en regardant par-dessus son épaule."},
+      {"etape": "Enchaînement avec le drag screen du suiveur", "duree_min": 3, "description": "Si tu siffles « fermé ! » à la médiane, l'extérieur file au coin et le suiveur arrive lancé poser un drag screen en course au meneur qui perce puis ressort."},
+      {"etape": "Finition du rouleur ou du coin opposé", "duree_min": 2, "description": "Le meneur choisit entre servir le suiveur qui roule au cercle ou renverser vers le coin opposé en rythme."}
+    ],
+    "consignes_coach": [
+      "Extérieurs, contournez les plots par l'extérieur : restez collés aux touches jusqu'aux coins.",
+      "Regardez le ballon par-dessus votre épaule en courant pour attraper la passe vers l'avant.",
+      "Meneur, n'arrête jamais ton dribble à la médiane : garde ta vitesse jusqu'à l'écran du suiveur.",
+      "Suiveur, arrive lancé pour poser le drag screen puis roule fort ou écarte-toi derrière l'arc."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les deux extérieurs contournent bien les plots de largeur sur 8 vagues sur 10.",
+      "Le meneur garde son dribble vivant sans temps mort jusqu'au drag screen dans 8 passages sur 10.",
+      "Le suiveur arrive en place aux trois points dans les quatre secondes suivant la relance."
+    ],
+    "erreurs_frequentes": [
+      "Un extérieur coupe en diagonale vers le milieu du terrain et gêne l'axe du meneur.",
+      "Le meneur s'arrête de dribbler à huit mètres pour attendre que l'intérieur arrive.",
+      "Le passeur de sortie tarde plus de deux secondes avant de lancer le meneur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille à cinq ou six joueurs en enchaînant les allers-retours avec trente secondes de récupération entre trois vagues.",
+      "plus_de_joueurs": "Forme trois groupes de cinq qui s'enchaînent en vagues continues d'un panier à l'autre."
+    },
+    "variante_plus_facile": "Démarre les vagues depuis la ligne médiane avec les cinq joueurs déjà placés dans leurs couloirs pour fixer le geste du drag screen.",
+    "variante_plus_difficile": "Place deux défenseurs passifs sous le panier opposé qui choisissent de rester bas (tir à trois points) ou de sortir (passe au rouleur).",
+    "progression": "L'exercice suivant oppose trois attaquants à un repli défensif déséquilibré pour lire tir ouvert ou finition."
+  },
+  {
+    "id": "i24-e2",
+    "lesson_id": "i24",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c2+1 : passe vers l'avant et tir ouvert sur repli",
+    "resume": "Trois attaquants lancés en transition lisent deux défenseurs déjà en repli dans la raquette plus un troisième défenseur en poursuite pour punir au cercle ou à trois points.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise les trois quarts ou la totalité du terrain avec un départ à la ligne médiane ou depuis le panier arrière. Trois attaquants (un meneur dans l'axe et deux extérieurs collés aux touches) attaquent face à deux défenseurs placés devant la raquette adverse et un troisième défenseur qui démarre deux mètres derrière le meneur après avoir contourné un plot. Si le lay-up direct est fermé, les extérieurs restent larges pour prendre le tir à trois points en rythme ou attaquer le close-out. Rotation après chaque attaque.",
+    "deroulement": [
+      {"etape": "Mise en place du surnombre initial", "duree_min": 2, "description": "Rappelle la règle : dès que les deux défenseurs s'enfoncent protéger la raquette, les extérieurs plantent leurs appuis derrière l'arc."},
+      {"etape": "Série avec passe vers l'avant prioritaire", "duree_min": 4, "description": "Le meneur cherche l'aile ouverte ou attaque le défenseur haut ; les extérieurs ne coupent au milieu que si la raquette est vide."},
+      {"etape": "Série chronométrée en cinq secondes", "duree_min": 4, "description": "L'attaque doit obtenir son tir dans les cinq secondes avant que le troisième défenseur ne rétablisse l'équilibre."}
+    ],
+    "consignes_coach": [
+      "Meneur : pousse plein axe, fixe le premier défenseur puis sers devant sur l'aile libre.",
+      "Extérieurs : ne vous rapprochez pas du meneur ! Écartez-vous jusqu'aux touches et aux coins.",
+      "Si ton défenseur recule dans la raquette, plante tes appuis et tire en rythme derrière l'arc.",
+      "Si le troisième défenseur revient trop vite sur toi en close-out, attaque son pied avant."
+    ],
+    "regles_et_score": "Chaque trio joue six transitions de cinq secondes. Panier au cercle sur passe vers l'avant ou tir à trois points ouvert en rythme sur défense en recul : 3 points. Tir à deux points mi-distance pris par précipitation : 1 point seulement. Perte de balle ou dépassement des cinq secondes : 0 point et 1 point donné à la défense. Le trio au plus haut score gagne.",
+    "criteres_reussite": [
+      "Les deux extérieurs tiennent la largeur maximale sur au moins 5 transitions sur 6.",
+      "Au moins 4 tirs sur 6 sont soit un lay-up près du cercle soit un tir à trois points équilibré.",
+      "La décision est prise en moins de cinq secondes après le passage de la médiane."
+    ],
+    "erreurs_frequentes": [
+      "Les deux extérieurs courent vers la raquette en même temps et facilitent la tâche des deux défenseurs.",
+      "Le meneur ralentit avant les lancers francs au lieu de fixer vraiment la défense.",
+      "Prendre un tir déséquilibré à mi-distance au lieu d'envoyer le renversement dans le coin."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à six ou sept joueurs en faisant tourner les trois défenseurs toutes les deux attaques.",
+      "plus_de_joueurs": "Fais enchaîner deux groupes de six sur allers-retours ou en vagues continues sur le même panier."
+    },
+    "variante_plus_facile": "Retarde le troisième défenseur d'un mètre supplémentaire au plot pour laisser plus de temps à la lecture du tir ouvert.",
+    "variante_plus_difficile": "Fais partir le troisième défenseur à hauteur du meneur et ajoute une contrainte d'une seule passe avant le tir si l'aide est ferme.",
+    "progression": "L'exercice suivant intègre le quatrième attaquant en suiveur (trailer) et les erreurs d'appariement défensives (cross-matches)."
+  },
+  {
+    "id": "i24-e3",
+    "lesson_id": "i24",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c4 repli désorganisé : exploiter le cross-match et le drag screen",
+    "resume": "Quatre défenseurs reviennent d'un plot éloigné pour créer de vraies erreurs d'appariement ; l'attaque doit les lire et enchaîner sur le drag screen sans ralentir.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur tout terrain (ou depuis les lancers francs arrière vers le panier avant), quatre attaquants (meneur, deux extérieurs et un grand suiveur) partent dès un rebond simulé par ton passeur. Quatre défenseurs (deux extérieurs et deux intérieurs) doivent d'abord contourner deux plots décalés sur les côtés pour provoquer volontairement des erreurs d'appariement et des retards en repli. L'attaque a huit secondes pour punir soit le cross-match, soit l'espace sur le drag screen du suiveur. Rotation toutes les trois actions.",
+    "deroulement": [
+      {"etape": "Mise en place de la lecture de cross-match", "duree_min": 3, "description": "Montre comment repérer aussitôt un grand coincé au large sur un petit ou un petit bloqué sous le cercle."},
+      {"etape": "Série avec drag screen obligatoire si pas de tir direct", "duree_min": 5, "description": "Dès que la défense bloque l'accès direct au cercle, le meneur enchaîne sans arrêt sur le drag screen du suiveur."},
+      {"etape": "Enchaînement libre avec défense en communication", "duree_min": 4, "description": "Les défenseurs communiquent pour corriger leurs duels (« je prends la balle ! », « change ! ») et l'attaque punit la moindre hésitation."}
+    ],
+    "consignes_coach": [
+      "Scannez les maillots dès la médiane : où est l'erreur d'appariement ?",
+      "Si un grand défend sur un petit au large, attaquez-le tout de suite sur le drag screen ou en dribble.",
+      "Si un petit est coincé dessous avec notre grand, bloquez-le au poste et donnez la balle vite.",
+      "Défenseurs : parlez fort dès le repli, protégez le cercle d'abord puis corrigez les duels."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur 8 séquences sur 10, le porteur garde la vitesse sans stopper pour appeler un jeu.",
+      "L'équipe repère et exploite une erreur d'appariement ou joue le drag screen dans les six secondes dans 7 actions sur 10.",
+      "Les deux extérieurs maintiennent la largeur jusqu'aux coins pour éviter l'aide sur le rouleur."
+    ],
+    "erreurs_frequentes": [
+      "Ignorer un petit défenseur coincé sous le cercle et shooter de loin sans fixer l'avantage.",
+      "Laisser les défenseurs échanger tranquillement leurs joueurs pendant que le meneur dribble sur place.",
+      "Le suiveur pose un écran mou en courant sans stabiliser ses appuis au moment du contact."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec deux extérieurs et un grand suiveur sur le même principe de plots de décalage.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions."
+    },
+    "variante_plus_facile": "Éloigne davantage les plots des défenseurs pour rendre les erreurs d'appariement plus visibles et plus longues à corriger.",
+    "variante_plus_difficile": "Rapproche les plots pour permettre aux défenseurs d'arriver plus vite et exige une conclusion en moins de six secondes.",
+    "progression": "L'exercice suivant impose une vraie contrainte d'enchaînement sans arrêt du meneur avec système de points."
+  },
+  {
+    "id": "i24-e4",
+    "lesson_id": "i24",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 secondary break : zéro arrêt au sommet",
+    "resume": "En 4c4 lancé depuis la ligne médiane, interdiction au meneur d'arrêter son dribble avant le drag screen du suiveur ; les bonus récompensent tirs en rythme et roulements.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "chronomètre"],
+    "organisation": "Organise un 4c4 sur demi-terrain lancé en mouvement depuis la ligne médiane (ou trois-quarts de terrain), avec trois équipes en rotation toutes les trois possessions. L'équipe en attaque démarre lancée : le meneur au centre, deux extérieurs dans les couloirs de touche et le suiveur deux mètres derrière eux (qui entre deux secondes après le coup de sifflet). Les quatre défenseurs reculent depuis la ligne des lancers francs adverses jusqu'à la peinture. Le meneur n'a pas le droit de stopper son dribble pour attendre le suiveur.",
+    "deroulement": [
+      {"etape": "Mise en place du timing avec le suiveur", "duree_min": 2, "description": "Montre comment le meneur ajuste sa courbe de dribble en restant vivant pour laisser le suiveur arriver sur son épaule."},
+      {"etape": "Manche 1 : objectif secondaire en 8 secondes", "duree_min": 5, "description": "Huit secondes pour conclure après la ligne médiane en utilisant la passe vers l'avant ou le drag screen."},
+      {"etape": "Manche 2 : lecture de l'aide sur le drag", "duree_min": 5, "description": "Si le défenseur du suiveur aide fort sur le meneur, le suiveur roule ou décroche à trois points pendant que les coins s'ouvrent."}
+    ],
+    "consignes_coach": [
+      "Ne tue jamais ton dribble en attendant l'écran : reste vivant et attaque l'épaule du suiveur.",
+      "Extérieurs dans les coins, si vous êtes ouverts sur passe vers l'avant, tirez sans baisser la balle.",
+      "Suiveur : lis le défenseur qui aide — s'il reste bas, écarte-toi ; s'il sort haut, roule fort au cercle.",
+      "Défenseurs : sprintez parler sur l'écran en course et fermez la raquette avant de sortir aux coins."
+    ],
+    "regles_et_score": "Possession de huit secondes après le passage de la médiane. Panier au cercle sur passe au rouleur ou tir à trois points en rythme après passe vers l'avant : 3 points. Panier sur renversement vers le coin après le drag screen : 3 points + 1 point bonus. Arrêt du dribble au sommet avant l'arrivée du suiveur ou tir forcé à mi-distance : possession perdue et 1 point pour la défense. Premier à 14 points gagne.",
+    "criteres_reussite": [
+      "Moins de 1 arrêt du dribble prématuré au sommet par manche et par équipe.",
+      "Au moins 3 paniers bonifiés par manche grâce au drag screen ou au tir en rythme à l'aile.",
+      "Les équipes concluent dans les huit secondes sur au moins 75 % des possessions."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur s'arrête à trois points et lève les bras en attendant son suiveur.",
+      "Les extérieurs quittent les coins pour venir vers le sommet et bouchent la sortie du drag screen.",
+      "Le suiveur pose un écran en mouvement (faute offensive) faute de freiner sur le dernier pas."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 en gardant un seul extérieur au coin opposé au côté du drag screen.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les trois possessions en conservant les points."
+    },
+    "variante_plus_facile": "Accorde dix secondes pour conclure et demande aux défenseurs de partir un mètre plus bas dans la raquette.",
+    "variante_plus_difficile": "Réduis à sept secondes et autorise la défense à changer ou à piéger dès la ligne médiane.",
+    "progression": "L'exercice suivant passe en 5c5 tout-terrain complet avec rebond réel et règle des huit secondes."
+  },
+  {
+    "id": "i24-e5",
+    "lesson_id": "i24",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 tout-terrain : la règle des huit secondes en early offense",
+    "resume": "En 5c5 tout-terrain continu, chaque équipe doit prolonger sa relance jusqu'à une situation d'early offense (passe vers l'avant, drag screen ou cross-match) sans appeler de système lent.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un 5c5 sur tout le terrain entre deux équipes (ou trois équipes de cinq en rotation toutes les deux minutes ou deux paniers). Après chaque rebond défensif ou panier encaissé, l'équipe qui part en attaque doit franchir la ligne médiane et déclencher une action d'early offense (tir ouvert sur passe vers l'avant, passe au pivot qui a couru au cercle, ou drag screen du suiveur) dans les huit premières secondes suivant la relance. Interdiction totale de freiner pour annoncer un système.",
+    "deroulement": [
+      {"etape": "Briefing des cinq couloirs et du rythme", "duree_min": 2, "description": "Rappelle le rôle de chaque poste dès le rebond (sortie rapide, axe, deux touches larges, pivot au cercle, trailer au drag)."},
+      {"etape": "Manche 1 : aller-retour sur huit secondes de transition", "duree_min": 5, "description": "Jeu continu avec chronomètre visible : les paniers marqués dans les huit premières secondes rapportent double."},
+      {"etape": "Ajustement coach", "duree_min": 2, "description": "Tu corriges le repli des deux extérieurs près des touches et la vitesse du trailer après rebond."},
+      {"etape": "Manche 2 : transition et secondary break enchaîné", "duree_min": 5, "description": "Si le tir rapide n'est pas ouvert avant huit secondes, le drag screen doit quand même lancer le jeu sans pause."}
+    ],
+    "consignes_coach": [
+      "Rebond sécurisé : passe de sortie en une seconde côté récupération, puis sprintez tous.",
+      "Extérieurs, je veux voir vos pieds près des lignes de touche, jamais au centre.",
+      "Pivot au cercle d'abord ! Si le grand adverse est en retard ou s'il y a un petit dessus, demandez dedans.",
+      "Trailer, ne regarde pas le rebond : sprinte tout de suite poser le drag screen au sommet."
+    ],
+    "regles_et_score": "Jeu continu par manches de cinq minutes. Panier marqué dans les huit secondes suivant le rebond ou la remise en jeu (sur passe vers l'avant, finition au cercle, drag screen du suiveur ou exploitation d'un cross-match) : 3 points (4 points si tir à trois points ouvert en rythme). Panier marqué après plus de huit secondes ou après ralentissement au milieu : 1 point seulement. Malus de 1 point si un extérieur coupe au milieu avant les trois points ou si le meneur freine pour appeler un système. L'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Au moins 70 % des transitions déclenchent un vrai secondary break (sans freinage à la médiane).",
+      "Au moins 4 paniers bonifiés par manche marqués en moins de huit secondes.",
+      "Les deux extérieurs conservent leurs couloirs larges sur la majorité des relances."
+    ],
+    "erreurs_frequentes": [
+      "Les cinq joueurs s'arrêtent de sprinter dès qu'ils voient trois défenseurs devant la raquette.",
+      "Le trailer oublie de courir et laisse le meneur isolé à un contre trois au sommet.",
+      "Tirer en déséquilibre en bout de course au lieu de planter ses appuis derrière l'arc."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain sans le deuxième intérieur (le poste 4 joue à la fois la course au cercle ou le drag screen).",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq : l'équipe qui marque reste sur le terrain ou rotation fixe toutes les trois minutes."
+    },
+    "variante_plus_facile": "Accorde dix secondes pour déclencher l'early offense et autorise le rebond suivi d'une remise fixe sans pression sur la passe de sortie.",
+    "variante_plus_difficile": "Interdis de marquer un panier qui ne soit pas issu des dix premières secondes ou d'une passe après drag screen.",
+    "progression": "Le match à thème final évalue l'ensemble des principes d'early offense sur un vrai match 5c5 complet."
+  },
+  {
+    "id": "i24-e6",
+    "lesson_id": "i24",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : vitesse, largeur et secondary break",
+    "resume": "Match 5c5 tout-terrain complet où les points bonus récompensent la continuité sans pause entre contre-attaque directe et attaque rapide de transition.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score", "chronomètre"],
+    "organisation": "Organise un match 5c5 sur tout le terrain entre deux équipes (ou trois équipes de cinq en rotation toutes les quatre minutes). Les remplaçants tiennent avec toi le chronomètre des huit secondes et notent les bonus d'early offense (passe vers l'avant, drag screen du suiveur, exploitation d'un cross-match) ainsi que les ralentissements inutiles à la médiane. Fais un retour collectif précis entre les deux mi-temps.",
+    "deroulement": [
+      {"etape": "Briefing du thème et des couloirs", "duree_min": 2, "description": "Rappelle la continuité primary break vers secondary break, la largeur des extérieurs et le barème du match."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match continu tout-terrain 5c5 avec annonce en direct des points bonus d'early offense."},
+      {"etape": "Ajustement au banc", "duree_min": 2, "description": "Tu soulignes deux enchaînements réussis et corriges un défaut observé (couloir bouché, retard du suiveur ou tir forcé à mi-distance)."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Seconde mi-temps avec score cumulé et haute exigence sur le repli défensif et l'attaque sans pause."},
+      {"etape": "Bilan et chiffres du match", "duree_min": 2, "description": "Fais le point sur le nombre de possessions lancées sans ralentir et annonce l'équipe gagnante."}
+    ],
+    "consignes_coach": [
+      "Pas de lay-up direct ? Ne freinez surtout pas : enchaînez tout de suite sur l'early offense.",
+      "Extérieurs collés aux touches, pivot au cercle, suiveur dans l'axe pour le drag screen.",
+      "Cherchez d'abord les erreurs d'appariement et les tirs à trois points ouverts sur défense qui recule.",
+      "En repli, sprintez d'abord fermer la raquette puis parlez fort pour corriger les duels."
+    ],
+    "regles_et_score": "Deux mi-temps de six minutes en match continu, possession totale de seize secondes. Panier intérieur : 2 points, tir à trois points : 3 points. Bonus thème : +2 points pour tout panier marqué en moins de huit secondes après le rebond ou la remise en jeu s'il provient d'une passe vers l'avant sur l'aile, d'un drag screen du suiveur sans arrêt de dribble, ou d'une erreur d'appariement exploitée. Malus : -1 point si le meneur freine à la médiane pour appeler un système posé alors que la défense recule, ou si un extérieur coupe dans le couloir central du porteur. L'équipe avec le plus haut total cumulé gagne.",
+    "criteres_reussite": [
+      "Au moins 75 % des montées de balle enchaînent sans pause de la relance vers le secondary break.",
+      "Au moins 4 paniers bonifiés par mi-temps marqués dans les huit premières secondes.",
+      "Moins de 2 possessions par mi-temps où un couloir est bouché ou un tir contesté à mi-distance est forcé."
+    ],
+    "erreurs_frequentes": [
+      "Retomber dans un rythme lent et prévisible lorsque la fatigue apparaît en seconde mi-temps.",
+      "Oublier le suiveur en haut de l'arc et forcer dans la raquette à un contre trois.",
+      "Négliger le repli défensif après un panier manqué, laissant l'adversaire jouer lui-même l'early offense."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout-terrain en supprimant un ailier et en gardant le meneur, un extérieur large, le pivot au cercle et le suiveur.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les quatre minutes avec score cumulé individuel."
+    },
+    "variante_plus_facile": "Retire les malus et accorde dix secondes pour obtenir le bonus d'early offense.",
+    "variante_plus_difficile": "Interdis tout système posé en attaque placée : si rien n'est marqué après douze secondes, l'attaque enchaîne aussitôt un deuxième drag screen sans s'arrêter.",
+    "progression": "Bilan de la leçon i24 et fin du bloc intermédiaire : l'équipe sait maintenant relier sortie de presse, attaque rapide sans pause et lectures collectives sur demi-terrain."
+  }
+]

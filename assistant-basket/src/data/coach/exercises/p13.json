@@ -1,0 +1,257 @@
+[
+  {
+    "id": "p13-e1",
+    "lesson_id": "p13",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Relais vocaux de la zone matchup et contre-mouvement à vide puis semi-actif",
+    "resume": "Cinq attaquants déclenchent renversements, flash au coude et ghost screen face à cinq défenseurs qui annoncent leurs prises en charge.",
+    "duree_min": 10,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec cinq attaquants en 5-out ou 4-out/1-in et cinq défenseurs alignés en 2-3 matchup. Des remplaçants éventuels attendent sur la touche et tournent toutes les deux séquences. L'attaque circule sans tirer pendant 12 secondes en combinant trois renversements latéraux, une entrée au coude et un ghost screen (faux écran suivi d'une fuite à 3 points). Les défenseurs doivent suivre les coupes, contester les ailes et crier chaque relais à voix haute. Tu valides la propreté des annonces et la vitesse de circulation.",
+    "deroulement": [
+      {"etape": "Compréhension des secteurs matchup", "duree_min": 2, "description": "Montre comment la 2-3 se transforme en prise individuelle sur chaque passe et pourquoi le silence crée des oublis."},
+      {"etape": "Circulations et ghost screens à vitesse modérée", "duree_min": 4, "description": "L'attaque enchaîne trois renversements et un ghost screen pendant que la défense annonce fort ses relais."},
+      {"etape": "Entrée au coude et coupe au short corner", "duree_min": 4, "description": "Le 5 flash au coude, reçoit puis renverse vers le tireur libéré après coupe d'un ailier au short corner."}
+    ],
+    "consignes_coach": [
+      "Défenseurs : aucun relais silencieux ! Criez « je prends ! », « switch ! » ou « passe dans le dos ! ».",
+      "Attaque : ne jouez jamais figés comme contre une zone classique ! Coupez, posez des faux écrans et renversez.",
+      "Sur le ghost screen, sprinte vers le porteur puis fuis tout de suite derrière l'arc !",
+      "À la réception après le troisième renversement, garde la balle haute prête à tirer."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les défenseurs annoncent leurs relais vocaux sur au moins 8 déplacements sur 10.",
+      "L'attaque ne reste jamais statique plus de 2 secondes sur un même côté.",
+      "La passe au coude et la fuite du ghost screen déclenchent clairement une hésitation ou un switch défensif."
+    ],
+    "erreurs_frequentes": [
+      "En défense, rester muet lors d'une coupe d'une aile à l'autre.",
+      "En attaque, faire des passes autour de l'arc sans aucune coupe ni menace au coude.",
+      "Poser un écran trop lent sur le ghost screen au lieu de fuir rapidement à 3 points."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille en 4c4 (deux lignes de deux en défense matchup) avec trois extérieurs et un joueur au coude.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq sur le demi-terrain toutes les deux séquences."
+    },
+    "variante_plus_facile": "Limite l'attaque à un seul ghost screen et trois renversements sans coupe au short corner pour fixer d'abord les relais.",
+    "variante_plus_difficile": "Autorise l'attaque à finir au tir dès qu'un défenseur arrive avec une demi-seconde de retard.",
+    "progression": "L'exercice suivant passe en 3c3 réel pour exploiter le dos de la zone vers le coin court."
+  },
+  {
+    "id": "p13-e2",
+    "lesson_id": "p13",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 dans le dos de la matchup : punir par le short corner",
+    "resume": "En 3c3 sur un côté étendu (sommet, aile gauche, aile droite), l'attaquant opposé coupe dans le dos du défenseur attiré par le ballon.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois plots : au sommet, à l'aile gauche et au short corner droit (et aile droite). Trois attaquants affrontent trois défenseurs en règles matchup (un haut sur balle, un contesteur côté balle, un défenseur côté faible qui aide vers la raquette). Les autres trios attendent derrière le sommet. Le 1 passe au 3 à gauche et le défenseur côté opposé (D2) rentre vers la raquette. Le 2 profite de cet angle mort pour couper dans son dos vers le short corner ou recevoir le renversement.",
+    "deroulement": [
+      {"etape": "Démonstration de la coupe dans le dos", "duree_min": 2, "description": "Montre comment D2 perd le contact visuel quand le ballon part à gauche, ouvrant la coupe vers le short corner."},
+      {"etape": "Série avec côté fort à gauche", "duree_min": 4, "description": "Les trios enchaînent les possessions de 10 secondes en jouant la coupe au short corner ou la ressortie."},
+      {"etape": "Série avec côté fort à droite", "duree_min": 4, "description": "Inverse le dispositif pour travailler les coupes dans le dos des deux côtés."}
+    ],
+    "consignes_coach": [
+      "Dès que D2 tourne les yeux vers le ballon à gauche, glisse dans son dos vers le short corner !",
+      "Passeur à l'aile : feinte la passe au sommet pour attirer la zone, puis cherche le dos !",
+      "À la réception, tire vite ou finis avant que le défenseur du secteur revienne.",
+      "Défenseurs : gardez la balle et votre homme dans le même champ de vision (pistolet) !"
+    ],
+    "regles_et_score": "Possession de 10 secondes maximum. Panier marqué directement après coupe dans le dos vers le short corner : 3 points. Tir rapide pris sans baisser le ballon après un deuxième renversement sur relais tardif : 3 points. Panier normal : 2 points. Stop défensif : 1 point pour les défenseurs. Le trio qui marque le plus de points gagne.",
+    "criteres_reussite": [
+      "L'attaquant côté opposé coupe dans le dos de D2 dans au moins 7 actions sur 10.",
+      "Le receveur déclenche son tir ou son attaque en moins d'une seconde à la réception.",
+      "Les défenseurs ajustent leur vision périphérique pour surveiller le dos au fil de la manche."
+    ],
+    "erreurs_frequentes": [
+      "Couper devant D2 plutôt que derrière lui vers la ligne de fond.",
+      "Attendre trop longtemps ballon en main au short corner au lieu de finir ou ressortir.",
+      "En défense, rester dos au joueur opposé en fixant uniquement le porteur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 2c2 (aile gauche et aile droite) avec un passeur fixe au sommet.",
+      "plus_de_joueurs": "Ouvre un second atelier 3c3 sur l'autre demi-terrain avec deux groupes de six."
+    },
+    "variante_plus_facile": "D2 doit poser un pied dans la peinture dès la passe à l'aile, rendant la coupe au short corner très lisible.",
+    "variante_plus_difficile": "Autorise les trois défenseurs à changer vocalement dès qu'ils sentent la coupe dans le dos.",
+    "progression": "L'exercice suivant ajoute un quatrième joueur pour fixer le poste haut au coude et attaquer avec le short corner."
+  },
+  {
+    "id": "p13-e3",
+    "lesson_id": "p13",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4c4 coude et short corner contre zone matchup",
+    "resume": "Quatre attaquants fixent le coude devant la zone matchup pour comprimer deux secteurs et libérer le short corner ou le tireur à 3 points.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 : trois extérieurs autour de l'arc et un intérieur qui flash au coude, face à quatre défenseurs organisés en carré matchup (deux hauts, deux bas) qui suivent les coupeurs et communiquent leurs relais. Une troisième équipe attend sur le côté. L'attaque doit d'abord faire deux renversements rapides puis servir le 5 au coude. Dès que deux défenseurs se rapprochent du coude, l'ailier opposé plonge au short corner ou le porteur ressort pour un tir immédiat sans baisser le ballon.",
+    "deroulement": [
+      {"etape": "Mise en place de l'entrée au coude", "duree_min": 3, "description": "Montre comment l'entrée au coude attire à la fois un défenseur haut et un défenseur bas de la matchup."},
+      {"etape": "Séquence 4c4 avec focus coude + short corner", "duree_min": 6, "description": "Les équipes enchaînent les possessions de 14 secondes en ciblant la zone du coude et le short corner."},
+      {"etape": "Correction du catch-and-shoot rapide", "duree_min": 3, "description": "Insiste sur le tir immédiat sans baisser le ballon aux hanches dès la ressortie du coude."}
+    ],
+    "consignes_coach": [
+      "Renversez vite deux fois, puis flashez fort au coude les deux mains prêtes !",
+      "Dès que le ballon touche le coude, un joueur plonge au short corner dans le dos de la zone !",
+      "Extérieurs : restez prêts à tirer sans baisser la balle si deux défenseurs compriment le coude !",
+      "Défenseurs : décidez à voix haute qui prend le coude sans abandonner le short corner."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le ballon atteint le coude après mouvement latéral dans au moins 7 possessions sur 10.",
+      "La passe au coude attire au moins deux secteurs défensifs, ouvrant soit le short corner soit l'arc.",
+      "Les tireurs extérieurs ne baissent pas le ballon à la réception et déclenchent ou attaquent en un dribble."
+    ],
+    "erreurs_frequentes": [
+      "Forcer la passe au coude dès la première seconde sans avoir bougé la défense.",
+      "Le joueur au coude dribble tout de suite au lieu de lever les yeux vers le short corner et l'arc.",
+      "Baisser le ballon aux hanches à 3 points après la ressortie."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec deux extérieurs et un joueur qui alterne entre coude et short corner.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Interdis aux défenseurs hauts de contester l'entrée au coude, seulement de réagir après réception.",
+    "variante_plus_difficile": "Impose trois renversements préalables avant d'entrer au coude pour tester la fatigue vocale défensive.",
+    "progression": "L'exercice suivant travaille les surcharges d'un côté, les écrans d'écartement et les ghost screens pour piéger les switches."
+  },
+  {
+    "id": "p13-e4",
+    "lesson_id": "p13",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 surcharges, flare screens et ghost screens contre matchup",
+    "resume": "En 4c4, l'attaque crée des surcharges latérales puis pose des flare ou ghost screens pour déclencher une passe sautée vers le tireur libre.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 face à une zone matchup en carré. Une troisième équipe attend sur le côté. L'attaque provoque une surcharge (trois joueurs du même côté dont un au short corner ou coude) afin d'attirer les quatre défenseurs, puis utilise un flare screen ou un ghost screen pour libérer le tireur à l'opposé sur skip pass. Si la défense ne communique pas le switch assez vite, le tireur sanctionne à 3 points ou attaque en un dribble.",
+    "deroulement": [
+      {"etape": "Mise en place surcharge + écran piège", "duree_min": 2, "description": "Montre comment la surcharge d'un côté suivie d'un flare ou ghost screen brise le relais matchup."},
+      {"etape": "Manche 1 : flare screen côté faible", "duree_min": 5, "description": "Les équipes jouent avec consigne de poser un flare screen sur le défenseur qui suit en individuel."},
+      {"etape": "Manche 2 : ghost screen et skip pass", "duree_min": 5, "description": "L'attaque combine surcharge, ghost screen au sommet et passe sautée vers l'aile libre."}
+    ],
+    "consignes_coach": [
+      "Surchargez un côté avec trois joueurs, puis faites un ghost screen ou un flare screen !",
+      "Poseur : si le défenseur chasse fort ton coéquipier, plante un écran solide pour forcer le switch !",
+      "À la réception de la skip pass, tire tout de suite ou attaque en un dribble — jamais d'hésitation !",
+      "Défenseurs : parlez deux fois plus fort dès qu'un écran arrive dans votre secteur !"
+    ],
+    "regles_et_score": "Possession de 14 secondes. Tir à 3 points ouvert ou drive gagnant en un dribble après surcharge et flare/ghost screen : 3 points (4 si à 3 points). Panier après 3 renversements sans écran piège : 2 points. Tir forcé du côté surchargé sans avoir renversé ni posé d'écran : 0 point. Stop défensif avec annonce claire des relais : 1 point. La première équipe à 12 points gagne.",
+    "criteres_reussite": [
+      "La surcharge attire au moins trois défenseurs du côté ballon avant la skip pass.",
+      "Les ghost screens et flare screens provoquent des hésitations ou des switches tardifs.",
+      "Les tireurs enchaînent réception haute et décision en moins d'une seconde."
+    ],
+    "erreurs_frequentes": [
+      "Rester du côté surchargé et tenter un tir difficile dans la foule.",
+      "Oublier de partir vite derrière l'arc après le faux écran (ghost screen).",
+      "En défense, changer sans se parler et laisser deux joueurs sur le même attaquant."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec surcharge à deux d'un côté et un joueur en flare/ghost screen.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les deux possessions ou utilise les deux demi-terrains."
+    },
+    "variante_plus_facile": "Annonce le type d'écran (flare ou ghost) autorisé sur la manche pour faciliter l'exécution.",
+    "variante_plus_difficile": "Exige au moins trois changements de côté avant la tentative de tir final.",
+    "progression": "L'exercice suivant passe en 5c5 complet avec toutes les armes contre la zone matchup 2-3."
+  },
+  {
+    "id": "p13-e5",
+    "lesson_id": "p13",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5c5 attaque de la zone matchup 2-3 : trois renversements minimum",
+    "resume": "En 5c5 sur demi-terrain contre une zone matchup 2-3 complète, l'équipe doit enchaîner trois renversements ou fixer le coude avant de conclure.",
+    "duree_min": 14,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 5c5. L'équipe défensive applique une vraie zone matchup 2-3 (alignement 2-3 initial, puis prise individuelle par secteur, denial sur les ailes et switches vocaux sur les coupes et écrans). Des remplaçants éventuels tournent toutes les deux possessions. Un joueur sur le côté compte à voix haute les renversements latéraux de l'attaque. L'attaque doit provoquer des erreurs de relais par les trois renversements, le coude, le short corner et les écrans.",
+    "deroulement": [
+      {"etape": "Mise en place du défi 5c5", "duree_min": 2, "description": "Rappelle le contrat des trois renversements ou de l'entrée au coude avant de shooter."},
+      {"etape": "Manche 1 : saturation par les renversements", "duree_min": 5, "description": "Les attaquants comptent à haute voix « un, deux, trois ! » à chaque changement de côté jusqu'à l'ouverture."},
+      {"etape": "Pause régulation", "duree_min": 2, "description": "Corrige une erreur de communication défensive et rappelle comment exploiter le short corner sur la surcharge."},
+      {"etape": "Manche 2 : liberté tactique", "duree_min": 5, "description": "Les équipes inversent attaque et défense pour battre le score précédent."}
+    ],
+    "consignes_coach": [
+      "Ne tirez pas sur la première passe : faites parler et courir la zone sur trois renversements !",
+      "Si les ailes sont en denial, coupez au coude ou posez un flare/ghost screen !",
+      "Dès que la zone se comprime d'un côté, attaquez le short corner ou renversez vite !",
+      "À la réception ouverte : tir direct sans baisser le ballon ou un dribble d'attaque !"
+    ],
+    "regles_et_score": "Possession de 20 secondes. Panier pris avant deux renversements et sans fixation du coude ou short corner : refusé (0 point). Panier normal après trois renversements ou jeu au coude/short corner : 2 points (3 points derrière l'arc), plus 1 point bonus s'il suit un flare screen, ghost screen ou une coupe dans le dos sur relais tardif. Défense : +2 points par stop si les cinq défenseurs ont tenu la possession sans laisser un seul tir complètement ouvert. L'équipe au meilleur score total gagne.",
+    "criteres_reussite": [
+      "Au moins 7 possessions sur 10 comptent au moins trois renversements ou une fixation coude/short corner.",
+      "Les extérieurs posent des écrans sur les défenseurs en denial au lieu d'attendre passivement.",
+      "La défense matchup maintient sa communication vocale tout au long des 20 secondes."
+    ],
+    "erreurs_frequentes": [
+      "S'impatienter après deux passes et tenter un tir contesté contre la prise individuelle.",
+      "Oublier de replacer le short corner quand le ballon change de côté.",
+      "En défense, suivre un coupeur trop loin sans passer le relais au partenaire du secteur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 contre une matchup 2-2 avec les mêmes contraintes de renversements et de coude.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les trois possessions."
+    },
+    "variante_plus_facile": "Réduis la contrainte à deux renversements obligatoires et autorise le porteur à appeler le flash au coude.",
+    "variante_plus_difficile": "Autorise la défense à changer de forme initiale (1-2-2 puis 2-3) d'une possession à l'autre.",
+    "progression": "Le dernier exercice place la zone matchup et ses contre-mesures dans un match 5c5 tout terrain."
+  },
+  {
+    "id": "p13-e6",
+    "lesson_id": "p13",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : bataille tactique contre la zone matchup",
+    "resume": "Match 5c5 tout terrain où les équipes alternent transition rapide, défense en zone matchup et contre-mesures sur demi-terrain.",
+    "duree_min": 20,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "plots", "chasubles", "chrono", "tableau de score"],
+    "organisation": "Utilise tout le terrain en 5c5 avec deux équipes en chasubles et d'éventuels remplaçants qui tournent toutes les 2 à 3 minutes. Sur défense placée, les deux équipes doivent se replier en zone matchup 2-3 (ou alterner 1-2-2) avec communication vocale constante. En attaque, chaque équipe cherche soit à marquer en transition avant l'installation de la zone, soit à la fissurer par les trois renversements, le coude, le short corner, les surcharges et les écrans pièges. Un adjoint note les bonus au tableau.",
+    "deroulement": [
+      {"etape": "Briefing du match tactique", "duree_min": 2, "description": "Rappelle le fonctionnement de la zone matchup en défense et les quatre clés offensives pour la faire craquer."},
+      {"etape": "Mi-temps 1", "duree_min": 6, "description": "Match tout terrain avec décompte des paniers et des bonus de lecture offensive et vocale."},
+      {"etape": "Ajustement mi-temps", "duree_min": 3, "description": "Analyse comment la zone a été fissurée et ajuste la communication sur les ghost screens et short corners."},
+      {"etape": "Mi-temps 2", "duree_min": 6, "description": "Les deux équipes appliquent les ajustements tactiques dans une deuxième manche rythmée."},
+      {"etape": "Bilan final", "duree_min": 3, "description": "Fais le point sur les indicateurs de match et conclut la séquence sur les systèmes avancés."}
+    ],
+    "consignes_coach": [
+      "Transition rapide avant tout : punissez la zone matchup avant qu'elle soit alignée !",
+      "Une fois la zone en place : trois renversements, coude, short corner et écrans sur les chasseurs !",
+      "À la réception : ne baisse pas le ballon, tire vite ou attaque en un dribble !",
+      "En défense matchup : parlez fort sur chaque coupe et chaque écran pour ne laisser aucun tir ouvert !"
+    ],
+    "regles_et_score": "Match 5c5 en deux mi-temps de 6 minutes avec possession de 24 secondes. Paniers comptés normalement (2 points ou 3 points). Bonus thème : +1 point offensif pour un panier en transition avant la mise en place de la zone matchup ; +2 points pour un panier sur jeu placé après au moins trois renversements, fixation du coude/short corner ou écran (flare/ghost) suivi d'un tir immédiat sans baisser le ballon ; +1 point défensif pour chaque stop sur jeu placé où la zone matchup a tenu 20 secondes sans tir ouvert concédé. L'équipe totalisant le plus de points gagne.",
+    "criteres_reussite": [
+      "Les équipes évitent le piège du jeu statique à l'arrêt contre la zone matchup.",
+      "Au moins 4 paniers ou tirs très ouverts par mi-temps proviennent directement des renversements, du coude ou du short corner.",
+      "Les défenses maintiennent une communication vocale continue sur les relais et les coupes."
+    ],
+    "erreurs_frequentes": [
+      "Jouer à la passe autour de l'arc sans mouvement ni écran pendant 15 secondes.",
+      "Hésiter à la réception après un retard de relais et perdre l'avantage créé.",
+      "En défense, oublier de replier dans son secteur après un tir manqué."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 tout terrain avec une zone matchup 2-2 et les mêmes règles de bonus.",
+      "plus_de_joueurs": "Organise trois équipes de cinq qui tournent toutes les 3 minutes pendant que la troisième compte les renversements et les bonus."
+    },
+    "variante_plus_facile": "Limite les défenses à la forme 2-3 matchup tout le match sans alterner 1-2-2.",
+    "variante_plus_difficile": "Autorise la défense à alterner librement entre défense individuelle no-middle (leçon précédente) et zone matchup pour forcer l'attaque à identifier le système à chaque possession.",
+    "progression": "Ce match conclut l'unité sur les systèmes offensifs et défensifs avancés en validant la lecture collective complète."
+  }
+]

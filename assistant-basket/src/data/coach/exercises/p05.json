@@ -1,0 +1,362 @@
+[
+  {
+    "id": "p05-e1",
+    "lesson_id": "p05",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Alignement Horns à vide : pick and roll, Twist et jeu au coude",
+    "resume": "À cinq sans défenseur, l'équipe automatise l'alignement 1-4 en Cornes et ses trois enchaînements de base avec ancrage strict dans les coins.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 5,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, place des plots au sommet, aux deux coudes et aux deux coins (pour matérialiser l'ancrage profond derrière l'arc). Forme deux groupes de cinq : un cinq travaille pendant que le second observe depuis la ligne médiane. Chaque cinq répète successivement les trois sorties annoncées par le coach avant de tourner les rôles et de laisser la place au groupe suivant.",
+    "deroulement": [
+      {
+        "etape": "Option 1 : écran porteur direct et ancrage des coins",
+        "duree_min": 3,
+        "description": "5 monte poser l'écran pour 1 qui attaque l'axe pendant que 4 s'écarte, 5 roule au cercle et 2 et 3 restent immobiles aux plots des coins."
+      },
+      {
+        "etape": "Option 2 : Horns Twist (re-écran du second coude)",
+        "duree_min": 4,
+        "description": "1 prend l'écran de 5 à droite, freine, puis utilise aussitôt le re-écran de 4 vers la gauche tandis que 5 plonge et que 1 ressort vers le coin."
+      },
+      {
+        "etape": "Option 3 : passe au coude et coupe ligne de fond",
+        "duree_min": 3,
+        "description": "1 passe à 5 au coude droit ; 2 feinte de monter vers l'aile puis coupe sec dans le dos ligne de fond pour finir en lay-up."
+      }
+    ],
+    "consignes_coach": [
+      "Coins, interdiction de dépasser votre plot vers le haut pendant l'écran porteur !",
+      "Sur le Horns Twist, premier poseur plonge fort au cercle dès que le deuxième arrive !",
+      "Sur la passe au coude, l'intérieur s'arrête face au panier et regarde d'abord la ligne de fond !",
+      "Gardez la raquette vide entre les deux coudes jusqu'au roulement !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les deux joueurs dans les coins restent derrière la ligne à trois points durant tout le pick and roll.",
+      "Les deux intérieurs ne se percutent pas lors du re-écran Horns Twist.",
+      "Le ballon ressort vers le coin ou le coupeur en rythme sans arrêt du jeu."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs des coins quittent leur plot trop tôt vers l'aile.",
+      "Le second poseur arrive au re-écran avant que le premier ait commencé son roulement."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 5 à 7 joueurs, garde un cinq actif et fais tourner les un ou deux remplaçants toutes les deux séries.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, forme trois groupes de quatre ou cinq qui passent toutes les trois répétitions."
+    },
+    "variante_plus_facile": "Annonce à l'avance l'option 1, 2 ou 3 avant le départ de chaque passage.",
+    "variante_plus_difficile": "Enchaîne sans pause : à la fin de l'option 2, lève le bras pour lancer immédiatement la finition en tir de coin.",
+    "progression": "On passe maintenant à une situation réelle côté fort entre le coude et le coin pour lire la coupe ligne de fond ou le main-à-main."
+  },
+  {
+    "id": "p05-e2",
+    "lesson_id": "p05",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "Jeu coude-coin en 2 contre 2 + passeur au sommet",
+    "resume": "Sur un côté en Horns, l'intérieur au coude et l'ailier au coin punissent le défenseur selon qu'il monte couper le main-à-main ou reste bas.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots"
+    ],
+    "organisation": "Sur le côté droit du demi-terrain, place un passeur fixe au sommet avec ballon, un attaquant au coude droit et un attaquant dans le coin droit face à deux défenseurs. Les autres binômes attendent derrière la médiane et entrent toutes les deux possessions (ou en rotation sur l'aile gauche si effectif pair). Chaque action commence par la passe du sommet vers le coude droit.",
+    "deroulement": [
+      {
+        "etape": "Lecture sur défense haute du coin : coupe ligne de fond",
+        "duree_min": 6,
+        "description": "Le défenseur du coin monte bloquer la sortie vers l'aile : l'attaquant du coin plonge dans son dos le long de la ligne de fond pour recevoir du coude."
+      },
+      {
+        "etape": "Lecture libre : coupe ligne de fond ou main-à-main / écartement",
+        "duree_min": 6,
+        "description": "Si le défenseur reste bas, le joueur au coude attaque en dribble vers lui pour un main-à-main (DHO) ou une passe au tir ouvert."
+      }
+    ],
+    "consignes_coach": [
+      "Joueur au coude, reçois face au cercle et regarde tout de suite ton coin avant de dribbler !",
+      "Joueur au coin, montre une feinte vers l'aile : si ton défenseur mord, file ligne de fond !",
+      "S'il recule dans la peinture, remonte prendre le main-à-main ou punis derrière l'arc !"
+    ],
+    "regles_et_score": "Horloge de 10 secondes dès la réception au coude ; le passeur au sommet ne tire pas. Attaque : +2 points pour un panier sur coupe ligne de fond ou après main-à-main en dribble au coude, +1 point pour tout autre panier marqué. Défense : +2 points par interception ou arrêt défensif.",
+    "criteres_reussite": [
+      "L'attaquant au coude s'oriente face au panier dès la réception sans tourner le dos au coin.",
+      "La coupe ligne de fond démarre aussitôt dès que le défenseur monte au-dessus du coin.",
+      "Le main-à-main s'effectue épaule contre épaule lorsque le défenseur reste en retrait."
+    ],
+    "erreurs_frequentes": [
+      "L'attaquant du coin remonte à l'aile malgré un défenseur déjà placé entre lui et la balle.",
+      "L'intérieur au coude baisse la tête pour dribbler tout seul sans lire son partenaire du coin."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 6 joueurs, joue en 2 contre 2 continu avec le coach ou un passeur tournant au sommet.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, ouvre les deux côtés (un 2c2 au coude droit et un 2c2 au coude gauche en alternance)."
+    },
+    "variante_plus_facile": "Limite le défenseur du coin à un comportement annoncé (3 fois haut puis 3 fois bas).",
+    "variante_plus_difficile": "Intègre le passeur au sommet et un troisième défenseur pour jouer un vrai 3 contre 3 avec aide haute.",
+    "progression": "On passe maintenant à une situation collective pour lire l'aide des coins (tag) sur le pick and roll haut en Horns."
+  },
+  {
+    "id": "p05-e3",
+    "lesson_id": "p05",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Punir le tag au coin sur pick and roll en Horns",
+    "resume": "En situation dirigée, le porteur et les joueurs des coins apprennent à sanctionner l'aide défensive sur le rouleur ou à servir le rouleur si les coins restent fermés.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots"
+    ],
+    "organisation": "Sur un demi-terrain, place cinq attaquants en alignement Horns (1 au sommet, 4 et 5 aux coudes, 2 et 3 ancrés aux coins) contre cinq défenseurs (ou quatre contre quatre sans l'un des coins). Avant chaque série de trois répétitions, tu donnes une consigne au défenseur du coin côté faible : soit rentrer fort dans la raquette pour bloquer le rouleur (tag), soit rester collé à son attaquant dans le coin.",
+    "deroulement": [
+      {
+        "etape": "Scénario 1 : le défenseur du coin fait le tag",
+        "duree_min": 6,
+        "description": "Sur le pick and roll haut, le défenseur du coin rentre contrôler le rouleur ; le porteur fixe et ressort la balle vers le coin resté ouvert pour un tir."
+      },
+      {
+        "etape": "Scénario 2 : le défenseur reste collé au coin",
+        "duree_min": 6,
+        "description": "Les deux coins restent verrouillés : le porteur lit qu'il n'y a aucune aide en bas et sert le rouleur dans la raquette ou finit au cercle."
+      }
+    ],
+    "consignes_coach": [
+      "Coins, restez collés derrière la ligne à trois points : si votre défenseur aide, vous aurez un tir ouvert !",
+      "Porteur, garde les yeux sur le défenseur du coin opposé au moment où ton poseur roule !",
+      "Si les deux coins ne bougent pas d'un centimètre, personne n'est là pour arrêter ton rouleur !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les deux joueurs des coins gardent leur ancrage jusqu'à la passe ou au tir.",
+      "Le porteur identifie dès la sortie d'écran si le tag est effectué ou non.",
+      "Le tireur du coin est déjà en appuis prêts au moment où la passe ressortie part."
+    ],
+    "erreurs_frequentes": [
+      "Le joueur du coin remonte vers l'aile alors que le porteur pénètre, fermant l'angle de passe.",
+      "Le porteur force une passe au rouleur dans les mains du défenseur qui vient de faire le tag."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en supprimant l'un des deux joueurs de coin.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner les remplaçants toutes les trois répétitions."
+    },
+    "variante_plus_facile": "Annonce à voix haute « Tag ! » ou « Reste ! » au moment de l'écran pour entraîner l'œil du porteur.",
+    "variante_plus_difficile": "Donne liberté totale aux défenseurs des coins de feinter le tag et de récupérer pour forcer une extra-pass ou une attaque de close-out.",
+    "progression": "On passe à un jeu réduit rythmé en 4 contre 4 avec contrainte d'ancrage au coin et re-écran Horns Twist."
+  },
+  {
+    "id": "p05-e4",
+    "lesson_id": "p05",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 Horns Twist avec ancrage strict dans le coin",
+    "resume": "En 4 contre 4 demi-terrain, l'attaque enchaîne écran porteur haut puis re-écran (Horns Twist) en maintenant l'ancrage d'un shooteur au coin.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "plots",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, forme des équipes de quatre (un meneur au sommet, deux intérieurs aux coudes, un shooteur ancré dans un coin avec deux plots délimitant sa zone). Deux équipes s'opposent en quatre contre quatre (si dix joueurs ou plus, une troisième équipe attend derrière la médiane et entre à chaque stop ou panier encaissé). Règle de zone : le joueur du coin ne peut quitter son coin que pour attaquer un close-out ou couper ligne de fond.",
+    "deroulement": [
+      {
+        "etape": "Manche 1 : Horns Twist obligatoire si premier côté bloqué",
+        "duree_min": 7,
+        "description": "La défense oriente fort le porteur sur le premier écran, l'obligeant à utiliser le re-écran du second intérieur vers l'autre côté."
+      },
+      {
+        "etape": "Manche 2 : lecture libre entre Twist, passe au coude et tir de coin",
+        "duree_min": 7,
+        "description": "L'attaque choisit librement entre pick and roll simple, Horns Twist ou entrée au coude selon le placement défensif."
+      }
+    ],
+    "consignes_coach": [
+      "Si la défense ferme le premier écran, appelle tout de suite le re-écran en Horns Twist !",
+      "Premier poseur, dès que le deuxième intérieur arrive, plonge vite vers le cercle pour aspirer l'aide !",
+      "Shooteur au coin, reste bas et prêt à sanctionner ou à attaquer le close-out !"
+    ],
+    "regles_et_score": "Horloge à 14 secondes ; ballon perdu si le joueur du coin sort vers l'aile avant la fin du pick and roll haut. Attaque : +2 points pour un panier sur le re-écran Horns Twist (passe au rouleur ou tir au coin après tag), +1 point pour un autre panier. Défense : +2 points par interception, sortie au coin forcée prématurément ou arrêt défensif.",
+    "criteres_reussite": [
+      "Le joueur du coin respecte son ancrage durant toute l'action en tête.",
+      "Le Horns Twist est fluide : roulement profond du premier poseur et angle propre du re-écran.",
+      "Au moins deux paniers sur trois viennent d'une lecture juste des aides."
+    ],
+    "erreurs_frequentes": [
+      "Le porteur force son dribble du premier côté malgré deux défenseurs qui le ferment.",
+      "Les deux intérieurs oublient de s'écarter ou de rouler, laissant quatre joueurs en haut."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 continu en échangeant attaque et défense toutes les trois possessions.",
+      "plus_de_joueurs": "Avec 12 à 14 joueurs, fais tourner trois équipes de quatre toutes les deux possessions."
+    },
+    "variante_plus_facile": "Autorise 18 secondes à l'horloge des tirs et demande aux défenseurs de ne pas changer sur le re-écran.",
+    "variante_plus_difficile": "Ajoute un cinquième joueur dans le deuxième coin pour passer en 5 contre 5 complet sur la seconde moitié.",
+    "progression": "On passe maintenant à 5 contre 5 où le porteur doit lire l'orientation de son défenseur dès le départ de l'action."
+  },
+  {
+    "id": "p05-e5",
+    "lesson_id": "p05",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 Horns : lire l'orientation défensive et changer de variante",
+    "resume": "En 5 contre 5 demi-terrain, le meneur lit l'orientation du défenseur sur porteur pour choisir le bon coude d'écran ou basculer vers le jeu au coude.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 10,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq s'opposent sur des blocs de quatre possessions offensives chacune (rotations toutes les deux actions si plus de dix joueurs). Au début de chaque possession, le défenseur sur le meneur choisit délibérément d'orienter d'un côté (pied avant fermé à gauche ou à droite) ou de reculer. L'attaque démarre en Horns et doit choisir la variante la plus adaptée en moins de 16 secondes.",
+    "deroulement": [
+      {
+        "etape": "Lecture de l'orientation du défenseur sur porteur",
+        "duree_min": 8,
+        "description": "Le meneur identifie quel côté son défenseur essaie de fermer et appelle l'écran du coude opposé (ou attaque directement par le coude libre)."
+      },
+      {
+        "etape": "Adaptation libre contre pressions sur les coudes",
+        "duree_min": 8,
+        "description": "Si les deux coudes sont contestés en passe haute, le porteur joue le pick and roll avec re-écran Twist ou pique dans le dos avec les coins."
+      }
+    ],
+    "consignes_coach": [
+      "Meneur, regarde les pieds de ton défenseur avant d'appeler 4 ou 5 !",
+      "Utilise l'écran du côté où il veut t'empêcher d'aller, ou enchaîne en Horns Twist !",
+      "Coins, restez menaçants derrière l'arc et prêts à couper ligne de fond si le ballon va au coude !"
+    ],
+    "regles_et_score": "Horloge à 16 secondes. Attaque : +2 points pour un panier issu d'une lecture juste de l'orientation défensive (écran du bon côté, Horns Twist, coupe ligne de fond depuis le coude ou tir de coin après tag), +1 point pour un autre panier marqué. Défense : +2 points pour une interception, une mauvaise lecture provoquée ou un arrêt défensif.",
+    "criteres_reussite": [
+      "Le meneur ne demande pas aveuglément le même côté à chaque possession : il s'adapte aux appuis du défenseur.",
+      "Les deux coins gardent leur discipline d'espacement jusqu'au déclenchement.",
+      "Les passes depuis les coudes vers la ligne de fond ou le coin opposé sont précises."
+    ],
+    "erreurs_frequentes": [
+      "Le meneur s'entête à appeler son intérieur préféré même quand son défenseur lui ferme totalement ce côté.",
+      "Les deux joueurs aux coudes montent tous les deux au ballon en même temps, bouchant le sommet."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 en supprimant un joueur de coin.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les deux possessions."
+    },
+    "variante_plus_facile": "Accorde 20 secondes à l'horloge des tirs et interdit à la défense de changer sur l'écran porteur.",
+    "variante_plus_difficile": "Autorise la défense à faire prise à deux (blitz) sur le premier écran porteur pour forcer la passe courte au deuxième coude ou le Horns Twist.",
+    "progression": "On transfère maintenant tout le répertoire Horns dans un match à thème 5 contre 5 sur tout le terrain."
+  },
+  {
+    "id": "p05-e6",
+    "lesson_id": "p05",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : jeu placé en Horns et variantes",
+    "resume": "En match 5 contre 5 tout terrain, les équipes lancent chaque attaque placée depuis l'alignement Horns avec bonification des lectures collectives.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur tout le terrain, deux équipes de cinq jouent deux mi-temps de dix minutes (remplacements toutes les trois minutes si l'effectif dépasse dix joueurs). La transition rapide reste autorisée si l'équipe a un surnombre clair ; dès que la défense est repliée, l'attaque se place immédiatement en 1-4 Horns (meneur au sommet, deux intérieurs aux coudes, deux extérieurs ancrés aux coins) et appelle sa variante en jeu.",
+    "deroulement": [
+      {
+        "etape": "Première mi-temps : placement systématique en Horns sur attaque placée",
+        "duree_min": 10,
+        "description": "Le meneur annonce la variante à voix haute dès le passage de la médiane (écran simple, Horns Twist ou jeu au coude) pendant que les quatre partenaires rejoignent leurs repères."
+      },
+      {
+        "etape": "Deuxième mi-temps : lecture libre et adaptation aux défenses",
+        "duree_min": 10,
+        "description": "Les défenses peuvent varier leurs couvertures sur écran (contenir, passer dessous, changer, faire blitz) ; l'attaque lit et répond collectivement."
+      }
+    ],
+    "consignes_coach": [
+      "Sur attaque placée, tout le monde dans ses repères Horns en deux secondes : deux aux coudes, deux aux coins !",
+      "Coins, soyez patients : attendez le tag sur le rouleur ou la coupe ligne de fond depuis le coude !",
+      "Meneur, lis l'orientation de ton défenseur et n'hésite pas à enchaîner sur le Horns Twist !",
+      "Après le tir, un grand va au rebond offensif et le haut verrouille le repli !"
+    ],
+    "regles_et_score": "Score normal de match (2 points / 3 points / lancers francs). Bonus liés au thème : +2 points bonus pour chaque panier marqué directement sur lecture Horns (tir ouvert au coin après tag sur le rouleur, passe au rouleur après Horns Twist, ou coupe ligne de fond / main-à-main depuis un coude) ; -1 point si un joueur du coin remonte à l'aile pendant le pick and roll haut ou si l'attaque placée oublie l'alignement Horns.",
+    "criteres_reussite": [
+      "Les cinq joueurs rejoignent l'alignement 1-4 symétrique rapidement après chaque transition contenue.",
+      "Les joueurs dans les coins maintiennent leur ancrage et sanctionnent les aides ou les sur-jeux.",
+      "Au moins quatre paniers du match proviennent des lectures spécifiques du set Horns."
+    ],
+    "erreurs_frequentes": [
+      "Les joueurs oublient de s'écarter jusque dans les coins et se placent trop haut aux ailes.",
+      "Après un premier écran bloqué, le meneur s'arrête de dribbler au lieu d'utiliser le second intérieur en Horns Twist."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec 8 joueurs, joue en 4 contre 4 tout terrain en gardant un seul joueur ancré dans le coin opposé.",
+      "plus_de_joueurs": "Avec 12 à 15 joueurs, fais tourner les remplaçants toutes les trois minutes et demande au banc d'observer l'ancrage des coins."
+    },
+    "variante_plus_facile": "Supprime la pénalité de -1 point et autorise un appel vocal du coach depuis le banc pour suggérer la variante.",
+    "variante_plus_difficile": "Impose qu'au moins trois variantes différentes (écran simple, Horns Twist et jeu au coude) soient marquées dans le match pour valider un bonus collectif.",
+    "progression": "En match officiel, le set Horns devient ton point d'ancrage idéal en attaque placée et en sortie de temps mort."
+  }
+]

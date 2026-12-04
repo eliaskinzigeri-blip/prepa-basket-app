@@ -1,0 +1,131 @@
+{
+  "id": "p21",
+  "level": "pro",
+  "theme": "Manipulation",
+  "title": "Chasser le maillon faible : provoquer et punir le switch ciblé",
+  "resume": "Apprends à ton équipe à repérer le défenseur adverse le plus vulnérable, à forcer le changement défensif sans ralentir le jeu et à exploiter l'isolation ou la passe sur aide.",
+  "objectif_equipe": "Identifier la cible défensive dès l'observation ou les fautes de match, déclencher l'écran pour obtenir le switch en moins de six secondes, vider le côté fort avec un espacement strict et punir immédiatement l'aide ou le duel.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Toutes les défenses adverses possèdent au moins un point plus vulnérable : un pivot lent latéralement au périmètre, un petit joueur exposé physiquement, ou un adversaire fatigué et gêné par trois ou quatre fautes. Chasser le maillon faible consiste à utiliser des écrans — souvent entre extérieurs ou avec le pivot — pour forcer un changement défensif et amener volontairement ce défenseur précis sur ton meilleur créateur balle en main ou dans un duel défavorable au poste bas. Bien maîtrisée collectivement, cette stratégie désorganise toute la structure défensive adverse et déclenche des aides exploitables partout."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Tu donnes à l'équipe un protocole simple en trois temps. D'abord, le porteur repère quel coéquipier est défendu par la cible et l'appelle vite pour un écran porteur haut ou latéral sans perdre de temps à l'horloge. Ensuite, dès que le changement défensif est obtenu, les quatre partenaires sans ballon libèrent instantanément le côté fort en s'écartant aux deux coins et à l'aile opposée pour offrir un espace d'isolation propre. Enfin, si l'adversaire refuse le changement en reculant ou en passant dessous, le poseur déclenche un décrochage immédiat ou le porteur punit l'espace."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Le premier piège à surveiller depuis le banc est la lenteur : si tes joueurs mettent dix secondes à appeler l'écran et à dribbler sur place, l'attaque devient prévisible et finit en urgence de fin d'horloge. Vérifie ensuite la discipline d'espacement des quatre joueurs sans ballon : si un coéquipier reste collé près du porteur, son défenseur aide gratuitement sans même abandonner son joueur. Observe enfin la lucidité du créateur face aux aides : s'il s'entête à un contre deux alors que la défense envoie un renfort pour sauver son maillon faible, il annule tout le bénéfice du travail collectif."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Présente cette règle comme un jeu d'équipe intelligent et non comme de l'égoïsme : « Quand nous chassons un défenseur gêné par les fautes ou trop lent au large, tout le monde participe. Le partenaire gardé par ce joueur vient poser un écran franc, et les quatre autres ouvrent les coins comme une scène de théâtre ! » Dis au porteur : « Dès que tu as le changement, attaque vite dans les deux secondes ; et s'ils envoient une aide pour le sauver, donne la balle tout de suite au tireur libre : mission accomplie ! »"
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Le créateur 2 (ou 1) tient le ballon au sommet. Sachant que D5 est lent latéralement ou gêné par les fautes, 2 appelle 5 depuis l'aile gauche pour monter poser un écran porteur haut, pendant que 1, 3 et 4 tiennent les coins et l'aile droite.",
+      "defense": "D2 marque 2 au sommet, D5 contrôle 5 à l'aile gauche ; D1, D3 et D4 couvrent le périmètre et les coins.",
+      "regard_du_coach": "Vérifie la rapidité de l'appel et de la course de 5 dès le début de possession pour conserver du temps à l'horloge."
+    },
+    {
+      "temps": "2",
+      "attaque": "5 pose un écran solide devant 2 qui contourne vers la gauche pour obliger D2 et D5 au changement défensif. Si D5 refuse l'échange et reste bas, 5 plonge aussitôt en slip dans la raquette pour recevoir ; si D5 change, 5 file dans le coin gauche pour libérer l'axe.",
+      "defense": "D2 et D5 échangent sur l'écran, laissant D5 face à 2 en tête de raquette pendant que D2 suit 5 vers le coin gauche.",
+      "regard_du_coach": "Observe la vitesse avec laquelle les quatre joueurs sans ballon vident l'axe et s'écartent aux deux coins et aux deux ailes."
+    },
+    {
+      "temps": "3",
+      "attaque": "Face à D5 au large, 2 attaque vite ses appuis par une hésitation vers le cercle ou un pas arrière derrière l'arc s'il recule. Si D3 quitte l'aile droite ou D4 le coin droit pour aider devant la raquette, 2 lâche aussitôt une passe tendue au tireur ouvert.",
+      "defense": "D5 est débordé ou trop bas sur le pas arrière ; D3 ou D4 tente une aide d'urgence qui expose le périmètre.",
+      "regard_du_coach": "Contrôle que 2 attaque dans les deux secondes suivant le switch et récompense immédiatement le partenaire libre dès l'arrivée de l'aide."
+    }
+  ],
+  "roles": {
+    "meneur": "Lance la chasse dès l'entame de possession en fonction des fautes adverses ou du plan de jeu, déclenche vite l'écran avant de manquer de temps et attaque ou distribue dès le switch obtenu.",
+    "arriere": "Appelle le coéquipier gardé par la cible pour chasser le duel ou viens poser l'écran si c'est toi qui es marqué par le joueur ciblé ; attaque vite puis lâche la balle dès qu'une aide s'engage.",
+    "ailier": "Maintiens un espacement rigoureux dans le coin ou à l'aile opposée pour interdire aux aides de fermer l'isolation, sanctionne chaque passe ressortie à 3 points et viens poser l'écran si tu portes la cible.",
+    "ailier_fort": "Vide immédiatement le côté fort après avoir posé l'écran ou reste menaçant au coin opposé ; si tu obtiens un petit défenseur sur un switch au poste bas, verrouille-le pour demander le ballon.",
+    "pivot": "Monte vite poser l'écran quand le maillon faible te défend, plonge en slip s'il recule pour refuser l'échange, ou file vite au coin ou au dunker spot opposé pour laisser le champ libre après le switch."
+  },
+  "points_observation": [
+    "L'écran visant le défenseur cible est déclenché dans les six premières secondes de la possession placée.",
+    "Les quatre coéquipiers sans ballon vident le côté fort et tiennent les coins dès le changement obtenu.",
+    "Si la défense refuse le changement en reculant, le poseur déclenche immédiatement un décrochage (slip).",
+    "Le porteur attaque dans les deux secondes suivant le switch sans dribbler sur place.",
+    "Dès qu'un défenseur aide pour couvrir le maillon faible, la passe part vite vers le joueur laissé ouvert.",
+    "L'équipe alterne la chasse au périmètre et la chasse au poste bas selon la taille du défenseur ciblé."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Perdre huit à dix secondes à appeler l'écran et attendre le changement défensif, tuant le rythme collectif.",
+      "cause": "Manque d'anticipation et lenteur du poseur à monter vers le porteur.",
+      "correction_coach": "Impose que l'écran soit posé avant les sept secondes de possession placée, sinon l'équipe enchaîne sur son jeu collectif habituel."
+    },
+    {
+      "erreur": "Les coéquipiers restent tassés à l'aile forte ou coupent autour du porteur après le changement défensif.",
+      "cause": "Oubli de vider le côté fort et envie de demander la balle trop près du duel.",
+      "correction_coach": "Fixe une règle absolue après switch : les quatre partenaires doivent toucher les coins ou la ligne à 3 points opposée en deux secondes."
+    },
+    {
+      "erreur": "Le porteur s'obstine en un-contre-un contre deux défenseurs lorsque l'aide vient protéger le maillon faible.",
+      "cause": "Fixation sur le fait de vouloir marquer soi-même face au défenseur ciblé.",
+      "correction_coach": "Rappelle-lui qu'attirer l'aide signifie que la chasse a réussi : récompense par des points bonus les passes décisives vers le joueur ouvert."
+    },
+    {
+      "erreur": "Insister sur l'écran même lorsque la défense esquive le switch par un recul profond ou un pré-changement.",
+      "cause": "Lecture rigide qui cherche le duel coûte que coûte sans voir les solutions ouvertes.",
+      "correction_coach": "Entraîne le décrochage immédiat du poseur ou le tir ouvert si le défenseur passe sous l'écran."
+    }
+  ],
+  "retenir": [
+    "Appelle à l'écran le partenaire défendu par le joueur le plus vulnérable sans perdre de temps.",
+    "Vide aussitôt le côté fort avec un espacement strict aux coins dès le switch obtenu.",
+    "Attaque vite en changement de rythme ou en pas arrière avant l'arrivée de l'aide.",
+    "Si la défense aide pour sauver son maillon faible, lâche vite la balle au tireur libre.",
+    "Si la défense refuse l'échange en reculant, punis immédiatement par le slip ou le tir."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un match, tu repères que le pivot adverse a quatre fautes et peine à suivre au large. Tu demandes à ton équipe de chasser ce duel, mais la possession finit par un tir forcé à deux contre un. Que corriges-tu en priorité au temps mort ?",
+      "options": [
+        "Demander au porteur de dribbler dix secondes sur place avant d'attaquer.",
+        "Exiger que les quatre partenaires vident aux coins pour espacer la défense et que le porteur lâche vite la balle dès que l'aide vient sauver le pivot.",
+        "Interdire tout écran porteur jusqu'à la fin du match.",
+        "Demander à deux partenaires de monter poser d'autres écrans pendant le duel."
+      ],
+      "bonne": 1,
+      "explication": "L'isolation échoue quand les partenaires tassent l'espace ou quand le porteur force face à l'aide : écarter les quatre joueurs et passer vite au tireur libre sanctionne immédiatement le secours défensif."
+    },
+    {
+      "question": "Sur ta demande de chasse au maillon faible, le défenseur ciblé reste très loin en retrait pour refuser le changement défensif sur l'écran porteur. Quelle est la meilleure réaction collective ?",
+      "options": [
+        "Arrêter l'attaque et rappeler un autre partenaire pour poser un deuxième écran identique.",
+        "Déclencher un décrochage (slip) immédiat du poseur vers le cercle ou punir l'espace laissé devant le porteur par un tir ouvert.",
+        "Attendre cinq secondes immobile jusqu'à ce qu'il sorte.",
+        "Reculer derrière la ligne médiane."
+      ],
+      "bonne": 1,
+      "explication": "Si le défenseur refuse l'échange en reculant, il offre soit la plongée libre du poseur dans l'axe, soit un espace de tir ouvert au porteur sans gaspiller de secondes."
+    },
+    {
+      "question": "Pourquoi dois-tu insister pour que le poseur vienne vite poser l'écran de chasse dès le début de la possession ?",
+      "options": [
+        "Pour éviter de dépasser la règle des trois secondes en raquette.",
+        "Pour conserver du temps à l'horloge des vingt-quatre secondes afin d'attaquer avant les aides ou de relancer le jeu collectif si la défense esquive le switch.",
+        "Parce que le règlement interdit les écrans après dix secondes.",
+        "Pour empêcher les remises en jeu rapides."
+      ],
+      "bonne": 1,
+      "explication": "Chasser un duel demande du rythme : plus le changement est provoqué tôt, plus le créateur a de temps pour exploiter le duel ou ressortir vers une deuxième action propre."
+    }
+  ],
+  "indicateurs_match": [
+    "Temps moyen nécessaire pour provoquer le changement ciblé après le franchissement de la ligne médiane (objectif moins de six secondes).",
+    "Nombre de paniers ou de tirs ouverts obtenus par passe ressortie lorsque l'aide défensive couvre le maillon faible.",
+    "Respect de l'espacement aux coins par les quatre partenaires sur chaque séquence d'isolation ciblée."
+  ],
+  "duree_presentation_min": 10
+}

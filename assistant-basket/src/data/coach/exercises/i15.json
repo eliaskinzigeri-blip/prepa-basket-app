@@ -1,0 +1,260 @@
+[
+  {
+    "id": "i15-e1",
+    "lesson_id": "i15",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Même départ, trois appuis : curl, fade et flare sans défense",
+    "resume": "Les joueurs différencient techniquement les appuis du curl, du fade et du flare à partir d'une préparation identique sans défense.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, installe trois zones repères avec des plots : un plot d'écran au bloc/mi-distance droit pour le curl et le fade, et un plot d'écran de fuite au sommet côté faible pour le flare. Un passeur fixe tient deux ballons à la pointe gauche (pour curl/fade) ou à l'aile gauche (pour flare), un poseur reste sur le plot d'écran et les autres joueurs forment une file sous le cercle. À chaque passage, le coupeur reçoit sur la coupe annoncée puis remplace le poseur.",
+    "deroulement": [
+      {"etape": "Préparation et curl (floater)", "duree_min": 3, "description": "Départ identique vers l'intérieur puis frôlement du poseur, planté du pied intérieur et enroulé serré vers la raquette avec finition en floater ou lay-up."},
+      {"etape": "Préparation et fade équilibré", "duree_min": 3, "description": "Même départ jusqu'à l'épaule du poseur, puis freinage en deux temps vers un plot derrière l'arc pour un tir équilibré sans recul."},
+      {"etape": "Flare et skip pass large", "duree_min": 3, "description": "Le passeur se place à l'aile gauche, le poseur derrière le plot du sommet : feinte vers le porteur puis fuite large derrière l'arc côté droit sur skip pass."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Vérifie la stabilité des appuis sur le fade et la largeur de la réception sur le flare."}
+    ],
+    "consignes_coach": [
+      "Même départ sur les trois coupes : un pas lent vers la raquette avant d'accélérer.",
+      "Sur le curl, serre l'épaule du poseur et attaque l'axe en gardant les yeux devant.",
+      "Sur le fade, arrête ton recul et pose tes deux pieds face au cercle avant de tirer.",
+      "Sur le flare, ne viens jamais vers le passeur : reste large derrière la ligne à 3 points."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le coupeur garde le même rythme de préparation sur les trois ateliers dans 8 passages sur 10.",
+      "Sur le fade, le tireur est complètement équilibré sans dérive arrière dans 8 passages sur 10.",
+      "Sur le flare, la réception se fait derrière la ligne à 3 points côté faible dans 9 passages sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur saute en arrière sur son tir en fade.",
+      "Le coupeur contourne large autour du poseur sur le curl.",
+      "Le coupeur se rapproche du passeur sur le flare au lieu d'élargir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Enchaîne les trois blocs successivement avec un groupe unique de 4 à 5 joueurs.",
+      "plus_de_joueurs": "Utilise les deux demi-terrains en parallèle (curl/fade sur un panier, flare sur l'autre ou deux ateliers complets)."
+    },
+    "variante_plus_facile": "Travaillez d'abord sans ballon pendant 2 minutes chaque appui avant d'introduire la passe.",
+    "variante_plus_difficile": "Un joueur placé face à l'écran lève un plot de couleur au dernier instant pour imposer curl, fade ou flare sans prévenir.",
+    "progression": "Dans l'exercice 2, tu introduis deux défenseurs actifs pour lire entre curl et fade puis entre curl et flare."
+  },
+  {
+    "id": "i15-e2",
+    "lesson_id": "i15",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 attaquants contre 2 : lecture entre curl et fade",
+    "resume": "Un jeu réduit 3 contre 2 où le défenseur du coupeur choisit de passer dans le dos ou dessous pour entraîner la décision curl ou fade.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 10, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 3 attaquants (passeur fixe au sommet, poseur au coude droit, coupeur au bloc droit) contre 2 défenseurs affectés au poseur et au coupeur. Le passeur n'est pas défendu mais ne peut que passer ou se décaler d'un pas. Le défenseur du coupeur varie volontairement ses choix (trail dans le dos ou passage sous l'écran) pour obliger l'attaque à choisir entre curl et fade. Inverse toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Mise en route", "duree_min": 2, "description": "Deux possessions pour montrer que la même préparation fonctionne sur les deux réactions défensives."},
+      {"etape": "Opposition réelle", "duree_min": 6, "description": "Le défenseur du coupeur alterne trail et passage dessous ; le défenseur du poseur peut protéger la raquette sur le curl."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Fais verbaliser par les joueurs ce qui a permis de décider entre curl et fade."}
+    ],
+    "consignes_coach": [
+      "Ne trahis jamais ton choix avant d'arriver épaule contre épaule avec le poseur.",
+      "S'il te colle dans le dos : plante ton pied intérieur et enroule en curl.",
+      "S'il glisse sous l'écran : freine en équilibre derrière l'arc et tire en fade.",
+      "Sur le curl, si le défenseur du poseur sort devant toi, passe au poseur ou lève un floater."
+    ],
+    "regles_et_score": "Chaque action commence par l'écran descendant. Panier marqué sur curl (lay-up, floater ou passe au poseur) : 2 points. Tir à 3 points marqué sur fade équilibré : 3 points. Tir forcé en curl contre un défenseur déjà passé dessous, ou tir déséquilibré en fade : 0 point et perte de balle. L'équipe qui marque le plus de points sur deux passages gagne.",
+    "criteres_reussite": [
+      "Le coupeur choisit la lecture juste (curl sur trail, fade sur dessous) dans 3 possessions sur 4.",
+      "Aucune faute d'écran mobile du poseur sur l'ensemble de la séquence.",
+      "Le coupeur garde les mains prêtes en cible dès l'arrivée sur le poseur."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur part déjà vers le milieu avant même de voir le choix du défenseur.",
+      "Le poseur ne bouge plus après l'écran et laisse son défenseur protéger tranquillement la peinture.",
+      "Le passeur lance la balle vers l'aile alors que le coupeur enroule en curl."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à 3 attaquants contre 1 seul défenseur sur le coupeur.",
+      "plus_de_joueurs": "Ouvre deux demi-terrains en parallèle avec 5 ou 6 joueurs par groupe."
+    },
+    "variante_plus_facile": "Interdis au défenseur du poseur d'aider sur le curl pour isoler la lecture face à un seul défenseur.",
+    "variante_plus_difficile": "Autorise un changement défensif sur l'écran pour obliger le poseur à rouler ou s'ouvrir.",
+    "progression": "Dans l'exercice 3, tu passes à 4 contre 4 avec un défenseur en aide dans le coin faible et une séquence de flare."
+  },
+  {
+    "id": "i15-e3",
+    "lesson_id": "i15",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "Lecture de l'aide à 4 contre 4 sur curl, fade et flare",
+    "resume": "Une situation à 4 contre 4 où l'équipe enchaîne la coupe sur écran puis lit le défenseur d'aide dans le coin opposé.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, place 4 attaquants : meneur à l'aile gauche (ou sommet), arrière au bloc droit, ailier fort au coude droit et ailier dans le coin gauche, face à 4 défenseurs. Alterne deux départs : soit un écran descendant au coude droit (lecture curl/fade avec lecture de l'aide de D3 depuis le coin gauche), soit un jeu côté gauche qui déclenche un flare côté faible pour le 2 ou le 3. Inverse toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Rappel des trois situations", "duree_min": 2, "description": "Rappelle la lecture de D2 (curl/fade/flare) et surtout la lecture de D3 sur la pénétration en curl."},
+      {"etape": "Série 1 : curl/fade + aide du coin", "duree_min": 4, "description": "Sur chaque curl, D3 choisit soit d'aider devant le cercle, soit de rester dans le coin. Le coupeur passe au 3 ou finit au panier."},
+      {"etape": "Série 2 : flare côté faible", "duree_min": 5, "description": "Le porteur attaque à gauche ; le défenseur côté faible aide vers l'axe, déclenchant le flare screen du 4 pour un tir ouvert."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Évalue la qualité des passes extra vers le coin et des skip pass tendues sur le flare."}
+    ],
+    "consignes_coach": [
+      "Sur le curl, lève les yeux devant le cercle : si le défenseur du coin vient t'arrêter, passe-lui la balle dans le coin.",
+      "Ailier dans le coin gauche, reste bien collé derrière la ligne à 3 points pour allonger l'aide.",
+      "Sur le flare, fuis franchement derrière l'arc côté faible, jamais vers le ballon.",
+      "Meneur, envoie une skip pass haute et tendue dès que le flare s'ouvre."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Sur curl avec aide du coin, le coupeur trouve la passe vers le coin dans au moins 3 cas sur 4.",
+      "Sur flare, le receveur reste derrière la ligne à 3 points côté faible dans 9 cas sur 10.",
+      "Le tireur sur fade stabilise ses deux pieds avant de déclencher dans 8 cas sur 10."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur en curl fonce tête baissée sur le défenseur venu du coin.",
+      "L'ailier du coin monte vers l'aile et facilite la défense sur deux joueurs en même temps.",
+      "Sur le flare, la passe transversale est trop molle et laisse la défense revenir."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en plaçant le coach en aide ou en tireur fixe dans le coin opposé.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 4 : le groupe qui attend observe la lecture de l'aide sur curl."
+    },
+    "variante_plus_facile": "Annonce avant la possession si D3 doit aider ou rester dans son coin.",
+    "variante_plus_difficile": "Autorise la défense à changer entre le poseur et le coupeur sur les trois coupes.",
+    "progression": "Dans l'exercice 4, tu mets la lecture de l'aide sur curl et fade en jeu réduit 3 contre 3 + coin."
+  },
+  {
+    "id": "i15-e4",
+    "lesson_id": "i15",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 + joueur au coin : punir l'aide sur le curl",
+    "resume": "Un jeu réduit où un joueur fixe dans le coin opposé oblige la défense à choisir entre protéger la raquette sur le curl ou concéder un 3 points ouvert.",
+    "duree_min": 12,
+    "effectif": {"min": 6, "ideal": 9, "max": 12},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Sur un demi-terrain, forme une attaque à 4 (meneur, poseur, coupeur + un tireur placé dans le coin gauche qui joue uniquement en catch-and-shoot ou passe extra, sans dribbler) contre 4 défenseurs (ou 3 défenseurs si tu veux créer un surnombre permanent côté faible pour travailler la prise d'information). L'action démarre par un écran descendant au coude droit ; si le coupeur prend le curl, il lit l'aide du coin. Inverse les équipes toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Briefing", "duree_min": 2, "description": "Rappelle la règle : le joueur du coin ne dribble pas, il sanctionne ou ressort ; le coupeur choisit curl ou fade selon son défenseur."},
+      {"etape": "Manche 1 : punir en curl ou fade", "duree_min": 4, "description": "Jeu avec défense active sur tous les joueurs. Points bonifiés sur passe extra au coin après curl."},
+      {"etape": "Manche 2 : ajout du flare", "duree_min": 5, "description": "Si la défense ferme le premier écran, le meneur dribble côté gauche pour déclencher un flare screen vers l'aile droite."},
+      {"etape": "Bilan", "duree_min": 1, "description": "Relève le nombre de tirs ouverts dans le coin provoqués par les coupes en curl."}
+    ],
+    "consignes_coach": [
+      "Même départ pour curl et fade : ne montre rien avant l'écran.",
+      "En curl, attaque avec contrôle pour pouvoir passer au coin si son défenseur s'avance.",
+      "Dans le coin, reste prêt mains hautes, pieds tournés vers le cercle.",
+      "Défenseurs, parlez fort pour décider qui protège le cercle et qui sort au coin."
+    ],
+    "regles_et_score": "Chaque possession dure 12 secondes maximum et commence par l'écran sans ballon. Panier marqué dans la raquette sur curl (ou floater) : 2 points. Tir à 3 points marqué sur fade ou sur flare : 3 points. Tir à 3 points ouvert marqué dans le coin après une passe extra issue d'un curl : 4 points. Passage en force dans la raquette contre une aide déjà arrêtée : 1 point pour la défense. La première équipe à 14 points gagne.",
+    "criteres_reussite": [
+      "Zéro passage en force sur aide déjà arrêtée dans la peinture.",
+      "Au moins 3 tirs ouverts générés dans le coin faible ou en fade/flare sur une manche.",
+      "Le passeur ne force pas l'entrée sur curl si la défense passe dessous."
+    ],
+    "erreurs_frequentes": [
+      "Le coupeur saute en l'air sans solution et perd le ballon en voulant passer trop tard.",
+      "Le joueur du coin reste les mains le long du corps et rate le timing de catch-and-shoot.",
+      "Le poseur reste dans la peinture après le curl et encombre la finition."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 avec toi comme passeur fixe au sommet ou dans le coin.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 4 (ou 3 + remplaçant fixe dans le coin)."
+    },
+    "variante_plus_facile": "Retire la limite des 12 secondes et demande au défenseur du coin d'aider systématiquement pour faciliter la lecture.",
+    "variante_plus_difficile": "Permets au défenseur du coin de feinter l'aide puis de récupérer vers le coin pour forcer une passe extra encore plus rapide.",
+    "progression": "Dans l'exercice 5, tu enchaînes dans un jeu réduit 4 contre 4 un écran descendant (curl/fade) avec un flare screen côté faible."
+  },
+  {
+    "id": "i15-e5",
+    "lesson_id": "i15",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : enchaîner pin-down (curl/fade) et flare côté faible",
+    "resume": "Un jeu réduit 4 contre 4 où l'équipe enchaîne un écran descendant d'un côté puis, si la défense s'adapte, attaque ou renverse sur un flare screen côté faible.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 10, "max": 14},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Organise un 4 contre 4 sur demi-terrain (meneur à gauche, ailier dans le coin gauche, arrière au bloc droit et ailier fort au coude droit). La possession commence par le pin-down à droite (curl ou fade). Si la défense ferme cette première coupe, le joueur ressort ou le porteur enchaîne vers le côté gauche, obligeant les deux autres joueurs à poser un flare screen côté faible pour sanctionner sur skip pass. Inverse toutes les 4 possessions.",
+    "deroulement": [
+      {"etape": "Calage de la continuité", "duree_min": 2, "description": "Rappelle comment un pin-down bloqué à droite s'enchaîne naturellement sur un flare côté opposé si la balle ressort."},
+      {"etape": "Manche 1 : double option", "duree_min": 5, "description": "4 contre 4 avec obligation de démarrer par le pin-down (curl/fade) puis droit de punir aussitôt ou de basculer sur le flare."},
+      {"etape": "Manche 2 : vitesse de lecture", "duree_min": 5, "description": "Chrono de 14 secondes par possession pour accélérer le passage d'une lecture à l'autre sans temps mort."},
+      {"etape": "Bilan", "duree_min": 2, "description": "Analyse comment la défense finit par craquer entre le premier et le second écran."}
+    ],
+    "consignes_coach": [
+      "Même préparation sur le pin-down : curl s'il te suit, fade s'il passe dessous.",
+      "Si la passe n'est pas là ou si la défense ferme le curl, dégage vite pour préparer le flare côté faible.",
+      "Poseur du flare, place-toi dans l'angle mort du défenseur qui regarde la balle.",
+      "Porteur, garde les yeux ouverts pour la skip pass tendue dès que le flare s'ouvre."
+    ],
+    "regles_et_score": "Chaque possession dure 14 secondes maximum. Panier marqué directement sur curl, fade ou passe extra vers le coin : 3 points. Tir à 3 points ouvert ou attaque de close-out marquée après le flare screen en deuxième intention : 4 points. Autre panier après mouvement : 2 points. Faute d'écran mobile ou joueur se rapprochant du ballon sur le flare : 0 point et perte de balle. La première équipe à 16 points gagne.",
+    "criteres_reussite": [
+      "L'attaque produit au moins 6 tirs ouverts ou attaques d'avantage sur 8 possessions.",
+      "Zéro rapprochement vers le porteur lors des coupes en flare côté faible.",
+      "Transition fluide entre la première action bloquée et le flare en moins de 3 secondes."
+    ],
+    "erreurs_frequentes": [
+      "Après un curl non servi, le coupeur reste planté au lieu de libérer ou préparer la suite.",
+      "Le meneur dribble trop longtemps sur place et laisse la défense se replacer.",
+      "Le poseur du flare télégraphie son écran ou oublie de garder le dos vers la touche."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3 contre 3 en enlevant le joueur du coin gauche.",
+      "plus_de_joueurs": "Ajoute le cinquième joueur au poste bas opposé pour jouer en 5 contre 5."
+    },
+    "variante_plus_facile": "Supprime le chrono de 14 secondes lors de la première manche.",
+    "variante_plus_difficile": "Interdis tout tir après plus de deux dribbles suite à la réception d'un fade ou d'un flare.",
+    "progression": "Dans l'exercice 6, tu mets le trio curl, fade et flare en situation réelle de match à thème à 5 contre 5."
+  },
+  {
+    "id": "i15-e6",
+    "lesson_id": "i15",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : punir la couverture défensive par curl, fade ou flare",
+    "resume": "Un 5 contre 5 sur demi-terrain où les équipes utilisent curl, fade et flare dans le jeu collectif pour s'adapter à toute défense.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 10, "max": 15},
+    "categories": ["U13", "U15", "U18", "Seniors"],
+    "materiel": ["ballons", "chasubles", "plots", "chronomètre"],
+    "organisation": "Organise un match en 5 contre 5 sur demi-terrain entre deux équipes de 5 (ou trois équipes en rotation toutes les 3 minutes ou après 2 paniers). Sur chaque attaque placée, les équipes cherchent à créer leurs tirs ou pénétrations par des coupes curl, fade ou flare sur écran sans ballon. Les remplaçants comptent les points bonifiés et notent si les trois types de coupes sont utilisés.",
+    "deroulement": [
+      {"etape": "Briefing tactique", "duree_min": 2, "description": "Rappelle la grille des points et l'exigence de garder le même départ avant de lire le défenseur."},
+      {"etape": "Première période", "duree_min": 6, "description": "Match à 5 contre 5 avec écran sans ballon obligatoire sur chaque attaque placée avant de tirer."},
+      {"etape": "Pause coaching", "duree_min": 2, "description": "Ajuste avec chaque équipe les détails observés : équilibre sur fade, passe au coin sur curl et largeur sur flare."},
+      {"etape": "Seconde période", "duree_min": 6, "description": "Reprise du match avec liberté d'enchaîner écrans, renversements et attaque des aides défensives."},
+      {"etape": "Bilan final", "duree_min": 2, "description": "Annonce les résultats et fais le point avec le groupe sur la maîtrise de l'ensemble du trio curl-fade-flare."}
+    ],
+    "consignes_coach": [
+      "Même départ pour tout le monde : ne montrez jamais votre coupe avant le contact.",
+      "Défenseur dans le dos : curl et regarde le coin. Défenseur dessous : fade équilibré.",
+      "Défenseur qui aide côté ballon : flare large côté faible et skip pass tendue.",
+      "Défenseurs, communiquez à chaque écran et protégez le cercle sans abandonner les coins."
+    ],
+    "regles_et_score": "Panier ordinaire : 1 point. Panier marqué directement dans la raquette sur curl ou après passe extra vers le coin suite à un curl : 3 points. Tir à 3 points ouvert marqué en fade équilibré ou après skip pass sur flare : 4 points. Bonus collectif de 3 points à la fin de chaque période si l'équipe a marqué sur au moins deux coupes différentes parmi curl, fade et flare. Tir pris sans écran sans ballon en attaque placée ou faute d'écran mobile : 0 point et balle à la défense. L'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Chaque équipe utilise au moins deux, idéalement les trois coupes (curl, fade, flare) pendant le match.",
+      "Au moins 70 % des tirs extérieurs sur fade et flare sont pris en équilibre derrière la ligne à 3 points.",
+      "Maximum 2 écrans en mouvement sifflés par équipe sur le match."
+    ],
+    "erreurs_frequentes": [
+      "En match serré, les joueurs retombent dans l'automatisme d'une seule coupe favorite.",
+      "Les tireurs en fade dérivent en arrière au lieu de poser leurs appuis.",
+      "Les coupeurs en curl négligent la passe vers le coin faible quand l'aide se présente."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4 contre 4 en supprimant le pivot côté faible.",
+      "plus_de_joueurs": "Fais tourner trois équipes de 5 par séquences de 3 minutes."
+    },
+    "variante_plus_facile": "Autorise tout panier normal à 1 point même sans écran si la défense presse tout-terrain.",
+    "variante_plus_difficile": "Impose qu'un tir en fade ou flare soit pris en catch-and-shoot immédiat (zéro dribble).",
+    "progression": "Ton équipe maîtrise désormais l'ensemble des écrans et coupes sans ballon du niveau intermédiaire (i07 à i15) pour attaquer collectivement sur tout le terrain."
+  }
+]

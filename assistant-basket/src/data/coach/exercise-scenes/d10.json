@@ -1,0 +1,298 @@
+{
+  "d10-e1": [
+    {
+      "legende": "Un tireur au sommet déclenche un tir volontairement court : les deux attaquants dans la raquette feintent d'un côté et contournent leur bloqueur sans pousser dans le dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [62, 22]},
+          {"id": "5", "pos": [38, 22]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 17]},
+          {"id": "D2", "pos": [42, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": [55, 13], "via": [[66, 17]]},
+          {"type": "coupe", "de": "5", "vers": [45, 13], "via": [[34, 17]]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "Tir !"},
+          {"pos": [66, 12], "texte": "contourner sans pousser"}
+        ]
+      }
+    },
+    {
+      "legende": "Le rebondeur capte la balle à deux mains au point haut et, devant la contestation d'un bloqueur, ressort proprement vers l'aile ouverte pour relancer à 14 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [55, 14], "balle": true},
+          {"id": "5", "pos": [44, 15]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [60, 19]},
+          {"id": "D2", "pos": [46, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "ressortie 14 s"}
+        ]
+      }
+    }
+  ],
+  "d10-e2": [
+    {
+      "legende": "En 2c2 au rebond avec tir depuis l'aile droite, les défenseurs font écran de retard et l'attaquant côté opposé attaque en priorité le rebond opposé au tir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d", "balle": true},
+          {"id": "2", "pos": [62, 22]},
+          {"id": "3", "pos": [38, 22]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 17]},
+          {"id": "D2", "pos": [42, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [45, 14], "via": [[33, 17]]},
+          {"type": "coupe", "de": "2", "vers": [57, 14], "via": [[66, 17]]}
+        ],
+        "etiquettes": [
+          {"pos": [33, 12], "texte": "côté opposé"}
+        ]
+      }
+    },
+    {
+      "legende": "Si l'attaquant capte le rebond offensif, il finit fort près du cercle ; si la défense capte le rebond, elle cherche la passe de relance vers la cible au milieu.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d"},
+          {"id": "2", "pos": [58, 18]},
+          {"id": "3", "pos": [44, 14], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [55, 19]},
+          {"id": "D2", "pos": [46, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "D1", "vers": [50, 74]}
+        ],
+        "etiquettes": [
+          {"pos": "cercle", "texte": "2e chance"},
+          {"pos": [50, 76], "texte": "cible relance"}
+        ]
+      }
+    }
+  ],
+  "d10-e3": [
+    {
+      "legende": "En 3c3 sur tir extérieur depuis l'aile droite, le joueur le plus haut au sommet recule aussitôt vers le rond central pendant que ses deux partenaires chargent le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [73, 36]},
+          {"id": "D3", "pos": [42, 16]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": [50, 70]},
+          {"type": "coupe", "de": "2", "vers": [58, 16]},
+          {"type": "coupe", "de": "3", "vers": [45, 14]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 74], "texte": "sécurité axe"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le sommet pénètre et tire près du cercle, l'ailier le plus haut prend aussitôt sa place en sécurité arrière pendant que le troisième attaque le rebond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [52, 17], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 14]},
+          {"id": "D2", "pos": [68, 30]},
+          {"id": "D3", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": [50, 68]},
+          {"type": "coupe", "de": "3", "vers": [45, 13]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 72], "texte": "relais sécurité"}
+        ]
+      }
+    }
+  ],
+  "d10-e4": [
+    {
+      "legende": "En 4c4 au moment du tir sur l'aile, deux joueurs attaquent le rebond, un contrôle le rebond long côté faible et le plus haut ferme l'axe au-dessus de l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [73, 36]},
+          {"id": "D3", "pos": [34, 24]},
+          {"id": "D4", "pos": [56, 16]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": [50, 68]},
+          {"type": "coupe", "de": "4", "vers": [56, 13]},
+          {"type": "coupe", "de": "3", "vers": [43, 15]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 73], "texte": "1 en sécurité"}
+        ]
+      }
+    },
+    {
+      "legende": "Le rebondeur offensif capte la balle entouré, annonce « 14 ! » et ressort vite vers l'aile ouverte pour un tir à trois points en seconde chance (+2 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 66]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [44, 15], "balle": true},
+          {"id": "4", "pos": [56, 15]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [65, 24]},
+          {"id": "D3", "pos": [45, 20]},
+          {"id": "D4", "pos": [56, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "14 s bonus +2"}
+        ]
+      }
+    }
+  ],
+  "d10-e5": [
+    {
+      "legende": "En 4c4 rebond-repli, dès que l'ailier tire, le sommet et le tireur assurent l'équilibre arrière pendant que les deux autres attaquent le rebond côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [73, 36]},
+          {"id": "D3", "pos": [34, 24]},
+          {"id": "D4", "pos": [64, 16]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": [50, 70]},
+          {"type": "coupe", "de": "2", "vers": [62, 54]},
+          {"type": "coupe", "de": "3", "vers": [43, 15]},
+          {"type": "coupe", "de": "4", "vers": [57, 15]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 75], "texte": "équilibre 2-2"}
+        ]
+      }
+    },
+    {
+      "legende": "Si le rebond offensif est gagné, il ressort vers l'extérieur pour les 14 secondes ; sinon, le joueur de sécurité ferme l'axe central pour stopper la relance.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 70]},
+          {"id": "2", "pos": [62, 54]},
+          {"id": "3", "pos": [43, 15], "balle": true},
+          {"id": "4", "pos": [57, 15]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [64, 28]},
+          {"id": "D3", "pos": [44, 21]},
+          {"id": "D4", "pos": [58, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 75], "texte": "axe fermé"}
+        ]
+      }
+    }
+  ],
+  "d10-e6": [
+    {
+      "legende": "Match à thème 5c5 : dès que le tir part, trois joueurs chargent le cercle (dont le côté faible) pendant que deux protègent l'axe et les rebonds longs.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [73, 36]},
+          {"id": "D3", "pos": [34, 25]},
+          {"id": "D4", "pos": [64, 16]},
+          {"id": "D5", "pos": [43, 15]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": [50, 68]},
+          {"type": "coupe", "de": "2", "vers": [62, 54]},
+          {"type": "coupe", "de": "3", "vers": [42, 16]},
+          {"type": "coupe", "de": "4", "vers": [58, 15]},
+          {"type": "coupe", "de": "5", "vers": [49, 14]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 73], "texte": "3 dedans, 2 haut"}
+        ]
+      }
+    },
+    {
+      "legende": "Après un rebond offensif légal côté faible, le rebondeur ressort vite vers l'extérieur pour exploiter les 14 secondes bonus sur un tir ouvert (+2).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 68]},
+          {"id": "2", "pos": [64, 48]},
+          {"id": "3", "pos": [42, 16], "balle": true},
+          {"id": "4", "pos": [58, 15]},
+          {"id": "5", "pos": [49, 15]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [62, 26]},
+          {"id": "D3", "pos": [43, 21]},
+          {"id": "D4", "pos": [58, 20]},
+          {"id": "D5", "pos": [50, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "3", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [64, 53], "texte": "14 s bonus +2"}
+        ]
+      }
+    }
+  ]
+}

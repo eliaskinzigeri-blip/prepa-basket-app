@@ -1,0 +1,137 @@
+{
+  "id": "p13",
+  "level": "pro",
+  "theme": "Systèmes défensifs et contre-mesures",
+  "title": "La zone matchup : décoder l'hybride et provoquer les erreurs de relais",
+  "resume": "Tu fais travailler à toute l'équipe la compréhension de la zone matchup et les armes collectives (trois renversements, coudes, short corners, surcharges et écrans fantômes) pour saturer sa communication.",
+  "objectif_equipe": "Sur 5c5 en demi-terrain, l'équipe identifie la zone matchup dès les premières passes, enchaîne trois renversements rapides, fixe le poste haut, coupe vers les coins courts et pose des flare ou ghost screens pour punir les retards de relais.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "La zone matchup (zone combinée ou adaptative) est une défense hybride conçue pour brouiller la lecture des attaquants et casser les systèmes habituels. Au départ, la défense adopte une forme de zone classique (2-3 ou 1-2-2). Mais dès que les attaquants se déplacent ou que le ballon circule, les défenseurs appliquent des règles d'homme à homme dans leur secteur : contestation des lignes de passe (denial), suivi des coupeurs et échanges vocaux (switches). Pour toi, coach, l'enjeu est double : apprendre à tes joueurs à communiquer pour tenir cette zone, et surtout à l'attaquer par le mouvement, la surcharge et les écrans afin de provoquer des retards de relais."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Installe un 5c5 en demi-terrain. Explique d'abord les règles de la zone matchup en défense : forme initiale 2-3, prise en individuel dans le secteur dès l'entrée d'un attaquant, et relais vocaux obligatoires lors des coupes d'un côté à l'autre. Fais ensuite travailler la contre-mesure offensive par étapes : d'abord la règle des trois renversements latéraux pour saturer la communication, puis la fixation au poste haut (coudes) et les coupes dans le dos vers les coins courts (short corners). Termine en ajoutant surcharges d'un côté, flare screens et ghost screens pour piéger les échanges défensifs."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Place-toi face au sommet pour voir la coordination entre les lignes de la zone. Côté offensif, repère d'abord si ton équipe joue statique à l'arrêt : si personne ne coupe ni ne pose d'écran, la zone matchup verrouille chaque passe en individuelle. Vérifie ensuite que les joueurs enchaînent au moins trois renversements rapides ou passent par le poste haut pour comprimer les secteurs. Observe les coupes dans le dos vers les coins courts et l'exécution des ghost screens ou flare screens. À la réception après un retard de relais, exige un tir immédiat ou une attaque en un dribble sans temps mort."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Décris la zone matchup avec une formule simple : « Elle ressemble à une zone 2-3, mais elle te colle comme une homme à homme dès que tu touches ton secteur ! » Explique que son seul point faible est la surcharge de paroles : plus le ballon et les joueurs voyagent d'un côté à l'autre, plus les défenseurs doivent crier leurs relais et risquent d'arriver en retard. Donne quatre armes claires à ton équipe : « Trois renversements rapides, ballon au coude, coupe dans le dos vers le coin court, et écrans fantômes ou d'écartement — puis tire vite dès que la fenêtre s'ouvre ! »."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "1 est au sommet avec ballon, 2 à l'aile droite, 3 à l'aile gauche, 4 au coin gauche et 5 près du bloc gauche. L'attaque lit la forme initiale de la défense.",
+      "defense": "D1 à D5 démarrent en alignement 2-3 classique, mais dès que 1 oriente la balle à droite, D2 sort contester l'aile en denial comme en homme à homme pendant que D1, D3, D4 et D5 verrouillent leurs secteurs.",
+      "regard_du_coach": "L'équipe reconnaît tout de suite que la zone suit et conteste les passes, et refuse de rester statique à l'arrêt."
+    },
+    {
+      "temps": "2",
+      "attaque": "1 renverse vite vers 3 à gauche pendant que 2 coupe vers le sommet puis traverse ; l'équipe déclenche trois renversements latéraux et une surcharge côté gauche (1, 3, 5 au coude gauche, 4 au short corner gauche).",
+      "defense": "D1, D2, D3, D4 et D5 doivent crier leurs relais (« je prends ! », « switch ! ») pour suivre les déplacements sans lâcher le côté ballon.",
+      "regard_du_coach": "La surcharge côté gauche comprime les cinq défenseurs et surcharge la communication vocale."
+    },
+    {
+      "temps": "3",
+      "attaque": "Le ballon touche 5 au coude ou ressort vite sur 2 qui a glissé derrière l'arc à droite après un ghost screen ou un flare screen, tandis que 4 menace au short corner dans le dos des défenseurs.",
+      "defense": "D2 et D4 arrivent avec une demi-seconde de retard sur le relais entre le coin court et l'arc droit.",
+      "regard_du_coach": "Les secteurs hésitent entre rester sur l'intérieur au coude/short corner et sortir sur le tireur à 3 points."
+    },
+    {
+      "temps": "4",
+      "attaque": "2 reçoit la passe sautée ou renversée à l'aile droite et déclenche immédiatement son tir sans baisser le ballon — ou feinte le tir et attaque en un dribble la reprise défensive trop lancée.",
+      "defense": "D2 sprinte en retard vers l'aile droite pendant que D4 et D5 tentent de refermer l'accès au cercle.",
+      "regard_du_coach": "2 ne perd pas une demi-seconde à baisser la balle : il punit la fenêtre avant le rétablissement de la zone."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 de refuser l'action forcée sur la première passe, de faire voyager le ballon d'une aile à l'autre par au moins trois renversements rapides et de servir le poste haut au coude.",
+    "arriere": "Demande au 2 de tester en permanence les relais avec des flare screens et des ghost screens, puis de tirer vite dès la réception sans baisser la balle ou d'attaquer en un dribble.",
+    "ailier": "Demande au 3 de créer le chaos dans le dos de la zone en coupant vers les coins courts (short corners) ou le coude opposé, et de participer aux surcharges latérales.",
+    "ailier_fort": "Demande au 4 d'occuper les short corners dans le dos des secteurs bas ou de poser des écrans d'écartement sur les défenseurs qui suivent les extérieurs pour forcer l'hésitation du switch.",
+    "pivot": "Demande au 5 de flasher fort au poste haut (coude) pour attirer deux secteurs défensifs à la fois, puis de servir le short corner opposé ou les tireurs libérés après trois renversements."
+  },
+  "points_observation": [
+    "L'attaque ne reste jamais statique comme contre une zone classique : les joueurs bougent et posent des écrans.",
+    "L'équipe enchaîne au moins trois renversements latéraux ou une surcharge + skip pass avant de forcer un tir.",
+    "Le ballon entre régulièrement au poste haut (coude) pour attirer deux secteurs de la matchup.",
+    "Les coupes dans le dos vers les short corners exploitent les angles morts des défenseurs attirés par la balle.",
+    "Des écrans (flare screens ou ghost screens) piègent les défenseurs qui suivent en individuel.",
+    "Sur réception après relais tardif, le tireur déclenche vite sans baisser la balle ou attaque en un dribble."
+  ],
+  "erreurs": [
+    {
+      "erreur": "L'équipe joue une attaque de zone statique autour de l'arc.",
+      "cause": "Les joueurs voient un alignement 2-3 et oublient que les défenseurs contestent ensuite en homme à homme.",
+      "correction_coach": "Arrête l'action dès que deux passes s'enchaînent sans coupe ni écran, et impose au moins un écran sur chasseur ou une coupe vers le coude/short corner."
+    },
+    {
+      "erreur": "Le tireur baisse le ballon aux hanches à la réception après un renversement.",
+      "cause": "Il prend le temps d'observer alors que la fenêtre ouverte contre une zone matchup dure moins d'une seconde.",
+      "correction_coach": "Travaille le catch-and-shoot ou le drive en un dribble avec chronomètre mental (« réception-décision immédiate ! »)."
+    },
+    {
+      "erreur": "L'attaque s'entête à jouer d'un seul côté du terrain.",
+      "cause": "Elle cherche à forcer une passe difficile au lieu de fatiguer la communication par des renversements.",
+      "correction_coach": "Ajoute la règle des « trois changements de côté » ou du bonus sur skip pass après surcharge pour forcer la circulation."
+    },
+    {
+      "erreur": "En défense matchup, les joueurs ne parlent pas lors des croisements et coupes.",
+      "cause": "Chacun suppose que son coéquipier va prendre le coupeur dans le secteur voisin.",
+      "correction_coach": "Exige des annonces courtes et fortes à voix haute (« je prends ! », « coupe à droite ! », « switch ! ») et compte un point d'erreur à chaque relais silencieux."
+    }
+  ],
+  "retenir": [
+    "La zone matchup ressemble à une zone mais applique des règles d'homme à homme par secteur.",
+    "Sature sa communication par au moins trois renversements rapides et des surcharges latérales.",
+    "Attaque les zones sensibles : le poste haut au coude et les coins courts (short corners) dans le dos.",
+    "Pose des écrans (flare, pin-down, ghost screens) pour piéger les relais et switches.",
+    "Sur fenêtre ouverte, tire vite sans baisser la balle ou attaque en un dribble."
+  ],
+  "quiz": [
+    {
+      "question": "Pendant un match, tu vois que l'adversaire s'aligne en 2-3 mais sort contester les lignes de passe et suit tes coupeurs d'un secteur à l'autre. Que dis-tu à ton équipe ?",
+      "options": [
+        "Restez figés autour de la ligne à 3 points en vous passant la balle à l'arrêt",
+        "C'est une zone matchup : enchaînez au moins trois renversements, visez le coude et les coins courts, et posez des écrans sur les chasseurs",
+        "Ne faites plus aucune passe intérieure jusqu'à la fin du match",
+        "Attaquez uniquement en un-contre-un au sommet"
+      ],
+      "bonne": 1,
+      "explication": "Une attaque statique permet à la zone matchup de défendre chaque secteur en individuel. Multiplier renversements, fixations au coude, coupes au short corner et écrans sature sa communication."
+    },
+    {
+      "question": "Contre une zone matchup, pourquoi demandes-tu à ton arrière de poser des ghost screens ou de sortir sur des flare screens ?",
+      "options": [
+        "Pour éviter de fatiguer le pivot",
+        "Pour forcer les défenseurs qui suivent en individuel à communiquer un switch tardif et ouvrir une fenêtre de tir",
+        "Pour empêcher le meneur de dribbler",
+        "Parce que les écrans dans le dos sont interdits contre zone"
+      ],
+      "bonne": 1,
+      "explication": "Les écrans (et faux écrans) obligent la zone matchup à révéler et exécuter un relais vocal immédiat : la moindre hésitation offre un tir ouvert à 3 points."
+    },
+    {
+      "question": "Après trois renversements rapides contre une zone matchup, ton ailier reçoit derrière l'arc avec une demi-seconde d'avance sur le défenseur de secteur. Quelle erreur doit-il absolument éviter ?",
+      "options": [
+        "Tirer tout de suite en rythme sans baisser le ballon",
+        "Feinter le tir et attaquer en un dribble si le défenseur arrive lancé",
+        "Baisser le ballon aux hanches et attendre deux secondes avant de décider",
+        "Regarder le panier avant la réception"
+      ],
+      "bonne": 2,
+      "explication": "Baisser le ballon ou hésiter laisse le temps au défenseur de secteur de fermer la fenêtre et de rétablir le marquage individuel."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de séquences offensives comportant au moins trois renversements latéraux ou une entrée au coude/short corner contre la zone matchup.",
+    "Efficacité des réceptions extérieures après relais tardif (tirs pris en rythme ou drives en un dribble vs balles perdues/hésitations).",
+    "En défense matchup : continuité des annonces vocales lors des coupes et absence de tirs complètement ouverts après surcharge."
+  ],
+  "duree_presentation_min": 12
+}

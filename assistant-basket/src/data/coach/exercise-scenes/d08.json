@@ -1,0 +1,278 @@
+{
+  "d08-e1": [
+    {
+      "legende": "Série glissement au coin : le porteur part du sommet en ligne droite vers le plot de droite et lève la tête pendant que l'ailier droit glisse jusqu'au coin pour tirer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [58, 26]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": [58, 20], "texte": "plot d'aide"},
+          {"pos": [42, 20], "texte": "plot d'aide"},
+          {"pos": "coin_d", "texte": "glissement coin"}
+        ]
+      }
+    },
+    {
+      "legende": "Série remontée à l'aile : après arrêt sur deux appuis devant le plot gauche, le porteur ressort la balle vers le partenaire qui remonte du coin à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "3", "pos": [42, 25], "balle": true},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "4", "vers": "aile_d"},
+          {"type": "passe", "de": "3", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [42, 20], "texte": "arrêt 2 appuis"},
+          {"pos": "aile_d", "texte": "remontée aile"}
+        ]
+      }
+    }
+  ],
+  "d08-e2": [
+    {
+      "legende": "En 2c2, le porteur au sommet (avec D1 en retard d'un pas) pénètre fort vers la raquette pendant que son partenaire sur l'aile glisse au coin droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 53]},
+          {"id": "D2", "pos": [58, 24]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [56, 26]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "glisse au coin"}
+        ]
+      }
+    },
+    {
+      "legende": "D2 sort devant le porteur arrêté sur deux appuis dans la raquette : il ressort aussitôt la balle vers le partenaire ouvert dans le coin droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 26], "balle": true},
+          {"id": "2", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 32]},
+          {"id": "D2", "pos": [62, 21]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "ressortie +3"}
+        ]
+      }
+    }
+  ],
+  "d08-e3": [
+    {
+      "legende": "En 3c3, D1 laisse une première brèche au sommet : 1 pénètre dans l'axe pour attirer la raquette pendant que 2 glisse au coin et que 3 remonte à l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [43, 49]},
+          {"id": "D2", "pos": [66, 27]},
+          {"id": "D3", "pos": [38, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [52, 25]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "brèche initiale"}
+        ]
+      }
+    },
+    {
+      "legende": "Après la passe ressortie de 1 (qui libère la raquette), 2 voit D2 sprintant sur lui et enchaîne une passe supplémentaire vers 3 ouvert sur l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [52, 25]},
+          {"id": "2", "pos": "coin_d", "balle": true},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 31]},
+          {"id": "D2", "pos": [78, 22]},
+          {"id": "D3", "pos": [40, 23]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "sommet"},
+          {"type": "passe", "de": "2", "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_g", "texte": "passe supplémentaire"}
+        ]
+      }
+    }
+  ],
+  "d08-e4": [
+    {
+      "legende": "En 3c3 avec cinq plots repères derrière l'arc, le porteur pose les deux pieds dans la peinture en dribble pendant que ses partenaires changent de repère.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [68, 30]},
+          {"id": "D3", "pos": [35, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 24]},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "2 pieds raquette"}
+        ]
+      }
+    },
+    {
+      "legende": "Les deux pieds dans la peinture, le porteur ressort vers le coin droit ; si l'aide ferme, le coin renverse vers l'aile gauche pour un tir bonifié.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 24], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 31]},
+          {"id": "D2", "pos": [66, 22]},
+          {"id": "D3", "pos": [40, 24]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "tir extérieur +3"}
+        ]
+      }
+    }
+  ],
+  "d08-e5": [
+    {
+      "legende": "En 4c4, le porteur attaque l'intervalle dans les six premières secondes et s'arrête sur deux appuis dans la raquette pour fixer l'aide défensive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [66, 30]},
+          {"id": "D3", "pos": [34, 30]},
+          {"id": "D4", "pos": [65, 20]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [54, 26]}
+        ],
+        "etiquettes": [
+          {"pos": "sommet", "texte": "attaque < 6 s"}
+        ]
+      }
+    },
+    {
+      "legende": "1 ressort sur l'aile droite et libère vers le sommet ; quand D4 sort contester l'aile, 2 enchaîne immédiatement la passe supplémentaire vers le coin droit (+2).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [54, 26]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 33]},
+          {"id": "D2", "pos": [65, 24]},
+          {"id": "D3", "pos": [36, 30]},
+          {"id": "D4", "pos": [76, 36]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "sommet"},
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "double avantage +2"}
+        ]
+      }
+    }
+  ],
+  "d08-e6": [
+    {
+      "legende": "Match à thème 5c5 en 5 extérieurs : le meneur pénètre dans la raquette, s'arrête sur deux pieds au sol devant l'aide et ressort sur l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [54, 25], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 32]},
+          {"id": "D2", "pos": [68, 28]},
+          {"id": "D3", "pos": [34, 34]},
+          {"id": "D4", "pos": [66, 20]},
+          {"id": "D5", "pos": [25, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "raquette", "texte": "2 pieds au sol"}
+        ]
+      }
+    },
+    {
+      "legende": "L'ailier droit lit la rotation défensive de D4 et envoie la passe supplémentaire vers le coin droit ouvert pour un tir bonifié (+2 points).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [54, 25]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 32]},
+          {"id": "D2", "pos": [68, 26]},
+          {"id": "D3", "pos": [35, 34]},
+          {"id": "D4", "pos": [76, 36]},
+          {"id": "D5", "pos": [26, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": "coin_d", "texte": "ressortie +2"}
+        ]
+      }
+    }
+  ]
+}

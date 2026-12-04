@@ -1,0 +1,394 @@
+[
+  {
+    "id": "p21-e1",
+    "lesson_id": "p21",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "Appel éclair de l'écran et espacement instantané aux coins",
+    "resume": "Automatiser la montée rapide du poseur gardé par le défenseur ciblé et le dégagement immédiat des partenaires vers les coins après changement.",
+    "duree_min": 10,
+    "effectif": {
+      "min": 6,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "plots",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, place des plots dans les deux coins et à l'aile opposée pour marquer les cibles d'espacement. Forme des groupes de quatre ou cinq attaquants face à des défenseurs semi-actifs dont un porte une chasuble rouge (le maillon faible). Au signal, le porteur au sommet appelle à haute voix le partenaire gardé par la chasuble rouge pour poser l'écran porteur. Les groupes tournent toutes les trois répétitions.",
+    "deroulement": [
+      {
+        "etape": "Repérage de la chasuble et appel rapide",
+        "duree_min": 3,
+        "description": "Le coach change la position de la chasuble rouge avant le départ : le porteur l'identifie et appelle en moins de deux secondes son partenaire à l'écran."
+      },
+      {
+        "etape": "Changement défensif et fuite vers les plots",
+        "duree_min": 4,
+        "description": "Dès le contact de l'écran, les deux défenseurs échangent et les partenaires sans ballon sprintent vers les plots des coins en moins de deux secondes."
+      },
+      {
+        "etape": "Finition rapide ou slip sur refus",
+        "duree_min": 3,
+        "description": "Si la chasuble rouge échange, le porteur attaque en deux dribbles ; si elle recule loin sous l'écran, le poseur plonge au cercle en slip."
+      }
+    ],
+    "consignes_coach": [
+      "« Porteur, lève les yeux avant de passer la ligne médiane : repère la chasuble et appelle tout de suite ! »",
+      "« Poseur, viens en sprint et plante deux appuis fermes : ne télégraphie pas pendant cinq secondes ! »",
+      "« Partenaires, dès que l'écran est posé, videz le côté fort jusqu'aux plots des coins ! »",
+      "« Attaque dans les deux secondes suivant le changement avant que l'aide ne s'organise ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "L'écran de chasse est posé en moins de quatre secondes après le signal.",
+      "Tous les joueurs sans ballon atteignent les plots d'espacement en moins de deux secondes après le switch.",
+      "Le duo lit correctement le changement ou le refus en slip neuf fois sur dix."
+    ],
+    "erreurs_frequentes": [
+      "Hésiter quatre secondes au sommet avant d'appeler le bon coéquipier.",
+      "Rester collé près de la tête de raquette après l'écran au lieu de s'écarter dans le coin."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, travaille avec trois attaquants et trois défenseurs sur un seul côté du terrain.",
+      "plus_de_joueurs": "Avec douze à quatorze joueurs, utilise les deux demi-terrains simultanément."
+    },
+    "variante_plus_facile": "Place toujours la chasuble rouge sur le même poste pendant quatre passages avant de la déplacer.",
+    "variante_plus_difficile": "Déclenche un compte vocal de six secondes totales pour obtenir le switch et conclure l'action.",
+    "progression": "Passe au jeu réduit à trois contre trois avec défense active et obligation de punir la cible."
+  },
+  {
+    "id": "p21-e2",
+    "lesson_id": "p21",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3 contre 3 : forcer le switch sur la chasuble cible",
+    "resume": "Forcer un changement défensif en trois contre trois pour attaquer un défenseur désigné ou sanctionner son refus par un décrochage.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 6,
+      "ideal": 9,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, forme des équipes de trois joueurs. Un défenseur porte une chasuble spéciale (le maillon faible, qui n'a pas le droit de quitter son nouveau duel après un changement mais peut reculer sous un écran). L'attaque démarre au sommet avec un porteur, un deuxième joueur à l'aile et un troisième dans le coin. Si plus de six joueurs sont présents, les trios tournent après deux paniers ou toutes les deux actions.",
+    "deroulement": [
+      {
+        "etape": "Chasse rapide du changement",
+        "duree_min": 4,
+        "description": "Le porteur appelle le partenaire gardé par la chasuble spéciale pour obtenir le changement défensif avant cinq secondes."
+      },
+      {
+        "etape": "Attaque de l'isolation à deux secondes",
+        "duree_min": 4,
+        "description": "Une fois le switch obtenu et le côté fort vidé aux coins, le porteur attaque le défenseur cible par une hésitation ou un pas arrière."
+      },
+      {
+        "etape": "Sanction du refus en slip ou passe",
+        "duree_min": 4,
+        "description": "Si la chasuble spéciale refuse de changer en reculant loin, le poseur glisse au cercle ou le porteur renverse vers le troisième partenaire."
+      }
+    ],
+    "consignes_coach": [
+      "« Dès que tu obtiens le switch sur la chasuble, attaque tout de suite sans dribbler sur place ! »",
+      "« Partenaire qui vient de poser l'écran, file au coin opposé pour lui vider toute l'aile ! »",
+      "« Si la défense refuse l'échange en reculant, déclenche le slip droit vers le cercle ! »",
+      "« Si le troisième défenseur aide sur ton duel, sers immédiatement ton tireur libre ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si l'attaque obtient le switch en moins de cinq secondes ET marque dans les quatre secondes suivantes (sur isolation, slip ou passe au tireur libre après aide). 2 points pour la défense si elle stoppe l'attaque ou force l'horloge fictive à dépasser douze secondes. Manche en 10 points.",
+    "criteres_reussite": [
+      "Le changement défensif est forcé en moins de cinq secondes trois fois sur quatre.",
+      "Le porteur ne dribble jamais plus de deux secondes sur place après l'échange.",
+      "Toute aide défensive déclenche une passe immédiate vers le partenaire ouvert."
+    ],
+    "erreurs_frequentes": [
+      "Dribbler cinq secondes face à la chasuble spéciale en attendant que les aides reviennent.",
+      "Oublier de vider l'espace après avoir posé l'écran."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec six joueurs, inverse attaque et défense toutes les trois possessions et fais tourner la chasuble.",
+      "plus_de_joueurs": "Avec neuf à quatorze joueurs, fais tourner des trios sur un ou deux paniers."
+    },
+    "variante_plus_facile": "La chasuble spéciale est obligée d'accepter le changement défensif sur l'écran.",
+    "variante_plus_difficile": "Limite les deux partenaires sans ballon à rester derrière la ligne à 3 points et impose dix secondes totales par possession.",
+    "progression": "Ajoute un quatrième attaquant et un quatrième défenseur pour travailler la chasse contre les vraies aides."
+  },
+  {
+    "id": "p21-e3",
+    "lesson_id": "p21",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "4 contre 4 : punir l'aide venue sauver le maillon faible",
+    "resume": "Faire vivre le ballon sans égoïsme dès que la défense envoie une aide précoce ou une prise à deux pour protéger son défenseur vulnérable.",
+    "duree_min": 12,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, quatre attaquants (un créateur en pointe droite, deux tireurs à l'aile gauche et au coin droit, et un quatrième joueur dans le coin gauche) affrontent quatre défenseurs. Chaque séquence démarre juste après le switch obtenu : la chasuble cible est devant le créateur, et un défenseur d'aide a pour consigne de quitter son joueur dès que le porteur pose deux dribbles pour fermer l'isolation. Rotation toutes les deux actions si plus de huit joueurs.",
+    "deroulement": [
+      {
+        "etape": "Attaque agressive du duel",
+        "duree_min": 4,
+        "description": "Le porteur attaque vite son défenseur cible pour obliger l'aide à bouger de son coin ou de son aile."
+      },
+      {
+        "etape": "Lecture de la provenance de l'aide",
+        "duree_min": 4,
+        "description": "Si l'aide vient du coin droit (côté fort), la passe part tout de suite au coin droit ; si elle vient de la raquette ou de l'autre côté, renversement vers l'aile gauche."
+      },
+      {
+        "etape": "Jeu de deuxième action sur reprise défensive",
+        "duree_min": 4,
+        "description": "Le receveur ouvert prend le tir en rythme ou attaque la reprise défensive en retard pour finir."
+      }
+    ],
+    "consignes_coach": [
+      "« Fixe les deux défenseurs avant de lâcher la balle : pas de passe molle à l'aveugle ! »",
+      "« Dès qu'un défenseur aide pour sauver le maillon faible, la chasse a réussi : donne la balle tout de suite ! »",
+      "« Joueurs aux coins, tenez les deux pieds derrière l'arc et gardez les mains prêtes ! »",
+      "« Si aucune aide ne vient, finis fort jusqu'au cercle ou prends ton tir ! »"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le porteur lâche le ballon vers le joueur laissé ouvert sur au moins quatre aides sur cinq.",
+      "Zéro tir forcé contre deux défenseurs dans la raquette.",
+      "Les trois partenaires sans ballon conservent un espacement strict dans les coins et à l'aile."
+    ],
+    "erreurs_frequentes": [
+      "S'obstiner à finir au cercle contre deux défenseurs pour vouloir battre la cible soi-même.",
+      "Couper dans la raquette depuis le coin fort et faciliter la double couverture de l'aide."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, inverse attaque et défense toutes les quatre séquences.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner des groupes de quatre joueurs toutes les deux actions."
+    },
+    "variante_plus_facile": "Désigne avant la séquence quel défenseur va envoyer l'aide pour habituer les yeux du porteur.",
+    "variante_plus_difficile": "Autorise les défenseurs à feinter l'aide puis à récupérer vite pour forcer la lecture entre tir et passe.",
+    "progression": "Enchaîne sur la chasse ciblée à la fois au périmètre et au poste bas à quatre contre quatre."
+  },
+  {
+    "id": "p21-e4",
+    "lesson_id": "p21",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4 contre 4 : chasser au large ou au poste bas en moins de 14 secondes",
+    "resume": "Choisir entre isoler un défenseur lent au périmètre ou isoler un petit défenseur au poste bas selon le profil du maillon faible adverse.",
+    "duree_min": 14,
+    "effectif": {
+      "min": 8,
+      "ideal": 10,
+      "max": 14
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur un demi-terrain, quatre attaquants (meneur, arrière, ailier et pivot) affrontent quatre défenseurs (rotation toutes les deux actions si plus de huit joueurs). Sur chaque série de quatre possessions, le coach désigne une cible différente en défense : soit le pivot défensif (lent au large, à chasser au sommet), soit le petit meneur défensif (vulnérable au poste bas, à fixer par l'écran entre extérieurs ou par le pivot). Horloge stricte de quatorze secondes.",
+    "deroulement": [
+      {
+        "etape": "Chasse du grand au large",
+        "duree_min": 5,
+        "description": "Le porteur appelle le pivot pour obtenir le grand au périmètre, puis l'attaque vite après dégagement aux coins."
+      },
+      {
+        "etape": "Chasse du petit au poste bas",
+        "duree_min": 5,
+        "description": "Un extérieur gardé par le petit défenseur vient poser l'écran sur le pivot ou sur un ailier grand pour laisser ce petit défenseur verrouillé au bloc bas."
+      },
+      {
+        "etape": "Lecture libre selon les aides",
+        "duree_min": 4,
+        "description": "L'équipe punit soit le duel direct, soit la sortie vers les tireurs si la défense tente une prise à deux."
+      }
+    ],
+    "consignes_coach": [
+      "« Grand ciblé égale isolation au large ; petit ciblé égale fixation au poste bas ! »",
+      "« Vous avez quatorze secondes : appelez l'écran dès la deuxième seconde ! »",
+      "« Si l'adversaire aide sur le poste bas ou sur le porteur, renversez vite vers le coin opposé ! »",
+      "« Défense, si vous parvenez à esquiver le changement en glissant sous l'écran, protégez le cercle ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué dans les quatorze secondes ; +2 points bonus si le panier ou la passe décisive exploite directement la cible désignée (isolation au large, poste bas sur le petit ou passe au tireur ouvert sur aide). 2 points pour la défense si elle stoppe l'attaque ou force la fin des quatorze secondes. Manche en 12 points.",
+    "criteres_reussite": [
+      "L'équipe adapte correctement sa cible (périmètre ou poste bas) dès la première possession de chaque série.",
+      "Le changement ciblé est obtenu en moins de six secondes trois fois sur quatre.",
+      "Aucun joueur ne gâche de temps en dribbles inutiles avant de lancer la chasse."
+    ],
+    "erreurs_frequentes": [
+      "Chasser le petit défenseur pour le garder au large au lieu de l'amener près du cercle.",
+      "Oublier de vider le côté du poste bas quand le pivot verrouille le petit défenseur."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec huit joueurs, inverse attaque et défense toutes les quatre possessions.",
+      "plus_de_joueurs": "Avec dix à quatorze joueurs, fais tourner des groupes de quatre joueurs toutes les deux actions."
+    },
+    "variante_plus_facile": "Accorde vingt secondes au lieu de quatorze pour laisser le temps de lire le poste bas.",
+    "variante_plus_difficile": "Permets au défenseur ciblé de tenter une feinte de changement pour pousser l'attaque à lire le slip.",
+    "progression": "Passe au cinq contre cinq avec scénario de scouting secret sur l'équipe adverse."
+  },
+  {
+    "id": "p21-e5",
+    "lesson_id": "p21",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "5 contre 5 : scénario de match et défenseur à quatre fautes",
+    "resume": "Identifier en cinq contre cinq le défenseur ciblé par le rapport de jeu ou gêné par les fautes et l'attaquer collectivement sans casser la fluidité.",
+    "duree_min": 16,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles"
+    ],
+    "organisation": "Sur un demi-terrain, deux équipes de cinq joueurs s'affrontent sur séries de cinq possessions (avec deux à cinq remplaçants qui tournent à chaque série). Avant la série, le coach désigne secrètement aux attaquants le joueur cible en défense (simulant un joueur à quatre fautes ou un maillon faible de scouting). L'équipe attaquante doit chasser ce défenseur dans les sept premières secondes puis exploiter l'avantage ou l'aide sans ralentir le jeu.",
+    "deroulement": [
+      {
+        "etape": "Transmission du plan de chasse",
+        "duree_min": 2,
+        "description": "Le coach indique discrètement aux cinq attaquants quel défenseur cibler et dans quel secteur (au large ou au poste bas)."
+      },
+      {
+        "etape": "Séries dirigées à cinq contre cinq",
+        "duree_min": 8,
+        "description": "L'attaque lance la chasse dès la mise en jeu, vide le côté fort et punit soit le duel direct, soit la rotation défensive d'aide."
+      },
+      {
+        "etape": "Enchaînement libre si la défense esquive",
+        "duree_min": 6,
+        "description": "Si la défense évite avec succès le switch par un pré-changement ou un recul, l'attaque enchaîne immédiatement sans forcer avec une coupe ou un renversement."
+      }
+    ],
+    "consignes_coach": [
+      "« Partenaire gardé par notre cible, c'est toi le déclencheur : monte vite poser l'écran ! »",
+      "« Dès le switch obtenu, les quatre autres aux coins et à l'aile opposée ! »",
+      "« Ne forcez jamais dix secondes de chasse : si la défense esquive, jouez le décrochage ou renversez ! »",
+      "« Défense, communiquez pour protéger votre partenaire en difficulté sans offrir les coins ! »"
+    ],
+    "regles_et_score": "1 point par panier marqué ; +2 points bonus si l'équipe marque en attaquant la cible désignée (tir après switch, faute provoquée sur la cible ou passe décisive sur l'aide envoyée pour le couvrir) sans dépasser sept secondes pour déclencher l'écran. 2 points pour la défense si elle protège sa cible et réalise un arrêt défensif. Manche en 14 points.",
+    "criteres_reussite": [
+      "L'équipe déclenche l'écran ciblé en moins de sept secondes sur quatre possessions sur cinq.",
+      "Les quatre joueurs sans ballon respectent l'espacement aux coins après chaque switch.",
+      "Au moins la moitié des paniers proviennent d'une faute provoquée, d'un duel gagné ou d'une passe sur aide."
+    ],
+    "erreurs_frequentes": [
+      "Oublier le plan de jeu collectif et jouer un un-contre-un hasardeux contre le meilleur défenseur adverse.",
+      "Tasser les coéquipiers autour de l'isolation lorsque la chasse fonctionne."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, garde deux cinq fixes et inverse les rôles toutes les cinq possessions.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais tourner deux à trois remplaçants à la fin de chaque série."
+    },
+    "variante_plus_facile": "Désigne la cible à voix haute pour que la défense elle-même s'organise en aide, créant des passes plus évidentes.",
+    "variante_plus_difficile": "Change de cible toutes les deux possessions pour obliger le meneur à observer le terrain en permanence.",
+    "progression": "Valide l'ensemble de la stratégie dans un match dirigé tout-terrain."
+  },
+  {
+    "id": "p21-e6",
+    "lesson_id": "p21",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème : scouting et chasse collective au maillon faible",
+    "resume": "Appliquer en match réel tout-terrain le repérage d'une cible défensive, le déclenchement rapide de l'écran et la punition de l'aide sans casser la fluidité.",
+    "duree_min": 20,
+    "effectif": {
+      "min": 10,
+      "ideal": 12,
+      "max": 15
+    },
+    "categories": [
+      "U13",
+      "U15",
+      "U18"
+    ],
+    "materiel": [
+      "ballons",
+      "chasubles",
+      "chronometre"
+    ],
+    "organisation": "Sur terrain entier (ou demi-terrain si besoin), deux équipes de cinq joueurs s'affrontent sur deux mi-temps de huit minutes (rotations libres toutes les deux minutes si l'effectif compte douze à quinze joueurs). Avant chaque période, chaque équipe choisit en secret un défenseur adverse à cibler (et peut changer de cible après trois minutes si les rotations ou les fautes évoluent).",
+    "deroulement": [
+      {
+        "etape": "Réunion tactique de début de match",
+        "duree_min": 2,
+        "description": "Chaque équipe définit sa cible prioritaire, choisit comment la chasser (au large ou au poste bas) et rappelle la règle d'espacement."
+      },
+      {
+        "etape": "Première mi-temps dirigée",
+        "duree_min": 8,
+        "description": "Jeu complet tout-terrain récompensant la rapidité de déclenchement, l'espacement collectif et la passe sur aide."
+      },
+      {
+        "etape": "Ajustement de la cible et deuxième mi-temps",
+        "duree_min": 8,
+        "description": "Les équipes ajustent leur cible selon les fautes ou les changements défensifs de l'adversaire pour les huit dernières minutes."
+      },
+      {
+        "etape": "Bilan collectif de fin de match",
+        "duree_min": 2,
+        "description": "Analyse de l'efficacité de la chasse, des passes sur aide réussies et du maintien du rythme de l'équipe."
+      }
+    ],
+    "consignes_coach": [
+      "« En transition comme sur demi-terrain, repérez tout de suite qui défend sur notre cible et appelez l'écran vite ! »",
+      "« Dès que vous obtenez le duel favorable, attaquez dans les deux secondes ou l'aide va fermer ! »",
+      "« Si la défense envoie du secours pour sauver son joueur, passez vite au coin ouvert : vous avez déjà gagné l'action ! »",
+      "« Gardez une attaque vivante : jamais dix secondes à dribbler sur place ! »"
+    ],
+    "regles_et_score": "Score officiel (2 points intérieur, 3 points derrière l'arc, 1 point par lancer franc) PLUS bonus thématiques : +2 points à l'attaque pour tout panier marqué directement après un changement ciblé sur le joueur désigné (isolation rapide, poste bas ou slip sur refus) ou sur une passe décisive vers un tireur ouvert lorsque l'aide couvre ce joueur ; +1 point si l'équipe garde tous ses partenaires derrière l'arc hors duel lors du panier. Toute violation des vingt-quatre secondes ou tout tir forcé contre deux défenseurs après une chasse lente retire 1 point à l'équipe.",
+    "criteres_reussite": [
+      "Au moins quatre paniers du match naissent directement d'un switch ciblé ou d'une passe sur aide provoquée par ce switch.",
+      "Aucune violation des vingt-quatre secondes causée par une chasse trop lente.",
+      "Les quatre partenaires respectent systématiquement l'espacement aux coins lors des isolations ciblées."
+    ],
+    "erreurs_frequentes": [
+      "Tuer la fluidité de l'attaque en attendant trop longtemps un seul changement défensif.",
+      "Oublier de replier en défense après un panier manqué sur isolation."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Avec dix joueurs, prévois deux minutes de pause entre les deux périodes pour garder l'intensité.",
+      "plus_de_joueurs": "Avec douze à quinze joueurs, fais tourner les joueurs par paires toutes les deux minutes et charge les remplaçants de vérifier l'espacement et les bonus."
+    },
+    "variante_plus_facile": "Attribue une chasuble visible au joueur cible en première mi-temps pour faciliter la lecture rapide en plein match.",
+    "variante_plus_difficile": "Permets à la défense de pré-changer loin du ballon pour éviter le switch et oblige l'attaque à punir par des coupes.",
+    "progression": "Clôt le cycle avancé sur la manipulation collective en donnant à l'équipe des armes complètes de lecture pour la compétition."
+  }
+]
