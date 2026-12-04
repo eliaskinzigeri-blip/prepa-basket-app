@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "L'adversaire vient de marquer : tu veux que 5 attrape aussitôt la balle derrière la ligne de fond pour une remise rapide sous 5 secondes face à D1-D4. Il trouve 1 côté ballon pendant que 2 sprinte à droite et que 3 file dans son couloir gauche."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D1-D4 installent une pression tout-terrain et bloquent 1 à gauche, demande à 5 d'utiliser son droit FIBA de bouger derrière la ligne de fond pendant que 3 s'écarte. 2 exécute alors un démarquage en V vers la balle, loin du coin, pour recevoir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 attrape la remise et tu lui demandes de lancer aussitôt la transition par une passe vers l'avant sur 1 au centre, devant D1 et D4. Simultanément, 5 entre vite sur le terrain en suiveur dans l'axe pendant que 3 file large le long de la touche gauche."
+    },
+    {
+      "type": "role",
+      "texte": "Pendant que 1 pousse la balle dans l'axe et que 3 et 5 accompagnent devant D3 et D4, tu demandes à 2 de sprinter à fond dans son couloir droit pour dépasser D2. Il doit rester bien large près de la touche pour traverser en moins de 8 secondes."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : face à la pression tout-terrain, 2 reçoit la remise dos au jeu dans le coin droit pendant que 1 et 3 restent haut. D2 et D4 l'enferment aussitôt entre les deux lignes. Depuis le banc, interdis les coins pièges et oriente vers l'axe."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe sur remise rapide en FIBA : sortir la balle sous 5 secondes et bouger derrière la ligne si besoin. Exige un démarquage en V loin des coins, puis une transition immédiate par une passe vers l'avant pour franchir en moins de 8 secondes."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "remise rapide",
+      "situation": "Dès que l'adversaire marque et commence à célébrer, exige de ton pivot qu'il attrape la balle à la sortie du filet, sorte derrière la ligne et déclenche une remise rapide vers le meneur. Les ailiers doivent déjà sprinter dans leurs couloirs pour prendre l'avantage."
+    },
+    {
+      "mot": "pression tout-terrain",
+      "situation": "Quand l'adversaire installe une pression tout-terrain après un panier marqué et bloque ton meneur, envoie aussitôt un deuxième extérieur offrir une cible loin des coins. Après un démarquage net vers le ballon, il reçoit proprement pour aider l'équipe à franchir la ligne médiane sous les 8 secondes."
+    },
+    {
+      "mot": "transition",
+      "situation": "Après un panier encaissé, dès que le meneur reçoit la remise côté ballon et pousse au centre, toute l'équipe doit jouer la transition à fond. Demande aux ailiers de courir large le long des touches jusqu'aux coins pour punir une défense en retard par un tir en rythme."
+    },
+    {
+      "mot": "démarquage en V",
+      "situation": "Lorsque le pivot tient la balle derrière la ligne de fond face à une défense collante qui bloque le meneur, fais exécuter un démarquage en V au deuxième receveur. Un pas appuyé vers la raquette suivi d'un sprint vers la balle loin du coin piège assure la réception."
+    },
+    {
+      "mot": "passe vers l'avant",
+      "situation": "Si le pivot sort la balle en une seconde vers le meneur côté ballon pendant qu'un ailier a déjà sprinté jusqu'à la ligne médiane, interdis au meneur de dribbler sur place. Demande-lui de lever les yeux et d'envoyer une passe vers l'avant pour finir avant le repli."
+    },
+    {
+      "mot": "suiveur",
+      "situation": "Une fois la remise en jeu effectuée derrière la ligne de fond vers le meneur, le pivot ne doit pas rester en arrière à marcher. Donne-lui la consigne de sprinter dans l'axe central en suiveur pour recevoir lancé si la défense recule sur les deux ailes."
+    }
+  ]
+}

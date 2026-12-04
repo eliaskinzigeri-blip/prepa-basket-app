@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "En FIBA, cinq fautes éliminent un joueur et la cinquième faute d'équipe active la team foul penalty (deux lancers francs). Surveille D1, D2 et D3 face à 1, 2 et 3, et exige de D2 qu'il défende 2 proprement avec ses appuis."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 attaque en dribble depuis l'aile droite pendant que D1 et D3 contrôlent les ailes et l'axe. Exige de D2 qu'il arrive avant 2, pieds au sol et bras dans son cylinder principle : même si 2 le percute au buste, D2 tient sa place."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 s'approche du cercle pour tirer pendant que D1 et D3 ferment l'aide. Demande à D2 de planter ses deux pieds et de sauter en verticality, bras tendus vers le plafond, sans jamais rabaisser les mains sur le tireur pour éviter la faute."
+    },
+    {
+      "type": "role",
+      "texte": "Quand un joueur est en foul trouble ou l'équipe en team foul penalty, interdis à D1 et D2 toute faute loin du cercle. Sur le tir de 2 dans le coin droit, exige de D2 qu'il respecte sa zone d'atterrissage pour éviter trois lancers."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique en transition : D2 est dépassé par 2 et le retient par le bras sans jouer le ballon pendant que D1 court derrière. En FIBA, c'est une unsportsmanlike foul. Depuis le banc, crie de sprinter pour contester proprement sans agripper."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : chaque défenseur reste dans son cylinder principle, conteste en verticality et respecte la zone d'atterrissage du tireur. Gère depuis le banc le foul trouble et la team foul penalty en interdisant toute unsportsmanlike foul."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "cylinder principle",
+      "situation": "Un attaquant pénètre fort depuis l'aile droite vers ton défenseur déjà arrêté pieds au sol devant la raquette. Rappelle-lui de garder bras et mains à l'intérieur de son cylinder principle sans tendre les coudes pour absorber le choc légalement."
+    },
+    {
+      "mot": "verticality",
+      "situation": "L'ailier adverse pénètre dans la peinture et déclenche un tir près du cercle face à ton intérieur. Crie-lui de planter ses deux pieds et de sauter en verticality, bras droits vers le plafond, plutôt que de rabaisser les mains sur le tireur."
+    },
+    {
+      "mot": "foul trouble",
+      "situation": "Un de tes cadres commet déjà deux fautes dès le premier quart-temps en aidant trop tard sur l'aile gauche. Pour gérer ce foul trouble, demande-lui de défendre avec discipline sans mordre aux feintes ni risquer d'interception loin du cercle."
+    },
+    {
+      "mot": "team foul penalty",
+      "situation": "Ton équipe vient d'atteindre le seuil de la team foul penalty dans le quart-temps pendant que vous défendez loin du panier. Préviens tout le cinq depuis le banc de ne pas poser les mains sur la hanche du porteur, sous peine d'offrir deux lancers."
+    },
+    {
+      "mot": "unsportsmanlike foul",
+      "situation": "Ton équipe perd la balle en haut de la raquette et l'arrière adverse file seul en contre-attaque. Ordonne au défenseur qui revient de ne surtout pas le retenir pour couper la transition, car en FIBA c'est une unsportsmanlike foul."
+    },
+    {
+      "mot": "zone d'atterrissage",
+      "situation": "Ton défenseur sort vite sur l'aile droite pour contester un tir à trois points pendant que l'équipe protège le rebond. Exige qu'il freine avant le tireur sans avancer le pied dans sa zone d'atterrissage, protégeant ainsi sa cheville et votre compteur de fautes."
+    }
+  ]
+}

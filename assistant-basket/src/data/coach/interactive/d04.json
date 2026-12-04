@@ -1,0 +1,50 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 1 au sommet avec la balle face à D1, pendant que 3 et 4 occupent les ailes et 2 le coin droit devant D2, D3 et D4. Rappelle à ton équipe qu'une bonne shot selection repose sur la shot quality : un tir équilibré, dans la portée du tireur et loin des mains adverses."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Demande à 1 d'attaquer le coude droit en dribble pour attirer D2 et D3 vers la raquette, pendant que 4 fixe D4 à gauche. 1 trouve 3 ouvert sur l'aile droite, mais tu vois D3 sprinter pour fermer l'angle tandis que D2 reste bas dans la peinture."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D3 arrive juste devant 3 avec le bras levé : c'est un tir contesté que tu veux voir refusé. Alors que 1 et 4 maintiennent leurs défenseurs, 3 renonce à ce tir moyen et déclenche aussitôt une extra pass vers 2 seul dans le coin droit, profitant du retard de D2."
+    },
+    {
+      "type": "role",
+      "texte": "Lorsque 2 reçoit l'extra pass de 3 dans le coin droit pendant que D2 reste loin dans la peinture et que 1 et 4 écartent le jeu, tu lui demandes d'avoir ses pieds déjà orientés vers le cercle et de déclencher son catch-and-shoot en équilibre sans baisser la balle."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 2 force un tir contesté à deux points mi-distance avec D2 collé devant lui, alors que 3 est libre sur l'aile et 1 et 4 tiennent le haut. Même s'il rentre, la shot quality est mauvaise. Depuis le banc, sanctionne ce choix et réclame la ressortie."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour la shot selection de l'équipe : chaque tireur ouvert et équilibré, comme 2 au coin sur la passe de 3, prend son catch-and-shoot sans hésiter. En revanche, on refuse tout tir contesté pour créer un meilleur tir collectif grâce à une extra pass rapide."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "shot selection",
+      "situation": "Lorsqu'un attaquant reçoit la balle loin derrière l'arc avec un défenseur collé à lui et quinze secondes au chrono, exige une bonne shot selection : refuser ce tir forcé et repasser par le meneur au sommet. Quelques passes plus tard, l'équipe obtiendra un tir bien plus ouvert dans le coin."
+    },
+    {
+      "mot": "extra pass",
+      "situation": "Après une pénétration du meneur, si le premier receveur sur l'aile gauche voit un défenseur sprinter pour fermer son tir, demande-lui de ne pas forcer. Il doit enchaîner une extra pass immédiate vers l'ailier totalement seul dans le coin pour lui offrir un tir sans contestation."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "Quand le meneur fixe l'aide dans l'axe et envoie une passe tendue sur l'aile droite, le défenseur du shooteur reste parfois trop bas dans la raquette. Exige que ton joueur soit déjà fléchi avant la réception pour déclencher un catch-and-shoot fluide en équilibre avant toute contestation."
+    },
+    {
+      "mot": "tir contesté",
+      "situation": "Si un joueur reçoit le ballon à mi-distance sur l'aile gauche avec son vis-à-vis déjà collé, bras tendu, interdis-lui ce tir contesté à faible réussite. Demande-lui de conserver son dribble intact pour attaquer l'appui avant du défenseur et provoquer une aide."
+    },
+    {
+      "mot": "shot quality",
+      "situation": "Lorsqu'un shooteur hésite sur l'aile alors que son défenseur est à trois mètres et finit par tirer au moment du retour défensif, la shot quality reste mauvaise même si le tir rentre. Corrige-le dès l'action suivante pour qu'il tire immédiatement en équilibre tant que l'espace existe."
+    }
+  ]
+}

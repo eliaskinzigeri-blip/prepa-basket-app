@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "1 tient la balle au sommet face à D1 et 3 tient le coin gauche devant D3, mais D2 colle 2 sur l'aile droite en deny. Pour libérer la réception, tu demandes à 2 d'initier un off-ball movement par un V-cut : attirer d'abord D2 vers la raquette avant de sprinter dehors."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Première étape du V-cut : demande à 2 d'avancer de deux pas contrôlés vers le cœur de la raquette, pendant que 1 patiente au sommet et 3 fixe D3 au coin gauche. D2 suit 2 à l'intérieur, libérant ainsi tout l'espace derrière l'arc sur l'aile droite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 plante fermement son pied intérieur et ressort en sprint vers l'aile droite, mains prêtes en cible, tandis que 3 garde D3 à l'opposé. Comme D2 accuse un temps de retard, demande à 1 de servir 2 en triple menace derrière l'arc."
+    },
+    {
+      "type": "role",
+      "texte": "Si D2 anticipe le V-cut et monte en deny pour barrer la passe, tu interdis à 2 de forcer vers la touche. Demande à 2 de planter son appui haut et plonger en backdoor cut droit au cercle, et à 1 de le servir pendant que 3 écarte D3."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 2 reste planté sur l'aile droite à lever la main sans changer de rythme pendant que D2 ferme la ligne en deny, et 3 reste figé à gauche. 1 risque l'interception directe. Depuis le banc, exige un V-cut ou un backdoor immédiat."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour le jeu sans ballon : chaque ailier fixe son défenseur dedans puis accélère en V-cut. Si D2 ferme la ligne en deny, punis en backdoor cut, puis exige un clear out vers le côté faible comme 2 ici si la balle part vers 3."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "off-ball movement",
+      "situation": "Quand le meneur remonte la balle au sommet mais que tous les défenseurs collent les extérieurs sur les ailes, personne ne doit rester planté à lever les bras. Exige un off-ball movement actif : fixer le défenseur vers la raquette avant de ressortir recevoir proprement derrière l'arc."
+    },
+    {
+      "mot": "V-cut",
+      "situation": "Si un défenseur colle l'ailier droit pour couper la passe du meneur, demande-lui d'exécuter un V-cut : deux pas contrôlés vers le cœur de la raquette pour emmener le défenseur, puis un appui sec pour sprinter vers l'arc et recevoir en triple menace."
+    },
+    {
+      "mot": "deny",
+      "situation": "Lorsque le défenseur monte très haut en deny entre le meneur et l'ailier pour empêcher la sortie après un V-cut, ton joueur ne doit jamais lutter vers la touche. Donne-lui la consigne d'utiliser cette agressivité en plantant l'appui haut pour plonger dans le dos vers le panier."
+    },
+    {
+      "mot": "backdoor cut",
+      "situation": "Si le meneur au sommet regarde vers l'aile droite et que le défenseur barre complètement l'extérieur dos au panier, demande à l'ailier un backdoor cut sec vers l'arceau. Le meneur doit lire l'appel immédiatement et lui glisser une passe pour marquer."
+    },
+    {
+      "mot": "clear out",
+      "situation": "Après une coupe dans le dos jusqu'au cercle qui n'est pas servie à cause de l'aide intérieure, le coupeur ne doit jamais rester planté sous la planche. Exige un clear out immédiat vers le coin opposé afin de rétablir l'écartement de toute l'équipe."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Quand l'attaque joue sur l'aile gauche, les joueurs placés à l'opposé, côté faible, doivent exploiter le relâchement de leurs défenseurs qui regardent le ballon. Demande-leur un appel vif vers l'arc ou une coupe au cercle dès que la tête du défenseur tourne."
+    }
+  ]
+}

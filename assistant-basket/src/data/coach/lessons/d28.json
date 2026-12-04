@@ -1,0 +1,136 @@
+{
+  "id": "d28",
+  "level": "debutant",
+  "theme": "Règles et jeu",
+  "title": "Polyvalence extérieure : adapter les rôles entre meneur, arrière et ailier",
+  "resume": "Tu fais travailler à toute l'équipe l'adaptation fluide des joueurs extérieurs entre les postes 1, 2 et 3 selon les cinq alignés, sans jamais perdre l'écartement ni les priorités collectives.",
+  "objectif_equipe": "En 5c5 avec rotations libres ou annoncées, les joueurs extérieurs identifient en une seconde les partenaires présents sur le terrain pour occuper des zones distinctes (sommet, ailes, coins) et ajuster leurs priorités : organisation en 1, tir et relais en 2, coupes, rebond et côté aide en 3.",
+  "sections": [
+    {
+      "titre": "L'idée (vue d'ensemble)",
+      "texte": "Dans le basket moderne sans poste figé (positionless), tes joueurs extérieurs restent rarement enfermés dans une seule case pendant quarante minutes. Selon les remplacements, les fautes ou les rotations en plein jeu, un arrière peut devoir remonter la balle en meneur (n°1), tenir son rôle naturel d'arrière (n°2), ou glisser en ailier (n°3) côté faible. En tant que coach, tu ne veux pas de joueurs qui disent « ce n'est pas mon poste » ou qui se marchent sur les pieds au sommet. Tu enseignes à toute l'équipe une règle d'équilibre : les fondamentaux restent identiques, mais la zone occupée et la priorité changent selon les coéquipiers sur le parquet."
+    },
+    {
+      "titre": "Ce que tu mets en place",
+      "texte": "Mets en place des séquences de 5c5 à compositions variables où tu fais entrer des cinq atypiques : parfois deux meneurs et un arrière, parfois aucun meneur de métier avec trois ailiers. Demande aux trois extérieurs d'échanger leurs zones à chaque possession ou après un remplacement : dès que l'un prend le sommet en poste 1 (combo guard), les deux autres occupent immédiatement les ailes ou les coins libres. Travaille aussi l'aspect défensif du poste 3 (« 3-and-D ») : le joueur placé côté faible recule un pied dans la raquette pour parler tôt en aide, puis attaque le rebond dès le tir."
+    },
+    {
+      "titre": "Ce que tu observes depuis le banc",
+      "texte": "Regarde d'abord l'occupation de l'espace au moment des remises en jeu et des transitions : deux extérieurs se retrouvent-ils collés dans la même zone en haut de la raquette, ou l'un d'eux glisse-t-il tout de suite vers le coin côté faible ? Observe ensuite le changement de priorité selon la place occupée. Celui qui joue au sommet sécurise-t-il la balle et sert-il ses intérieurs avant de chercher son propre tir ? Celui qui glisse en poste 3 côté faible coupe-t-il au cercle et va-t-il aider au rebond ? En défense, vérifie que le joueur côté opposé au ballon parle fort et ferme l'aide intérieure."
+    },
+    {
+      "titre": "Comment l'expliquer aux joueurs",
+      "texte": "Donne à ton groupe une question réflexe à se poser à chaque entrée en jeu et à chaque transition : « Avec qui suis-je sur le terrain et quel espace est libre ? » Résume les trois postes extérieurs en trois verbes simples : « En 1 tu organises, en 2 tu étires et tu tires, en 3 tu coupes et tu vas au rebond. » Insiste sur la règle anti-embouteillage : deux extérieurs ne doivent jamais occuper la même zone, sinon un seul défenseur bloque deux attaquants. Explique enfin que savoir dépanner sur les postes 1, 2 et 3 rend chaque joueur indispensable et rend l'équipe beaucoup plus difficile à défendre."
+    }
+  ],
+  "vue_terrain": [
+    {
+      "temps": "1",
+      "attaque": "Cinq équilibré classique : 1 organise au sommet avec la balle, 2 tient l'aile droite, 3 l'aile gauche, 4 le coin gauche et 5 le bloc gauche.",
+      "defense": "D1 défend le ballon au sommet, D2 et D3 contrôlent les ailes, D4 et D5 ferment le côté faible et la raquette.",
+      "regard_du_coach": "Chaque joueur occupe une zone distincte ; 2 et 3 étirent le jeu pour laisser l'axe et les couloirs ouverts."
+    },
+    {
+      "temps": "2",
+      "attaque": "Rotation sans meneur pur : 1 coupe vers le coin droit et 2 remonte au sommet en combo guard (poste 1/2) pour mener le jeu pendant que 3 garde l'aile gauche, 4 le coin gauche et 5 le bloc gauche.",
+      "defense": "D1 suit 1 vers le coin, D2 reprend la balle au sommet, D3, D4 et D5 gardent leur triangle.",
+      "regard_du_coach": "2 change de priorité en devenant organisateur au sommet : il gère le tempo et sert 5 si celui-ci prend l'avantage près du cercle."
+    },
+    {
+      "temps": "3",
+      "attaque": "Cinq avec deux porteurs (1 et 3) : 3 attaque depuis l'aile gauche, 1 garde l'équilibre au sommet, 2 glisse en ailier (poste 3) côté faible dans le coin droit pendant que 4 est au coin gauche et 5 au bloc gauche.",
+      "defense": "D3 contient le dribble à gauche, D1 contrôle le sommet, D2 recule côté aide un pied dans la raquette, D4 et D5 surveillent le jeu intérieur.",
+      "regard_du_coach": "2 ne remonte pas étouffer 1 au sommet : il tient le coin côté faible prêt pour un catch-and-shoot ou une coupe au rebond."
+    },
+    {
+      "temps": "4",
+      "attaque": "Changement de côté en défense sur balle à l'aile gauche (3) : 2 côté faible s'est recentré ; si 3 passe vers le coin droit, les cinq défenseurs réagissent en bloc.",
+      "defense": "D3 conteste le tir ou la passe, D1 gêne le renversement au sommet, D2 assure le rôle d'aide côté faible dans la raquette puis sort sur son joueur ou verrouille le rebond.",
+      "regard_du_coach": "Chaque extérieur sait défendre aussi bien sur le ballon (poste 1/2) que comme pilier du côté aide et du rebond (poste 3)."
+    }
+  ],
+  "roles": {
+    "meneur": "Demande au 1 d'accepter de glisser sur l'aile ou dans le coin lorsqu'un arrière ou ailier remonte la balle en transition, afin de libérer le sommet et d'offrir une menace sans ballon.",
+    "arriere": "Demande au 2 de maîtriser les trois registres extérieurs : organiser sereinement au sommet en combo guard s'il n'y a pas de meneur, étirer et tirer en poste 2, ou couper côté faible et aider au rebond en poste 3.",
+    "ailier": "Demande au 3 d'apporter son activité sans ballon côté faible (coupes au cercle, rebond offensif et défensif, voix forte en aide), tout en étant capable de mener ponctuellement une attaque.",
+    "ailier_fort": "Demande au 4 de lire rapidement quel extérieur occupe le sommet ou les coins pour ajuster ses écrans et ses replacements dans les espaces restants.",
+    "pivot": "Demande au 5 de rester disponible dans la raquette quel que soit le porteur au sommet, et de récompenser les extérieurs qui coupent depuis le côté faible ou créent de bons angles de passe."
+  },
+  "points_observation": [
+    "À chaque entrée en jeu ou transition, les extérieurs occupent des zones distinctes (sommet, ailes, coins) sans jamais se coller.",
+    "Le joueur qui prend le sommet change de priorité : sécuriser le ballon, gérer le chrono et servir ses partenaires avant de tirer.",
+    "Le joueur qui glisse en poste 3 côté faible coupe au cercle, aide au rebond et parle en côté aide défensif.",
+    "Les fondamentaux (triple menace, démarquage en V, écran de retard) restent propres quel que soit le poste occupé.",
+    "Sur remise en jeu ou pression, l'arrière et l'ailier se relaient naturellement pour soulager le meneur.",
+    "En défense, le joueur côté faible prend bien position un pied dans la raquette et communique."
+  ],
+  "erreurs": [
+    {
+      "erreur": "Deux extérieurs restent collés en haut de la raquette au lieu de s'écarter vers une aile ou un coin libre.",
+      "cause": "Chacun garde son réflexe de meneur ou d'arrière habituel sans regarder où sont placés ses coéquipiers.",
+      "correction_coach": "Siffle dès que deux extérieurs sont à moins de trois mètres au sommet : la balle est perdue et les deux joueurs doivent montrer du doigt l'espace libre."
+    },
+    {
+      "erreur": "Un arrière qui remonte au poste 1 continue de forcer son tir en première intention sans organiser ni servir le pivot démarqué.",
+      "cause": "Il a changé de zone sur le terrain mais pas de priorité de jeu.",
+      "correction_coach": "Impose deux passes et une lecture vers l'intérieur ou l'aile avant que le porteur au sommet puisse attaquer son tir."
+    },
+    {
+      "erreur": "Un joueur qui glisse en poste 3 refuse d'aller au rebond ou reste passif dans le coin sans couper.",
+      "cause": "Il considère que le rebond et les coupes ne concernent que les intérieurs.",
+      "correction_coach": "Donne un point bonus collectif chaque fois que le poste 3 côté faible capte un rebond ou marque sur une coupe au cercle."
+    },
+    {
+      "erreur": "En défense côté faible, le joueur reste collé dans le coin opposé au lieu de rentrer un pied dans la raquette.",
+      "cause": "Il défend le poste 3 comme un simple marquage individuel collé, sans appliquer les règles d'aide.",
+      "correction_coach": "Place un plot dans la raquette : le défenseur côté faible doit poser un pied dessus tant que la balle est à l'opposé."
+    }
+  ],
+  "retenir": [
+    "Regarde toujours avec quels coéquipiers tu joues : en 1 tu organises, en 2 tu tires, en 3 tu fais le lien physique.",
+    "Deux extérieurs ne doivent jamais occuper la même zone sur le terrain.",
+    "Les fondamentaux restent les mêmes, seules ta zone et ta priorité s'adaptent.",
+    "La polyvalence sur les postes 1, 2 et 3 rend toute l'équipe plus imprévisible."
+  ],
+  "quiz": [
+    {
+      "question": "Après deux remplacements, tu alignes deux meneurs et un arrière sur le parquet, et tu vois l'arrière remonter lui aussi au sommet à côté des meneurs. Que lui corriges-tu ?",
+      "options": [
+        "Tu lui demandes de demander encore plus la balle en haut de la raquette",
+        "Tu lui demandes de glisser côté faible (aile ou coin opposé) en poste 3 pour préserver l'écartement, couper au cercle et aider au rebond",
+        "Tu demandes aux deux meneurs d'aller dans les deux coins en même temps",
+        "Tu lui dis de sortir du terrain puisqu'il n'y a plus de place"
+      ],
+      "bonne": 1,
+      "explication": "En présence de deux meneurs, le troisième extérieur doit libérer le sommet et glisser en ailier côté faible pour préserver l'espacement collectif et apporter coupes, rebond et tir ouvert."
+    },
+    {
+      "question": "Aucun meneur de métier n'est sur le terrain et ton arrière prend la balle au sommet en combo guard. Quelle priorité doit-il adopter en premier ?",
+      "options": [
+        "Prendre le premier tir possible à chaque montée de balle",
+        "Rester immobile dans un coin et laisser le pivot monter la balle",
+        "Sécuriser la remontée de balle, gérer le chronomètre et servir un partenaire démarqué (comme le pivot devant son défenseur)",
+        "Ne plus défendre pour économiser son énergie"
+      ],
+      "bonne": 2,
+      "explication": "Lorsqu'on occupe le poste 1, les fondamentaux restent identiques mais la priorité passe à l'organisation, à la sécurité du ballon et à la mise en valeur des coéquipiers."
+    },
+    {
+      "question": "Quand un joueur extérieur glisse en poste 3 (3-and-D) côté faible en défense, où doit-il se placer lorsque le ballon est sur l'aile opposée ?",
+      "options": [
+        "Collé à son attaquant dans le coin opposé sans regarder la raquette",
+        "Un pied dans la raquette côté aide, prêt à parler tôt et à fermer une pénétration ou à sortir sur une passe longue",
+        "À la ligne médiane pour préparer une contre-attaque",
+        "Juste derrière son propre pivot sous le panier"
+      ],
+      "bonne": 1,
+      "explication": "Côté faible en défense, le poste 3 recule en position d'aide dans la raquette pour protéger le panier, communiquer et réagir si le ballon est renversé."
+    }
+  ],
+  "indicateurs_match": [
+    "Nombre de possessions où deux joueurs extérieurs se retrouvent dans la même zone à moins de 3 mètres sans écran ni remise.",
+    "Fluidité de la remontée de balle et de l'organisation lorsque le meneur habituel est sur le banc ou pris en presse.",
+    "Nombre de rebonds, de coupes depuis le côté faible et d'aides défensives réalisés par le joueur occupant le poste 3."
+  ],
+  "duree_presentation_min": 10
+}

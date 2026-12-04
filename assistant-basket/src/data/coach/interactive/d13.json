@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Perte de balle : 1, 2, 3 et 4 partent en contre-attaque et ta transition defense doit démarrer instantanément. Tu demandes à D2, placé le plus haut, d'assurer la couverture arrière en reculant protéger l'axe au sommet, pendant que D4 sprinte vers la raquette et que D1 et D3 replient."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 remonte l'axe à toute vitesse devant 2, 3 et 4. Tu veux que D2, en safety, vienne se placer face à lui pour réaliser le stop the ball et l'orienter vers la touche droite, donnant ainsi le temps à D1, D3 et D4 de se replier."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D2 a ralenti 1 sur l'aile droite et D4 verrouille la raquette face à 2 au coin droit. Exige une communication forte de tes joueurs pour organiser les prises en charge : D1 coupe 4 au sommet et D3 sort contrôler 3 sur l'aile gauche."
+    },
+    {
+      "type": "role",
+      "texte": "Dans son duel sur 1, tu demandes à D2 de garder les appuis bas pour le pousser vers la touche sans tenter d'interception risquée. Ce travail de stop the ball offre à D4 dans la raquette et à D1 et D3 le temps de sécuriser 2, 3 et 4."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : battu dans son dos par 1 sans couverture de D4 derrière lui, D2 le retient par le bras ou le maillot pendant que D1 et D3 sprintent. En FIBA, c'est faute antisportive plus possession. Depuis le banc, interdis ces fautes et crie de sprinter devant."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour la transition defense de l'équipe : basculer sans râler, assurer la couverture arrière en safety, réussir le stop the ball sans faute antisportive, puis parler fort depuis la raquette comme D4 pour verrouiller les prises en charge."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "transition defense",
+      "situation": "Dès qu'un tir est manqué et que l'adversaire capte le rebond, aucun joueur ne doit soupirer ou rester figé. Exige que toute l'équipe enclenche sa transition defense immédiatement en sprintant vers son demi-terrain et en parlant fort pour forcer le jeu sur demi-terrain."
+    },
+    {
+      "mot": "safety",
+      "situation": "Lorsqu'un extérieur attaque le cercle sur l'aile droite, le joueur le plus haut sur le terrain doit assumer le rôle de safety dès le départ du tir. Donne-lui la consigne de reculer aussitôt au rebond adverse pour protéger l'axe devant la raquette."
+    },
+    {
+      "mot": "stop the ball",
+      "situation": "Quand le meneur adverse remonte la balle à toute vitesse au milieu du terrain après un rebond, le défenseur le plus proche a une priorité : le stop the ball. Demande-lui de reculer sur appuis bas sans tenter d'interception risquée, en poussant le porteur vers la touche."
+    },
+    {
+      "mot": "couverture arrière",
+      "situation": "Au moment où le pivot tire près du cercle, deux extérieurs doivent assurer la couverture arrière. En reculant aussitôt dans l'axe central au rebond adverse, ils coupent la passe longue vers le coureur avancé et guident le repli de leurs partenaires à la voix."
+    },
+    {
+      "mot": "faute antisportive",
+      "situation": "Si un attaquant adverse dépasse un de tes défenseurs dans le dos sans aucun coéquipier devant lui pour protéger le cercle, préviens tes joueurs de ne jamais le retenir par le bras ou le maillot. Ce geste entraîne une faute antisportive : il faut sprinter proprement pour contester."
+    },
+    {
+      "mot": "prises en charge",
+      "situation": "Face à un trois contre deux en contre-attaque, le premier repli freine le porteur vers la touche en criant « Ballon ! » pendant que les partenaires reviennent. Exige qu'ils annoncent vite les prises en charge à voix haute pour couper d'abord le coureur le plus proche du panier."
+    }
+  ]
+}

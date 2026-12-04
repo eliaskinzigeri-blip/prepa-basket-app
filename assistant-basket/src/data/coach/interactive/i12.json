@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Pour tout écran sans ballon, impose à tes joueurs cette méthode en trois temps. Sur le terrain, le 1 tient la balle en pointe gauche, le 5 descend du coude poser l'écran au bloc droit, et le 2 prépare sa sortie depuis le bas."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Étape 1, le setup : tu demandes au 2 de faire deux pas francs vers le cercle pour planter les pieds de D2. Étape 2, le rub : le 2 explose en frôlant l'épaule du 5 au contact sans laisser un centimètre entre eux."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Étape 3, la lecture des hanches de D2 par le 2 et le 1 : si D2 poursuit le 2 par-dessus dans le dos en trail, tu demandes au 2 d'enrouler serré autour du 5 en curl vers la raquette pour recevoir la passe du 1."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 d'enchaîner deux lectures supplémentaires après le rub : si les hanches de D2 plongent sous l'écran du 5, le 2 recule équilibré en fade à 3 points. Si D2 fait un overplay devant l'écran, le 2 coupe dans son dos."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 court droit vers l'écran du 5 à vitesse constante sans setup préalable, en laissant un mètre d'écart, permettant à D2 de rester collé sans toucher le bloc. Depuis le banc, exige la feinte lente suivie du rub serré."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur chaque écran sans ballon : un setup lent à l'opposé, un rub explosif épaule contre épaule avec le poseur, puis lecture immédiate du défenseur : curl sur trail, fade s'il passe dessous, et coupe arrière sur overplay."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "setup",
+      "situation": "Ton pivot descend poser un pin-down côté droit pour un tireur qui attend près du cercle. Demande au receveur de faire d'abord deux pas vers l'intérieur pour fixer les appuis de son défenseur avant d'exploser vers l'épaule du poseur."
+    },
+    {
+      "mot": "rub",
+      "situation": "Après avoir fixé son défenseur vers la raquette, ton shooteur remonte à l'aile gauche derrière l'écran du coéquipier. Exige qu'il frôle l'épaule du poseur au contact sans laisser de couloir où le défenseur pourrait se faufiler."
+    },
+    {
+      "mot": "overplay",
+      "situation": "Ton shooteur s'apprête à sortir d'un écran vers l'aile, mais son défenseur anticipe le système en passant devant le poseur bras tendu sur la ligne de passe. Donne-lui la consigne de refuser la sortie extérieure et de couper aussitôt dans son dos vers le panier."
+    },
+    {
+      "mot": "trail",
+      "situation": "En sortie d'écran sans ballon vers le sommet, le défenseur reste collé derrière l'épaule du receveur et le poursuit par-dessus le bloc pour contester le tir. Apprends à ton joueur à détecter cette poursuite dans le dos pour enrouler serré vers la raquette."
+    },
+    {
+      "mot": "curl",
+      "situation": "À l'instant où ton tireur arrive au niveau du poseur côté droit, le défenseur colle dans son dos pour chasser le tir à 3 points. Demande au receveur de planter son pied extérieur et de tourner court vers le milieu de la raquette."
+    },
+    {
+      "mot": "fade",
+      "situation": "Ton arrière arrive épaule contre épaule avec son poseur au poste bas pour sortir vers l'aile gauche, mais les hanches du défenseur plongent sous l'écran. Donne-lui la consigne de reculer en équilibre derrière la ligne à 3 points pour sanctionner l'espace laissé libre."
+    }
+  ]
+}

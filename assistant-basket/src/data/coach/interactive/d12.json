@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Ton équipe part en surnombre à trois contre deux face à D1 et D2 : 1 mène la course en middle runner au centre, pendant que 2 et 3 sprintent large le long des touches droite et gauche. Tu demandes à 5 de suivre en deuxième vague dans l'axe."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Demande à 1 de ne pas passer trop tôt : il attaque droit sur D1 pour fixer le défenseur devant lui, tandis que 2 et 3 tiennent les ailes et que 5 arrive derrière. Dès que D1 s'engage sur le porteur, 1 glisse une passe simple à 2 à droite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 reçoit sur l'aile droite mais D2 sprinte sur lui pour fermer le cercle pendant que D1 couvre l'axe. Tu veux que 2 refuse de forcer et envoie un renversement rapide vers 3 à gauche, au moment où 5 arrive lancé en trailer au sommet."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D1, D2 et D5 se sont repliés devant 3, mais tu ne veux pas que l'attaque s'arrête : 3 sert 5 au sommet, qui retrouve 2 à droite et pose aussitôt un écran en transition sur D2 pendant que 1 s'écarte, pour conserver tout le rythme."
+    },
+    {
+      "type": "role",
+      "texte": "De retour avec la balle à l'aile droite, tu demandes à 2 d'utiliser l'écran en transition de 5 pour attaquer une défense encore désorganisée, pendant que 1 et 3 fixent à gauche : si D2 sort, 2 sert 5 qui roule ; sinon il attaque le cercle."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : en surnombre, 1 passe à 2 dès la ligne médiane avant d'avoir su fixer le défenseur, alors que 3 et 5 attendent la suite. D1 glisse facilement sur 2 et le 3 contre 2 disparaît. Depuis le banc, exige d'attaquer D1 d'abord."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe en surnombre : le middle runner doit fixer le défenseur avant de passer. Les ailiers 2 et 3 courent large pour punir ou lancer le renversement, et le trailer 5 enchaîne sans pause par un écran en transition."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "surnombre",
+      "situation": "Lorsqu'un porteur remonte au centre et qu'un ailier sprinte à droite face à un seul défenseur replié, ce surnombre à deux contre un impose une règle claire. Demande au coureur de rester bien large près de la touche, mains prêtes pour punir dès que le défenseur s'engage."
+    },
+    {
+      "mot": "fixer le défenseur",
+      "situation": "En deux contre un dans l'axe, si le porteur passe dès la ligne médiane, le dernier défenseur glisse facilement sur le receveur. Exige que ton porteur attaque droit vers le panier pour fixer le défenseur, puis glisse la passe au moment exact où celui-ci sort sur lui."
+    },
+    {
+      "mot": "trailer",
+      "situation": "Si les deux défenseurs s'empilent dans la raquette pour fermer le cercle face à une contre-attaque sur l'aile droite, l'ailier doit repérer le pivot lancé en trailer juste derrière au sommet. Demande-lui de ressortir la balle vers ce suiveur pour garder le rythme sans stopper l'attaque."
+    },
+    {
+      "mot": "middle runner",
+      "situation": "Après un rebond défensif, le joueur qui reçoit la relance centrale devient le middle runner de la contre-attaque. Donne-lui la consigne de pousser la balle droit vers la ligne des lancers francs pendant que ses ailiers courent large, puis de servir l'aile libre dès la sortie du défenseur haut."
+    },
+    {
+      "mot": "renversement",
+      "situation": "En trois contre deux, si l'ailier servi à droite voit le défenseur bas courir vite pour fermer le double-pas, interdis-lui de forcer. Exige un renversement immédiat vers l'ailier opposé resté large à gauche, qui recevra seul face au panier grand ouvert."
+    },
+    {
+      "mot": "écran en transition",
+      "situation": "Quand la première vague ne donne pas de panier facile, ne laisse pas ton meneur arrêter le jeu pour annoncer un système. Fais poser aussitôt un écran en transition par le pivot arrivé lancé dans l'axe afin d'attaquer une défense encore mal placée."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe la mise en place : le 1 tient la balle en pointe gauche, le 3 écarte dans le coin gauche et le 2 attend près du bloc droit. Tu demandes au 4 de descendre depuis le coude droit poser un down screen sur D2 pour libérer le 2 sur ce pin-down."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Une fois le 4 ancré au poste bas, le 2 fait deux pas francs vers le cercle pour piéger D2 dedans, puis explose épaule contre épaule avec le 4 vers l'aile droite. Observe D2 qui le poursuit dans le dos en trail pendant que 1 et 3 maintiennent l'écartement."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Parce que D2 colle le 2 en trail pour bloquer le tir extérieur, tu demandes à ton 2 de planter son pied extérieur au niveau du 4 et d'enrouler serré en curl vers la raquette. Le 1 lit cette coupe et sert le 2 dans sa course."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 de lire les hanches de D2 : si D2 glisse sous l'écran du 4 pour fermer la raquette, le 2 évite le trafic et recule équilibré en fade vers l'aile droite, pendant que le 1 le sert pour un catch-and-shoot en rythme."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 sprinte droit vers l'écran du 4 sans piéger D2 vers le cercle et passe loin du poseur, laissant un couloir où D2 se faufile. Depuis le banc, impose la feinte vers la peinture puis le passage épaule contre épaule."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le pin-down : le receveur attire d'abord son défenseur vers la peinture, frôle l'épaule du poseur, puis lit ses hanches : curl serré vers le cercle s'il suit en trail, ou fade en catch-and-shoot s'il passe dessous."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "down screen",
+      "situation": "Ton meneur tient la balle en haut à gauche pendant que ton shooteur attend près du bloc opposé. Demande à l'ailier fort de descendre depuis le coude poser un écran sur le défenseur du shooteur pour lui ouvrir un tir propre à l'aile."
+    },
+    {
+      "mot": "pin-down",
+      "situation": "Le ballon est côté gauche et ton arrière patiente dans le coin droit pendant que le pivot descend bloquer son défenseur près de la raquette. Donne la consigne au receveur de faire deux pas vers le cercle avant d'exploser sur l'épaule du poseur vers l'arc."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "Ton shooteur remonte d'un écran descendant avec son défenseur bloqué derrière le poseur, et le porteur lui adresse la passe dans la poche de tir. Exige qu'il arrive genoux fléchis et mains en cible pour déclencher son tir sans poser le ballon au sol."
+    },
+    {
+      "mot": "trail",
+      "situation": "En sortie de pin-down vers l'aile, le défenseur colle juste derrière les talons du shooteur pour contourner l'écran par-dessus et contester le tir extérieur. Apprends à ton joueur à sentir cette poursuite dans le dos comme le signal immédiat pour enrouler vers le cercle."
+    },
+    {
+      "mot": "curl",
+      "situation": "Sur un écran descendant côté gauche, le défenseur suit le shooteur épaule dans le dos pour l'empêcher de tirer derrière l'arc. Demande au receveur de planter son pied extérieur au niveau du poseur et de tourner serré vers la ligne des lancers francs."
+    },
+    {
+      "mot": "fade",
+      "situation": "Ton tireur remonte d'un pin-down côté droit mais le défenseur coupe court en passant sous le poseur pour fermer l'accès à la raquette. Donne-lui la consigne de reculer en équilibre vers l'aile ou le coin derrière les 3 points pour sanctionner l'espace libre."
+    }
+  ]
+}

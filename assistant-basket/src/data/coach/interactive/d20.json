@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "1 déclenche un tir depuis le sommet face à D1 pendant que 5 et 3 font un crash the glass contre D5 et D3. Dès le cri « Tir ! », exige de tous tes défenseurs, y compris D2 sur l'aile droite, qu'ils trouvent leur joueur avant de regarder le ballon."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Sur l'ensemble du terrain, D5 verrouille 5 près du cercle et D3 contrôle 3 à gauche pendant que D1 contient le tireur. Sur l'aile droite, D2 doit localiser d'abord 2, établir un contact propre puis pivoter dos à lui en box-out."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Pendant que D5, D3 et D1 verrouillent l'axe et la gauche, 2 tente de contourner l'écran de retard de D2 vers la raquette. Exige que D2 garde une base large, hanches basses, et suive son déplacement pour anticiper les rebonds longs."
+    },
+    {
+      "type": "role",
+      "texte": "Quand 1 tire à trois points de l'aile gauche face à D1, 2 fonce pour tenter une claquette. Demande à D2 de verrouiller son box-out, puis de se détacher vite pour sauter attraper le ballon à deux mains au point haut."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique de ta défense : tes joueurs courent sous le cercle dès le tir de 1 en fixant le ballon, et 2 se glisse dans le dos de D2 pour marquer une claquette. Du banc, crie « Joueur puis balle ! » avant chaque rebond."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour les cinq défenseurs : chacun trouve son attaquant avant le ballon, établit un contact propre puis pivote en box-out. Exige d'anticiper les rebonds longs sur tir extérieur et d'arracher le ballon à deux mains au point haut."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "box-out",
+      "situation": "Le meneur adverse tire en haut de la raquette pendant que ses ailiers attaquent le cercle. Au cri « Tir ! », demande à chaque défenseur de localiser d'abord son joueur, d'établir un contact propre et de pivoter dos à lui en box-out pour verrouiller le rebond."
+    },
+    {
+      "mot": "crash the glass",
+      "situation": "L'équipe adverse envoie deux grands intérieurs et son ailier côté faible faire un crash the glass agressif sur chaque tir. Rappelle à tes extérieurs dans les coins de bloquer solidement leur vis-à-vis en périphérie plutôt que de plonger les yeux vers le cercle."
+    },
+    {
+      "mot": "outlet pass",
+      "situation": "Ton pivot capte le rebond défensif à deux mains et protège la balle sous le menton pendant que l'attaque se replie. Ordonne à tes extérieurs de s'écarter vite vers la touche pour recevoir une outlet pass nette et lancer la contre-attaque."
+    },
+    {
+      "mot": "claquette",
+      "situation": "Un tir extérieur part de l'aile droite et l'ailier opposé commence à sprinter depuis l'aile gauche. Préviens son défenseur de ne pas regarder voler le ballon sans contact, sinon l'attaquant se glisse dans son dos pour une claquette facile."
+    },
+    {
+      "mot": "rebonds longs",
+      "situation": "L'ailier adverse déclenche à trois points depuis le coin gauche pendant que ta défense verrouille la raquette. Exige que tes défenseurs sur les ailes ne se fassent pas aspirer sous le cercle, car ces tirs génèrent des rebonds longs à capter en périphérie."
+    },
+    {
+      "mot": "point haut",
+      "situation": "Tes défenseurs ont posé leurs écrans de retard après un tir lointain qui rebondit haut vers les lancers francs. Crie à ton joueur le mieux placé de ne pas attendre immobile que la balle retombe, mais d'aller l'arracher à deux mains au point haut."
+    }
+  ]
+}

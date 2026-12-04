@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 1 qui pénètre dans l'axe face à D1 pendant que D3 contrôle l'aile gauche et va renverser vers 2 côté faible. Explique à D2 que son close-out démarre dès la passe en l'air pour arriver à temps contester 2 sans se faire déborder."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que le ballon arrive sur 2 à l'aile droite, D1 et D3 se replacent vers l'aide tandis que D2 sort fort. Demande à D2 de couvrir les deux premiers tiers de la distance à plein sprint pour réduire l'écart avant que 2 n'arme son tir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Pendant que D1 et D3 sécurisent la raquette, exige de D2 un chop your feet rapide sur les derniers pas pour baisser ses hanches et casser son élan. Il doit arriver parfaitement en équilibre devant 2, avec une high hand levée devant ses yeux."
+    },
+    {
+      "type": "role",
+      "texte": "Face au shooteur 2 dans le coin droit, alors que D1 ferme l'aile opposée, demande à D2 de sortir plus serré main haute pour lui enlever le trois points. Ordonne-lui de garder les pieds au sol sans jamais envahir sa landing space."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique de ton défenseur : il sprinte jambes tendues ou saute sur la feinte de tir de 2, part en fly-by hors contrôle et ouvre un boulevard au cercle pendant que l'aide est loin. Du banc, crie de freiner bas et de rester au sol."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour toute l'équipe : chaque défenseur démarre son close-out dès la passe en l'air, freine bas en chop your feet et lève une high hand. Insiste sur l'ancrage au sol pour ne jamais envahir la landing space du tireur."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "close-out",
+      "situation": "Le porteur adverse pénètre et renverse le ballon vers le coin gauche pendant que ta défense coulisse. Demande au défenseur côté faible de lancer son close-out dès la passe en l'air : sprint fort sur les deux tiers, puis freinage bas main haute pour contenir tir et dribble."
+    },
+    {
+      "mot": "chop your feet",
+      "situation": "Ton défenseur sprinte depuis la raquette vers l'arrière adverse qui reçoit la balle sur l'aile droite. Rappelle-lui de baisser les hanches et d'exécuter un chop your feet rapide à deux mètres du porteur pour casser son élan et tenir le premier dribble."
+    },
+    {
+      "mot": "high hand",
+      "situation": "Ton défenseur sort sur un fort tireur à trois points dans le coin droit alors que les aides couvrent l'axe. Ordonne-lui de tendre une high hand devant le visage du shooteur sans décoller du sol pour gêner sa visée sans mordre à la feinte."
+    },
+    {
+      "mot": "landing space",
+      "situation": "Un ailier adverse arme déjà son tir à trois points sur l'aile gauche quand ton défenseur arrive légèrement en retard. Exige de lui qu'il lève le bras en stoppant ses appuis avant la landing space du tireur pour éviter trois lancers francs cadeaux."
+    },
+    {
+      "mot": "fly-by",
+      "situation": "Dans le coin droit, le shooteur lève à peine le ballon pour feinter le tir pendant que ton défenseur sort fort. Préviens ton joueur de ne surtout pas sauter : sinon il part en fly-by hors contrôle et ouvre un accès direct au cercle."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Le meneur adverse pénètre à gauche pendant que ton défenseur côté faible protège la peinture. Dès qu'une longue passe part à l'opposé vers le coin droit, ce défenseur côté faible doit exploser en sprint immédiatement pour couvrir la distance avant le tir."
+    }
+  ]
+}

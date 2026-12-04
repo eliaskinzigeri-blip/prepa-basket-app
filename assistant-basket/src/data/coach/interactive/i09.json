@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe cette séquence Flex : le 1 tient la balle à l'aile gauche, le 4 patiente au coude gauche et le 5 attend au bloc droit. Tu demandes au 2 de traverser la peinture à l'horizontale depuis le bloc gauche pour poser un cross screen sur D5."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 ancre ses appuis à l'arrêt sur la hanche de D5. Le 5 rase alors l'épaule du 2 à travers la peinture pour s'installer au bloc gauche en post seal face au 1, tandis que le 4 descend depuis le coude préparer l'écran sur D2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 5 verrouille D5 en post seal face au 1 à l'aile gauche. Interdis au 2 de rester dans la peinture : il enchaîne aussitôt sur l'écran descendant du 4 pour remonter à l'aile droite en screen-the-screener, ouvrant ainsi deux options de passe."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 de récolter le fruit du screen-the-screener : pendant que D2 regarde le post seal du 5 servi par l'écran du 4, le 2 remonte libre à l'aile droite pour rétablir le spacing et punir sur la passe du 1."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 reste immobile dans la peinture après son cross screen pour regarder le 5, détruisant le spacing et laissant D2 aider sur la passe intérieure. Depuis le banc, exige que le poseur enchaîne aussitôt sa sortie sur l'écran du 4."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le système Flex : le poseur ancre un cross screen immobile, le coupeur verrouille son post seal, puis le poseur évacue vite la peinture par le screen-the-screener afin de rétablir le spacing à 3 points."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "cross screen",
+      "situation": "Le meneur tient la balle à l'aile gauche tandis que le pivot attend au poste bas opposé. Envoie un joueur traverser la raquette à l'horizontale pour bloquer le défenseur du pivot et permettre à ce dernier de gagner la position près du cercle."
+    },
+    {
+      "mot": "screen-the-screener",
+      "situation": "Ton arrière vient de traverser la peinture pour poser un cross screen au poste bas pour le pivot. Demande aussitôt à l'ailier fort de descendre bloquer le défenseur du poseur afin que celui-ci sorte libre à l'aile opposée pour tirer."
+    },
+    {
+      "mot": "spacing",
+      "situation": "Après un écran horizontal dans la raquette, la passe intérieure ne s'est pas faite et le poseur reste planté près du pivot. Exige qu'il évacue immédiatement la zone vers l'arc à 3 points pour garder de grands espaces libres et empêcher l'aide."
+    },
+    {
+      "mot": "post seal",
+      "situation": "Ton pivot utilise le cross screen pour traverser la raquette vers l'aile où se trouve le ballon. Demande-lui de planter deux pieds larges, de bloquer le défenseur retardataire sur ses hanches et de tendre la main côté ballon pour recevoir."
+    },
+    {
+      "mot": "Flex",
+      "situation": "Ton équipe joue une attaque en continuité après une passe à l'aile : un joueur coupe au coin, puis pose un cross screen au poste bas avant de remonter sur un écran descendant. Demande d'enchaîner ce cycle des deux côtés sans figer la balle."
+    },
+    {
+      "mot": "peinture",
+      "situation": "Après avoir posé un écran près du poste bas, ton joueur voit que le pivot et son défenseur occupent déjà tout le centre sous le panier. Donne-lui la consigne stricte de ne jamais s'arrêter dans cette zone rectangulaire et de ressortir vers l'arc."
+    }
+  ]
+}

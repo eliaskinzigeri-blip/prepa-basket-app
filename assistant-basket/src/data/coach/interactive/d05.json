@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le principe du pass and cut sur l'ensemble du terrain : dès que 1 passe à 2 sur l'aile droite, 1 ne reste pas figé au sommet pendant que 3 et 4 maintiennent D3 et D4 à gauche. Tu lui demandes d'attaquer aussitôt le panier pour punir D1 qui regarde le ballon."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D1 a tourné la tête vers la réception de 2 sur l'aile droite, alors que 3 et 4 restent écartés à gauche devant D3 et D4. Demande à 1 de placer un face cut sec devant D1 en ligne droite vers le cercle, et à 2 de le servir dans la course."
+    },
+    {
+      "type": "mecanique",
+      "texte": "L'aide intérieure a fermé la passe sur 1, qui ressort vite dans le coin droit devant D1. En même temps, 3 assure le fill au sommet et 4 remonte sur l'aile gauche face à D3 et D4. Tu veux que 2 donne vite à 3 pour lancer le renversement."
+    },
+    {
+      "type": "role",
+      "texte": "Dès que 2 passe à 3 au sommet pendant que 1 et 4 écartent D1 et D4, c'est à 2 d'enchaîner son pass and cut. Comme D2 saute sur sa trajectoire pour couper la ligne, tu demandes à 2 de planter son appui et plonger en backdoor, et à 3 de le servir."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : après sa passe vers 3 au sommet, 2 effectue un banana cut mou et arrondi au lieu d'attaquer droit le cercle, pendant que 1 et 4 restent écartés. D2 contrôle facilement sans aide. Depuis le banc, corrige l'angle et exige une coupe franche en ligne droite."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe : après chaque passe, le passeur attaque fort le cercle en face cut ou en backdoor selon son défenseur. S'il n'est pas servi, il ressort vite vers le coin pour ouvrir un renversement pendant que les partenaires, comme 3 et 4 ici, assurent le fill."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pass and cut",
+      "situation": "Lorsqu'un porteur passe du sommet vers l'aile droite et que son défenseur tourne la tête pour suivre le ballon, il doit appliquer le pass and cut en sprintant tout droit vers le cercle. Demande à l'ailier de lui glisser aussitôt une passe à terre pour un double-pas facile."
+    },
+    {
+      "mot": "face cut",
+      "situation": "Après une passe du haut de la raquette vers l'aile gauche, si le défenseur du passeur relâche son attention une demi-seconde en regardant la balle, exige un face cut immédiat devant lui en ligne droite vers l'arceau. Le receveur doit alors le servir directement dans sa course."
+    },
+    {
+      "mot": "backdoor",
+      "situation": "Quand un joueur passe au sommet et que son défenseur anticipe en sautant dans la ligne de passe pour lui barrer le retour sur l'aile, demande-lui de planter son appui et de couper en backdoor derrière lui vers le panier. Le porteur au sommet doit lire ce geste et envoyer une passe lobée."
+    },
+    {
+      "mot": "banana cut",
+      "situation": "Lorsqu'un ailier passe au sommet puis part couper en demi-cercle au lieu d'attaquer droit au cercle, ce banana cut trop large laisse son défenseur facilement entre lui et la balle sans provoquer d'aide. Arrête l'action ou corrige depuis le banc pour qu'il tranche vers l'arceau."
+    },
+    {
+      "mot": "fill",
+      "situation": "Quand le meneur passe à droite, coupe au panier sans être servi puis ressort à l'opposé, le sommet reste vide. Donne la consigne à l'ailier gauche de monter faire un fill au sommet pendant que le joueur du coin gauche remonte à l'aile pour garder l'équilibre collectif."
+    },
+    {
+      "mot": "renversement",
+      "situation": "Après une passe et une coupe non servie côté droit, le coupeur doit ressortir vite côté opposé pendant que l'aile droite repasse par le sommet. Demande aux joueurs d'enchaîner aussitôt ce renversement vers le côté faible pour trouver un tireur seul face à une défense en retard."
+    }
+  ]
+}

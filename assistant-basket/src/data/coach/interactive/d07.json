@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "1 renverse la balle du sommet vers 2 sur l'aile droite, tandis que 3 tient le coin gauche devant D3. D2 quitte la raquette et sprinte en close-out sur 2 : demande à ton ailier d'observer la distance et le top foot de D2 en une demi-seconde avant de bouger."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Première lecture : D2 s'arrête trop court vers la raquette et laisse de l'espace à 2 derrière l'arc, alors que 1 et 3 fixent D1 et D3. Tu veux que 2 garde son dribble intact, fléchisse les jambes et sanctionne aussitôt par un catch-and-shoot fluide en équilibre."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Deuxième lecture : D2 arrive lancé en sprint sur 2 pour fermer son tir, parfois jusqu'au fly-by, pendant que 1 et 3 écartent D1 et D3. Demande à 2 de lire son top foot avancé et d'attaquer en ligne droite de ce côté pour le déborder vers la raquette."
+    },
+    {
+      "type": "role",
+      "texte": "Un jab step ou une feinte de tir de 2 envoie D2 en fly-by, libérant l'accès au cercle. Tu demandes à 2 de garder la tête haute dans sa pénétration, et à 3 de rester bien large au coin gauche pour faire hésiter D3, pendant que 1 tient D1."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 2 décide avant la passe de dribbler ou hésite une seconde sur l'aile pendant que 1 et 3 observent. D2 reprend ses appuis et 2 dribble droit dans son buste au lieu d'attaquer son top foot. Depuis le banc, exige une décision instantanée."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour tout l'effectif sur close-out : si le défenseur reste loin ou court comme D2 ici, catch-and-shoot immédiat. S'il sort proche, en overplay ou en fly-by, attaque directe de son top foot avant qu'il ne retrouve son équilibre, avec 1 et 3 bien écartés."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "close-out",
+      "situation": "Quand le meneur fixe la défense dans la raquette et renverse sur l'aile gauche, le défenseur opposé sprinte souvent en close-out pour fermer le tir à trois points. S'il arrive très vite et hors de contrôle, demande à ton ailier une feinte de tir rapide pour le déborder."
+    },
+    {
+      "mot": "top foot",
+      "situation": "Lorsqu'un attaquant reçoit dans le coin droit face à un défenseur dont le pied gauche est nettement avancé devant le droit, ce pied est son top foot. Donne comme consigne à ton joueur de démarrer en ligne droite du côté de ce pied avancé pour le prendre de vitesse."
+    },
+    {
+      "mot": "fly-by",
+      "situation": "Quand un shooteur reçoit sur l'aile droite et voit son défenseur arriver lancé à toute allure bras levés, fais-lui exécuter une courte feinte de tir sans décoller les pieds. Le défenseur mord et passe en fly-by, laissant au joueur un tir ouvert en rythme."
+    },
+    {
+      "mot": "overplay",
+      "situation": "Si un défenseur place tout son corps sur l'aile droite pour interdire le retour vers le haut de la raquette, cet overplay ferme l'axe central mais ouvre la touche. Apprends à ton attaquant à punir cet excès en attaquant aussitôt vers la ligne de fond."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "Quand le ballon circule du sommet vers l'aile puis le coin gauche et que le défenseur s'arrête trop court dans la peinture, exige de ton tireur qu'il prépare ses appuis avant la passe pour déclencher un catch-and-shoot propre avant le retour défensif."
+    },
+    {
+      "mot": "jab step",
+      "situation": "Sur l'aile gauche en triple menace face à un défenseur collé à une longueur de bras, demande au porteur un jab step rapide vers son pied avancé. Dès que le défenseur recule par crainte du dribble, ce mètre gagné suffit pour armer un tir en équilibre."
+    }
+  ]
+}

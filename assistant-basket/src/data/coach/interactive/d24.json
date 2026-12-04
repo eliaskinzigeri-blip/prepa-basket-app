@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "En FIBA, quatre chronos commandent ton attaque face à D1, D2, D3 et D5 : 24 secondes à la shot clock, 14 après rebond offensif, 8 pour passer en zone avant et 5 sur remise ou sous pression. Apprends à tes joueurs à gérer chaque limite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 1 est pressé par D1 dans le backcourt près de la ligne médiane, 3 et 5 préparent le jeu devant pendant que D3 et D5 surveillent. Demande à 2 de venir offrir une solution dans le frontcourt avant la fin des 8 secondes pour valider l'entrée."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 pousse ensuite la balle vers l'aile droite devant D2, pendant que 1 et 3 écartent le jeu et que 5 bataille contre D5 au rebond offensif. Rappelle à l'équipe que dès qu'un tir touche l'anneau, la shot clock repart à 14 secondes, jamais à 24."
+    },
+    {
+      "type": "role",
+      "texte": "Quand D2 colle 2 closely guarded à moins d'un mètre sur l'aile droite, 2 dispose de 5 secondes, comme sur un throw-in. Demande à 1 et 3 d'offrir des solutions de passe pendant que 2 lâche la balle avant de bouger son pivot foot."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique sous pression de D2 : le porteur 2 précipite son départ et décolle son pivot foot avant de lâcher la balle, entraînant un coup de sifflet pour traveling et une perte de balle. Depuis le banc, crie de poser la balle au sol d'abord."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : surveille la shot clock à 24 s et à 14 s après rebond offensif. Fais passer le frontcourt en moins de 8 s, exige d'agir sous 5 s quand un joueur est closely guarded et garde toujours le pivot foot ancré."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "shot clock",
+      "situation": "Ton équipe fait tourner le ballon autour de l'arc pendant qu'il ne reste que quatre secondes à la shot clock. Depuis le banc, annonce le décompte à voix haute pour que ton ailier prenne un tir équilibré avant la sirène."
+    },
+    {
+      "mot": "backcourt",
+      "situation": "Après une remise en jeu près de votre raquette, l'adversaire déclenche une presse tout-terrain dans votre backcourt. Demande à ton meneur d'avancer vite avec des appuis sûrs et aux coéquipiers d'ouvrir des angles pour franchir la ligne médiane avant huit secondes."
+    },
+    {
+      "mot": "frontcourt",
+      "situation": "Ton meneur est piégé près de la ligne médiane alors que le décompte des huit secondes approche de sa fin. Ordonne à un extérieur déjà installé dans le frontcourt de venir en appel net pour valider le passage de la balle en zone avant."
+    },
+    {
+      "mot": "closely guarded",
+      "situation": "Sur l'aile gauche, ton ailier arrête son dribble et se retrouve closely guarded à moins d'un mètre par un défenseur actif. Crie-lui de rester bas sur ses appuis pour protéger la balle et trouver une passe avant les cinq secondes, pendant que ses partenaires se démarquent."
+    },
+    {
+      "mot": "throw-in",
+      "situation": "Ton pivot tient la balle en touche côté droit pour le throw-in pendant que l'arbitre compte déjà trois secondes. Demande à l'extérieur le plus proche de réaliser un démarquage en V net pour offrir une cible sûre avant la violation."
+    },
+    {
+      "mot": "pivot foot",
+      "situation": "Ton arrière reçoit sur l'aile droite en arrêt alterné, pied gauche fixé comme pivot foot, face à un défenseur agressif. Rappelle-lui de lâcher d'abord le ballon au dribble avant de lever son pied d'appui s'il attaque la raquette."
+    },
+    {
+      "mot": "traveling",
+      "situation": "Dans le coin droit en triple menace, ton joueur voit une brèche vers la ligne de fond mais lève son pied de pivot trop tôt. Corrige immédiatement ce traveling en exigeant que le ballon touche le sol avant le départ du pied."
+    }
+  ]
+}

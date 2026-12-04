@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe ce départ Floppy : le 1 tient la balle au sommet face à D1 et le 2 part de sous le cercle. À droite, tu demandes au 5 et au 4 de former un double écran décalé, un stagger bien espacé pour libérer le 2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Tu demandes au 2 de feinter un pas à gauche pour piéger D2, puis de contourner le 5 et foncer vers le 4. L'espace entre tes deux poseurs oblige D2 à franchir deux obstacles d'affilée sans souffler, tandis que le 1 patiente au sommet."
+    },
+    {
+      "type": "mecanique",
+      "texte": "En arrivant sur le 4, D2 glisse sous les deux blocs pour fermer la raquette pendant que D4 et D5 contrôlent leurs joueurs. Tu demandes au 2 de poursuivre en straight cut droit derrière l'arc à l'aile droite pour recevoir la passe du 1 et tirer."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si D2 s'accroche au contraire sur les talons du 2 par-dessus le 5 puis le 4, le 2 change de sortie sur le second écran : il tourne court en curl autour du 4 vers la raquette, où le 1 le sert dans sa course."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 de lire chaque obstacle du stagger : si D2 anticipe très haut dès le 5 pour couper la sortie, le 2 coupe back-door sous l'anneau pour la passe du 1. Si D2 et D4 changent sur le 4, le 2 s'écarte en flare."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 5 et le 4 se collent l'un contre l'autre au lieu de garder leur écart, ne formant qu'un seul mur que D2 contourne en une foulée. Depuis le banc, exige deux à trois mètres d'espace entre les deux poseurs du stagger."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le stagger : garder les deux poseurs bien espacés, imposer au shooteur de lire d'abord le premier écran puis le second, et choisir entre straight cut, curl serré, back-door ou flare selon les appuis du défenseur."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "stagger",
+      "situation": "Ton shooteur est collé dans le coin droit par son défenseur pendant que le ballon reste au sommet. Place deux poseurs espacés sur sa trajectoire vers l'aile pour fatiguer le poursuivant sur deux contacts successifs et ouvrir le tir."
+    },
+    {
+      "mot": "straight cut",
+      "situation": "Ton shooteur contourne le premier poseur du double écran décalé puis voit son défenseur couper court sous le second bloc pour fermer la raquette. Demande-lui de poursuivre sa course en ligne droite derrière la ligne à 3 points pour recevoir et sanctionner."
+    },
+    {
+      "mot": "Floppy",
+      "situation": "Le meneur tient la balle au sommet et ton shooteur démarre sous l'anneau entre un écran simple d'un côté et un double écran décalé de l'autre. Donne-lui la consigne de fixer son défenseur au milieu avant de choisir le côté à attaquer."
+    },
+    {
+      "mot": "flare",
+      "situation": "Pendant que ton shooteur attaque un double écran décalé, les défenseurs changent dès le premier contact et le second poseur se retrouve face au poursuivant. Demande au receveur de s'écarter latéralement loin du ballon vers l'aile pour un tir à 3 points ouvert."
+    },
+    {
+      "mot": "curl",
+      "situation": "Sur un double écran décalé, le défenseur s'accroche sur les talons du shooteur par-dessus les deux poseurs pour bloquer le tir à 3 points. Demande à ton joueur de tourner court autour de l'épaule du second poseur vers la raquette."
+    },
+    {
+      "mot": "back-door",
+      "situation": "Ton shooteur amorce sa sortie vers le double écran depuis le poste bas, mais son défenseur saute très haut pour couper la trajectoire extérieure avant le premier poseur. Exige qu'il plante son appui et file directement sous le panier dans son dos."
+    }
+  ]
+}

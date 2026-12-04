@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe la séquence de drive and kick : 1 attaque fort dans l'axe depuis le sommet pour battre D1, pendant que 2, 3 et 4 tiennent les ailes et le coin gauche devant D2, D3 et D4. Tu veux que 1 force la help defense à sortir pour libérer un extérieur."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 pénètre au cœur de la raquette et attire D2 en help defense, tandis que 3 remonte au sommet. Pour ouvrir l'angle de passe, demande à 2 d'exécuter un drift de l'aile vers le coin droit pendant que 4 réalise un lift du coin vers l'aile gauche."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 déclenche un kick-out propre vers 2 dans le coin droit, puis se replace sur l'aile droite pendant que 3 et 4 gardent D3 et D4. Comme D2 sprinte fort pour contester le tir, tu demandes à 2 de lire vite et d'enchaîner une extra pass vers 1."
+    },
+    {
+      "type": "role",
+      "texte": "1 réattaque la peinture depuis l'aile et D2 revient aider, pendant que 3 et 4 maintiennent l'écartement en haut et à gauche. Tu demandes à 2 au coin droit de rester patient et bien large derrière l'arc pour armer son tir dès que 1 fixe D2."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : quand 1 pénètre dans la raquette pendant que 3 et 4 tiennent le large, 2 coupe dans son couloir vers le cercle. Il amène D2 directement sur 1 et ferme toute passe de kick-out. Depuis le banc, fige 2 au coin derrière l'arc."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe sur drive and kick : le porteur fixe la help defense avant de lâcher un kick-out vers l'arc. Sans ballon, chacun élargit par un drift ou un lift, comme 2 au coin ici, pour punir toute rotation défensive par une extra pass."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "drive and kick",
+      "situation": "Lorsqu'un ailier déborde son vis-à-vis sur l'aile droite et attaque la raquette, le défenseur du coin vient souvent fermer l'accès au cercle. Rappelle-lui d'appliquer le drive and kick en ressortant vite le ballon dans le coin au tireur démarqué à trois points."
+    },
+    {
+      "mot": "kick-out",
+      "situation": "Quand le meneur pénètre dans l'axe depuis le sommet et attire deux défenseurs autour des lancers francs, l'ailier opposé doit garder les mains prêtes derrière l'arc. Demande au meneur un kick-out précis à hauteur de poitrine pour que le shooteur déclenche sans hésiter."
+    },
+    {
+      "mot": "help defense",
+      "situation": "Si ton joueur bat son défenseur sur l'aile droite et file au cercle, l'ailier fort adverse quitte parfois le coin pour venir le bloquer au milieu de la peinture. Prépare le porteur à lire cette help defense en levant la tête pour servir le coin laissé libre."
+    },
+    {
+      "mot": "extra pass",
+      "situation": "Après une pénétration du meneur suivie d'une ressortie sur l'aile gauche, le défenseur du coin sprinte parfois déjà pour contester le premier tireur. Donne comme règle d'enchaîner aussitôt une extra pass vers l'ailier seul dans le coin gauche pour obtenir un tir facile."
+    },
+    {
+      "mot": "drift",
+      "situation": "Lorsque le meneur bat son vis-à-vis au sommet et pénètre vers le couloir de l'ailier droit, celui-ci ne doit pas rester figé à sa hauteur. Demande-lui un drift rapide jusqu'au coin droit afin d'obliger son défenseur à choisir entre l'aide et le tir."
+    },
+    {
+      "mot": "lift",
+      "situation": "Quand un attaquant pénètre le long de la ligne de fond et voit son chemin vers le cercle se fermer, il a besoin d'une solution de passe derrière son dribble. Enseigne au joueur du coin à faire un lift vers l'aile pour lui offrir une sortie sûre."
+    }
+  ]
+}

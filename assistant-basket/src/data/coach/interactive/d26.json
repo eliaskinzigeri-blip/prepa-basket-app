@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Un même tir change de valeur selon le score et le chrono. Sur cette mise en place avec 1 au sommet, 2 et 3 aux ailes et 5 au bloc gauche face à D1, D2, D3 et D5, adapte ton pace et ton tempo au contexte."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Ton équipe mène de cinq points en fin de match. Quand 1 passe à 2 sur l'aile droite tandis que 5 monte au coude droit et 3 reste à gauche face à la défense, demande à 2 de refuser le tir rapide et de ralentir le pace."
+    },
+    {
+      "type": "mecanique",
+      "texte": "À trente-trois secondes de la fin du quart-temps, tu lances le 2-for-1 : 1, 3 et 5 écartent pendant que 2 attaque vite vers la raquette face à D2. Exige un bon tir vers vingt-sept secondes pour récupérer encore la dernière possession."
+    },
+    {
+      "type": "role",
+      "texte": "Menés de deux points à huit secondes de la fin, tu demandes le frontcourt throw-in avec 14 secondes à l'horloge. Sur cette remise de 5 gêné par D5, demande à 1 de libérer l'axe et à 2 de se démarquer à l'aile pour attaquer le cercle."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique de fin de match : à +5, un joueur comme 2 prend un tir contesté dès la cinquième seconde ; à +3, un défenseur fait faute sans jouer la balle (faute antisportive). Depuis le banc, annonce clairement le tempo et la consigne à chaque arrêt."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : en avance, calme le pace ; vers 33 s, joue le 2-for-1. À -2, utilise le frontcourt throw-in pour attaquer le cercle, et à +3 sur consigne de faute au sol, exige de tes joueurs de toujours jouer la balle."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pace",
+      "situation": "Ton équipe mène de cinq points à deux minutes du terme pendant que l'adversaire presse pour accélérer. Demande au meneur de calmer le pace et aux extérieurs de faire tourner la balle d'une aile à l'autre pour user l'horloge des 24 secondes."
+    },
+    {
+      "mot": "tempo",
+      "situation": "Menés de six points à quatre minutes de la fin, tes joueurs subissent un rythme trop lent imposé par l'adversaire. Exige d'augmenter le tempo dès le rebond défensif : tes ailiers sprintent dans les couloirs et le meneur pousse vite en transition."
+    },
+    {
+      "mot": "2-for-1",
+      "situation": "À trente-trois secondes de la fin du troisième quart-temps, ton meneur remonte la balle devant une défense en place. Ordonne le 2-for-1 depuis le banc : ton ailier se démarque vite pour un bon tir vers vingt-six secondes afin de conserver la dernière possession."
+    },
+    {
+      "mot": "frontcourt throw-in",
+      "situation": "Mené de deux points à huit secondes de la fin, ton équipe capte le rebond défensif. Prends un temps-mort et choisis le frontcourt throw-in avec 14 secondes à l'horloge des tirs pour installer une sortie de balle près du panier adverse."
+    },
+    {
+      "mot": "faute au sol",
+      "situation": "En tête de trois points à cinq secondes de la fin, tu demandes au temps-mort de faire une faute au sol avant le tir extérieur. Sur la remise en jeu adverse, ordonne au défenseur sur la balle de jouer le ballon dès le premier dribble."
+    },
+    {
+      "mot": "faute antisportive",
+      "situation": "Ton équipe mène de trois points en fin de quatrième quart-temps et tu demandes de couper le jeu avant le tir à trois points. Préviens tes défenseurs de jouer proprement le ballon dès la remise en jeu, sinon l'arbitre siffle une faute antisportive."
+    }
+  ]
+}

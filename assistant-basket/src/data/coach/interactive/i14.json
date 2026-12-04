@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le côté droit : le 1 tient la balle au sommet face à D1, tandis que 3 et 4 libèrent la raquette à gauche. Sur l'aile droite, D2 tend le bras en denial agressif pour couper la ligne de passe vers le 2. Tu demandes au 2 de punir par une coupe back-door."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Interdis au 2 de lutter au large : il fait un pas vif vers le 1 pour pousser D2 encore plus haut dans la ligne de passe, puis plante son appui et plonge back-door dans son dos, pendant que 3 et 4 tiennent le côté gauche."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 prend deux mètres d'avance vers le cercle dans le dos de D2, tandis que le 4 occupe D4 au coude gauche. Comme D2 et D4 gardent les bras levés, tu demandes au 1 de claquer une bounce pass sèche sous leurs mains dans la course du 2."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 et au côté faible de guetter deux autres signaux de back-door : si le 1 dribble droit sur le 2 en dribble-at à l'aile, ou si un défenseur fait du ball-watching à l'opposé, l'attaquant concerné plonge aussitôt au panier."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 plonge back-door sans appel vers le 1, ou le 1 force une passe directe à hauteur de poitrine dans le bras tendu de D2. Depuis le banc, impose la feinte vers la balle puis la bounce pass ferme."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le back-door : vendre d'abord un pas vers la balle face au denial dans la ligne de passe, couper vite au cercle sur dribble-at ou ball-watching, et privilégier toujours la bounce pass sous les bras."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "back-door",
+      "situation": "Ton arrière est bloqué à l'aile gauche par un défenseur qui tend le bras devant lui pour interdire la réception. Demande à l'attaquant de faire un pas net vers le meneur pour attirer encore plus haut l'adversaire, puis de plonger au cercle dans son dos."
+    },
+    {
+      "mot": "denial",
+      "situation": "Après plusieurs tirs réussis, ton shooteur subit une contestation agressive à l'aile droite, son défenseur collant entre lui et le ballon. Apprends à ton joueur à ne pas lutter au large et à retourner cette pression par une coupe franche vers le panier."
+    },
+    {
+      "mot": "ball-watching",
+      "situation": "Le ballon est au poste haut et un défenseur à l'opposé tourne complètement la tête vers le porteur en oubliant son joueur dans le coin gauche. Exige de ton attaquant côté faible qu'il détecte ce relâchement pour couper en silence derrière son dos vers l'anneau."
+    },
+    {
+      "mot": "dribble-at",
+      "situation": "Le meneur au sommet dribble directement plein axe sur ton ailier placé à droite au lieu de passer, alors que le défenseur reste haut pour bloquer le main-à-main. Donne à l'ailier la consigne automatique de libérer l'espace en coupant vite au cercle dans le dos."
+    },
+    {
+      "mot": "bounce pass",
+      "situation": "Ton arrière plonge vers le cercle dans le dos de son défenseur depuis l'aile droite, tandis que les défenseurs lèvent les bras sur la trajectoire directe. Demande au porteur de claquer une passe à terre ferme avec rebond sous leurs mains jusque dans la course."
+    },
+    {
+      "mot": "ligne de passe",
+      "situation": "Le meneur cherche à servir l'aile gauche depuis le haut de la raquette, mais le défenseur place son bras et son pied pile sur cette trajectoire directe. Interdis au porteur de forcer la passe dedans et demande au receveur de couper dans le dos."
+    }
+  ]
+}

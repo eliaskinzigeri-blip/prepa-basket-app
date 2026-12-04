@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le dispositif : le 3 tient la balle à l'aile droite, le 1 écarte à l'aile gauche et le 2 attend au sommet. Comme D2 colle le 2 en fixant le ballon, tu demandes au 5 de glisser dans son dos poser un back screen, aussi appelé rip screen."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Une fois le 5 arrêté dans le dos de D2, pendant que le 1 fixe D1 à gauche, tu demandes au 2 un petit appel vers le 3 pour distraire D2. Le 2 plonge ensuite à pleine vitesse en rasant le 5 tout droit vers le cercle."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 prend deux mètres d'avance sur D2 vers l'anneau tandis que D5 reste bas devant le cercle et que le 1 écarte à gauche. Tu demandes au 3 de lire D5 pour délivrer soit un lob par-dessus ses bras, soit une passe à terre précise dans la course."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à tes deux joueurs de lire D2 : s'il sent l'écran et passe côté cercle pour fermer le panier, le 2 freine net et ressort en pop au sommet pour la passe du 3. S'ils changent sur l'écran, le 5 reste prêt pour le seal."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 plonge avant l'arrêt complet du 5, ou reste planté sous l'anneau si la passe ne vient pas, bouchant toute la raquette. Depuis le banc, exige d'attendre le bloc du 5 et de dégager aussitôt vers le coin gauche si l'action avorte."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le back screen : surprendre le défenseur dans son dos, attendre l'arrêt du poseur avant de couper, servir le coupeur en lob ou en passe à terre, et ressortir en pop si le défenseur coupe côté panier."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "back screen",
+      "situation": "L'ailier tient la balle à droite pendant que le défenseur de ton joueur au sommet reste tourné vers le ballon. Demande au pivot de s'arrêter discrètement dans le dos de ce défenseur pour ouvrir à ton coupeur une ligne droite vers le cercle."
+    },
+    {
+      "mot": "rip screen",
+      "situation": "Le ballon circule en haut de la raquette et un extérieur se trouve côté faible avec son défenseur concentré sur la balle. Envoie un coéquipier poser cet écran surprise dans le dos du défenseur pour libérer une coupe directe au panier."
+    },
+    {
+      "mot": "lob",
+      "situation": "Ton joueur coupe vers le cercle derrière un écran dans le dos, mais le pivot adverse reste bas sous l'anneau avec les bras levés. Demande au passeur à l'aile d'envoyer une passe haute en cloche par-dessus la défense pour finir près du cercle."
+    },
+    {
+      "mot": "pop",
+      "situation": "Ton attaquant s'apprête à couper derrière un back screen, mais son défenseur anticipe en passant côté panier pour lui fermer l'accès au cercle. Donne-lui la consigne de freiner net et de ressortir derrière l'arc à 3 points pour recevoir le ballon."
+    },
+    {
+      "mot": "passe à terre",
+      "situation": "Ton coupeur plonge plein axe derrière l'écran dans le dos tandis que les défenseurs lèvent les bras pour couper la passe haute. Exige du passeur à l'aile qu'il claque une passe sèche avec rebond au sol jusque dans la course du coupeur."
+    },
+    {
+      "mot": "seal",
+      "situation": "Suite à un back screen au coude, les deux défenseurs changent pour empêcher la coupe au cercle et le petit défenseur se retrouve face au poseur. Demande immédiatement à ton grand de verrouiller ce défenseur dans son dos près de la raquette pour recevoir."
+    }
+  ]
+}

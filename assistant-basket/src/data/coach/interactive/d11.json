@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "5 capte le rebond défensif et lance le fast break par une outlet pass vers 1 au centre, face à D1-D4 en repli. Tu veux voir l'équipe se déployer aussitôt en three lanes bien larges : 1 dans l'axe, 3 le long de la touche gauche et 2 à droite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Demande à 1 de remonter le couloir central tête haute pour regarder devant lui, car la passe va plus vite que le dribble. Pendant que 3 tient la gauche, 2 sprinte large le long de la touche droite et 5 suit l'action en trailer vers le sommet."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Grâce au couloir large tenu par 2, 1 envoie la pass ahead devant lui sur l'aile droite. Ton équipe exploite le surnombre face à D1-D4 qui se replient, avec 3 écarté à gauche pour fixer D3 et 5 arrivé en trailer au sommet."
+    },
+    {
+      "type": "role",
+      "texte": "Comme D2 reste bas pour protéger l'axe et laisse l'espace sur le couloir droit, tu demandes à 2 d'attaquer fort vers le cercle pour finir en double-pas avant le retour de D1-D4, pendant que 1, 3 et 5 gardent leur écartement."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 2 et 3 quittent les lignes de touche pour courir vers le milieu pendant que 1 monte la balle et que 5 suit. Les three lanes sont écrasés et deux défenseurs suffisent à bloquer l'attaque. Depuis le banc, crie de coller aux touches."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe sur fast break : outlet pass rapide du rebondeur, course dans les three lanes bien larges et pass ahead vers l'aile libre. Si le surnombre est freiné par la défense, on enchaîne aussitôt avec l'intérieur comme 5 qui arrive en trailer."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "fast break",
+      "situation": "Dès que le pivot arrache un rebond défensif et sert le meneur au centre, exige que tes ailiers déclenchent aussitôt le fast break en sprintant plein gaz le long des touches. En gagnant la course avant le repli adverse, le coureur reçoit à l'aile pour finir seul."
+    },
+    {
+      "mot": "three lanes",
+      "situation": "Après une interception, place ton meneur dans l'axe central et tes deux ailiers près des touches pour respecter les three lanes sur toute la largeur. En étirant ainsi les derniers défenseurs, tu empêches un seul adversaire de couvrir deux attaquants à la fois."
+    },
+    {
+      "mot": "outlet pass",
+      "situation": "Quand le pivot capte le rebond défensif dans la raquette et protège la balle sous le menton, un extérieur doit se démarquer vite vers le côté pour offrir une cible nette. Demande au pivot une outlet pass propre afin de relancer immédiatement vers l'avant."
+    },
+    {
+      "mot": "pass ahead",
+      "situation": "Si le meneur reçoit la relance en zone arrière et repère un ailier avec trois mètres d'avance dans son couloir, interdis-lui de dribbler tête baissée. Exige une pass ahead tendue devant le coureur vers l'aile pour qu'il attrape en pleine course et finisse au cercle."
+    },
+    {
+      "mot": "trailer",
+      "situation": "Lorsque la défense ferme la raquette sur la première vague de contre-attaque, le porteur à l'aile ne doit pas forcer dans le trafic. Demande-lui de lever la tête pour servir le pivot lancé en trailer au sommet et enchaîner sur une nouvelle attaque."
+    },
+    {
+      "mot": "surnombre",
+      "situation": "Sur un surnombre à trois contre deux après interception, demande aux coureurs latéraux de rester bien larges le long des touches plutôt que de resserrer l'axe. Dès que le défenseur bas sort sur le porteur central, celui-ci trouve facilement le partenaire ouvert."
+    }
+  ]
+}

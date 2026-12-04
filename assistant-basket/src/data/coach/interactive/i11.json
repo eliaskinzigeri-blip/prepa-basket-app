@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe l'action côté droit : 1 et 3 écartent côté gauche, tandis que le 5 tient la balle au coude droit et dribble vers le 2 qui remonte du coin pour un DHO. Tu retrouves ce main-à-main dynamique dans les enchaînements Chicago et Pistol."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 5 s'arrête avec le ballon protégé côté extérieur pendant que 1 et 3 maintiennent l'écartement. Tu demandes au 2 de feinter un pas vers la ligne de fond puis de frôler l'épaule du 5 sans aucun espace pour recevoir déjà lancé sur ce DHO."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D2 essaie de suivre le 2 par-dessus le 5. Demande à ton 2 de réussir son turn the corner dès la prise de balle : il tourne franchement l'épaule vers le cercle et garde D2 bloqué derrière lui en dribble de contrôle pendant que le 5 plonge."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à tes joueurs de punir toute anticipation sur un DHO type Chicago ou Pistol : si D2 passe dessous, le 2 tire à 3 points. Si D2 saute sur la remise, le 2 file back-door et le 5 exécute un keep vers le cercle."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : laisser un couloir entre le 2 et le 5 lors du DHO, ou que le 5 lâche le ballon trop tôt, laissant D2 glisser entre eux pour intercepter. Depuis le banc, exige un contact épaule contre épaule et une remise main dans la main."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le DHO : passer épaule contre épaule sans espace, prendre le turn the corner en dribble de contrôle si le défenseur passe dessus, tirer s'il passe dessous et punir la sur-défense par un keep ou une coupe back-door."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "DHO",
+      "situation": "Ton pivot tient la balle au coude droit pendant que ton arrière attend dans le coin. Demande à l'intérieur de dribbler vers l'extérieur et de déposer la balle main à main pour que le receveur frôle son épaule déjà lancé à pleine vitesse."
+    },
+    {
+      "mot": "turn the corner",
+      "situation": "Ton arrière reçoit la balle en main-à-main à l'aile pendant que son défenseur essaie de passer par-dessus le donneur. Donne-lui la consigne de tourner aussitôt les épaules vers le panier dès la prise de balle pour attaquer l'axe en ligne droite."
+    },
+    {
+      "mot": "keep",
+      "situation": "Ton intérieur dribble vers l'aile droite pour remettre la balle à l'arrière, mais le défenseur de celui-ci anticipe et saute devant pour couper la remise. Demande au donneur de garder le ballon contre son corps et d'attaquer seul la raquette ouverte."
+    },
+    {
+      "mot": "Chicago",
+      "situation": "Ton shooteur remonte du poste bas vers l'aile grâce à un écran descendant, puis enchaîne aussitôt avec un main-à-main en dribble donné par le pivot. Utilise cette double action pour que ton tireur prenne un maximum de vitesse vers le haut de la raquette."
+    },
+    {
+      "mot": "Pistol",
+      "situation": "En transition rapide sur l'aile droite, ton meneur passe la balle à l'arrière puis court immédiatement vers lui pour jouer un main-à-main ou un écran, pendant que le grand suit dans l'axe. Exige ce déclenchement sans attendre que la défense se replace."
+    },
+    {
+      "mot": "dribble de contrôle",
+      "situation": "En sortie de DHO à l'aile, ton porteur tourne l'angle vers le centre avec son défenseur collé dans le dos, face au pivot adverse resté bas. Demande-lui de ralentir sans précipitation pour garder l'adversaire derrière ses hanches et lire la raquette."
+    }
+  ]
+}

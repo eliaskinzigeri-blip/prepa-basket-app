@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Ton shooting guard n°2 relie tout le collectif. Placé sur l'aile droite avec 3 et 4 dans les coins et 5 au bloc gauche face aux cinq défenseurs, la simple menace extérieure de 2 ouvre la raquette pour les pénétrations de 1."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 pénètre dans l'axe face à D1 et attire D2 vers la peinture pendant que 3, 4 et 5 fixent D3, D4 et D5. Demande à 2 de tenir sa largeur derrière l'arc sur l'aile droite pour recevoir la passe mains prêtes au tir."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D3 quitte le coin droit pour sortir fort sur 2 pendant que D2 revient vers l'aide et que 4 et 5 gardent la peinture occupée. Exige de 2 qu'il lise le pied haut de D3 pour attaquer l'intervalle et donner la passe supplémentaire à 3."
+    },
+    {
+      "type": "role",
+      "texte": "Quand 3 déclenche le tir du coin droit pendant que 4 et 5 attaquent le rebond, demande à 2 de sprinter vers le sommet pour assurer le rôle de safety avec 1. Exige un body language positif et une voix forte pour organiser le repli."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique de ton arrière : 2 marche vers 1 qui pénètre en amenant D2 dans ses bras, ou baisse la tête avec un mauvais body language après deux échecs. Depuis le banc, crie de garder l'écartement et encourage l'attitude immédiate."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour ton shooting guard et les extérieurs : étire le jeu, attaque le pied haut sur les close-outs et donne la passe supplémentaire. Exige que le safety soit assuré à chaque tir, avec un body language positif pour tout le collectif."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "shooting guard",
+      "situation": "Face à une défense resserrée dans la raquette, ton équipe a besoin d'air et d'équilibre sur demi-terrain. Demande à ton shooting guard de tenir l'écartement dans le coin gauche, d'épauler le meneur à la remontée et de verrouiller le meilleur shooteur adverse."
+    },
+    {
+      "mot": "safety",
+      "situation": "Ton ailier fort déclenche un tir près du cercle pendant que tes intérieurs vont au rebond. Ordonne au meneur et à l'arrière au sommet d'assurer le rôle de safety en reculant dès le lâcher de balle pour casser toute contre-attaque adverse."
+    },
+    {
+      "mot": "close-outs",
+      "situation": "L'arrière shooteur adverse patiente dans le coin droit pendant que l'attaque pénètre côté opposé. Demande à tes extérieurs d'aider d'un pas puis d'enchaîner leurs close-outs sur chaque renversement en freinant bas, main haute, sans concéder de tir ouvert."
+    },
+    {
+      "mot": "body language",
+      "situation": "Après deux tirs ouverts manqués sur l'aile gauche, un joueur commence à montrer de la frustration face au banc. Recadre tout de suite son body language : tête haute, tape dans la main des partenaires et sprint immédiat en repli pour garder le groupe confiant."
+    },
+    {
+      "mot": "pied haut",
+      "situation": "Ton arrière reçoit sur l'aile droite et son défenseur sort fort sur lui avec le pied gauche très avancé. Apprends à tes attaquants à lire immédiatement ce pied haut en une demi-seconde pour attaquer l'intervalle en ligne droite de ce côté."
+    },
+    {
+      "mot": "passe supplémentaire",
+      "situation": "Le meneur pénètre dans l'axe et ressort sur ton arrière à l'aile gauche, mais le défenseur du coin court déjà contester. Exige que ton joueur enchaîne sans hésiter la passe supplémentaire vers le coin gauche pour offrir un tir en équilibre."
+    }
+  ]
+}

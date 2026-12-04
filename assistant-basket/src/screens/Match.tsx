@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { BackButton, fmtDate, Notice, RichText, Spinner } from "../components/ui";
+import { Court } from "../components/Court";
+import { BackButton, Chip, fmtDate, Notice, RichText, Spinner } from "../components/ui";
 import { loadExercises, loadLessons } from "../lib/content";
 import { isoDate } from "../lib/planner";
 import { useStore } from "../lib/store";
 import { supabase } from "../lib/supabase";
+import { mergeSchemas, sanitizeSchemas, type TacticSchema } from "../lib/tactics";
 import type { MatchInfo } from "../lib/types";
 
 export function MatchList() {
@@ -29,6 +31,9 @@ export function MatchList() {
   );
 }
 
+const QUICK = ["Ils pressent tout terrain", "Ils passent en zone", "On perd trop de ballons", "Notre pivot a 3 fautes", "On rate trop de tirs", "On est menés de 10", "Ils courent en contre-attaque"];
+const PHASE_LABEL = { attaque: "Attaque", defense: "Défense", transition: "Transition", special: "Situation" } as const;
+
 interface Msg { role: "user" | "assistant"; content: string }
 
 export function MatchStrategy() {
@@ -37,6 +42,11 @@ export function MatchStrategy() {
   const match = team?.matches.find((m) => m.external_id === id);
   const [strategy, setStrategy] = useState("");
   const [chat, setChat] = useState<Msg[]>([]);
+  const [schemas, setSchemas] = useState<TacticSchema[]>([]);
+  const [live, setLive] = useState(false);
+  const [scoreUs, setScoreUs] = useState("");
+  const [scoreThem, setScoreThem] = useState("");
+  const [period, setPeriod] = useState("1er quart-temps");
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [loading, setLoading] = useState(true);
@@ -45,8 +55,8 @@ export function MatchStrategy() {
 
   useEffect(() => {
     if (!team) return;
-    supabase.from("ab_strategies").select("strategy,chat").eq("team_id", team.id).eq("match_key", id).maybeSingle()
-      .then(({ data }) => { if (data) { setStrategy(data.strategy ?? ""); setChat((data.chat as Msg[]) ?? []); } setLoading(false); });
+    supabase.from("ab_strategies").select("strategy,chat,schemas").eq("team_id", team.id).eq("match_key", id).maybeSingle()
+      .then(({ data }) => { if (data) { setStrategy(data.strategy ?? ""); setChat((data.chat as Msg[]) ?? []); setSchemas(sanitizeSchemas(data.schemas)); } setLoading(false); });
   }, [team, id]);
   useEffect(() => { bottom.current?.scrollIntoView({ block: "end" }); }, [chat, busy]);
   if (!team) return null;
@@ -66,11 +76,13 @@ export function MatchStrategy() {
   async function call(action: "strategy" | "chat", messages: Msg[]) {
     setBusy(true); setErr(null);
     try {
-      const { data, error } = await supabase.functions.invoke("ab-coach", { body: { action, context: await context(), strategy, messages } });
+      const { data, error } = await supabase.functions.invoke("ab-coach", { body: { action, context: await context(), strategy, messages, mode: live ? "live" : "normal", live: live ? { score_us: scoreUs === "" ? null : Number(scoreUs), score_them: scoreThem === "" ? null : Number(scoreThem), period } : undefined } });
       if (error || data?.error) throw new Error(data?.error ?? "Le service de stratégie ne répond pas.");
       const next = action === "chat" ? [...messages, { role: "assistant" as const, content: data.reply }] : messages;
-      setStrategy(data.strategy); setChat(next);
-      await supabase.from("ab_strategies").upsert({ team_id: team!.id, match_key: id, opponent: match?.opponent ?? null, strategy: data.strategy, chat: next, updated_at: new Date().toISOString() }, { onConflict: "team_id,match_key" });
+      const fresh = sanitizeSchemas(data.schemas);
+      const allSchemas = action === "chat" ? mergeSchemas(schemas, fresh) : fresh;
+      setStrategy(data.strategy); setChat(next); setSchemas(allSchemas);
+      await supabase.from("ab_strategies").upsert({ team_id: team!.id, match_key: id, opponent: match?.opponent ?? null, strategy: data.strategy, chat: next, schemas: allSchemas, updated_at: new Date().toISOString() }, { onConflict: "team_id,match_key" });
     } catch (e) { setErr((e as Error).message); }
     setBusy(false);
   }
@@ -91,11 +103,37 @@ export function MatchStrategy() {
           <button type="button" className="pb-btn primary lg block" disabled={busy} onClick={() => call("strategy", [])}>{busy ? "Création en cours…" : "Créer la stratégie de base"}</button>
         </div>
       ) : (<>
+        {live ? (
+          <div className="pb-glass acc-match" style={{ padding: 14, marginTop: 14 }}>
+            <div className="lbl">Mode match en direct</div>
+            <div className="row" style={{ margin: "8px 0", gap: 8 }}>
+              <input className="input" inputMode="numeric" aria-label="Notre score" placeholder="Nous" value={scoreUs} onChange={(e) => setScoreUs(e.target.value.replace(/\D/g, ""))} style={{ flex: 1 }} />
+              <input className="input" inputMode="numeric" aria-label="Score adverse" placeholder="Eux" value={scoreThem} onChange={(e) => setScoreThem(e.target.value.replace(/\D/g, ""))} style={{ flex: 1 }} />
+              <select className="input" aria-label="Période" value={period} onChange={(e) => setPeriod(e.target.value)} style={{ flex: 2 }}>
+                {["1er quart-temps", "2e quart-temps", "mi-temps", "3e quart-temps", "4e quart-temps", "prolongation"].map((p) => <option key={p}>{p}</option>)}
+              </select>
+            </div>
+            <div className="pb-chips chips-wrap">{QUICK.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
+          </div>
+        ) : null}
+        <div className="row" style={{ margin: "12px 0 0" }}>
+          <button type="button" className={`pb-btn${live ? " primary" : ""}`} aria-pressed={live} onClick={() => setLive(!live)}>{live ? "Quitter le mode match" : "Mode match en direct"}</button>
+        </div>
+        {chat.length && chat[chat.length - 1].role === "assistant" ? <div className="pb-glass acc-success" style={{ padding: 14, marginTop: 12 }}><div className="lbl">Ajustement</div><p className="body" style={{ margin: "4px 0 0", whiteSpace: "pre-wrap" }}>{chat[chat.length - 1].content}</p></div> : null}
+        {schemas.length ? <div className="lbl section">Schémas sur le terrain</div> : null}
+        <div className="stack">
+          {schemas.map((sc, i) => (
+            <div key={`${sc.titre}-${i}`} className="pb-glass" style={{ padding: 14 }}>
+              <div className="row between"><h4 style={{ margin: 0, font: "600 16px/22px var(--font-sans)" }}>{sc.titre}</h4><span className="tag">{PHASE_LABEL[sc.phase]}</span></div>
+              <div style={{ margin: "10px 0" }}><Court scene={sc.scene} stepKey={sc.titre} /></div>
+              <p className="body" style={{ margin: 0 }}>{sc.explication}</p>
+            </div>))}
+        </div>
         <div className="pb-glass" style={{ padding: 16, marginTop: 14 }}><RichText text={strategy} /></div>
         <div className="lbl section">Affiner avec l'assistant</div>
         <div className="chat">{chat.map((m, i) => <div key={i} className={`bubble ${m.role === "user" ? "me" : "ai"}`}>{m.content}</div>)}{busy ? <div className="bubble ai">L'assistant réfléchit…</div> : null}<div ref={bottom} /></div>
         <div className="composer">
-          <textarea aria-label="Message" value={text} onChange={(e) => setText(e.target.value)} placeholder="Ex. ils jouent en zone 2-3 et pressent tout terrain…" rows={1} />
+          <textarea aria-label="Message" value={text} onChange={(e) => setText(e.target.value)} placeholder={live ? "Que se passe-t-il sur le terrain ?" : "Ex. ils jouent en zone 2-3 et pressent tout terrain…"} rows={1} />
           <button type="button" className="pb-btn primary" style={{ height: 48 }} disabled={busy || !text.trim()} onClick={send}>Envoyer</button>
         </div>
       </>)}

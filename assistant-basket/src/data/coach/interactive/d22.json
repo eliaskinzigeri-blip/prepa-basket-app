@@ -1,0 +1,50 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe D2 placé côté faible près de la raquette : il voit tout le jeu devant lui, tandis que D1 presse 1 au sommet, D3 surveille 3 et D5 contrôle 5. Exige en défense que celui qui voit le danger parle fort pour prévenir celui qui ne le voit pas."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand 5 monte poser un de ces écrans aveugles dans le dos de D1 pendant que D3 veille à gauche, D1 ne le voit pas. Demande à D5 et D2 de crier tôt « Écran droite ! », le repère screen left/right, bien avant le contact."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 attaque à gauche en laissant D1 derrière : D5 vient aider en criant « Aide ! » pendant que D3 reste en coin gauche et que D2 glisse fermer le cercle. Explique à ton équipe que la voix déclenche les déplacements des cinq joueurs en même temps."
+    },
+    {
+      "type": "role",
+      "texte": "5 pose un écran pour 2 qui remonte à l'aile droite tandis que D1 surveille 1 au sommet. Demande à D2 de crier fort « Changement ! » pour déclencher le switch avec D5 : D2 reprend 5 pendant que D5 sort devant 2."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique de ta défense : le silence complet devant les écrans aveugles de 5, si bien que D1 heurte l'écran et 1 file librement au cercle. Depuis le banc, exige que D5 et l'aide côté faible annoncent chaque écran à voix haute."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour toute l'équipe : pendant le repli défensif, tes joueurs crient vite « Ballon ! » et les prises en charge. Sur demi-terrain, impose d'annoncer tôt screen left/right, Aide ou switch pour garder tes cinq défenseurs parfaitement connectés."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "screen left/right",
+      "situation": "Le pivot adverse monte poser un écran dans le dos du défenseur qui presse le meneur au sommet. Exige du défenseur du poseur qu'il crie très tôt « Écran droite ! » ou « Écran gauche ! » (screen left/right) pour éviter le choc."
+    },
+    {
+      "mot": "switch",
+      "situation": "Deux extérieurs adverses jouent un écran sur l'aile gauche pendant que le reste de la défense surveille les aides. Demande aux deux défenseurs concernés de crier fort « Changement ! » (switch) s'ils décident d'échanger leurs attaquants au lieu de se battre dans l'écran."
+    },
+    {
+      "mot": "écrans aveugles",
+      "situation": "Le pivot adverse remonte dans le dos de ton meneur pour poser un de ces écrans aveugles pendant que les aides côté faible voient tout le terrain. Ordonne à tes joueurs côté faible de crier immédiatement le côté de l'écran pour protéger le partenaire."
+    },
+    {
+      "mot": "prises en charge",
+      "situation": "Après un tir manqué, l'adversaire lance la contre-attaque pendant que tes joueurs sprintent en arrière. Demande à celui qui stoppe le ballon de crier « Ballon ! », et aux autres d'annoncer haut les prises en charge pour qu'aucun attaquant ne reste libre."
+    },
+    {
+      "mot": "repli défensif",
+      "situation": "Ton équipe perd la balle sur l'aile droite et l'adversaire relance aussitôt vers l'axe central. Dès le début du repli défensif, exige que tes joueurs parlent fort pour fixer qui bloque le ballon et qui protège la raquette."
+    }
+  ]
+}

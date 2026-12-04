@@ -1,0 +1,58 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe la mise en place du pick and roll au sommet entre 2 et 5, pendant que 3 tient le coin gauche pour empêcher D3 d'aider. Tu demandes à 5 de venir s'arrêter contre D2, et à 2 d'attendre l'arrêt complet de 5 devant D5 avant de démarrer."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Première lecture défensive : D2 glisse derrière 5 en under tandis que D5 reste bas en drop dans la raquette, alors que 3 maintient D3 au coin gauche. Ils laissent de l'espace à 2 derrière l'arc : demande à ton porteur de s'arrêter et de prendre le tir ouvert."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Cette fois, D2 passe over au-dessus de l'écran pour poursuivre 2, pendant que 3 tient D3 à l'opposé. Tu veux que 2 démarre en frôlant 5 épaule contre hanche vers le coude droit, et que 5 pivote aussitôt pour plonger fort vers le panier devant D5."
+    },
+    {
+      "type": "role",
+      "texte": "Quand 2 arrive au coude droit et que D5 surgit haut en hedge avec D2 sur le dos, tu demandes à 2 de ne pas foncer dans deux défenseurs mais de garder son calme pour glisser la passe à 5 qui plonge, pendant que 3 écarte D3."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : 2 démarre avant que 5 soit immobile, causant une faute d'écran mobile, ou passe trop loin de lui et D2 se faufile entre eux, pendant que 3 observe. Depuis le banc, impose un temps d'arrêt à 2 et un contact épaule contre hanche."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe sur pick and roll : le porteur attend l'arrêt du poseur et passe épaule contre hanche, pendant que le coin écarte D3. D2 en under égale tir ; D2 en over égale attaque, puis lecture du drop ou du hedge de D5."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pick and roll",
+      "situation": "Quand l'extérieur porte la balle sur l'aile droite, demande au pivot de monter poser un écran immobile sur le défenseur du porteur puis de plonger au cercle. Si deux défenseurs suivent le dribble sur ce pick and roll, le porteur glisse la balle au pivot pour finir."
+    },
+    {
+      "mot": "pick and pop",
+      "situation": "Si la raquette est encombrée lorsque l'intérieur pose un écran au sommet pour le meneur, demande-lui d'enchaîner un pick and pop en reculant derrière l'arc au lieu de rouler sous le cercle. Dès que les deux défenseurs suivent le meneur, celui-ci ressort la balle au tireur seul."
+    },
+    {
+      "mot": "épaule contre hanche",
+      "situation": "Lorsque le pivot pose un écran sur l'aile gauche pour libérer le départ vers le centre, le porteur ne doit jamais contourner trop large. Exige un passage épaule contre hanche en frôlant le poseur afin de bloquer le défenseur et de prendre deux mètres d'avance."
+    },
+    {
+      "mot": "over",
+      "situation": "Sur un pick and roll au sommet contre un bon shooteur, le défenseur passe souvent over au-dessus du pivot pour rester collé au porteur et empêcher le tir. Demande à ton joueur de garder ce défenseur dans son dos et d'attaquer la raquette avec patience."
+    },
+    {
+      "mot": "under",
+      "situation": "Quand le défenseur du porteur refuse la lutte et passe under en glissant derrière le dos du pivot vers la raquette, il cède deux mètres d'espace derrière l'arc. Donne le feu vert à ton joueur pour s'arrêter net derrière la ligne et prendre le tir ouvert."
+    },
+    {
+      "mot": "drop",
+      "situation": "Si le défenseur du pivot reste en drop, reculé près de la ligne des lancers francs pour protéger le cercle après l'écran au sommet, personne ne conteste le porteur en sortie d'écran. Demande-lui de lire ce recul et de s'arrêter dans sa portée pour tirer."
+    },
+    {
+      "mot": "hedge",
+      "situation": "Lorsque le défenseur du pivot surgit haut en hedge devant le porteur juste après l'écran sur l'aile gauche, interdis à ton porteur de foncer dans les deux défenseurs. Fais-lui reculer d'un dribble pour garder l'angle de passe et servir le pivot qui plonge."
+    }
+  ]
+}

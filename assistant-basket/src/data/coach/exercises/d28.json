@@ -1,0 +1,259 @@
+[
+  {
+    "id": "d28-e1",
+    "lesson_id": "d28",
+    "difficulte": "facile",
+    "type": "analytique",
+    "titre": "La roue des trois postes extérieurs sans embouteillage",
+    "resume": "Par groupes de trois extérieurs avec un pivot, les joueurs enchaînent les rôles de meneur, d'arrière et d'ailier sur trois vagues sans jamais occuper la même zone.",
+    "duree_min": 8,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U11", "U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec quatre plots disposés aux zones clés : sommet, aile droite, aile gauche et coin côté faible, plus un plot au bloc pour un pivot. Trois extérieurs partent de la ligne médiane en trottinant ou en se passant la balle : dès qu'un joueur s'arrête au sommet avec la balle (rôle 1), les deux autres doivent occuper immédiatement l'aile forte (rôle 2) et le coin faible opposé (rôle 3). Au passage suivant, chacun décale d'un poste vers la droite. Rotation des groupes toutes les trois montées.",
+    "deroulement": [
+      {"etape": "Repérage des trois zones et trois priorités", "duree_min": 2, "description": "Fais nommer par les joueurs la priorité de chaque plot : sommet = organiser, aile forte = tirer ou relancer, coin faible = couper ou rebonder."},
+      {"etape": "Montée en passes et prise de zones", "duree_min": 3, "description": "Les trois extérieurs montent la balle : le porteur s'arrête au sommet, sert l'aile (poste 2) qui renverse ou sert le coin faible (poste 3) qui coupe au cercle."},
+      {"etape": "Changement de côté rapide au signal", "duree_min": 3, "description": "Au bout de 3 secondes, tu cries « Tournez ! » : le poste 1 passe à 2 et coupe vers le coin opposé tandis que l'ancien poste 3 remonte en 1."}
+    ],
+    "consignes_coach": [
+      "Regardez vos deux coéquipiers avant de choisir votre plot : jamais deux joueurs dans la même zone !",
+      "En poste 1 au sommet, lève les yeux d'abord vers le pivot puis vers les ailes.",
+      "En poste 2, reçois mains prêtes derrière l'arc ; en poste 3 côté faible, prépare ta coupe au cercle.",
+      "Parlez pour signaler votre placement : « J'ai le coin gauche ! »."
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Les trois joueurs occupent trois zones distinctes en moins de 2 secondes sur 9 vagues sur 10.",
+      "Chaque joueur réussit au moins une séquence propre dans chacun des trois postes (1, 2 et 3).",
+      "Aucun croisement confus ni regroupement au sommet."
+    ],
+    "erreurs_frequentes": [
+      "Courir tous vers le même côté et laisser le coin faible complètement vide.",
+      "Rester immobile après avoir passé la balle depuis le sommet.",
+      "Oublier de regarder le pivot près du cercle quand on occupe le poste 1."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec trois ou quatre joueurs en continu (un pivot fixe et trois extérieurs qui tournent).",
+      "plus_de_joueurs": "Fais partir quatre groupes de trois ou quatre joueurs en vagues rapides toutes les 20 secondes."
+    },
+    "variante_plus_facile": "Pose des chasubles de trois couleurs sur les plots et attribue une couleur par joueur avant de changer entre les vagues.",
+    "variante_plus_difficile": "Lance la balle à n'importe lequel des trois joueurs au milieu du terrain pour qu'il devienne immédiatement le n°1 pendant que les deux autres ajustent.",
+    "progression": "L'exercice suivant ajoute trois défenseurs pour vérifier l'écartement des zones sous pression réelle."
+  },
+  {
+    "id": "d28-e2",
+    "lesson_id": "d28",
+    "difficulte": "facile",
+    "type": "jeu_reduit",
+    "titre": "3c3 zéro doublon : trois zones libres en attaque",
+    "resume": "En 3c3 demi-terrain, n'importe quel joueur qui récupère la balle peut mener le jeu, obligeant les deux autres à réagir aussitôt pour occuper aile et coin opposé.",
+    "duree_min": 10,
+    "effectif": {"min": 6, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec quatre zones tracées par des plots derrière la ligne des trois points (sommet, aile droite, aile gauche, deux coins). Trois attaquants affrontent trois défenseurs. Tu donnes le ballon à un attaquant au hasard près de la ligne médiane (qui prend donc le rôle de n°1 sur cette action). Les deux autres attaquants doivent occuper deux zones distinctes (par exemple aile forte et coin faible). Interdiction formelle d'être deux dans la même zone à moins de 3 mètres sans poser d'écran. Rotation des trios toutes les 3 possessions.",
+    "deroulement": [
+      {"etape": "Mise en place de la règle anti-doublon", "duree_min": 2, "description": "Montre comment un joueur qui vient de passer au sommet libère aussitôt la zone s'il est remplacé par un partenaire qui dribble vers le haut."},
+      {"etape": "Manche 1 : départ libre sur n'importe quel porteur", "duree_min": 4, "description": "Tu lances la balle à l'un des trois joueurs qui remonte au sommet ; les deux autres ajustent en poste 2 et poste 3 puis jouent le 3c3."},
+      {"etape": "Manche 2 : rotation obligatoire en jeu", "duree_min": 4, "description": "Dès que le porteur dribble vers une aile, le joueur de cette aile glisse au coin ou coupe au cercle pendant que le côté faible remonte."}
+    ],
+    "consignes_coach": [
+      "Dès que ton partenaire prend le sommet, éloigne-toi pour ouvrir une aile ou le coin opposé !",
+      "Si deux joueurs se collent en haut de la raquette, un seul défenseur vous bloque tous les deux.",
+      "Celui qui est à l'opposé du ballon : prépare ton tir ou ta coupe au cercle.",
+      "Défenseurs : si deux attaquants se rapprochent, prenez les deux en aide !"
+    ],
+    "regles_et_score": "Chaque trio joue 4 possessions en attaque et 4 en défense. Panier normal : 2 points (3 points derrière l'arc). Bonus d'espacement : +1 point sur chaque panier marqué si aucun doublon de zone n'a été commis pendant toute la possession. Sanction immédiate : perte de balle et +1 point pour la défense dès que deux attaquants restent plus de 2 secondes dans la même zone sans écran.",
+    "criteres_reussite": [
+      "Moins d'une faute d'espacement (doublon de zone) sur l'ensemble d'une série de 4 possessions.",
+      "Chaque joueur réussit à lancer l'attaque depuis le sommet quand il reçoit le ballon initial.",
+      "Le joueur côté faible utilise au moins une coupe au cercle lorsque la balle est sur l'aile opposée."
+    ],
+    "erreurs_frequentes": [
+      "Remonter tous ensemble au sommet pour demander la balle.",
+      "Rester figé sur une aile quand le dribbleur arrive droit sur soi au lieu de glisser vers le coin ou couper.",
+      "Oublier la défense côté aide quand on joue en 3c3."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue à six joueurs en changeant attaque et défense toutes les trois possessions.",
+      "plus_de_joueurs": "Fais tourner quatre trios : deux jouent pendant que les autres observent et signalent les doublons de zone."
+    },
+    "variante_plus_facile": "Limite le jeu à une passe vers l'aile avant de jouer 3c3 libre pour stabiliser le départ.",
+    "variante_plus_difficile": "Impose au moins un échange de poste entre le sommet et une aile avant de pouvoir tirer.",
+    "progression": "L'exercice suivant ajoute un pivot intérieur pour travailler la priorité d'organisation en combo guard et le jeu côté faible."
+  },
+  {
+    "id": "d28-e3",
+    "lesson_id": "d28",
+    "difficulte": "normal",
+    "type": "situation",
+    "titre": "3c3 + pivot fixe : combo guard au sommet ou ailier côté faible",
+    "resume": "Avec un pivot intérieur actif, les trois extérieurs alternent entre organisation au sommet (priorité passe intérieure) et jeu sans ballon côté faible.",
+    "duree_min": 12,
+    "effectif": {"min": 7, "ideal": 11, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain avec trois attaquants extérieurs, trois défenseurs et un pivot offensif qui reste près du bloc (et change toutes les 4 actions, avec un défenseur passif puis semi-actif sur lui). Au départ de l'action, n'importe lequel des trois extérieurs prend la balle au sommet en poste 1 (combo guard). Sa première lecture est le pivot ou la passe à l'aile ; pendant ce temps, le joueur à l'opposé (poste 3) coupe au cercle sur la pénétration ou reste prêt en 3-and-D côté faible.",
+    "deroulement": [
+      {"etape": "Priorité du combo guard au sommet", "duree_min": 2, "description": "Rappelle la consigne : quand tu passes au sommet en poste 1, tu sers d'abord le pivot démarqué ou l'aile avant de chercher ton duel."},
+      {"etape": "Série 1 : jeu avec pivot prioritaire", "duree_min": 5, "description": "Chaque joueur prend à tour de rôle le sommet et cherche à lire l'avantage du pivot au bloc tout en gardant les deux autres extérieurs écartés."},
+      {"etape": "Série 2 : réaction du poste 3 côté faible", "duree_min": 5, "description": "Si le ballon entre à l'intérieur ou sur l'aile gauche, l'extérieur côté faible (poste 3) lit son défenseur : tir en catch-and-shoot ou coupe au cercle et rebond."}
+    ],
+    "consignes_coach": [
+      "Quand tu es au sommet en 1, garde la tête levée : ton pivot a l'avantage devant son défenseur, sers-le !",
+      "Les deux autres extérieurs : gardez l'aile et le coin opposé ouverts pour lui laisser de la place.",
+      "Poste 3 côté faible : si ton défenseur aide sur le pivot, coupe ou prépare ton tir !",
+      "Défenseurs : celui qui est côté faible met un pied dans la raquette et parle tôt !"
+    ],
+    "regles_et_score": "Pas de score : validation par critères",
+    "criteres_reussite": [
+      "Le porteur au sommet sert le pivot démarqué ou renverse proprement sur au moins 7 actions sur 10.",
+      "Le joueur côté faible reste dans son espace puis attaque le rebond offensif ou coupe au cercle.",
+      "En défense, le défenseur côté faible vient bien en position d'aide dans la raquette."
+    ],
+    "erreurs_frequentes": [
+      "L'arrière placé au sommet oublie de servir le pivot pourtant démarqué sous le cercle.",
+      "Le joueur côté faible se rapproche du ballon et amène son défenseur dans l'aide.",
+      "En défense, le poste 3 côté faible reste collé dans le coin sans aider."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Travaille avec sept joueurs : deux trios extérieurs qui tournent et un pivot fixe au bloc.",
+      "plus_de_joueurs": "Ajoute un défenseur complet sur le pivot (4c4 vrai) et fais tourner trois groupes de quatre."
+    },
+    "variante_plus_facile": "Le défenseur du pivot reste derrière lui sans contester la passe d'entrée pour habituer le poste 1 à lire la peinture.",
+    "variante_plus_difficile": "Le défenseur du pivot alterne entre derrière et trois-quarts devant, obligeant le poste 1 à passer par l'aile pour trouver l'angle intérieur.",
+    "progression": "L'exercice suivant approfondit le rôle complet du poste 3 (3-and-D) en 4c4 : côté faible offensif, rebond et aide défensive."
+  },
+  {
+    "id": "d28-e4",
+    "lesson_id": "d28",
+    "difficulte": "normal",
+    "type": "jeu_reduit",
+    "titre": "4c4 rôle 3-and-D : briller côté faible en attaque et en aide",
+    "resume": "En 4c4, les joueurs qui glissent au poste d'ailier (n°3) côté faible doivent combiner adresse en coin, coupes au cercle, rebond et aide défensive dans la raquette.",
+    "duree_min": 12,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4 (deux porteurs/arrières côté fort, un ailier n°3 côté faible identifié par une chasuble, et un pivot). Le jeu débute systématiquement par une passe à gauche pour placer le joueur en chasuble dans le rôle d'ailier côté faible (poste 3). En attaque, il alterne tir ouvert en réception, coupe dans la raquette et rebond offensif. En défense, il tient la position d'aide côté faible (un pied dans la raquette, voix forte) et verrouille le rebond défensif. Rotation du rôle toutes les 3 actions.",
+    "deroulement": [
+      {"etape": "Définition du rôle 3-and-D", "duree_min": 2, "description": "Montre les deux faces du poste 3 : menacer à trois points ou couper côté faible en attaque, protéger la raquette en aide et prendre les rebonds en défense."},
+      {"etape": "Manche 1 : priorité côté faible offensif", "duree_min": 4, "description": "L'attaque joue côté gauche puis cherche à punir grâce au joueur côté faible (tir en coin, coupe ligne de fond ou rebond offensif)."},
+      {"etape": "Manche 2 : priorité côté aide défensif", "duree_min": 4, "description": "Même jeu mais avec bonus défensif si l'ailier côté faible aide à temps dans la raquette puis sécurise le rebond défensif."},
+      {"etape": "Bilan de polyvalence", "duree_min": 2, "description": "Demande à chaque joueur ce qui change entre jouer côté balle et jouer côté faible."}
+    ],
+    "consignes_coach": [
+      "En poste 3 côté faible, ne t'endors jamais dans ton coin : lis ton défenseur !",
+      "S'il regarde trop la balle, coupe fort dans son dos le long de la ligne de fond.",
+      "En défense côté opposé, un pied dans la raquette, buste ouvert : sois le premier à parler !",
+      "Sur chaque tir, tout le monde au blocage, et le poste 3 attaque le rebond."
+    ],
+    "regles_et_score": "Chaque équipe joue 5 possessions en attaque puis 5 en défense, avec changement de porteur de chasuble 3-and-D entre les manches. Panier normal : 2 points (3 points derrière l'arc). Bonus 3-and-D (+1 point) : panier marqué par le joueur en chasuble sur catch-and-shoot ou coupe côté faible, rebond offensif du joueur en chasuble, ou aide défensive suivie d'un rebond défensif propre. L'équipe avec le plus de points gagne.",
+    "criteres_reussite": [
+      "Le joueur côté faible en attaque obtient au moins 3 tirs ouverts, coupes ou rebonds par série de 5 possessions.",
+      "Le défenseur côté faible a déjà un pied dans la raquette dès que la balle est à l'aile opposée.",
+      "La voix du défenseur en aide guide clairement ses partenaires sur les pénétrations."
+    ],
+    "erreurs_frequentes": [
+      "Rester planté dans le coin côté faible sans bouger ni aller au rebond.",
+      "Remonter vers le sommet pour réclamer la balle alors que deux porteurs animent déjà le côté fort.",
+      "En défense, rester collé dans le coin opposé sans protéger la raquette."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 avec un meneur, un ailier côté fort et un joueur 3-and-D côté faible.",
+      "plus_de_joueurs": "Fais tourner trois équipes de quatre toutes les 4 possessions."
+    },
+    "variante_plus_facile": "Place un plot dans la raquette côté aide pour rappeler visuellement au défenseur poste 3 où poser son pied.",
+    "variante_plus_difficile": "Change le côté de départ en plein milieu de possession par une passe de renversement, obligeant le côté faible à devenir côté fort instantanément.",
+    "progression": "L'exercice suivant place les joueurs dans des cinq aux profils changeants pour tester leur lecture immédiate en 4c4."
+  },
+  {
+    "id": "d28-e5",
+    "lesson_id": "d28",
+    "difficulte": "difficile",
+    "type": "jeu_reduit",
+    "titre": "4c4 cinq aléatoires : lire ses partenaires avant de jouer",
+    "resume": "Avant chaque séquence de 4c4, tu composes des quatuors différents (deux meneurs, aucun meneur ou trois ailiers) pour obliger chacun à identifier son poste en 2 secondes.",
+    "duree_min": 14,
+    "effectif": {"min": 8, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles"],
+    "organisation": "Utilise un demi-terrain en 4c4. Sur le bord du terrain, les joueurs ont chacun un profil ou un brassard (ou tu donnes simplement une contrainte au groupe qui entre : « Vous jouez avec deux meneurs », « Aucun meneur habituel dans ce cinq », « Tout le monde permute après chaque passe »). Dès le coup de sifflet, les quatre attaquants doivent se répartir immédiatement entre poste 1, poste 2, poste 3 et poste intérieur, et garder un écartement parfait pendant 14 secondes.",
+    "deroulement": [
+      {"etape": "Explication de la question réflexe", "duree_min": 2, "description": "Rappelle la question à se poser à chaque entrée : « Avec qui suis-je sur le terrain ? Quel rôle dois-je prendre maintenant ? »"},
+      {"etape": "Manche 1 : cinq à deux meneurs", "duree_min": 5, "description": "Les deux meneurs habituels jouent ensemble avec un arrière qui doit automatiquement glisser en poste 3 côté faible."},
+      {"etape": "Pause régulation", "duree_min": 2, "description": "Analyse comment les joueurs ont réagi quand leur poste habituel était déjà pris."},
+      {"etape": "Manche 2 : cinq sans meneur pur (combo guard)", "duree_min": 5, "description": "Deux arrières et deux ailiers/intérieurs jouent ensemble : l'un prend les commandes en 1/2 au sommet et gère la passe avant le tir."}
+    ],
+    "consignes_coach": [
+      "Pose-toi la question dès l'entrée : avec qui suis-je sur le terrain ?",
+      "Si le poste 1 est déjà occupé, glisse tout de suite en 2 ou en 3 côté faible !",
+      "Si aucun meneur pur n'est là, prends tes responsabilités au sommet : calme le jeu et organise !",
+      "Mêmes fondamentaux partout : triple menace, V-cut, écran de retard et voix forte."
+    ],
+    "regles_et_score": "Possession de 14 secondes. Panier normal : 2 points (3 points derrière l'arc). Bonus collectif : +2 points si toute l'attaque garde des zones distinctes sans aucun regroupement et valide au moins une action typique du rôle adapté (passe décisive d'un combo guard au sommet ou panier/rebond du joueur glissé en poste 3). Malus : -1 point si deux extérieurs se gênent au sommet ou si un joueur refuse de monter la balle en combo guard.",
+    "criteres_reussite": [
+      "L'équipe se place en zones distinctes en moins de 3 secondes au début de chaque possession.",
+      "Les joueurs glissés en poste 1 organisent et trouvent au moins 2 passes décisives par manche.",
+      "Les joueurs glissés en poste 3 côté faible restent actifs sans ballon et au rebond."
+    ],
+    "erreurs_frequentes": [
+      "Jouer exactement de la même manière malgré un changement complet de partenaires.",
+      "Hésiter à prendre le ballon au sommet quand le meneur habituel est absent.",
+      "Se plaindre ou rester passif parce qu'on a été placé côté faible."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 3c3 en faisant entrer un joueur différent à chaque action pour changer la composition du trio.",
+      "plus_de_joueurs": "Fais entrer des vagues de quatre joueurs depuis la ligne médiane toutes les deux possessions pour multiplier les combinaisons."
+    },
+    "variante_plus_facile": "Laisse 5 secondes de concertation verbale aux quatre attaquants avant de siffler le début de la possession.",
+    "variante_plus_difficile": "Effectue un remplacement en direct en cours de séquence et force l'équipe à réajuster les rôles sans arrêter le jeu.",
+    "progression": "Le match à thème final rassemble toute la polyvalence 1, 2 et 3 en 5c5 avec rotations réelles."
+  },
+  {
+    "id": "d28-e6",
+    "lesson_id": "d28",
+    "difficulte": "difficile",
+    "type": "match_a_theme",
+    "titre": "Match à thème 5c5 : jeu sans poste figé (1, 2 et 3 interchangeables)",
+    "resume": "Match 5c5 avec changements fréquents et permutations en jeu où chaque extérieur doit prouver sa polyvalence entre meneur, arrière et ailier.",
+    "duree_min": 18,
+    "effectif": {"min": 10, "ideal": 12, "max": 15},
+    "categories": ["U13", "U15", "U18"],
+    "materiel": ["ballons", "plots", "chasubles", "tableau de score"],
+    "organisation": "Utilise tout le terrain (ou un demi-terrain en 5c5 si un seul panier est disponible) avec deux équipes de cinq et les éventuels remplaçants. Pendant les deux mi-temps de 5 minutes, tu effectues des rotations rapides ou tu interdis au même joueur de monter deux ballons de suite au sommet : les trois extérieurs doivent donc alterner naturellement entre poste 1, poste 2 et poste 3 sur des possessions successives. Les joueurs sur le banc ou toi-même notez les points bonus de polyvalence.",
+    "deroulement": [
+      {"etape": "Briefing sur le basket positionless", "duree_min": 3, "description": "Rappelle la règle d'or : mêmes fondamentaux, mais adaptation immédiate de la zone et de la priorité entre 1 (organiser), 2 (tirer/relayer) et 3 (couper/rebonder/aider)."},
+      {"etape": "Mi-temps 1 : rotation des rôles entre possessions", "duree_min": 5, "description": "Match 5c5 où le joueur qui remonte la balle ne peut pas remonter deux attaques d'affilée : les autres doivent prendre le relais en 1 pendant qu'il glisse en 2 ou 3."},
+      {"etape": "Temps-mort coaching", "duree_min": 2, "description": "Corrige les éventuels doublons de zones et félicite les meilleures adaptations côté faible ou à la mène."},
+      {"etape": "Mi-temps 2 : jeu libre et cinq variés", "duree_min": 5, "description": "Jeu totalement libre avec remplacements fréquents ; chaque joueur doit se situer immédiatement par rapport à ses quatre partenaires."},
+      {"etape": "Bilan final de fin de cycle", "duree_min": 3, "description": "Annonce le score, fais verbaliser ce que chacun a découvert sur les trois postes extérieurs et félicite la polyvalence du groupe."}
+    ],
+    "consignes_coach": [
+      "Nouveau porteur, nouvelle répartition : qui organise au sommet, qui tire à l'aile, qui coupe en 3 ?",
+      "Zéro embouteillage au sommet : si le milieu est pris, file vers l'aile ou le coin libre !",
+      "En poste 1, fais d'abord jouer l'équipe ; en poste 3, attaque le rebond et parle en côté aide !",
+      "Gardez la même exigence défensive quel que soit le joueur face à vous."
+    ],
+    "regles_et_score": "Match en deux périodes de 5 minutes. Panier normal : 2 points (3 points derrière l'arc). Bonus de polyvalence (+1 point chacun) : panier inscrit après une remontée et organisation propre par un arrière ou ailier en combo guard ; panier ou rebond offensif capté par le joueur ayant glissé en poste 3 côté faible ; stop défensif avec annonce vocale claire du défenseur côté aide. Malus : -1 point si deux extérieurs restent collés dans la même zone pendant plus de 2 secondes. L'équipe totalisant le plus de points gagne.",
+    "criteres_reussite": [
+      "Tous les joueurs extérieurs ont occupé efficacement au moins deux des trois postes (1, 2 et 3) pendant le match.",
+      "Moins de 2 regroupements d'extérieurs dans la même zone sur l'ensemble de la rencontre.",
+      "La qualité de l'organisation, de l'espacement et des aides côté faible reste stable malgré les rotations."
+    ],
+    "erreurs_frequentes": [
+      "Refuser de remonter la balle ou de poser le jeu quand le meneur habituel glisse dans le coin.",
+      "Oublier d'écarter le jeu et rester groupés autour du cercle central.",
+      "Négliger le rebond et les coupes quand on occupe temporairement le poste 3.",
+      "Perdre ses repères d'aide défensive côté faible après une permutation en attaque."
+    ],
+    "adaptation_effectif": {
+      "moins_de_joueurs": "Joue en 4c4 sur demi-terrain avec la même règle d'interdiction pour un même joueur d'occuper le sommet deux fois de suite.",
+      "plus_de_joueurs": "Fais tourner trois équipes de cinq toutes les 4 minutes ; l'équipe en attente arbitre les doublons de zone et compte les bonus de polyvalence."
+    },
+    "variante_plus_facile": "Annonce à voix haute avant chaque remise en jeu qui occupe le poste 1 sur l'attaque qui arrive.",
+    "variante_plus_difficile": "Autorise la défense à presser tout-terrain après chaque panier marqué pour tester la capacité de n'importe quel extérieur à remonter la balle et organiser.",
+    "progression": "Bilan complet du niveau débutant : ton groupe maîtrise désormais les fondamentaux individuels, les règles FIBA et la polyvalence collective."
+  }
+]

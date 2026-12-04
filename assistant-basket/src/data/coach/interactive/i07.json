@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le jeu : le 1 fixe l'aile gauche avec le 5 au bloc gauche, tandis que le 2 attend au sommet. Comme D2 tourne les yeux vers la balle, tu demandes au 4 de glisser silencieusement dans son angle mort pour poser un flare screen vers l'aile faible."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 4 se plante dos à la touche droite, juste derrière la hanche de D2, pendant que le 5 fixe D5 au bloc gauche. Tu demandes au 2 un vif pas vers le 1 pour attirer D2, puis de fuir à pleine vitesse par-dessus le flare screen vers l'aile faible ouverte."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D2 se heurte au flare screen du 4 et reste bloqué loin du ballon. Le 2 s'élargit derrière l'arc à droite, mains prêtes, pendant que le 5 maintient la pression intérieure. Tu demandes au 1 d'envoyer une skip pass haute et tendue par-dessus la défense pour déclencher le tir."
+    },
+    {
+      "type": "role",
+      "texte": "Tu demandes à ton 2 d'adapter sa course à la lecture de D2 : si D2 anticipe trop haut par-dessus l'écran pour couper le tir, le 2 coupe back-door vers le cercle pour la passe du 1. Si D2 plonge tôt dessous, le 2 inverse en change cut vers le sommet."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 part vers l'aile sans feinter vers le 1 ou reste trop proche du ballon au lieu d'élargir à 3 points, laissant D2 revenir sur une passe lente. Depuis le banc, exige une feinte nette, une course large et une passe tendue."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le flare screen : le receveur feinte vers le ballon, explose dans l'angle mort vers l'aile faible pour recevoir la skip pass en rythme, et punit toute anticipation du défenseur par un change cut ou un back-door."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "flare screen",
+      "situation": "Ton meneur tient la balle à l'aile gauche pendant que ton shooteur attend au sommet. Demande à l'ailier fort de venir se placer derrière la hanche du défenseur du shooteur, puis à celui-ci de feinter vers le ballon avant de fuir vers l'aile droite ouverte."
+    },
+    {
+      "mot": "skip pass",
+      "situation": "Après un flare screen, ton shooteur s'écarte complètement seul dans le coin droit pendant que toute la défense reste resserrée côté ballon à gauche. Exige du porteur une passe transversale rapide et tendue par-dessus les bras pour armer le tir à 3 points."
+    },
+    {
+      "mot": "change cut",
+      "situation": "Ton shooteur amorce sa fuite derrière le flare screen vers l'aile droite, mais son défenseur anticipe en plongeant très tôt sous le poseur pour couper la passe au coin. Donne-lui la consigne de planter son appui et de repartir en sens inverse vers le sommet."
+    },
+    {
+      "mot": "angle mort",
+      "situation": "Pendant que ton meneur fixe l'aile gauche, le défenseur opposé recule vers la raquette en gardant les yeux rivés sur le ballon. Envoie un coéquipier glisser silencieusement juste derrière son épaule, hors de son champ de vision, pour poser un écran surprise."
+    },
+    {
+      "mot": "back-door",
+      "situation": "Sur le flare screen, le défenseur monte très haut par-dessus l'écran pour interdire le tir à 3 points dans le coin, abandonnant la raquette derrière lui. Demande à l'attaquant de couper aussitôt vers le cercle dans son dos pour recevoir la passe."
+    },
+    {
+      "mot": "aile faible",
+      "situation": "Le ballon est à gauche sur un duel ou un pick and roll, et le défenseur opposé s'enfonce dans la peinture pour surveiller la raquette. Profite de ce relâchement de ce côté opposé au ballon en y envoyant ton shooteur derrière un écran de fuite."
+    }
+  ]
+}

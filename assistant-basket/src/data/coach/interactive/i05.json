@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le rapport de force : D5, plus lourd, défend le 5 au coude droit, pendant que 1 et 3 écartent dans les coins. Tu demandes au 2 en pointe droite d'appliquer le hunting : il appelle le 5 pour poser l'écran au sommet afin de provoquer un switch favorable."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D2 et D5 annoncent le switch sur l'écran du 5. Le 2 se retrouve face au lent D5 au large et décale le ballon à l'aile droite, tandis que le 5 exploite le mismatch contre le petit D2 en plongeant vers le poste bas, avec 1 et 3 écartés."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Dès que le 2 passe à l'aile droite, le 5 verrouille D2 dans son dos en seal au poste bas. Avec 1 et 3 bien écartés côté gauche pour fixer D1 et D3, tu demandes au 2 d'envoyer une passe lobée propre au 5 devant le cercle."
+    },
+    {
+      "type": "role",
+      "texte": "Si la passe intérieure est coupée, tu demandes à ton 2 d'isoler D5 à l'aile droite pendant que 1, 3 et 5 libèrent tout le côté droit. Comme D5 craint la vitesse de pénétration et recule, le 2 déclenche un vif step-back derrière l'arc pour sanctionner."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : 1 et 3 se rapprochent de la raquette pour regarder le duel après le switch, permettant à D1 et D3 d'aider sans effort sur le seal et le drive. Depuis le banc, exige que les non-porteurs restent collés aux coins pour préserver l'espace."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur un switch : chercher d'abord le 5 qui réussit son seal au poste bas face au petit défenseur sur le mismatch, puis, si la passe est fermée, isoler le grand au large avec un step-back ou un drive rapide."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "switch",
+      "situation": "Sur un pick and roll au sommet, les deux défenseurs échangent leurs attaquants pour ne pas prendre de retard. Donne la consigne à ton équipe de reconnaître immédiatement ce changement et d'attaquer l'un des deux duels déséquilibrés avant que l'adversaire ne se réorganise."
+    },
+    {
+      "mot": "mismatch",
+      "situation": "Après un switch sur l'aile, ton meneur rapide se retrouve face au pivot adverse au large, tandis que ton intérieur a un petit arrière dans son dos près du cercle. Demande au porteur de lire vite lequel des deux avantages physiques est le plus facile à punir."
+    },
+    {
+      "mot": "seal",
+      "situation": "Suite à un changement défensif, ton pivot plonge dans la raquette et place le petit défenseur derrière ses hanches en levant une main cible. Exige qu'il tienne fermement sa position et que l'ailier lui envoie une passe lobée propre par-dessus le défenseur bloqué."
+    },
+    {
+      "mot": "hunting",
+      "situation": "Le pivot adverse est lourd sur ses appuis et défend en retrait. Demande à ton meilleur créateur au large d'appeler précisément le joueur gardé par ce pivot pour venir poser l'écran, afin de provoquer le switch et d'obtenir un un-contre-un favorable."
+    },
+    {
+      "mot": "step-back",
+      "situation": "Ton arrière isole un défenseur plus grand et plus lent à l'aile pendant que ses coéquipiers écartent le jeu à l'opposé. Si le grand recule d'un pas pour protéger la pénétration, demande au porteur de pousser un dribble vif en arrière pour sanctionner à 3 points."
+    },
+    {
+      "mot": "poste bas",
+      "situation": "Après un switch, ton grand joueur se retrouve gardé par un défenseur beaucoup plus petit près du cercle. Demande-lui de s'ancrer solidement sur le côté de la raquette, dos au défenseur, et à ses partenaires d'écarter le jeu pour le servir à l'intérieur."
+    }
+  ]
+}

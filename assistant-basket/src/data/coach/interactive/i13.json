@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe le terrain : le 1 tient la balle au sommet face à D1, le 3 écarte dans le coin gauche, et D2 serre le 2 de près pour couper la passe à l'aile droite. Tu demandes au 2 un V-cut tranchant ou un L-cut pour casser cette pression."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Pour le V-cut, tu demandes au 2 d'engager deux pas appuyés vers la raquette afin d'emmener D2 dedans, de planter fermement son pied intérieur, puis d'exploser vers l'arc mains prêtes. Dès que le 2 ressort, le 1 lui adresse la passe à l'aile droite."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Le 2 attrape la balle à l'aile droite fléchi en triple menace, pendant que le 3 garde l'écartement au coin gauche. Voyant D2 arriver hors d'équilibre sur son tir, le 2 balaie la balle bas sous ses bras par un rip-through et explose vers le cercle."
+    },
+    {
+      "type": "role",
+      "texte": "Depuis le block bas droit, tu demandes au 2 de travailler le L-cut ou up-and-out : il monte droit jusqu'au coude comme pour poser un écran, plante un angle net à 90 degrés, puis sprinte vers l'aile droite pour recevoir la passe du 1."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur collective classique : le 2 court à vitesse molle et arrondit son V-cut ou son L-cut en banane sans angle net, permettant à D2 d'anticiper et de couper la ligne de passe avec le 1. Depuis le banc, exige un changement de rythme sec et anguleux."
+    },
+    {
+      "type": "retenir",
+      "texte": "La consigne à retenir pour l'équipe sur le démarquage : engager fort vers l'intérieur ou monter droit depuis le block, changer brutalement de rythme sur un angle net pour recevoir ouvert, puis s'installer en triple menace prêt pour le tir ou le rip-through."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "V-cut",
+      "situation": "Ton arrière est bloqué à l'aile droite par un défenseur qui coupe la ligne de passe pendant que le meneur tient la balle au sommet. Demande au receveur de faire deux pas francs vers la raquette, de planter son pied intérieur et d'exploser vers l'arc, mains prêtes."
+    },
+    {
+      "mot": "L-cut",
+      "situation": "Ton ailier se trouve près du poste bas gauche alors que le meneur cherche un appui depuis la tête de raquette. Demande-lui de monter droit le long de la raquette jusqu'au coude comme pour poser un écran, puis de sprinter à angle droit vers l'aile."
+    },
+    {
+      "mot": "block",
+      "situation": "Après une coupe sous le panier, ton joueur se replace à droite, juste à l'extérieur de la raquette près de la ligne de fond. Utilise ce repère bas pour lui faire lancer sa remontée en angle droit dès que le porteur cherche une sortie de balle."
+    },
+    {
+      "mot": "triple menace",
+      "situation": "À l'aile droite, ton joueur attrape la passe après un V-cut face à un défenseur qui revient en retard. Exige qu'il se réceptionne fléchi, ballon protégé près de la hanche, afin de pouvoir immédiatement tirer, passer ou démarrer en dribble."
+    },
+    {
+      "mot": "rip-through",
+      "situation": "Ton arrière reçoit le ballon à l'aile après un L-cut et son défenseur vient aussitôt coller ses mains haut pour contester le tir. Demande-lui de balayer vivement le ballon par le bas sous les bras adverses et d'exploser en dribble vers la raquette."
+    },
+    {
+      "mot": "up-and-out",
+      "situation": "Un défenseur verrouille ton extérieur près de la ligne de fond côté droit. Donne-lui la consigne de monter d'abord verticalement vers la ligne des lancers francs pour aspirer l'adversaire, puis de changer de direction à 90 degrés pour ressortir net à l'aile."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Dans le basket positionless moderne, chaque joueur adapte sa zone selon le cinq aligné. Sur cette organisation face à D1, D2, D3, D4 et D5, 1 mène au sommet, 3, 4 et 5 tiennent le côté gauche, et 2 occupe son poste d'arrière prêt pour un catch-and-shoot."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si aucun meneur de métier n'est en jeu, fais basculer 2 en combo guard. Il remonte au sommet diriger l'attaque face à D2 pendant que 1 libère l'espace vers le coin droit avec D1, et que 3, 4 et 5 maintiennent l'équilibre à gauche."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Quand tu alignes deux autres meneurs, fais glisser 2 en ailier 3-and-D sur l'aile droite côté faible pendant que 1 reste au sommet et que 4 et 5 fixent les aides. 2 laisse 3 attaquer l'aile gauche face à D3 tout en préparant son tir."
+    },
+    {
+      "type": "role",
+      "texte": "En rôle 3-and-D côté faible dans le coin droit, demande à 2 de sanctionner en catch-and-shoot sur la passe de 3 qui attire l'aide, pendant que 1, 4 et 5 équilibrent le jeu. En défense, fais reculer D2 côté aide, un pied dans la raquette pour parler tôt."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique de ton cinq : deux extérieurs comme 1 et 2 restent collés en haut de la raquette au lieu d'écarter, permettant à D1 et D2 de verrouiller deux joueurs d'un coup. Depuis le banc, exige que chacun occupe une zone distincte."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé en basket positionless : apprends à tes joueurs à lire le cinq aligné. Selon la rotation, le n°2 organise en combo guard au sommet, menace en catch-and-shoot sur l'aile, ou bascule en 3-and-D côté faible en attaque et côté aide en défense."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "positionless",
+      "situation": "Après des remplacements, deux arrières se retrouvent ensemble sur le terrain sans meneur de métier. Dans cet esprit positionless, demande à l'un des deux de prendre la balle au sommet pour organiser pendant que l'autre étire l'aile."
+    },
+    {
+      "mot": "combo guard",
+      "situation": "Ton meneur sort souffler et tu envoies un autre tireur sur le parquet à la place de l'arrière sur l'aile. Fais basculer ton joueur en combo guard : il remonte la balle sous les huit secondes, lance l'attaque au sommet puis se replace pour tirer."
+    },
+    {
+      "mot": "3-and-D",
+      "situation": "Tu alignes deux meneurs rapides qui aiment attaquer la raquette aux côtés de ton ailier polyvalent. Demande-lui d'endosser le rôle de 3-and-D dans le coin côté faible : verrouiller le meilleur extérieur adverse en défense et punir à trois points sur les passes ressorties."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "Même entouré de deux meneurs sur le terrain, ton arrière garde comme arme principale son catch-and-shoot sur l'aile ou dans le coin gauche. Exige qu'il prépare ses appuis avant même la passe ressortie pour déclencher son tir dans le rythme."
+    },
+    {
+      "mot": "côté faible",
+      "situation": "Ton joueur glisse au poste d'ailier n°3 dans le coin gauche pendant que l'attaque opère à droite. Rappelle-lui d'exploiter ce placement côté faible pour couper fort au cercle si son défenseur tourne la tête ou attaquer le rebond offensif."
+    },
+    {
+      "mot": "côté aide",
+      "situation": "En défense, le ballon adverse descend sur l'aile droite pendant que ton ailier protège l'opposé. Place-le côté aide, un pied dans la peinture avec tout le terrain devant lui, pour annoncer les écrans à voix haute et aider près du cercle."
+    }
+  ]
+}

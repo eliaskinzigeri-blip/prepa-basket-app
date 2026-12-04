@@ -1,0 +1,50 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Lorsque 3 arme un tir à l'aile gauche, répartis les rôles sur tout le terrain : 4 et 5 attaquent le rebond devant D4 et D5 pour chercher une seconde chance à 14 secondes en FIBA, pendant que 2 tient l'aile droite et que 1 recule au centre en safety."
+    },
+    {
+      "type": "mecanique",
+      "texte": "D4 et D5 ferment la raquette par un box-out solide, tandis que 1 veille loin derrière. Demande à 5 de feinter d'un côté pour contourner D5 sans pousser son dos, à 4 de lutter au cercle et à 2 d'observer la trajectoire depuis l'aile droite pour les rebonds longs."
+    },
+    {
+      "type": "mecanique",
+      "texte": "5 arrache le rebond offensif et offre une seconde chance avec 14 secondes à l'horloge, pendant que 1 reste en sécurité et que 3 et 4 fixent leurs défenseurs. Comme la défense est groupée sous le cercle, tu demandes à 5 de ressortir aussitôt la balle vers 2 sur l'aile droite."
+    },
+    {
+      "type": "role",
+      "texte": "Quand 4 prend le tir près du bloc gauche pendant que 3 et 5 couvrent le secteur intérieur et que 1 est déjà replié, tu demandes à 2, placé haut à la pointe droite, de privilégier la safety : il recule aussitôt avec 1 pour couper toute passe de relance."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique : les cinq attaquants foncent sous l'arceau en oubliant la safety, et 2 pousse D2 dans le dos sur son box-out. Résultat : faute offensive et D1 file seul en contre-attaque. Depuis le banc, maintiens toujours un ou deux arrières en repli."
+    },
+    {
+      "type": "retenir",
+      "texte": "À retenir pour l'équipe sur chaque tir : les intérieurs 4 et 5 contournent le box-out pour la seconde chance, pendant que 1 et 2 reculent en safety pour couper la passe de relance. À l'opposé du tir, reste vigilant sur les rebonds longs."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "safety",
+      "situation": "Au moment où un ailier déclenche un tir depuis le coin droit, le joueur placé au sommet ne doit jamais foncer sous le cercle. Exige que ce joueur agisse en safety en reculant aussitôt vers le milieu du terrain pour couper la passe de relance et protéger l'axe central."
+    },
+    {
+      "mot": "box-out",
+      "situation": "Quand le meneur tire depuis le sommet et que les défenseurs exécutent un box-out pour bloquer tes joueurs sur place, apprends à tes rebondeurs offensifs à lire le contact. S'il n'y a pas d'ancrage réel, ils feintent d'un côté et contournent proprement sans pousser le dos."
+    },
+    {
+      "mot": "rebonds longs",
+      "situation": "Sur un tir à trois points pris depuis l'aile droite, l'extérieur placé à l'opposé ne doit pas s'enfoncer sous l'arceau parmi les grands. Demande-lui de rester en périphérie pour anticiper les rebonds longs, capter le ballon à cinq mètres et relancer l'attaque."
+    },
+    {
+      "mot": "seconde chance",
+      "situation": "Lorsque ton pivot s'arrache dans la raquette pour capter le rebond offensif d'un tir manqué, il offre une seconde chance avec 14 secondes au chrono en FIBA. Demande-lui de ressortir vite la balle vers un tireur ouvert dans le coin si la défense s'est refermée sous le cercle."
+    },
+    {
+      "mot": "passe de relance",
+      "situation": "Dès que l'adversaire capte le rebond défensif sous son panier, ton joueur en sécurité arrière doit reculer aussitôt dans l'axe central pour fermer la passe de relance vers leur meneur. Insiste depuis le banc pour casser leur élan et les forcer à remonter lentement."
+    }
+  ]
+}

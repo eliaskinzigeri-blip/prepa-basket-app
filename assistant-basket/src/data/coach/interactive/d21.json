@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 2 et 5 qui jouent un pick and roll au sommet pendant que D3 surveille l'aide dans le coin gauche. D5 doit annoncer tôt l'écran à droite pour aider D2. Dis à D2 que son choix défensif dépend d'abord du danger de tir de 2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Contre un bon shooteur comme 2, demande à D2 de passer go over pendant que D5 contient le côté balle et D3 couvre la peinture. D2 baisse ses hanches, fait un skinny up de profil et se faufile entre 5 et 2."
+    },
+    {
+      "type": "mecanique",
+      "texte": "Si 2 est peu adroit de loin mais rapide en dribble, fais passer D2 en go under pendant que D5 protège le couloir de passe. D2 glisse derrière 5, côté panier, pour couper l'accès à la raquette tandis que D3 tient l'aide."
+    },
+    {
+      "type": "role",
+      "texte": "Sur un écran sans ballon de 5 pour 2 vers l'aile droite, avec 1 balle en main face à D1, demande à D2 de ne jamais lâcher 2. Il doit le suivre en trail, collé sur sa hanche, pendant que D5 contrôle l'axe."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique sur écran porteur : D2 passe go under derrière 5 face à un bon tireur et D5 reste trop bas, offrant à 2 un trois points grand ouvert. Depuis le banc, annonce le profil du porteur avant même que l'écran arrive."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé pour l'équipe : le défenseur du poseur annonce tôt l'écran. Exige de passer go over en skinny up contre un shooteur, go under contre un dribbleur, et de chasser en trail sur chaque écran sans ballon pour gêner la réception."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "pick and roll",
+      "situation": "L'arrière et le pivot adverses déclenchent un pick and roll sur l'aile droite pendant que les aides s'ajustent. Exige du défenseur du poseur qu'il crie tôt « Écran gauche ! » afin que son partenaire baisse les hanches et choisisse dessus ou dessous."
+    },
+    {
+      "mot": "go over",
+      "situation": "Un excellent tireur à trois points reçoit un écran en haut de la raquette pendant que ton pivot contient l'axe. Ordonne au défenseur du porteur de passer go over, pied intérieur devant le poseur, pour rester collé à sa hanche et interdire le tir."
+    },
+    {
+      "mot": "go under",
+      "situation": "Le porteur adverse est un dribbleur rapide mais peu adroit de loin quand son pivot pose un écran à gauche. Crie à ton défenseur de passer go under derrière le dos du poseur, côté raquette, pour lui couper immédiatement le chemin vers le panier."
+    },
+    {
+      "mot": "skinny up",
+      "situation": "Ton pivot annonce « Écran droite ! » pendant que ton arrière presse un shooteur en haut de la raquette. Demande à ton défenseur d'exécuter un skinny up — épaules de profil et hanches basses — pour glisser dans l'espace étroit entre poseur et porteur."
+    },
+    {
+      "mot": "trail",
+      "situation": "L'arrière adverse court du coin gauche vers l'aile en passant derrière un écran sans ballon de son ailier fort. Pour lui interdire un tir facile à la réception, demande à son défenseur de le poursuivre en trail, collé sur sa hanche extérieure."
+    },
+    {
+      "mot": "écrans croisés",
+      "situation": "L'ailier adverse coupe vers le coin droit en profitant d'écrans croisés posés près de la raquette pendant que les aides surveillent la balle. Demande aux défenseurs concernés de communiquer tôt pour que le poursuivant reste mince et évite le choc."
+    }
+  ]
+}

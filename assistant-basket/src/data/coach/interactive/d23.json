@@ -1,0 +1,54 @@
+{
+  "etapes": [
+    {
+      "type": "idee",
+      "texte": "Observe 2 dans le coin droit : ce shooteur prépare son tir en catch-and-shoot bien avant de toucher la balle. Pendant que D1 contient 1 au sommet et que D5 surveille 5 au poste, demande à D2 de contester sa course avant même la passe."
+    },
+    {
+      "type": "mecanique",
+      "texte": "2 contourne l'écran de 5 ou des écrans croisés pour remonter à l'aile droite, tandis que D1 maintient la pression sur 1 et que D5 annonce l'écran. Exige de D2 qu'il le suive en trail, collé sur sa hanche, pour lui casser son rythme."
+    },
+    {
+      "type": "mecanique",
+      "texte": "1 réussit la passe à l'aile mais D2 a gardé la pression, pendant que D1 et D5 ferment les lignes intérieures. Demande à D2 de contester droit vers le haut sans toucher la landing space de 2 pour l'obliger à poser un dribble."
+    },
+    {
+      "type": "role",
+      "texte": "Quand 1 attaque vers la droite face à D1 et que 2 attend à une passe, pendant que D5 protège la raquette, ordonne à D2 de ne jamais abandonner le shooteur. Il fait un stunt rapide vers 1 puis revient sur 2 en enchaînant ses close-outs."
+    },
+    {
+      "type": "erreur",
+      "texte": "L'erreur classique que tu dois stopper : D2 arrive lancé sur 2 qui arme à trois points et saute dans sa landing space, offrant trois lancers francs alors que D1 est déjà revenu en soutien. Depuis le banc, crie de freiner bas et de sauter verticalement."
+    },
+    {
+      "type": "retenir",
+      "texte": "Consigne clé face au shooteur : gêne-le avant la passe et fais-le chasser en trail à travers écrans croisés ou simples. Exige une contestation verticale sans toucher la landing space, et utilise le stunt côté fort pour protéger les aides."
+    }
+  ],
+  "vocab": [
+    {
+      "mot": "trail",
+      "situation": "L'arrière adverse part du coin droit et contourne un écran de son pivot pour remonter sur l'aile pendant que ton pivot annonce l'obstacle. Demande à ton défenseur de le poursuivre en trail, collé sur sa hanche avec une main haute, pour casser son rythme."
+    },
+    {
+      "mot": "catch-and-shoot",
+      "situation": "Le meilleur tireur adverse sort d'écrans sur l'aile gauche pour un catch-and-shoot instantané pendant que ton équipe verrouille le ballon. Exige de son défenseur qu'il conteste sa ligne de passe et lui colle la hanche avant réception pour l'obliger à dribbler."
+    },
+    {
+      "mot": "landing space",
+      "situation": "Malgré la poursuite, l'arrière adverse parvient à armer un tir à trois points dans le coin droit. Crie à ton défenseur de sauter droit vers le haut, main devant les yeux, sans jamais empiéter sur son landing space afin d'éviter trois lancers francs."
+    },
+    {
+      "mot": "close-outs",
+      "situation": "Le meneur adverse pénètre puis renverse vers le shooteur sur l'aile gauche pendant que la défense coulisse. Exige de tes défenseurs qu'ils enchaînent des close-outs disciplinés : sprint fort sur les deux tiers, petits pas pour freiner bas et main haute."
+    },
+    {
+      "mot": "stunt",
+      "situation": "Le meneur adverse pénètre depuis le haut de la raquette alors que ton défenseur garde l'arrière shooteur à une passe sur l'aile droite. Ordonne à ton ailier de ne pas abandonner le tireur, mais de faire un stunt agressif d'un pas avant de revenir vite."
+    },
+    {
+      "mot": "écrans croisés",
+      "situation": "L'arrière et l'ailier adverses utilisent des écrans croisés sous le cercle pour libérer leur shooteur dans le coin gauche. Exige une communication précoce entre tes défenseurs concernés pour que le poursuivant reste vigilant avant la passe et coupe l'appel."
+    }
+  ]
+}
