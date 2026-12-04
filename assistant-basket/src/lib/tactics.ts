@@ -58,7 +58,7 @@ function sanitizeScene(s: any): Scene | null {
  * à chaque « Continuer », même si l'IA a redessiné presque les mêmes positions.
  */
 export function advanceFrame(prev: Scene, next: Scene): Scene {
-  const byId = new Map(prev.attaque.map((u) => [u.id, u]));
+  const byId = new Map([...prev.attaque, ...prev.defense].map((u) => [u.id, u]));
   const target = (v: Pos): Pt | null => {
     if (typeof v === "string") { const u = [...prev.attaque, ...prev.defense].find((x) => x.id === v); return u ? resolve(u.pos) : v in SPOTS ? SPOTS[v] : null; }
     return v;
@@ -77,13 +77,14 @@ export function advanceFrame(prev: Scene, next: Scene): Scene {
   }
   if (!moved.size && holder === (prev.attaque.find((u) => u.balle)?.id ?? null)) return next;
   const nextIds = new Set(next.attaque.map((u) => u.id));
+  const nextDef = next.defense.map((u) => (moved.has(u.id) ? { ...u, pos: moved.get(u.id) as Pos } : u));
   const base = next.attaque.length >= prev.attaque.length ? next.attaque : [...next.attaque, ...prev.attaque.filter((u) => !nextIds.has(u.id))];
   const attaque = base.map((u) => {
     const { balle: _b, ...rest } = u;
     const at = moved.get(u.id);
     return { ...rest, pos: (at ?? u.pos) as Pos, ...(u.id === holder ? { balle: true } : {}) };
   });
-  return { ...next, attaque };
+  return { ...next, attaque, defense: nextDef };
 }
 
 export function sanitizeSchemas(raw: unknown): TacticSchema[] {
@@ -96,6 +97,12 @@ export function sanitizeSchemas(raw: unknown): TacticSchema[] {
       return sc ? [{ legende: String(e?.legende ?? "").slice(0, 400), scene: sc }] : [];
     });
     for (let k = 1; k < frames.length; k++) frames[k] = { ...frames[k], scene: advanceFrame(frames[k - 1].scene, frames[k].scene) };
+    const press = /pression|tout.terrain|presse|piège|piege/i.test([o?.titre, o?.explication, ...frames.map((f) => f.legende)].join(" "));
+    if (o?.phase === "defense" && !press) {
+      // défense installée : nos défenseurs restent dans la zone du panier (jamais au-delà du haut de la raquette)
+      const hold = (sc: Scene): Scene => ({ ...sc, defense: sc.defense.map((u) => { const [x, y] = resolve(u.pos); return y > 46 ? { ...u, pos: [x, 46] as Pt } : u; }) });
+      for (let k = 0; k < frames.length; k++) frames[k] = { ...frames[k], scene: hold(frames[k].scene) };
+    }
     const single = sanitizeScene(o?.scene);
     const scene = frames.length ? frames[frames.length - 1].scene : single;
     if (!scene) continue;

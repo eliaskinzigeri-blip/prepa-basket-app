@@ -22,6 +22,11 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
         {screens.map((_, n) => <span key={n} className={n <= k ? "on" : ""} />)}
       </div>
       {s.scene ? <Court scene={s.scene} stepKey={`${s.title}-${k}`} /> : null}
+      {s.scene ? (
+        <p className="lbl" style={{ margin: "6px 2px 0" }}>
+          {s.schema?.phase === "defense" ? "Rouge = tes défenseurs · Blanc = l'attaque adverse. Le panier est en haut." : "Blanc = l'équipe qui attaque · Rouge = l'équipe qui défend. Le panier est en haut."}
+        </p>
+      ) : null}
       <div className="pb-glass lp-text" aria-live="polite">
         <small className="lbl">{s.label}</small>
         <h2 className="s" style={{ margin: "0 0 8px" }}>{s.title}</h2>

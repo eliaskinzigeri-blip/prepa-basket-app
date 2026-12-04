@@ -71,3 +71,14 @@ describe("advanceFrame", () => {
     expect(f.attaque.find((u) => u.id === "1")!.balle).toBeUndefined();
   });
 });
+
+describe("défense installée", () => {
+  it("ramène les défenseurs trop hauts près du panier et suit leurs flèches", () => {
+    const [sc] = sanitizeSchemas([{ titre: "Zone 2-3", phase: "defense", explication: "", etapes: [
+      { legende: "a", scene: { attaque: [{ id: "1", pos: "sommet", balle: true }], defense: [{ id: "D1", pos: "pointe_g" }, { id: "D2", pos: "pointe_d" }], fleches: [{ type: "coupe", de: "D1", vers: [20, 30] }] } },
+      { legende: "b", scene: { attaque: [{ id: "1", pos: "sommet", balle: true }], defense: [{ id: "D1", pos: "pointe_g" }, { id: "D2", pos: "pointe_d" }], fleches: [] } },
+    ] }]);
+    expect(sc.etapes![0].scene.defense.every((u) => (u.pos as number[])[1] <= 46)).toBe(true);
+    expect(sc.etapes![1].scene.defense.find((u) => u.id === "D1")!.pos).toEqual([20, 30]);
+  });
+});
