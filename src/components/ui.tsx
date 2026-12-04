@@ -2,6 +2,7 @@ import { memo, useEffect, useRef, type ReactNode } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { Icon, type IconName } from "./Icon";
 import { num } from "../lib/format";
+import { isNative } from "../native";
 
 export function IconButton({ icon, label, onClick, small, dot, style }: { icon: IconName; label: string; onClick?: () => void; small?: boolean; dot?: boolean; style?: React.CSSProperties }) {
   return (
@@ -88,16 +89,19 @@ export function Toggle({ on, onChange, label }: { on: boolean; onChange: (v: boo
 const TABS: { to: string; icon: IconName; label: string }[] = [
   { to: "/", icon: "home", label: "Accueil" },
   { to: "/calendrier", icon: "cal", label: "Calendrier" },
+  { to: "/lecons", icon: "ball", label: "Leçons" },
   { to: "/nutrition", icon: "food", label: "Nutrition" },
   { to: "/progres", icon: "chart", label: "Progrès" },
   { to: "/profil", icon: "user", label: "Profil" },
 ];
 
 export const BottomNav = memo(function BottomNav() {
+  // Les leçons de stratégie ne sont disponibles que dans l'app native.
+  const tabs = TABS.filter((t) => t.to !== "/lecons" || isNative());
   return (
     <div className="navwrap">
       <nav className="pb-nav" aria-label="Navigation principale">
-        {TABS.map((t) => (
+        {tabs.map((t) => (
           <NavLink key={t.to} to={t.to} end={t.to === "/"} className={({ isActive }) => (isActive ? "on" : "")} aria-label={t.label}>
             {({ isActive }) => (
               <>
