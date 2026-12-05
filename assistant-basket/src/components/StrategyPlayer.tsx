@@ -23,8 +23,11 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
       </div>
       {s.scene ? <Court scene={s.scene} stepKey={`${s.title}-${k}`} /> : null}
       {s.scene ? (
-        <p className="lbl" style={{ margin: "6px 2px 0" }}>
-          {s.schema?.phase === "defense" ? "Rouge = tes défenseurs · Blanc = l'attaque adverse. Le panier est en haut." : "Blanc = l'équipe qui attaque · Rouge = l'équipe qui défend. Le panier est en haut."}
+        <p className="lbl" style={{ margin: "8px 2px 0", display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
+          <strong style={{ padding: "3px 10px", borderRadius: 999, background: s.scene.equipe === "defense" ? "rgba(255,120,120,.2)" : "rgba(122,99,255,.3)", color: "#fff" }}>
+            {s.scene.equipe === "defense" ? "🛡 Ton équipe DÉFEND" : "🏀 Ton équipe ATTAQUE"}
+          </strong>
+          <span>Violet = ton équipe · Rouge = l'adversaire · Panier en haut</span>
         </p>
       ) : null}
       <div className="pb-glass lp-text" aria-live="polite">

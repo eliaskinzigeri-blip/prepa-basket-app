@@ -8,7 +8,8 @@ export type FlecheType = "passe" | "coupe" | "dribble" | "ecran";
 /** `de` / `vers` : une position nommée, des coordonnées ou l'id d'un joueur de la scène. */
 export interface Fleche { type: FlecheType; de: Pos; vers: Pos; via?: Pos[] }
 export interface Etiquette { pos: Pos; texte: string }
-export interface Scene { attaque: SceneUnit[]; defense: SceneUnit[]; fleches?: Fleche[]; etiquettes?: Etiquette[] }
+/** `equipe` : le côté qui est TON équipe (stratégies). Absent = comportement des exercices (« toi » en surbrillance). */
+export interface Scene { equipe?: "attaque" | "defense"; attaque: SceneUnit[]; defense: SceneUnit[]; fleches?: Fleche[]; etiquettes?: Etiquette[] }
 
 export const SPOTS: Record<string, Pt> = {
   sommet: [50, 56], aile_g: [19, 42], aile_d: [81, 42], coin_g: [7, 13], coin_d: [93, 13],

@@ -51,6 +51,8 @@ function sanitizeScene(s: any): Scene | null {
   });
   return { attaque, defense, fleches, etiquettes };
 }
+/** Notre équipe est dans « defense » pour un schéma de défense, dans « attaque » sinon. */
+const withSide = (sc: Scene, phase: string): Scene => ({ ...sc, equipe: phase === "defense" ? "defense" : "attaque" });
 
 /**
  * Image suivante = résultat des flèches de l'image précédente : celui qui coupe, dribble ou pose l'écran
@@ -103,8 +105,10 @@ export function sanitizeSchemas(raw: unknown): TacticSchema[] {
       const hold = (sc: Scene): Scene => ({ ...sc, defense: sc.defense.map((u) => { const [x, y] = resolve(u.pos); return y > 46 ? { ...u, pos: [x, 46] as Pt } : u; }) });
       for (let k = 0; k < frames.length; k++) frames[k] = { ...frames[k], scene: hold(frames[k].scene) };
     }
+    const ph = (PHASES as readonly string[]).includes(o?.phase) ? (o.phase as string) : "attaque";
+    for (let k = 0; k < frames.length; k++) frames[k] = { ...frames[k], scene: withSide(frames[k].scene, ph) };
     const single = sanitizeScene(o?.scene);
-    const scene = frames.length ? frames[frames.length - 1].scene : single;
+    const scene = frames.length ? frames[frames.length - 1].scene : single ? withSide(single, ph) : null;
     if (!scene) continue;
     out.push({
       titre: String(o.titre ?? "Schéma").slice(0, 80),
