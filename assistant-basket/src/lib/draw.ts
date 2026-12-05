@@ -323,6 +323,9 @@ export function reconnaitre(pts: Pt[], scene: Scene, cote: Cote): { type: Fleche
 // Défense qui suit
 // ---------------------------------------------------------------------------------------------
 
+/** Part de l'écart avec son poste qu'un défenseur libre rattrape à chaque mouvement. */
+const RATTRAPE = 0.6;
+
 export function suivreDefense(s: DrawState, avecFleches: boolean, avant?: Scene): DrawState {
   const old = (avant ?? s.scene).defense;
   const oldPos = new Map(old.map((u) => [u.id, pt(u)]));
@@ -336,6 +339,15 @@ export function suivreDefense(s: DrawState, avecFleches: boolean, avant?: Scene)
     let dx = 0, dy = 0;
     if (screener) { const sp = pt(screener), d = dist(was, sp) || 1; dx = ((was[0] - sp[0]) / d) * 4; dy = ((was[1] - sp[1]) / d) * 4; }
     u.pos = clampPt([was[0] + dx, was[1] + dy], s.terrain);
+  }
+  // Un défenseur libre ne rejoint pas son poste d'un coup : il en rattrape ~60 % à chaque mouvement.
+  // Seul, il revient donc petit à petit ; au fil des coupes il peut prendre du retard et s'éloigner.
+  for (const u of placed.defense) {
+    if (s.bloques.includes(u.id)) continue;
+    const was = oldPos.get(u.id);
+    if (!was) continue;
+    const ideal = pt(u);
+    u.pos = clampPt([round1(was[0] + (ideal[0] - was[0]) * RATTRAPE), round1(was[1] + (ideal[1] - was[1]) * RATTRAPE)], s.terrain);
   }
   const auto: Fleche[] = avecFleches ? [...s.auto] : [];
   if (avecFleches) {

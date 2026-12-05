@@ -168,6 +168,7 @@ describe("appliquerTrait", () => {
     expect(s.auto).toEqual([]);
     s = appliquerTrait(s, line(posOf(s, "1"), posOf(s, "2")), "passe", "attaque");
     expect(holder(s)).toEqual(["2"]);
+    s = appliquerTrait(s, line(posOf(s, "2"), [90, 20]), "coupe", "attaque");
     expect(s.auto.length).toBeGreaterThan(0);
     expect(s.auto.every((f) => f.type === "coupe")).toBe(true);
     expect(versScene(s).fleches!.length).toBe(s.fleches.length + s.auto.length);
@@ -307,5 +308,17 @@ describe("la défense revient sur son joueur", () => {
     const apres = appliquerTrait(s, line(posOf(s, "2"), [30, 40]), "coupe", "attaque");
     expect(apres.bloques).toEqual([]);
     expect(dist(posOf(apres, bloque), posOf(apres, "2"))).toBeLessThan(dist(posOf(s, bloque), posOf(apres, "2")));
+  });
+});
+
+describe("rattrapage progressif de la défense", () => {
+  it("un défenseur en retard revient petit à petit quand l'attaquant ne bouge plus", () => {
+    let s = initialState("attaque");
+    s = appliquerTrait(s, line(posOf(s, "2"), [90, 20]), "coupe", "attaque");
+    const e1 = dist(posOf(s, "D2"), posOf(s, "2"));
+    expect(e1).toBeGreaterThan(3); // il est en retard
+    s = appliquerTrait(s, line(posOf(s, "5"), posOf(s, "5").map((v, i) => v + (i ? 2 : -2)) as Pt), "coupe", "attaque");
+    const e2 = dist(posOf(s, "D2"), posOf(s, "2"));
+    expect(e2).toBeLessThan(e1);
   });
 });
