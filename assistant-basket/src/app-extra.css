@@ -28,3 +28,22 @@
 .opt{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:16px;margin-bottom:8px;background:var(--glass-200);border:1px solid var(--stroke-200);color:var(--ink);font:500 15px/21px var(--font-sans)}
 .opt.ok{border-color:var(--success);background:rgba(61,220,151,.14)}
 .opt.ko{border-color:var(--danger);background:rgba(255,107,129,.12)}
+
+/* Mode tablette : écran tactile large (≥ 700 px). Les téléphones et les navigateurs de bureau (souris) ne sont pas touchés. */
+@media (min-width:700px) and (pointer:coarse){
+  .app{max-width:1100px}
+  .navwrap{width:min(560px,calc(100% - 40px))}
+  .pb-page{font-size:1.06em}
+  .pb-btn,.pb-chip{min-height:48px}
+  .pb-chip{font-size:15px}
+  .pb-page .lp-text{font-size:1.08em}
+  /* Dessin : le terrain prend toute la place, les réglages passent à droite */
+  .dz{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:18px;align-items:start}
+  .dz-court{position:sticky;top:8px}
+  .dz-court svg{max-height:calc(100dvh - 150px) !important}
+}
+@media (min-width:700px) and (pointer:coarse) and (orientation:portrait){
+  .dz{grid-template-columns:1fr}
+  .dz-court{position:static}
+  .dz-court svg{max-height:70dvh !important}
+}

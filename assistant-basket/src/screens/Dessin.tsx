@@ -47,7 +47,8 @@ export function Dessin() {
       </div>
       <p className="muted-s" style={{ margin: "0 2px 8px" }}>{mode.aide}</p>
 
-      <div style={{ display: "flex", gap: 8, alignItems: "stretch" }}>
+      <div className="dz">
+      <div className="dz-court" style={{ display: "flex", gap: 8, alignItems: "stretch" }}>
         <div style={{ flex: 1, minWidth: 0 }}>
           <Court scene={scene} terrain={etat.terrain} onStroke={trait} annotations={etat.annotations} explain={false} stepKey={`dessin-${etat.mode}-${etat.fleches.length}-${etat.auto.length}`} />
         </div>
@@ -60,6 +61,7 @@ export function Dessin() {
         ) : null}
       </div>
 
+      <div className="dz-side">
       <p className="muted-s" style={{ minHeight: 20, margin: "6px 2px", color: etat.message ? "#ffd54a" : undefined }} aria-live="polite">
         {etat.message ?? (libre ? "Trace au doigt : passe, écran, drive sont reconnus ; le reste reste en annotation." : `Prochain trait = ${ARROW_NAME[outil]}.`)}
       </p>
@@ -86,6 +88,8 @@ export function Dessin() {
       <div className="grid2" style={{ margin: "16px 0 0" }}>
         <button type="button" className="pb-btn" disabled={!hist.length} onClick={() => { const r = retour(hist); if (r.etat) { setHist(r.historique); setEtat(r.etat); } }}><Icon name="left" size="sm" /> Annuler</button>
         <button type="button" className="pb-btn" onClick={() => change(effacerTraits(etat))}>Effacer les traits</button>
+      </div>
+      </div>
       </div>
       <div style={{ height: 96 }} />
     </main>
