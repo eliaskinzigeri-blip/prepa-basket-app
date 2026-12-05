@@ -35,16 +35,16 @@ function spread(units: Scene["attaque"]): Record<string, Pt> {
       pa[0] -= ux * push * wa; pa[1] -= uy * push * wa; pb[0] += ux * push * wb; pb[1] += uy * push * wb;
     }
   }
-  for (const p of Object.values(pos)) { p[0] = Math.max(4.5, Math.min(95.5, p[0])); p[1] = Math.max(4.5, Math.min(90, p[1])); }
+  for (const p of Object.values(pos)) { p[0] = Math.max(-7, Math.min(107, p[0])); p[1] = Math.max(-7, Math.min(92, p[1])); }
   return pos;
 }
 
 /** Un trait raccourci aux extrémités pour ne pas recouvrir les ronds des joueurs. */
-function arrowPoints(f: Fleche, scene: Scene, lay: Record<string, Pt>): Pt[] {
+function arrowPoints(f: Fleche, scene: Scene, lay: Record<string, Pt>, fy: (p: Pt) => Pt): Pt[] {
   const units = [...scene.attaque, ...scene.defense];
   const at = (p: Pos): { pt: Pt; unit: boolean } => {
     const u = typeof p === "string" ? units.find((x) => x.id === p) : undefined;
-    return u ? { pt: lay[u.id], unit: true } : { pt: resolve(p), unit: false };
+    return u ? { pt: lay[u.id], unit: true } : { pt: fy(resolve(p)), unit: false };
   };
   const a = at(f.de), b = at(f.vers);
   const pts: Pt[] = [a.pt, ...(f.via ?? []).map((v) => at(v).pt), b.pt];
@@ -61,7 +61,13 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
   const [legend, setLegend] = useState<FlecheType | null>(null);
   const canExplain = explain !== false && !drawing && !pick;
   const everyone = [...scene.attaque, ...scene.defense];
-  const lay = spread(everyone);
+  // Quand ton équipe défend, le terrain est retourné (miroir haut/bas) : ton panier est en bas de l'écran
+  const flip = scene.equipe === "defense";
+  const fy = (p: Pt): Pt => (flip ? [p[0], 94 - p[1]] : p);
+  const lay0 = spread(everyone);
+  const lay: Record<string, Pt> = Object.fromEntries(Object.entries(lay0).map(([k, v]) => [k, fy(v)]));
+  // Un joueur hors du terrain (remise en jeu) : on élargit la vue pour le voir
+  const outside = Object.values(lay0).some(([x, y]) => x < 1 || x > 99 || y < 1);
   const me = everyone.find((u) => u.toi);
   const meAt = me ? resolve(me.pos) : null;
 
@@ -107,11 +113,11 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
 
   return (
     <>
-      <svg ref={ref} viewBox="0 0 100 94" role="img" aria-label="Demi-terrain de basket vu du dessus, panier en haut"
+      <svg ref={ref} viewBox={outside ? "-9 -9 118 112" : "0 0 100 94"} role="img" aria-label="Demi-terrain de basket vu du dessus, panier en haut"
         onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}
         style={{ width: "100%", display: "block", touchAction: drawing && !drawing.locked ? "none" : "auto", borderRadius: 16, background: "rgba(255,255,255,.05)" }}>
         <ArrowDefs uid={uid} />
-        <g fill="none" stroke="rgba(255,255,255,.35)" strokeWidth=".6">
+        <g fill="none" stroke="rgba(255,255,255,.35)" strokeWidth=".6" transform={flip ? "translate(0 94) scale(1 -1)" : undefined}>
           <rect x=".3" y=".3" width="99.4" height="93.4" />
           <rect x="34" y="0" width="32" height="39" />
           <path d="M38 39 A12 12 0 0 0 62 39" /><path d="M38 39 A12 12 0 0 1 62 39" strokeDasharray="2 2" />
@@ -123,7 +129,7 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
         {drawing && drawing.path.length > 1 ? <path d={arrowPath(drawing.path)} fill="none" stroke="#7ad7ff" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /> : null}
         <g key={`f${stepKey ?? ""}`} className="court-fade">
           {(scene.fleches ?? []).map((f, i) => {
-            const pts = arrowPoints(f, scene, lay);
+            const pts = arrowPoints(f, scene, lay, fy);
             // Trop courte : la pointe se retrouverait sur les ronds des joueurs, on ne la trace pas
             if (pts.reduce((t, p, k) => (k ? t + dist(pts[k - 1], p) : 0), 0) < 5) return null;
             return (
@@ -157,7 +163,7 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
         </g>
         <g key={`e${stepKey ?? ""}`} className="court-fade">
           {(scene.etiquettes ?? []).map((t, i) => {
-            const [x, y0] = resolve(t.pos);
+            const [x, y0] = fy(resolve(t.pos));
             // première hauteur libre (aucun joueur sous le texte), en descendant ou en montant
             const free = [0, 8, -8, 15, -15].map((o) => y0 + o).find((yy) => yy > 3 && yy < 92 && everyone.every((u) => Math.abs(lay[u.id][1] - (yy - 1)) > 6 || Math.abs(lay[u.id][0] - x) > 6 + t.texte.length * 0.9)) ?? y0;
             const y = free;

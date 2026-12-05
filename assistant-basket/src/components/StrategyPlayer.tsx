@@ -27,7 +27,7 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
           <strong style={{ padding: "3px 10px", borderRadius: 999, background: s.scene.equipe === "defense" ? "rgba(255,120,120,.2)" : "rgba(122,99,255,.3)", color: "#fff" }}>
             {s.scene.equipe === "defense" ? "🛡 Ton équipe DÉFEND" : "🏀 Ton équipe ATTAQUE"}
           </strong>
-          <span>Violet = ton équipe · Rouge = l'adversaire · Panier en haut</span>
+          <span>Violet = ton équipe · Rouge = l'adversaire · {s.scene.equipe === "defense" ? "Terrain retourné : ton panier est en BAS" : "Ton panier d'attaque est en HAUT"}</span>
         </p>
       ) : null}
       <div className="pb-glass lp-text" aria-live="polite">

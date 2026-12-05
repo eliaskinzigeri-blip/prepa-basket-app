@@ -116,3 +116,15 @@ describe("défense à une seule image", () => {
     expect((sc.etapes![1].scene.defense[0].pos as number[])[0]).toBeLessThan((sc.etapes![0].scene.defense[0].pos as number[])[0]);
   });
 });
+
+describe("flèches décrites par un endroit", () => {
+  it("retrouve le joueur qui se trouve à l'endroit de départ", () => {
+    const [sc] = sanitizeSchemas([{ titre: "t", phase: "attaque", etapes: [
+      { legende: "a", scene: { attaque: [{ id: "1", pos: "fond", balle: true }, { id: "2", pos: "coude_g" }], defense: [], fleches: [{ type: "coupe", de: "coude_g", vers: "bas" }, { type: "passe", de: "fond", vers: "bas" }] } },
+      { legende: "b", scene: { attaque: [{ id: "1", pos: "fond", balle: true }, { id: "2", pos: "coude_g" }], defense: [] } },
+    ] }]);
+    const f = sc.etapes![1].scene.attaque;
+    expect(f.find((u) => u.id === "2")!.pos).toEqual([50, 78]);
+    expect(f.find((u) => u.id === "2")!.balle).toBe(true);
+  });
+});

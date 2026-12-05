@@ -1,5 +1,5 @@
 // Schémas tactiques renvoyés par l'assistant : on valide tout avant de dessiner (une réponse mal formée ne doit jamais casser l'écran).
-import { SPOTS, dist, resolve, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
+import { SPOTS, dist, resolve, type Fleche, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
 
 export interface TacticFrame { legende: string; scene: Scene }
 /** `etapes` : images successives du schéma (départ, puis chaque déplacement) ; `scene` = la dernière image. */
@@ -13,7 +13,7 @@ const num = (v: unknown): v is number => typeof v === "number" && Number.isFinit
 
 function pos(p: unknown): Pos | null {
   if (typeof p === "string") return p in SPOTS ? p : null;
-  if (Array.isArray(p) && p.length === 2 && num(p[0]) && num(p[1])) return [Math.max(3, Math.min(97, p[0])), Math.max(3, Math.min(90, p[1]))];
+  if (Array.isArray(p) && p.length === 2 && num(p[0]) && num(p[1])) return [Math.max(-8, Math.min(108, p[0])), Math.max(-8, Math.min(92, p[1]))];
   return null;
 }
 function units(raw: unknown, defense: boolean): SceneUnit[] {
@@ -110,15 +110,33 @@ export function advanceFrame(prev: Scene, next: Scene): Scene {
   };
   const moved = new Map<string, Pt>();
   let holder: string | null = prev.attaque.find((u) => u.balle)?.id ?? null;
+  /** Une flèche peut partir d'un numéro ou d'un endroit : on retrouve le joueur qui s'y trouve (à 8 unités près). */
+  const unitAt = (v: Pos): string | null => {
+    if (typeof v === "string" && byId.has(v)) return v;
+    const pt = typeof v === "string" ? SPOTS[v] : v;
+    if (!pt) return null;
+    const near = prev.attaque.map((u) => [u, dist(resolve(u.pos), pt)] as const).filter(([, d]) => d <= 8).sort((a, b) => a[1] - b[1])[0];
+    return near ? near[0].id : null;
+  };
+  const passes: Fleche[] = [];
   for (const f of prev.fleches ?? []) {
-    const from = typeof f.de === "string" && byId.has(f.de) ? f.de : null;
+    if (f.type === "passe") { passes.push(f); continue; }
+    const from = unitAt(f.de) ?? (typeof f.de === "string" && byId.has(f.de) ? f.de : null);
     if (!from) continue;
-    if (f.type === "passe") {
-      if (typeof f.vers === "string" && byId.has(f.vers)) holder = f.vers;
-      continue;
-    }
     const end = target(f.vers ?? (f.via ?? [])[0]);
     if (end && dist(resolve(byId.get(from)!.pos), end) >= 5) moved.set(from, [end[0], end[1]]);
+  }
+  // La passe va vers un joueur, ou vers l'endroit où un joueur vient d'arriver en coupant
+  for (const f of passes) {
+    const from = unitAt(f.de);
+    if (!from) continue;
+    let to = unitAt(f.vers);
+    if (!to) {
+      const pt = typeof f.vers === "string" ? SPOTS[f.vers] : f.vers;
+      const hit = pt ? [...moved].find(([, e]) => dist(e, pt) <= 8) : undefined;
+      to = hit ? hit[0] : null;
+    }
+    if (to && to !== from) holder = to;
   }
   if (!moved.size && holder === (prev.attaque.find((u) => u.balle)?.id ?? null)) return next;
   const nextIds = new Set(next.attaque.map((u) => u.id));
