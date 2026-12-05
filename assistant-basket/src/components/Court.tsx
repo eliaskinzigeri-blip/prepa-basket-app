@@ -125,6 +125,10 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
           <path d="M42 10 A8 8 0 0 0 58 10" />
           <path d="M44 6 H56" strokeWidth="1" /><circle cx="50" cy="10" r="1.8" stroke="#ff9b3d" />
         </g>
+        {scene.equipe ? (() => {
+          const [lx, ly] = fy([50, 3.6]);
+          return <text x={lx} y={ly} textAnchor="middle" fontSize="2.6" fontWeight="700" fill="rgba(255,255,255,.55)" style={{ pointerEvents: "none" }}>{flip ? "TON PANIER" : "PANIER ADVERSE"}</text>;
+        })() : null}
         {solution ? <path d={arrowPath(solution)} fill="none" stroke="#2ecc71" strokeWidth="1.3" strokeDasharray="3 2" strokeLinecap="round" strokeLinejoin="round" /> : null}
         {drawing && drawing.path.length > 1 ? <path d={arrowPath(drawing.path)} fill="none" stroke="#7ad7ff" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /> : null}
         <g key={`f${stepKey ?? ""}`} className="court-fade">

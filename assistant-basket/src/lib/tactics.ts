@@ -150,11 +150,33 @@ export function advanceFrame(prev: Scene, next: Scene): Scene {
   return { ...next, attaque, defense: nextDef };
 }
 
+
+/** Contre-attaque : toujours le même schéma clair, dessiné par l'application (l'IA se trompait sur les transitions). */
+const frame = (legende: string, attaque: [string, Pos, boolean?][], defense: [string, Pos][], fleches: Scene["fleches"]): TacticFrame => ({
+  legende,
+  scene: { equipe: "attaque", attaque: attaque.map(([id, pos, b]) => ({ id, pos, ...(b ? { balle: true } : {}) })), defense: defense.map(([id, pos]) => ({ id, pos })), fleches, etiquettes: [] },
+});
+export const TRANSITION_SCHEMA: TacticSchema = (() => {
+  const etapes = [
+    frame("On vient de récupérer la balle : on repart tout de suite vers l'avant. Le 1 (meneur) a la balle au centre du terrain. Le 2 et le 3 courent le long des lignes de touche, le 4 et le 5 suivent derrière.",
+      [["1", [50, 86], true], ["2", [12, 80]], ["3", [88, 80]], ["4", [36, 92]], ["5", [64, 92]]], [["D1", [46, 52]], ["D2", [56, 60]]],
+      [{ type: "coupe", de: "2", vers: [14, 52] }, { type: "coupe", de: "3", vers: [86, 52] }, { type: "dribble", de: "1", vers: [50, 64] }]),
+    frame("Le 1 arrive devant la zone des 3 points. Il n'y a que 2 défenseurs revenus : l'un se place sur le 1, l'autre sous le panier. Le 2 et le 3 restent écartés sur les côtés : c'est ce qui donne de la place. Le 1 passe au 2, qui est libre.",
+      [["1", [50, 64], true], ["2", [14, 52]], ["3", [86, 52]], ["4", [36, 78]], ["5", [64, 78]]], [["D1", [46, 40]], ["D2", [58, 26]]],
+      [{ type: "passe", de: "1", vers: "2" }]),
+    frame("Le 2 reçoit sur l'aile : un seul défenseur est près de lui. Il attaque le panier en dribble. Le 3 coupe de l'autre côté pour offrir une passe. Le 4 et le 5 arrivent derrière pour prendre le rebond.",
+      [["1", [50, 64]], ["2", [14, 52], true], ["3", [86, 52]], ["4", [36, 72]], ["5", [64, 72]]], [["D1", [34, 40]], ["D2", [56, 26]]],
+      [{ type: "dribble", de: "2", vers: [30, 24] }, { type: "coupe", de: "3", vers: [70, 30] }]),
+  ];
+  return { titre: "Contre-attaque : on court en 3 couloirs", phase: "transition", explication: "Après une récupération, on court vite sur 3 couloirs (centre et deux côtés) pour attaquer avant que la défense soit revenue.", scene: etapes[2].scene, etapes };
+})();
+
 export function sanitizeSchemas(raw: unknown): TacticSchema[] {
   if (!Array.isArray(raw)) return [];
   const out: TacticSchema[] = [];
   for (const r of raw.slice(0, 4)) {
     const o = r as Record<string, any>;
+    if (o?.phase === "transition") continue; // la transition est dessinée par l'application (TRANSITION_SCHEMA)
     const frames: TacticFrame[] = (Array.isArray(o?.etapes) ? o.etapes : []).slice(0, 4).flatMap((e: any) => {
       const sc = sanitizeScene(e?.scene);
       return sc ? [{ legende: String(e?.legende ?? "").slice(0, 400), scene: sc }] : [];
@@ -235,7 +257,8 @@ export function buildStrategyScreens(strategy: string, schemas: TacticSchema[]):
   };
   sections.forEach((s, i) => {
     const phase = PHASE_OF(s.title);
-    const mine = phase ? schemas.filter((x) => x.phase === phase && !used.has(x)) : [];
+    let mine = phase ? schemas.filter((x) => x.phase === phase && !used.has(x)) : [];
+    if (phase === "transition" && !mine.length) mine = [TRANSITION_SCHEMA];
     mine.forEach((x) => used.add(x));
     const label = `Partie ${i + 1} sur ${total}`;
     // 1) le texte de la partie (avec le terrain de départ du premier schéma) ; 2) chaque image des schémas

@@ -128,3 +128,14 @@ describe("flèches décrites par un endroit", () => {
     expect(f.find((u) => u.id === "2")!.balle).toBe(true);
   });
 });
+
+describe("transition dessinée par l'application", () => {
+  it("remplace le schéma de transition de l'IA par la contre-attaque en 3 couloirs", () => {
+    const ia = [{ titre: "bizarre", phase: "transition", etapes: [{ legende: "x", scene: { attaque: [{ id: "1", pos: "cercle", balle: true }], defense: [] } }] }];
+    expect(sanitizeSchemas(ia)).toHaveLength(0);
+    const ecrans = buildStrategyScreens("**Attaque de base** : a\n**Transition** : b\n**À ne pas faire** : c", []);
+    const t = ecrans.filter((e) => e.title.includes("Contre-attaque") || e.title === "Transition");
+    expect(t.length).toBe(4);
+    expect(t.every((e) => e.scene && e.scene.attaque.length <= 5 && e.scene.defense.length <= 5)).toBe(true);
+  });
+});
