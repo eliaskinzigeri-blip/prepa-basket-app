@@ -3,11 +3,11 @@ import { SPOTS, dist, resolve, type FlecheType, type Pos, type Pt, type Scene, t
 
 export interface TacticFrame { legende: string; scene: Scene }
 /** `etapes` : images successives du schéma (départ, puis chaque déplacement) ; `scene` = la dernière image. */
-export type Systeme = "individuelle" | "pression" | "zone_2_3" | "zone_3_2" | "zone_1_3_1";
+export type Systeme = "individuelle" | "pression" | "zone_2_3" | "zone_3_2" | "zone_1_3_1" | "zone_2_1_2";
 export interface TacticSchema { titre: string; phase: "attaque" | "defense" | "transition" | "special"; systeme?: Systeme; explication: string; scene: Scene; etapes?: TacticFrame[] }
 
 const PHASES = ["attaque", "defense", "transition", "special"] as const;
-const SYSTEMES: Systeme[] = ["individuelle", "pression", "zone_2_3", "zone_3_2", "zone_1_3_1"];
+const SYSTEMES: Systeme[] = ["individuelle", "pression", "zone_2_3", "zone_3_2", "zone_1_3_1", "zone_2_1_2"];
 const ARROWS: FlecheType[] = ["passe", "coupe", "dribble", "ecran"];
 const num = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 
@@ -60,6 +60,7 @@ const BASKET: Pt = [50, 10];
 const ZONES: Record<string, Pt[]> = {
   zone_2_3: [[38, 42], [62, 42], [34, 18], [50, 22], [66, 18]],
   zone_3_2: [[50, 44], [28, 32], [72, 32], [38, 18], [62, 18]],
+  zone_2_1_2: [[38, 42], [62, 42], [50, 28], [32, 17], [68, 17]],
   zone_1_3_1: [[50, 44], [26, 30], [50, 26], [74, 30], [50, 16]],
 };
 const norm = (v: Pt): Pt => { const d = Math.hypot(v[0], v[1]) || 1; return [v[0] / d, v[1] / d]; };
@@ -143,6 +144,20 @@ export function sanitizeSchemas(raw: unknown): TacticSchema[] {
     for (let k = 1; k < frames.length; k++) frames[k] = { ...frames[k], scene: advanceFrame(frames[k - 1].scene, frames[k].scene) };
     const systeme = (SYSTEMES as string[]).includes(o?.systeme) ? (o.systeme as Systeme) : undefined;
     if (systeme) for (let k = 0; k < frames.length; k++) frames[k] = { ...frames[k], scene: placeDefense(frames[k].scene, systeme) };
+    // Défense avec une seule image : on ajoute celle qui montre le plus important, la défense qui bouge avec la balle
+    if (systeme && o?.phase === "defense" && frames.length === 1) {
+      const sc = frames[0].scene, from = sc.attaque.find((u) => u.balle);
+      const to = [...sc.attaque].filter((u) => u !== from).sort((a, b) => Math.abs(resolve(b.pos)[0] - 50) - Math.abs(resolve(a.pos)[0] - 50))[0];
+      if (from && to) {
+        const left = resolve(to.pos)[0] < 50;
+        const next: Scene = placeDefense({
+          ...sc, fleches: [{ type: "passe", de: from.id, vers: to.id }], etiquettes: [],
+          attaque: sc.attaque.map((u) => { const { balle: _b, ...r } = u; return u === to ? { ...r, balle: true } : r; }),
+        }, systeme);
+        const how = systeme === "individuelle" || systeme === "pression" ? "chaque défenseur reste entre son joueur et le panier, et celui qui est loin de la balle se rapproche de la raquette pour aider" : "toute la zone glisse d'un bloc vers la balle : personne ne reste figé";
+        frames.push({ legende: `Le ballon passe à l'aile ${left ? "gauche" : "droite"} (le ${to.id}) : ${how}.`, scene: next });
+      }
+    }
     const press = /pression|tout.terrain|presse|piège|piege/i.test([o?.titre, o?.explication, ...frames.map((f) => f.legende)].join(" "));
     if (!systeme && o?.phase === "defense" && !press) {
       // défense installée : nos défenseurs restent dans la zone du panier (jamais au-delà du haut de la raquette)

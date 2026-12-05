@@ -105,3 +105,14 @@ describe("placeDefense", () => {
     expect(Math.hypot(p[0] - 50, p[1] - 56)).toBeLessThan(7);
   });
 });
+
+describe("défense à une seule image", () => {
+  it("ajoute l'image où la balle circule et la défense glisse", () => {
+    const [sc] = sanitizeSchemas([{ titre: "Zone", phase: "defense", systeme: "zone_2_3", etapes: [
+      { legende: "a", scene: { attaque: [{ id: "1", pos: "sommet", balle: true }, { id: "2", pos: "aile_g" }, { id: "3", pos: "aile_d" }], defense: [{ id: "D1", pos: "bas" }, { id: "D2", pos: "bas" }, { id: "D3", pos: "bas" }] } },
+    ] }]);
+    expect(sc.etapes).toHaveLength(2);
+    expect(sc.etapes![1].scene.attaque.find((u) => u.balle)!.id).toBe("2");
+    expect((sc.etapes![1].scene.defense[0].pos as number[])[0]).toBeLessThan((sc.etapes![0].scene.defense[0].pos as number[])[0]);
+  });
+});

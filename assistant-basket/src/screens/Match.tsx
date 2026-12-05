@@ -32,7 +32,8 @@ export function MatchList() {
   );
 }
 
-const QUICK = ["Ils pressent tout terrain", "Ils passent en zone", "On perd trop de ballons", "Notre pivot a 3 fautes", "On rate trop de tirs", "On est menés de 10", "Ils courent en contre-attaque"];
+const OPP_DEF = ["Ils jouent en individuelle", "Ils jouent en zone 2-1-2", "Ils jouent en zone 2-3", "Ils jouent en zone 3-2", "Ils jouent en zone 1-3-1", "Ils pressent tout terrain"];
+const QUICK = ["Ils passent en zone", "On perd trop de ballons", "Notre pivot a 3 fautes", "On rate trop de tirs", "On est menés de 10", "Ils courent en contre-attaque"];
 const PHASE_LABEL = { attaque: "Attaque", defense: "Défense", transition: "Transition", special: "Situation" } as const;
 
 interface Msg { role: "user" | "assistant"; content: string }
@@ -121,6 +122,9 @@ export function MatchStrategy() {
                 {["1er quart-temps", "2e quart-temps", "mi-temps", "3e quart-temps", "4e quart-temps", "prolongation"].map((p) => <option key={p}>{p}</option>)}
               </select>
             </div>
+            <small className="lbl">Leur défense</small>
+            <div className="pb-chips chips-wrap">{OPP_DEF.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
+            <small className="lbl">Autres situations</small>
             <div className="pb-chips chips-wrap">{QUICK.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
           </div>
         ) : null}
