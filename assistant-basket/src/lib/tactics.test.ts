@@ -136,8 +136,26 @@ describe("transition dessinée par l'application", () => {
     const ia = [{ titre: "bizarre", phase: "transition", etapes: [{ legende: "x", scene: { attaque: [{ id: "1", pos: "cercle", balle: true }], defense: [] } }] }];
     expect(sanitizeSchemas(ia)).toHaveLength(0);
     const ecrans = buildStrategyScreens("**Attaque de base** : a\n**Transition** : b\n**À ne pas faire** : c", []);
-    const t = ecrans.filter((e) => e.title.includes("Contre-attaque") || e.title === "Transition");
-    expect(t.length).toBe(4);
+    const t = ecrans.filter((e) => e.title.includes("ontre-attaque") || e.title === "Transition");
+    expect(t.length).toBe(6);
+    expect(t.every((e) => e.terrain === "complet")).toBe(true);
     expect(t.every((e) => e.scene && e.scene.attaque.length <= 5 && e.scene.defense.length <= 5)).toBe(true);
+  });
+});
+
+import { transitionSchemasFor, TRANSITION_PANIER, TRANSITION_PRESSE, TRANSITION_REBOND } from "./tactics";
+describe("transitions sur terrain complet", () => {
+  it("choisit les schémas selon le texte", () => {
+    expect(transitionSchemasFor("Après rebond défensif, on court.", "")).toEqual([TRANSITION_REBOND]);
+    expect(transitionSchemasFor("Après un panier encaissé, remise rapide.", "")).toEqual([TRANSITION_PANIER]);
+    expect(transitionSchemasFor("Après rebond ou après un panier encaissé.", "Ils pressent tout terrain.")).toEqual([TRANSITION_REBOND, TRANSITION_PANIER, TRANSITION_PRESSE]);
+    expect(transitionSchemasFor("On court.", "Notre défense : pression tout terrain.")).toEqual([TRANSITION_REBOND]);
+  });
+  it("chaque image a 5 attaquants, au plus 5 défenseurs et le terrain complet", () => {
+    for (const sc of [TRANSITION_REBOND, TRANSITION_PANIER, TRANSITION_PRESSE]) {
+      expect(sc.terrain).toBe("complet");
+      expect(sc.etapes!.length).toBeGreaterThanOrEqual(4);
+      for (const e of sc.etapes!) { expect(e.scene.attaque).toHaveLength(5); expect(e.scene.defense.length).toBeLessThanOrEqual(5); }
+    }
   });
 });

@@ -4,7 +4,7 @@ import { SPOTS, dist, resolve, type Fleche, type FlecheType, type Pos, type Pt, 
 export interface TacticFrame { legende: string; scene: Scene }
 /** `etapes` : images successives du schéma (départ, puis chaque déplacement) ; `scene` = la dernière image. */
 export type Systeme = "individuelle" | "pression" | "zone_2_3" | "zone_3_2" | "zone_1_3_1" | "zone_2_1_2";
-export interface TacticSchema { titre: string; phase: "attaque" | "defense" | "transition" | "special"; systeme?: Systeme; explication: string; scene: Scene; etapes?: TacticFrame[] }
+export interface TacticSchema { terrain?: "complet"; titre: string; phase: "attaque" | "defense" | "transition" | "special"; systeme?: Systeme; explication: string; scene: Scene; etapes?: TacticFrame[] }
 
 const PHASES = ["attaque", "defense", "transition", "special"] as const;
 const SYSTEMES: Systeme[] = ["individuelle", "pression", "zone_2_3", "zone_3_2", "zone_1_3_1", "zone_2_1_2"];
@@ -208,6 +208,82 @@ export const TRANSITION_SCHEMA: TacticSchema = (() => {
   return { titre: "Contre-attaque : on court en 3 couloirs", phase: "transition", explication: "Après une récupération, on court vite sur 3 couloirs (centre et deux côtés) pour attaquer avant que la défense soit revenue.", scene: etapes[2].scene, etapes };
 })();
 
+/** Transitions sur TERRAIN COMPLET (notre panier en bas, on attaque vers le haut), dessinées par l'application. */
+type Fr = [string, [string, Pos, boolean?][], [string, Pos][], Scene["fleches"]];
+const fullSchema = (titre: string, explication: string, frames: Fr[]): TacticSchema => {
+  const etapes = frames.map(([l, a, d, f]) => frame(l, a, d, f));
+  return { terrain: "complet", titre, phase: "transition", explication, scene: etapes[0].scene, etapes };
+};
+const BASKET_UP: Pos = [50, 10];
+
+export const TRANSITION_REBOND: TacticSchema = fullSchema("Transition : contre-attaque après un rebond", "On récupère le rebond sous notre panier (en bas) et on court en 3 couloirs pour attaquer avant que la défense soit revenue.", [
+  ["On vient de prendre le rebond sous NOTRE panier (en bas). Le 5 protège la balle, puis la donne tout de suite au 1, qui s'est ouvert vers la touche. Le 2 et le 3 sont déjà partis vers l'avant le long des lignes de touche.",
+    [["5", [50, 156], true], ["4", [64, 148]], ["1", [30, 138]], ["2", [12, 126]], ["3", [88, 126]]], [["D1", [38, 158]], ["D2", [62, 160]], ["D3", [30, 110]], ["D4", [70, 110]], ["D5", [50, 96]]],
+    [{ type: "passe", de: "5", vers: "1" }, { type: "coupe", de: "2", vers: [12, 96] }, { type: "coupe", de: "3", vers: [88, 96] }]],
+  ["Le 1 a la balle sur le côté. Il va au milieu du terrain en dribble, pendant que le 2 et le 3 sprintent le long des touches, plus vite que les défenseurs. Le 4 et le 5 suivent derrière.",
+    [["5", [50, 156]], ["4", [64, 148]], ["1", [30, 138], true], ["2", [12, 96]], ["3", [88, 96]]], [["D1", [38, 158]], ["D2", [62, 160]], ["D3", [30, 82]], ["D4", [70, 82]], ["D5", [50, 70]]],
+    [{ type: "dribble", de: "1", vers: [50, 112] }, { type: "coupe", de: "2", vers: [12, 52] }, { type: "coupe", de: "3", vers: [88, 52] }]],
+  ["Le 1 est au milieu avec le 2 et le 3 écartés à fond sur les côtés : trois couloirs. Il n'y a que 2 défenseurs devant et 3 attaquants : on a un joueur de plus. Le 1 continue en dribble.",
+    [["5", [44, 142]], ["4", [60, 134]], ["1", [50, 112], true], ["2", [12, 52]], ["3", [88, 52]]], [["D1", [40, 132]], ["D2", [60, 128]], ["D3", [42, 60]], ["D4", [58, 48]], ["D5", [50, 120]]],
+    [{ type: "dribble", de: "1", vers: [50, 86] }]],
+  ["Un défenseur sort sur le 1 : il est arrêté. Alors le 1 passe à l'aile du 2, qui n'est plus gardée. Le 4 et le 5 arrivent derrière pour le rebond d'attaque.",
+    [["5", [44, 118]], ["4", [56, 112]], ["1", [50, 86], true], ["2", [12, 52]], ["3", [88, 52]]], [["D1", [44, 104]], ["D2", [60, 102]], ["D3", [46, 66]], ["D4", [56, 36]], ["D5", [50, 98]]],
+    [{ type: "passe", de: "1", vers: "2" }]],
+  ["Le 2 reçoit seul sur l'aile : il tire tout de suite ou attaque le panier. C'est ça, une contre-attaque réussie : on tire AVANT que la défense soit installée.",
+    [["5", [44, 100]], ["4", [56, 96]], ["1", [50, 86]], ["2", [12, 52], true], ["3", [88, 52]]], [["D1", [44, 92]], ["D2", [60, 90]], ["D3", [36, 60]], ["D4", [56, 36]], ["D5", [50, 84]]],
+    [{ type: "tir", de: "2", vers: BASKET_UP }]],
+]);
+
+export const TRANSITION_PANIER: TacticSchema = fullSchema("Transition : remise rapide après un panier encaissé", "Après un panier encaissé, le joueur le plus proche remet vite en jeu derrière la ligne de fond et on repart avant que la défense soit installée.", [
+  ["Panier encaissé : on repart tout de suite ! Le 1 ramasse la balle et la remet en jeu HORS du terrain, derrière notre ligne de fond (en bas). Il a 5 secondes. Le 2 et le 3 se placent sur les côtés, le 4 au milieu, le 5 est déjà lancé vers l'avant.",
+    [["1", [50, 193], true], ["2", [26, 166]], ["3", [74, 166]], ["4", [50, 146]], ["5", [50, 116]]], [["D1", [38, 96]], ["D2", [62, 96]], ["D3", [26, 80]], ["D4", [74, 80]], ["D5", [50, 70]]],
+    []],
+  ["Avant de recevoir, il faut se démarquer : le 2 fait un pas vers la ligne de fond, puis ressort en « L » vers la touche. Le 3 fait pareil de l'autre côté. Le 5 file vers l'avant.",
+    [["1", [50, 193], true], ["2", [26, 166]], ["3", [74, 166]], ["4", [50, 146]], ["5", [50, 116]]], [["D1", [38, 96]], ["D2", [62, 96]], ["D3", [26, 80]], ["D4", [74, 80]], ["D5", [50, 70]]],
+    [{ type: "coupe", de: "2", vers: [12, 146], via: [[32, 174]] }, { type: "coupe", de: "3", vers: [88, 146], via: [[68, 174]] }, { type: "coupe", de: "5", vers: [50, 84] }]],
+  ["Le 2 est libre sur le côté : le 1 lui passe la balle puis entre sur le terrain pour proposer une passe de retour.",
+    [["1", [50, 193], true], ["2", [12, 146]], ["3", [88, 146]], ["4", [50, 146]], ["5", [50, 84]]], [["D1", [38, 96]], ["D2", [62, 96]], ["D3", [26, 80]], ["D4", [74, 80]], ["D5", [50, 70]]],
+    [{ type: "passe", de: "1", vers: "2" }]],
+  ["Le 2 avance le long de la touche en dribble court. Le 3 monte de l'autre côté pour écarter, le 4 suit au milieu. Le 5 est devant, près du panier adverse, et se démarque.",
+    [["1", [50, 193]], ["2", [12, 146], true], ["3", [88, 146]], ["4", [50, 146]], ["5", [50, 84]]], [["D1", [40, 100]], ["D2", [60, 100]], ["D3", [28, 74]], ["D4", [72, 74]], ["D5", [50, 60]]],
+    [{ type: "dribble", de: "2", vers: [14, 100] }, { type: "coupe", de: "3", vers: [88, 96] }, { type: "coupe", de: "4", vers: [50, 112] }]],
+  ["On arrive en attaque : le 2 voit le 5 qui s'est démarqué devant le panier et lui passe, ou il écarte vers le 3. Si la défense est déjà revenue, on ralentit et on s'installe en demi-terrain.",
+    [["1", [50, 170]], ["2", [14, 100], true], ["3", [88, 96]], ["4", [50, 112]], ["5", [50, 84]]], [["D1", [42, 96]], ["D2", [60, 90]], ["D3", [26, 70]], ["D4", [72, 70]], ["D5", [50, 52]]],
+    [{ type: "passe", de: "2", vers: "5" }]],
+]);
+
+export const TRANSITION_PRESSE: TacticSchema = fullSchema("Transition : sortir d'une défense qui presse", "Contre une presse tout terrain : passes courtes, un joueur au milieu du terrain, jamais de dribble au milieu des défenseurs.", [
+  ["Ils pressent tout le terrain : chaque défenseur colle son joueur dès la remise. Le 1 remet en jeu derrière la ligne de fond. Règles : on ne dribble pas au milieu des défenseurs, on fait des passes courtes, et on garde TOUJOURS un joueur libre au milieu du terrain (le 5).",
+    [["1", [50, 193], true], ["2", [28, 168]], ["3", [72, 168]], ["4", [50, 146]], ["5", [50, 114]]], [["D1", [50, 181]], ["D2", [30, 158]], ["D3", [70, 158]], ["D4", [50, 134]], ["D5", [50, 102]]],
+    []],
+  ["Le 2 se démarque en « L » : un pas vers la ligne de fond pour tromper son défenseur, puis il ressort vers la touche pour recevoir. Le 5 monte au milieu du terrain.",
+    [["1", [50, 193], true], ["2", [28, 168]], ["3", [72, 168]], ["4", [50, 146]], ["5", [50, 114]]], [["D1", [50, 181]], ["D2", [30, 158]], ["D3", [70, 158]], ["D4", [50, 134]], ["D5", [50, 102]]],
+    [{ type: "coupe", de: "2", vers: [16, 150], via: [[30, 176]] }, { type: "coupe", de: "5", vers: [50, 98] }]],
+  ["Le 2 est démarqué : le 1 lui fait une passe courte, puis il entre sur le terrain pour offrir une passe de sécurité.",
+    [["1", [50, 193], true], ["2", [16, 150]], ["3", [72, 168]], ["4", [50, 146]], ["5", [50, 98]]], [["D1", [48, 181]], ["D2", [26, 156]], ["D3", [70, 158]], ["D4", [50, 134]], ["D5", [50, 92]]],
+    [{ type: "passe", de: "1", vers: "2" }, { type: "coupe", de: "1", vers: [38, 172] }]],
+  ["Le 2 ne dribble pas : il passe tout de suite au 5, au milieu du terrain. C'est la passe clé contre la presse, car le milieu est vide de défenseurs.",
+    [["1", [38, 172]], ["2", [16, 150], true], ["3", [72, 168]], ["4", [50, 146]], ["5", [50, 98]]], [["D1", [40, 178]], ["D2", [24, 154]], ["D3", [70, 158]], ["D4", [50, 134]], ["D5", [50, 90]]],
+    [{ type: "passe", de: "2", vers: "5" }]],
+  ["Le 5 reçoit face au panier et regarde devant. Le 3 a filé sur l'aile, loin de la presse : les défenseurs sont restés derrière, on a un joueur de plus devant. Le 5 passe au 3 ou avance en dribble court.",
+    [["1", [38, 172]], ["2", [16, 150]], ["3", [86, 70]], ["4", [50, 128]], ["5", [50, 98], true]], [["D1", [40, 160]], ["D2", [26, 146]], ["D3", [74, 120]], ["D4", [56, 112]], ["D5", [50, 82]]],
+    [{ type: "passe", de: "5", vers: "3" }]],
+]);
+
+/** Quelle(s) transition(s) dessiner : selon ce que dit la stratégie (presse, panier encaissé, rebond…). */
+export function transitionSchemasFor(sectionText: string, strategy: string): TacticSchema[] {
+  const t = sectionText.toLowerCase(), all = strategy.toLowerCase();
+  // presse ADVERSE seulement (pas notre propre pression tout terrain)
+  const presse = /(ils|elles|l'adversaire|leur|adverse|adversaire)[^.\n]{0,50}press|contre (la |une )?presse|sortie de presse|casser la presse|d[eé]fense (tout[- ]terrain )?qui presse/.test(all);
+  const panier = /panier encaiss|remise (en jeu )?(rapide|vite)|apr[eè]s (un )?panier/.test(t);
+  const rebond = /rebond|r[eé]cup|interception|balle perdue|contre-attaque|vol de balle/.test(t);
+  const out: TacticSchema[] = [];
+  if (rebond || (!panier && !presse)) out.push(TRANSITION_REBOND);
+  if (panier) out.push(TRANSITION_PANIER);
+  if (presse) out.push(TRANSITION_PRESSE);
+  return out;
+}
+
 /** Remise en jeu sur la touche : le passeur est HORS du terrain ; dessinée par l'application. */
 const REMISE_DEF: [string, Pos][] = [["D1", "bas"], ["D2", "bas"], ["D3", "bas"], ["D4", "bas"], ["D5", "bas"]];
 const withDef = (f: TacticFrame): TacticFrame => ({ ...f, scene: placeDefense(f.scene, "individuelle") });
@@ -280,7 +356,7 @@ export function mergeSchemas(old: TacticSchema[], fresh: TacticSchema[]): Tactic
   return [...fresh, ...old.filter((s) => !phases.has(s.phase))].slice(0, 6);
 }
 
-export interface StrategyScreen { label: string; title: string; text: string; schema?: TacticSchema; scene?: Scene }
+export interface StrategyScreen { label: string; title: string; text: string; schema?: TacticSchema; scene?: Scene; terrain?: "complet" }
 
 const PHASE_OF = (t: string): TacticSchema["phase"] | null => {
   const s = t.toLowerCase();
@@ -307,17 +383,17 @@ export function buildStrategyScreens(strategy: string, schemas: TacticSchema[]):
   /** Un schéma = un écran par image (départ, puis chaque déplacement), chacune avec sa légende. */
   const framesOf = (x: TacticSchema, label: string): StrategyScreen[] => {
     const fr = x.etapes?.length ? x.etapes : [{ legende: x.explication, scene: x.scene }];
-    return fr.map((f, k) => ({ label: fr.length > 1 ? `${label} · image ${k + 1} sur ${fr.length}` : label, title: x.titre, text: f.legende, schema: x, scene: f.scene }));
+    return fr.map((f, k) => ({ label: fr.length > 1 ? `${label} · image ${k + 1} sur ${fr.length}` : label, title: x.titre, text: f.legende, schema: x, scene: f.scene, ...(x.terrain ? { terrain: x.terrain } : {}) }));
   };
   sections.forEach((s, i) => {
     const phase = PHASE_OF(s.title);
     let mine = phase ? schemas.filter((x) => x.phase === phase && !used.has(x)) : [];
-    if (phase === "transition" && !mine.length) mine = [TRANSITION_SCHEMA];
+    if (phase === "transition" && !mine.length) mine = transitionSchemasFor(s.text, strategy);
     if (phase === "special" && !mine.length) mine = [REMISE_SCHEMA];
     mine.forEach((x) => used.add(x));
     const label = `Partie ${i + 1} sur ${total}`;
     // 1) le texte de la partie (avec le terrain de départ du premier schéma) ; 2) chaque image des schémas
-    screens.push({ label, title: s.title, text: s.text.trim(), ...(mine[0] ? { schema: mine[0], scene: (mine[0].etapes?.[0] ?? mine[0]).scene } : {}) });
+    screens.push({ label, title: s.title, text: s.text.trim(), ...(mine[0] ? { schema: mine[0], scene: (mine[0].etapes?.[0] ?? mine[0]).scene, ...(mine[0].terrain ? { terrain: mine[0].terrain } : {}) } : {}) });
     for (const x of mine) {
       const fr = framesOf(x, label);
       screens.push(...(x.etapes?.length ? fr.slice(0) : mine[0] === x ? [] : fr));

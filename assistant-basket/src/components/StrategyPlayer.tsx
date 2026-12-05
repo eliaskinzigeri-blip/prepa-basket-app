@@ -24,17 +24,17 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
       <div className="lp-progress" role="progressbar" aria-valuemin={1} aria-valuemax={screens.length} aria-valuenow={k + 1} aria-label={`Écran ${k + 1} sur ${screens.length}`}>
         {screens.map((_, n) => <span key={n} className={n <= k ? "on" : ""} />)}
       </div>
-      {s.scene ? <Court scene={s.scene} stepKey={`${s.title}-${k}`} /> : null}
+      {s.scene ? <Court scene={s.scene} terrain={s.terrain} stepKey={`${s.title}-${k}`} /> : null}
       {s.scene ? (
         <p className="lbl" style={{ margin: "8px 2px 0", display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
           <strong style={{ padding: "3px 10px", borderRadius: 999, background: s.scene.equipe === "defense" ? "rgba(255,120,120,.2)" : "rgba(122,99,255,.3)", color: "#fff" }}>
             {s.scene.equipe === "defense" ? "🛡 Ton équipe DÉFEND" : "🏀 Ton équipe ATTAQUE"}
           </strong>
-          <span>Violet = ton équipe · Rouge = l'adversaire · {s.scene.equipe === "defense" ? "Terrain retourné : ton panier est en BAS" : "Ton panier d'attaque est en HAUT"}</span>
+          <span>Violet = ton équipe · Rouge = l'adversaire · {s.terrain === "complet" ? "Terrain complet : ton panier est en BAS, tu attaques vers le HAUT" : s.scene.equipe === "defense" ? "Terrain retourné : ton panier est en BAS" : "Ton panier d'attaque est en HAUT"}</span>
         </p>
       ) : null}
       {s.scene ? (
-        <button type="button" className="pb-btn block" style={{ marginTop: 8 }} onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : s.schema?.phase === "transition" ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /> Dessiner cette situation</button>
+        <button type="button" className="pb-btn block" style={{ marginTop: 8 }} onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : (s.schema?.phase === "transition" || s.terrain === "complet") ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /> Dessiner cette situation</button>
       ) : null}
       <div className="pb-glass lp-text" aria-live="polite">
         <small className="lbl">{s.label}</small>
