@@ -102,7 +102,7 @@ export function MatchStrategy() {
   };
 
   return (
-    <main className="pb-page screen" style={{ paddingBottom: 240 }}>
+    <main className="pb-page screen" style={{ paddingBottom: strategy && !full ? 340 : 240 }}>
       <div className="hdr"><BackButton to="/match" /></div>
       <h1 className="t" style={{ margin: "8px 0 4px" }}>{match ? `${match.home ? "vs" : "à"} ${match.opponent}` : "Stratégie de match"}</h1>
       {match ? <p className="muted-s" style={{ margin: 0 }}>{fmtDate(match.date)} · {match.competition ?? ""}</p> : null}
