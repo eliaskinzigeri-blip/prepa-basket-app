@@ -29,3 +29,13 @@ export function bmrOf(weightKg: number, heightCm: number, age: number, male: boo
   const avg = (bmrReale(weightKg, heightCm, male) + bmrIom(weightKg, heightCm, age, male)) / 2;
   return Math.round(avg / 10) * 10;
 }
+
+/**
+ * Poids « métaboliquement actif » : au-delà d'un IMC de 19,5 (repère haut d'un ado sportif), l'excédent est surtout de la masse grasse,
+ * qui dépense très peu. On ne compte donc que 25 % de cet excédent dans le métabolisme et le coût des séances, sinon les objectifs
+ * calories explosent pour un joueur plus lourd. Sans effet sous cet IMC.
+ */
+export function activeWeight(weightKg: number, heightCm: number): number {
+  const ref = 19.5 * (heightCm / 100) ** 2;
+  return weightKg > ref ? Math.round((ref + 0.25 * (weightKg - ref)) * 10) / 10 : weightKg;
+}
