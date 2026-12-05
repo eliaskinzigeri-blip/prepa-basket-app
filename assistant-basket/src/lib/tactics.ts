@@ -8,7 +8,7 @@ export interface TacticSchema { titre: string; phase: "attaque" | "defense" | "t
 
 const PHASES = ["attaque", "defense", "transition", "special"] as const;
 const SYSTEMES: Systeme[] = ["individuelle", "pression", "zone_2_3", "zone_3_2", "zone_1_3_1", "zone_2_1_2"];
-const ARROWS: FlecheType[] = ["passe", "coupe", "dribble", "ecran"];
+const ARROWS: FlecheType[] = ["passe", "coupe", "dribble", "ecran", "tir"];
 const num = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 
 function pos(p: unknown): Pos | null {
@@ -121,6 +121,7 @@ export function advanceFrame(prev: Scene, next: Scene): Scene {
   const passes: Fleche[] = [];
   for (const f of prev.fleches ?? []) {
     if (f.type === "passe") { passes.push(f); continue; }
+    if (f.type === "tir") continue; // un tir ne déplace personne
     const from = unitAt(f.de) ?? (typeof f.de === "string" && byId.has(f.de) ? f.de : null);
     if (!from) continue;
     const end = target(f.vers ?? (f.via ?? [])[0]);

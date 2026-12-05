@@ -322,3 +322,25 @@ describe("rattrapage progressif de la défense", () => {
     expect(e2).toBeLessThan(e1);
   });
 });
+
+describe("tir", () => {
+  it("trait droit du porteur vers le panier (dessin libre) : tir, le tireur ne bouge pas", () => {
+    const s = initialState("attaque");
+    const p = posOf(s, "1");
+    const n = appliquerTrait(s, line(p, [50, 14]), "libre", "attaque");
+    expect(n.fleches).toHaveLength(1);
+    expect(n.fleches[0].type).toBe("tir");
+    expect(posOf(n, "1")).toEqual(p);
+    expect(holder(n)).toEqual(["1"]);
+  });
+  it("outil tir : seul le porteur tire", () => {
+    const s = initialState("attaque");
+    const n = appliquerTrait(s, line(posOf(s, "2"), [50, 14]), "tir", "attaque");
+    expect(n.fleches).toHaveLength(0);
+    expect(n.message).toContain("porteur");
+  });
+  it("coupe d'un joueur sans ballon vers le panier reste une coupe", () => {
+    const s = initialState("attaque");
+    expect(reconnaitre(line(posOf(s, "2"), [50, 14]), s.scene, "attaque")).toEqual({ type: "coupe" });
+  });
+});

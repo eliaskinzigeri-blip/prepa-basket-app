@@ -18,7 +18,7 @@ const MODES: { id: DrawMode; label: string; aide: string }[] = [
   { id: "defense", label: "Défense", aide: "Terrain retourné : tu dessines l'attaque adverse, ta défense réagit et ses déplacements sont expliqués par des flèches." },
   { id: "transition", label: "Transition", aide: "Terrain complet : tu diriges les deux équipes, rien ne bouge tout seul." },
 ];
-const OUTILS: FlecheType[] = ["passe", "coupe", "dribble", "ecran"];
+const OUTILS: FlecheType[] = ["passe", "coupe", "dribble", "tir", "ecran"];
 
 export function Dessin() {
   const entree = (useLocation().state ?? {}) as Entree;

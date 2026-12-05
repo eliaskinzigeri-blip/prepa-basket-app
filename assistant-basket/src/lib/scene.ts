@@ -4,7 +4,7 @@ export type Pt = [number, number];
 export type Pos = string | Pt;
 
 export interface SceneUnit { id: string; pos: Pos; balle?: boolean; toi?: boolean }
-export type FlecheType = "passe" | "coupe" | "dribble" | "ecran";
+export type FlecheType = "passe" | "coupe" | "dribble" | "ecran" | "tir";
 /** `de` / `vers` : une position nommée, des coordonnées ou l'id d'un joueur de la scène. */
 export interface Fleche { type: FlecheType; de: Pos; vers: Pos; via?: Pos[] }
 export interface Etiquette { pos: Pos; texte: string }

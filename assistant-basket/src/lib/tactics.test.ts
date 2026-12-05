@@ -4,7 +4,7 @@ import { mergeSchemas, sanitizeSchemas } from "./tactics";
 const good = { titre: "Attaque", phase: "attaque", explication: "x", scene: {
   attaque: [{ id: "1", pos: "sommet", balle: true }, { id: "2", pos: [81, 42] }, { id: "3", pos: "inconnue" }],
   defense: [{ id: "1", pos: "cercle" }],
-  fleches: [{ type: "passe", de: "1", vers: "2" }, { type: "tir", de: "1", vers: "2" }, { type: "coupe", de: "2", vers: "nulle part" }],
+  fleches: [{ type: "passe", de: "1", vers: "2" }, { type: "saut", de: "1", vers: "2" }, { type: "coupe", de: "2", vers: "nulle part" }],
   etiquettes: [{ pos: "aile_d", texte: "  Écran  " }, { pos: 5, texte: "x" }] } };
 
 describe("schémas tactiques", () => {

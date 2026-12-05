@@ -117,6 +117,15 @@ function trimEnd(pts: Pt[], by: number): Pt[] {
   return out;
 }
 
+const PANIERS: Pt[] = [[50, 10], [50, 178]];
+const RAYON_TIR = 14;
+/** Panier le plus proche d'un point, et sa distance. */
+function panierProche(p: Pt): { panier: Pt; d: number } {
+  const [a, b] = PANIERS;
+  const da = dist(p, a), db = dist(p, b);
+  return da <= db ? { panier: a, d: da } : { panier: b, d: db };
+}
+
 /** Points intermédiaires d'un tracé courbe (jusqu'à 8, Douglas-Peucker), vide si presque droit : la flèche suit la courbe dessinée. */
 function viaOf(pts: Pt[]): Pt[] {
   const r = resample(pts, 1);
@@ -274,6 +283,8 @@ export function reconnaitre(pts: Pt[], scene: Scene, cote: Cote): { type: Fleche
   if (porteur) {
     const cible = nearest(mine, pts[pts.length - 1], 9, start.id);
     const droit = dist(r[0], r[N - 1]) >= 6 && len <= dist(r[0], r[N - 1]) * 1.6;
+    // Un trait presque droit du porteur vers le panier = un tir.
+    if (!cible && droit && len <= dist(r[0], r[N - 1]) * 1.35 && panierProche(pts[pts.length - 1]).d <= RAYON_TIR) return { type: "tir" };
     if (cible && droit) return { type: "passe" };
     return dist(r[0], r[N - 1]) >= 3 || len >= 8 ? { type: "dribble" } : null;
   }
@@ -409,7 +420,13 @@ export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemand
   }
   let message: string | null = null;
 
-  if (type === "passe") {
+  if (type === "tir") {
+    if (!me.balle) return msg(s, "Seul le porteur de balle peut tirer.");
+    const cible = panierProche(outil === "libre" ? end : from).panier;
+    const visee = outil === "libre" && panierProche(end).d <= RAYON_TIR ? panierProche(end).panier : cible;
+    fleches.push({ type: "tir", de: me.id, vers: [visee[0], visee[1]] });
+    message = "Tir !";
+  } else if (type === "passe") {
     if (!me.balle) return msg(s, "Le passeur doit avoir le ballon.");
     const target = nearest(sc[cote], pts[pts.length - 1], 9, me.id);
     if (!target) return msg(s, "Termine la passe sur un joueur.");
@@ -433,6 +450,7 @@ export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemand
   }
 
   let next: DrawState = { ...s, scene: sc, fleches, auto, bloques, dernier: starter.id, message };
+  if (type === "tir") return next;
   if (s.mode === "attaque") next = suivreDefense(next, false, s.scene);
   else if (s.mode === "defense") next = suivreDefense(next, true, s.scene);
   return next;
