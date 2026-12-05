@@ -430,7 +430,8 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
   // Un écran suivi de la coupe d'un AUTRE joueur forme une seule action : l'écran reste affiché et la défense reste bloquée.
   const apresEcran = !chained && s.fleches.length > 0 && s.fleches[s.fleches.length - 1].type === "ecran" && s.mode !== "transition";
   let fleches = chained || apresEcran ? [...s.fleches] : [];
-  let auto = chained ? [...s.auto] : [];
+  // Les flèches automatiques de la défense n'expliquent que le mouvement en cours (sauf juste après un écran).
+  let auto = apresEcran ? [...s.auto] : [];
   // La défense n'est retenue que pour le mouvement qui suit l'écran ; au trait suivant elle revient sur son joueur.
   const derniereEstEcran = s.fleches.length > 0 && s.fleches[s.fleches.length - 1].type === "ecran";
   let bloques = derniereEstEcran ? [...s.bloques] : [];
@@ -484,6 +485,8 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
     }
   }
 
+  // Jamais plus de 2 flèches d'attaque à l'écran : sinon le terrain devient illisible.
+  fleches = fleches.slice(-2);
   let next: DrawState = { ...s, scene: sc, fleches, auto, bloques, echanges, lents, dernier: starter.id, message };
   if (type === "tir") return next;
   if (s.mode === "attaque") next = suivreDefense(next, false, s.scene);

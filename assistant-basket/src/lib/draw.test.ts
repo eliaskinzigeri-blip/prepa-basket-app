@@ -374,3 +374,13 @@ describe("tir effacé et switch", () => {
     expect(s.echanges).toEqual([]);
   });
 });
+
+describe("lisibilité", () => {
+  it("jamais plus de 2 flèches d'attaque à l'écran", () => {
+    let s = initialState("attaque");
+    s = appliquerTrait(s, line(posOf(s, "2"), [30, 40]), "coupe", "attaque");
+    s = appliquerTrait(s, line(posOf(s, "2"), [34, 30]), "coupe", "attaque");
+    s = appliquerTrait(s, line(posOf(s, "2"), [38, 20]), "coupe", "attaque");
+    expect(s.fleches.length).toBeLessThanOrEqual(2);
+  });
+});
