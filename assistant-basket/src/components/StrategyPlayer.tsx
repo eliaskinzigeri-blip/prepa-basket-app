@@ -46,7 +46,7 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
       <div className="sp-bar">
         <div className="sp-row">
           <button type="button" className={`pb-btn${desc ? " primary" : ""}`} aria-pressed={desc} onClick={() => setDesc(!desc)}>{desc ? "Masquer la description" : "Description"}</button>
-          {s.scene ? <button type="button" className="pb-btn" onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : (s.schema?.phase === "transition" || s.terrain === "complet") ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /> Dessiner cette position</button> : null}
+          {s.scene ? <button type="button" className="pb-btn lg" aria-label="Dessiner cette position" title="Dessiner cette position" onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : (s.schema?.phase === "transition" || s.terrain === "complet") ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /></button> : null}
         </div>
         <div className="sp-row">
           <button type="button" className="pb-btn lg" aria-label="Écran précédent" disabled={k <= 0} onClick={() => setI(k - 1)}><Icon name="left" size="sm" /></button>
