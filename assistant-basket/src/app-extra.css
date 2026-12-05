@@ -47,3 +47,12 @@
   .dz-court{position:static}
   .dz-court svg{max-height:70dvh !important}
 }
+
+/* Stratégie pas à pas : barre d'actions toujours visible, chat en panneau */
+.sp-bar{position:fixed;left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 28px));bottom:calc(env(safe-area-inset-bottom) + 92px);z-index:6;display:grid;gap:8px;padding:10px;border-radius:22px;background:rgba(10,20,64,.94);border:1px solid var(--stroke-200);backdrop-filter:blur(10px)}
+.sp-row{display:flex;gap:8px}
+.sp-row .pb-btn:not(.lg){flex:1}
+.sheet{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 14px);background:rgba(7,14,48,.98)}
+.sheet-body{flex:1;overflow-y:auto;padding-bottom:8px}
+.sheet .composer{position:static;transform:none;width:auto;margin-top:8px}
+@media (min-width:768px){.sp-bar{width:min(640px,calc(100% - 28px))}}

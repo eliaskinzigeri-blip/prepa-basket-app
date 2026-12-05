@@ -11,6 +11,7 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
   const nav = useNavigate();
   const loc = useLocation();
   const [i, setI] = useState(0);
+  const [desc, setDesc] = useState(false);
   useEffect(() => {
     if (!focusTitle) { setI(0); return; }
     const k = screens.findIndex((s) => s.schema?.titre === focusTitle);
@@ -33,17 +34,24 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
           <span>Violet = ton équipe · Rouge = l'adversaire · {s.terrain === "complet" ? "Terrain complet : ton panier est en BAS, tu attaques vers le HAUT" : s.scene.equipe === "defense" ? "Terrain retourné : ton panier est en BAS" : "Ton panier d'attaque est en HAUT"}</span>
         </p>
       ) : null}
-      {s.scene ? (
-        <button type="button" className="pb-btn block" style={{ marginTop: 8 }} onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : (s.schema?.phase === "transition" || s.terrain === "complet") ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /> Dessiner cette situation</button>
-      ) : null}
-      <div className="pb-glass lp-text" aria-live="polite">
+      <div style={{ margin: "8px 2px 0" }}>
         <small className="lbl">{s.label}</small>
-        <h2 className="s" style={{ margin: "0 0 8px" }}>{s.title}</h2>
-        <RichText text={s.text} />
+        <h2 className="s" style={{ margin: "2px 0 0" }}>{s.title}</h2>
       </div>
-      <div style={{ display: "flex", gap: 10, marginTop: 12 }}>
-        {k > 0 ? <button type="button" className="pb-btn lg" aria-label="Écran précédent" onClick={() => setI(k - 1)}><Icon name="left" size="sm" /></button> : null}
-        <button type="button" className="pb-btn primary lg" style={{ flex: 1 }} disabled={k >= screens.length - 1} onClick={() => setI(k + 1)}>{k >= screens.length - 1 ? "Fin de la stratégie" : "Continuer"}</button>
+      {desc ? (
+        <div className="pb-glass lp-text" aria-live="polite" style={{ marginTop: 8 }}>
+          <RichText text={s.text} />
+        </div>
+      ) : null}
+      <div className="sp-bar">
+        <div className="sp-row">
+          <button type="button" className={`pb-btn${desc ? " primary" : ""}`} aria-pressed={desc} onClick={() => setDesc(!desc)}>{desc ? "Masquer la description" : "Description"}</button>
+          {s.scene ? <button type="button" className="pb-btn" onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : (s.schema?.phase === "transition" || s.terrain === "complet") ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /> Dessiner cette position</button> : null}
+        </div>
+        <div className="sp-row">
+          <button type="button" className="pb-btn lg" aria-label="Écran précédent" disabled={k <= 0} onClick={() => setI(k - 1)}><Icon name="left" size="sm" /></button>
+          <button type="button" className="pb-btn primary lg" style={{ flex: 1 }} disabled={k >= screens.length - 1} onClick={() => setI(k + 1)}>{k >= screens.length - 1 ? "Fin de la stratégie" : "Continuer"}</button>
+        </div>
       </div>
     </div>
   );

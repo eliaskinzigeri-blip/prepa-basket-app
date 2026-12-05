@@ -47,6 +47,7 @@ export function MatchStrategy() {
   const [schemas, setSchemas] = useState<TacticSchema[]>([]);
   const [live, setLive] = useState(false);
   const [full, setFull] = useState(false);
+  const [chatOpen, setChatOpen] = useState(false);
   const [focus, setFocus] = useState<string | undefined>();
   const [scoreUs, setScoreUs] = useState("");
   const [scoreThem, setScoreThem] = useState("");
@@ -112,30 +113,10 @@ export function MatchStrategy() {
           <button type="button" className="pb-btn primary lg block" disabled={busy} onClick={() => call("strategy", [])}>{busy ? "Création en cours…" : "Créer la stratégie de base"}</button>
         </div>
       ) : (<>
-        {live ? (
-          <div className="pb-glass acc-match" style={{ padding: 14, marginTop: 14 }}>
-            <div className="lbl">Mode match en direct</div>
-            <div className="row" style={{ margin: "8px 0", gap: 8 }}>
-              <input className="input" inputMode="numeric" aria-label="Notre score" placeholder="Nous" value={scoreUs} onChange={(e) => setScoreUs(e.target.value.replace(/\D/g, ""))} style={{ flex: 1 }} />
-              <input className="input" inputMode="numeric" aria-label="Score adverse" placeholder="Eux" value={scoreThem} onChange={(e) => setScoreThem(e.target.value.replace(/\D/g, ""))} style={{ flex: 1 }} />
-              <select className="input" aria-label="Période" value={period} onChange={(e) => setPeriod(e.target.value)} style={{ flex: 2 }}>
-                {["1er quart-temps", "2e quart-temps", "mi-temps", "3e quart-temps", "4e quart-temps", "prolongation"].map((p) => <option key={p}>{p}</option>)}
-              </select>
-            </div>
-            <small className="lbl">Leur défense</small>
-            <div className="pb-chips chips-wrap">{OPP_DEF.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
-            <small className="lbl">Autres situations</small>
-            <div className="pb-chips chips-wrap">{QUICK.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
-          </div>
-        ) : null}
-        <div className="row" style={{ margin: "12px 0 0", gap: 8, flexWrap: "wrap" }}>
-          <button type="button" className={`pb-btn${live ? " primary" : ""}`} aria-pressed={live} onClick={() => setLive(!live)}>{live ? "Quitter le mode match" : "Mode match en direct"}</button>
-          <button type="button" className="pb-btn" disabled={busy} onClick={() => call("strategy", [])}>{busy ? "Création…" : "Refaire la stratégie"}</button>
-        </div>
-        {chat.length && chat[chat.length - 1].role === "assistant" ? <div className="pb-glass acc-success" style={{ padding: 14, marginTop: 12 }}><div className="lbl">Ajustement</div><p className="body" style={{ margin: "4px 0 0", whiteSpace: "pre-wrap" }}>{chat[chat.length - 1].content}</p></div> : null}
         <div className="tabs" role="group" aria-label="Affichage de la stratégie" style={{ marginTop: 12 }}>
           <Chip active={!full} onClick={() => setFull(false)}>Pas à pas</Chip>
-          <Chip active={full} onClick={() => setFull(true)}>Tout voir</Chip>
+          <Chip active={full} onClick={() => setFull(true)}>Toute la stratégie</Chip>
+          <Chip onClick={() => setChatOpen(true)}>✨ Affiner avec l'IA</Chip>
         </div>
         {!full ? <StrategyPlayer strategy={strategy} schemas={schemas} focusTitle={focus} /> : (<>
           {schemas.length ? <div className="lbl section">Schémas sur le terrain</div> : null}
@@ -149,12 +130,42 @@ export function MatchStrategy() {
           </div>
           <div className="pb-glass" style={{ padding: 16, marginTop: 14 }}><RichText text={strategy} /></div>
         </>)}
-        <div className="lbl section">Affiner avec l'assistant</div>
-        <div className="chat">{chat.map((m, i) => <div key={i} className={`bubble ${m.role === "user" ? "me" : "ai"}`}>{m.content}</div>)}{busy ? <div className="bubble ai">L'assistant réfléchit…</div> : null}<div ref={bottom} /></div>
-        <div className="composer">
-          <textarea aria-label="Message" value={text} onChange={(e) => setText(e.target.value)} placeholder={live ? "Que se passe-t-il sur le terrain ?" : "Ex. ils jouent en zone 2-3 et pressent tout terrain…"} rows={1} />
-          <button type="button" className="pb-btn primary" style={{ height: 48 }} disabled={busy || !text.trim()} onClick={send}>Envoyer</button>
-        </div>
+        {chatOpen ? (
+          <div className="sheet" role="dialog" aria-label="Affiner avec l'IA">
+            <div className="row between" style={{ marginBottom: 8 }}>
+              <h2 className="s" style={{ margin: 0 }}>Affiner avec l'IA</h2>
+              <button type="button" className="pb-btn" onClick={() => setChatOpen(false)}>Fermer</button>
+            </div>
+            <div className="sheet-body">
+              <div className="row" style={{ gap: 8, flexWrap: "wrap", marginBottom: 8 }}>
+                <button type="button" className={`pb-btn${live ? " primary" : ""}`} aria-pressed={live} onClick={() => setLive(!live)}>{live ? "Quitter le mode match" : "Mode match en direct"}</button>
+                <button type="button" className="pb-btn" disabled={busy} onClick={() => { void call("strategy", []); setChatOpen(false); }}>{busy ? "Création…" : "Refaire la stratégie"}</button>
+              </div>
+              {live ? (
+                <div className="pb-glass acc-match" style={{ padding: 14, marginTop: 14 }}>
+                  <div className="lbl">Mode match en direct</div>
+                  <div className="row" style={{ margin: "8px 0", gap: 8 }}>
+                    <input className="input" inputMode="numeric" aria-label="Notre score" placeholder="Nous" value={scoreUs} onChange={(e) => setScoreUs(e.target.value.replace(/\D/g, ""))} style={{ flex: 1 }} />
+                    <input className="input" inputMode="numeric" aria-label="Score adverse" placeholder="Eux" value={scoreThem} onChange={(e) => setScoreThem(e.target.value.replace(/\D/g, ""))} style={{ flex: 1 }} />
+                    <select className="input" aria-label="Période" value={period} onChange={(e) => setPeriod(e.target.value)} style={{ flex: 2 }}>
+                      {["1er quart-temps", "2e quart-temps", "mi-temps", "3e quart-temps", "4e quart-temps", "prolongation"].map((p) => <option key={p}>{p}</option>)}
+                    </select>
+                  </div>
+                  <small className="lbl">Leur défense</small>
+                  <div className="pb-chips chips-wrap">{OPP_DEF.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
+                  <small className="lbl">Autres situations</small>
+                  <div className="pb-chips chips-wrap">{QUICK.map((q) => <Chip key={q} onClick={() => setText(q)}>{q}</Chip>)}</div>
+                </div>
+              ) : null}
+
+              <div className="chat">{chat.length ? null : <p className="muted-s">Décris l'adversaire ou ce qui se passe (ex. « ils jouent en zone 2-3 et pressent tout terrain »).</p>}{chat.map((m, i) => <div key={i} className={`bubble ${m.role === "user" ? "me" : "ai"}`}>{m.content}</div>)}{busy ? <div className="bubble ai">L'assistant réfléchit…</div> : null}<div ref={bottom} /></div>
+            </div>
+            <div className="composer">
+              <textarea aria-label="Message" value={text} onChange={(e) => setText(e.target.value)} placeholder={live ? "Que se passe-t-il sur le terrain ?" : "Ex. ils jouent en zone 2-3 et pressent tout terrain…"} rows={1} />
+              <button type="button" className="pb-btn primary" style={{ height: 48 }} disabled={busy || !text.trim()} onClick={send}>Envoyer</button>
+            </div>
+          </div>
+        ) : null}
       </>)}
     </main>
   );
