@@ -344,3 +344,33 @@ describe("tir", () => {
     expect(reconnaitre(line(posOf(s, "2"), [50, 14]), s.scene, "attaque")).toEqual({ type: "coupe" });
   });
 });
+
+describe("tir effacé et switch", () => {
+  it("le tir disparaît dès qu'on trace autre chose (flèche ou annotation)", () => {
+    const s = initialState("attaque");
+    const t = appliquerTrait(s, line(posOf(s, "1"), [50, 14]), "libre", "attaque");
+    expect(t.fleches.map((f) => f.type)).toEqual(["tir"]);
+    const c = appliquerTrait(t, line(posOf(t, "2"), [30, 20]), "coupe", "attaque");
+    expect(c.fleches.map((f) => f.type)).toEqual(["coupe"]);
+    const gribouillis: [number, number][] = [[10, 80], [14, 70], [8, 60], [16, 52], [9, 44]];
+    const a = appliquerTrait(t, gribouillis, "libre", "attaque");
+    expect(a.fleches.some((f) => f.type === "tir")).toBe(false);
+  });
+  it("après un écran puis une coupe, les défenseurs switchent (individuelle) et celui qui court est en retard", () => {
+    let s = initialState("defense", { systeme: "individuelle" });
+    const d2 = posOf(s, "D2");
+    s = appliquerTrait(s, line(posOf(s, "4"), [d2[0], d2[1] - 5]), "ecran", "attaque");
+    s = appliquerTrait(s, line(posOf(s, "2"), [20, 20]), "coupe", "attaque");
+    expect(s.echanges.length).toBe(1);
+    expect(s.message).toContain("SWITCH");
+    const coureur = s.echanges[0][0];
+    expect(s.lents).toEqual([coureur]);
+  });
+  it("pas de switch contre une zone", () => {
+    let s = initialState("defense", { systeme: "zone_2_3" });
+    const d2 = posOf(s, "D2");
+    s = appliquerTrait(s, line(posOf(s, "4"), [d2[0], d2[1] - 5]), "ecran", "attaque");
+    s = appliquerTrait(s, line(posOf(s, "2"), [20, 20]), "coupe", "attaque");
+    expect(s.echanges).toEqual([]);
+  });
+});

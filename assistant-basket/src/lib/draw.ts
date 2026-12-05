@@ -26,6 +26,10 @@ export interface DrawState {
   dernier: string | null;
   /** Défenseurs bloqués par un écran à ce pas. */
   bloques: string[];
+  /** Défenseurs qui ont échangé leur joueur après un écran (switch) : [défenseur A, défenseur B]. */
+  echanges: [string, string][];
+  /** Défenseurs qui réagissent avec retard à ce mouvement (le temps de crier et de comprendre le switch). */
+  lents: string[];
   message: string | null;
 }
 
@@ -207,7 +211,7 @@ function transitionScene(id: string): Scene {
 }
 
 const base = (mode: DrawMode, terrain: "demi" | "complet", scene: Scene, systeme: Systeme): DrawState => ({
-  mode, terrain, scene, systeme, fleches: [], auto: [], annotations: [], dernier: null, bloques: [], message: null,
+  mode, terrain, scene, systeme, fleches: [], auto: [], annotations: [], dernier: null, bloques: [], echanges: [], lents: [], message: null,
 });
 
 export function initialState(mode: DrawMode, opts: { attaque?: string; transition?: string; systeme?: Systeme; scene?: Scene } = {}): DrawState {
@@ -234,7 +238,7 @@ function replaceDefense(s: DrawState, systeme: Systeme): DrawState {
   const sc = copyScene(s.scene);
   const ids = sc.defense.length ? sc.defense : ["D1", "D2", "D3", "D4", "D5"].map((d) => U(d, 50, 50));
   const placed = placeDefense({ ...sc, defense: ids }, systeme);
-  return { ...s, systeme, scene: placed, fleches: [], auto: [], bloques: [], dernier: null, message: null };
+  return { ...s, systeme, scene: placed, fleches: [], auto: [], bloques: [], echanges: [], lents: [], dernier: null, message: null };
 }
 
 export function choisirDefense(s: DrawState, id: Systeme): DrawState {
@@ -247,7 +251,7 @@ export function choisirAttaque(s: DrawState, id: string): DrawState {
   sc.attaque = attaqueScene(id);
   setBall(sc, "1");
   const placed = placeDefense(sc, s.systeme);
-  return { ...s, scene: placed, fleches: [], auto: [], annotations: [], bloques: [], dernier: null, message: null };
+  return { ...s, scene: placed, fleches: [], auto: [], annotations: [], bloques: [], echanges: [], lents: [], dernier: null, message: null };
 }
 
 export function choisirTransition(s: DrawState, id: string): DrawState {
@@ -336,11 +340,18 @@ export function reconnaitre(pts: Pt[], scene: Scene, cote: Cote): { type: Fleche
 
 /** Part de l'écart avec son poste qu'un défenseur libre rattrape à chaque mouvement. */
 const RATTRAPE = 0.6;
+/** Réaction lente à un switch (jeunes joueurs) : le défenseur ne parcourt qu'un tiers du chemin. */
+const RATTRAPE_LENT = 0.35;
 
 export function suivreDefense(s: DrawState, avecFleches: boolean, avant?: Scene): DrawState {
   const old = (avant ?? s.scene).defense;
   const oldPos = new Map(old.map((u) => [u.id, pt(u)]));
   const placed = placeDefense(copyScene(s.scene), s.systeme);
+  // Switch : les deux défenseurs échangent leur joueur
+  for (const [a, b] of s.echanges) {
+    const ua = placed.defense.find((u) => u.id === a), ub = placed.defense.find((u) => u.id === b);
+    if (ua && ub) { const t = ua.pos; ua.pos = ub.pos; ub.pos = t; }
+  }
   // Un défenseur bloqué par un écran reste sur place, un peu repoussé
   for (const u of placed.defense) {
     if (!s.bloques.includes(u.id)) continue;
@@ -358,7 +369,8 @@ export function suivreDefense(s: DrawState, avecFleches: boolean, avant?: Scene)
     const was = oldPos.get(u.id);
     if (!was) continue;
     const ideal = pt(u);
-    u.pos = clampPt([round1(was[0] + (ideal[0] - was[0]) * RATTRAPE), round1(was[1] + (ideal[1] - was[1]) * RATTRAPE)], s.terrain);
+    const k = s.lents.includes(u.id) ? RATTRAPE_LENT : RATTRAPE;
+    u.pos = clampPt([round1(was[0] + (ideal[0] - was[0]) * k), round1(was[1] + (ideal[1] - was[1]) * k)], s.terrain);
   }
   const auto: Fleche[] = avecFleches ? [...s.auto] : [];
   if (avecFleches) {
@@ -381,9 +393,18 @@ export function suivreDefense(s: DrawState, avecFleches: boolean, avant?: Scene)
 
 const msg = (s: DrawState, m: string): DrawState => ({ ...s, message: m });
 
-export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemande: Cote): DrawState {
+/** Un tir s'efface dès que l'on trace autre chose (flèche ou annotation). */
+function sansTir(s: DrawState): DrawState {
+  if (!s.fleches.some((f) => f.type === "tir")) return s;
+  const dernierEstTir = s.fleches[s.fleches.length - 1].type === "tir";
+  return { ...s, fleches: s.fleches.filter((f) => f.type !== "tir"), dernier: dernierEstTir ? null : s.dernier, message: null };
+}
+
+export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDemande: Cote): DrawState {
+  let s = s0;
   const cote: Cote = s.mode === "transition" ? coteDemande : "attaque";
   if (pts.length < 2 || pathLength(pts) < 2) return { ...s, message: null };
+  s = sansTir(s);
 
   let type: FlecheType;
   if (outil === "libre") {
@@ -413,12 +434,26 @@ export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemand
   // La défense n'est retenue que pour le mouvement qui suit l'écran ; au trait suivant elle revient sur son joueur.
   const derniereEstEcran = s.fleches.length > 0 && s.fleches[s.fleches.length - 1].type === "ecran";
   let bloques = derniereEstEcran ? [...s.bloques] : [];
+  let message: string | null = null;
+  let echanges = s.echanges;
+  let lents: string[] = [];
   if (apresEcran && type !== "passe") {
     const autre: Cote = cote === "attaque" ? "defense" : "attaque";
     const garde = nearest(s.scene[autre], from, 16);
     if (garde && !bloques.includes(garde.id)) bloques = [garde.id];
+    // Switch : le défenseur du poseur d'écran prend le joueur qui coupe, le défenseur bloqué prend le poseur d'écran.
+    // Défense individuelle ou pression seulement ; le défenseur qui doit courir réagit avec retard.
+    if (garde && s.mode !== "transition" && (s.systeme === "individuelle" || s.systeme === "pression") && s.dernier) {
+      const poseur = s.scene[cote].find((u) => u.id === s.dernier);
+      const dPoseur = s.scene[autre].find((u) => u.id === "D" + s.dernier) ?? (poseur ? nearest(s.scene[autre], pt(poseur), 30) : null);
+      const pris = echanges.flat();
+      if (dPoseur && dPoseur.id !== garde.id && !pris.includes(dPoseur.id) && !pris.includes(garde.id)) {
+        echanges = [...echanges, [dPoseur.id, garde.id]];
+        lents = [dPoseur.id];
+        if (s.mode === "defense") message = "SWITCH ! Crie « switch » à ton partenaire";
+      }
+    }
   }
-  let message: string | null = null;
 
   if (type === "tir") {
     if (!me.balle) return msg(s, "Seul le porteur de balle peut tirer.");
@@ -449,7 +484,7 @@ export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemand
     }
   }
 
-  let next: DrawState = { ...s, scene: sc, fleches, auto, bloques, dernier: starter.id, message };
+  let next: DrawState = { ...s, scene: sc, fleches, auto, bloques, echanges, lents, dernier: starter.id, message };
   if (type === "tir") return next;
   if (s.mode === "attaque") next = suivreDefense(next, false, s.scene);
   else if (s.mode === "defense") next = suivreDefense(next, true, s.scene);
@@ -461,7 +496,7 @@ export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemand
 // ---------------------------------------------------------------------------------------------
 
 export function effacerTraits(s: DrawState): DrawState {
-  return { ...s, fleches: [], auto: [], annotations: [], bloques: [], message: null, dernier: null };
+  return { ...s, fleches: [], auto: [], annotations: [], bloques: [], lents: [], message: null, dernier: null };
 }
 
 export function versScene(s: DrawState): Scene {

@@ -69,7 +69,7 @@ export function Dessin() {
   const trait = useCallback((pts: [number, number][]) => {
     const n = appliquerTrait(etat, pts, libre ? "libre" : (outil as Outil), cote);
     if (n === etat) return;
-    if (n.scene !== etat.scene || n.annotations !== etat.annotations) setHist((h) => pousser(h, etat));
+    setHist((h) => pousser(h, etat));
     setEtat(n);
     animer(etat, n);
   }, [etat, libre, outil, cote, animer]);
