@@ -78,7 +78,30 @@ describe("défense installée", () => {
       { legende: "a", scene: { attaque: [{ id: "1", pos: "sommet", balle: true }], defense: [{ id: "D1", pos: "pointe_g" }, { id: "D2", pos: "pointe_d" }], fleches: [{ type: "coupe", de: "D1", vers: [20, 30] }] } },
       { legende: "b", scene: { attaque: [{ id: "1", pos: "sommet", balle: true }], defense: [{ id: "D1", pos: "pointe_g" }, { id: "D2", pos: "pointe_d" }], fleches: [] } },
     ] }]);
-    expect(sc.etapes![0].scene.defense.every((u) => (u.pos as number[])[1] <= 46)).toBe(true);
+    expect(sc.etapes![0].scene.defense.every((u) => (u.pos as number[])[1] <= 52)).toBe(true);
     expect(sc.etapes![1].scene.defense.find((u) => u.id === "D1")!.pos).toEqual([20, 30]);
+  });
+});
+
+describe("placeDefense", () => {
+  const att = [{ id: "1", pos: "sommet", balle: true }, { id: "2", pos: "aile_g" }, { id: "3", pos: "aile_d" }];
+  const mk = (systeme: string) => sanitizeSchemas([{ titre: "t", phase: "defense", systeme, etapes: [{ legende: "a", scene: { attaque: att, defense: [{ id: "D1", pos: "bas" }, { id: "D2", pos: "bas" }, { id: "D3", pos: "bas" }] } }] }])[0].etapes![0].scene;
+  it("individuelle : chaque défenseur est entre son attaquant et le panier", () => {
+    const sc = mk("individuelle");
+    sc.defense.forEach((d, i) => {
+      const a = [[50, 56], [19, 42], [81, 42]][i], p = d.pos as number[];
+      expect(p[1]).toBeLessThan(a[1]);
+      expect(Math.hypot(p[0] - a[0], p[1] - a[1])).toBeGreaterThan(5);
+      expect(Math.hypot(p[0] - a[0], p[1] - a[1])).toBeLessThan(12);
+    });
+  });
+  it("zone 2-3 : les deux du haut au niveau de la raquette", () => {
+    const sc = mk("zone_2_3");
+    expect((sc.defense[0].pos as number[])[1]).toBe(42);
+  });
+  it("pression : le défenseur du porteur le serre de près", () => {
+    const sc = mk("pression");
+    const p = sc.defense[0].pos as number[];
+    expect(Math.hypot(p[0] - 50, p[1] - 56)).toBeLessThan(7);
   });
 });
