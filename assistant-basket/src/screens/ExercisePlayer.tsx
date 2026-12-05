@@ -101,7 +101,7 @@ export function ExercisePlayer() {
         <button type="button" className="pb-btn" disabled={!easier} onClick={() => go(easier)}>Plus simple</button>
         <button type="button" className="pb-btn" onClick={() => (harder ? go(harder) : setTip(true))}>{harder ? "Plus dur" : "Encore plus dur"}</button>
       </div>
-      {st.scene ? <><Court scene={st.scene} stepKey={`${id}-${k}`} />{st.caption ? <p className="pb-subtle" style={{ fontSize: 13, margin: "6px 4px 0" }}>{st.caption}</p> : null}</> : null}
+      {st.scene ? <><Court scene={st.scene} stepKey={`${id}-${k}`} />{st.caption ? <p className="pb-subtle" style={{ fontSize: 13, margin: "6px 4px 0" }}>{st.caption}</p> : null}<button type="button" className="pb-btn block" style={{ marginTop: 8 }} onClick={() => nav("/dessin", { state: { scene: st.scene, mode: "attaque", titre: st.title, retour: `/exercice/${id}/jouer` } })}><Icon name="pen" size="sm" /> Dessiner cette situation</button></> : null}
       <div className="pb-glass lp-text" aria-live="polite">
         <small className="lbl">{st.label}</small>
         <h2 className="s" style={{ margin: "0 0 8px" }}>{st.title}</h2>

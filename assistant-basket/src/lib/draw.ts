@@ -1,0 +1,422 @@
+// Mode dessin : logique pure (sans React ni DOM).
+// L'utilisateur trace des gestes sur le terrain ; on les reconnaît (passe, coupe, dribble, écran),
+// on déplace les joueurs, on transmet la balle et la défense suit toute seule selon le système choisi.
+import { dist, resolve, type Fleche, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
+import { placeDefense, type Systeme } from "./tactics";
+
+export type DrawMode = "attaque" | "defense" | "transition";
+/** Côté de la scène : liste `scene.attaque` ou `scene.defense`. */
+export type Cote = "attaque" | "defense";
+/** « libre » = reconnaissance automatique du geste. */
+export type Outil = FlecheType | "libre";
+
+export interface DrawState {
+  mode: DrawMode;
+  terrain: "demi" | "complet";
+  /** Positions courantes (les flèches sont dans `fleches` / `auto`). */
+  scene: Scene;
+  /** Défense jouée par les rouges (mode attaque) ou par nous (mode défense). */
+  systeme: Systeme;
+  fleches: Fleche[];
+  /** Flèches AUTOMATIQUES : mouvements de l'ordinateur, mode défense seulement. */
+  auto: Fleche[];
+  /** Traits libres non reconnus, gardés tels quels. */
+  annotations: Pt[][];
+  /** Joueur de la dernière flèche (pour enchaîner des flèches du même joueur). */
+  dernier: string | null;
+  /** Défenseurs bloqués par un écran à ce pas. */
+  bloques: string[];
+  message: string | null;
+}
+
+export type Historique = DrawState[];
+
+// ---------------------------------------------------------------------------------------------
+// Placements prêts à l'emploi
+// ---------------------------------------------------------------------------------------------
+
+export const ATTAQUES: { id: string; label: string; units: [string, Pos][] }[] = [
+  { id: "spacing", label: "Spacing", units: [["1", "sommet"], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", "coin_d"]] },
+  { id: "4out", label: "4-out 1-in", units: [["1", "sommet"], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", "bloc_d"]] },
+  { id: "3out", label: "3-out 2-in", units: [["1", "sommet"], ["2", "aile_g"], ["3", "aile_d"], ["4", "bloc_g"], ["5", "bloc_d"]] },
+  { id: "jeu_place", label: "Jeu placé", units: [["1", "sommet"], ["2", "aile_g"], ["3", "aile_d"], ["4", "coude_g"], ["5", "bloc_d"]] },
+  { id: "1_4_haut", label: "1-4 haut", units: [["1", "bas"], ["2", "aile_g"], ["3", "coude_g"], ["4", "coude_d"], ["5", "aile_d"]] },
+];
+
+export const DEFENSES: { id: Systeme; label: string }[] = [
+  { id: "individuelle", label: "Individuelle" },
+  { id: "pression", label: "Pression" },
+  { id: "zone_2_3", label: "Zone 2-3" },
+  { id: "zone_3_2", label: "Zone 3-2" },
+  { id: "zone_1_3_1", label: "Zone 1-3-1" },
+  { id: "zone_2_1_2", label: "Zone 2-1-2" },
+];
+
+export const TRANSITIONS: { id: string; label: string }[] = [
+  { id: "remise_touche", label: "Remise en jeu (touche)" },
+  { id: "remise_fond", label: "Remise en jeu (fond)" },
+  { id: "contre_attaque", label: "Contre-attaque 3 couloirs" },
+  { id: "cinq_contre_cinq", label: "5 contre 5" },
+];
+
+// ---------------------------------------------------------------------------------------------
+// Outils géométriques
+// ---------------------------------------------------------------------------------------------
+
+const copyUnit = (u: SceneUnit): SceneUnit => ({ ...u, pos: Array.isArray(u.pos) ? ([u.pos[0], u.pos[1]] as Pt) : u.pos });
+const copyScene = (s: Scene): Scene => ({
+  ...(s.equipe ? { equipe: s.equipe } : {}),
+  attaque: s.attaque.map(copyUnit),
+  defense: s.defense.map(copyUnit),
+});
+const pt = (u: SceneUnit): Pt => { const p = resolve(u.pos); return [p[0], p[1]]; };
+const clampPt = (p: Pt, terrain: "demi" | "complet"): Pt => [Math.max(-8, Math.min(108, p[0])), Math.max(-8, Math.min(terrain === "complet" ? 196 : 94, p[1]))];
+const round1 = (n: number) => Math.round(n * 10) / 10;
+
+function pathLength(pts: Pt[]): number {
+  let t = 0;
+  for (let i = 1; i < pts.length; i++) t += dist(pts[i - 1], pts[i]);
+  return t;
+}
+
+/** Rééchantillonne un tracé à pas régulier (garde départ et arrivée). */
+function resample(pts: Pt[], step: number): Pt[] {
+  if (pts.length < 2) return pts.map((p) => [p[0], p[1]] as Pt);
+  const out: Pt[] = [[pts[0][0], pts[0][1]]];
+  let carry = 0;
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], b = pts[i];
+    const d = dist(a, b);
+    if (d === 0) continue;
+    let at = step - carry;
+    while (at <= d) {
+      out.push([a[0] + ((b[0] - a[0]) * at) / d, a[1] + ((b[1] - a[1]) * at) / d]);
+      at += step;
+    }
+    carry = d - (at - step);
+  }
+  const last = pts[pts.length - 1];
+  if (dist(out[out.length - 1], last) > 0.01) out.push([last[0], last[1]]);
+  return out;
+}
+
+const angleBetween = (a: Pt, b: Pt): number => {
+  const na = Math.hypot(a[0], a[1]), nb = Math.hypot(b[0], b[1]);
+  if (!na || !nb) return 0;
+  const c = Math.max(-1, Math.min(1, (a[0] * b[0] + a[1] * b[1]) / (na * nb)));
+  return (Math.acos(c) * 180) / Math.PI;
+};
+
+/** Raccourcit le dernier segment pour que la pointe s'arrête avant le rond du joueur. */
+function trimEnd(pts: Pt[], by: number): Pt[] {
+  if (pts.length < 2) return pts;
+  const out = pts.map((p) => [p[0], p[1]] as Pt);
+  const a = out[out.length - 2], b = out[out.length - 1];
+  const d = dist(a, b);
+  if (d > by + 1) out[out.length - 1] = [b[0] + ((a[0] - b[0]) * by) / d, b[1] + ((a[1] - b[1]) * by) / d];
+  return out;
+}
+
+/** Points intermédiaires d'un tracé courbe (au plus 3), vide si presque droit. */
+function viaOf(pts: Pt[]): Pt[] {
+  const r = resample(pts, 1);
+  if (r.length < 6) return [];
+  const a = r[0], b = r[r.length - 1];
+  const chord = dist(a, b) || 1;
+  let maxDev = 0;
+  for (const p of r) maxDev = Math.max(maxDev, Math.abs(((b[0] - a[0]) * (a[1] - p[1]) - (a[0] - p[0]) * (b[1] - a[1])) / chord));
+  if (maxDev < 3) return [];
+  const n = maxDev > 10 ? 3 : maxDev > 6 ? 2 : 1;
+  const out: Pt[] = [];
+  for (let k = 1; k <= n; k++) { const p = r[Math.round((r.length - 1) * (k / (n + 1)))]; out.push([round1(p[0]), round1(p[1])]); }
+  return out;
+}
+
+function nearest(units: SceneUnit[], p: Pt, max: number, exclude?: string): SceneUnit | null {
+  let best: SceneUnit | null = null, bd = max;
+  for (const u of units) {
+    if (u.id === exclude) continue;
+    const d = dist(pt(u), p);
+    if (d <= bd) { bd = d; best = u; }
+  }
+  return best;
+}
+
+/** Une seule balle dans toute la scène. */
+function setBall(sc: Scene, id: string | null): void {
+  for (const u of [...sc.attaque, ...sc.defense]) { if (u.id === id) u.balle = true; else delete u.balle; }
+}
+
+// ---------------------------------------------------------------------------------------------
+// États de départ
+// ---------------------------------------------------------------------------------------------
+
+const attaqueScene = (id: string): SceneUnit[] => {
+  const p = ATTAQUES.find((a) => a.id === id) ?? ATTAQUES[0];
+  return p.units.map(([uid, pos]) => ({ id: uid, pos: Array.isArray(pos) ? ([pos[0], pos[1]] as Pt) : pos, ...(uid === "1" ? { balle: true } : {}) }));
+};
+
+const U = (id: string, x: number, y: number, balle = false): SceneUnit => ({ id, pos: [x, y], ...(balle ? { balle: true } : {}) });
+
+function transitionScene(id: string): Scene {
+  switch (id) {
+    case "remise_touche":
+      return placeDefense({
+        equipe: "attaque",
+        attaque: [U("1", -4, 60, true), U("2", 30, 66), U("3", 24, 46), U("4", 72, 56), U("5", 80, 74)],
+        defense: ["D1", "D2", "D3", "D4", "D5"].map((d) => U(d, 50, 50)),
+      }, "individuelle");
+    case "remise_fond":
+      // Après un panier encaissé : remise derrière NOTRE ligne de fond (en bas), on attaque vers le haut
+      return {
+        equipe: "attaque",
+        attaque: [U("1", 50, 193, true), U("2", 28, 166), U("3", 72, 166), U("4", 50, 140), U("5", 50, 118)],
+        defense: [U("D1", 50, 181), U("D2", 38, 156), U("D3", 62, 156), U("D4", 50, 128), U("D5", 50, 104)],
+      };
+    case "contre_attaque":
+      return {
+        equipe: "attaque",
+        attaque: [U("1", 50, 112, true), U("2", 14, 106), U("3", 86, 106), U("4", 36, 124), U("5", 64, 124)],
+        defense: [U("D1", 46, 62), U("D2", 58, 70)],
+      };
+    default:
+      return {
+        equipe: "attaque",
+        attaque: [U("1", 50, 112, true), U("2", 20, 104), U("3", 80, 104), U("4", 36, 98), U("5", 64, 98)],
+        defense: [U("D1", 50, 100), U("D2", 26, 92), U("D3", 74, 92), U("D4", 40, 86), U("D5", 60, 86)],
+      };
+  }
+}
+
+const base = (mode: DrawMode, terrain: "demi" | "complet", scene: Scene, systeme: Systeme): DrawState => ({
+  mode, terrain, scene, systeme, fleches: [], auto: [], annotations: [], dernier: null, bloques: [], message: null,
+});
+
+export function initialState(mode: DrawMode, opts: { attaque?: string; transition?: string; systeme?: Systeme; scene?: Scene } = {}): DrawState {
+  if (mode === "transition") {
+    const sc = opts.scene ? copyScene(opts.scene) : transitionScene(opts.transition ?? "cinq_contre_cinq");
+    sc.equipe = "attaque";
+    return base(mode, "complet", sc, opts.systeme ?? "individuelle");
+  }
+  const systeme = opts.systeme ?? (mode === "defense" ? "zone_2_3" : "individuelle");
+  let sc: Scene;
+  if (opts.scene) {
+    sc = copyScene(opts.scene);
+    if (opts.systeme) sc = placeDefense(sc, systeme);
+  } else {
+    sc = placeDefense({ attaque: attaqueScene(opts.attaque ?? "spacing"), defense: ["D1", "D2", "D3", "D4", "D5"].map((d) => U(d, 50, 50)) }, systeme);
+  }
+  sc.equipe = mode === "defense" ? "defense" : "attaque";
+  for (const u of sc.attaque) delete u.toi;
+  if (![...sc.attaque, ...sc.defense].some((u) => u.balle)) setBall(sc, sc.attaque[0]?.id ?? null);
+  return base(mode, "demi", sc, systeme);
+}
+
+function replaceDefense(s: DrawState, systeme: Systeme): DrawState {
+  const sc = copyScene(s.scene);
+  const ids = sc.defense.length ? sc.defense : ["D1", "D2", "D3", "D4", "D5"].map((d) => U(d, 50, 50));
+  const placed = placeDefense({ ...sc, defense: ids }, systeme);
+  return { ...s, systeme, scene: placed, fleches: [], auto: [], bloques: [], dernier: null, message: null };
+}
+
+export function choisirDefense(s: DrawState, id: Systeme): DrawState {
+  return replaceDefense(s, id);
+}
+
+export function choisirAttaque(s: DrawState, id: string): DrawState {
+  if (s.mode === "transition") return s;
+  const sc = copyScene(s.scene);
+  sc.attaque = attaqueScene(id);
+  setBall(sc, "1");
+  const placed = placeDefense(sc, s.systeme);
+  return { ...s, scene: placed, fleches: [], auto: [], annotations: [], bloques: [], dernier: null, message: null };
+}
+
+export function choisirTransition(s: DrawState, id: string): DrawState {
+  return { ...base("transition", "complet", transitionScene(id), s.systeme) };
+}
+
+// ---------------------------------------------------------------------------------------------
+// Reconnaissance d'un geste libre
+// ---------------------------------------------------------------------------------------------
+
+/**
+ * Règles (le trait doit partir d'un joueur du côté `cote`, à 10 unités au plus) :
+ *  - écran : le tracé se termine par un petit segment perpendiculaire (un « T ») : coude de 60° à 120°
+ *    dans le dernier tiers, segment final ≤ 40 % de la longueur ;
+ *  - dribble : zigzag, la déviation perpendiculaire à l'axe change de signe au moins 3 fois, amplitude ≥ 1,5 ;
+ *  - trait presque droit ou courbe douce : passe si l'arrivée est à 9 unités au plus d'un AUTRE joueur du même
+ *    côté, sinon coupe ;
+ *  - tout le reste : null (le trait reste une annotation).
+ */
+export function reconnaitre(pts: Pt[], scene: Scene, cote: Cote): { type: FlecheType } | null {
+  if (pts.length < 4) return null;
+  const len = pathLength(pts);
+  if (len < 6) return null;
+  const mine = scene[cote];
+  const start = nearest(mine, pts[0], 10);
+  if (!start) return null;
+  const r = resample(pts, 1.5);
+  const N = r.length;
+  if (N < 4) return null;
+
+  // Écran : coude proche de la fin
+  for (let c = Math.floor(N * 0.5); c <= N - 3; c++) {
+    const tail = pathLength(r.slice(c));
+    if (tail > len * 0.4 || tail < 2) continue;
+    const before: Pt = [r[c][0] - r[Math.max(0, c - 3)][0], r[c][1] - r[Math.max(0, c - 3)][1]];
+    const after: Pt = [r[N - 1][0] - r[c][0], r[N - 1][1] - r[c][1]];
+    const a = angleBetween(before, after);
+    const body = r.slice(0, c + 1);
+    const bodyLen = pathLength(body), bodyChord = dist(body[0], body[body.length - 1]);
+    // le corps du tracé doit être presque droit (sinon c'est un zigzag ou un gribouillis)
+    if (a >= 60 && a <= 120 && bodyLen > len * 0.55 && bodyChord >= 8 && bodyLen <= bodyChord * 1.2) return { type: "ecran" };
+  }
+
+  // Dribble : zigzag autour de l'axe départ → arrivée
+  const a0 = r[0], b0 = r[N - 1];
+  const chord = dist(a0, b0);
+  if (chord >= 10 && chord >= len * 0.2) {
+    const ux = (b0[0] - a0[0]) / chord, uy = (b0[1] - a0[1]) / chord;
+    // déviation perpendiculaire et avancement le long de l'axe, pour chaque point
+    const devs = r.map((p) => (-(p[0] - a0[0]) * uy + (p[1] - a0[1]) * ux));
+    const proj = r.map((p) => (p[0] - a0[0]) * ux + (p[1] - a0[1]) * uy);
+    const mean = devs.reduce((t, d) => t + d, 0) / devs.length;
+    let signChanges = 0, prev = 0, amp = 0, back = 0;
+    devs.forEach((d, i) => {
+      const dv = d - mean;
+      amp = Math.max(amp, Math.abs(dv));
+      const sg = dv > 0.8 ? 1 : dv < -0.8 ? -1 : 0;
+      if (sg !== 0) { if (prev !== 0 && sg !== prev) signChanges++; prev = sg; }
+      if (i && proj[i] - proj[i - 1] < -0.3) back++;
+    });
+    // un zigzag avance en gros dans une direction (un cercle ou un gribouillis revient en arrière)
+    if (signChanges >= 3 && amp >= 1.5 && back <= devs.length * 0.15) return { type: "dribble" };
+  }
+
+  // Trait lisse : passe ou coupe
+  if (chord < 6 || len > chord * 1.6) return null;
+  const end = pts[pts.length - 1];
+  const target = nearest(mine, end, 9, start.id);
+  return { type: target ? "passe" : "coupe" };
+}
+
+// ---------------------------------------------------------------------------------------------
+// Défense qui suit
+// ---------------------------------------------------------------------------------------------
+
+export function suivreDefense(s: DrawState, avecFleches: boolean, avant?: Scene): DrawState {
+  const old = (avant ?? s.scene).defense;
+  const oldPos = new Map(old.map((u) => [u.id, pt(u)]));
+  const placed = placeDefense(copyScene(s.scene), s.systeme);
+  // Un défenseur bloqué par un écran reste sur place, un peu repoussé
+  for (const u of placed.defense) {
+    if (!s.bloques.includes(u.id)) continue;
+    const was = oldPos.get(u.id);
+    if (!was) continue;
+    const screener = nearest(placed.attaque, was, 40);
+    let dx = 0, dy = 0;
+    if (screener) { const sp = pt(screener), d = dist(was, sp) || 1; dx = ((was[0] - sp[0]) / d) * 4; dy = ((was[1] - sp[1]) / d) * 4; }
+    u.pos = clampPt([was[0] + dx, was[1] + dy], s.terrain);
+  }
+  const auto: Fleche[] = avecFleches ? [...s.auto] : [];
+  if (avecFleches) {
+    for (const u of placed.defense) {
+      const was = oldPos.get(u.id);
+      if (!was) continue;
+      const now = pt(u);
+      if (dist(was, now) >= 8) {
+        const [from, to] = trimEnd([was, now], 2.5);
+        auto.push({ type: "coupe", de: [round1(from[0]), round1(from[1])], vers: [round1(to[0]), round1(to[1])] });
+      }
+    }
+  }
+  return { ...s, scene: placed, auto };
+}
+
+// ---------------------------------------------------------------------------------------------
+// Application d'un trait
+// ---------------------------------------------------------------------------------------------
+
+const msg = (s: DrawState, m: string): DrawState => ({ ...s, message: m });
+
+export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemande: Cote): DrawState {
+  const cote: Cote = s.mode === "transition" ? coteDemande : "attaque";
+  if (pts.length < 2 || pathLength(pts) < 2) return { ...s, message: null };
+
+  let type: FlecheType;
+  if (outil === "libre") {
+    const rec = reconnaitre(pts, s.scene, cote);
+    if (!rec) {
+      const keep = resample(pts, 1.5).map((p) => [round1(p[0]), round1(p[1])] as Pt);
+      return { ...s, annotations: [...s.annotations, keep].slice(-30), message: null };
+    }
+    type = rec.type;
+  } else {
+    type = outil;
+  }
+
+  const mine = s.scene[cote];
+  const starter = nearest(mine, pts[0], 10);
+  if (!starter) return msg(s, "Commence le trait sur un joueur.");
+
+  const sc = copyScene(s.scene);
+  const me = sc[cote].find((u) => u.id === starter.id)!;
+  const from = pt(me);
+  const end: Pt = clampPt(pts[pts.length - 1], s.terrain);
+  const chained = s.dernier === starter.id;
+  let fleches = chained ? [...s.fleches] : [];
+  let auto = chained ? [...s.auto] : [];
+  let bloques = chained ? [...s.bloques] : [];
+  let message: string | null = null;
+
+  if (type === "passe") {
+    if (!me.balle) return msg(s, "Le passeur doit avoir le ballon.");
+    const target = nearest(sc[cote], pts[pts.length - 1], 9, me.id);
+    if (!target) return msg(s, "Termine la passe sur un joueur.");
+    setBall(sc, target.id);
+    fleches.push({ type: "passe", de: me.id, vers: target.id });
+  } else {
+    let kind: FlecheType = type;
+    if (type === "dribble" && !me.balle) { kind = "coupe"; message = "Seul le porteur de balle dribble : c'est une coupe."; }
+    const path: Pt[] = [from, ...viaOf([from, ...pts.slice(1)]), end];
+    const shown = trimEnd(path, 4.6);
+    const [first, ...rest] = shown;
+    const last = rest.pop() ?? first;
+    const via = rest.length ? rest : undefined;
+    fleches.push({ type: kind, de: [round1(first[0]), round1(first[1])], vers: [round1(last[0]), round1(last[1])], ...(via ? { via } : {}) });
+    me.pos = [round1(end[0]), round1(end[1])];
+    if (kind === "ecran") {
+      const other: Cote = cote === "attaque" ? "defense" : "attaque";
+      const blocked = nearest(sc[other], end, 14);
+      if (blocked && !bloques.includes(blocked.id)) bloques.push(blocked.id);
+    }
+  }
+
+  let next: DrawState = { ...s, scene: sc, fleches, auto, bloques, dernier: starter.id, message };
+  if (s.mode === "attaque") next = suivreDefense(next, false, s.scene);
+  else if (s.mode === "defense") next = suivreDefense(next, true, s.scene);
+  return next;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Utilitaires
+// ---------------------------------------------------------------------------------------------
+
+export function effacerTraits(s: DrawState): DrawState {
+  return { ...s, fleches: [], auto: [], annotations: [], bloques: [], message: null, dernier: null };
+}
+
+export function versScene(s: DrawState): Scene {
+  return { ...s.scene, fleches: [...s.fleches, ...s.auto] };
+}
+
+export function pousser(h: Historique, s: DrawState): Historique {
+  return [...h, s].slice(-30);
+}
+
+export function retour(h: Historique): { historique: Historique; etat: DrawState | null } {
+  if (!h.length) return { historique: h, etat: null };
+  return { historique: h.slice(0, -1), etat: h[h.length - 1] };
+}
+

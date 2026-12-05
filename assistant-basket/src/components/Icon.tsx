@@ -41,6 +41,7 @@ const PATHS: Record<string, string> = {
   trash: "M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3",
   camera: "M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z",
   wifi: "M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01",
+  pen: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3M4 20h6",
   edit: "M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4",
   lock: "M6 11h12v9H6zM8 11V8a4 4 0 0 1 8 0v3",
   mail: "M4 6h16v12H4zM4 7l8 6 8-6",

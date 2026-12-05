@@ -18,11 +18,17 @@ interface Props {
   stepKey?: string | number;
   /** Ouvre une feuille d'explication au toucher d'une flèche (actif par défaut hors tracé / choix de joueur). */
   explain?: boolean;
+  /** « complet » : grand terrain (deux paniers), les deux équipes sont affichées sans retournement. */
+  terrain?: "demi" | "complet";
+  /** Tracé libre au doigt : reçoit les points du trait en coordonnées de la scène (terrain non retourné). */
+  onStroke?: (pts: Pt[]) => void;
+  /** Traits libres déjà dessinés (coordonnées de la scène). */
+  annotations?: Pt[][];
 }
 
 const MIN_GAP = 8.6;
 /** Écarte les joueurs qui se chevauchent (ronds de 4 unités) ; « toi » ne bouge jamais. Déterministe : mêmes positions à chaque rendu. */
-function spread(units: Scene["attaque"]): Record<string, Pt> {
+function spread(units: Scene["attaque"], maxY = 92): Record<string, Pt> {
   const pos: Record<string, Pt> = Object.fromEntries(units.map((u) => [u.id, [...resolve(u.pos)] as Pt]));
   for (let it = 0; it < 10; it++) {
     for (let a = 0; a < units.length; a++) for (let b = a + 1; b < units.length; b++) {
@@ -35,7 +41,7 @@ function spread(units: Scene["attaque"]): Record<string, Pt> {
       pa[0] -= ux * push * wa; pa[1] -= uy * push * wa; pb[0] += ux * push * wb; pb[1] += uy * push * wb;
     }
   }
-  for (const p of Object.values(pos)) { p[0] = Math.max(-7, Math.min(107, p[0])); p[1] = Math.max(-7, Math.min(92, p[1])); }
+  for (const p of Object.values(pos)) { p[0] = Math.max(-7, Math.min(107, p[0])); p[1] = Math.max(-7, Math.min(maxY, p[1])); }
   return pos;
 }
 
@@ -54,20 +60,24 @@ function arrowPoints(f: Fleche, scene: Scene, lay: Record<string, Pt>, fy: (p: P
   return pts;
 }
 
-export function Court({ scene, drawing, pick, solution, marks, stepKey, explain = true }: Props) {
+export function Court({ scene, drawing, pick, solution, marks, stepKey, explain = true, terrain = "demi", onStroke, annotations }: Props) {
   const ref = useRef<SVGSVGElement>(null);
   const uid = useId().replace(/:/g, "");
   const [active, setActive] = useState(false);
   const [legend, setLegend] = useState<FlecheType | null>(null);
-  const canExplain = explain !== false && !drawing && !pick;
+  const full = terrain === "complet";
+  const H = full ? 188 : 94;
+  const [live, setLive] = useState<Pt[]>([]);
+  const strokeRef = useRef<Pt[]>([]);
+  const canExplain = explain !== false && !drawing && !pick && !onStroke;
   const everyone = [...scene.attaque, ...scene.defense];
   // Quand ton équipe défend, le terrain est retourné (miroir haut/bas) : ton panier est en bas de l'écran
-  const flip = scene.equipe === "defense";
+  const flip = scene.equipe === "defense" && !full;
   const fy = (p: Pt): Pt => (flip ? [p[0], 94 - p[1]] : p);
-  const lay0 = spread(everyone);
+  const lay0 = spread(everyone, full ? 186 : 92);
   const lay: Record<string, Pt> = Object.fromEntries(Object.entries(lay0).map(([k, v]) => [k, fy(v)]));
   // Un joueur hors du terrain (remise en jeu) : on élargit la vue pour le voir
-  const outside = Object.values(lay0).some(([x, y]) => x < 1 || x > 99 || y < 1);
+  const outside = full || Object.values(lay0).some(([x, y]) => x < 1 || x > 99 || y < 1 || y > H - 1);
   const me = everyone.find((u) => u.toi);
   const meAt = me ? resolve(me.pos) : null;
 
@@ -76,7 +86,19 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
     const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m);
     return [Math.max(0, Math.min(100, p.x)), Math.max(0, Math.min(94, p.y))];
   };
+  /** Point en coordonnées d'écran du terrain, puis remis dans le repère de la scène (terrain retourné ou non). */
+  const rawPoint = (e: React.PointerEvent): Pt => {
+    const svg = ref.current!, m = svg.getScreenCTM()!.inverse();
+    const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m);
+    return [p.x, flip ? 94 - p.y : p.y];
+  };
   const down = (e: React.PointerEvent) => {
+    if (onStroke) {
+      ref.current!.setPointerCapture(e.pointerId);
+      strokeRef.current = [rawPoint(e)];
+      setLive(strokeRef.current);
+      return;
+    }
     if (!drawing || drawing.locked || !meAt) return;
     const p = toCourt(e);
     if (dist(p, meAt) > 14) { drawing.onBadStart(); return; }
@@ -85,11 +107,25 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
     drawing.onChange([meAt, p]);
   };
   const move = (e: React.PointerEvent) => {
+    if (onStroke) {
+      if (!strokeRef.current.length) return;
+      const p = rawPoint(e), last = strokeRef.current[strokeRef.current.length - 1];
+      if (dist(p, last) > 0.8) { strokeRef.current = [...strokeRef.current, p]; setLive(strokeRef.current); }
+      return;
+    }
     if (!drawing || !active) return;
     const p = toCourt(e), last = drawing.path[drawing.path.length - 1];
     if (!last || dist(p, last) > 1.2) drawing.onChange([...drawing.path, p]);
   };
-  const up = () => setActive(false);
+  const up = () => {
+    setActive(false);
+    if (onStroke && strokeRef.current.length) {
+      const pts = strokeRef.current;
+      strokeRef.current = [];
+      setLive([]);
+      if (pts.length >= 2) onStroke(pts);
+    }
+  };
 
   const unit = (u: Scene["attaque"][number], def: boolean) => {
     const [x, y] = lay[u.id];
@@ -113,19 +149,32 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
 
   return (
     <>
-      <svg ref={ref} viewBox={outside ? "-9 -9 118 112" : "0 0 100 94"} role="img" aria-label="Demi-terrain de basket vu du dessus, panier en haut"
+      <svg ref={ref} viewBox={full ? "-9 -9 118 206" : outside ? "-9 -9 118 112" : "0 0 100 94"} role="img" aria-label="Demi-terrain de basket vu du dessus, panier en haut"
         onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}
-        style={{ width: "100%", display: "block", touchAction: drawing && !drawing.locked ? "none" : "auto", borderRadius: 16, background: "rgba(255,255,255,.05)" }}>
+        style={{ width: "100%", maxHeight: full ? "66vh" : undefined, display: "block", touchAction: onStroke || (drawing && !drawing.locked) ? "none" : "auto", borderRadius: 16, background: "rgba(255,255,255,.05)" }}>
         <ArrowDefs uid={uid} />
         <g fill="none" stroke="rgba(255,255,255,.35)" strokeWidth=".6" transform={flip ? "translate(0 94) scale(1 -1)" : undefined}>
+
           <rect x=".3" y=".3" width="99.4" height="93.4" />
           <rect x="34" y="0" width="32" height="39" />
           <path d="M38 39 A12 12 0 0 0 62 39" /><path d="M38 39 A12 12 0 0 1 62 39" strokeDasharray="2 2" />
           <path d="M6 0 V19.4 A45 45 0 0 0 94 19.4 V0" />
           <path d="M42 10 A8 8 0 0 0 58 10" />
           <path d="M44 6 H56" strokeWidth="1" /><circle cx="50" cy="10" r="1.8" stroke="#ff9b3d" />
+                  {full ? (
+            <g transform="translate(0 188) scale(1 -1)">
+
+          <rect x=".3" y=".3" width="99.4" height="93.4" />
+          <rect x="34" y="0" width="32" height="39" />
+          <path d="M38 39 A12 12 0 0 0 62 39" /><path d="M38 39 A12 12 0 0 1 62 39" strokeDasharray="2 2" />
+          <path d="M6 0 V19.4 A45 45 0 0 0 94 19.4 V0" />
+          <path d="M42 10 A8 8 0 0 0 58 10" />
+          <path d="M44 6 H56" strokeWidth="1" /><circle cx="50" cy="10" r="1.8" stroke="#ff9b3d" />
+                    </g>
+          ) : null}
+          {full ? <><path d="M0 94 H100" /><circle cx="50" cy="94" r="12" /></> : null}
         </g>
-        {scene.equipe ? (() => {
+        {scene.equipe && !full ? (() => {
           const [lx, ly] = fy([50, 3.6]);
           return <text x={lx} y={ly} textAnchor="middle" fontSize="2.6" fontWeight="700" fill="rgba(255,255,255,.55)" style={{ pointerEvents: "none" }}>{flip ? "TON PANIER" : "PANIER ADVERSE"}</text>;
         })() : null}
@@ -174,6 +223,8 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
             return <text key={i} x={x} y={y} textAnchor="middle" fontSize="3.4" fontWeight="700" fill="#ffe9a8" stroke="#0b1026" strokeWidth=".9" paintOrder="stroke" style={{ pointerEvents: "none" }}>{t.texte}</text>;
           })}
         </g>
+        {(annotations ?? []).map((pts, i) => <path key={`n${i}`} d={arrowPath(pts.map(fy))} fill="none" stroke="rgba(255,255,255,.75)" strokeWidth=".7" strokeLinecap="round" strokeLinejoin="round" />)}
+        {live.length > 1 ? <path d={arrowPath(live.map(fy))} fill="none" stroke="#7ad7ff" strokeWidth="1.1" strokeLinecap="round" strokeLinejoin="round" /> : null}
         {scene.defense.map((u) => unit(u, true))}
         {scene.attaque.map((u) => unit(u, false))}
       </svg>

@@ -4,6 +4,7 @@ import { useStore } from "./lib/store";
 import { Auth } from "./screens/Auth";
 import { ExercisePlayer } from "./screens/ExercisePlayer";
 import { ExerciseDetail } from "./screens/ExerciseDetail";
+import { Dessin } from "./screens/Dessin";
 import { Home } from "./screens/Home";
 import { LessonDetail, LessonInteractive, Lessons } from "./screens/Lessons";
 import { MatchList, MatchStrategy } from "./screens/Match";
@@ -27,6 +28,7 @@ export function App() {
         <Route path="/exercice/:id" element={<ExerciseDetail />} />
         <Route path="/exercice/:id/jouer" element={<ExercisePlayer />} />
         <Route path="/entrainements" element={<Trainings />} />
+        <Route path="/dessin" element={<Dessin />} />
         <Route path="/match" element={<MatchList />} />
         <Route path="/match/:id" element={<MatchStrategy />} />
         <Route path="/equipe" element={<TeamScreen />} />

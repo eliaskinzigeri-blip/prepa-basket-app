@@ -1,5 +1,6 @@
 // Stratégie de match pas à pas : un écran par partie (terrain animé si un schéma existe + texte), bouton Continuer.
 import { useEffect, useMemo, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Court } from "./Court";
 import { Icon } from "./Icon";
 import { RichText } from "./ui";
@@ -7,6 +8,8 @@ import { buildStrategyScreens, type TacticSchema } from "../lib/tactics";
 
 export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: string; schemas: TacticSchema[]; focusTitle?: string }) {
   const screens = useMemo(() => buildStrategyScreens(strategy, schemas), [strategy, schemas]);
+  const nav = useNavigate();
+  const loc = useLocation();
   const [i, setI] = useState(0);
   useEffect(() => {
     if (!focusTitle) { setI(0); return; }
@@ -29,6 +32,9 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
           </strong>
           <span>Violet = ton équipe · Rouge = l'adversaire · {s.scene.equipe === "defense" ? "Terrain retourné : ton panier est en BAS" : "Ton panier d'attaque est en HAUT"}</span>
         </p>
+      ) : null}
+      {s.scene ? (
+        <button type="button" className="pb-btn block" style={{ marginTop: 8 }} onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : s.schema?.phase === "transition" ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /> Dessiner cette situation</button>
       ) : null}
       <div className="pb-glass lp-text" aria-live="polite">
         <small className="lbl">{s.label}</small>

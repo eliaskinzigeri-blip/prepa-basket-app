@@ -40,6 +40,7 @@ const TABS: { to: string; icon: IconName; label: string }[] = [
   { to: "/", icon: "home", label: "Accueil" },
   { to: "/lecons", icon: "ball", label: "Leçons" },
   { to: "/entrainements", icon: "cal", label: "Séances" },
+  { to: "/dessin", icon: "pen", label: "Dessin" },
   { to: "/match", icon: "trophy", label: "Match" },
   { to: "/equipe", icon: "user", label: "Équipe" },
 ];
