@@ -117,19 +117,28 @@ function trimEnd(pts: Pt[], by: number): Pt[] {
   return out;
 }
 
-/** Points intermédiaires d'un tracé courbe (au plus 3), vide si presque droit. */
+/** Points intermédiaires d'un tracé courbe (jusqu'à 8, Douglas-Peucker), vide si presque droit : la flèche suit la courbe dessinée. */
 function viaOf(pts: Pt[]): Pt[] {
   const r = resample(pts, 1);
   if (r.length < 6) return [];
-  const a = r[0], b = r[r.length - 1];
-  const chord = dist(a, b) || 1;
+  const devOf = (p: Pt, a: Pt, b: Pt) => { const c = dist(a, b) || 1; return Math.abs(((b[0] - a[0]) * (a[1] - p[1]) - (a[0] - p[0]) * (b[1] - a[1])) / c); };
   let maxDev = 0;
-  for (const p of r) maxDev = Math.max(maxDev, Math.abs(((b[0] - a[0]) * (a[1] - p[1]) - (a[0] - p[0]) * (b[1] - a[1])) / chord));
-  if (maxDev < 3) return [];
-  const n = maxDev > 10 ? 3 : maxDev > 6 ? 2 : 1;
-  const out: Pt[] = [];
-  for (let k = 1; k <= n; k++) { const p = r[Math.round((r.length - 1) * (k / (n + 1)))]; out.push([round1(p[0]), round1(p[1])]); }
-  return out;
+  for (const p of r) maxDev = Math.max(maxDev, devOf(p, r[0], r[r.length - 1]));
+  if (maxDev < 2.5) return [];
+  const keep = new Set<number>([0, r.length - 1]);
+  let tol = 1.2;
+  const simplify = (tolerance: number) => {
+    keep.clear(); keep.add(0); keep.add(r.length - 1);
+    const rec = (i: number, j: number) => {
+      let m = 0, k = -1;
+      for (let x = i + 1; x < j; x++) { const d = devOf(r[x], r[i], r[j]); if (d > m) { m = d; k = x; } }
+      if (k >= 0 && m > tolerance) { keep.add(k); rec(i, k); rec(k, j); }
+    };
+    rec(0, r.length - 1);
+  };
+  simplify(tol);
+  while (keep.size - 2 > 8 && tol < 12) { tol *= 1.4; simplify(tol); }
+  return [...keep].sort((x, y) => x - y).slice(1, -1).map((i) => [round1(r[i][0]), round1(r[i][1])] as Pt);
 }
 
 function nearest(units: SceneUnit[], p: Pt, max: number, exclude?: string): SceneUnit | null {
@@ -374,9 +383,16 @@ export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemand
   const from = pt(me);
   const end: Pt = clampPt(pts[pts.length - 1], s.terrain);
   const chained = s.dernier === starter.id;
-  let fleches = chained ? [...s.fleches] : [];
+  // Un écran suivi de la coupe d'un AUTRE joueur forme une seule action : l'écran reste affiché et la défense reste bloquée.
+  const apresEcran = !chained && s.fleches.length > 0 && s.fleches[s.fleches.length - 1].type === "ecran" && s.mode !== "transition";
+  let fleches = chained || apresEcran ? [...s.fleches] : [];
   let auto = chained ? [...s.auto] : [];
-  let bloques = chained ? [...s.bloques] : [];
+  let bloques = chained || apresEcran ? [...s.bloques] : [];
+  if (apresEcran && type !== "passe") {
+    const autre: Cote = cote === "attaque" ? "defense" : "attaque";
+    const garde = nearest(s.scene[autre], from, 16);
+    if (garde && !bloques.includes(garde.id)) bloques = [garde.id];
+  }
   let message: string | null = null;
 
   if (type === "passe") {

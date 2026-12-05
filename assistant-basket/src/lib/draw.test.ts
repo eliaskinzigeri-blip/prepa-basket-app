@@ -152,10 +152,9 @@ describe("appliquerTrait", () => {
     const n1 = appliquerTrait(s, line(posOf(s, "4"), [d2Avant[0], d2Avant[1] - 4]), "ecran", "attaque");
     expect(n1.bloques).toContain("D2");
     const n2 = appliquerTrait(n1, line(posOf(n1, "2"), [20, 18]), "coupe", "attaque");
-    // n2 enchaîne ? non : un autre joueur, donc bloqués vidés et D2 libre de rejoindre
-    expect(n2.bloques).toEqual([]);
-    const d2Libre = posOf(n2, "D2");
-    expect(dist(d2Libre, [20, 18])).toBeLessThan(dist(d2Avant, [20, 18]));
+    // la coupe du 2 suit l'écran : D2 reste bloqué et ne suit pas
+    expect(n2.bloques).toContain("D2");
+    expect(dist(posOf(n2, "D2"), [20, 18])).toBeGreaterThan(dist(posOf(n2, "2"), [20, 18]) + 5);
   });
   it("mode attaque : la défense suit sans flèche", () => {
     let s = initialState("attaque");
@@ -271,5 +270,29 @@ describe("utilitaires", () => {
     expect(r.etat).toBe(s);
     expect(r.historique).toHaveLength(29);
     expect(retour([]).etat).toBeNull();
+  });
+});
+
+describe("coupe en courbe (curl) après un écran", () => {
+  it("la flèche suit la courbe tracée (plusieurs points intermédiaires)", () => {
+    const s = initialState("attaque");
+    const [x, y] = posOf(s, "2");
+    const arc: [number, number][] = [];
+    for (let i = 0; i <= 20; i++) { const a = (i / 20) * Math.PI; arc.push([x - 14 * Math.sin(a), y - 30 * (i / 20)]); }
+    const n = appliquerTrait(s, arc, "coupe", "attaque");
+    expect((n.fleches[0].via ?? []).length).toBeGreaterThanOrEqual(3);
+  });
+  it("écran puis coupe d'un autre joueur : l'écran reste et le défenseur du coupeur reste bloqué", () => {
+    let s = initialState("attaque");
+    s = appliquerTrait(s, line(posOf(s, "4"), posOf(s, "2")), "ecran", "attaque");
+    expect(s.fleches).toHaveLength(1);
+    const garde = s.scene.defense.find((d) => d.id === "D2")!;
+    const avant = [...resolve(garde.pos)];
+    s = appliquerTrait(s, line(posOf(s, "2"), [20, 20]), "coupe", "attaque");
+    expect(s.fleches.map((f) => f.type)).toEqual(["ecran", "coupe"]);
+    expect(s.bloques.length).toBe(1);
+    const apres = s.scene.defense.find((d) => d.id === s.bloques[0])!;
+    expect(apres).toBeTruthy();
+    expect(Math.hypot(resolve(apres.pos)[0] - avant[0], resolve(apres.pos)[1] - avant[1])).toBeLessThan(25);
   });
 });

@@ -16,6 +16,8 @@ interface Props {
   marks?: { ok?: string; ko?: string };
   /** Clé qui change à chaque écran : les flèches réapparaissent en fondu. */
   stepKey?: string | number;
+  /** Pendant une animation pilotée de l'extérieur : les joueurs sautent à leur position sans glissement. */
+  sansTransition?: boolean;
   /** Ouvre une feuille d'explication au toucher d'une flèche (actif par défaut hors tracé / choix de joueur). */
   explain?: boolean;
   /** « complet » : grand terrain (deux paniers), les deux équipes sont affichées sans retournement. */
@@ -60,7 +62,7 @@ function arrowPoints(f: Fleche, scene: Scene, lay: Record<string, Pt>, fy: (p: P
   return pts;
 }
 
-export function Court({ scene, drawing, pick, solution, marks, stepKey, explain = true, terrain = "demi", onStroke, annotations }: Props) {
+export function Court({ scene, drawing, pick, solution, marks, stepKey, explain = true, terrain = "demi", onStroke, annotations, sansTransition }: Props) {
   const ref = useRef<SVGSVGElement>(null);
   const uid = useId().replace(/:/g, "");
   const [active, setActive] = useState(false);
@@ -136,7 +138,7 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
     const fill = u.toi ? "var(--primary-bright, #7a63ff)" : scene.equipe ? (mine ? "rgba(122,99,255,.55)" : "rgba(255,90,90,.18)") : def ? "rgba(255,90,90,.12)" : "rgba(255,255,255,.16)";
     const stroke = state === "ok" ? "#2ecc71" : state === "ko" ? "#ff5c5c" : state === "sel" ? "#fff" : u.toi ? "#fff" : scene.equipe ? (mine ? "#c9bcff" : "#ff7a7a") : def ? "#ff7a7a" : "rgba(255,255,255,.7)";
     return (
-      <g key={u.id} className="court-unit" style={{ transform: `translate(${x}px, ${y}px)`, cursor: pick && !pick.locked ? "pointer" : "default" }}
+      <g key={u.id} className="court-unit" style={{ transform: `translate(${x}px, ${y}px)`, ...(sansTransition ? { transition: "none" } : {}), cursor: pick && !pick.locked ? "pointer" : "default" }}
         onClick={pick && !pick.locked ? () => pick.onPick(u.id) : undefined}>
         {pick ? <circle r="7" fill="transparent" /> : null}
         {u.toi ? <circle className="court-halo" r="6.4" fill="rgba(122,99,255,.35)" /> : null}
