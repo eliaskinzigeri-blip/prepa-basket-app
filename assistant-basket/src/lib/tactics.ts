@@ -171,6 +171,23 @@ export const TRANSITION_SCHEMA: TacticSchema = (() => {
   return { titre: "Contre-attaque : on court en 3 couloirs", phase: "transition", explication: "Après une récupération, on court vite sur 3 couloirs (centre et deux côtés) pour attaquer avant que la défense soit revenue.", scene: etapes[2].scene, etapes };
 })();
 
+/** Remise en jeu sur la touche : le passeur est HORS du terrain ; dessinée par l'application. */
+const REMISE_DEF: [string, Pos][] = [["D1", "bas"], ["D2", "bas"], ["D3", "bas"], ["D4", "bas"], ["D5", "bas"]];
+const withDef = (f: TacticFrame): TacticFrame => ({ ...f, scene: placeDefense(f.scene, "individuelle") });
+export const REMISE_SCHEMA: TacticSchema = (() => {
+  const etapes = [
+    withDef(frame("Remise en jeu sur la touche. Le 1 est HORS du terrain, sur la ligne de touche, avec la balle. Il compte 5 secondes au maximum pour passer. Les 4 autres sont sur le terrain : 2 près de la balle (le 2 et le 3), 2 de l'autre côté (le 4 et le 5). Chacun est marqué par un défenseur.",
+      [["1", [-4, 50], true], ["2", [30, 56]], ["3", [24, 36]], ["4", [72, 46]], ["5", [80, 64]]], REMISE_DEF, [])),
+    withDef(frame("Il faut se démarquer avant de recevoir. Le 2 fait un pas vers le panier, puis ressort vite vers la balle (en « L »). Le 3 coupe vers le panier pour attirer son défenseur loin de la balle.",
+      [["1", [-4, 50], true], ["2", [30, 56]], ["3", [24, 36]], ["4", [72, 46]], ["5", [80, 64]]], REMISE_DEF,
+      [{ type: "coupe", de: "2", vers: [12, 50], via: [[38, 46]] }, { type: "coupe", de: "3", vers: [38, 22] }])),
+    withDef(frame("Le 2 est libre près de la touche : le 1 lui passe la balle, puis il entre sur le terrain pour proposer une passe de retour. Le 3 reste en menace près du panier.",
+      [["1", [-4, 50], true], ["2", [12, 50]], ["3", [38, 22]], ["4", [72, 46]], ["5", [80, 64]]], REMISE_DEF,
+      [{ type: "passe", de: "1", vers: "2" }])),
+  ];
+  return { titre: "Remise en jeu sur la touche", phase: "special", explication: "Le passeur est hors du terrain ; un joueur se démarque en L, puis reçoit la passe.", scene: etapes[2].scene, etapes };
+})();
+
 export function sanitizeSchemas(raw: unknown): TacticSchema[] {
   if (!Array.isArray(raw)) return [];
   const out: TacticSchema[] = [];
@@ -259,6 +276,7 @@ export function buildStrategyScreens(strategy: string, schemas: TacticSchema[]):
     const phase = PHASE_OF(s.title);
     let mine = phase ? schemas.filter((x) => x.phase === phase && !used.has(x)) : [];
     if (phase === "transition" && !mine.length) mine = [TRANSITION_SCHEMA];
+    if (phase === "special" && !mine.length) mine = [REMISE_SCHEMA];
     mine.forEach((x) => used.add(x));
     const label = `Partie ${i + 1} sur ${total}`;
     // 1) le texte de la partie (avec le terrain de départ du premier schéma) ; 2) chaque image des schémas
