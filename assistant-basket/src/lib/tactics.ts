@@ -301,6 +301,135 @@ export const REMISE_SCHEMA: TacticSchema = (() => {
   return { titre: "Remise en jeu sur la touche", phase: "special", explication: "Le passeur est hors du terrain ; un joueur se démarque en L, puis reçoit la passe.", scene: etapes[2].scene, etapes };
 })();
 
+// ---------------------------------------------------------------------------------------------
+// Jeux d'attaque et défenses dessinés par l'application (l'IA écrit le texte, l'app dessine juste et lisible)
+// ---------------------------------------------------------------------------------------------
+
+type Att = [string, Pos, boolean?][];
+interface PlayStep { legende: string; attaque: Att; fleches: Scene["fleches"]; defOverride?: Record<string, Pos> }
+const DEF_IDS = ["D1", "D2", "D3", "D4", "D5"];
+const playSchema = (titre: string, explication: string, systeme: Systeme, steps: PlayStep[]): TacticSchema => {
+  const etapes: TacticFrame[] = steps.map((st) => {
+    const base: Scene = { equipe: "attaque", attaque: st.attaque.map(([id, pos, b]) => ({ id, pos, ...(b ? { balle: true } : {}) })), defense: DEF_IDS.map((id) => ({ id, pos: [50, 50] as Pt })), fleches: st.fleches, etiquettes: [] };
+    const placed = placeDefense(base, systeme);
+    if (st.defOverride) placed.defense = placed.defense.map((u) => (st.defOverride![u.id] ? { ...u, pos: st.defOverride![u.id] } : u));
+    return { legende: st.legende, scene: placed };
+  });
+  return { titre, phase: "attaque", systeme, explication, scene: etapes[0].scene, etapes };
+};
+const SPACED: Att = [["1", "sommet", true], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", "coin_d"]];
+
+export const playPasseEtCoupe = (sys: Systeme) => playSchema("Attaque : la passe et va (passe et coupe)", "Je passe, puis je coupe vers le panier pour recevoir le ballon de retour.", sys, [
+  { legende: "Placement : les 5 sont écartés, ça donne de la place. Le 1 (meneur) a la balle au sommet, le 2 et le 3 sont sur les ailes, le 4 et le 5 dans les coins. Le 1 passe au 2.", attaque: SPACED, fleches: [{ type: "passe", de: "1", vers: "2" }] },
+  { legende: "Le 2 a la balle sur l'aile. Le 1 coupe tout de suite vers le panier après sa passe : c'est la « passe et va ». Son défenseur regardait la balle, il a pris de l'avance.", attaque: [["1", "sommet"], ["2", "aile_g", true], ["3", "aile_d"], ["4", "coin_g"], ["5", "coin_d"]], fleches: [{ type: "coupe", de: "1", vers: [38, 24] }] },
+  { legende: "Le 1 est démarqué près du panier : le 2 lui redonne la balle.", attaque: [["1", [38, 24]], ["2", "aile_g", true], ["3", "aile_d"], ["4", "coin_g"], ["5", "coin_d"]], fleches: [{ type: "passe", de: "2", vers: "1" }] },
+  { legende: "Le 1 reçoit et finit au panier. Le 3, le 4 et le 5 restent écartés : ils sont prêts pour une passe ou pour le rebond.", attaque: [["1", [38, 24], true], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", "coin_d"]], fleches: [{ type: "tir", de: "1", vers: BASKET_UP }] },
+]);
+
+export const playEcranPorteur = (sys: Systeme) => playSchema("Attaque : écran pour le porteur de balle", "Le 4 pose un écran sur le défenseur du 1, qui passe devant ; le 4 roule vers le panier et reçoit.", sys, [
+  { legende: "Placement : le 1 a la balle au sommet. Le 4 est sur l'aile gauche, le 5 sur l'aile droite, le 2 et le 3 dans les coins. Le 4 monte poser un écran sur le défenseur du 1 : il se plante sur le côté, jambes écartées, sans bouger.",
+    attaque: [["1", "sommet", true], ["4", "aile_g"], ["5", "aile_d"], ["2", "coin_g"], ["3", "coin_d"]], fleches: [{ type: "ecran", de: "4", vers: [43, 52] }] },
+  { legende: "Le 4 est en place. Le 1 dribble en frôlant l'écran, épaule contre épaule : son défenseur est bloqué derrière le 4.",
+    attaque: [["1", "sommet", true], ["4", [43, 52]], ["5", "aile_d"], ["2", "coin_g"], ["3", "coin_d"]], fleches: [{ type: "dribble", de: "1", vers: [30, 38], via: [[42, 57]] }], defOverride: { D1: [49, 50] } },
+  { legende: "Le 1 est passé, son défenseur est coincé. Le 4 « roule » : il pivote et file vers le panier, ouvert vers la balle. Le défenseur du 4 doit choisir : aider sur le 1 ou rester sur le 4.",
+    attaque: [["1", [30, 38], true], ["4", [43, 52]], ["5", "aile_d"], ["2", "coin_g"], ["3", "coin_d"]], fleches: [{ type: "coupe", de: "4", vers: [48, 26] }], defOverride: { D1: [49, 50] } },
+  { legende: "Le 4 est libre près du panier : le 1 lui passe. Si le défenseur du 4 est resté sur lui, le 1 peut tirer lui-même.",
+    attaque: [["1", [30, 38], true], ["4", [48, 26]], ["5", "aile_d"], ["2", "coin_g"], ["3", "coin_d"]], fleches: [{ type: "passe", de: "1", vers: "4" }], defOverride: { D1: [44, 48] } },
+]);
+
+export const playContreZone = (sys: Systeme) => playSchema("Attaque : contre une zone (passes rapides + joueur dans l'intervalle)", "Contre une zone, on fait circuler la balle vite, et un joueur se place au milieu de la zone pour la casser.", sys, [
+  { legende: "Contre une zone, personne ne garde un joueur précis : on déplace la zone avec des passes rapides. Le 1 passe au 2, sur l'aile gauche.",
+    attaque: [["1", "sommet", true], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", [66, 17]]], fleches: [{ type: "passe", de: "1", vers: "2" }] },
+  { legende: "La zone a glissé vers la balle. Le 5, qui était sous le panier, coupe vers le milieu de la zone, au niveau de la ligne des lancers francs, dans l'espace entre les défenseurs.",
+    attaque: [["1", "sommet"], ["2", "aile_g", true], ["3", "aile_d"], ["4", "coin_g"], ["5", [66, 17]]], fleches: [{ type: "coupe", de: "5", vers: [50, 32] }] },
+  { legende: "Le 5 est libre au milieu : le 2 lui passe. Les défenseurs de la zone doivent venir sur lui, ce qui libère les autres.",
+    attaque: [["1", "sommet"], ["2", "aile_g", true], ["3", "aile_d"], ["4", "coin_g"], ["5", [50, 32]]], fleches: [{ type: "passe", de: "2", vers: "5" }] },
+  { legende: "Le 5 reçoit face au panier : il tire ou attaque. Si deux défenseurs se jettent sur lui, il ressort la balle vers un coin libre.",
+    attaque: [["1", "sommet"], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", [50, 32], true]], fleches: [{ type: "tir", de: "5", vers: BASKET_UP }] },
+]);
+
+export const playDriveEtEcarte = (sys: Systeme) => playSchema("Attaque : drive et passe à l'extérieur", "Le 1 attaque le panier en dribble, attire un défenseur, puis passe au joueur libre qui tire.", sys, [
+  { legende: "Placement : les 5 sont écartés. Le 1 a la balle au sommet. Il attaque le panier en dribble (drive) dans l'espace libre. Les autres restent écartés : leurs défenseurs ne peuvent pas aider sans laisser un joueur seul.",
+    attaque: SPACED, fleches: [{ type: "dribble", de: "1", vers: [44, 32] }] },
+  { legende: "Le 1 est arrivé près de la raquette. Le défenseur du 3 a quitté son joueur pour l'arrêter : le 3 est seul sur l'aile. Le 1 lui passe.",
+    attaque: [["1", [44, 32], true], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", "coin_d"]], fleches: [{ type: "passe", de: "1", vers: "3" }], defOverride: { D3: [56, 26] } },
+  { legende: "Le 3 reçoit seul : il tire. Les autres restent écartés, prêts pour le rebond.",
+    attaque: [["1", [44, 32]], ["2", "aile_g"], ["3", "aile_d", true], ["4", "coin_g"], ["5", "coin_d"]], fleches: [{ type: "tir", de: "3", vers: BASKET_UP }], defOverride: { D3: [56, 26] } },
+]);
+
+/** Défense adverse / notre défense citée dans un texte (zone 2-3, 2-1-2, individuelle…). */
+export function detectSysteme(text: string): Systeme | null {
+  const t = text.toLowerCase();
+  if (/2\s*-\s*1\s*-\s*2/.test(t)) return "zone_2_1_2";
+  if (/1\s*-\s*3\s*-\s*1/.test(t)) return "zone_1_3_1";
+  if (/3\s*-\s*2/.test(t) && /zone|défen|defen/.test(t)) return "zone_3_2";
+  if (/2\s*-\s*3/.test(t) && /zone|défen|defen/.test(t)) return "zone_2_3";
+  if (/tout[- ]terrain|presse|pression/.test(t)) return "pression";
+  if (/individuelle|homme[- ]?à[- ]?homme|homme[- ]?a[- ]?homme/.test(t)) return "individuelle";
+  if (/\bzone\b/.test(t)) return "zone_2_3";
+  return null;
+}
+
+/** Jeux d'attaque à dessiner selon le texte de la stratégie (1 ou 2). */
+export function attackPlaysFor(sectionText: string, strategy: string): TacticSchema[] {
+  const t = sectionText.toLowerCase();
+  const adverse = strategy.split(/\n|(?<=\.)\s/).filter((l) => /(ils|elles|adverse|adversaire|leur|contre)/i.test(l) && /zone|individuelle|homme|presse/i.test(l)).join(" ");
+  const sys: Systeme = detectSysteme(adverse) ?? "individuelle";
+  const zone = sys.startsWith("zone");
+  const out: TacticSchema[] = [];
+  const add = (x: TacticSchema) => { if (!out.some((o) => o.titre === x.titre)) out.push(x); };
+  // 1) le jeu nommé par l'IA (« Jeu : … ») passe en premier
+  const jeu = (/jeu\s*:\s*([^\n]*)/i.exec(sectionText)?.[1] ?? "").toLowerCase();
+  if (/passe et (va|coupe)/.test(jeu)) add(playPasseEtCoupe(sys));
+  else if (/[ée]cran/.test(jeu)) add(playEcranPorteur(sys));
+  else if (/drive|ext[ée]rieur/.test(jeu)) add(playDriveEtEcarte(sys));
+  else if (/zone/.test(jeu)) add(playContreZone(sys));
+  // 2) contre une zone adverse, le jeu contre zone ; puis les jeux cités dans le texte
+  if (zone) add(playContreZone(sys));
+  if (/[ée]cran|pick|roll/.test(t)) add(playEcranPorteur(sys));
+  if (/drive|p[ée]n[ée]tr|un[- ]contre[- ]un|1 contre 1/.test(t)) add(playDriveEtEcarte(sys));
+  if (!out.length) add(/coupe|passe et/.test(t) ? playPasseEtCoupe(sys) : zone ? playContreZone(sys) : playPasseEtCoupe(sys));
+  return out.slice(0, 2);
+}
+
+const SYS_NOM: Record<Systeme, string> = { individuelle: "défense individuelle (homme à homme)", pression: "pression", zone_2_3: "zone 2-3", zone_3_2: "zone 3-2", zone_1_3_1: "zone 1-3-1", zone_2_1_2: "zone 2-1-2" };
+
+/** Notre défense : la balle voyage chez l'adversaire (passes adverses), nos défenseurs se déplacent, chaque déplacement est une flèche. */
+export function defenseSchemaFor(sys: Systeme): TacticSchema {
+  const att = (ball: string): Scene["attaque"] => [["1", "sommet"], ["2", "aile_g"], ["3", "aile_d"], ["4", "coin_g"], ["5", "coin_d"]].map(([id, pos]) => ({ id, pos: pos as Pos, ...(id === ball ? { balle: true } : {}) }));
+  const sceneOf = (ball: string, fleches: Scene["fleches"]): Scene => placeDefense({ equipe: "defense", attaque: att(ball), defense: DEF_IDS.map((id) => ({ id, pos: [50, 50] as Pt })), fleches, etiquettes: [] }, sys);
+  const zone = sys.startsWith("zone");
+  const seq: [string, string][] = [["1", "3"], ["3", "5"]];
+  const scenes: Scene[] = [sceneOf("1", [])];
+  seq.forEach(([from, to], i) => {
+    const prev = scenes[i];
+    const next = sceneOf(to, []);
+    const moves: Fleche[] = next.defense.flatMap((u, k) => {
+      const a = resolve(prev.defense[k].pos), b = resolve(u.pos);
+      if (dist(a, b) < 3) return [];
+      const d = dist(a, b), cut = Math.min(4.2, d * 0.35);
+      return [{ type: "coupe" as const, de: [a[0], a[1]] as Pt, vers: [b[0] + ((a[0] - b[0]) / d) * cut, b[1] + ((a[1] - b[1]) / d) * cut] as Pt }];
+    });
+    prev.fleches = ([{ type: "passe" as const, de: from, vers: to }, ...moves] as Fleche[]).slice(0, 8);
+    scenes.push(next);
+  });
+  const legendes = zone ? [
+    `Ton équipe défend en ${SYS_NOM[sys]} : notre panier est EN BAS. Chaque défenseur garde une ZONE du terrain, pas un joueur. Ballon au sommet : seuls les deux défenseurs du haut bougent, les autres restent en place. Les attaquants (rouge) font passer la balle.`,
+    "La balle est passée à l'aile : le défenseur le plus proche SORT sur le porteur, un deuxième couvre l'intervalle côté balle, les autres se resserrent vers la balle. Les flèches montrent qui bouge. Dites « balle ! » à voix haute.",
+    "La balle est dans le coin : le défenseur du bas ferme le coin et empêche le dribble vers la ligne de fond, les autres descendent vers la raquette. Le côté opposé se resserre : on ne laisse jamais le milieu ouvert.",
+  ] : sys === "pression" ? [
+    "Ton équipe défend en pression : notre panier est EN BAS. Chaque défenseur reste proche de son joueur, celui qui garde le porteur est collé à lui, les autres se placent sur les lignes de passe pour gêner.",
+    "La balle est passée à l'aile : le défenseur de l'ancien porteur lâche pour aider côté balle, le défenseur du nouveau porteur ferme tout de suite. Les flèches montrent les déplacements.",
+    "La balle est dans le coin : on piège ou on ferme la ligne de fond, et tous les défenseurs resserrent vers la balle en gardant un œil sur leur joueur.",
+  ] : [
+    "Ton équipe défend en individuelle (homme à homme) : notre panier est EN BAS. Chaque défenseur garde SON joueur (D1 sur 1, D2 sur 2…) en restant entre lui et le panier. Celui qui garde le porteur est collé à lui, les autres sont à un bras et un pied vers la balle.",
+    "La balle est passée à l'aile : celui qui garde le nouveau porteur ferme vite sur lui. Les autres s'ajustent : ceux qui sont loin de la balle se rapprochent de la raquette pour aider. Les flèches montrent les déplacements.",
+    "La balle est dans le coin : le défenseur du porteur le force vers la touche, jamais vers le milieu. Les autres restent dans la raquette pour aider, mais sans lâcher complètement leur joueur.",
+  ];
+  const etapes: TacticFrame[] = scenes.map((sc, i) => ({ legende: legendes[i], scene: sc }));
+  return { titre: `Défense : ${SYS_NOM[sys]}`, phase: "defense", systeme: sys, explication: "Notre défense réagit aux passes de l'adversaire.", scene: etapes[0].scene, etapes };
+}
+
 export function sanitizeSchemas(raw: unknown): TacticSchema[] {
   if (!Array.isArray(raw)) return [];
   const out: TacticSchema[] = [];
@@ -388,6 +517,9 @@ export function buildStrategyScreens(strategy: string, schemas: TacticSchema[]):
   sections.forEach((s, i) => {
     const phase = PHASE_OF(s.title);
     let mine = phase ? schemas.filter((x) => x.phase === phase && !used.has(x)) : [];
+    // L'IA écrit le texte ; l'application dessine les jeux (justes et lisibles), sauf pour les situations spéciales qu'elle a bien dessinées
+    if (phase === "attaque") mine = attackPlaysFor(s.text, strategy);
+    if (phase === "defense") mine = [defenseSchemaFor(detectSysteme(`${s.title} ${s.text}`) ?? schemas.find((x) => x.phase === "defense")?.systeme ?? "individuelle")];
     if (phase === "transition" && !mine.length) mine = transitionSchemasFor(s.text, strategy);
     if (phase === "special" && !mine.length) mine = [REMISE_SCHEMA];
     mine.forEach((x) => used.add(x));
@@ -400,7 +532,7 @@ export function buildStrategyScreens(strategy: string, schemas: TacticSchema[]):
     }
   });
   // Schémas dont la phase n'a pas de section : écrans en plus, avant la fin
-  const extra = schemas.filter((x) => !used.has(x)).flatMap((x) => framesOf(x, "Schéma"));
+  const extra = schemas.filter((x) => !used.has(x) && x.phase === "special").flatMap((x) => framesOf(x, "Schéma"));
   screens.splice(Math.max(0, screens.length - 2), 0, ...extra);
   return screens;
 }

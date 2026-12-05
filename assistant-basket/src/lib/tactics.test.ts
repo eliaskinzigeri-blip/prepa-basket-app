@@ -29,15 +29,24 @@ describe("schémas tactiques", () => {
   });
 });
 
-import { buildStrategyScreens } from "./tactics";
+import { attackPlaysFor, buildStrategyScreens, detectSysteme } from "./tactics";
 describe("buildStrategyScreens", () => {
   const sc = (phase: "attaque" | "defense", titre: string) => ({ titre, phase, explication: "expl", scene: { attaque: [{ id: "1", pos: "sommet" as const, balle: true }], defense: [], fleches: [], etiquettes: [] } });
-  it("un écran par partie, schéma rattaché à sa phase", () => {
+  it("un écran par partie ; l'application dessine l'attaque et la défense", () => {
     const txt = "**Idée de jeu en une phrase**\nCourir.\n**Attaque de base** (placement)\nLes 5 écartés.\n**Défense de base**\nHomme à homme.\n**À ne pas faire**\nRien.";
-    const s = buildStrategyScreens(txt, [sc("attaque", "A1"), sc("attaque", "A2"), sc("defense", "D1")]);
-    expect(s.map((x) => x.title)).toEqual(["Idée de jeu en une phrase", "Attaque de base", "A2", "Défense de base", "À ne pas faire"]);
-    expect(s[1].schema?.titre).toBe("A1");
-    expect(s[3].schema?.titre).toBe("D1");
+    const s = buildStrategyScreens(txt, [sc("attaque", "A1"), sc("defense", "D1")]);
+    expect(s[0].title).toBe("Idée de jeu en une phrase");
+    expect(s[s.length - 1].title).toBe("À ne pas faire");
+    const att = s.filter((x) => x.schema?.phase === "attaque"), def = s.filter((x) => x.schema?.phase === "defense");
+    expect(att.length).toBeGreaterThanOrEqual(4);
+    expect(def.length).toBe(4);
+    expect(def[0].schema?.systeme).toBe("individuelle");
+    expect(def[0].scene?.equipe).toBe("defense");
+  });
+  it("contre une zone adverse : jeu contre zone ; avec écran : écran", () => {
+    expect(attackPlaysFor("Les 5 écartés.", "Ils jouent en zone 2-1-2.")[0].titre).toContain("zone");
+    expect(attackPlaysFor("Le 4 pose un écran pour le 1.", "").map((x) => x.titre).join()).toContain("écran");
+    expect(detectSysteme("zone 2-1-2")).toBe("zone_2_1_2");
   });
   it("texte sans titres : un seul écran", () => { expect(buildStrategyScreens("Juste du texte", []).length).toBe(1); });
 });
@@ -48,8 +57,7 @@ describe("schémas à images", () => {
     const r = sanitizeSchemas([{ titre: "T", phase: "attaque", explication: "e", etapes: [{ legende: "départ", scene: scene(30) }, { legende: "passe", scene: scene(50) }] }]);
     expect(r[0].etapes).toHaveLength(2);
     expect(r[0].scene.attaque[0].pos).toEqual([50, 56]);
-    const screens = buildStrategyScreens("**Attaque de base**\nTexte.", r);
-    expect(screens.map((x) => x.text)).toEqual(["Texte.", "départ", "passe"]);
+    expect(r[0].etapes!.map((e) => e.legende)).toEqual(["départ", "passe"]);
   });
   it("jamais plus de 5 joueurs par équipe (10 sur le terrain)", () => {
     const many = Array.from({ length: 8 }, (_, i) => ({ id: String(i + 1), pos: [10 + i * 8, 50] }));
