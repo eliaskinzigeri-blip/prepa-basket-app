@@ -97,7 +97,9 @@ describe("placeDefense", () => {
   });
   it("zone 2-3 : les deux du haut au niveau de la raquette", () => {
     const sc = mk("zone_2_3");
-    expect((sc.defense[0].pos as number[])[1]).toBe(42);
+    const y0 = (sc.defense[0].pos as number[])[1];
+    expect(y0).toBeGreaterThanOrEqual(40);
+    expect(y0).toBeLessThanOrEqual(52);
   });
   it("pression : le défenseur du porteur le serre de près", () => {
     const sc = mk("pression");

@@ -61,7 +61,8 @@ describe("initialState", () => {
     expect(posOf(t, "4")).toEqual(resolve("bloc_g"));
     const d = choisirDefense(t, "zone_2_3");
     expect(d.systeme).toBe("zone_2_3");
-    expect(posOf(d, "D1")[1]).toBe(42);
+    expect(posOf(d, "D1")[1]).toBeGreaterThanOrEqual(40);
+    expect(posOf(d, "D1")[1]).toBeLessThanOrEqual(52);
     const tr = choisirTransition(initialState("transition"), "contre_attaque");
     expect(tr.scene.defense).toHaveLength(2);
   });
@@ -382,5 +383,16 @@ describe("lisibilité", () => {
     s = appliquerTrait(s, line(posOf(s, "2"), [34, 30]), "coupe", "attaque");
     s = appliquerTrait(s, line(posOf(s, "2"), [38, 20]), "coupe", "attaque");
     expect(s.fleches.length).toBeLessThanOrEqual(2);
+  });
+});
+
+describe("défense : tout déplacement a sa flèche (mode défense)", () => {
+  it("même un petit déplacement d'un défenseur est expliqué", () => {
+    let s = initialState("defense", { systeme: "individuelle" });
+    const avant = s.scene.defense.map((u) => resolve(u.pos));
+    s = appliquerTrait(s, line(posOf(s, "2"), [posOf(s, "2")[0] + 6, posOf(s, "2")[1] - 4]), "coupe", "attaque");
+    const bougeA = s.scene.defense.filter((u, i) => dist(resolve(u.pos), avant[i]) >= 1.5).length;
+    expect(bougeA).toBeGreaterThan(0);
+    expect(s.auto.length).toBe(bougeA);
   });
 });

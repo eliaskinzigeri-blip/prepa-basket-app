@@ -380,8 +380,9 @@ export function suivreDefense(s: DrawState, avecFleches: boolean, avant?: Scene)
       const was = oldPos.get(u.id);
       if (!was) continue;
       const now = pt(u);
-      if (dist(was, now) >= 8) {
-        const [from, to] = trimEnd([was, now], 2.5);
+      const dd = dist(was, now);
+      if (dd >= 1.5) {
+        const [from, to] = trimEnd([was, now], Math.min(4.2, dd * 0.35));
         auto.push({ type: "coupe", de: [round1(from[0]), round1(from[1])], vers: [round1(to[0]), round1(to[1])] });
       }
     }

@@ -59,10 +59,50 @@ const withSide = (sc: Scene, phase: string): Scene => ({ ...sc, equipe: phase ==
 const BASKET: Pt = [50, 10];
 const ZONES: Record<string, Pt[]> = {
   zone_2_3: [[38, 42], [62, 42], [34, 18], [50, 22], [66, 18]],
-  zone_3_2: [[50, 44], [28, 32], [72, 32], [38, 18], [62, 18]],
+  zone_3_2: [[50, 46], [27, 38], [73, 38], [38, 18], [62, 18]],
   zone_2_1_2: [[38, 42], [62, 42], [50, 28], [32, 17], [68, 17]],
   zone_1_3_1: [[50, 44], [26, 30], [50, 26], [74, 30], [50, 16]],
 };
+/**
+ * Zone qui réagit à la balle (principes des guides de zone : tout le monde glisse vers la balle,
+ * le défenseur le plus proche sort sur le porteur, le suivant couvre l'intervalle / le milieu,
+ * les autres se resserrent côté balle ; en coin, le bas de la zone descend sur la ligne de fond).
+ * Chaque défenseur garde son rôle (même ordre que le gabarit) : le mouvement est continu quand la balle bouge.
+ */
+export function placeZone(defense: SceneUnit[], tpl: Pt[], ball: Pt): SceneUnit[] {
+  const base = defense.map((_, i) => tpl[Math.min(i, tpl.length - 1)]);
+  const order = base.map((b, i) => [i, dist(b, ball)] as const).sort((a, b) => a[1] - b[1]).map(([i]) => i);
+  const side = ball[0] - 50;
+  const corner = ball[1] < 30;
+  const pos: Pt[] = base.map((b) => {
+    // glissement général vers la balle + resserrement du côté faible
+    const weak = side !== 0 && Math.sign(b[0] - 50) === -Math.sign(side);
+    const x = 50 + (b[0] - 50) * (weak ? 0.8 : 0.9) + side * (weak ? 0.22 : 0.3);
+    const y = corner ? Math.max(14, b[1] - Math.max(0, b[1] - 16) * 0.18) : b[1];
+    return [x, y];
+  });
+  const [first, second] = order;
+  if (first !== undefined) {
+    // sort sur le porteur : à 8 unités de la balle, côté panier
+    const v = norm([BASKET[0] - ball[0], BASKET[1] - ball[1]]);
+    const gap = Math.max(5, Math.min(8, dist(ball, BASKET) - 6));
+    const t: Pt = [ball[0] + v[0] * gap, ball[1] + v[1] * gap];
+    pos[first] = [pos[first][0] + (t[0] - pos[first][0]) * 0.9, pos[first][1] + (t[1] - pos[first][1]) * 0.9];
+  }
+  if (second !== undefined && Math.abs(side) > 8) {
+    // couvre l'intervalle côté balle : entre la balle et la raquette
+    const t: Pt = [50 + side * 0.55, Math.max(16, Math.min(40, ball[1] - 12))];
+    pos[second] = [pos[second][0] + (t[0] - pos[second][0]) * 0.6, pos[second][1] + (t[1] - pos[second][1]) * 0.6];
+  }
+  // personne ne se touche : écarte les défenseurs trop proches
+  for (let it = 0; it < 12; it++) for (let a = 0; a < pos.length; a++) for (let b = a + 1; b < pos.length; b++) {
+    const dx = pos[b][0] - pos[a][0], dy = pos[b][1] - pos[a][1], d = Math.hypot(dx, dy);
+    if (d >= 9) continue;
+    const ux = d < 0.01 ? 1 : dx / d, uy = d < 0.01 ? 0 : dy / d, push = (9 - d) / 2;
+    pos[a] = [pos[a][0] - ux * push, pos[a][1] - uy * push]; pos[b] = [pos[b][0] + ux * push, pos[b][1] + uy * push];
+  }
+  return defense.map((u, i) => ({ ...u, pos: [Math.round(Math.max(8, Math.min(92, pos[i][0])) * 10) / 10, Math.round(Math.max(12, Math.min(90, pos[i][1])) * 10) / 10] as Pos }));
+}
 const norm = (v: Pt): Pt => { const d = Math.hypot(v[0], v[1]) || 1; return [v[0] / d, v[1] / d]; };
 
 /**
@@ -75,11 +115,7 @@ export function placeDefense(scene: Scene, systeme: Systeme): Scene {
   if (!att.length || !scene.defense.length) return scene;
   const holder = att.find((u) => u.balle) ?? att[0];
   const hp = resolve(holder.pos);
-  if (systeme in ZONES) {
-    const shift = Math.max(-12, Math.min(12, (hp[0] - 50) * 0.3));
-    const tpl = ZONES[systeme];
-    return { ...scene, defense: scene.defense.map((u, i) => { const t = tpl[Math.min(i, tpl.length - 1)]; return { ...u, pos: [Math.max(8, Math.min(92, t[0] + shift)), t[1]] as Pos }; }) };
-  }
+  if (systeme in ZONES) return { ...scene, defense: placeZone(scene.defense, ZONES[systeme], hp) };
   const press = systeme === "pression";
   return {
     ...scene,
