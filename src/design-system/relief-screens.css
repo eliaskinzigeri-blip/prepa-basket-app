@@ -455,3 +455,10 @@
 .cal-col > .pb-ev.c-rest{background:rgba(140,156,198,.14)!important;border-radius:10px!important}
 .cal-col{background:rgba(255,255,255,.025)}
 .cal-hour{transform:translateY(-50%);z-index:1}
+
+/* Emploi du temps : les lignes à champs d'heure ne doivent jamais dépasser l'écran (boutons ✕ et « Ajouter » coupés sur téléphone étroit) */
+.col > * { min-width: 0; }
+.pb-li { min-width: 0; }
+.pb-li input[type="time"] { min-width: 0; width: 100%; }
+.pb-li select.input { flex: 0 0 auto; }
+.pb-li .row { min-width: 0; flex-wrap: wrap; }
