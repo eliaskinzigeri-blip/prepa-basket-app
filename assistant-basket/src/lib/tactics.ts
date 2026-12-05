@@ -1,5 +1,5 @@
 // Schémas tactiques renvoyés par l'assistant : on valide tout avant de dessiner (une réponse mal formée ne doit jamais casser l'écran).
-import { SPOTS, dist, resolve, type Fleche, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
+import { SPOTS, dist, resolve, type Etiquette, type Fleche, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
 
 export interface TacticFrame { legende: string; scene: Scene }
 /** `etapes` : images successives du schéma (départ, puis chaque déplacement) ; `scene` = la dernière image. */
@@ -128,7 +128,13 @@ export function placeDefense(scene: Scene, systeme: Systeme): Scene {
       if (a === holder) gap = press ? 6 : 8;
       else if (press && dist(ap, hp) > 1) { const toBall = norm([hp[0] - ap[0], hp[1] - ap[1]]); dir = norm([toBasket[0] * 0.4 + toBall[0] * 0.6, toBasket[1] * 0.4 + toBall[1] * 0.6]); }
       gap = Math.max(5, Math.min(gap, dBasket - 6));
-      return { ...u, pos: [Math.max(4, Math.min(96, ap[0] + dir[0] * gap)), Math.max(4, ap[1] + dir[1] * gap)] as Pos };
+      let px = ap[0] + dir[0] * gap, py = ap[1] + dir[1] * gap;
+      // Côté faible : loin de la balle, le défenseur « rentre » vers la raquette pour aider (tout en gardant son joueur en vue)
+      if (!press && a !== holder && (ap[0] - 50) * (hp[0] - 50) < -150) {
+        const w = Math.min(0.5, Math.abs(ap[0] - 50) / 60);
+        px = px + (50 - px) * w; py = py + (22 - py) * w;
+      }
+      return { ...u, pos: [Math.max(4, Math.min(96, px)), Math.max(4, py)] as Pos };
     }),
   };
 }
@@ -413,6 +419,17 @@ export function defenseSchemaFor(sys: Systeme): TacticSchema {
     prev.fleches = ([{ type: "passe" as const, de: from, vers: to }, ...moves] as Fleche[]).slice(0, 8);
     scenes.push(next);
   });
+  if (!zone) scenes.forEach((sc, i) => {
+    if (i === 0) return;
+    const hp = resolve(sc.attaque.find((u) => u.balle)!.pos);
+    const tags: Etiquette[] = [];
+    sc.defense.forEach((u, k) => {
+      const ap = resolve(sc.attaque[k].pos), up = resolve(u.pos);
+      if (dist(ap, hp) < 1) tags.push({ pos: [up[0], up[1] + 7] as Pt, texte: "BALLE !" });
+      else if (sys === "individuelle" && (ap[0] - 50) * (hp[0] - 50) < -150) tags.push({ pos: [up[0], up[1] + 7] as Pt, texte: "AIDE" });
+    });
+    sc.etiquettes = tags;
+  });
   const legendes = zone ? [
     `Ton équipe défend en ${SYS_NOM[sys]} : notre panier est EN BAS. Chaque défenseur garde une ZONE du terrain, pas un joueur. Ballon au sommet : seuls les deux défenseurs du haut bougent, les autres restent en place. Les attaquants (rouge) font passer la balle.`,
     "La balle est passée à l'aile : le défenseur le plus proche SORT sur le porteur, un deuxième couvre l'intervalle côté balle, les autres se resserrent vers la balle. Les flèches montrent qui bouge. Dites « balle ! » à voix haute.",
@@ -422,9 +439,9 @@ export function defenseSchemaFor(sys: Systeme): TacticSchema {
     "La balle est passée à l'aile : le défenseur de l'ancien porteur lâche pour aider côté balle, le défenseur du nouveau porteur ferme tout de suite. Les flèches montrent les déplacements.",
     "La balle est dans le coin : on piège ou on ferme la ligne de fond, et tous les défenseurs resserrent vers la balle en gardant un œil sur leur joueur.",
   ] : [
-    "Ton équipe défend en individuelle (homme à homme) : notre panier est EN BAS. Chaque défenseur garde SON joueur (D1 sur 1, D2 sur 2…) en restant entre lui et le panier. Celui qui garde le porteur est collé à lui, les autres sont à un bras et un pied vers la balle.",
-    "La balle est passée à l'aile : celui qui garde le nouveau porteur ferme vite sur lui. Les autres s'ajustent : ceux qui sont loin de la balle se rapprochent de la raquette pour aider. Les flèches montrent les déplacements.",
-    "La balle est dans le coin : le défenseur du porteur le force vers la touche, jamais vers le milieu. Les autres restent dans la raquette pour aider, mais sans lâcher complètement leur joueur.",
+    "Ton équipe défend en individuelle (homme à homme) : notre panier est EN BAS. Chaque défenseur violet garde SON joueur rouge (même numéro) en restant entre lui et le panier. Celui qui garde le porteur est collé à lui.",
+    "La balle est passée à l'aile : le 3 violet ferme vite sur le nouveau porteur. Les défenseurs LOIN de la balle (les 4 et 5) rentrent vers la raquette pour aider. Les flèches pointillées montrent qui bouge.",
+    "La balle est dans le coin : le 5 violet force le porteur vers la touche, jamais vers le milieu. Le côté opposé reste dans la raquette pour aider, sans perdre son joueur de vue.",
   ];
   const etapes: TacticFrame[] = scenes.map((sc, i) => ({ legende: legendes[i], scene: sc }));
   return { titre: `Défense : ${SYS_NOM[sys]}`, phase: "defense", systeme: sys, explication: "Notre défense réagit aux passes de l'adversaire.", scene: etapes[0].scene, etapes };
