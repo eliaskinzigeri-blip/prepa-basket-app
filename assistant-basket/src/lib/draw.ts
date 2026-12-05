@@ -387,7 +387,9 @@ export function appliquerTrait(s: DrawState, pts: Pt[], outil: Outil, coteDemand
   const apresEcran = !chained && s.fleches.length > 0 && s.fleches[s.fleches.length - 1].type === "ecran" && s.mode !== "transition";
   let fleches = chained || apresEcran ? [...s.fleches] : [];
   let auto = chained ? [...s.auto] : [];
-  let bloques = chained || apresEcran ? [...s.bloques] : [];
+  // La défense n'est retenue que pour le mouvement qui suit l'écran ; au trait suivant elle revient sur son joueur.
+  const derniereEstEcran = s.fleches.length > 0 && s.fleches[s.fleches.length - 1].type === "ecran";
+  let bloques = derniereEstEcran ? [...s.bloques] : [];
   if (apresEcran && type !== "passe") {
     const autre: Cote = cote === "attaque" ? "defense" : "attaque";
     const garde = nearest(s.scene[autre], from, 16);

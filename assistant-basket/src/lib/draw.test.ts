@@ -296,3 +296,16 @@ describe("coupe en courbe (curl) après un écran", () => {
     expect(Math.hypot(resolve(apres.pos)[0] - avant[0], resolve(apres.pos)[1] - avant[1])).toBeLessThan(25);
   });
 });
+
+describe("la défense revient sur son joueur", () => {
+  it("après écran + coupe, le trait suivant libère le défenseur qui rejoint son joueur", () => {
+    let s = initialState("attaque");
+    s = appliquerTrait(s, line(posOf(s, "4"), posOf(s, "2")), "ecran", "attaque");
+    s = appliquerTrait(s, line(posOf(s, "2"), [20, 20]), "coupe", "attaque");
+    const bloque = s.bloques[0];
+    expect(bloque).toBeTruthy();
+    const apres = appliquerTrait(s, line(posOf(s, "2"), [30, 40]), "coupe", "attaque");
+    expect(apres.bloques).toEqual([]);
+    expect(dist(posOf(apres, bloque), posOf(apres, "2"))).toBeLessThan(dist(posOf(s, bloque), posOf(apres, "2")));
+  });
+});
