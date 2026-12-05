@@ -260,6 +260,15 @@ export function reconnaitre(pts: Pt[], scene: Scene, cote: Cote): { type: Fleche
   const N = r.length;
   if (N < 4) return null;
 
+  const porteur = !!start.balle;
+  // Porteur du ballon : tout déplacement est un drive, sauf un trait qui finit sur un coéquipier (passe).
+  if (porteur) {
+    const cible = nearest(mine, pts[pts.length - 1], 9, start.id);
+    const droit = dist(r[0], r[N - 1]) >= 6 && len <= dist(r[0], r[N - 1]) * 1.6;
+    if (cible && droit) return { type: "passe" };
+    return dist(r[0], r[N - 1]) >= 3 || len >= 8 ? { type: "dribble" } : null;
+  }
+
   // Écran : coude proche de la fin
   for (let c = Math.floor(N * 0.5); c <= N - 3; c++) {
     const tail = pathLength(r.slice(c));

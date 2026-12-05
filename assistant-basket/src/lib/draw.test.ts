@@ -206,6 +206,12 @@ describe("reconnaissance du geste libre", () => {
   it("trait droit vers un coéquipier : passe", () => {
     expect(reconnaitre(line(posOf(s, "1"), posOf(s, "2")), s.scene, "attaque")).toEqual({ type: "passe" });
   });
+  it("porteur du ballon : tout déplacement est un drive (droit ou brouillon)", () => {
+    expect(reconnaitre(line(posOf(s, "1"), [50, 30]), s.scene, "attaque")).toEqual({ type: "dribble" });
+    const [x, y] = posOf(s, "1");
+    const brouillon: [number, number][] = [[x, y], [x + 4, y - 3], [x - 2, y - 7], [x + 5, y - 11], [x, y - 16]];
+    expect(reconnaitre(brouillon, s.scene, "attaque")).toEqual({ type: "dribble" });
+  });
   it("trait droit vers le vide : coupe", () => {
     expect(reconnaitre(line(posOf(s, "2"), [30, 20]), s.scene, "attaque")).toEqual({ type: "coupe" });
   });
