@@ -11,7 +11,7 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
   const nav = useNavigate();
   const loc = useLocation();
   const [i, setI] = useState(0);
-  const [desc, setDesc] = useState(false);
+  const [ouvert, setOuvert] = useState<Record<number, boolean>>({});
   useEffect(() => {
     if (!focusTitle) { setI(0); return; }
     const k = screens.findIndex((s) => s.schema?.titre === focusTitle);
@@ -20,6 +20,9 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
   if (!screens.length) return null;
   const k = Math.min(i, screens.length - 1);
   const s = screens[k];
+  // Description visible par défaut seulement quand il n'y a pas de terrain ; le bouton garde le choix pour chaque écran
+  const desc = ouvert[k] ?? !s.scene;
+  const setDesc = (v: boolean) => setOuvert((o) => ({ ...o, [k]: v }));
   return (
     <div style={{ marginTop: 12 }}>
       <div className="lp-progress" role="progressbar" aria-valuemin={1} aria-valuemax={screens.length} aria-valuenow={k + 1} aria-label={`Écran ${k + 1} sur ${screens.length}`}>
