@@ -495,7 +495,62 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
   if (type === "tir") return next;
   if (s.mode === "attaque") next = suivreDefense(next, false, s.scene);
   else if (s.mode === "defense") next = suivreDefense(next, true, s.scene);
+  else if (s.mode === "transition" && cote === "attaque") next = suivreTransition(next, s.scene);
   return next;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Défense de transition : revenir vite, protéger le panier, arrêter la balle, puis reprendre un joueur
+// ---------------------------------------------------------------------------------------------
+
+/** Les défenseurs sprintent : ils rattrapent environ 55 % du chemin à chaque mouvement de l'attaque. */
+const RATTRAPE_TRANSITION = 0.55;
+const PANIER_TRANSITION: Pt = [50, 10];
+
+export function suivreTransition(s: DrawState, avant?: Scene): DrawState {
+  const defs = s.scene.defense;
+  const atts = s.scene.attaque;
+  if (!defs.length || !atts.length) return s;
+  const oldPos = new Map((avant ?? s.scene).defense.map((u) => [u.id, pt(u)]));
+  const cible = new Map<string, Pt>();
+  const libres = new Set(defs.map((d) => d.id));
+  const vers = (from: Pt, gap: number): Pt => {
+    const d = dist(from, PANIER_TRANSITION) || 1;
+    const g = Math.max(4, Math.min(gap, d - 6));
+    return [from[0] + ((PANIER_TRANSITION[0] - from[0]) / d) * g, from[1] + ((PANIER_TRANSITION[1] - from[1]) / d) * g];
+  };
+  const prochePos = (ids: Set<string>, p: Pt) => defs.filter((d) => ids.has(d.id)).sort((a, b) => dist(oldPos.get(a.id) ?? pt(a), p) - dist(oldPos.get(b.id) ?? pt(b), p))[0];
+  const porteur = atts.find((u) => u.balle) ?? atts[0];
+  // 1) un défenseur arrête la balle : il se met entre le porteur et le panier
+  const surBalle = prochePos(libres, pt(porteur));
+  if (surBalle) { cible.set(surBalle.id, vers(pt(porteur), 7)); libres.delete(surBalle.id); }
+  // 2) un défenseur protège le panier (un pas devant), surtout quand on est en infériorité
+  if (defs.length < atts.length && libres.size) {
+    const gardien = prochePos(libres, PANIER_TRANSITION);
+    if (gardien) { cible.set(gardien.id, [50, 17]); libres.delete(gardien.id); }
+  }
+  // 3) les autres reprennent les attaquants les plus dangereux (les plus proches du panier), côté panier
+  const autres = atts.filter((u) => u.id !== porteur.id).sort((a, b) => dist(pt(a), PANIER_TRANSITION) - dist(pt(b), PANIER_TRANSITION));
+  for (const a of autres) {
+    if (!libres.size) break;
+    const d = prochePos(libres, pt(a));
+    cible.set(d.id, vers(pt(a), 9));
+    libres.delete(d.id);
+  }
+  const placed = copyScene(s.scene);
+  const auto: Fleche[] = [];
+  for (const u of placed.defense) {
+    const was = oldPos.get(u.id) ?? pt(u), t = cible.get(u.id);
+    if (!t) continue;
+    const now = clampPt([round1(was[0] + (t[0] - was[0]) * RATTRAPE_TRANSITION), round1(was[1] + (t[1] - was[1]) * RATTRAPE_TRANSITION)], s.terrain);
+    u.pos = now;
+    const dd = dist(was, now);
+    if (dd >= 1.5) {
+      const [from, to] = trimEnd([was, now], Math.min(4.2, dd * 0.35));
+      auto.push({ type: "coupe", de: [round1(from[0]), round1(from[1])], vers: [round1(to[0]), round1(to[1])] });
+    }
+  }
+  return { ...s, scene: placed, auto };
 }
 
 // ---------------------------------------------------------------------------------------------

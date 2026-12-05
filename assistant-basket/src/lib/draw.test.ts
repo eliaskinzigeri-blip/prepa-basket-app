@@ -174,11 +174,8 @@ describe("appliquerTrait", () => {
     expect(s.auto.every((f) => f.type === "coupe")).toBe(true);
     expect(versScene(s).fleches!.length).toBe(s.fleches.length + s.auto.length);
   });
-  it("mode transition : rien ne bouge tout seul, les deux camps se dessinent", () => {
+  it("mode transition : les deux camps se dessinent, un défenseur dessiné va où on le trace", () => {
     let s = initialState("transition");
-    const d3 = posOf(s, "D3");
-    s = appliquerTrait(s, line(posOf(s, "2"), [20, 60]), "coupe", "attaque");
-    expect(posOf(s, "D3")).toEqual(d3);
     s = appliquerTrait(s, line(posOf(s, "D2"), [30, 80]), "coupe", "defense");
     expect(dist(posOf(s, "D2"), [30, 80])).toBeLessThan(1);
   });
@@ -394,5 +391,27 @@ describe("défense : tout déplacement a sa flèche (mode défense)", () => {
     const bougeA = s.scene.defense.filter((u, i) => dist(resolve(u.pos), avant[i]) >= 1.5).length;
     expect(bougeA).toBeGreaterThan(0);
     expect(s.auto.length).toBe(bougeA);
+  });
+});
+
+describe("transition : la défense revient", () => {
+  it("un défenseur arrête le porteur, un autre protège le panier, les défenseurs se rapprochent", () => {
+    let s = initialState("transition", { transition: "contre_attaque" });
+    const avantD = s.scene.defense.map((u) => [...resolve(u.pos)] as Pt);
+    s = appliquerTrait(s, line(posOf(s, "1"), [50, 70]), "dribble", "attaque");
+    const porteur = posOf(s, "1");
+    const proche = Math.min(...s.scene.defense.map((u) => dist(resolve(u.pos), porteur)));
+    expect(proche).toBeLessThan(dist(avantD[0], porteur));
+    expect(s.auto.length).toBeGreaterThan(0);
+    // en infériorité (2 défenseurs pour 5), un défenseur garde le panier
+    const gardien = Math.min(...s.scene.defense.map((u) => resolve(u.pos)[1]));
+    expect(gardien).toBeLessThan(avantD.reduce((m, p) => Math.min(m, p[1]), 999) + 1);
+  });
+  it("les attaquants dessinés dans l'autre camp ne déclenchent rien", () => {
+    let s = initialState("transition", { transition: "cinq_contre_cinq" });
+    const avant = s.scene.defense.map((u) => [...resolve(u.pos)]);
+    s = appliquerTrait(s, line(posOf(s, "D1"), [40, 60]), "coupe", "defense");
+    const d2 = s.scene.defense.find((u) => u.id === "D2")!;
+    expect(resolve(d2.pos)).toEqual(avant[1]);
   });
 });

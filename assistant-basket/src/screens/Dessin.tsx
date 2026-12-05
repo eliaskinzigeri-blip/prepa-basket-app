@@ -16,7 +16,7 @@ interface Entree { scene?: Scene; mode?: DrawMode; systeme?: Systeme; titre?: st
 const MODES: { id: DrawMode; label: string; aide: string }[] = [
   { id: "attaque", label: "Attaque", aide: "Demi-terrain : tu diriges l'attaque, la défense choisie te suit sans flèches." },
   { id: "defense", label: "Défense", aide: "Terrain retourné : tu dessines l'attaque adverse, ta défense réagit et ses déplacements sont expliqués par des flèches." },
-  { id: "transition", label: "Transition", aide: "Terrain complet : tu diriges les deux équipes, rien ne bouge tout seul." },
+  { id: "transition", label: "Transition", aide: "Terrain complet : tu diriges ton équipe et la défense adverse revient seule (panier protégé, balle arrêtée). Pour déplacer un adversaire à la main, choisis « Adversaire »." },
 ];
 const OUTILS: FlecheType[] = ["passe", "coupe", "dribble", "tir", "ecran"];
 
