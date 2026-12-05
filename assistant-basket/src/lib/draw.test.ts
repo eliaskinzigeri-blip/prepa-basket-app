@@ -362,7 +362,7 @@ describe("tir effacé et switch", () => {
     s = appliquerTrait(s, line(posOf(s, "4"), [d2[0], d2[1] - 5]), "ecran", "attaque");
     s = appliquerTrait(s, line(posOf(s, "2"), [20, 20]), "coupe", "attaque");
     expect(s.echanges.length).toBe(1);
-    expect(s.message).toContain("SWITCH");
+    expect(versScene(s).etiquettes?.[0].texte).toContain("SWITCH");
     const coureur = s.echanges[0][0];
     expect(s.lents).toEqual([coureur]);
   });

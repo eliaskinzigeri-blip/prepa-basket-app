@@ -1,7 +1,7 @@
 // Mode dessin : logique pure (sans React ni DOM).
 // L'utilisateur trace des gestes sur le terrain ; on les reconnaît (passe, coupe, dribble, écran),
 // on déplace les joueurs, on transmet la balle et la défense suit toute seule selon le système choisi.
-import { dist, resolve, type Fleche, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
+import { dist, resolve, type Etiquette, type Fleche, type FlecheType, type Pos, type Pt, type Scene, type SceneUnit } from "./scene";
 import { placeDefense, type Systeme } from "./tactics";
 
 export type DrawMode = "attaque" | "defense" | "transition";
@@ -30,6 +30,8 @@ export interface DrawState {
   echanges: [string, string][];
   /** Défenseurs qui réagissent avec retard à ce mouvement (le temps de crier et de comprendre le switch). */
   lents: string[];
+  /** Annotations écrites sur le terrain (ex. « SWITCH ! »), comme dans les leçons. */
+  etiquettes: Etiquette[];
   message: string | null;
 }
 
@@ -211,7 +213,7 @@ function transitionScene(id: string): Scene {
 }
 
 const base = (mode: DrawMode, terrain: "demi" | "complet", scene: Scene, systeme: Systeme): DrawState => ({
-  mode, terrain, scene, systeme, fleches: [], auto: [], annotations: [], dernier: null, bloques: [], echanges: [], lents: [], message: null,
+  mode, terrain, scene, systeme, fleches: [], auto: [], annotations: [], dernier: null, bloques: [], echanges: [], lents: [], etiquettes: [], message: null,
 });
 
 export function initialState(mode: DrawMode, opts: { attaque?: string; transition?: string; systeme?: Systeme; scene?: Scene } = {}): DrawState {
@@ -238,7 +240,7 @@ function replaceDefense(s: DrawState, systeme: Systeme): DrawState {
   const sc = copyScene(s.scene);
   const ids = sc.defense.length ? sc.defense : ["D1", "D2", "D3", "D4", "D5"].map((d) => U(d, 50, 50));
   const placed = placeDefense({ ...sc, defense: ids }, systeme);
-  return { ...s, systeme, scene: placed, fleches: [], auto: [], bloques: [], echanges: [], lents: [], dernier: null, message: null };
+  return { ...s, systeme, scene: placed, fleches: [], auto: [], bloques: [], echanges: [], lents: [], etiquettes: [], dernier: null, message: null };
 }
 
 export function choisirDefense(s: DrawState, id: Systeme): DrawState {
@@ -251,7 +253,7 @@ export function choisirAttaque(s: DrawState, id: string): DrawState {
   sc.attaque = attaqueScene(id);
   setBall(sc, "1");
   const placed = placeDefense(sc, s.systeme);
-  return { ...s, scene: placed, fleches: [], auto: [], annotations: [], bloques: [], echanges: [], lents: [], dernier: null, message: null };
+  return { ...s, scene: placed, fleches: [], auto: [], annotations: [], bloques: [], echanges: [], lents: [], etiquettes: [], dernier: null, message: null };
 }
 
 export function choisirTransition(s: DrawState, id: string): DrawState {
@@ -411,7 +413,7 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
     const rec = reconnaitre(pts, s.scene, cote);
     if (!rec) {
       const keep = resample(pts, 1.5).map((p) => [round1(p[0]), round1(p[1])] as Pt);
-      return { ...s, annotations: [...s.annotations, keep].slice(-30), message: null };
+      return { ...s, annotations: [...s.annotations, keep].slice(-30), etiquettes: [], message: null };
     }
     type = rec.type;
   } else {
@@ -438,6 +440,7 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
   let message: string | null = null;
   let echanges = s.echanges;
   let lents: string[] = [];
+  let etiquettes: Etiquette[] = [];
   if (apresEcran && type !== "passe") {
     const autre: Cote = cote === "attaque" ? "defense" : "attaque";
     const garde = nearest(s.scene[autre], from, 16);
@@ -451,7 +454,7 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
       if (dPoseur && dPoseur.id !== garde.id && !pris.includes(dPoseur.id) && !pris.includes(garde.id)) {
         echanges = [...echanges, [dPoseur.id, garde.id]];
         lents = [dPoseur.id];
-        if (s.mode === "defense") message = "SWITCH ! Crie « switch » à ton partenaire";
+        if (s.mode === "defense" && poseur) etiquettes = [{ pos: [...pt(poseur)] as Pt, texte: "SWITCH !" }];
       }
     }
   }
@@ -487,7 +490,7 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
 
   // Jamais plus de 2 flèches d'attaque à l'écran : sinon le terrain devient illisible.
   fleches = fleches.slice(-2);
-  let next: DrawState = { ...s, scene: sc, fleches, auto, bloques, echanges, lents, dernier: starter.id, message };
+  let next: DrawState = { ...s, scene: sc, fleches, auto, bloques, echanges, lents, etiquettes, dernier: starter.id, message };
   if (type === "tir") return next;
   if (s.mode === "attaque") next = suivreDefense(next, false, s.scene);
   else if (s.mode === "defense") next = suivreDefense(next, true, s.scene);
@@ -499,11 +502,11 @@ export function appliquerTrait(s0: DrawState, pts: Pt[], outil: Outil, coteDeman
 // ---------------------------------------------------------------------------------------------
 
 export function effacerTraits(s: DrawState): DrawState {
-  return { ...s, fleches: [], auto: [], annotations: [], bloques: [], lents: [], message: null, dernier: null };
+  return { ...s, fleches: [], auto: [], annotations: [], bloques: [], lents: [], etiquettes: [], message: null, dernier: null };
 }
 
 export function versScene(s: DrawState): Scene {
-  return { ...s.scene, fleches: [...s.fleches, ...s.auto] };
+  return { ...s.scene, fleches: [...s.fleches, ...s.auto], ...(s.etiquettes.length ? { etiquettes: s.etiquettes } : {}) };
 }
 
 export function pousser(h: Historique, s: DrawState): Historique {
