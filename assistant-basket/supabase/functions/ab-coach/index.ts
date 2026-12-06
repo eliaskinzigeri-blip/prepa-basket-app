@@ -151,6 +151,13 @@ Deno.serve(async (req) => {
       const live = body.mode === "live"
         ? `MODE MATCH EN DIRECT.${lv.score_us != null && lv.score_them != null ? ` Score actuel : nous ${Number(lv.score_us)} - ${Number(lv.score_them)} (adversaire).` : ""}${lv.period ? ` Période : ${String(lv.period).slice(0, 20)}.` : ""} `
         : "";
+      // Consigne précise quand le coach annonce la défense adverse : le modèle la recopiait mal (« Contre : » inchangé)
+      const last = String((body.messages ?? []).slice(-1)[0]?.content ?? "").toLowerCase();
+      const hints: string[] = [];
+      if (/press|tout[- ]terrain/.test(last)) hints.push("L'adversaire PRESSE tout terrain. OBLIGATOIRE : (1) section « **Ajustement pour ce match** » en tête ; (2) dans « Attaque de base » écris « Contre : pression tout terrain » puis « Jeu : passe et va (passe et coupe) » décrit comme une sortie de presse (passes courtes, le 1 et le 2 proches du porteur, on ne dribble pas dans le piège) ; (3) dans « Transition » écris « contre leur presse, … » avec la remise en jeu, le joueur qui se démarque en « L » et la passe vers le milieu.");
+      else if (/\bzone\b|2-3|3-2|1-3-1|2-1-2/.test(last)) hints.push("L'adversaire défend en ZONE. OBLIGATOIRE : section « **Ajustement pour ce match** » en tête, et « Contre : » doit nommer cette zone exacte puis « Jeu : jeu contre zone ».");
+      else if (/individuelle|homme/.test(last)) hints.push("L'adversaire défend en INDIVIDUELLE. OBLIGATOIRE : section « **Ajustement pour ce match** » en tête et « Contre : individuelle ».");
+      if (hints.length) messages.push({ role: "system", content: hints[0] });
       messages.push({ role: "system", content: `${live}Mets à jour la stratégie complète et les schémas en fonction du dernier message du coach (adversaire, problèmes constatés), puis réponds en JSON.` });
     }
     const t0 = Date.now();

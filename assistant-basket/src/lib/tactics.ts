@@ -379,7 +379,7 @@ export function detectSysteme(text: string): Systeme | null {
 /** Jeux d'attaque à dessiner selon le texte de la stratégie (1 ou 2). */
 export function attackPlaysFor(sectionText: string, strategy: string): TacticSchema[] {
   const t = sectionText.toLowerCase();
-  const adverse = strategy.split(/\n|(?<=\.)\s/).filter((l) => /(ils|elles|adverse|adversaire|leur|contre)/i.test(l) && /zone|individuelle|homme|presse/i.test(l)).join(" ");
+  const adverse = strategy.split(/\n|(?<=\.)\s/).filter((l) => /(ils|elles|adverse|adversaire|leur|contre)/i.test(l) && /zone|individuelle|homme|press|tout.terrain/i.test(l)).join(" ");
   const sys: Systeme = detectSysteme(adverse) ?? "individuelle";
   const zone = sys.startsWith("zone");
   const out: TacticSchema[] = [];
