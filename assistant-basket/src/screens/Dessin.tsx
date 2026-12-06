@@ -16,13 +16,13 @@ interface Entree { scene?: Scene; mode?: DrawMode; systeme?: Systeme; titre?: st
 const MODES: { id: DrawMode; label: string; aide: string }[] = [
   { id: "attaque", label: "Attaque", aide: "Demi-terrain : tu diriges l'attaque, la défense choisie te suit sans flèches." },
   { id: "defense", label: "Défense", aide: "Terrain retourné : tu dessines l'attaque adverse, ta défense réagit et ses déplacements sont expliqués par des flèches." },
-  { id: "transition", label: "Transition", aide: "Terrain complet : tu diriges ton équipe et la défense adverse revient seule (panier protégé, balle arrêtée). Pour déplacer un adversaire à la main, choisis « Adversaire »." },
+  { id: "transition", label: "Transition", aide: "Terrain complet : tu diriges ton équipe et la défense adverse revient seule (panier protégé, balle arrêtée). Départs au choix : 3 contre 2, 4 contre 3, 5 contre 5, remises en jeu ou presse tout terrain (la défense harcèle le porteur, piège sur la touche et ferme les passes). Pour déplacer un adversaire à la main, choisis « Adversaire »." },
 ];
 const OUTILS: FlecheType[] = ["passe", "coupe", "dribble", "tir", "ecran"];
 
 export function Dessin() {
   const entree = (useLocation().state ?? {}) as Entree;
-  const [etat, setEtat] = useState<DrawState>(() => initialState(entree.mode ?? "attaque", { scene: entree.scene, systeme: entree.systeme }));
+  const [etat, setEtat] = useState<DrawState>(() => initialState(entree.mode ?? "attaque", { scene: entree.scene, systeme: entree.systeme, presse: /presse/i.test(entree.titre ?? "") }));
   const [hist, setHist] = useState<Historique>([]);
   const [libre, setLibre] = useState(true);
   const [outil, setOutil] = useState<FlecheType>("passe");

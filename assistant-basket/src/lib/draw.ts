@@ -32,6 +32,8 @@ export interface DrawState {
   lents: string[];
   /** Annotations écrites sur le terrain (ex. « SWITCH ! »), comme dans les leçons. */
   etiquettes: Etiquette[];
+  /** Transition « presse tout terrain » : la défense presse (balle harcelée, pièges sur la touche, lignes de passe fermées). */
+  presse?: boolean;
   message: string | null;
 }
 
@@ -63,6 +65,9 @@ export const TRANSITIONS: { id: string; label: string }[] = [
   { id: "remise_fond", label: "Remise en jeu (fond)" },
   { id: "contre_attaque", label: "Contre-attaque 3 couloirs" },
   { id: "cinq_contre_cinq", label: "5 contre 5" },
+  { id: "trois_contre_deux", label: "3 contre 2" },
+  { id: "quatre_contre_trois", label: "4 contre 3" },
+  { id: "presse", label: "Presse tout terrain" },
 ];
 
 // ---------------------------------------------------------------------------------------------
@@ -203,6 +208,27 @@ function transitionScene(id: string): Scene {
         attaque: [U("1", 50, 112, true), U("2", 14, 106), U("3", 86, 106), U("4", 36, 124), U("5", 64, 124)],
         defense: [U("D1", 46, 62), U("D2", 58, 70)],
       };
+    case "trois_contre_deux":
+      // 3 attaquants en trois couloirs contre 2 défenseurs en tandem (un haut, un bas)
+      return {
+        equipe: "attaque",
+        attaque: [U("1", 50, 100, true), U("2", 14, 94), U("3", 86, 94)],
+        defense: [U("D1", 50, 52), U("D2", 50, 32)],
+      };
+    case "quatre_contre_trois":
+      // 4 attaquants (porteur, deux ailes, un suiveur) contre 3 défenseurs en triangle
+      return {
+        equipe: "attaque",
+        attaque: [U("1", 50, 100, true), U("2", 14, 94), U("3", 86, 94), U("4", 50, 116)],
+        defense: [U("D1", 50, 50), U("D2", 34, 32), U("D3", 66, 32)],
+      };
+    case "presse":
+      // Remise en jeu sous NOTRE panier (en bas) après un panier encaissé ; l'adversaire presse tout le terrain, homme à homme
+      return {
+        equipe: "attaque",
+        attaque: [U("1", 50, 193, true), U("2", 28, 166), U("3", 72, 166), U("4", 50, 138), U("5", 50, 112)],
+        defense: [U("D1", 50, 182), U("D2", 28, 156), U("D3", 72, 156), U("D4", 50, 128), U("D5", 50, 100)],
+      };
     default:
       return {
         equipe: "attaque",
@@ -216,11 +242,11 @@ const base = (mode: DrawMode, terrain: "demi" | "complet", scene: Scene, systeme
   mode, terrain, scene, systeme, fleches: [], auto: [], annotations: [], dernier: null, bloques: [], echanges: [], lents: [], etiquettes: [], message: null,
 });
 
-export function initialState(mode: DrawMode, opts: { attaque?: string; transition?: string; systeme?: Systeme; scene?: Scene } = {}): DrawState {
+export function initialState(mode: DrawMode, opts: { attaque?: string; transition?: string; systeme?: Systeme; scene?: Scene; presse?: boolean } = {}): DrawState {
   if (mode === "transition") {
     const sc = opts.scene ? copyScene(opts.scene) : transitionScene(opts.transition ?? "cinq_contre_cinq");
     sc.equipe = "attaque";
-    return base(mode, "complet", sc, opts.systeme ?? "individuelle");
+    return { ...base(mode, "complet", sc, opts.systeme ?? "individuelle"), ...(opts.presse || opts.transition === "presse" ? { presse: true } : {}) };
   }
   const systeme = opts.systeme ?? (mode === "defense" ? "zone_2_3" : "individuelle");
   let sc: Scene;
@@ -257,7 +283,7 @@ export function choisirAttaque(s: DrawState, id: string): DrawState {
 }
 
 export function choisirTransition(s: DrawState, id: string): DrawState {
-  return { ...base("transition", "complet", transitionScene(id), s.systeme) };
+  return { ...base("transition", "complet", transitionScene(id), s.systeme), ...(id === "presse" ? { presse: true } : {}) };
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -521,6 +547,30 @@ export function suivreTransition(s: DrawState, avant?: Scene): DrawState {
   };
   const prochePos = (ids: Set<string>, p: Pt) => defs.filter((d) => ids.has(d.id)).sort((a, b) => dist(oldPos.get(a.id) ?? pt(a), p) - dist(oldPos.get(b.id) ?? pt(b), p))[0];
   const porteur = atts.find((u) => u.balle) ?? atts[0];
+  if (s.presse) {
+    // Presse tout terrain : balle harcelée, piège sur la touche, lignes de passe fermées, un défenseur reste en sécurité derrière
+    const bp = pt(porteur);
+    const deepest = [...atts].filter((u) => u.id !== porteur.id).sort((a, b) => pt(a)[1] - pt(b)[1])[0];
+    if (deepest && libres.size > 2) {
+      const sec = prochePos(libres, [pt(deepest)[0], Math.max(16, pt(deepest)[1] - 12)]);
+      cible.set(sec.id, [pt(deepest)[0], Math.max(16, pt(deepest)[1] - 12)]); libres.delete(sec.id);
+    }
+    const onBall = prochePos(libres, bp);
+    if (onBall) { cible.set(onBall.id, vers(bp, 4.5)); libres.delete(onBall.id); }
+    if ((bp[0] < 32 || bp[0] > 68) && libres.size) {
+      const piege: Pt = [bp[0] + (bp[0] < 50 ? 6 : -6), bp[1] - 5];
+      const t = prochePos(libres, piege);
+      cible.set(t.id, piege); libres.delete(t.id);
+    }
+    const receveurs = atts.filter((u) => u.id !== porteur.id).sort((a, b) => dist(pt(a), bp) - dist(pt(b), bp));
+    for (const a of receveurs) {
+      if (!libres.size) break;
+      const ap = pt(a), dd = dist(ap, bp) || 1;
+      const lane: Pt = [ap[0] + ((bp[0] - ap[0]) / dd) * 5, ap[1] + ((bp[1] - ap[1]) / dd) * 5 - 2];
+      const d = prochePos(libres, lane);
+      cible.set(d.id, lane); libres.delete(d.id);
+    }
+  } else {
   // 1) un défenseur arrête la balle : il se met entre le porteur et le panier
   const surBalle = prochePos(libres, pt(porteur));
   if (surBalle) { cible.set(surBalle.id, vers(pt(porteur), 7)); libres.delete(surBalle.id); }
@@ -537,12 +587,14 @@ export function suivreTransition(s: DrawState, avant?: Scene): DrawState {
     cible.set(d.id, vers(pt(a), 9));
     libres.delete(d.id);
   }
+  }
+  const lag = s.presse ? 0.7 : RATTRAPE_TRANSITION;
   const placed = copyScene(s.scene);
   const auto: Fleche[] = [];
   for (const u of placed.defense) {
     const was = oldPos.get(u.id) ?? pt(u), t = cible.get(u.id);
     if (!t) continue;
-    const now = clampPt([round1(was[0] + (t[0] - was[0]) * RATTRAPE_TRANSITION), round1(was[1] + (t[1] - was[1]) * RATTRAPE_TRANSITION)], s.terrain);
+    const now = clampPt([round1(was[0] + (t[0] - was[0]) * lag), round1(was[1] + (t[1] - was[1]) * lag)], s.terrain);
     u.pos = now;
     const dd = dist(was, now);
     if (dd >= 1.5) {

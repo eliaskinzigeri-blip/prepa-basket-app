@@ -415,3 +415,35 @@ describe("transition : la défense revient", () => {
     expect(resolve(d2.pos)).toEqual(avant[1]);
   });
 });
+
+describe("transition : 3 contre 2, 4 contre 3 et presse tout terrain", () => {
+  it("3 contre 2 et 4 contre 3 : bon nombre de joueurs, un défenseur stoppe le porteur", () => {
+    for (const [id, na, nd] of [["trois_contre_deux", 3, 2], ["quatre_contre_trois", 4, 3]] as const) {
+      let s = initialState("transition", { transition: id });
+      expect(s.scene.attaque).toHaveLength(na);
+      expect(s.scene.defense).toHaveLength(nd);
+      s = appliquerTrait(s, line(posOf(s, "1"), [50, 62]), "dribble", "attaque");
+      const proche = Math.min(...s.scene.defense.map((u) => dist(resolve(u.pos), posOf(s, "1"))));
+      expect(proche).toBeLessThan(14);
+      // un défenseur reste devant le panier (en infériorité)
+      expect(Math.min(...s.scene.defense.map((u) => resolve(u.pos)[1]))).toBeLessThan(30);
+    }
+  });
+  it("presse : 5 contre 5, la défense harcèle la balle, piège sur la touche et ferme les passes", () => {
+    let s = initialState("transition", { transition: "presse" });
+    expect(s.presse).toBe(true);
+    expect(s.scene.defense).toHaveLength(5);
+    // passe de la remise vers le 2 près de la touche : piège (deux défenseurs près du porteur)
+    s = appliquerTrait(s, line(posOf(s, "1"), posOf(s, "2")), "passe", "attaque");
+    const porteur = posOf(s, "2");
+    const pres = s.scene.defense.filter((u) => dist(resolve(u.pos), porteur) < 16);
+    expect(pres.length).toBeGreaterThanOrEqual(2);
+    expect(s.auto.length).toBeGreaterThan(0);
+    // le dernier défenseur reste en sécurité plus loin que les autres
+    expect(s.scene.defense.every((u) => resolve(u.pos)[1] >= 14)).toBe(true);
+  });
+  it("choisirTransition « presse » active la presse, pas les autres", () => {
+    expect(choisirTransition(initialState("transition"), "presse").presse).toBe(true);
+    expect(choisirTransition(initialState("transition"), "contre_attaque").presse).toBeUndefined();
+  });
+});
