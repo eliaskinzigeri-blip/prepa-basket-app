@@ -1,6 +1,6 @@
 // Stratégie de match pas à pas : un écran par partie (terrain animé si un schéma existe + texte), bouton Continuer.
-import { useEffect, useMemo, useState } from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Court } from "./Court";
 import { Icon } from "./Icon";
 import { RichText } from "./ui";
@@ -10,13 +10,18 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
   const screens = useMemo(() => buildStrategyScreens(strategy, schemas), [strategy, schemas]);
   const nav = useNavigate();
   const loc = useLocation();
-  const [i, setI] = useState(0);
+  const [qs, setQs] = useSearchParams();
+  const [i, setI] = useState(Math.max(0, Number(qs.get("e")) || 0));
   const [ouvert, setOuvert] = useState<Record<number, boolean>>({});
   useEffect(() => {
-    if (!focusTitle) { setI(0); return; }
+    if (!focusTitle) return;
     const k = screens.findIndex((s) => s.schema?.titre === focusTitle);
     setI(k >= 0 ? k : 0);
   }, [focusTitle]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Une nouvelle stratégie repart du premier écran (sauf si un schéma précis est demandé)
+  const premiere = useRef(true);
+  useEffect(() => { if (premiere.current) { premiere.current = false; return; } if (!focusTitle) setI(0); }, [strategy]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { setQs((q) => { const n = new URLSearchParams(q); n.set("e", String(i)); return n; }, { replace: true }); }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!screens.length) return null;
   const k = Math.min(i, screens.length - 1);
   const s = screens[k];
@@ -49,7 +54,7 @@ export function StrategyPlayer({ strategy, schemas, focusTitle }: { strategy: st
       <div className="sp-bar">
         <div className="sp-row">
           <button type="button" className={`pb-btn${desc ? " primary" : ""}`} aria-pressed={desc} onClick={() => setDesc(!desc)}>{desc ? "Masquer la description" : "Description"}</button>
-          {s.scene ? <button type="button" className="pb-btn lg" aria-label="Dessiner cette position" title="Dessiner cette position" onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : (s.schema?.phase === "transition" || s.terrain === "complet") ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: loc.pathname } })}><Icon name="pen" size="sm" /></button> : null}
+          {s.scene ? <button type="button" className="pb-btn lg" aria-label="Dessiner cette position" title="Dessiner cette position" onClick={() => nav("/dessin", { state: { scene: s.scene, mode: s.schema?.phase === "defense" || (s.scene?.equipe === "defense") ? "defense" : (s.schema?.phase === "transition" || s.terrain === "complet") ? "transition" : "attaque", systeme: s.schema?.systeme, titre: s.title, retour: `${loc.pathname}?e=${k}` } })}><Icon name="pen" size="sm" /></button> : null}
         </div>
         <div className="sp-row">
           <button type="button" className="pb-btn lg" aria-label="Écran précédent" disabled={k <= 0} onClick={() => setI(k - 1)}><Icon name="left" size="sm" /></button>

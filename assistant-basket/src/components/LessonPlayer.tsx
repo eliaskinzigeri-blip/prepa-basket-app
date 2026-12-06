@@ -1,6 +1,7 @@
 // Lecteur de leçon visuelle : un terrain animé + un court texte par écran, bouton Continuer.
 // Sert à la théorie et à « Aller plus loin » ; les mots du vocabulaire sont en bleu, cliquables.
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Court } from "./Court";
 import { Icon } from "./Icon";
 import { BottomAction } from "./ui";
@@ -19,9 +20,15 @@ interface Props {
 }
 
 export function LessonPlayer({ resetKey, etapes, vocab, schemas, finishLabel, onFinish }: Props) {
-  const [i, setI] = useState(0);
+  const [qs, setQs] = useSearchParams();
+  const nav = useNavigate();
+  const loc = useLocation();
+  // L'écran en cours est gardé dans l'adresse (?e=) : en revenant du dessin, on retrouve la bonne étape
+  const [i, setI] = useState(Math.max(0, Number(qs.get("e")) || 0));
   const { words, sheet } = useVocab(vocab, schemas);
-  useEffect(() => { setI(0); }, [resetKey]);
+  const premiere = useRef(true);
+  useEffect(() => { if (premiere.current) { premiere.current = false; return; } setI(0); }, [resetKey]);
+  useEffect(() => { setQs((q) => { const n = new URLSearchParams(q); n.set("e", String(i)); return n; }, { replace: true }); }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
   const e = etapes[Math.min(i, etapes.length - 1)];
   if (!e) return null;
   const last = i >= etapes.length - 1;
@@ -40,6 +47,7 @@ export function LessonPlayer({ resetKey, etapes, vocab, schemas, finishLabel, on
       <BottomAction>
         <div style={{ display: "flex", gap: 10 }}>
           {i > 0 ? <button className="pb-btn lg" aria-label="Écran précédent" onClick={() => setI(i - 1)}><Icon name="left" size="sm" /></button> : null}
+          <button className="pb-btn lg" aria-label="Dessiner cette situation" title="Dessiner cette situation" onClick={() => nav("/dessin", { state: { scene: e.scene, mode: e.scene.equipe === "defense" ? "defense" : "attaque", titre: ETAPE_LABEL[e.type] ?? "Leçon", retour: `${loc.pathname}?e=${i}` } })}><Icon name="pen" size="sm" /></button>
           <button className="pb-btn primary lg" style={{ flex: 1 }} onClick={last ? onFinish : () => setI(i + 1)}>{last ? finishLabel : "Continuer"}</button>
         </div>
       </BottomAction>
