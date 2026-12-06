@@ -447,3 +447,16 @@ describe("transition : 3 contre 2, 4 contre 3 et presse tout terrain", () => {
     expect(choisirTransition(initialState("transition"), "contre_attaque").presse).toBeUndefined();
   });
 });
+
+describe("transition : 2 contre 1", () => {
+  it("un seul défenseur recule entre les deux attaquants puis ferme sur le porteur proche", () => {
+    let s = initialState("transition", { transition: "deux_contre_un" });
+    expect(s.scene.attaque).toHaveLength(2);
+    expect(s.scene.defense).toHaveLength(1);
+    s = appliquerTrait(s, line(posOf(s, "1"), [46, 70]), "dribble", "attaque");
+    const d = posOf(s, "D1");
+    expect(d[1]).toBeGreaterThan(18);
+    expect(d[1]).toBeLessThan(70);
+    expect(s.auto.length).toBeGreaterThan(0);
+  });
+});

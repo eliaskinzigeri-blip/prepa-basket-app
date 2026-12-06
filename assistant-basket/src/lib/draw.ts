@@ -65,6 +65,7 @@ export const TRANSITIONS: { id: string; label: string }[] = [
   { id: "remise_fond", label: "Remise en jeu (fond)" },
   { id: "contre_attaque", label: "Contre-attaque 3 couloirs" },
   { id: "cinq_contre_cinq", label: "5 contre 5" },
+  { id: "deux_contre_un", label: "2 contre 1" },
   { id: "trois_contre_deux", label: "3 contre 2" },
   { id: "quatre_contre_trois", label: "4 contre 3" },
   { id: "presse", label: "Presse tout terrain" },
@@ -207,6 +208,13 @@ function transitionScene(id: string): Scene {
         equipe: "attaque",
         attaque: [U("1", 50, 112, true), U("2", 14, 106), U("3", 86, 106), U("4", 36, 124), U("5", 64, 124)],
         defense: [U("D1", 46, 62), U("D2", 58, 70)],
+      };
+    case "deux_contre_un":
+      // 2 attaquants côte à côte contre 1 défenseur qui recule devant le panier
+      return {
+        equipe: "attaque",
+        attaque: [U("1", 40, 98, true), U("2", 62, 98)],
+        defense: [U("D1", 50, 40)],
       };
     case "trois_contre_deux":
       // 3 attaquants en trois couloirs contre 2 défenseurs en tandem (un haut, un bas)
@@ -571,6 +579,13 @@ export function suivreTransition(s: DrawState, avant?: Scene): DrawState {
       cible.set(d.id, lane); libres.delete(d.id);
     }
   } else {
+  // 2 contre 1 : le défenseur seul recule et se place entre les deux attaquants, il n'« attaque » le porteur que s'il est tout près
+  if (defs.length === 1 && atts.length === 2) {
+    const bp = pt(porteur), autre = pt(atts.find((u) => u.id !== porteur.id)!);
+    const d0 = oldPos.get(defs[0].id) ?? pt(defs[0]);
+    cible.set(defs[0].id, dist(d0, bp) < 14 ? vers(bp, 7) : [bp[0] * 0.6 + autre[0] * 0.4, Math.max(18, bp[1] - 16)]);
+    libres.clear();
+  }
   // 1) un défenseur arrête la balle : il se met entre le porteur et le panier
   const surBalle = prochePos(libres, pt(porteur));
   if (surBalle) { cible.set(surBalle.id, vers(pt(porteur), 7)); libres.delete(surBalle.id); }
