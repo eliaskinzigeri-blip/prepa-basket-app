@@ -218,7 +218,9 @@ export function Court({ scene, drawing, pick, solution, marks, stepKey, explain 
         </g>
         <g key={`e${stepKey ?? ""}`} className="court-fade">
           {(scene.etiquettes ?? []).map((t, i) => {
-            const [x, y0] = fy(resolve(t.pos));
+            const [x0, y0] = fy(resolve(t.pos));
+            // le texte reste entièrement dans le terrain (pas coupé au bord)
+            const demi = t.texte.length * 1.05, x = Math.max(demi + 1, Math.min(100 - demi - 1, x0));
             // première hauteur libre (aucun joueur sous le texte), en descendant ou en montant
             const free = [0, 8, -8, 15, -15].map((o) => y0 + o).find((yy) => yy > 3 && yy < 92 && everyone.every((u) => Math.abs(lay[u.id][1] - (yy - 1)) > 6 || Math.abs(lay[u.id][0] - x) > 6 + t.texte.length * 0.9)) ?? y0;
             const y = free;
