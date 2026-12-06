@@ -1,7 +1,7 @@
 {
   "d02-e1": [
     {
-      "legende": "Cinq joueurs se placent sur les cinq plots derrière la ligne à trois points (sommet, ailes et coins) avec le ballon au sommet, sans défenseur.",
+      "legende": "Mise en place sans défenseur : cinq joueurs sur les plots derrière la ligne à trois points avec un ballon au sommet, la relève derrière la médiane et le coach au milieu du terrain.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -13,17 +13,17 @@
         "defense": [],
         "fleches": [],
         "etiquettes": [
-          {"pos": "sommet", "texte": "plot sommet"},
-          {"pos": "aile_d", "texte": "plot aile"},
-          {"pos": "coin_d", "texte": "plot coin"}
+          {"pos": [50, 64], "texte": "5 plots hors 3 pts"},
+          {"pos": [50, 74], "texte": "coach"},
+          {"pos": [50, 86], "texte": "attente médiane"}
         ]
       }
     },
     {
-      "legende": "Le sommet passe à l'aile droite et coupe fort au cercle tandis que l'aile gauche remplace aussitôt au sommet.",
+      "legende": "Échauffement sans ballon : à l'appel du coach, les joueurs trottinent d'un plot à l'autre pour mémoriser les cinq places.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "1", "pos": "sommet"},
           {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "coin_d"},
           {"id": "4", "pos": "aile_g"},
@@ -31,20 +31,65 @@
         ],
         "defense": [],
         "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"},
-          {"type": "coupe", "de": "1", "vers": "cercle"},
-          {"type": "coupe", "de": "4", "vers": "sommet"}
+          {"type": "coupe", "de": "1", "vers": "aile_g"},
+          {"type": "coupe", "de": "4", "vers": "sommet"},
+          {"type": "coupe", "de": "2", "vers": "coin_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_d"}
         ],
         "etiquettes": [
-          {"pos": "sommet", "texte": "je remplace"},
-          {"pos": "cercle", "texte": "coupe au cercle"}
+          {"pos": [50, 64], "texte": "trottiner sans ballon"},
+          {"pos": [50, 74], "texte": "coach"}
+        ]
+      }
+    },
+    {
+      "legende": "Passe, coupe et remplacement guidé : le sommet passe à l'aile droite puis coupe au cercle ; au signal « remplace » du coach, l'aile gauche prend le plot libéré.",
+      "scene": {
+        "attaque": [
+          {"id": "4", "pos": "sommet", "balle": true},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "1", "pos": "aile_g"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "passe", "de": "4", "vers": "3"},
+          {"type": "coupe", "de": "4", "vers": "cercle"},
+          {"type": "coupe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 74], "texte": "coach : « remplace »"},
+          {"pos": [50, 22], "texte": "coupe au cercle"}
+        ]
+      }
+    },
+    {
+      "legende": "Enchaînement à vitesse de match : sans signal, l'ailier gauche monte, le coupeur ressort fort vers le coin libre et le porteur finit par un tir ou un double-pas.",
+      "scene": {
+        "attaque": [
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "1", "pos": "sommet"},
+          {"id": "4", "pos": "cercle"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": "aile_g"},
+          {"type": "coupe", "de": "4", "vers": "coin_g"},
+          {"type": "tir", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [15, 28], "texte": "coin libre"},
+          {"pos": [66, 15], "texte": "tir ou double-pas"}
         ]
       }
     }
   ],
   "d02-e2": [
     {
-      "legende": "Trois attaquants démarrent sur les plots (sommet, aile droite, coin gauche) face à deux défenseurs placés devant le sommet et dans la raquette.",
+      "legende": "Trois attaquants démarrent sur les plots (sommet avec ballon, aile droite, coin gauche) face à deux défenseurs devant le sommet et dans l'axe de la raquette ; les autres groupes attendent derrière la médiane.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -53,18 +98,18 @@
         ],
         "defense": [
           {"id": "D1", "pos": [50, 44]},
-          {"id": "D2", "pos": [50, 24]}
+          {"id": "D2", "pos": [50, 26]}
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "sommet", "texte": "plot sommet"},
-          {"pos": "aile_d", "texte": "plot aile"},
-          {"pos": "coin_g", "texte": "plot coin"}
+          {"pos": [50, 64], "texte": "3 plots attaque"},
+          {"pos": [50, 86], "texte": "groupes médiane"},
+          {"pos": [36, 26], "texte": "D2 axe raquette"}
         ]
       }
     },
     {
-      "legende": "Le sommet pénètre côté droit : l'aile droite glisse dans le coin et le coin gauche remonte à l'aile pour garder l'écartement.",
+      "legende": "Démonstration au ralenti : quand le sommet dribble vers la droite, l'aile droite glisse dans le coin droit et le coin gauche remonte à l'aile gauche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -72,44 +117,69 @@
           {"id": "3", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [55, 38]},
-          {"id": "D2", "pos": [54, 22]}
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [50, 26]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [60, 26]},
+          {"type": "dribble", "de": "1", "vers": [60, 28]},
           {"type": "coupe", "de": "2", "vers": "coin_d"},
           {"type": "coupe", "de": "3", "vers": "aile_g"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "glissement coin"},
-          {"pos": "aile_g", "texte": "remontée aile"}
+          {"pos": [86, 22], "texte": "glissement au coin"},
+          {"pos": [11, 30], "texte": "remontée à l'aile"},
+          {"pos": [50, 64], "texte": "démonstration ralenti"}
+        ]
+      }
+    },
+    {
+      "legende": "Passages côté droit : D2 sort de l'axe en aide sur la pénétration ; le porteur lève les yeux et passe au partenaire démarqué dans le coin droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [60, 28], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 37]},
+          {"id": "D2", "pos": [56, 21]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": [42, 19], "texte": "aide de D2"},
+          {"pos": [84, 24], "texte": "coin droit ouvert"}
+        ]
+      }
+    },
+    {
+      "legende": "Passages côté libre : si le sommet choisit de pénétrer à gauche, le joueur du coin gauche tient son coin tandis que l'aile droite remonte à l'opposé pour la passe de renversement.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [50, 26]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [40, 28]},
+          {"type": "coupe", "de": "2", "vers": [68, 52]}
+        ],
+        "etiquettes": [
+          {"pos": [15, 22], "texte": "3 tient le coin"},
+          {"pos": [78, 56], "texte": "passe renversement"},
+          {"pos": [36, 48], "texte": "choix côté gauche"}
         ]
       }
     }
   ],
   "d02-e3": [
     {
-      "legende": "Quatre attaquants occupent les quatre plots derrière l'arc (sommet, deux ailes, un coin) face à trois défenseurs qui protègent la raquette.",
-      "scene": {
-        "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "aile_g"},
-          {"id": "4", "pos": "coin_d"}
-        ],
-        "defense": [
-          {"id": "D1", "pos": [50, 44]},
-          {"id": "D2", "pos": [68, 30]},
-          {"id": "D3", "pos": [35, 30]}
-        ],
-        "fleches": [],
-        "etiquettes": [
-          {"pos": "raquette", "texte": "raquette vide"}
-        ]
-      }
-    },
-    {
-      "legende": "Le sommet passe à l'aile droite puis coupe au cercle pendant que l'aile gauche vient réoccuper le plot libéré au sommet.",
+      "legende": "Installation en 4c3 : quatre attaquants occupent les quatre plots derrière l'arc (sommet avec ballon, deux ailes, coin droit) face à trois défenseurs qui protègent la raquette ; la relève attend sur la ligne de fond.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -119,8 +189,30 @@
         ],
         "defense": [
           {"id": "D1", "pos": [50, 38]},
-          {"id": "D2", "pos": [73, 35]},
-          {"id": "D3", "pos": [36, 32]}
+          {"id": "D2", "pos": [60, 26]},
+          {"id": "D3", "pos": [40, 26]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "fond_g", "texte": "relève ligne de fond"},
+          {"pos": [50, 17], "texte": "3 défenseurs raquette"},
+          {"pos": [12, 22], "texte": "4 plots derrière arc"}
+        ]
+      }
+    },
+    {
+      "legende": "Série avec passe et coupe obligatoire : sur la première passe du sommet vers l'aile droite, le passeur coupe au cercle et l'aile gauche vient aussitôt remplacer au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 38]},
+          {"id": "D2", "pos": [70, 34]},
+          {"id": "D3", "pos": [38, 26]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"},
@@ -128,14 +220,67 @@
           {"type": "coupe", "de": "3", "vers": "sommet"}
         ],
         "etiquettes": [
-          {"pos": "sommet", "texte": "remplacement rapide"}
+          {"pos": [50, 64], "texte": "1re passe + coupe"},
+          {"pos": [30, 52], "texte": "remplacement sommet"}
+        ]
+      }
+    },
+    {
+      "legende": "Deuxième passe et coupe obligatoires : le premier coupeur ressort à l'aile gauche, le porteur renverse au sommet puis coupe au cercle vers le coin droit pendant que le coin remonte à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "1", "pos": "cercle"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [73, 36]},
+          {"id": "D3", "pos": [36, 26]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "aile_g"},
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "2", "vers": "coin_d", "via": ["cercle"]},
+          {"type": "coupe", "de": "4", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 64], "texte": "2e passe + coupe"},
+          {"pos": [85, 28], "texte": "4 zones gardées"}
+        ]
+      }
+    },
+    {
+      "legende": "Série avec choix libre : avec les quatre zones occupées et la raquette vide, le sommet choisit la pénétration à gauche ; l'aile gauche glisse dans le coin et l'aile droite s'écarte côté opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "3", "pos": "sommet", "balle": true},
+          {"id": "4", "pos": "aile_d"},
+          {"id": "1", "pos": "aile_g"},
+          {"id": "2", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [47, 42]},
+          {"id": "D2", "pos": [56, 26]},
+          {"id": "D3", "pos": [38, 25]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "3", "vers": [42, 27]},
+          {"type": "coupe", "de": "1", "vers": "coin_g"},
+          {"type": "coupe", "de": "4", "vers": [72, 50]}
+        ],
+        "etiquettes": [
+          {"pos": [34, 48], "texte": "choix libre : drive"},
+          {"pos": [12, 28], "texte": "glissement coin"},
+          {"pos": [84, 52], "texte": "4 ouvert à l'opposé"}
         ]
       }
     }
   ],
   "d02-e4": [
     {
-      "legende": "En 4c4 autour des cinq plots repères, les attaquants démarrent espacés d'au moins trois mètres, balle au sommet.",
+      "legende": "Mise en place et mise au point : en 4c4 autour des cinq plots repères (balle au sommet), les attaquants gardent au moins 3 mètres d'écart ; l'équipe en attente, l'arbitre du spacing et le coach sont derrière la ligne de fond.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -147,17 +292,19 @@
           {"id": "D1", "pos": [50, 46]},
           {"id": "D2", "pos": [73, 37]},
           {"id": "D3", "pos": [27, 37]},
-          {"id": "D4", "pos": [78, 18]}
+          {"id": "D4", "pos": [80, 18]}
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "coin_g", "texte": "plot libre"},
-          {"pos": "sommet", "texte": "3 m minimum"}
+          {"pos": "fond_g", "texte": "relève + arbitre 3 m"},
+          {"pos": "fond_d", "texte": "coach"},
+          {"pos": [12, 20], "texte": "5 plots (coin libre)"},
+          {"pos": [66, 52], "texte": "3 m min entre joueurs"}
         ]
       }
     },
     {
-      "legende": "Avec deux dribbles maximum par prise de balle, le porteur passe sur l'aile, coupe au cercle et libère l'espace pour le remplacement.",
+      "legende": "Manche 1 (priorité au remplacement, 18 s) : le sommet passe à l'aile droite et coupe au cercle tandis que l'aile gauche remplace au sommet pour maintenir l'écart de 3 mètres.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -166,10 +313,10 @@
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 41]},
-          {"id": "D2", "pos": [76, 39]},
-          {"id": "D3", "pos": [32, 35]},
-          {"id": "D4", "pos": [76, 18]}
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [75, 38]},
+          {"id": "D3", "pos": [30, 35]},
+          {"id": "D4", "pos": [78, 18]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"},
@@ -177,66 +324,64 @@
           {"type": "coupe", "de": "3", "vers": "sommet"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "2 dribbles max"}
+          {"pos": [50, 64], "texte": "remplacement (18 s)"},
+          {"pos": [12, 20], "texte": "coin libre"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 (2 dribbles maximum) : le porteur sur l'aile droite attaque la raquette en 2 dribbles pendant que le coupeur ressort sans s'arrêter vers le coin gauche libre.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "1", "pos": "cercle"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [73, 35]},
+          {"id": "D1", "pos": [48, 38]},
+          {"id": "D3", "pos": [32, 36]},
+          {"id": "D4", "pos": [70, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [66, 28]},
+          {"type": "coupe", "de": "1", "vers": "coin_g"}
+        ],
+        "etiquettes": [
+          {"pos": [66, 46], "texte": "2 dribbles max"},
+          {"pos": [18, 22], "texte": "ressortie coin libre"}
+        ]
+      }
+    },
+    {
+      "legende": "Fin de la Manche 2 : face à l'aide de D4 qui ferme la raquette, le porteur ressort vite la balle vers le coin droit resté à plus de 3 mètres pour obtenir le bonus de +1 point.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": [66, 28], "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "1", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [70, 34]},
+          {"id": "D1", "pos": [48, 42]},
+          {"id": "D3", "pos": [28, 30]},
+          {"id": "D4", "pos": [62, 21]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [52, 14], "texte": "aide de D4"},
+          {"pos": [85, 24], "texte": "ressortie (+1 pt)"}
         ]
       }
     }
   ],
   "d02-e5": [
     {
-      "legende": "En 5c5 en 5 extérieurs, les cinq attaquants occupent les postes derrière l'arc en laissant la raquette vide ; le sommet passe à l'aile droite.",
-      "scene": {
-        "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "aile_g"},
-          {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": "coin_g"}
-        ],
-        "defense": [
-          {"id": "D1", "pos": [50, 47]},
-          {"id": "D2", "pos": [73, 37]},
-          {"id": "D3", "pos": [27, 37]},
-          {"id": "D4", "pos": [80, 18]},
-          {"id": "D5", "pos": [20, 18]}
-        ],
-        "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"}
-        ],
-        "etiquettes": [
-          {"pos": "raquette", "texte": "raquette vide"}
-        ]
-      }
-    },
-    {
-      "legende": "L'aile droite attaque la raquette en dribble, attire l'aide du défenseur du coin et ressort la balle vers le coin resté ouvert.",
-      "scene": {
-        "attaque": [
-          {"id": "1", "pos": "sommet"},
-          {"id": "2", "pos": [65, 25], "balle": true},
-          {"id": "3", "pos": "aile_g"},
-          {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": "coin_g"}
-        ],
-        "defense": [
-          {"id": "D1", "pos": [50, 45]},
-          {"id": "D2", "pos": [72, 31]},
-          {"id": "D3", "pos": [32, 34]},
-          {"id": "D4", "pos": [60, 19]},
-          {"id": "D5", "pos": [24, 18]}
-        ],
-        "fleches": [
-          {"type": "passe", "de": "2", "vers": "4"}
-        ],
-        "etiquettes": [
-          {"pos": "coin_d", "texte": "passe de ressortie"}
-        ]
-      }
-    }
-  ],
-  "d02-e6": [
-    {
-      "legende": "Match à thème en 5c5 : les cinq attaquants démarrent en 5 extérieurs avec les deux coins tenus pour ouvrir les couloirs de pénétration.",
+      "legende": "Mise en place en 5c5 en 5 extérieurs : les cinq attaquants occupent les postes derrière l'arc en laissant la raquette vide ; les remplaçants sont derrière la ligne de fond et le coach sur la touche face aux lancers francs.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -254,13 +399,151 @@
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "coin tenu"},
-          {"pos": "coin_g", "texte": "coin tenu"}
+          {"pos": "touche_g", "texte": "coach (compte 2 s)"},
+          {"pos": "fond_g", "texte": "remplaçants"},
+          {"pos": "raquette", "texte": "raquette vide"}
         ]
       }
     },
     {
-      "legende": "Le meneur pénètre dans la raquette vide et attire l'aide défensive, puis sert le coin droit ouvert pour un tir bonus à +2 points.",
+      "legende": "Manche 1 (raquette interdite à l'arrêt) : le sommet passe à l'aile droite puis traverse la raquette au cercle et ressort aussitôt au coin opposé ; l'aile gauche remplace au sommet et le coin gauche remonte à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "coin_g", "via": ["cercle"]},
+          {"type": "coupe", "de": "3", "vers": "sommet"},
+          {"type": "coupe", "de": "5", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 20], "texte": "passage sans arrêt"},
+          {"pos": [32, 52], "texte": "remplacement sommet"}
+        ]
+      }
+    },
+    {
+      "legende": "Pause coaching : quand l'aile droite pénètre, le coach corrige l'oubli du coin côté faible et demande au sommet d'élargir les angles sans fermer le couloir.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "5", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "1", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [75, 38]},
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [78, 18]},
+          {"id": "D5", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [65, 25]},
+          {"type": "coupe", "de": "3", "vers": [38, 56]}
+        ],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "pause coaching"},
+          {"pos": [14, 24], "texte": "tenir coin faible"},
+          {"pos": [50, 64], "texte": "élargir les angles"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 : après pénétration de l'aile droite et aide de D4, le porteur ressort immédiatement la balle vers le coin droit resté ouvert pour le bonus (+1 point).",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": [65, 25], "balle": true},
+          {"id": "3", "pos": [38, 56]},
+          {"id": "5", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "1", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [72, 31]},
+          {"id": "D1", "pos": [45, 44]},
+          {"id": "D3", "pos": [28, 35]},
+          {"id": "D4", "pos": [60, 19]},
+          {"id": "D5", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [58, 12], "texte": "aide de D4"},
+          {"pos": [86, 24], "texte": "ressortie coin (+1)"}
+        ]
+      }
+    }
+  ],
+  "d02-e6": [
+    {
+      "legende": "Briefing du thème en 5c5 : les cinq attaquants s'installent en 5 extérieurs avec les deux coins occupés face à la défense individuelle ; le banc et le tableau de score sont sur la touche droite et le coach annonce les bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "banc + tableau score"},
+          {"pos": "touche_g", "texte": "coach (bonus)"},
+          {"pos": [86, 26], "texte": "coin occupé"},
+          {"pos": [14, 26], "texte": "coin occupé"}
+        ]
+      }
+    },
+    {
+      "legende": "Mi-temps 1 : les deux coins restent tenus derrière l'arc, ce qui ouvre la raquette vide à la pénétration en dribble du meneur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 41]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [68, 19]},
+          {"id": "D5", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [55, 25]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 19], "texte": "raquette vide"},
+          {"pos": [86, 26], "texte": "coin prêt (+2 pts)"}
+        ]
+      }
+    },
+    {
+      "legende": "L'aide de D4 arrive sur le dribble : le porteur ressort immédiatement la balle vers le coin droit ouvert pour un tir bonus à +2 points annoncé à voix haute.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [55, 25], "balle": true},
@@ -270,8 +553,8 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 33]},
-          {"id": "D2", "pos": [70, 34]},
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [71, 34]},
           {"id": "D3", "pos": [33, 33]},
           {"id": "D4", "pos": [61, 18]},
           {"id": "D5", "pos": [25, 18]}
@@ -280,7 +563,38 @@
           {"type": "passe", "de": "1", "vers": "4"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "tir coin +2"}
+          {"pos": [61, 11], "texte": "aide de D4"},
+          {"pos": [86, 25], "texte": "tir coin (+2 pts)"}
+        ]
+      }
+    },
+    {
+      "legende": "Mi-temps 2 après ajustement tactique et rotations des remplaçants : l'attaque enchaîne passe à l'aile, coupe active au cercle et remplacement rapide au sommet (+1 point) pendant que le coin gauche remonte à l'aile.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": "sommet"},
+          {"type": "coupe", "de": "5", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "rotations (2 min)"},
+          {"pos": [32, 52], "texte": "remplacement (+1 pt)"},
+          {"pos": [50, 20], "texte": "coupeur actif"}
         ]
       }
     }

@@ -1,71 +1,140 @@
 {
   "d04-e1": [
     {
-      "legende": "Le passeur au sommet envoie la balle à l'aile droite tandis qu'un coéquipier attend dans le coin droit et que le défenseur démarre dans la raquette.",
+      "legende": "Un passeur au sommet (avec la file d'attente derrière lui), un receveur sur l'aile droite, un partenaire fixe dans le coin droit et un défenseur dans la raquette devant l'aile ; le coach se place pour faire signe.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
           {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "coin_d"}
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [50, 68]}
         ],
         "defense": [
-          {"id": "D1", "pos": [63, 24]}
+          {"id": "D1", "pos": [58, 28]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 75], "texte": "file au sommet"},
+          {"pos": [34, 58], "texte": "coach"},
+          {"pos": [58, 22], "texte": "D1 dans raquette"}
+        ]
+      }
+    },
+    {
+      "legende": "En série avec annonce du coach, la balle part du sommet vers l'aile droite et le défenseur sort en s'arrêtant à 2 mètres, bras bas.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [50, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 34]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "lire la distance"}
+          {"pos": [34, 58], "texte": "coach"},
+          {"pos": [68, 28], "texte": "D1 à 2 m (bras bas)"}
         ]
       }
     },
     {
-      "legende": "Le défenseur sprinte pour contester l'aile main levée : le receveur annonce « Contesté ! » et fait aussitôt la passe au coin ouvert.",
+      "legende": "Le receveur identifie D1 resté à 2 mètres, crie « Ouvert ! » et prend le tir équilibré sans poser de dribble.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
           {"id": "2", "pos": "aile_d", "balle": true},
-          {"id": "3", "pos": "coin_d"}
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [50, 68]}
         ],
         "defense": [
-          {"id": "D1", "pos": [77, 38]}
+          {"id": "D1", "pos": [68, 34]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [85, 49], "texte": "Ouvert ! = tir"}
+        ]
+      }
+    },
+    {
+      "legende": "En lecture autonome, si D1 sprinte devant le receveur main levée, celui-ci crie « Contesté ! » et passe aussitôt dans le coin avant la rotation.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [50, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [76, 39]}
         ],
         "fleches": [
           {"type": "passe", "de": "2", "vers": "3"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "Contesté = passe"}
+          {"pos": [71, 46], "texte": "Contesté = passe coin"},
+          {"pos": [50, 75], "texte": "rotation après action"}
         ]
       }
     }
   ],
   "d04-e2": [
     {
-      "legende": "En 2c1 côté droit (aile et coin contre un défenseur dans la raquette), le passeur au sommet lance l'action vers l'aile droite.",
+      "legende": "En 2c1 côté droit, un passeur fixe se place au sommet, un attaquant sur l'aile droite, un dans le coin droit et un défenseur au milieu de la raquette ; les binômes attendent derrière le sommet.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
           {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "coin_d"}
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [45, 68]},
+          {"id": "5", "pos": [55, 68]}
         ],
         "defense": [
-          {"id": "D1", "pos": [56, 22]}
+          {"id": "D1", "pos": "raquette"}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 76], "texte": "binômes en attente"},
+          {"pos": [34, 56], "texte": "passeur fixe"}
+        ]
+      }
+    },
+    {
+      "legende": "Le passeur fixe envoie la balle à l'aile droite : dès que le ballon vole, D1 sort de la raquette vers l'aile tandis que le joueur du coin garde ses appuis prêts.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [45, 68]},
+          {"id": "5", "pos": [55, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [68, 30]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "appuis prêts"}
+          {"pos": [86, 19], "texte": "appuis prêts"},
+          {"pos": [68, 48], "texte": "tir équilibré < 5 s"}
         ]
       }
     },
     {
-      "legende": "Dès que le défenseur sort fort sur l'aile, l'ailier refuse le tir et joue la passe supplémentaire sans dribble vers le coin grand ouvert.",
+      "legende": "Côté droit, si D1 sort fort pour contester l'aile, l'ailier refuse le tir et joue la passe supplémentaire sans dribble vers le coin grand ouvert.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
           {"id": "2", "pos": "aile_d", "balle": true},
-          {"id": "3", "pos": "coin_d"}
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [45, 68]},
+          {"id": "5", "pos": [55, 68]}
         ],
         "defense": [
           {"id": "D1", "pos": [76, 37]}
@@ -74,76 +143,126 @@
           {"type": "passe", "de": "2", "vers": "3"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "tir parfait"}
+          {"pos": [68, 30], "texte": "D1 sort fort"},
+          {"pos": [83, 21], "texte": "tir parfait au coin"}
+        ]
+      }
+    },
+    {
+      "legende": "Même dispositif côté gauche : si D1 reste bas pour fermer le coin gauche, l'attaquant sur l'aile prend aussitôt le tir direct équilibré.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_g", "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": [45, 68]},
+          {"id": "5", "pos": [55, 68]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [27, 18]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "2", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [27, 24], "texte": "D1 bas = tir direct"},
+          {"pos": [15, 49], "texte": "côté gauche"}
         ]
       }
     }
   ],
   "d04-e3": [
     {
-      "legende": "Trois attaquants (sommet, aile droite, coin droit) affrontent deux défenseurs placés au coude et au bloc bas droits ; le sommet attaque le coude en dribble.",
+      "legende": "Trois attaquants (1 au sommet, 2 sur l'aile droite, 3 dans le coin droit) affrontent D2 près du coude droit et D3 près du bloc bas droit ; les autres trios attendent derrière la ligne médiane.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
           {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "coin_d"}
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [43, 80]},
+          {"id": "5", "pos": [57, 80]}
         ],
         "defense": [
-          {"id": "D2", "pos": [64, 30]},
-          {"id": "D3", "pos": [62, 18]}
+          {"id": "D2", "pos": [64, 34]},
+          {"id": "D3", "pos": [64, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 88], "texte": "trios ligne médiane"}
+        ]
+      }
+    },
+    {
+      "legende": "1 attaque le coude droit en dribble (3 dribbles maximum) pour attirer D2 et créer un décalage.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [43, 80]},
+          {"id": "5", "pos": [57, 80]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [64, 34]},
+          {"id": "D3", "pos": [64, 18]}
         ],
         "fleches": [
           {"type": "dribble", "de": "1", "vers": [61, 33]}
         ],
         "etiquettes": [
-          {"pos": "coude_d", "texte": "attirer D2"}
+          {"pos": [48, 41], "texte": "attirer D2 (3 dr.)"}
         ]
       }
     },
     {
-      "legende": "1 fixe D2 près du coude droit et sert 2 sur l'aile tandis que D3 amorce sa sortie pour fermer le premier tir.",
+      "legende": "1 fixe D2 au coude droit et sert 2 sur l'aile droite tandis que D3 s'avance depuis le bloc bas pour contester le premier receveur.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [61, 33], "balle": true},
           {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "coin_d"}
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [43, 80]},
+          {"id": "5", "pos": [57, 80]}
         ],
         "defense": [
           {"id": "D2", "pos": [61, 26]},
-          {"id": "D3", "pos": [71, 27]}
+          {"id": "D3", "pos": [69, 27]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "lire D3"}
+          {"pos": [85, 49], "texte": "lire D3 qui sort"}
         ]
       }
     },
     {
-      "legende": "D3 sort contester 2 sur l'aile : 2 refuse le tir moyen et enchaîne immédiatement la passe supplémentaire vers 3 ouvert dans le coin.",
+      "legende": "En série contrôlée ou libre, D3 sort fort sur 2 pendant que D2 ferme la raquette : 2 refuse le tir moyen et joue la passe supplémentaire vers 3 libre dans le coin.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [61, 33]},
           {"id": "2", "pos": "aile_d", "balle": true},
-          {"id": "3", "pos": "coin_d"}
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": [43, 80]},
+          {"id": "5", "pos": [57, 80]}
         ],
         "defense": [
-          {"id": "D2", "pos": [61, 26]},
-          {"id": "D3", "pos": [77, 36]}
+          {"id": "D2", "pos": [58, 22]},
+          {"id": "D3", "pos": [76, 37]}
         ],
         "fleches": [
           {"type": "passe", "de": "2", "vers": "3"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "passe supplémentaire"}
+          {"pos": [68, 46], "texte": "refuser le tir moyen"},
+          {"pos": [83, 19], "texte": "passe supplémentaire"}
         ]
       }
     }
   ],
   "d04-e4": [
     {
-      "legende": "En 4c4, l'attaque s'installe au sommet, sur les deux ailes et dans un coin ; le sommet sert l'aile droite.",
+      "legende": "En 4c4 (18 s par possession), quatre attaquants s'installent face à quatre défenseurs ; la troisième équipe et le marqueur attendent derrière la ligne de fond et le coach juge les tirs sur la touche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -155,18 +274,42 @@
           {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [73, 37]},
           {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [81, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "fond_g", "texte": "relève + marqueur"},
+          {"pos": "touche_d", "texte": "coach juge des tirs"},
+          {"pos": [50, 64], "texte": "4c4 (18 s / poss.)"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 1 passe à 2 sur l'aile droite alors que D2 ferme fort : un tir contesté ici vaudrait « feu rouge » (-1 pt), tandis que 3 s'ouvre à l'opposé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [77, 39]},
+          {"id": "D3", "pos": [35, 32]},
           {"id": "D4", "pos": [78, 18]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "sommet", "texte": "4 feux verts"}
+          {"pos": [84, 49], "texte": "D2 conteste = rouge"},
+          {"pos": "touche_d", "texte": "coach juge les tirs"}
         ]
       }
     },
     {
-      "legende": "Devant un feu rouge (main contestante sur l'aile), le porteur renverse vers le côté faible ouvert pendant qu'un partenaire charge le rebond et que le sommet assure la sécurité.",
+      "legende": "Devant le feu rouge sur l'aile droite, 2 lève les yeux et renverse le ballon vers 3 grand ouvert côté faible.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -177,23 +320,102 @@
         "defense": [
           {"id": "D1", "pos": [50, 46]},
           {"id": "D2", "pos": [78, 39]},
-          {"id": "D3", "pos": [35, 32]},
+          {"id": "D3", "pos": [36, 32]},
           {"id": "D4", "pos": [73, 18]}
         ],
         "fleches": [
-          {"type": "passe", "de": "2", "vers": "3"},
-          {"type": "coupe", "de": "4", "vers": [58, 15]}
+          {"type": "passe", "de": "2", "vers": "3"}
         ],
         "etiquettes": [
-          {"pos": "aile_g", "texte": "Feu vert"},
-          {"pos": "sommet", "texte": "sécurité arrière"}
+          {"pos": [15, 49], "texte": "3 ouvert = passe"},
+          {"pos": "touche_d", "texte": "coach : Feu vert !"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, 3 prend le tir « feu vert » équilibré et ouvert (+1/+3) pendant que 2 et 4 chargent le rebond offensif et que 1 recule en sécurité arrière.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [78, 39]},
+          {"id": "D3", "pos": [36, 32]},
+          {"id": "D4", "pos": [73, 18]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "3", "vers": "cercle"},
+          {"type": "coupe", "de": "4", "vers": [58, 17]},
+          {"type": "coupe", "de": "2", "vers": [62, 24]},
+          {"type": "coupe", "de": "1", "vers": [50, 62]}
+        ],
+        "etiquettes": [
+          {"pos": [15, 49], "texte": "Feu vert ! (+1/+3)"},
+          {"pos": [62, 12], "texte": "2 au rebond off."},
+          {"pos": [50, 69], "texte": "1 en sécurité"},
+          {"pos": "touche_d", "texte": "coach : Feu vert !"}
         ]
       }
     }
   ],
   "d04-e5": [
     {
-      "legende": "En 5c5, le porteur pénètre dans la raquette pour fixer la défense et ressort vers l'aile droite alors que le défenseur du coin commence à fermer.",
+      "legende": "En 5c5 (16 s par possession), les cinq attaquants démarrent au sommet face aux cinq défenseurs ; les remplaçants attendent derrière la ligne de fond et le coach juge les contestations sur le côté.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [83, 17]},
+          {"id": "D5", "pos": [17, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "fond_g", "texte": "remplaçants"},
+          {"pos": "touche_d", "texte": "coach (juge)"},
+          {"pos": [50, 64], "texte": "5c5 (16 s / poss.)"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 1 attaque la raquette en dribble pour fixer la défense ; tout tir contesté hors raquette par une main à moins d'un bras est annulé.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 44]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [30, 35]},
+          {"id": "D4", "pos": [76, 21]},
+          {"id": "D5", "pos": [23, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [56, 26]}
+        ],
+        "etiquettes": [
+          {"pos": [62, 39], "texte": "fixer la défense"},
+          {"pos": "touche_d", "texte": "coach (juge)"}
+        ]
+      }
+    },
+    {
+      "legende": "1 ressort la balle vers 2 sur l'aile droite alors que le défenseur du coin (D4) commence à fermer pour contester le tir.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [56, 26], "balle": true},
@@ -203,7 +425,7 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 33]},
+          {"id": "D1", "pos": [52, 32]},
           {"id": "D2", "pos": [71, 33]},
           {"id": "D3", "pos": [32, 34]},
           {"id": "D4", "pos": [72, 24]},
@@ -213,12 +435,13 @@
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "extra pass prête"}
+          {"pos": [85, 49], "texte": "D4 vient contester"},
+          {"pos": "touche_d", "texte": "tir contesté = 0 pt"}
         ]
       }
     },
     {
-      "legende": "L'aile droite refuse le tir contesté face à la sortie de D4 et joue une passe supplémentaire vers le coin droit ouvert pour un tir à trois points (+2 bonus).",
+      "legende": "Lors de la correction et en manche 2, 2 refuse le tir contesté par D4 et joue la passe supplémentaire vers 4 ouvert dans le coin (+2 bonus).",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [56, 26]},
@@ -231,47 +454,73 @@
           {"id": "D1", "pos": [53, 32]},
           {"id": "D2", "pos": [70, 31]},
           {"id": "D3", "pos": [34, 32]},
-          {"id": "D4", "pos": [78, 36]},
+          {"id": "D4", "pos": [78, 37]},
           {"id": "D5", "pos": [26, 18]}
         ],
         "fleches": [
           {"type": "passe", "de": "2", "vers": "4"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "tir ouvert +2"}
+          {"pos": [68, 46], "texte": "refus tir contesté"},
+          {"pos": [84, 21], "texte": "extra pass (+2 pts)"}
         ]
       }
     }
   ],
   "d04-e6": [
     {
-      "legende": "Match à thème 5c5 : en transition, le porteur attaque l'axe pour servir un coéquipier qui file au double-pas ouvert près du cercle plutôt qu'un tir contesté de loin.",
+      "legende": "Match à thème 5c5 tout-terrain : cinq attaquants font face à cinq défenseurs en chasubles ; les remplaçants et le marqueur sont sur le banc et le coach annonce bonus et malus en direct.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 34], "balle": true},
+          {"id": "1", "pos": "sommet", "balle": true},
           {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": [44, 24]}
+          {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 29]},
-          {"id": "D2", "pos": [70, 38]},
-          {"id": "D3", "pos": [31, 38]},
-          {"id": "D4", "pos": [72, 22]},
-          {"id": "D5", "pos": [56, 18]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [83, 17]},
+          {"id": "D5", "pos": [17, 17]}
         ],
-        "fleches": [
-          {"type": "coupe", "de": "5", "vers": "cercle"},
-          {"type": "passe", "de": "1", "vers": "cercle"}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": "cercle", "texte": "double-pas ouvert"}
+          {"pos": "touche_g", "texte": "banc + marqueur"},
+          {"pos": "touche_d", "texte": "coach (horloge 24 s)"},
+          {"pos": [50, 64], "texte": "tout-terrain 5c5"}
         ]
       }
     },
     {
-      "legende": "Sur demi-terrain, l'ailier contesté à mi-distance refuse le tir et envoie la passe supplémentaire au coin droit pour un tir en réception « feu vert ».",
+      "legende": "En première mi-temps, sur contre-attaque, 1 fixe D1 dans l'axe et sert 5 près du cercle pour un double-pas ouvert (+1 bonus) plutôt qu'un tir contesté de loin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 38], "balle": true},
+          {"id": "2", "pos": [80, 48]},
+          {"id": "3", "pos": [20, 48]},
+          {"id": "4", "pos": [86, 26]},
+          {"id": "5", "pos": [45, 17]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [51, 29]},
+          {"id": "D2", "pos": [70, 44]},
+          {"id": "D3", "pos": [31, 44]},
+          {"id": "D4", "pos": [72, 24]},
+          {"id": "D5", "pos": [58, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "5"}
+        ],
+        "etiquettes": [
+          {"pos": [28, 14], "texte": "double-pas (+1 bonus)"},
+          {"pos": "touche_g", "texte": "banc + marqueur"}
+        ]
+      }
+    },
+    {
+      "legende": "En deuxième mi-temps, dans les 6 dernières secondes de possession, 2 est contesté par D2 sur l'aile droite : il évite le malus (-1 pt) et joue la passe supplémentaire vers 4.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -291,7 +540,35 @@
           {"type": "passe", "de": "2", "vers": "4"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "4 feux verts"}
+          {"pos": [69, 46], "texte": "malus -1 évité"},
+          {"pos": [82, 21], "texte": "passe suppl. (+2 pts)"},
+          {"pos": "touche_d", "texte": "fin des 24 s (6 s)"}
+        ]
+      }
+    },
+    {
+      "legende": "4 reçoit dans le coin droit sans main à moins d'un bras et prend le tir en réception « feu vert » (+2 bonus après passe supplémentaire), comptabilisé par le marqueur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d", "balle": true},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [78, 38]},
+          {"id": "D3", "pos": [30, 35]},
+          {"id": "D4", "pos": [79, 18]},
+          {"id": "D5", "pos": [24, 18]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "4", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [85, 25], "texte": "4 feux verts (+2/+3)"},
+          {"pos": "touche_g", "texte": "marqueur : feu vert !"}
         ]
       }
     }
