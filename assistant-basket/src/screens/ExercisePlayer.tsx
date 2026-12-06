@@ -62,7 +62,8 @@ export function ExercisePlayer() {
       body: <><p className="body" style={{ margin: "0 0 8px" }}>{exo.organisation}</p><p className="body" style={{ margin: 0 }}><strong>Matériel :</strong> {exo.materiel.join(", ")}.</p>{adapt ? <p className="body" style={{ margin: "8px 0 0" }}><strong>Avec tes {players} joueurs :</strong> {adapt}</p> : null}</>,
     }];
     exo.deroulement.forEach((d, j) => {
-      const s = sc(D <= 1 ? n - 1 : Math.round(((j + 1) / D) * (n - 1)));
+      // une image de mise en place + une image par étape : l'image j+1 illustre l'étape j (sinon, répartition proportionnelle)
+      const s = sc(n === D + 1 ? j + 1 : D <= 1 ? n - 1 : Math.round(((j + 1) / D) * (n - 1)));
       out.push({
         label: `Étape ${j + 1} sur ${D} · ${d.duree_min} min`, title: d.etape, scene: s?.scene, caption: s?.legende,
         body: <><p className="body" style={{ margin: 0 }}>{d.description}</p>{exo.consignes_coach[j] ? <p className="body" style={{ margin: "10px 0 0" }}><strong>Tu dis :</strong> « {exo.consignes_coach[j]} »</p> : null}</>,
