@@ -1,104 +1,199 @@
 {
   "d07-e1": [
     {
-      "legende": "Deux files de passeurs au sommet et de receveurs sur les ailes avec un plot deux mètres devant chaque aile ; sur la passe vers l'aile droite, D1 sort depuis le coude.",
+      "legende": "Mise en place sur demi-terrain : deux files de passeurs au sommet, deux files de receveurs sur les ailes derrière l'arc, un plot à deux mètres devant chaque aile et D1 et D2 aux coudes.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "aile_g"}
+          {"id": "1", "pos": [57, 56], "balle": true},
+          {"id": "2", "pos": [43, 56]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": "coude_d"},
+          {"id": "D2", "pos": "coude_g"}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 64], "texte": "2 files passeurs"},
+          {"pos": [84, 50], "texte": "file aile droite"},
+          {"pos": [16, 50], "texte": "file aile gauche"},
+          {"pos": [73, 32], "texte": "plot à 2 m"},
+          {"pos": [27, 32], "texte": "plot à 2 m"}
+        ]
+      }
+    },
+    {
+      "legende": "Échauffement des appuis puis déclenchement : avant la passe, les receveurs fléchissent bas en annonçant « prêt ! », puis le passeur sert l'aile droite et déclenche la sortie de D1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [57, 56], "balle": true},
+          {"id": "2", "pos": [43, 56]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "aile_g"}
         ],
         "defense": [
           {"id": "D1", "pos": "coude_d"},
           {"id": "D2", "pos": "coude_g"}
         ],
         "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"}
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "D1", "vers": [73, 39]}
         ],
         "etiquettes": [
-          {"pos": [72, 34], "texte": "plot à 2 m"},
-          {"pos": [28, 34], "texte": "plot à 2 m"}
+          {"pos": [84, 50], "texte": "fléchi : « prêt ! »"},
+          {"pos": [16, 50], "texte": "fléchi : « prêt ! »"},
+          {"pos": [73, 32], "texte": "plot à 2 m"},
+          {"pos": [27, 32], "texte": "plot à 2 m"}
         ]
       }
     },
     {
-      "legende": "Le receveur lit la sortie en moins d'une demi-seconde : si D1 arrive au plot, tir direct ; s'il colle avec un pied haut avancé, attaque en ligne droite côté pied haut.",
+      "legende": "Sortie lente annoncée : D1 s'arrête au plot à deux mètres ; déjà fléchi avant la réception, le receveur tire tout de suite sans poser de dribble.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet"},
-          {"id": "2", "pos": "aile_d", "balle": true},
-          {"id": "3", "pos": "aile_g"}
+          {"id": "1", "pos": [57, 56]},
+          {"id": "2", "pos": [43, 56]},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "aile_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [78, 38]},
+          {"id": "D1", "pos": [73, 39]},
           {"id": "D2", "pos": "coude_g"}
         ],
         "fleches": [
-          {"type": "dribble", "de": "2", "vers": [68, 22]}
+          {"type": "tir", "de": "3", "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "attaque pied haut"}
+          {"pos": [73, 31], "texte": "plot = tir direct"}
+        ]
+      }
+    },
+    {
+      "legende": "À vitesse réelle sur l'aile gauche, D2 arrive au contact avec un pied haut avancé et le receveur attaque ce pied en deux dribbles maximum ; à droite, rotation attaquant, défenseur et passeur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [57, 56]},
+          {"id": "2", "pos": [43, 56]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "aile_g", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [73, 39]},
+          {"id": "D2", "pos": [23, 39]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "4", "vers": [35, 21]},
+          {"type": "coupe", "de": "3", "vers": "coude_d"},
+          {"type": "coupe", "de": "D1", "vers": [57, 56]},
+          {"type": "coupe", "de": "1", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [16, 50], "texte": "pied haut = drive"},
+          {"pos": [70, 56], "texte": "rotation des postes"}
         ]
       }
     }
   ],
   "d07-e2": [
     {
-      "legende": "Le passeur au sommet sert l'attaquant sur l'aile droite tandis que le défenseur dans la raquette reçoit en secret le code couleur du coach derrière le cercle.",
+      "legende": "Mise en place côté droit : deux ateliers simultanés (aile droite et coin droit) avec deux passeurs fixes au sommet, D1 et D2 dans la raquette, la file d'attente et le coach derrière le panier avec ses deux cônes.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "aile_d"}
+          {"id": "1", "pos": [58, 56], "balle": true},
+          {"id": "2", "pos": [42, 56]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "arriere_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [58, 24]}
-        ],
-        "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"}
-        ],
-        "etiquettes": [
-          {"pos": "cercle", "texte": "cône caché"}
-        ]
-      }
-    },
-    {
-      "legende": "Sur cône jaune (sortie courte), le défenseur freine loin : l'attaquant déjà fléchi déclenche un tir équilibré sans poser de dribble.",
-      "scene": {
-        "attaque": [
-          {"id": "1", "pos": "sommet"},
-          {"id": "2", "pos": "aile_d", "balle": true}
-        ],
-        "defense": [
-          {"id": "D1", "pos": [71, 34]}
+          {"id": "D1", "pos": [57, 25]},
+          {"id": "D2", "pos": [57, 17]}
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "jaune = tir"}
+          {"pos": "fond", "texte": "coach : cônes J / R"},
+          {"pos": [50, 65], "texte": "passeurs fixes"},
+          {"pos": [84, 70], "texte": "file d'attente"}
         ]
       }
     },
     {
-      "legende": "Sur cône rouge (sortie rapide pied haut), le défenseur arrive lancé : l'attaquant déborde en ligne droite en deux dribbles maximum.",
+      "legende": "Mise en route et repères : seul le défenseur voit la couleur montrée par le coach avant la passe ; sur cône jaune, D1 sort court pendant que le passeur sert l'aile droite.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet"},
-          {"id": "2", "pos": "aile_d", "balle": true}
+          {"id": "1", "pos": [58, 56], "balle": true},
+          {"id": "2", "pos": [42, 56]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "arriere_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [78, 39]}
+          {"id": "D1", "pos": [57, 25]},
+          {"id": "D2", "pos": [57, 17]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "2", "vers": [67, 20]}
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "coupe", "de": "D1", "vers": [71, 35]},
+          {"type": "coupe", "de": "D2", "vers": [86, 15]}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "rouge = débordement"}
+          {"pos": "fond", "texte": "cône jaune (court)"},
+          {"pos": [71, 28], "texte": "D1 freine loin"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche côté droit : face à D1 arrêté court sur consigne jaune, l'attaquant lit la sortie en moins d'une demi-seconde et déclenche un tir direct sans poser de dribble.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 56]},
+          {"id": "2", "pos": [42, 56]},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "arriere_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [71, 35]},
+          {"id": "D2", "pos": [86, 15]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": "fond", "texte": "cône jaune (court)"},
+          {"pos": [84, 50], "texte": "jaune = tir direct"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche côté gauche : les ateliers sont inversés sur l'aile gauche et le coin gauche ; sur cône rouge, D1 sort fort pied haut et l'attaquant déborde en ligne droite en deux dribbles maximum.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [42, 56]},
+          {"id": "2", "pos": [58, 56]},
+          {"id": "3", "pos": "aile_g", "balle": true},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "arriere_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [23, 39]},
+          {"id": "D2", "pos": [43, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "3", "vers": [35, 20]}
+        ],
+        "etiquettes": [
+          {"pos": "fond", "texte": "cône rouge (pied haut)"},
+          {"pos": [16, 50], "texte": "rouge = 2 dribbles max"},
+          {"pos": [14, 70], "texte": "file d'attente"}
         ]
       }
     }
   ],
   "d07-e3": [
     {
-      "legende": "En 3c2 côté fort (sommet, aile droite, coin droit face à deux défenseurs dans la raquette), le sommet passe à l'aile et déclenche la sortie de D1.",
+      "legende": "Mise en place du 3c2 côté fort : trois attaquants au sommet, sur l'aile droite et dans le coin droit face à D1 et D2 dans la raquette ; le reste du groupe attend derrière la ligne médiane.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -106,19 +201,41 @@
           {"id": "3", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [60, 26]},
-          {"id": "D2", "pos": [64, 18]}
+          {"id": "D1", "pos": [56, 26]},
+          {"id": "D2", "pos": [62, 18]}
         ],
-        "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "lire D1 puis D2"}
+          {"pos": [50, 88], "texte": "file ligne médiane"},
+          {"pos": "fond", "texte": "coach"}
         ]
       }
     },
     {
-      "legende": "L'ailier attaque le pied haut de D1 en dribble, fixe D2 qui vient fermer la raquette et passe immédiatement au coin droit ouvert avant de sauter.",
+      "legende": "Démonstration du départ : le sommet passe sur l'aile droite et déclenche la sortie défensive de D1 pendant que D2 s'ajuste pour protéger le coin et la raquette selon le signe du coach.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [56, 26]},
+          {"id": "D2", "pos": [62, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D1", "vers": [76, 38]},
+          {"type": "coupe", "de": "D2", "vers": [72, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [84, 50], "texte": "lire D1 puis D2"},
+          {"pos": "fond", "texte": "signe coach à D2"}
+        ]
+      }
+    },
+    {
+      "legende": "Aides guidées : l'ailier attaque le pied haut de D1 vers le cercle et fixe D2 qui vient fermer la raquette ; le joueur du coin reste écarté et le sommet se replace en soutien derrière la balle.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -126,22 +243,46 @@
           {"id": "3", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [76, 37]},
-          {"id": "D2", "pos": [60, 20]}
+          {"id": "D1", "pos": [76, 38]},
+          {"id": "D2", "pos": [72, 17]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "2", "vers": [68, 25]},
-          {"type": "passe", "de": "2", "vers": "3"}
+          {"type": "dribble", "de": "2", "vers": [67, 25]},
+          {"type": "coupe", "de": "D2", "vers": [59, 20]},
+          {"type": "coupe", "de": "1", "vers": [58, 56]}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "tir en rythme"}
+          {"pos": [57, 12], "texte": "D2 ferme la raquette"},
+          {"pos": [87, 22], "texte": "3 reste au coin"}
+        ]
+      }
+    },
+    {
+      "legende": "Aides libres et renversement : avant de sauter, l'ailier sert le coin droit ouvert ; D2 tente de reprendre, obligeant le receveur au coin à lire à son tour la sortie en moins d'une demi-seconde.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 56]},
+          {"id": "2", "pos": [67, 25], "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [76, 38]},
+          {"id": "D2", "pos": [59, 20]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "D2", "vers": [82, 15]}
+        ],
+        "etiquettes": [
+          {"pos": [87, 22], "texte": "action < 0,5 s"},
+          {"pos": [55, 12], "texte": "reprise de D2"}
         ]
       }
     }
   ],
   "d07-e4": [
     {
-      "legende": "En 3c3, les trois défenseurs démarrent avec un pied dans la raquette ; au signal « Passe ! », le sommet sert l'aile droite pour provoquer la sortie de D2.",
+      "legende": "Mise en place 3c3 et rappel des consignes : les attaquants sont écartés au sommet, sur l'aile droite et dans le coin opposé face aux trois défenseurs un pied dans la raquette ; la troisième équipe attend au milieu de terrain et le coach chronomètre sur la touche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -149,43 +290,94 @@
           {"id": "3", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 25]},
+          {"id": "D1", "pos": [50, 26]},
           {"id": "D2", "pos": [57, 22]},
           {"id": "D3", "pos": [43, 20]}
         ],
-        "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": "raquette", "texte": "pieds dans raquette"}
+          {"pos": [50, 88], "texte": "3e équipe en attente"},
+          {"pos": "touche_d", "texte": "coach (chrono 0,5 s)"},
+          {"pos": [50, 34], "texte": "1 pied dans raquette"},
+          {"pos": [84, 50], "texte": "appuis prêts (écart)"}
         ]
       }
     },
     {
-      "legende": "L'ailier attaque la sortie de D2 et renverse vers le coin gauche où le partenaire déjà fléchi lit en moins d'une demi-seconde l'arrivée de D3.",
+      "legende": "Au signal « Passe ! », le sommet renverse la balle sur l'aile droite, provoquant la sortie défensive réelle de D2 et les ajustements de D1 et D3 sous le chronomètre du coach.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet"},
-          {"id": "2", "pos": [67, 26], "balle": true},
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 34]},
-          {"id": "D2", "pos": [74, 35]},
-          {"id": "D3", "pos": [38, 20]}
+          {"id": "D1", "pos": [50, 26]},
+          {"id": "D2", "pos": [57, 22]},
+          {"id": "D3", "pos": [43, 20]}
         ],
         "fleches": [
-          {"type": "passe", "de": "2", "vers": "3"}
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [74, 36]},
+          {"type": "coupe", "de": "D1", "vers": [50, 42]},
+          {"type": "coupe", "de": "D3", "vers": [32, 18]}
         ],
         "etiquettes": [
-          {"pos": "coin_g", "texte": "< 0,5 s pour agir"}
+          {"pos": "touche_d", "texte": "signal : « Passe ! »"},
+          {"pos": [84, 50], "texte": "décider en < 0,5 s"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 1 (12 s par possession) : l'ailier déjà fléchi lit en moins d'une demi-seconde la sortie rapide de D2 et attaque son pied haut en dribble, attirant l'aide de D3 dans la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [74, 36]},
+          {"id": "D3", "pos": [32, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [66, 25]},
+          {"type": "coupe", "de": "D3", "vers": [44, 19]}
+        ],
+        "etiquettes": [
+          {"pos": [84, 50], "texte": "attaque pied haut"},
+          {"pos": [13, 22], "texte": "coin opposé ouvert"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 (avec renversement obligatoire) : le porteur ressort vers le coin gauche où le receveur lit à son tour la sortie de D3 en moins d'une demi-seconde pour conclure ou ressortir.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [66, 25], "balle": true},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 42]},
+          {"id": "D2", "pos": [74, 36]},
+          {"id": "D3", "pos": [44, 19]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "coupe", "de": "D3", "vers": [16, 15]}
+        ],
+        "etiquettes": [
+          {"pos": [13, 22], "texte": "2e lecture < 0,5 s"},
+          {"pos": "touche_d", "texte": "coach : chrono 0,5 s"}
         ]
       }
     }
   ],
   "d07-e5": [
     {
-      "legende": "En 4c4 (sommet, deux ailes, un coin), le porteur pénètre obligatoirement dans la raquette pour forcer les défenseurs à poser un pied dans la peinture.",
+      "legende": "Mise en place des repères en 4c4 : quatre attaquants au sommet, sur les deux ailes et au coin droit face à une défense individuelle ; la troisième équipe attend derrière la ligne médiane avec un joueur qui note les actions.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -194,46 +386,100 @@
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 35]},
-          {"id": "D2", "pos": [60, 24]},
-          {"id": "D3", "pos": [40, 24]},
-          {"id": "D4", "pos": [63, 18]}
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [72, 37]},
+          {"id": "D3", "pos": [28, 37]},
+          {"id": "D4", "pos": [82, 17]}
         ],
-        "fleches": [
-          {"type": "dribble", "de": "1", "vers": [50, 24]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": "raquette", "texte": "aide obligatoire"}
+          {"pos": [50, 88], "texte": "équipe attente + notes"},
+          {"pos": [14, 50], "texte": "4 extérieurs écartés"}
         ]
       }
     },
     {
-      "legende": "Sur la passe ressortie vers l'aile droite, le receveur déjà fléchi lit la sortie sprintée de D2 et attaque son pied avancé en moins de deux dribbles.",
+      "legende": "Série 1 (une passe ressortie minimum) : le porteur au sommet pénètre obligatoirement dans la raquette, forçant D2, D3 et D4 à resserrer au moins un pied dans la peinture.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 24]},
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [72, 37]},
+          {"id": "D3", "pos": [28, 37]},
+          {"id": "D4", "pos": [82, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 25]},
+          {"type": "coupe", "de": "D2", "vers": [59, 24]},
+          {"type": "coupe", "de": "D3", "vers": [41, 24]},
+          {"type": "coupe", "de": "D4", "vers": [62, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [36, 12], "texte": "pied dans la peinture"},
+          {"pos": [84, 50], "texte": "prêts sans ballon"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe ressortie vers l'aile droite, D2 quitte la peinture en sortie défensive sur le receveur extérieur déjà fléchi et prêt à lire.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 25], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [59, 24]},
+          {"id": "D3", "pos": [41, 24]},
+          {"id": "D4", "pos": [62, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [76, 37]},
+          {"type": "coupe", "de": "D4", "vers": [75, 16]}
+        ],
+        "etiquettes": [
+          {"pos": [84, 50], "texte": "lire sortie de D2"}
+        ]
+      }
+    },
+    {
+      "legende": "Série 2 (jeu libre à 14 s) : l'ailier punit la sortie sprintée de D2 en attaquant son pied avancé en moins de deux dribbles ; le premier pénétrant s'écarte au coin opposé et D4 hésite à aider face au coin droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 25]},
           {"id": "2", "pos": "aile_d", "balle": true},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 32]},
+          {"id": "D1", "pos": [50, 46]},
           {"id": "D2", "pos": [76, 37]},
-          {"id": "D3", "pos": [36, 30]},
-          {"id": "D4", "pos": [68, 19]}
+          {"id": "D3", "pos": [41, 24]},
+          {"id": "D4", "pos": [75, 16]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "2", "vers": [66, 23]}
+          {"type": "dribble", "de": "2", "vers": [66, 23]},
+          {"type": "coupe", "de": "1", "vers": "coin_g"},
+          {"type": "coupe", "de": "D4", "vers": [61, 18]}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "punir la sortie"}
+          {"pos": [84, 50], "texte": "attaque pied haut (+1)"},
+          {"pos": [87, 23], "texte": "coin prêt pour bonus"}
         ]
       }
     }
   ],
   "d07-e6": [
     {
-      "legende": "Match à thème 5c5 : pendant la première passe du sommet vers l'aile droite, les cinq défenseurs touchent la raquette d'un pied avant de sortir.",
+      "legende": "Mise en place du match à thème 5c5 : cinq attaquants espacés face aux cinq défenseurs qui touchent la raquette d'un pied au départ ; les remplaçants attendent sur le banc et un marqueur suit les bonus avec le coach.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -243,22 +489,50 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 26]},
+          {"id": "D1", "pos": [50, 27]},
+          {"id": "D2", "pos": [58, 24]},
+          {"id": "D3", "pos": [42, 24]},
+          {"id": "D4", "pos": [57, 17]},
+          {"id": "D5", "pos": [43, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "banc remplaçants"},
+          {"pos": "touche_d", "texte": "coach + marqueur"},
+          {"pos": [50, 35], "texte": "5 pieds dans raquette"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 1 : sur la première passe du sommet vers l'aile droite, les défenseurs sortent de la raquette pour lancer une vraie sortie défensive ; si D2 freine court, le receveur tire en rythme pour +1 bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 27]},
           {"id": "D2", "pos": [58, 24]},
           {"id": "D3", "pos": [42, 24]},
           {"id": "D4", "pos": [57, 17]},
           {"id": "D5", "pos": [43, 17]}
         ],
         "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"}
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [77, 38]},
+          {"type": "coupe", "de": "D1", "vers": [50, 45]},
+          {"type": "coupe", "de": "D4", "vers": [78, 17]}
         ],
         "etiquettes": [
-          {"pos": "raquette", "texte": "5 pieds raquette"}
+          {"pos": [84, 50], "texte": "tir < 0,5 s : +1 pt"}
         ]
       }
     },
     {
-      "legende": "L'ailier attaque la sortie rapide de D2 côté pied haut et enchaîne vers le coin droit quand D4 aide, créant un avantage immédiat bonus (+1).",
+      "legende": "Manche 2 : face à D2 lancé pied haut, l'ailier attaque aussitôt ce pied avancé vers la raquette et fixe l'aide de D4 pendant que D3 et D5 resserrent côté opposé.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -268,18 +542,47 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 42]},
+          {"id": "D1", "pos": [50, 45]},
           {"id": "D2", "pos": [77, 38]},
-          {"id": "D3", "pos": [30, 35]},
-          {"id": "D4", "pos": [62, 19]},
-          {"id": "D5", "pos": [24, 18]}
+          {"id": "D3", "pos": [42, 24]},
+          {"id": "D4", "pos": [78, 17]},
+          {"id": "D5", "pos": [43, 17]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "2", "vers": [68, 25]},
+          {"type": "dribble", "de": "2", "vers": [68, 26]},
+          {"type": "coupe", "de": "D4", "vers": [61, 19]},
+          {"type": "coupe", "de": "D3", "vers": [32, 34]},
+          {"type": "coupe", "de": "D5", "vers": [31, 17]}
+        ],
+        "etiquettes": [
+          {"pos": [84, 50], "texte": "attaque pied haut"},
+          {"pos": [61, 11], "texte": "aide de D4"}
+        ]
+      }
+    },
+    {
+      "legende": "L'aide de D4 libère le coin droit : le porteur ressort immédiatement la balle vers son partenaire déjà prêt pour valider le point bonus noté par le marqueur.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [68, 26], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 45]},
+          {"id": "D2", "pos": [77, 38]},
+          {"id": "D3", "pos": [32, 34]},
+          {"id": "D4", "pos": [61, 19]},
+          {"id": "D5", "pos": [31, 17]}
+        ],
+        "fleches": [
           {"type": "passe", "de": "2", "vers": "4"}
         ],
         "etiquettes": [
-          {"pos": "coin_d", "texte": "demi-seconde +1"}
+          {"pos": [87, 22], "texte": "ressortie bonus (+1)"},
+          {"pos": "touche_d", "texte": "marqueur note +1 pt"}
         ]
       }
     }
