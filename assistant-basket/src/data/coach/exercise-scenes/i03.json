@@ -1,51 +1,111 @@
 {
   "i03-e1": [
     {
-      "legende": "Série pop : le poseur sprinte vers le porteur puis s'écarte vers le plot de l'arc face au ballon quand le défenseur passif recule.",
+      "legende": "Dans l'atelier, le porteur 1 est au sommet avec le ballon, le poseur 2 à trois mètres et le défenseur passif D1 dans la raquette ; deux plots marquent l'arc pour le pop et les trois mètres pour le slip.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "coude_g"}
+          {"id": "2", "pos": [34, 44]}
         ],
         "defense": [
-          {"id": "D1", "pos": [44, 32]}
+          {"id": "D1", "pos": [44, 34]}
         ],
-        "fleches": [
-          {"type": "dribble", "de": "1", "vers": [39, 38]},
-          {"type": "coupe", "de": "2", "vers": [64, 51], "via": [44, 47]},
-          {"type": "passe", "de": "1", "vers": [64, 51]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [64, 56], "texte": "plot pop arc"},
-          {"pos": [44, 27], "texte": "défenseur recule"}
+          {"pos": [68, 55], "texte": "plot pop (arc)"},
+          {"pos": [50, 21], "texte": "plot slip (3 m)"},
+          {"pos": [20, 48], "texte": "4 ateliers en trios"}
         ]
       }
     },
     {
-      "legende": "Série slip : le défenseur passif sort haut, le poseur pivote juste avant le contact et plonge au cercle vers le plot à trois mètres.",
+      "legende": "À l'échauffement sans action de ballon, 2 sprinte sur les deux derniers mètres et freine net devant D1 pour vendre l'écran.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "coude_g"}
+          {"id": "2", "pos": [34, 44]}
         ],
         "defense": [
-          {"id": "D1", "pos": [44, 43]}
+          {"id": "D1", "pos": [44, 34]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [38, 38]},
-          {"type": "coupe", "de": "2", "vers": [49, 20], "via": [44, 46]},
-          {"type": "passe", "de": "1", "vers": [49, 20]}
+          {"type": "ecran", "de": "2", "vers": [44, 48]}
         ],
         "etiquettes": [
-          {"pos": [49, 14], "texte": "plot slip cercle"},
-          {"pos": [44, 38], "texte": "défenseur sort"}
+          {"pos": [44, 40], "texte": "sprint puis freinage"},
+          {"pos": [68, 55], "texte": "plot pop (arc)"},
+          {"pos": [50, 21], "texte": "plot slip (3 m)"}
+        ]
+      }
+    },
+    {
+      "legende": "En série pop, D1 recule dans la raquette : 1 attaque en deux dribbles pendant que 2 s'écarte au plot de l'arc, reçoit appuis fléchis et tire.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 48]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [46, 26]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [35, 42]},
+          {"type": "coupe", "de": "2", "vers": [68, 50]},
+          {"type": "passe", "de": [35, 42], "vers": [68, 50]},
+          {"type": "tir", "de": [68, 50], "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [46, 20], "texte": "D1 recule = pop"},
+          {"pos": [68, 55], "texte": "reçoit et tire"}
+        ]
+      }
+    },
+    {
+      "legende": "En série slip, D1 sort haut : 2 pivote juste avant le contact et plonge vers le plot à trois mètres du cercle pour recevoir la passe de 1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 48]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 42]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [36, 44]},
+          {"type": "coupe", "de": "2", "vers": [50, 21]},
+          {"type": "passe", "de": [36, 44], "vers": [50, 21]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 36], "texte": "D1 sort = slip"},
+          {"pos": [50, 15], "texte": "pivote sans contact"}
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan, le coach valide la vitesse d'approche, la réception fléchie et l'absence de contact avant de lancer la rotation des trois rôles.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [36, 44]},
+          {"id": "2", "pos": [50, 21], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 42]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": [34, 44]},
+          {"type": "coupe", "de": "2", "vers": [44, 34]},
+          {"type": "coupe", "de": "D1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 66], "texte": "critères validés"},
+          {"pos": [16, 48], "texte": "rotation des 3 rôles"}
         ]
       }
     }
   ],
   "i03-e2": [
     {
-      "legende": "En 3c3, le porteur est en haut, le poseur à trois mètres pour vendre l'écran et l'écarteur dans le coin pendant que les plots repèrent pop et slip.",
+      "legende": "En 3c3, le porteur 1 est au sommet, le poseur 2 au coude gauche à trois mètres et l'écarteur 3 dans le coin droit face aux trois défenseurs ; deux plots repèrent l'arc et le cercle.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -55,43 +115,112 @@
         "defense": [
           {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [38, 34]},
-          {"id": "D3", "pos": [78, 18]}
+          {"id": "D3", "pos": [80, 17]}
         ],
-        "fleches": [
-          {"type": "ecran", "de": "2", "vers": [44, 47]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [66, 54], "texte": "plot arc"},
-          {"pos": [52, 16], "texte": "plot cercle"}
+          {"pos": [68, 55], "texte": "plot pop (arc)"},
+          {"pos": [50, 14], "texte": "plot slip (cercle)"},
+          {"pos": [26, 4], "texte": "attente ligne fond"}
         ]
       }
     },
     {
-      "legende": "Le défenseur du poseur reculant dans la raquette, le porteur attaque en deux dribbles puis sert le poseur qui s'écarte en pop à l'arc.",
+      "legende": "En démonstration avec trois volontaires, 2 vient poser l'écran au sommet et montre les deux sorties possibles vers les plots : pop à l'arc ou slip au cercle.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [40, 39], "balle": true},
-          {"id": "2", "pos": [44, 47]},
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
           {"id": "3", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [46, 42]},
-          {"id": "D2", "pos": [47, 27]},
-          {"id": "D3", "pos": [76, 18]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [38, 34]},
+          {"id": "D3", "pos": [80, 17]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "2", "vers": [65, 51]},
-          {"type": "passe", "de": "1", "vers": [65, 51]}
+          {"type": "ecran", "de": "2", "vers": [44, 48]},
+          {"type": "coupe", "de": [44, 48], "vers": [68, 50]},
+          {"type": "coupe", "de": [44, 48], "vers": [50, 20]}
         ],
         "etiquettes": [
-          {"pos": [65, 56], "texte": "recule = pop"}
+          {"pos": [68, 55], "texte": "pop (2 pts)"},
+          {"pos": [50, 14], "texte": "slip (2 pts)"}
+        ]
+      }
+    },
+    {
+      "legende": "En défense annoncée, D2 prévient qu'il recule dans la raquette : 1 attaque en deux dribbles et sert 2 qui s'écarte en pop à l'arc.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 48]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [46, 26]},
+          {"id": "D3", "pos": [80, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [35, 40]},
+          {"type": "coupe", "de": "2", "vers": [68, 50]},
+          {"type": "passe", "de": [35, 40], "vers": [68, 50]}
+        ],
+        "etiquettes": [
+          {"pos": [46, 20], "texte": "D2 annonce recul"},
+          {"pos": [68, 55], "texte": "2 pop à l'arc"}
+        ]
+      }
+    },
+    {
+      "legende": "En défense libre sans annonce, D2 choisit de sortir haut : 2 lit son défenseur avant le contact, pivote et plonge en slip au cercle sur la passe de 1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 48]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [44, 42]},
+          {"id": "D3", "pos": [80, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [36, 42]},
+          {"type": "coupe", "de": "2", "vers": [50, 20]},
+          {"type": "passe", "de": [36, 42], "vers": [50, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 36], "texte": "D2 sort (libre)"},
+          {"pos": [50, 14], "texte": "lecture = slip"}
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan, le coach questionne les poseurs sur la position de D2 lue avant l'écran avant de faire tourner l'équipe en attente.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [36, 42]},
+          {"id": "2", "pos": [50, 20], "balle": true},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [44, 42]},
+          {"id": "D3", "pos": [80, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 32], "texte": "qu'as-tu vu ?"},
+          {"pos": [76, 48], "texte": "coach (1ères à 8 pts)"}
         ]
       }
     }
   ],
   "i03-e3": [
     {
-      "legende": "En 4c4, le poseur sprinte vers le porteur au sommet pendant que deux écarteurs gardent les coins pour éloigner les aides.",
+      "legende": "En 4c4, 1 porte la balle au sommet, 2 se place à trois mètres au coude gauche et les deux écarteurs 3 et 4 tiennent les coins face aux quatre défenseurs.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -102,45 +231,120 @@
         "defense": [
           {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [38, 34]},
-          {"id": "D3", "pos": [22, 18]},
-          {"id": "D4", "pos": [78, 18]}
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [82, 17]}
         ],
-        "fleches": [
-          {"type": "ecran", "de": "2", "vers": [44, 47]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [42, 42], "texte": "défense change"}
+          {"pos": [20, 23], "texte": "3 reste au coin"},
+          {"pos": [80, 23], "texte": "4 reste au coin"}
         ]
       }
     },
     {
-      "legende": "Dès que la défense annonce le changement, le poseur évite le contact, pivote et plonge en slip vers le cercle pour recevoir la passe du porteur.",
+      "legende": "En démonstration, 2 vend l'écran au sommet puis pivote avant le contact pour plonger vers le cercle et recevoir la passe lobée ou à terre de 1.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": [44, 46]},
+          {"id": "2", "pos": "coude_g"},
           {"id": "3", "pos": "coin_g"},
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 44]},
-          {"id": "D2", "pos": [43, 41]},
-          {"id": "D3", "pos": [24, 18]},
-          {"id": "D4", "pos": [76, 18]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [38, 34]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [82, 17]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "2", "vers": [50, 18]},
-          {"type": "passe", "de": "1", "vers": [50, 18]}
+          {"type": "ecran", "de": "2", "vers": [44, 48]},
+          {"type": "coupe", "de": [44, 48], "vers": [50, 20]},
+          {"type": "passe", "de": "1", "vers": [50, 20]}
         ],
         "etiquettes": [
-          {"pos": [50, 13], "texte": "slip au cercle"}
+          {"pos": [44, 40], "texte": "pivote avant contact"},
+          {"pos": [50, 14], "texte": "passe lobée / terre"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur changement annoncé, D2 crie « change » avant le contact et prend le porteur : 2 file aussitôt au cercle et reçoit la passe de 1 avant que D3 ou D4 ne ferment.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 48]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 46]},
+          {"id": "D2", "pos": [42, 42]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [82, 17]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "D2", "vers": [50, 50]},
+          {"type": "coupe", "de": "2", "vers": [50, 20]},
+          {"type": "passe", "de": "1", "vers": [50, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [42, 36], "texte": "D2 crie « change »"},
+          {"pos": [50, 14], "texte": "slip avant l'aide"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur changement tardif au contact, 2 lit D2 qui vient sur 1, pivote proprement et plonge au cercle pendant que 3 et 4 fixent leurs défenseurs dans les coins.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 48]},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [42, 44]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 42]},
+          {"type": "coupe", "de": "2", "vers": [50, 20]},
+          {"type": "passe", "de": [38, 42], "vers": [50, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [48, 39], "texte": "change au contact"},
+          {"pos": [22, 24], "texte": "aides retenues"}
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan, le coach demande aux poseurs quel indice visuel ou sonore a déclenché leur slip, avant d'inverser attaque et défense.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 42]},
+          {"id": "2", "pos": [50, 20], "balle": true},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [42, 44]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 32], "texte": "quel signe lu ?"},
+          {"pos": [50, 68], "texte": "bilan + inversion"}
         ]
       }
     }
   ],
   "i03-e4": [
     {
-      "legende": "En 4c4, le poseur arrive en haut pour l'écran sur le porteur tandis que l'aile gauche et le coin droit assurent l'espacement.",
+      "legende": "En 4c4, 1 démarre au sommet avec le ballon, 2 au coude droit, 3 sur l'aile gauche et 4 dans le coin droit face aux quatre défenseurs ; la relève observe derrière la ligne de fond.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -152,44 +356,119 @@
           {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [62, 34]},
           {"id": "D3", "pos": [27, 37]},
-          {"id": "D4", "pos": [78, 18]}
+          {"id": "D4", "pos": [80, 17]}
         ],
-        "fleches": [
-          {"type": "ecran", "de": "2", "vers": [56, 47]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [56, 52], "texte": "pop ou slip"}
+          {"pos": [30, 4], "texte": "attente note bonus"},
+          {"pos": [50, 68], "texte": "écran obligé (6 pts)"}
         ]
       }
     },
     {
-      "legende": "Le défenseur du poseur sortant haut, le porteur attaque en deux dribbles puis passe au poseur qui a plongé en slip vers le panier.",
+      "legende": "Au rappel des règles, le coach montre l'écran sur le porteur suivi soit d'un pop derrière l'arc ou au coude, soit d'un slip au cercle pour marquer le bonus.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [60, 38], "balle": true},
-          {"id": "2", "pos": [56, 45]},
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_d"},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [53, 44]},
-          {"id": "D2", "pos": [59, 43]},
-          {"id": "D3", "pos": [30, 35]},
-          {"id": "D4", "pos": [74, 20]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [62, 34]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 17]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "2", "vers": [51, 18]},
-          {"type": "passe", "de": "1", "vers": [51, 18]}
+          {"type": "ecran", "de": "2", "vers": [56, 48]},
+          {"type": "coupe", "de": [56, 48], "vers": [35, 51]},
+          {"type": "coupe", "de": [56, 48], "vers": [50, 20]}
         ],
         "etiquettes": [
-          {"pos": [59, 48], "texte": "sortie = slip"}
+          {"pos": [35, 56], "texte": "pop arc/coude +1"},
+          {"pos": [50, 14], "texte": "slip cercle +1"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, D2 recule devant l'écran : 1 attaque côté droit et sert 2 qui s'écarte en pop derrière l'arc pour un tir primé avec point bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [56, 48]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [54, 27]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [63, 41]},
+          {"type": "coupe", "de": "2", "vers": [35, 51]},
+          {"type": "passe", "de": [63, 41], "vers": [35, 51]}
+        ],
+        "etiquettes": [
+          {"pos": [54, 21], "texte": "D2 recule"},
+          {"pos": [35, 56], "texte": "pop = +1 bonus"}
+        ]
+      }
+    },
+    {
+      "legende": "Lors de l'ajustement, le coach fige le jeu pour rappeler au poseur de lire la sortie de D2 avant l'écran et au porteur d'attaquer avant de passer.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [63, 41]},
+          {"id": "2", "pos": [35, 51], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 39]},
+          {"id": "D2", "pos": [48, 32]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [78, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [48, 46], "texte": "lire avant l'écran"},
+          {"pos": [65, 50], "texte": "coach corrige"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 avec les corrections, D2 sort fort sur l'écran : 1 attaque sur deux dribbles et trouve 2 qui a plongé en slip vers le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [56, 48]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [56, 42]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [63, 41]},
+          {"type": "coupe", "de": "2", "vers": [50, 19]},
+          {"type": "passe", "de": [63, 41], "vers": [50, 19]}
+        ],
+        "etiquettes": [
+          {"pos": [56, 36], "texte": "D2 sort = slip"},
+          {"pos": [50, 13], "texte": "panier slip (2+1)"}
         ]
       }
     }
   ],
   "i03-e5": [
     {
-      "legende": "En 5c5, trois écarteurs occupent les deux coins et l'aile faible pendant que le poseur sprinte vers le porteur pour vendre l'écran.",
+      "legende": "En 5c5, 1 tient la balle au sommet et 5 est au coude droit tandis que trois écarteurs occupent l'aile gauche et les deux coins face aux cinq défenseurs.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -201,48 +480,130 @@
         "defense": [
           {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [27, 37]},
-          {"id": "D3", "pos": [20, 18]},
-          {"id": "D4", "pos": [80, 18]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [82, 17]},
           {"id": "D5", "pos": [62, 34]}
         ],
-        "fleches": [
-          {"type": "coupe", "de": "5", "vers": [57, 46]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [62, 41], "texte": "vendre l'écran"}
+          {"pos": [18, 49], "texte": "écarteurs > 4 m"},
+          {"pos": [50, 68], "texte": "varier les sorties"}
         ]
       }
     },
     {
-      "legende": "Sur un écran fantôme, le poseur feinte le contact et s'écarte sur l'aile droite ; le porteur fixe la raquette et ressort vers le tireur ouvert.",
+      "legende": "Lors du placement, le coach vérifie l'espacement à plus de quatre mètres et montre l'écran fantôme : 5 sprinte vendre l'écran puis s'écarte sur l'aile droite sans contact.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [45, 32], "balle": true},
+          {"id": "1", "pos": "sommet", "balle": true},
           {"id": "2", "pos": "aile_g"},
           {"id": "3", "pos": "coin_g"},
           {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": [58, 45]}
+          {"id": "5", "pos": "coude_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 38]},
-          {"id": "D2", "pos": [30, 35]},
-          {"id": "D3", "pos": [24, 18]},
-          {"id": "D4", "pos": [68, 22]},
-          {"id": "D5", "pos": [54, 28]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [27, 37]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [82, 17]},
+          {"id": "D5", "pos": [62, 34]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "5", "vers": [56, 47]},
+          {"type": "coupe", "de": [56, 47], "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [56, 53], "texte": "feinte sans contact"},
+          {"pos": [81, 49], "texte": "écran fantôme"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 5 déclenche un écran fantôme vers l'aile droite pendant que 1 fixe deux défenseurs en pénétration et ressort pour le tir à trois points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [56, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [27, 37]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [80, 17]},
+          {"id": "D5", "pos": [54, 42]}
         ],
         "fleches": [
           {"type": "coupe", "de": "5", "vers": "aile_d"},
-          {"type": "passe", "de": "1", "vers": "aile_d"}
+          {"type": "dribble", "de": "1", "vers": [44, 30]},
+          {"type": "passe", "de": [44, 30], "vers": "aile_d"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "écran fantôme"}
+          {"pos": [44, 24], "texte": "1 fixe 2 défenseurs"},
+          {"pos": [81, 49], "texte": "fantôme = 3 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "En correction sur le terrain, le coach montre que si l'aide de D4 ferme l'écran fantôme sur l'aile droite, 5 doit aussitôt ressortir vers 4 libre dans le coin.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 30]},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "aile_d", "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 36]},
+          {"id": "D2", "pos": [30, 35]},
+          {"id": "D3", "pos": [22, 18]},
+          {"id": "D4", "pos": [70, 22]},
+          {"id": "D5", "pos": [53, 28]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "5", "vers": "4"}
+        ],
+        "etiquettes": [
+          {"pos": [70, 28], "texte": "aide de D4 lue"},
+          {"pos": [86, 22], "texte": "ressortir au coin"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, l'équipe varie sa sortie après le fantôme : D5 sortant haut, 5 plonge en slip au cercle pour recevoir la passe de 1 et prendre le bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [56, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [29, 36]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [78, 18]},
+          {"id": "D5", "pos": [55, 42]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [62, 38]},
+          {"type": "coupe", "de": "5", "vers": [50, 19]},
+          {"type": "passe", "de": [62, 38], "vers": [50, 19]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 13], "texte": "slip (+1 bonus varié)"},
+          {"pos": [28, 49], "texte": "sortie différente"}
         ]
       }
     }
   ],
   "i03-e6": [
     {
-      "legende": "En match 5c5 à thème, l'attaque installe ses trois écarteurs et déclenche l'écran en haut de raquette pour obliger la défense à choisir.",
+      "legende": "En match 5c5 à thème, les cinq attaquants font face aux cinq défenseurs tandis que les observateurs relèvent pops, slips et fautes d'écran sur la feuille de score.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -254,41 +615,122 @@
         "defense": [
           {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [73, 37]},
-          {"id": "D3", "pos": [20, 18]},
-          {"id": "D4", "pos": [80, 18]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [82, 17]},
           {"id": "D5", "pos": [38, 34]}
         ],
-        "fleches": [
-          {"type": "ecran", "de": "5", "vers": [44, 47]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [44, 52], "texte": "lire le grand"}
+          {"pos": [16, 46], "texte": "obs. + feuille score"},
+          {"pos": [86, 46], "texte": "coach (arbitrage)"}
         ]
       }
     },
     {
-      "legende": "Le défenseur du poseur reculant, le porteur attaque la défense puis sert le poseur qui s'écarte en pop à trois points pour les points bonus.",
+      "legende": "Au rappel du barème, le coach précise les points : panier normal à 1 point, pop à 2 ou 3 points, slip ou écran fantôme à 3 points et +1 pour le choix correct.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [38, 35], "balle": true},
+          {"id": "1", "pos": "sommet", "balle": true},
           {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "coin_g"},
           {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": [44, 47]}
+          {"id": "5", "pos": "coude_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [44, 40]},
-          {"id": "D2", "pos": [70, 35]},
-          {"id": "D3", "pos": [25, 18]},
-          {"id": "D4", "pos": [76, 18]},
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [82, 17]},
+          {"id": "D5", "pos": [38, 34]}
+        ],
+        "fleches": [
+          {"type": "ecran", "de": "5", "vers": [44, 48]},
+          {"type": "coupe", "de": [44, 48], "vers": [66, 51]},
+          {"type": "coupe", "de": [44, 48], "vers": [50, 19]}
+        ],
+        "etiquettes": [
+          {"pos": [68, 56], "texte": "pop 2/3 (+1 bonus)"},
+          {"pos": [50, 13], "texte": "slip / fantôme 3 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, D5 reste en retrait : 1 fixe deux défenseurs et sert 5 qui s'écarte en pop derrière l'arc pour marquer à trois points avec le bonus de lecture.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [44, 48]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 44]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
           {"id": "D5", "pos": [46, 26]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "5", "vers": [60, 52]},
-          {"type": "passe", "de": "1", "vers": [60, 52]}
+          {"type": "dribble", "de": "1", "vers": [38, 35]},
+          {"type": "coupe", "de": "5", "vers": [64, 51]},
+          {"type": "passe", "de": [38, 35], "vers": [64, 51]}
         ],
         "etiquettes": [
-          {"pos": [60, 57], "texte": "pop bonus"}
+          {"pos": [46, 20], "texte": "D5 recule"},
+          {"pos": [64, 57], "texte": "pop à 3 pts (+1)"}
+        ]
+      }
+    },
+    {
+      "legende": "À la pause, les observateurs partagent le relevé de la feuille et le coach donne un seul message clé à chaque équipe pour la seconde manche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 35]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [64, 51], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [43, 36]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [76, 18]},
+          {"id": "D5", "pos": [52, 32]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [16, 46], "texte": "bilan feuille score"},
+          {"pos": [50, 68], "texte": "1 message / équipe"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, l'attaque applique la consigne : 5 vend l'écran à pleine vitesse puis file en slip au cercle devant D5 sorti haut pour un panier à trois points avec bonus.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [44, 48]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [43, 42]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 34]},
+          {"type": "coupe", "de": "5", "vers": [50, 19]},
+          {"type": "passe", "de": [38, 34], "vers": [50, 19]}
+        ],
+        "etiquettes": [
+          {"pos": [43, 36], "texte": "D5 sort haut"},
+          {"pos": [50, 13], "texte": "slip = 3 pts (+1)"}
         ]
       }
     }
