@@ -1,7 +1,25 @@
 {
   "i01-e1": [
     {
-      "legende": "Dans l'atelier, le porteur est en haut avec le ballon entre le plot de départ et le défenseur passif, tandis que le poseur monte à hauteur du lancer franc.",
+      "legende": "Dans l'atelier, le porteur 1 attend au plot de départ en haut avec le ballon, le poseur 2 se place au coude gauche et le défenseur passif D1 reste debout au plot devant lui.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 64], "texte": "plot départ (4 atel.)"},
+          {"pos": [38, 19], "texte": "plot arrivée (3 m)"},
+          {"pos": [61, 47], "texte": "D1 passif au plot"}
+        ]
+      }
+    },
+    {
+      "legende": "À l'échauffement, 2 marche pour s'arrêter en appuis larges à côté de D1, puis 1 passe lentement au ras de l'écran sans ballon.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -11,17 +29,17 @@
           {"id": "D1", "pos": [50, 47]}
         ],
         "fleches": [
-          {"type": "ecran", "de": "2", "vers": [44, 47]}
+          {"type": "ecran", "de": "2", "vers": [44, 47]},
+          {"type": "coupe", "de": "1", "vers": [40, 36], "via": [[41, 47]]}
         ],
         "etiquettes": [
-          {"pos": [50, 62], "texte": "plot départ"},
-          {"pos": [54, 42], "texte": "défenseur passif"},
-          {"pos": [36, 18], "texte": "plot arrivée"}
+          {"pos": [44, 54], "texte": "appuis larges, arrêt"},
+          {"pos": [38, 19], "texte": "plot arrivée (3 m)"}
         ]
       }
     },
     {
-      "legende": "Le porteur fixe d'un pas opposé, attend l'arrêt complet du poseur, passe épaule contre hanche et accélère vers le panier pour finir en lay-up.",
+      "legende": "À vitesse lente avec ballon, 1 fixe d'un pas opposé, attend l'arrêt de 2, passe épaule contre hanche et finit en lay-up.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -31,18 +49,80 @@
           {"id": "D1", "pos": [50, 47]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [38, 17], "via": [43, 44]}
+          {"type": "dribble", "de": "1", "vers": [40, 19], "via": [[53, 52], [41, 46]]},
+          {"type": "tir", "de": [40, 19], "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": [41, 51], "texte": "épaule contre hanche"},
-          {"pos": [36, 12], "texte": "plot arrivée"}
+          {"pos": [59, 54], "texte": "pas opposé + arrêt"},
+          {"pos": [29, 44], "texte": "épaule contre hanche"}
+        ]
+      }
+    },
+    {
+      "legende": "À vitesse réelle, 1 enchaîne avec un dribble de lecture tête levée puis accélère vers le plot d'arrivée devant D1 qui reste passif.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 19], "via": [[42, 46]]},
+          {"type": "coupe", "de": "2", "vers": [50, 24]}
+        ],
+        "etiquettes": [
+          {"pos": [30, 47], "texte": "dribble de lecture"},
+          {"pos": [63, 47], "texte": "D1 n'intervient pas"}
+        ]
+      }
+    },
+    {
+      "legende": "Après cinq passages, les rôles tournent (porteur, poseur, défenseur) pour deux séries par rôle tandis que le coach valide les trois critères au bord.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 19], "balle": true},
+          {"id": "2", "pos": [50, 24]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "coude_g"},
+          {"type": "coupe", "de": "2", "vers": [50, 47]},
+          {"type": "coupe", "de": "D1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [90, 45], "texte": "coach valide critères"},
+          {"pos": [50, 64], "texte": "rotation des 3 rôles"}
         ]
       }
     }
   ],
   "i01-e2": [
     {
-      "legende": "En 3c3, le porteur est au sommet, le poseur arrive pour poser l'écran et l'écarteur reste dans le coin au-delà du plot.",
+      "legende": "En 3c3, le porteur 1 est au sommet, le poseur 2 au coude gauche et l'écarteur 3 dans le coin droit au-delà du plot face aux trois défenseurs en chasubles ; la file attend derrière la ligne de fond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [38, 34]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [82, 26], "texte": "plot (> 4 m)"},
+          {"pos": [26, 5], "texte": "file ligne de fond"}
+        ]
+      }
+    },
+    {
+      "legende": "En démonstration, 2 pose l'écran en haut pour montrer les deux réponses : D1 qui passe dessous laisse le tir, D1 qui passe dessus ouvre l'angle d'attaque.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -55,15 +135,17 @@
           {"id": "D3", "pos": [78, 18]}
         ],
         "fleches": [
-          {"type": "ecran", "de": "2", "vers": [44, 47]}
+          {"type": "ecran", "de": "2", "vers": [44, 47]},
+          {"type": "coupe", "de": "D1", "vers": [44, 40]}
         ],
         "etiquettes": [
-          {"pos": [82, 26], "texte": "plot écarteur"}
+          {"pos": [61, 47], "texte": "over ou under ?"},
+          {"pos": [82, 26], "texte": "plot (> 4 m)"}
         ]
       }
     },
     {
-      "legende": "Le défenseur du porteur passe dessus : le porteur lit la défense, prend l'angle vers le cercle en dribble tandis que l'écarteur reste loin du ballon.",
+      "legende": "En défense annoncée, D1 crie « under » et passe sous l'écran de 2 : 1 sanctionne aussitôt par un tir en suspension derrière l'écran.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -71,71 +153,214 @@
           {"id": "3", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 50]},
-          {"id": "D2", "pos": [40, 38]},
+          {"id": "D1", "pos": [46, 39]},
+          {"id": "D2", "pos": [40, 34]},
           {"id": "D3", "pos": [78, 18]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [41, 18], "via": [43, 43]}
+          {"type": "dribble", "de": "1", "vers": [43, 52]},
+          {"type": "tir", "de": [43, 52], "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": [55, 53], "texte": "dessus = attaque"},
-          {"pos": [82, 26], "texte": "plot écarteur"}
+          {"pos": [59, 43], "texte": "under = tir direct"},
+          {"pos": [82, 26], "texte": "plot (> 4 m)"}
+        ]
+      }
+    },
+    {
+      "legende": "En défense libre, D1 choisit de passer dessus sans prévenir : 1 lit son passage au-dessus de l'écran et attaque aussitôt le cercle pendant que 3 reste derrière le plot.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [43, 52], "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [49, 49]},
+          {"id": "D2", "pos": [40, 34]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "D1", "vers": [44, 52]},
+          {"type": "dribble", "de": "1", "vers": [38, 19], "via": [[38, 45]]}
+        ],
+        "etiquettes": [
+          {"pos": [57, 56], "texte": "dessus = attaque"},
+          {"pos": [82, 26], "texte": "3 au-delà du plot"}
+        ]
+      }
+    },
+    {
+      "legende": "Pour le bilan, le coach rassemble les trois attaquants et les trois défenseurs pour identifier les indices qui ont guidé leur lecture entre défense annoncée et défense libre.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [38, 19], "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [44, 52]},
+          {"id": "D2", "pos": [40, 34]},
+          {"id": "D3", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": [46, 38]},
+          {"type": "coupe", "de": "3", "vers": [58, 38]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 29], "texte": "bilan lecture"},
+          {"pos": [90, 45], "texte": "coach"}
         ]
       }
     }
   ],
   "i01-e3": [
     {
-      "legende": "En 4c4, le porteur en haut utilise l'écran du poseur à hauteur du lancer franc pendant que les deux écarteurs occupent les coins.",
+      "legende": "En 4c4, le porteur 1 est au sommet, le poseur 2 à hauteur du lancer franc et les deux écarteurs 3 et 4 dans les coins, face à D1 sur le ballon et D2 à D4 dans les couloirs.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": [44, 42]},
+          {"id": "2", "pos": [44, 39]},
           {"id": "3", "pos": "coin_d"},
           {"id": "4", "pos": "coin_g"}
         ],
         "defense": [
           {"id": "D1", "pos": [50, 47]},
-          {"id": "D2", "pos": [44, 34]},
-          {"id": "D3", "pos": [75, 20]},
-          {"id": "D4", "pos": [25, 20]}
+          {"id": "D2", "pos": [44, 31]},
+          {"id": "D3", "pos": [74, 22]},
+          {"id": "D4", "pos": [26, 22]}
         ],
-        "fleches": [
-          {"type": "dribble", "de": "1", "vers": [46, 26], "via": [42, 40]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [40, 46], "texte": "écran porteur"}
+          {"pos": [90, 45], "texte": "coach désigne l'aide"}
         ]
       }
     },
     {
-      "legende": "Le défenseur du coin droit vient aider dans la raquette : le porteur voit l'aide et ressort immédiatement vers l'écarteur libre prêt à tirer.",
+      "legende": "À l'installation, 2 monte poser l'écran au porteur tandis que le coach montre comment D3 quitte le coin droit pour venir aider dans la raquette.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [46, 26], "balle": true},
-          {"id": "2", "pos": [42, 37]},
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 39]},
           {"id": "3", "pos": "coin_d"},
           {"id": "4", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 34]},
-          {"id": "D2", "pos": [46, 30]},
-          {"id": "D3", "pos": [58, 22]},
-          {"id": "D4", "pos": [27, 20]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [44, 31]},
+          {"id": "D3", "pos": [74, 22]},
+          {"id": "D4", "pos": [26, 22]}
         ],
         "fleches": [
-          {"type": "passe", "de": "1", "vers": "3"}
+          {"type": "ecran", "de": "2", "vers": [44, 47]},
+          {"type": "coupe", "de": "D3", "vers": [58, 22]}
         ],
         "etiquettes": [
-          {"pos": [61, 17], "texte": "aide désignée"}
+          {"pos": [61, 16], "texte": "rôle aide désignée"},
+          {"pos": [84, 21], "texte": "appuis prêts"}
+        ]
+      }
+    },
+    {
+      "legende": "En actions guidées, l'aide D3 est désignée avant le départ : 1 franchit l'écran de 2, fixe la raquette puis ressort sans attendre vers 3 grand ouvert dans le coin droit.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 48]},
+          {"id": "D2", "pos": [44, 31]},
+          {"id": "D3", "pos": [58, 22]},
+          {"id": "D4", "pos": [26, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [46, 26], "via": [[41, 45]]},
+          {"type": "passe", "de": [46, 26], "vers": "3"}
+        ],
+        "etiquettes": [
+          {"pos": [60, 16], "texte": "aide -> ressortie"},
+          {"pos": [84, 21], "texte": "appuis fléchis"}
+        ]
+      }
+    },
+    {
+      "legende": "En actions libres, la défense choisit d'aider ou non : face à l'aide de D3 dans la raquette, 3 reçoit prêt à tirer et prend le tir ouvert en moins de deux secondes (sinon 1 finit seul).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [46, 26]},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d", "balle": true},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [45, 29]},
+          {"id": "D3", "pos": [58, 22]},
+          {"id": "D4", "pos": [27, 22]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [80, 22], "texte": "tir ou passe < 2 s"},
+          {"pos": [30, 30], "texte": "sans aide = 1 finit"}
+        ]
+      }
+    },
+    {
+      "legende": "Au retour collectif, les joueurs se regroupent autour du coach pour nommer l'indice visuel qui a trahi le départ de D3 vers la raquette.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [46, 26]},
+          {"id": "2", "pos": [44, 47]},
+          {"id": "3", "pos": "coin_d", "balle": true},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [45, 29]},
+          {"id": "D3", "pos": [58, 22]},
+          {"id": "D4", "pos": [27, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": [62, 32]},
+          {"type": "coupe", "de": "4", "vers": [34, 32]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 18], "texte": "quel indice d'aide ?"},
+          {"pos": [90, 45], "texte": "coach"}
         ]
       }
     }
   ],
   "i01-e4": [
     {
-      "legende": "En 4c4, le poseur vient poser un écran valide sur le porteur en haut pendant que les deux autres attaquants s'écartent sur une aile et le coin opposé.",
+      "legende": "En 4c4, 1 est au sommet, 2 au coude gauche, 3 sur l'aile droite et 4 dans le coin gauche face aux quatre défenseurs ; les joueurs en attente et l'arbitre-joueur se placent derrière la ligne de fond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "coude_g"},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [38, 34]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [26, 5], "texte": "attente + arbitre"},
+          {"pos": [73, 45], "texte": "espacement écarteurs"}
+        ]
+      }
+    },
+    {
+      "legende": "Au rappel des règles, l'attaque doit poser un écran valide avant tout tir : 2 s'arrête immobile au sommet pour libérer 1 pendant que 3 et 4 étirent la défense.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -153,12 +378,13 @@
           {"type": "ecran", "de": "2", "vers": [44, 47]}
         ],
         "etiquettes": [
-          {"pos": [44, 52], "texte": "écran obligatoire"}
+          {"pos": [44, 54], "texte": "écran valide = 2 pts"},
+          {"pos": [73, 5], "texte": "arbitre compte écran"}
         ]
       }
     },
     {
-      "legende": "Le porteur franchit l'écran en attaquant vers la raquette selon le choix de la défense, tandis que les partenaires gardent l'espacement.",
+      "legende": "En première manche (premier à 6 pts), D1 passe au-dessus de l'écran de 2 : 1 serre l'écran et attaque vers la raquette tandis que 2 roule vers le cercle.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -167,24 +393,100 @@
           {"id": "4", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 49]},
-          {"id": "D2", "pos": [42, 37]},
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [40, 36]},
           {"id": "D3", "pos": [73, 37]},
           {"id": "D4", "pos": [22, 18]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [42, 24], "via": [42, 43]},
+          {"type": "coupe", "de": "D1", "vers": [48, 52]},
+          {"type": "dribble", "de": "1", "vers": [42, 24], "via": [[41, 45]]},
           {"type": "coupe", "de": "2", "vers": [50, 22]}
         ],
         "etiquettes": [
-          {"pos": [73, 44], "texte": "espacement"}
+          {"pos": [59, 55], "texte": "dessus -> attaque"},
+          {"pos": [73, 45], "texte": "espacement"}
+        ]
+      }
+    },
+    {
+      "legende": "Lors de l'ajustement, le coach fige la situation et rassemble le groupe pour corriger le rythme de sortie de l'écran et l'espacement des deux écarteurs.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [42, 24], "balle": true},
+          {"id": "2", "pos": [50, 22]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 52]},
+          {"id": "D2", "pos": [46, 28]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [90, 45], "texte": "coach corrige rythme"},
+          {"pos": [62, 34], "texte": "garder l'espacement"}
+        ]
+      }
+    },
+    {
+      "legende": "En deuxième manche (premier à 6 pts), l'espacement corrigé paie : D3 étant attiré dans la raquette, 1 ressort vers 3 ouvert sur l'aile droite pour le tir bonifié.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [42, 24], "balle": true},
+          {"id": "2", "pos": [50, 22]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 52]},
+          {"id": "D2", "pos": [46, 28]},
+          {"id": "D3", "pos": [73, 37]},
+          {"id": "D4", "pos": [22, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "D3", "vers": [58, 26]},
+          {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "tir", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [82, 49], "texte": "lecture + bonus (+1)"},
+          {"pos": [26, 5], "texte": "arbitre valide écran"}
         ]
       }
     }
   ],
   "i01-e5": [
     {
-      "legende": "En 5c5, trois écarteurs se placent au-delà des plots sur les ailes et dans le coin pendant que le poseur monte poser l'écran au porteur.",
+      "legende": "En 5c5, 1 démarre au sommet, 5 au coude gauche et trois écarteurs sur les ailes et dans le coin droit au-delà des quatre plots à 4 mètres face aux cinq défenseurs ; le joueur arbitre observe derrière la ligne de fond.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [38, 34]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [76, 44], "texte": "plot 4 m"},
+          {"pos": [24, 44], "texte": "plot 4 m"},
+          {"pos": [82, 25], "texte": "plots coins"},
+          {"pos": [30, 5], "texte": "arbitre espacement"}
+        ]
+      }
+    },
+    {
+      "legende": "Au placement, 5 monte se fixer à l'écran pendant que le coach vérifie que 2, 3 et 4 restent bien au-delà des plots sur les ailes et le coin.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -204,42 +506,117 @@
           {"type": "ecran", "de": "5", "vers": [44, 47]}
         ],
         "etiquettes": [
-          {"pos": [76, 44], "texte": "plot 4 m"},
-          {"pos": [24, 44], "texte": "plot 4 m"},
-          {"pos": [82, 25], "texte": "plot 4 m"}
+          {"pos": [50, 64], "texte": "vérifier distances"},
+          {"pos": [76, 44], "texte": "3 au-delà des plots"}
         ]
       }
     },
     {
-      "legende": "Le porteur attaque après l'écran, le poseur roule vers le cercle main cible levée, puis le porteur ressort vers le coin sur l'aide défensive.",
+      "legende": "En manche 1 (jeu à 8 pts), 1 annonce « dessus ! », attaque l'espace en dribble et 5 roule vers le cercle main cible levée, avec trois partenaires écartés.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [44, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 49]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [40, 36]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [44, 28], "via": [[41, 45]]},
+          {"type": "coupe", "de": "5", "vers": [52, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [59, 55], "texte": "annonce dessus"},
+          {"pos": [76, 44], "texte": "3 écartés = 2 pts"}
+        ]
+      }
+    },
+    {
+      "legende": "À la correction collective, le coach fige l'action face à l'aide de D4 venue du coin droit et montre la fenêtre de ressortie vers 4 ouvert derrière l'arc.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [44, 28], "balle": true},
           {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": [45, 43]}
+          {"id": "5", "pos": [52, 20]}
         ],
         "defense": [
           {"id": "D1", "pos": [52, 36]},
           {"id": "D2", "pos": [71, 35]},
           {"id": "D3", "pos": [31, 33]},
-          {"id": "D4", "pos": [60, 22]},
-          {"id": "D5", "pos": [48, 25]}
+          {"id": "D4", "pos": [62, 22]},
+          {"id": "D5", "pos": [48, 24]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [64, 15], "texte": "D4 aide -> voir 4"},
+          {"pos": [90, 45], "texte": "coach analyse action"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, 1 applique la correction et ressort immédiatement vers 4 ouvert dans le coin droit, qui déclenche le tir à 3 points bonifié.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [44, 28], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [52, 20]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 36]},
+          {"id": "D2", "pos": [71, 35]},
+          {"id": "D3", "pos": [31, 33]},
+          {"id": "D4", "pos": [62, 22]},
+          {"id": "D5", "pos": [48, 24]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "5", "vers": [52, 17]},
-          {"type": "passe", "de": "1", "vers": "4"}
+          {"type": "passe", "de": "1", "vers": "4"},
+          {"type": "tir", "de": "4", "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": [60, 16], "texte": "ressortie 3 pts"}
+          {"pos": [80, 21], "texte": "ressortie 3 pts !"},
+          {"pos": [30, 5], "texte": "arbitre espacement"}
         ]
       }
     }
   ],
   "i01-e6": [
     {
-      "legende": "En match 5c5 à thème, l'attaque s'espace sur les ailes et les coins pour jouer un pick and roll propre en haut de raquette.",
+      "legende": "En match 5c5 à thème, l'attaque se place en 1 sommet, 2 et 4 aux ailes et coins, 3 au coin gauche et 5 au coude droit face aux cinq défenseurs ; arbitres et observateurs sont au bord avec la feuille de score.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coude_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [27, 37]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [62, 34]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [90, 45], "texte": "observ. + score"},
+          {"pos": [10, 45], "texte": "arbitres + coach"}
+        ]
+      }
+    },
+    {
+      "legende": "Au rappel des règles, le coach précise le barème : écran immobile (2 pts), bonne lecture (3 pts) et ressortie (+1 pt), pendant que 5 montre l'écran au sommet.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -259,19 +636,71 @@
           {"type": "ecran", "de": "5", "vers": [56, 47]}
         ],
         "etiquettes": [
-          {"pos": [56, 52], "texte": "écran = bonus"}
+          {"pos": [56, 54], "texte": "écran + lecture = 3p"},
+          {"pos": [90, 45], "texte": "feuille de score"}
         ]
       }
     },
     {
-      "legende": "Le porteur lit la défense sur l'écran, fixe la raquette en dribble puis ressort vers le tireur ouvert dans le coin pour maximiser les points.",
+      "legende": "En manche 1, 1 attaque l'écran de 5 et fixe la raquette pendant que 5 roule vers le cercle ; le coach observe sans interrompre le jeu.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [56, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 49]},
+          {"id": "D2", "pos": [27, 37]},
+          {"id": "D3", "pos": [20, 18]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [58, 34]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [56, 28], "via": [[59, 45]]},
+          {"type": "coupe", "de": "5", "vers": [48, 20]}
+        ],
+        "etiquettes": [
+          {"pos": [10, 45], "texte": "coach observe"},
+          {"pos": [76, 44], "texte": "espacement > 4 m"}
+        ]
+      }
+    },
+    {
+      "legende": "À la pause, le coach s'appuie sur la feuille des observateurs pour donner un seul message clé : garder les deux coins écartés et ressortir dès que l'aide ferme.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [56, 28], "balle": true},
           {"id": "2", "pos": "aile_g"},
           {"id": "3", "pos": "coin_g"},
           {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": [54, 42]}
+          {"id": "5", "pos": [48, 20]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 36]},
+          {"id": "D2", "pos": [30, 34]},
+          {"id": "D3", "pos": [24, 18]},
+          {"id": "D4", "pos": [65, 22]},
+          {"id": "D5", "pos": [52, 24]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [90, 45], "texte": "1 message / équipe"},
+          {"pos": [67, 15], "texte": "aide -> ressortir !"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, l'attaque applique la consigne : 1 ressort vers 4 libre dans le coin droit, qui prend le tir ouvert pour cumuler les points du barème.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [56, 28], "balle": true},
+          {"id": "2", "pos": "aile_g"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": [48, 20]}
         ],
         "defense": [
           {"id": "D1", "pos": [48, 36]},
@@ -281,11 +710,12 @@
           {"id": "D5", "pos": [52, 24]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "5", "vers": [48, 17]},
-          {"type": "passe", "de": "1", "vers": "4"}
+          {"type": "passe", "de": "1", "vers": "4"},
+          {"type": "tir", "de": "4", "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": [65, 16], "texte": "passe bonus"}
+          {"pos": [80, 22], "texte": "ressortie +1 bonus"},
+          {"pos": [90, 45], "texte": "observ. + score"}
         ]
       }
     }
