@@ -1,30 +1,66 @@
 {
   "d26-e1": [
     {
-      "legende": "Scénario rapide (« -4, 30 secondes ») : les deux ailiers sprintent dans les couloirs et l'intérieur plonge au cercle pendant que le meneur pousse la passe vers l'avant pour finir en moins de 7 secondes.",
+      "legende": "Cinq joueurs sans défenseur se placent en bas de terrain (meneur 1 avec ballon, deux ailiers 2 et 3, deux intérieurs 4 et 5) devant le coach sur la touche qui annonce le scénario, pendant que la vague suivante attend.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 74], "balle": true },
-          { "id": "2", "pos": [22, 68] },
-          { "id": "3", "pos": [78, 68] },
-          { "id": "4", "pos": [38, 62] },
-          { "id": "5", "pos": [62, 62] }
+          { "id": "1", "pos": [50, 72], "balle": true },
+          { "id": "2", "pos": [20, 68] },
+          { "id": "3", "pos": [80, 68] },
+          { "id": "4", "pos": [36, 62] },
+          { "id": "5", "pos": [64, 62] }
         ],
         "defense": [],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": "sommet" },
-          { "type": "coupe", "de": "2", "vers": "coin_g" },
-          { "type": "coupe", "de": "3", "vers": "coin_d" },
-          { "type": "coupe", "de": "5", "vers": [54, 18] },
-          { "type": "passe", "de": "1", "vers": [54, 18] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 82], "texte": "tempo rapide <7s" }
+          { "pos": "touche_g", "texte": "coach : annonce score" },
+          { "pos": [50, 86], "texte": "vague suivante (5)" }
         ]
       }
     },
     {
-      "legende": "Scénario conservation (« +6, 40 secondes ») : les cinq joueurs s'écartent derrière l'arc, refusent les tirs rapides et enchaînent des passes courtes et sûres avant d'attaquer près du cercle après 16 secondes.",
+      "legende": "Le coach explique aux cinq joueurs en place la différence entre une attaque rapide conclue en 6 secondes et une possession contrôlée qui cherche un panier sûr après 16 secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 72], "balle": true },
+          { "id": "2", "pos": [20, 68] },
+          { "id": "3", "pos": [80, 68] },
+          { "id": "4", "pos": [36, 62] },
+          { "id": "5", "pos": [64, 62] }
+        ],
+        "defense": [],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "coach : 6 s vs >16 s" },
+          { "pos": [50, 44], "texte": "rapide 6s / sûr >16s" },
+          { "pos": [50, 86], "texte": "vague suivante (5)" }
+        ]
+      }
+    },
+    {
+      "legende": "Au signal rapide (-4, 30 secondes), les ailiers 2 et 3 sprintent dans les couloirs vers les coins pendant que le meneur 1 pousse la balle en dribble vers le cercle pour marquer en moins de 7 secondes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 72], "balle": true },
+          { "id": "2", "pos": [20, 68] },
+          { "id": "3", "pos": [80, 68] },
+          { "id": "4", "pos": [36, 62] },
+          { "id": "5", "pos": [64, 62] }
+        ],
+        "defense": [],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": "coin_g" },
+          { "type": "coupe", "de": "3", "vers": "coin_d" },
+          { "type": "dribble", "de": "1", "vers": [50, 20] }
+        ],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "coach : -4, 30 s" },
+          { "pos": [65, 34], "texte": "double pas < 7 s" }
+        ]
+      }
+    },
+    {
+      "legende": "En vague de conservation (+6, 40 secondes), les cinq joueurs s'écartent derrière l'arc, enchaînent au moins six passes propres sans dribble inutile (1 passe à 2) et 5 coupe près du cercle pour finir après 16 secondes.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -36,18 +72,19 @@
         "defense": [],
         "fleches": [
           { "type": "passe", "de": "1", "vers": "2" },
-          { "type": "passe", "de": "2", "vers": "4" },
           { "type": "coupe", "de": "5", "vers": [56, 18] }
         ],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "conservation >16s" }
+          { "pos": "touche_g", "texte": "coach : +6, 40 s" },
+          { "pos": [50, 68], "texte": "6+ passes, tir >16 s" },
+          { "pos": [46, 26], "texte": "panier sûr au cercle" }
         ]
       }
     }
   ],
   "d26-e2": [
     {
-      "legende": "En 3 contre 3 à +5 à 45 secondes du buzzer, les défenseurs contestent les lignes de passe : les deux extérieurs effectuent des coupes en V vers des cibles sûres pendant que le porteur protège le ballon.",
+      "legende": "En 3c3 sur demi-terrain, trois attaquants (sommet, aile droite, aile gauche) font face à trois défenseurs pendant que l'assistant compte les 24 secondes sur la touche et que les trios suivants attendent derrière le fond.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -55,207 +92,451 @@
           { "id": "3", "pos": "aile_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 48] },
-          { "id": "D2", "pos": [72, 38] },
-          { "id": "D3", "pos": [28, 38] }
+          { "id": "D1", "pos": [50, 46] },
+          { "id": "D2", "pos": [73, 38] },
+          { "id": "D3", "pos": [27, 38] }
         ],
-        "fleches": [
-          { "type": "coupe", "de": "2", "vers": [72, 46], "via": [[76, 30]] },
-          { "type": "coupe", "de": "3", "vers": [28, 46], "via": [[24, 30]] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "+5 coupes V" }
+          { "pos": "touche_d", "texte": "assistant : 24 à 0 s" },
+          { "pos": "fond_g", "texte": "trios en attente" },
+          { "pos": [50, 68], "texte": "3c3 à +5 (45 s)" }
         ]
       }
     },
     {
-      "legende": "Les attaquants enchaînent passes courtes et renversements sans tir précipité afin de dépasser les 18 secondes et de conclure près du cercle en fin d'horloge.",
+      "legende": "Mise en place du scénario +5 : au lieu de prendre un tir à trois points rapide, 1 fait circuler la balle vers 2 sur l'aile droite pour faire courir la défense.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": "sommet" },
-          { "id": "2", "pos": [72, 46], "balle": true },
-          { "id": "3", "pos": [28, 46] }
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [52, 45] },
-          { "id": "D2", "pos": [68, 42] },
-          { "id": "D3", "pos": [32, 42] }
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [31, 35] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 68], "texte": "zéro tir à 3 pts tôt" },
+          { "pos": "touche_d", "texte": "garder la balle" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 2 ressort la balle vers 1 au sommet pour dépasser les 18 secondes au chrono, avant que 3 ne coupe vers le cercle pour obtenir un tir sûr près du panier.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 43] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [33, 33] }
         ],
         "fleches": [
           { "type": "passe", "de": "2", "vers": "1" },
-          { "type": "passe", "de": "1", "vers": "3" }
+          { "type": "coupe", "de": "3", "vers": [40, 20] }
         ],
         "etiquettes": [
-          { "pos": [50, 59], "texte": "tenir >18s" }
+          { "pos": "touche_d", "texte": "horloge >= 18 s" },
+          { "pos": [62, 13], "texte": "tir sûr près cercle" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, D1 attaque le porteur 1 et D2, D3 nient la première passe : les deux ailiers 2 et 3 effectuent des coupes en V pour recevoir une passe sûre et renverser la balle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 50] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [25, 38] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [74, 48], "via": [[75, 29]] },
+          { "type": "coupe", "de": "3", "vers": [26, 48], "via": [[25, 29]] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 68], "texte": "coupes en V + renv." },
+          { "pos": "touche_d", "texte": "pression sur balle" }
         ]
       }
     }
   ],
   "d26-e3": [
     {
-      "legende": "Scénario -2 (12 secondes) après temps-mort FIBA : remise en jeu en zone avant au plot de touche droite. Le meneur reçoit et attaque immédiatement l'intervalle vers le cercle pour égaliser ou obtenir des lancers.",
+      "legende": "En 5c5 sur demi-terrain, le remiseur 3 tient le ballon au plot sur la ligne de touche droite à hauteur des lancers francs prolongés, face aux quatre partenaires et cinq défenseurs placés.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": "aile_g" },
-          { "id": "3", "pos": [94, 34], "balle": true },
+          { "id": "3", "pos": [99, 39], "balle": true },
           { "id": "4", "pos": "coin_g" },
           { "id": "5", "pos": "bloc_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [54, 46] },
+          { "id": "D1", "pos": [53, 47] },
           { "id": "D2", "pos": [28, 37] },
-          { "id": "D3", "pos": [84, 34] },
-          { "id": "D4", "pos": [24, 16] },
-          { "id": "D5", "pos": [57, 20] }
+          { "id": "D3", "pos": [88, 37] },
+          { "id": "D4", "pos": [18, 16] },
+          { "id": "D5", "pos": [58, 20] }
         ],
-        "fleches": [
-          { "type": "coupe", "de": "1", "vers": [68, 45] },
-          { "type": "passe", "de": "3", "vers": [68, 45] },
-          { "type": "dribble", "de": "1", "vers": [52, 18], "via": [[68, 45]] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [92, 40], "texte": "plot 14s FIBA" },
-          { "pos": [58, 30], "texte": "-2 vers cercle" }
+          { "pos": "touche_d", "texte": "plot 14 s FIBA" },
+          { "pos": [50, 68], "texte": "5c5 après temps-mort" }
         ]
       }
     },
     {
-      "legende": "Scénario -3 (10 secondes) : un intérieur pose un écran sans ballon pour libérer le tireur derrière l'arc au sommet sur la remise en jeu depuis la touche droite.",
+      "legende": "Le coach explique la règle FIBA : après temps-mort dans les deux dernières minutes, la remise en jeu est avancée au plot en zone avant avec 14 secondes (ou moins) au chrono.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [99, 39], "balle": true },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [53, 47] },
+          { "id": "D2", "pos": [28, 37] },
+          { "id": "D3", "pos": [88, 37] },
+          { "id": "D4", "pos": [18, 16] },
+          { "id": "D5", "pos": [58, 20] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "coach : règle 14 s" },
+          { "pos": "touche_d", "texte": "zone avant = 14 s" },
+          { "pos": [50, 68], "texte": "2 dern. min après TM" }
+        ]
+      }
+    },
+    {
+      "legende": "Série 1 à -2 (12 secondes) : 3 remet vite en jeu vers 1 au sommet qui attaque aussitôt l'intervalle vers le cercle en dribble, tandis que 2 et 4 restent écartés et que 5 se place au rebond.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [99, 39], "balle": true },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [53, 47] },
+          { "id": "D2", "pos": [28, 37] },
+          { "id": "D3", "pos": [88, 37] },
+          { "id": "D4", "pos": [18, 16] },
+          { "id": "D5", "pos": [58, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "1" },
+          { "type": "dribble", "de": "1", "vers": [52, 18] },
+          { "type": "coupe", "de": "5", "vers": [58, 14] }
+        ],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "scénario -2 (12 s)" },
+          { "pos": [70, 29], "texte": "attaquer le cercle" }
+        ]
+      }
+    },
+    {
+      "legende": "Série 2 à -3 (10 secondes) : 5 pose un écran sans ballon pour libérer 2 qui coupe derrière l'arc au sommet sur la remise en jeu de 3 afin de prendre un tir propre.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_d" },
           { "id": "2", "pos": "aile_g" },
-          { "id": "3", "pos": [94, 34], "balle": true },
+          { "id": "3", "pos": [99, 39], "balle": true },
           { "id": "4", "pos": "coin_g" },
           { "id": "5", "pos": "coude_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [74, 38] },
-          { "id": "D2", "pos": [28, 38] },
-          { "id": "D3", "pos": [84, 34] },
-          { "id": "D4", "pos": [26, 16] },
-          { "id": "D5", "pos": [44, 36] }
+          { "id": "D1", "pos": [73, 38] },
+          { "id": "D2", "pos": [28, 39] },
+          { "id": "D3", "pos": [88, 37] },
+          { "id": "D4", "pos": [18, 16] },
+          { "id": "D5", "pos": [43, 36] }
         ],
         "fleches": [
-          { "type": "ecran", "de": "5", "vers": [35, 43] },
+          { "type": "ecran", "de": "5", "vers": [36, 44] },
           { "type": "coupe", "de": "2", "vers": "sommet" },
-          { "type": "passe", "de": "3", "vers": "sommet" }
+          { "type": "passe", "de": "3", "vers": "2" }
         ],
         "etiquettes": [
-          { "pos": [50, 61], "texte": "-3 tir ouvert" }
+          { "pos": "touche_d", "texte": "scénario -3 (10 s)" },
+          { "pos": [50, 68], "texte": "écran -> tir à 3 pts" }
         ]
       }
     }
   ],
   "d26-e4": [
     {
-      "legende": "Deux pour un à 35 secondes de la fin : l'équipe pousse rapidement le ballon sans précipitation et sert l'ailier droit ouvert pour déclencher un bon tir entre 30 et 26 secondes restantes.",
+      "legende": "En 4c4, l'équipe A (1 à 4) démarre à la ligne médiane face aux quatre défenseurs (D1 à D4) de l'équipe B, sous le regard du coach et d'un chronomètre visible lancé à 35 secondes.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 74], "balle": true },
-          { "id": "2", "pos": [22, 64] },
-          { "id": "3", "pos": [78, 64] },
-          { "id": "4", "pos": [58, 56] }
+          { "id": "1", "pos": [50, 84], "balle": true },
+          { "id": "2", "pos": [22, 82] },
+          { "id": "3", "pos": [78, 82] },
+          { "id": "4", "pos": [62, 86] }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 54] },
-          { "id": "D2", "pos": [30, 44] },
-          { "id": "D3", "pos": [70, 44] },
-          { "id": "D4", "pos": [54, 32] }
+          { "id": "D1", "pos": [50, 56] },
+          { "id": "D2", "pos": [28, 46] },
+          { "id": "D3", "pos": [72, 46] },
+          { "id": "D4", "pos": [52, 30] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "chrono visible : 35 s" },
+          { "pos": "touche_g", "texte": "coach : coup sifflet" },
+          { "pos": [50, 91], "texte": "4c4 depuis médiane" }
+        ]
+      }
+    },
+    {
+      "legende": "Devant le chronomètre visible, le coach explique aux deux équipes en place pourquoi tirer vers 27 secondes restantes laisse ensuite au moins 3 secondes après l'horloge des 24 secondes adverses.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 84], "balle": true },
+          { "id": "2", "pos": [22, 82] },
+          { "id": "3", "pos": [78, 82] },
+          { "id": "4", "pos": [62, 86] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 56] },
+          { "id": "D2", "pos": [28, 46] },
+          { "id": "D3", "pos": [72, 46] },
+          { "id": "D4", "pos": [52, 30] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "35 s - 8 s = 27 s" },
+          { "pos": "touche_g", "texte": "27 s - 24 s = 3 s+" },
+          { "pos": [50, 68], "texte": "fenêtre tir : 30-26 s" }
+        ]
+      }
+    },
+    {
+      "legende": "Séquence pour l'équipe A : 1 remonte vite au sommet pendant que 2 et 3 courent aux ailes, puis sert 3 ouvert pour un bon tir entre 30 et 26 secondes restantes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 84], "balle": true },
+          { "id": "2", "pos": [22, 82] },
+          { "id": "3", "pos": [78, 82] },
+          { "id": "4", "pos": [62, 86] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 52] },
+          { "id": "D2", "pos": [28, 44] },
+          { "id": "D3", "pos": [70, 40] },
+          { "id": "D4", "pos": [52, 28] }
         ],
         "fleches": [
           { "type": "dribble", "de": "1", "vers": "sommet" },
           { "type": "coupe", "de": "2", "vers": "aile_g" },
           { "type": "coupe", "de": "3", "vers": "aile_d" },
-          { "type": "passe", "de": "1", "vers": "aile_d" }
+          { "type": "passe", "de": "1", "vers": "3" }
         ],
         "etiquettes": [
-          { "pos": [78, 34], "texte": "tir vers 27s" }
+          { "pos": "touche_d", "texte": "A tire vers 27 s" },
+          { "pos": [50, 68], "texte": "bon tir, pas forcé" }
         ]
       }
     },
     {
-      "legende": "Après avoir défendu la possession adverse et récupéré le ballon avec quelques secondes au chrono, l'équipe remonte aussitôt tenter un dernier tir avant la sirène des 35 secondes.",
+      "legende": "Inversion des rôles : l'équipe B attaque depuis la médiane pour gérer les 35 secondes (1 remonte au sommet et sert 2 à l'aile gauche), tandis que l'équipe A tente de consommer le chrono.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 68], "balle": true },
-          { "id": "2", "pos": [20, 60] },
-          { "id": "3", "pos": [80, 60] },
-          { "id": "4", "pos": [44, 72] }
+          { "id": "1", "pos": [50, 84], "balle": true },
+          { "id": "2", "pos": [22, 82] },
+          { "id": "3", "pos": [78, 82] },
+          { "id": "4", "pos": [58, 24] }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 48] },
-          { "id": "D2", "pos": [28, 38] },
-          { "id": "D3", "pos": [72, 38] },
-          { "id": "D4", "pos": [50, 26] }
+          { "id": "D2", "pos": [33, 32] },
+          { "id": "D3", "pos": [70, 38] },
+          { "id": "D4", "pos": [52, 22] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "1", "vers": [50, 44] },
+          { "type": "dribble", "de": "1", "vers": "sommet" },
           { "type": "coupe", "de": "2", "vers": "aile_g" },
-          { "type": "coupe", "de": "3", "vers": "aile_d" }
+          { "type": "coupe", "de": "3", "vers": "aile_d" },
+          { "type": "passe", "de": "1", "vers": "2" }
         ],
         "etiquettes": [
-          { "pos": [50, 76], "texte": "2e tir <35s" }
+          { "pos": "touche_d", "texte": "B attaque (35 s)" },
+          { "pos": "touche_g", "texte": "A ralentit le chrono" }
+        ]
+      }
+    },
+    {
+      "legende": "Au débriefing horloge, le coach montre sur le terrain la différence entre ce bon tir ouvert pris par 2 à l'aile vers 27 secondes et une balle jetée de loin sans rythme.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": [58, 24] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [33, 32] },
+          { "id": "D3", "pos": [70, 38] },
+          { "id": "D4", "pos": [52, 22] }
+        ],
+        "fleches": [
+          { "type": "tir", "de": "2", "vers": "cercle" }
+        ],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "coach : débriefing" },
+          { "pos": [16, 52], "texte": "bon tir ouvert (27 s)" },
+          { "pos": [50, 68], "texte": "pas de tir jeté à 9 m" }
         ]
       }
     }
   ],
   "d26-e5": [
     {
-      "legende": "Option A à +3 (zéro faute sur 3 points) : sur l'écran sans ballon au sommet pour libérer le tireur, les défenseurs changent ou passent au-dessus et contestent derrière l'arc sans sauter.",
+      "legende": "En 4c4 à +3, le remiseur 1 est sur la touche en zone avant face aux quatre défenseurs (D1 à D4) réunis par le coach avant l'action ; les autres joueurs observent en arbitres du contact.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [94, 34], "balle": true },
+          { "id": "1", "pos": [99, 39], "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "coin_g" },
           { "id": "4", "pos": "coude_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [84, 34] },
+          { "id": "D1", "pos": [88, 37] },
           { "id": "D2", "pos": [26, 38] },
-          { "id": "D3", "pos": [18, 16] },
+          { "id": "D3", "pos": [15, 16] },
           { "id": "D4", "pos": [42, 36] }
         ],
-        "fleches": [
-          { "type": "ecran", "de": "4", "vers": [35, 44] },
-          { "type": "coupe", "de": "2", "vers": "sommet" },
-          { "type": "coupe", "de": "D4", "vers": [48, 49] },
-          { "type": "passe", "de": "1", "vers": "sommet" }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "zéro faute 3pts" }
+          { "pos": "touche_d", "texte": "remise zone avant" },
+          { "pos": "fond_g", "texte": "joueurs arbitres" },
+          { "pos": "touche_g", "texte": "coach : temps-mort" },
+          { "pos": [50, 68], "texte": "4c4 à +3 (12 s / 8 s)" }
         ]
       }
     },
     {
-      "legende": "Option B à +3 (faute au sol légale) : dès la réception de la remise en jeu avant que l'attaquant ne lève le ballon pour tirer, le défenseur joue clairement le ballon devant lui pour obtenir deux lancers sans antisportive.",
+      "legende": "Le coach explique aux défenseurs la différence tactique entre l'Option A (défendre l'arc sans aucune faute sur tir) et l'Option B (commettre une faute au sol légale sur le ballon).",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [94, 34], "balle": true },
-          { "id": "2", "pos": [68, 48] },
+          { "id": "1", "pos": [99, 39], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coude_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [88, 37] },
+          { "id": "D2", "pos": [26, 38] },
+          { "id": "D3", "pos": [15, 16] },
+          { "id": "D4", "pos": [42, 36] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "coach : Opt. A ou B" },
+          { "pos": [34, 58], "texte": "Opt. A : défendre arc" },
+          { "pos": [66, 58], "texte": "Opt. B : faute au sol" }
+        ]
+      }
+    },
+    {
+      "legende": "Série Option A : 4 pose un écran sans ballon pour 2 qui coupe au sommet sur la passe de 1, tandis que D4 monte contester derrière l'arc en passant au-dessus sans sauter ni faire faute.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [99, 39], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": "coude_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [88, 37] },
+          { "id": "D2", "pos": [26, 38] },
+          { "id": "D3", "pos": [15, 16] },
+          { "id": "D4", "pos": [42, 36] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "4", "vers": [36, 44] },
+          { "type": "coupe", "de": "2", "vers": "sommet" },
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D4", "vers": [48, 50] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 68], "texte": "Opt. A : 0 faute 3pts" },
+          { "pos": [26, 58], "texte": "passer au-dessus" }
+        ]
+      }
+    },
+    {
+      "legende": "Pause et vérification FIBA : sur le tir de 2 au sommet, le coach et les joueurs arbitres corrigent les mains qui traînent et vérifient que D4 respecte la zone d'atterrissage.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [82, 40] },
+          { "id": "2", "pos": "sommet", "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "4", "pos": [36, 44] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [74, 38] },
+          { "id": "D2", "pos": [32, 42] },
+          { "id": "D3", "pos": [15, 16] },
+          { "id": "D4", "pos": [48, 50] }
+        ],
+        "fleches": [
+          { "type": "tir", "de": "2", "vers": "cercle" }
+        ],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "coach : zone chute" },
+          { "pos": "fond_g", "texte": "arbitres vérifient" },
+          { "pos": [50, 68], "texte": "pas de contact chute" }
+        ]
+      }
+    },
+    {
+      "legende": "Série Option B : dès la remise en jeu de 1 vers 2 et avant le geste de tir, D2 intervient devant lui en jouant clairement le ballon pour obtenir une faute au sol légale (2 lancers, zéro antisportive).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [99, 39], "balle": true },
+          { "id": "2", "pos": [70, 46] },
           { "id": "3", "pos": "coin_g" },
           { "id": "4", "pos": "aile_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [84, 34] },
-          { "id": "D2", "pos": [64, 44] },
-          { "id": "D3", "pos": [22, 16] },
-          { "id": "D4", "pos": [30, 36] }
+          { "id": "D1", "pos": [88, 37] },
+          { "id": "D2", "pos": [64, 42] },
+          { "id": "D3", "pos": [15, 16] },
+          { "id": "D4", "pos": [28, 38] }
         ],
         "fleches": [
           { "type": "passe", "de": "1", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [66, 46] }
+          { "type": "coupe", "de": "D2", "vers": [68, 45] }
         ],
         "etiquettes": [
-          { "pos": [64, 56], "texte": "faute au sol" }
+          { "pos": [68, 58], "texte": "Opt. B : faute au sol" },
+          { "pos": [66, 30], "texte": "jouer balle devant" },
+          { "pos": "fond_g", "texte": "2 LF (0 antisportive)" }
         ]
       }
     }
   ],
   "d26-e6": [
     {
-      "legende": "Séquence +4 en match à thème 5 contre 5 : l'équipe en avance s'écarte, fait circuler la balle avec des passes courtes et sûres et allonge la possession au-delà de 18 secondes.",
+      "legende": "Match à thème 5c5 : cinq attaquants font face à cinq défenseurs pendant que la relève sur le banc gère le tableau d'affichage et l'horloge, et que le coach distribue deux temps-morts FIBA par équipe.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -265,45 +546,148 @@
           { "id": "5", "pos": "coin_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 48] },
+          { "id": "D1", "pos": [50, 47] },
           { "id": "D2", "pos": [28, 38] },
           { "id": "D3", "pos": [72, 38] },
-          { "id": "D4", "pos": [20, 16] },
-          { "id": "D5", "pos": [80, 16] }
+          { "id": "D4", "pos": [17, 17] },
+          { "id": "D5", "pos": [83, 17] }
         ],
-        "fleches": [
-          { "type": "passe", "de": "1", "vers": "2" },
-          { "type": "passe", "de": "2", "vers": "4" }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "+4 user horloge" }
+          { "pos": "touche_g", "texte": "banc + tableau + 24s" },
+          { "pos": "touche_d", "texte": "coach (2 TM FIBA)" },
+          { "pos": [50, 68], "texte": "5c5 : 4 scénarios" }
         ]
       }
     },
     {
-      "legende": "Séquence -2 après temps-mort FIBA : remise en jeu avancée en zone avant (14 s) sur la touche droite, suivie d'une attaque franche vers le cercle pour égaliser ou provoquer des lancers.",
+      "legende": "Au briefing, le coach remet les feuilles présentant les quatre scénarios (+4, 34 s, -2, +1) et rappelle la règle FIBA d'avancée de la remise en jeu en zone avant après temps-mort.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [28, 38] },
+          { "id": "D3", "pos": [72, 38] },
+          { "id": "D4", "pos": [17, 17] },
+          { "id": "D5", "pos": [83, 17] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [50, 68], "texte": "briefing 4 scénarios" },
+          { "pos": "touche_d", "texte": "TM -> remise zone av." },
+          { "pos": "touche_g", "texte": "banc + tableau" }
+        ]
+      }
+    },
+    {
+      "legende": "Séquences 1 et 2 : l'équipe à +4 s'écarte et fait circuler la balle (1 passe à 2) pendant 50 secondes pour user l'horloge, avant de jouer une fin de quart-temps à 34 secondes pour le deux pour un.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [28, 38] },
+          { "id": "D3", "pos": [72, 38] },
+          { "id": "D4", "pos": [17, 17] },
+          { "id": "D5", "pos": [83, 17] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "5", "vers": [60, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 68], "texte": "+4 : allonger horloge" },
+          { "pos": "touche_d", "texte": "puis 2 pour 1 (34 s)" }
+        ]
+      }
+    },
+    {
+      "legende": "Lors du temps-mort de régulation devant le coach, les meneurs et arrières (1 et 2) verbalisent les erreurs de tempo et les choix justes observés sur les deux premières séquences.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [80, 48], "balle": true },
+          { "id": "2", "pos": [76, 56] },
+          { "id": "3", "pos": [74, 42] },
+          { "id": "4", "pos": [84, 56] },
+          { "id": "5", "pos": [84, 40] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [22, 48] },
+          { "id": "D2", "pos": [24, 56] },
+          { "id": "D3", "pos": [26, 42] },
+          { "id": "D4", "pos": [16, 56] },
+          { "id": "D5", "pos": [16, 40] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "coach : régulation" },
+          { "pos": [74, 68], "texte": "1 et 2 verbalisent" },
+          { "pos": "touche_g", "texte": "banc + tableau" }
+        ]
+      }
+    },
+    {
+      "legende": "Séquences 3 et 4 : après temps-mort à -2 (18 s), 3 remet en jeu en zone avant (14 s) vers 1 qui profite de l'écran de 5 pour attaquer le cercle, avant l'inversion complète des rôles.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": "aile_g" },
-          { "id": "3", "pos": [94, 34], "balle": true },
+          { "id": "3", "pos": [99, 39], "balle": true },
           { "id": "4", "pos": "coin_g" },
           { "id": "5", "pos": "coude_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [52, 47] },
           { "id": "D2", "pos": [28, 37] },
-          { "id": "D3", "pos": [84, 34] },
-          { "id": "D4", "pos": [22, 16] },
-          { "id": "D5", "pos": [42, 34] }
+          { "id": "D3", "pos": [88, 37] },
+          { "id": "D4", "pos": [17, 17] },
+          { "id": "D5", "pos": [43, 35] }
         ],
         "fleches": [
+          { "type": "ecran", "de": "5", "vers": [44, 50] },
           { "type": "passe", "de": "3", "vers": "1" },
-          { "type": "ecran", "de": "5", "vers": [44, 49] },
-          { "type": "dribble", "de": "1", "vers": [46, 18] }
+          { "type": "dribble", "de": "1", "vers": [48, 18] }
         ],
         "etiquettes": [
-          { "pos": [90, 41], "texte": "remise zone avant" }
+          { "pos": "touche_d", "texte": "TM -> zone avant 14 s" },
+          { "pos": [50, 68], "texte": "-2 : attaquer cercle" },
+          { "pos": "touche_g", "texte": "puis rôles inversés" }
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan final du match, le coach et le banc additionnent les points réels et les points de lecture tactique au tableau d'affichage pour désigner l'équipe la plus intelligente au chrono.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [62, 48], "balle": true },
+          { "id": "2", "pos": [68, 56] },
+          { "id": "3", "pos": [74, 46] },
+          { "id": "4", "pos": [74, 58] },
+          { "id": "5", "pos": [64, 58] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [38, 48] },
+          { "id": "D2", "pos": [32, 56] },
+          { "id": "D3", "pos": [26, 46] },
+          { "id": "D4", "pos": [26, 58] },
+          { "id": "D5", "pos": [36, 58] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "tableau : score final" },
+          { "pos": "touche_d", "texte": "coach : bilan chrono" },
+          { "pos": [50, 72], "texte": "pts réels + bonus" }
         ]
       }
     }
