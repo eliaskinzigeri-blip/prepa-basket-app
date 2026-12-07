@@ -1,271 +1,521 @@
 {
   "d13-e1": [
     {
-      "legende": "Au coup de sifflet, le défenseur court toucher le plot à trois points puis se retourne bas face à l'attaquant qui démarre en dribble plein axe.",
+      "legende": "Derrière la ligne de fond, une file d'attaquants avec ballons fait face à une file de défenseurs placés deux mètres plus haut ; un plot marque l'axe à 6,75 m, deux plots marquent les zones de déviation sur les touches et le coach siffle sur le côté.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 74], "balle": true}
+          {"id": "1", "pos": [46, 4], "balle": true},
+          {"id": "2", "pos": [38, 4]}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 62]}
+          {"id": "D1", "pos": [54, 17]},
+          {"id": "D2", "pos": [62, 17]}
         ],
-        "fleches": [
-          {"type": "coupe", "de": "D1", "vers": [50, 48]},
-          {"type": "dribble", "de": "1", "vers": [50, 56]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [50, 44], "texte": "plot 6,75 m"},
-          {"pos": [86, 36], "texte": "zone déviation"},
-          {"pos": [14, 36], "texte": "zone déviation"}
+          {"pos": [18, 4], "texte": "file att. (ballons)"},
+          {"pos": [82, 17], "texte": "file déf. (+2 m)"},
+          {"pos": [50, 48], "texte": "plot 6,75 m"},
+          {"pos": [13, 62], "texte": "plot déviation G"},
+          {"pos": [87, 62], "texte": "plot déviation D"},
+          {"pos": "touche_g", "texte": "coach (sifflet)"}
         ]
       }
     },
     {
-      "legende": "Le défenseur freine à 6,75 m face au ballon, ferme le couloir central et oriente le dribbleur vers la ligne de touche sans tendre les mains.",
+      "legende": "Au sifflet, D1 court toucher le plot à 6,75 m, se retourne bas et recule dans l'axe bras ouverts pour garder 1 devant lui entre les deux plots.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [54, 50], "balle": true}
+          {"id": "1", "pos": [46, 4], "balle": true},
+          {"id": "2", "pos": [38, 4]}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 45]}
+          {"id": "D1", "pos": [54, 17]},
+          {"id": "D2", "pos": [62, 17]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [80, 38]}
+          {"type": "coupe", "de": "D1", "vers": [50, 58], "via": [[50, 48]]},
+          {"type": "dribble", "de": "1", "vers": [50, 48]}
         ],
         "etiquettes": [
-          {"pos": [50, 39], "texte": "fermer l'axe"}
+          {"pos": [68, 48], "texte": "plot 6,75 m"},
+          {"pos": [13, 62], "texte": "plot déviation G"},
+          {"pos": [87, 62], "texte": "plot déviation D"},
+          {"pos": [30, 58], "texte": "D1 recule axe ouvert"}
+        ]
+      }
+    },
+    {
+      "legende": "L'attaquant 1 accélère dans le couloir central ; D1 freine à 6,75 m et le canalise vers le plot de déviation sur la touche droite sans tendre les mains.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 48], "balle": true},
+          {"id": "2", "pos": [38, 4]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 58]},
+          {"id": "D2", "pos": [62, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [78, 62], "via": [[64, 54]]},
+          {"type": "coupe", "de": "D1", "vers": [74, 65]}
+        ],
+        "etiquettes": [
+          {"pos": [30, 54], "texte": "axe fermé à 6,75 m"},
+          {"pos": [87, 56], "texte": "plot déviation D"},
+          {"pos": [60, 74], "texte": "orienter vers touche"}
+        ]
+      }
+    },
+    {
+      "legende": "Si 1 prend un demi-pas d'avance sur le côté, D1 sprinte à l'intérieur pour revenir devant lui vers le cercle opposé sans jamais toucher son bras ni son dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [78, 62], "balle": true},
+          {"id": "2", "pos": [38, 4]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 65]},
+          {"id": "D2", "pos": [62, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [76, 88], "via": [[84, 72]]},
+          {"type": "coupe", "de": "D1", "vers": [64, 90], "via": [[66, 75]]}
+        ],
+        "etiquettes": [
+          {"pos": [44, 76], "texte": "sprint devant 0 faute"},
+          {"pos": [88, 76], "texte": "1/2 pas d'avance"},
+          {"pos": [44, 90], "texte": "vers cercle opposé"}
         ]
       }
     }
   ],
   "d13-e2": [
     {
-      "legende": "En 2 contre 3, le défenseur haut crie « Ballon ! » et repousse le porteur hors de l'axe pendant que le défenseur bas protège la peinture devant les deux couloirs.",
+      "legende": "Trois attaquants sont prêts sur la ligne médiane (1 au centre avec ballon, 2 et 3 sur les touches) face à D1 à 6,75 m et D2 aux lancers francs ; D3 attend au plot latéral et les relèves patientent sur les côtés.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 74], "balle": true},
-          {"id": "2", "pos": [90, 74]},
-          {"id": "3", "pos": [10, 74]}
+          {"id": "1", "pos": [50, 88], "balle": true},
+          {"id": "2", "pos": [92, 88]},
+          {"id": "3", "pos": [8, 88]}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 48]},
-          {"id": "D2", "pos": [50, 30]}
+          {"id": "D1", "pos": [50, 50]},
+          {"id": "D2", "pos": [50, 39]},
+          {"id": "D3", "pos": [94, 52]}
         ],
-        "fleches": [
-          {"type": "dribble", "de": "1", "vers": [56, 48]},
-          {"type": "coupe", "de": "2", "vers": "aile_d"},
-          {"type": "coupe", "de": "3", "vers": "aile_g"}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [50, 24], "texte": "protéger peinture"}
+          {"pos": [50, 72], "texte": "1 à 3 : ligne médiane"},
+          {"pos": [28, 36], "texte": "D2 aux lancers francs"},
+          {"pos": [72, 50], "texte": "D1 à 6,75 m"},
+          {"pos": [88, 59], "texte": "plot D3 (attente)"},
+          {"pos": "touche_g", "texte": "attente sur côtés"}
         ]
       }
     },
     {
-      "legende": "Sur la passe à l'aile droite, D2 fait une feinte d'un pas sans quitter la raquette pour faire hésiter le receveur jusqu'au retour du 3e défenseur depuis son plot.",
+      "legende": "D1 ralentit 1 qui remonte l'axe vers 6,75 m pendant que D2 recule protéger le cercle et couper la passe vers 2 et 3 lancés sur les ailes.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [58, 48]},
+          {"id": "1", "pos": [50, 88], "balle": true},
+          {"id": "2", "pos": [92, 88]},
+          {"id": "3", "pos": [8, 88]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 50]},
+          {"id": "D2", "pos": [50, 39]},
+          {"id": "D3", "pos": [94, 52]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 56]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "D2", "vers": [50, 24]}
+        ],
+        "etiquettes": [
+          {"pos": [68, 50], "texte": "D1 freine à 6,75 m"},
+          {"pos": [50, 17], "texte": "D2 protège le cercle"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe de 1 vers 2 sur l'aile droite, D1 et D2 feintent d'un pas vers le ballon sans abandonner l'axe pour pousser l'attaque à hésiter au-delà de 6 secondes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 56], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 50]},
+          {"id": "D2", "pos": [50, 24]},
+          {"id": "D3", "pos": [94, 52]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D1", "vers": [58, 42]},
+          {"type": "coupe", "de": "D2", "vers": [60, 28]}
+        ],
+        "etiquettes": [
+          {"pos": [70, 22], "texte": "feinte sur l'aile"},
+          {"pos": [50, 66], "texte": "hésiter > 6 secondes"},
+          {"pos": [88, 59], "texte": "plot latéral"}
+        ]
+      }
+    },
+    {
+      "legende": "Après 4 secondes, D3 parti de son plot latéral sprinte rejoindre la raquette pendant que D1 et D2 se répartissent pour égaliser à 3 contre 3.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 56]},
           {"id": "2", "pos": "aile_d", "balle": true},
           {"id": "3", "pos": "aile_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [56, 41]},
-          {"id": "D2", "pos": [53, 24]},
-          {"id": "D3", "pos": [88, 54]}
+          {"id": "D1", "pos": [58, 42]},
+          {"id": "D2", "pos": [60, 28]},
+          {"id": "D3", "pos": [94, 52]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "D3", "vers": [56, 26]}
+          {"type": "coupe", "de": "D3", "vers": [52, 22]},
+          {"type": "coupe", "de": "D1", "vers": [70, 41]},
+          {"type": "coupe", "de": "D2", "vers": [38, 28]}
         ],
         "etiquettes": [
-          {"pos": [60, 29], "texte": "feinte de sortie"},
-          {"pos": [88, 60], "texte": "plot 3e défenseur"}
+          {"pos": [75, 29], "texte": "D3 entre à 4 s (3c3)"},
+          {"pos": [50, 14], "texte": "rapport égalisé"},
+          {"pos": [88, 59], "texte": "plot latéral"}
         ]
       }
     }
   ],
   "d13-e3": [
     {
-      "legende": "Au signal « Perte ! » ou au rebond, la sécurité haute (D1) verrouille l'axe central pendant que ses deux partenaires sprintent toucher la raquette en moins d'une seconde.",
+      "legende": "Les trois attaquants démarrent en haut de la raquette et aux deux ailes face aux trois défenseurs ; le coach observe depuis la touche et un plot central marque le retournement en aller-retour.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 80], "balle": true},
-          {"id": "2", "pos": [68, 68]},
-          {"id": "3", "pos": [12, 68]}
+          {"id": "1", "pos": [50, 48], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 56]},
-          {"id": "D2", "pos": [40, 68]},
-          {"id": "D3", "pos": [60, 68]}
+          {"id": "D1", "pos": [50, 37]},
+          {"id": "D2", "pos": [70, 34]},
+          {"id": "D3", "pos": [30, 34]}
         ],
-        "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"},
-          {"type": "coupe", "de": "D1", "vers": [50, 46]},
-          {"type": "coupe", "de": "D2", "vers": [44, 24]},
-          {"type": "coupe", "de": "D3", "vers": [56, 24]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [50, 40], "texte": "bascule < 1 s"}
+          {"pos": "touche_d", "texte": "coach (« Perte ! »)"},
+          {"pos": [50, 88], "texte": "plot central (retour)"},
+          {"pos": [50, 62], "texte": "3c3 haut et ailes"}
         ]
       }
     },
     {
-      "legende": "D1 stoppe le porteur avant la ligne à trois points pendant que D2 et D3 ferment la raquette et répartissent les menaces à la voix.",
+      "legende": "Au cri « Perte ! » du coach, 1 laisse le ballon à D1 qui relance vite vers l'autre panier tandis que 1, 2 et 3 basculent immédiatement devant les relanceurs.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [46, 56]},
-          {"id": "2", "pos": [54, 52], "balle": true},
+          {"id": "1", "pos": [50, 48]},
+          {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "aile_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 46]},
-          {"id": "D2", "pos": [44, 23]},
-          {"id": "D3", "pos": [56, 23]}
+          {"id": "D1", "pos": [50, 37], "balle": true},
+          {"id": "D2", "pos": [70, 34]},
+          {"id": "D3", "pos": [30, 34]}
         ],
-        "fleches": [],
+        "fleches": [
+          {"type": "dribble", "de": "D1", "vers": [50, 64]},
+          {"type": "coupe", "de": "1", "vers": [50, 78]},
+          {"type": "coupe", "de": "2", "vers": [64, 80]},
+          {"type": "coupe", "de": "3", "vers": [36, 80]}
+        ],
         "etiquettes": [
-          {"pos": [52, 40], "texte": "stop ballon"},
-          {"pos": [50, 18], "texte": "cercle protégé"}
+          {"pos": "touche_d", "texte": "coach : « Perte ! »"},
+          {"pos": [50, 89], "texte": "basculer devant !"},
+          {"pos": [28, 54], "texte": "balle posée / relance"}
+        ]
+      }
+    },
+    {
+      "legende": "Sur déclenchement par tir réel (nouvelle possession), 1 reste en sécurité haute au moment du tir de 2 pendant que 2 et 3 sprintent vers leur raquette dès le rebond de D1.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 56]},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": [30, 24]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 18]},
+          {"id": "D2", "pos": [64, 24]},
+          {"id": "D3", "pos": [36, 24]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "2", "vers": "cercle"},
+          {"type": "coupe", "de": "1", "vers": [50, 70]},
+          {"type": "coupe", "de": "2", "vers": [62, 62]},
+          {"type": "coupe", "de": "3", "vers": [38, 62]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 78], "texte": "1 en sécurité haute"},
+          {"pos": [78, 56], "texte": "sprint au rebond"},
+          {"pos": [68, 29], "texte": "tir réel -> repli"}
+        ]
+      }
+    },
+    {
+      "legende": "Dès le rebond capté, D1 relance en dribble accompagné de D2 et D3 pendant que 1 ferme l'axe avec 2 et 3 sur deux allers-retours continus autour du plot central.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 70]},
+          {"id": "2", "pos": [62, 62]},
+          {"id": "3", "pos": [38, 62]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [48, 18], "balle": true},
+          {"id": "D2", "pos": [64, 24]},
+          {"id": "D3", "pos": [36, 24]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "D1", "vers": [50, 58]},
+          {"type": "coupe", "de": "D2", "vers": [78, 56]},
+          {"type": "coupe", "de": "D3", "vers": [22, 56]},
+          {"type": "coupe", "de": "1", "vers": [50, 62]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 88], "texte": "2 allers-retours plot"},
+          {"pos": [72, 69], "texte": "bascule en continu"}
         ]
       }
     }
   ],
   "d13-e4": [
     {
-      "legende": "En 4 contre 4, D1 stoppe le porteur et D2 protège le cercle pendant que les deux retardataires (qui ont touché la ligne de fond) sprintent poser les deux pieds dans la raquette.",
+      "legende": "Deux quatuors en chasubles : D1 et D2 reculent déjà vers la ligne médiane pendant que D3 et D4 touchent la ligne de fond offensive ; 1, 2, 3 et 4 démarrent des plots du rond central avec le ballon remis par le coach.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 62], "balle": true},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "aile_g"},
-          {"id": "4", "pos": [64, 54]}
+          {"id": "1", "pos": [50, 74], "balle": true},
+          {"id": "2", "pos": [84, 76]},
+          {"id": "3", "pos": [16, 76]},
+          {"id": "4", "pos": [72, 82]}
         ],
         "defense": [
           {"id": "D1", "pos": [50, 48]},
-          {"id": "D2", "pos": [48, 22]},
-          {"id": "D3", "pos": [38, 86]},
-          {"id": "D4", "pos": [62, 86]}
+          {"id": "D2", "pos": [36, 60]},
+          {"id": "D3", "pos": [38, 90]},
+          {"id": "D4", "pos": [62, 90]}
         ],
-        "fleches": [
-          {"type": "coupe", "de": "D3", "vers": [44, 24]},
-          {"type": "coupe", "de": "D4", "vers": [56, 24]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [50, 29], "texte": "2 pieds raquette"}
+          {"pos": "touche_d", "texte": "coach (passe à 1)"},
+          {"pos": [50, 83], "texte": "plots rond central"},
+          {"pos": [50, 94], "texte": "2 touchent fond off."},
+          {"pos": [68, 50], "texte": "D1, D2 reculent"}
         ]
       }
     },
     {
-      "legende": "Une fois compacts dans la peinture, les quatre défenseurs sortent à la voix sur la menace prioritaire sans chercher leur vis-à-vis habituel.",
+      "legende": "1 monte le ballon devant D1 qui freine l'axe et D2 qui protège le cercle, tandis que les deux retardataires (D3, D4) sprintent poser les deux pieds dans la raquette défensive.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "aile_g"},
-          {"id": "4", "pos": "coin_d"}
+          {"id": "1", "pos": [50, 74], "balle": true},
+          {"id": "2", "pos": [84, 76]},
+          {"id": "3", "pos": [16, 76]},
+          {"id": "4", "pos": [72, 82]}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 46]},
-          {"id": "D2", "pos": [56, 22]},
-          {"id": "D3", "pos": [44, 24]},
-          {"id": "D4", "pos": [58, 28]}
+          {"id": "D1", "pos": [50, 48]},
+          {"id": "D2", "pos": [36, 60]},
+          {"id": "D3", "pos": [38, 90]},
+          {"id": "D4", "pos": [62, 90]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "D3", "vers": [30, 34]},
-          {"type": "coupe", "de": "D4", "vers": [72, 34]}
+          {"type": "dribble", "de": "1", "vers": [50, 56]},
+          {"type": "coupe", "de": "D2", "vers": [48, 22]},
+          {"type": "coupe", "de": "D3", "vers": [42, 26]},
+          {"type": "coupe", "de": "D4", "vers": [58, 26]}
         ],
         "etiquettes": [
-          {"pos": [30, 29], "texte": "J'ai l'aile !"},
-          {"pos": [72, 29], "texte": "J'ai le coin !"}
+          {"pos": [50, 17], "texte": "2 pieds dans raquette"},
+          {"pos": [68, 48], "texte": "D1 freine l'axe"}
+        ]
+      }
+    },
+    {
+      "legende": "Après avoir touché la raquette, D3 et D4 sortent à la voix prendre les menaces prioritaires (2 et 3 sur les ailes) sans chercher leurs numéros habituels pendant que D2 protège le cercle.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 56], "balle": true},
+          {"id": "2", "pos": [84, 76]},
+          {"id": "3", "pos": [16, 76]},
+          {"id": "4", "pos": [72, 82]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 48]},
+          {"id": "D2", "pos": [48, 22]},
+          {"id": "D3", "pos": [42, 26]},
+          {"id": "D4", "pos": [58, 26]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "D3", "vers": [28, 35]},
+          {"type": "coupe", "de": "D4", "vers": [72, 35]}
+        ],
+        "etiquettes": [
+          {"pos": [24, 24], "texte": "J'ai l'aile G !"},
+          {"pos": [76, 24], "texte": "J'ai l'aile D !"},
+          {"pos": [50, 14], "texte": "D2 protège cercle"}
+        ]
+      }
+    },
+    {
+      "legende": "La transition est ralentie : sur la passe de 1 vers 2 et la coupe de 4 au coin droit, la défense tient la possession posée pendant 12 secondes jusqu'au tir contesté.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 56], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [72, 82]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 48]},
+          {"id": "D2", "pos": [48, 22]},
+          {"id": "D3", "pos": [28, 35]},
+          {"id": "D4", "pos": [72, 35]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "4", "vers": "coin_d"},
+          {"type": "coupe", "de": "D2", "vers": [76, 18]},
+          {"type": "coupe", "de": "D4", "vers": [78, 39]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 66], "texte": "défense posée (12 s)"},
+          {"pos": [82, 49], "texte": "D4 conteste"}
         ]
       }
     }
   ],
   "d13-e5": [
     {
-      "legende": "En 5 contre 5, dès le départ du tir ou rebond perdu, les deux joueurs de sécurité (D1, D2) verrouillent l'axe pendant que les trois rebondeurs sprintent sous la ligne à trois points.",
+      "legende": "En 5 contre 5 (ou 4 contre 4), l'attaque pose son jeu avec 1 et 2 désignés en sécurité au-dessus des lancers francs et 3, 4, 5 prêts au tir ou au rebond ; le coach chronomètre depuis la touche.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 62], "balle": true},
-          {"id": "2", "pos": [86, 56]},
-          {"id": "3", "pos": [14, 56]},
-          {"id": "4", "pos": [62, 68]},
-          {"id": "5", "pos": [38, 68]}
+          {"id": "1", "pos": "pointe_g"},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "bloc_d"},
+          {"id": "5", "pos": "bloc_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 52]},
-          {"id": "D2", "pos": [42, 48]},
-          {"id": "D3", "pos": [36, 82]},
-          {"id": "D4", "pos": [50, 82]},
-          {"id": "D5", "pos": [64, 82]}
+          {"id": "D1", "pos": [38, 45]},
+          {"id": "D2", "pos": [62, 45]},
+          {"id": "D3", "pos": [75, 36]},
+          {"id": "D4", "pos": [52, 18]},
+          {"id": "D5", "pos": [42, 17]}
         ],
-        "fleches": [
-          {"type": "coupe", "de": "D1", "vers": [50, 45]},
-          {"type": "coupe", "de": "D2", "vers": [48, 26]},
-          {"type": "coupe", "de": "D3", "vers": [38, 26]},
-          {"type": "coupe", "de": "D4", "vers": [50, 20]},
-          {"type": "coupe", "de": "D5", "vers": [62, 26]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [50, 38], "texte": "rentrer < 4 s"}
+          {"pos": "touche_g", "texte": "coach (chrono 4 s)"},
+          {"pos": [50, 90], "texte": "plot médian"},
+          {"pos": [50, 68], "texte": "1 et 2 : sécurité"}
         ]
       }
     },
     {
-      "legende": "Les cinq défenseurs sont rentrés sous l'arc avant la fin du décompte de 4 secondes : D1 freine le ballon haut et la raquette crie les prises en charge (+1).",
+      "legende": "Dès que le tir de 3 quitte ses mains, 4 charge le rebond avec 5 pendant que le coach vérifie que les deux extérieurs (1 et 2) reculent déjà verrouiller l'axe central.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "aile_g"},
-          {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": "coin_g"}
+          {"id": "1", "pos": "pointe_g"},
+          {"id": "2", "pos": "pointe_d"},
+          {"id": "3", "pos": "aile_d", "balle": true},
+          {"id": "4", "pos": "bloc_d"},
+          {"id": "5", "pos": "bloc_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 46]},
-          {"id": "D2", "pos": [44, 24]},
-          {"id": "D3", "pos": [34, 30]},
-          {"id": "D4", "pos": [58, 22]},
-          {"id": "D5", "pos": [68, 30]}
+          {"id": "D1", "pos": [38, 45]},
+          {"id": "D2", "pos": [62, 45]},
+          {"id": "D3", "pos": [75, 36]},
+          {"id": "D4", "pos": [52, 18]},
+          {"id": "D5", "pos": [42, 17]}
         ],
-        "fleches": [],
+        "fleches": [
+          {"type": "tir", "de": "3", "vers": "cercle"},
+          {"type": "coupe", "de": "1", "vers": [42, 72]},
+          {"type": "coupe", "de": "2", "vers": [58, 72]},
+          {"type": "coupe", "de": "4", "vers": [60, 15]}
+        ],
         "etiquettes": [
-          {"pos": "raquette", "texte": "stop < 4 s +1"}
+          {"pos": "touche_g", "texte": "coach : 2 en sécurité"},
+          {"pos": [50, 80], "texte": "verrouiller l'axe"}
+        ]
+      }
+    },
+    {
+      "legende": "D4 capte le rebond défensif et relance sur D2 pendant que le coach décompte « 4, 3, 2, 1 ! » : 3, 4 et 5 sprintent rejoindre 1 et 2 sous leur ligne à trois points avant le « 1 ».",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [42, 72]},
+          {"id": "2", "pos": [58, 72]},
+          {"id": "3", "pos": "aile_d"},
+          {"id": "4", "pos": [60, 15]},
+          {"id": "5", "pos": "bloc_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 45]},
+          {"id": "D2", "pos": [62, 45]},
+          {"id": "D3", "pos": [75, 36]},
+          {"id": "D4", "pos": [52, 18], "balle": true},
+          {"id": "D5", "pos": [42, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "D4", "vers": "D2"},
+          {"type": "coupe", "de": "3", "vers": [68, 76]},
+          {"type": "coupe", "de": "4", "vers": [54, 78]},
+          {"type": "coupe", "de": "5", "vers": [34, 78]}
+        ],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "coach : 4, 3, 2, 1 !"},
+          {"pos": [50, 86], "texte": "5 rentrés avant « 1 »"}
+        ]
+      }
+    },
+    {
+      "legende": "En jeu continu aller-retour, D2 attaque avec D1 et D3 pendant que 1 stoppe le porteur avec ses jambes et que ses quatre coéquipiers ferment l'axe sans aucune faute par derrière.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [42, 72]},
+          {"id": "2", "pos": [58, 72]},
+          {"id": "3", "pos": [68, 76]},
+          {"id": "4", "pos": [54, 78]},
+          {"id": "5", "pos": [34, 78]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [38, 45]},
+          {"id": "D2", "pos": [62, 45], "balle": true},
+          {"id": "D3", "pos": [75, 36]},
+          {"id": "D4", "pos": [52, 18]},
+          {"id": "D5", "pos": [42, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "D2", "vers": [54, 62]},
+          {"type": "coupe", "de": "1", "vers": [52, 68]},
+          {"type": "coupe", "de": "D1", "vers": [24, 60]},
+          {"type": "coupe", "de": "D3", "vers": [80, 56]}
+        ],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "coach : 0 faute !"},
+          {"pos": [50, 87], "texte": "stop sans accrochage"},
+          {"pos": [22, 74], "texte": "jambes, pas les bras"}
         ]
       }
     }
   ],
   "d13-e6": [
     {
-      "legende": "Match à thème 5 contre 5 : sur perte de balle ou rebond adverse, D1 stoppe le porteur avant l'arc pendant que les quatre autres sprintent fermer la peinture.",
-      "scene": {
-        "attaque": [
-          {"id": "1", "pos": [50, 56], "balle": true},
-          {"id": "2", "pos": [88, 46]},
-          {"id": "3", "pos": [12, 46]},
-          {"id": "4", "pos": [64, 62]},
-          {"id": "5", "pos": [36, 62]}
-        ],
-        "defense": [
-          {"id": "D1", "pos": [50, 46]},
-          {"id": "D2", "pos": [64, 42]},
-          {"id": "D3", "pos": [36, 42]},
-          {"id": "D4", "pos": [56, 54]},
-          {"id": "D5", "pos": [44, 54]}
-        ],
-        "fleches": [
-          {"type": "coupe", "de": "D2", "vers": [60, 26]},
-          {"type": "coupe", "de": "D3", "vers": [40, 26]},
-          {"type": "coupe", "de": "D4", "vers": [54, 19]},
-          {"type": "coupe", "de": "D5", "vers": [46, 19]}
-        ],
-        "etiquettes": [
-          {"pos": [50, 41], "texte": "stop ballon haut"}
-        ]
-      }
-    },
-    {
-      "legende": "Une fois la transition stoppée sans faute par derrière, la défense communique ses prises en charge et force un jeu posé au-delà de 6 secondes (+1 bonus défensif).",
+      "legende": "Match à thème 5 contre 5 en chasubles : les cinq attaquants font face aux cinq défenseurs ; les remplaçants tournent toutes les 3 minutes sur un côté et le coach arbitre avec score et chrono de repli sur l'autre.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -275,15 +525,107 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 46]},
-          {"id": "D2", "pos": [70, 34]},
-          {"id": "D3", "pos": [30, 34]},
-          {"id": "D4", "pos": [68, 20]},
-          {"id": "D5", "pos": [32, 20]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [83, 17]},
+          {"id": "D5", "pos": [17, 17]}
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "raquette", "texte": "transition stoppée +1"}
+          {"pos": "touche_g", "texte": "remplaçants (3 min)"},
+          {"pos": "touche_d", "texte": "coach arbitre + chrono"},
+          {"pos": [50, 65], "texte": "5c5 chasubles (score)"}
+        ]
+      }
+    },
+    {
+      "legende": "En période 1, sur transition rapide de 1 dans l'axe, D1 stoppe le ballon avant la ligne à trois points pendant que D2, D3 et D4 sprintent rejoindre D5 dans la peinture.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 68], "balle": true},
+          {"id": "2", "pos": [82, 58]},
+          {"id": "3", "pos": [18, 58]},
+          {"id": "4", "pos": [64, 74]},
+          {"id": "5", "pos": [36, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 50]},
+          {"id": "D2", "pos": [70, 46]},
+          {"id": "D3", "pos": [30, 46]},
+          {"id": "D4", "pos": [60, 42]},
+          {"id": "D5", "pos": [44, 22]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [50, 56]},
+          {"type": "coupe", "de": "D2", "vers": [60, 26]},
+          {"type": "coupe", "de": "D3", "vers": [40, 26]},
+          {"type": "coupe", "de": "D4", "vers": [54, 18]}
+        ],
+        "etiquettes": [
+          {"pos": [68, 50], "texte": "stop avant 6,75 m"},
+          {"pos": "touche_d", "texte": "P1 : bascule rapide"}
+        ]
+      }
+    },
+    {
+      "legende": "En période 2, les défenseurs regroupés dans la raquette crient pour répartir 2 et 3 qui coupent sur les ailes, empêchant tout panier facile (+1 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 56], "balle": true},
+          {"id": "2", "pos": [82, 58]},
+          {"id": "3", "pos": [18, 58]},
+          {"id": "4", "pos": [64, 74]},
+          {"id": "5", "pos": [36, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 50]},
+          {"id": "D2", "pos": [60, 26]},
+          {"id": "D3", "pos": [40, 26]},
+          {"id": "D4", "pos": [54, 18]},
+          {"id": "D5", "pos": [44, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "2", "vers": "aile_d"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
+          {"type": "coupe", "de": "D2", "vers": [72, 34]},
+          {"type": "coupe", "de": "D3", "vers": [28, 34]}
+        ],
+        "etiquettes": [
+          {"pos": [50, 12], "texte": "raquette crie (+1 pt)"},
+          {"pos": [74, 24], "texte": "J'ai l'aile D !"},
+          {"pos": [26, 24], "texte": "J'ai l'aile G !"},
+          {"pos": "touche_d", "texte": "P2 : prises en charge"}
+        ]
+      }
+    },
+    {
+      "legende": "En période 3 (fin de match serrée), l'attaque est forcée de poser son jeu au-delà de 6 secondes sur la passe de 1 vers 2 : la défense verrouille la peinture sans faute antisportive (+1 point défensif).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 56], "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": [64, 74]},
+          {"id": "5", "pos": [36, 74]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 50]},
+          {"id": "D2", "pos": [72, 34]},
+          {"id": "D3", "pos": [28, 34]},
+          {"id": "D4", "pos": [54, 18]},
+          {"id": "D5", "pos": [44, 22]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "D2", "vers": [77, 38]},
+          {"type": "coupe", "de": "4", "vers": "coin_d"},
+          {"type": "coupe", "de": "D4", "vers": [70, 19]}
+        ],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "P3 : stop > 6 s (+1)"},
+          {"pos": "touche_g", "texte": "0 faute antisportive"},
+          {"pos": [50, 29], "texte": "peinture verrouillée"}
         ]
       }
     }
