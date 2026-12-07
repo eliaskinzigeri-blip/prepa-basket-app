@@ -155,7 +155,7 @@
           {"id": "2", "pos": "aile_g", "balle": true}
         ],
         "defense": [
-          {"id": "D1", "pos": [42, 41]}
+          {"id": "D1", "pos": [36, 29]}
         ],
         "fleches": [
           {"type": "dribble", "de": "2", "vers": [17, 32]},
@@ -163,7 +163,7 @@
         ],
         "etiquettes": [
           {"pos": [15, 24], "texte": "1 dribble max"},
-          {"pos": [62, 21], "texte": "passe retour"}
+          {"pos": [32, 20], "texte": "passe retour"}
         ]
       }
     }
@@ -352,12 +352,12 @@
         ],
         "fleches": [
           {"type": "dribble", "de": "3", "vers": [63, 47]},
-          {"type": "coupe", "de": "2", "vers": [52, 20]},
+          {"type": "coupe", "de": "2", "vers": [52, 20], "via": [[74, 26]]},
           {"type": "coupe", "de": "1", "vers": "aile_g"}
         ],
         "etiquettes": [
           {"pos": [59, 62], "texte": "2 dribbles max"},
-          {"pos": [63, 28], "texte": "coupe dans le dos"},
+          {"pos": [64, 31], "texte": "coupe dans le dos"},
           {"pos": [13, 29], "texte": "remplace plot"}
         ]
       }

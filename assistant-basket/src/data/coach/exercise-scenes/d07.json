@@ -101,7 +101,7 @@
       "scene": {
         "attaque": [
           {"id": "1", "pos": [58, 56], "balle": true},
-          {"id": "2", "pos": [42, 56]},
+          {"id": "2", "pos": [42, 56], "balle": true},
           {"id": "3", "pos": "aile_d"},
           {"id": "4", "pos": "coin_d"},
           {"id": "5", "pos": "arriere_d"}
@@ -119,11 +119,11 @@
       }
     },
     {
-      "legende": "Mise en route et repères : seul le défenseur voit la couleur montrée par le coach avant la passe ; sur cône jaune, D1 sort court pendant que le passeur sert l'aile droite.",
+      "legende": "Mise en route et repères : seul le défenseur voit la couleur montrée par le coach avant la passe ; sur cône jaune, D1 et D2 sortent court pendant que les passeurs servent l'aile droite et le coin droit.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [58, 56], "balle": true},
-          {"id": "2", "pos": [42, 56]},
+          {"id": "2", "pos": [42, 56], "balle": true},
           {"id": "3", "pos": "aile_d"},
           {"id": "4", "pos": "coin_d"},
           {"id": "5", "pos": "arriere_d"}
@@ -134,31 +134,33 @@
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "3"},
+          {"type": "passe", "de": "2", "vers": "4"},
           {"type": "coupe", "de": "D1", "vers": [71, 35]},
-          {"type": "coupe", "de": "D2", "vers": [86, 15]}
+          {"type": "coupe", "de": "D2", "vers": [74, 15]}
         ],
         "etiquettes": [
           {"pos": "fond", "texte": "cône jaune (court)"},
-          {"pos": [71, 28], "texte": "D1 freine loin"}
+          {"pos": [71, 28], "texte": "D1/D2 freinent loin"}
         ]
       }
     },
     {
-      "legende": "Manche côté droit : face à D1 arrêté court sur consigne jaune, l'attaquant lit la sortie en moins d'une demi-seconde et déclenche un tir direct sans poser de dribble.",
+      "legende": "Manche côté droit : face à D1 et D2 arrêtés court sur consigne jaune, chaque attaquant lit la sortie en moins d'une demi-seconde et déclenche un tir direct sans poser de dribble.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [58, 56]},
           {"id": "2", "pos": [42, 56]},
           {"id": "3", "pos": "aile_d", "balle": true},
-          {"id": "4", "pos": "coin_d"},
+          {"id": "4", "pos": "coin_d", "balle": true},
           {"id": "5", "pos": "arriere_d"}
         ],
         "defense": [
           {"id": "D1", "pos": [71, 35]},
-          {"id": "D2", "pos": [86, 15]}
+          {"id": "D2", "pos": [74, 15]}
         ],
         "fleches": [
-          {"type": "tir", "de": "3", "vers": "cercle"}
+          {"type": "tir", "de": "3", "vers": "cercle"},
+          {"type": "tir", "de": "4", "vers": "cercle"}
         ],
         "etiquettes": [
           {"pos": "fond", "texte": "cône jaune (court)"},
@@ -532,7 +534,7 @@
       }
     },
     {
-      "legende": "Manche 2 : face à D2 lancé pied haut, l'ailier attaque aussitôt ce pied avancé vers la raquette et fixe l'aide de D4 pendant que D3 et D5 resserrent côté opposé.",
+      "legende": "Manche 2 : face à D2 lancé pied haut, l'ailier attaque aussitôt ce pied avancé vers la raquette et fixe l'aide de D4 pendant que D3 et D5 resserrent côté opposé dans la raquette.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -551,8 +553,8 @@
         "fleches": [
           {"type": "dribble", "de": "2", "vers": [68, 26]},
           {"type": "coupe", "de": "D4", "vers": [61, 19]},
-          {"type": "coupe", "de": "D3", "vers": [32, 34]},
-          {"type": "coupe", "de": "D5", "vers": [31, 17]}
+          {"type": "coupe", "de": "D3", "vers": [49, 25]},
+          {"type": "coupe", "de": "D5", "vers": [50, 16]}
         ],
         "etiquettes": [
           {"pos": [84, 50], "texte": "attaque pied haut"},
@@ -573,9 +575,9 @@
         "defense": [
           {"id": "D1", "pos": [50, 45]},
           {"id": "D2", "pos": [77, 38]},
-          {"id": "D3", "pos": [32, 34]},
+          {"id": "D3", "pos": [49, 25]},
           {"id": "D4", "pos": [61, 19]},
-          {"id": "D5", "pos": [31, 17]}
+          {"id": "D5", "pos": [50, 16]}
         ],
         "fleches": [
           {"type": "passe", "de": "2", "vers": "4"}

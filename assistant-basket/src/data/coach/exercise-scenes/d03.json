@@ -262,10 +262,10 @@
   ],
   "d03-e4": [
     {
-      "legende": "En 4c4, quatre attaquants partent de la ligne de fond pour contourner un plot au milieu de terrain face aux quatre défenseurs ; une équipe attend derrière le fond.",
+      "legende": "En 4c4, quatre attaquants partent sans ballon de la ligne de fond pour contourner un plot au milieu de terrain face aux quatre défenseurs ; une équipe attend derrière le fond.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [22, 10], "balle": true},
+          {"id": "1", "pos": [22, 10]},
           {"id": "2", "pos": [34, 10]},
           {"id": "3", "pos": [66, 10]},
           {"id": "4", "pos": [78, 10]}
@@ -300,7 +300,7 @@
           {"id": "D4", "pos": [56, 22]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "1", "vers": "sommet"},
+          {"type": "dribble", "de": "1", "vers": "sommet"},
           {"type": "coupe", "de": "2", "vers": "aile_d"},
           {"type": "coupe", "de": "3", "vers": "aile_g"},
           {"type": "coupe", "de": "4", "vers": "bloc_d"}
@@ -355,7 +355,7 @@
         ],
         "etiquettes": [
           {"pos": [69, 68], "texte": "passe de relais"},
-          {"pos": "raquette", "texte": "haut occupé (16 s)"}
+          {"pos": [50, 76], "texte": "haut occupé (16 s)"}
         ]
       }
     }

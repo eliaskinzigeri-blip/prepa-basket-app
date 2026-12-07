@@ -310,26 +310,28 @@
       }
     },
     {
-      "legende": "Manche 2 : la défense presse le porteur et le sommet pendant que D3 ferme l'aile gauche ; 3 punit par une coupe dans le dos vers le cercle (+2 points si panier).",
+      "legende": "Manche 2 : D1 presse le porteur 1 au sommet pendant que D2 et D3 ferment les ailes ; 2 offre un V-cut et 3 punit dans le dos vers le cercle (+2 points si panier).",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet"},
-          {"id": "2", "pos": [82, 48], "balle": true},
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": [82, 48]},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
           {"id": "D1", "pos": [50, 51]},
-          {"id": "D2", "pos": [77, 45]},
+          {"id": "D2", "pos": [73, 44]},
           {"id": "D3", "pos": [27, 44]},
           {"id": "D4", "pos": [80, 17]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "3", "vers": "cercle"}
+          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "coupe", "de": "2", "vers": [84, 52], "via": [[66, 33]]}
         ],
         "etiquettes": [
           {"pos": [50, 64], "texte": "pression sur porteur"},
-          {"pos": [46, 15], "texte": "coupe dos (+2)"}
+          {"pos": [46, 15], "texte": "coupe dos (+2)"},
+          {"pos": [84, 57], "texte": "V-cut en chaîne"}
         ]
       }
     }

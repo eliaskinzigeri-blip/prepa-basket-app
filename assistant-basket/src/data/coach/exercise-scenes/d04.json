@@ -364,7 +364,7 @@
   ],
   "d04-e5": [
     {
-      "legende": "En 5c5 (16 s par possession), les cinq attaquants démarrent au sommet face aux cinq défenseurs ; les remplaçants attendent derrière la ligne de fond et le coach juge les contestations sur le côté.",
+      "legende": "En 5c5 (16 s par possession), les cinq attaquants s'installent en 5 extérieurs (balle au sommet) face aux cinq défenseurs ; les remplaçants attendent derrière la ligne de fond et le coach juge les contestations sur le côté.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -384,7 +384,7 @@
         "etiquettes": [
           {"pos": "fond_g", "texte": "remplaçants"},
           {"pos": "touche_d", "texte": "coach (juge)"},
-          {"pos": [50, 64], "texte": "5c5 (16 s / poss.)"}
+          {"pos": [50, 64], "texte": "5 extérieurs (16 s)"}
         ]
       }
     },
@@ -399,70 +399,70 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 44]},
-          {"id": "D2", "pos": [72, 36]},
-          {"id": "D3", "pos": [30, 35]},
-          {"id": "D4", "pos": [76, 21]},
-          {"id": "D5", "pos": [23, 18]}
+          {"id": "D1", "pos": [50, 43]},
+          {"id": "D2", "pos": [68, 35]},
+          {"id": "D3", "pos": [32, 35]},
+          {"id": "D4", "pos": [81, 18]},
+          {"id": "D5", "pos": [26, 18]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [56, 26]}
+          {"type": "dribble", "de": "1", "vers": [57, 23]}
         ],
         "etiquettes": [
           {"pos": [62, 39], "texte": "fixer la défense"},
-          {"pos": "touche_d", "texte": "coach (juge)"}
+          {"pos": "touche_d", "texte": "tir contesté = 0 pt"}
         ]
       }
     },
     {
-      "legende": "1 ressort la balle vers 2 sur l'aile droite alors que le défenseur du coin (D4) commence à fermer pour contester le tir.",
+      "legende": "1 ressort la balle vers 2 sur l'aile droite alors que D2 revient fort pour contester le tir, tandis que D5 a aidé côté faible dans la raquette.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [56, 26], "balle": true},
+          {"id": "1", "pos": [57, 23], "balle": true},
           {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"},
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 32]},
-          {"id": "D2", "pos": [71, 33]},
-          {"id": "D3", "pos": [32, 34]},
-          {"id": "D4", "pos": [72, 24]},
-          {"id": "D5", "pos": [25, 18]}
+          {"id": "D1", "pos": [52, 28]},
+          {"id": "D2", "pos": [74, 37]},
+          {"id": "D3", "pos": [35, 34]},
+          {"id": "D4", "pos": [82, 19]},
+          {"id": "D5", "pos": [39, 19]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": [85, 49], "texte": "D4 vient contester"},
-          {"pos": "touche_d", "texte": "tir contesté = 0 pt"}
+          {"pos": [84, 49], "texte": "D2 sort contester"},
+          {"pos": [14, 22], "texte": "5 libre coin faible"}
         ]
       }
     },
     {
-      "legende": "Lors de la correction et en manche 2, 2 refuse le tir contesté par D4 et joue la passe supplémentaire vers 4 ouvert dans le coin (+2 bonus).",
+      "legende": "Lors de la correction et en manche 2, 2 refuse le tir contesté par D2 et joue la passe supplémentaire en traversant le couloir vers 5 grand ouvert dans le coin côté faible (+2 bonus).",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [56, 26]},
+          {"id": "1", "pos": [57, 23]},
           {"id": "2", "pos": "aile_d", "balle": true},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"},
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [53, 32]},
-          {"id": "D2", "pos": [70, 31]},
-          {"id": "D3", "pos": [34, 32]},
-          {"id": "D4", "pos": [78, 37]},
-          {"id": "D5", "pos": [26, 18]}
+          {"id": "D1", "pos": [52, 27]},
+          {"id": "D2", "pos": [78, 39]},
+          {"id": "D3", "pos": [35, 34]},
+          {"id": "D4", "pos": [82, 19]},
+          {"id": "D5", "pos": [39, 19]}
         ],
         "fleches": [
-          {"type": "passe", "de": "2", "vers": "4"}
+          {"type": "passe", "de": "2", "vers": "5"}
         ],
         "etiquettes": [
           {"pos": [68, 46], "texte": "refus tir contesté"},
-          {"pos": [84, 21], "texte": "extra pass (+2 pts)"}
+          {"pos": [16, 22], "texte": "extra pass (+2 pts)"}
         ]
       }
     }
@@ -533,7 +533,7 @@
           {"id": "D1", "pos": [50, 46]},
           {"id": "D2", "pos": [78, 38]},
           {"id": "D3", "pos": [30, 35]},
-          {"id": "D4", "pos": [70, 21]},
+          {"id": "D4", "pos": [66, 21]},
           {"id": "D5", "pos": [24, 18]}
         ],
         "fleches": [
@@ -560,14 +560,15 @@
           {"id": "D1", "pos": [50, 46]},
           {"id": "D2", "pos": [78, 38]},
           {"id": "D3", "pos": [30, 35]},
-          {"id": "D4", "pos": [79, 18]},
+          {"id": "D4", "pos": [70, 20]},
           {"id": "D5", "pos": [24, 18]}
         ],
         "fleches": [
           {"type": "tir", "de": "4", "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": [85, 25], "texte": "4 feux verts (+2/+3)"},
+          {"pos": [63, 27], "texte": "D4 loin : tir ouvert"},
+          {"pos": [86, 22], "texte": "feu vert (+2 bonus)"},
           {"pos": "touche_g", "texte": "marqueur : feu vert !"}
         ]
       }
