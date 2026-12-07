@@ -364,7 +364,7 @@
   ],
   "d04-e5": [
     {
-      "legende": "En 5c5 (16 s par possession), les cinq attaquants s'installent en 5 extérieurs (balle au sommet) face aux cinq défenseurs ; les remplaçants attendent derrière la ligne de fond et le coach juge les contestations sur le côté.",
+      "legende": "En 5c5 sur demi-terrain (16 s par possession), l'attaque démarre au sommet face aux cinq défenseurs tandis que les remplaçants attendent derrière la ligne de fond et que le coach juge sur le côté.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -384,12 +384,12 @@
         "etiquettes": [
           {"pos": "fond_g", "texte": "remplaçants"},
           {"pos": "touche_d", "texte": "coach (juge)"},
-          {"pos": [50, 64], "texte": "5 extérieurs (16 s)"}
+          {"pos": [50, 64], "texte": "5c5 (16 s / poss.)"}
         ]
       }
     },
     {
-      "legende": "En manche 1, 1 attaque la raquette en dribble pour fixer la défense ; tout tir contesté hors raquette par une main à moins d'un bras est annulé.",
+      "legende": "Au briefing, le coach rappelle la valeur des zones : finir près du cercle ou trouver un tir ouvert équilibré après circulation de balle.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -399,77 +399,108 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 43]},
-          {"id": "D2", "pos": [68, 35]},
-          {"id": "D3", "pos": [32, 35]},
-          {"id": "D4", "pos": [81, 18]},
-          {"id": "D5", "pos": [26, 18]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [83, 17]},
+          {"id": "D5", "pos": [17, 17]}
         ],
-        "fleches": [
-          {"type": "dribble", "de": "1", "vers": [57, 23]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [62, 39], "texte": "fixer la défense"},
-          {"pos": "touche_d", "texte": "tir contesté = 0 pt"}
+          {"pos": [50, 22], "texte": "cercle = 2 pts"},
+          {"pos": [16, 49], "texte": "tir ouvert après passe"},
+          {"pos": "touche_d", "texte": "briefing : zones clés"}
         ]
       }
     },
     {
-      "legende": "1 ressort la balle vers 2 sur l'aile droite alors que D2 revient fort pour contester le tir, tandis que D5 a aidé côté faible dans la raquette.",
+      "legende": "En manche 1 (5 min), 2 attaque depuis l'aile droite et déclenche un tir à mi-distance contesté par D2 à moins d'un bras. Le coach annule le tir au score et rend aussitôt la balle à la défense.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [57, 23], "balle": true},
-          {"id": "2", "pos": "aile_d"},
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [68, 34], "balle": true},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"},
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 28]},
-          {"id": "D2", "pos": [74, 37]},
+          {"id": "D1", "pos": [52, 36]},
+          {"id": "D2", "pos": [65, 29]},
           {"id": "D3", "pos": [35, 34]},
-          {"id": "D4", "pos": [82, 19]},
-          {"id": "D5", "pos": [39, 19]}
+          {"id": "D4", "pos": [66, 19]},
+          {"id": "D5", "pos": [36, 19]}
         ],
         "fleches": [
-          {"type": "passe", "de": "1", "vers": "2"}
+          {"type": "tir", "de": "2", "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": [84, 49], "texte": "D2 sort contester"},
-          {"pos": [14, 22], "texte": "5 libre coin faible"}
+          {"pos": [68, 42], "texte": "tir contesté = 0 pt"},
+          {"pos": "touche_d", "texte": "balle à la défense"}
         ]
       }
     },
     {
-      "legende": "Lors de la correction et en manche 2, 2 refuse le tir contesté par D2 et joue la passe supplémentaire en traversant le couloir vers 5 grand ouvert dans le coin côté faible (+2 bonus).",
+      "legende": "Lors de la correction rapide, le coach fige l'action et montre deux passes supplémentaires possibles depuis 2 (vers 4 dans le coin droit ou vers 5 à l'opposé) pour ouvrir un tir parfait.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [57, 23]},
-          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [68, 34], "balle": true},
           {"id": "3", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"},
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 27]},
-          {"id": "D2", "pos": [78, 39]},
+          {"id": "D1", "pos": [52, 36]},
+          {"id": "D2", "pos": [65, 29]},
           {"id": "D3", "pos": [35, 34]},
-          {"id": "D4", "pos": [82, 19]},
-          {"id": "D5", "pos": [39, 19]}
+          {"id": "D4", "pos": [66, 19]},
+          {"id": "D5", "pos": [36, 19]}
         ],
         "fleches": [
+          {"type": "passe", "de": "2", "vers": "4"},
           {"type": "passe", "de": "2", "vers": "5"}
         ],
         "etiquettes": [
-          {"pos": [68, 46], "texte": "refus tir contesté"},
-          {"pos": [16, 22], "texte": "extra pass (+2 pts)"}
+          {"pos": "touche_d", "texte": "correction coach"},
+          {"pos": [83, 22], "texte": "extra pass 1 : coin"},
+          {"pos": [17, 22], "texte": "extra pass 2 : opposé"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 (5 min), 2 joue la passe supplémentaire vers 4 ouvert dans le coin droit, qui prend le tir équilibré (+2 bonus). 3 et 5 chargent le rebond pendant que 1 recule en sécurité.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [68, 34]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d", "balle": true},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 36]},
+          {"id": "D2", "pos": [65, 29]},
+          {"id": "D3", "pos": [35, 34]},
+          {"id": "D4", "pos": [68, 19]},
+          {"id": "D5", "pos": [36, 19]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "4", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": [44, 22]},
+          {"type": "coupe", "de": "5", "vers": [40, 15]},
+          {"type": "coupe", "de": "1", "vers": [50, 62]}
+        ],
+        "etiquettes": [
+          {"pos": [83, 22], "texte": "tir ouvert (+2 bonus)"},
+          {"pos": [44, 28], "texte": "2 rebond, 1 sécurité"},
+          {"pos": "touche_d", "texte": "coach : +2 bonus !"}
         ]
       }
     }
   ],
   "d04-e6": [
     {
-      "legende": "Match à thème 5c5 tout-terrain : cinq attaquants font face à cinq défenseurs en chasubles ; les remplaçants et le marqueur sont sur le banc et le coach annonce bonus et malus en direct.",
+      "legende": "Match à thème 5c5 tout-terrain : les cinq attaquants font face aux cinq défenseurs en chasubles de couleur différente ; les remplaçants et le marqueur sont sur le banc et le coach annonce bonus et malus.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -494,7 +525,32 @@
       }
     },
     {
-      "legende": "En première mi-temps, sur contre-attaque, 1 fixe D1 dans l'axe et sert 5 près du cercle pour un double-pas ouvert (+1 bonus) plutôt qu'un tir contesté de loin.",
+      "legende": "Avant le coup d'envoi, le coach rappelle les quatre feux verts (ouvert, équilibré, portée, moment) et explique les bonus (+1/+2) et malus (-1) du match.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [83, 17]},
+          {"id": "D5", "pos": [17, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 64], "texte": "4 feux verts = tir OK"},
+          {"pos": "touche_g", "texte": "bonus +1/+2, malus -1"},
+          {"pos": "touche_d", "texte": "briefing barème"}
+        ]
+      }
+    },
+    {
+      "legende": "En première mi-temps (6 min), sur transition, 1 fixe D1 dans l'axe et sert 5 près du cercle pour un double-pas ouvert. Le coach valide aussitôt le bonus de +1 point annoncé au marqueur.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 38], "balle": true},
@@ -511,16 +567,43 @@
           {"id": "D5", "pos": [58, 22]}
         ],
         "fleches": [
-          {"type": "passe", "de": "1", "vers": "5"}
+          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "tir", "de": "5", "vers": "cercle"}
         ],
         "etiquettes": [
           {"pos": [28, 14], "texte": "double-pas (+1 bonus)"},
-          {"pos": "touche_g", "texte": "banc + marqueur"}
+          {"pos": "touche_d", "texte": "coach : Feu vert +1"},
+          {"pos": "touche_g", "texte": "marqueur note +1"}
         ]
       }
     },
     {
-      "legende": "En deuxième mi-temps, dans les 6 dernières secondes de possession, 2 est contesté par D2 sur l'aile droite : il évite le malus (-1 pt) et joue la passe supplémentaire vers 4.",
+      "legende": "Au bilan de la mi-temps, le coach partage le ratio bons tirs sur tirs forcés noté par le marqueur et fixe à chaque équipe un objectif pour la seconde période.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [78, 42]},
+          {"id": "2", "pos": [82, 48]},
+          {"id": "3", "pos": [76, 52]},
+          {"id": "4", "pos": [85, 36]},
+          {"id": "5", "pos": [88, 44], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [20, 42]},
+          {"id": "D2", "pos": [16, 48]},
+          {"id": "D3", "pos": [22, 52]},
+          {"id": "D4", "pos": [14, 36]},
+          {"id": "D5", "pos": [18, 44]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "ratio bons / forcés"},
+          {"pos": "touche_g", "texte": "bilan mi-temps"},
+          {"pos": [50, 46], "texte": "objectif 2e période"}
+        ]
+      }
+    },
+    {
+      "legende": "En deuxième mi-temps (5 min), dans les 6 dernières secondes d'horloge, 2 est contesté par D2 sur l'aile droite. Il évite le malus et joue la passe supplémentaire vers 4 ouvert dans le coin droit.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -537,39 +620,38 @@
           {"id": "D5", "pos": [24, 18]}
         ],
         "fleches": [
-          {"type": "passe", "de": "2", "vers": "4"}
+          {"type": "passe", "de": "2", "vers": "4"},
+          {"type": "tir", "de": "4", "vers": "cercle"}
         ],
         "etiquettes": [
           {"pos": [69, 46], "texte": "malus -1 évité"},
           {"pos": [82, 21], "texte": "passe suppl. (+2 pts)"},
-          {"pos": "touche_d", "texte": "fin des 24 s (6 s)"}
+          {"pos": "touche_d", "texte": "6 dernières s (24 s)"}
         ]
       }
     },
     {
-      "legende": "4 reçoit dans le coin droit sans main à moins d'un bras et prend le tir en réception « feu vert » (+2 bonus après passe supplémentaire), comptabilisé par le marqueur.",
+      "legende": "Au débriefing final, le coach annonce le score total avec bonus et malus, puis récompense l'équipe ayant pris le meilleur pourcentage de tirs « feu vert ».",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": "sommet"},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "aile_g"},
-          {"id": "4", "pos": "coin_d", "balle": true},
-          {"id": "5", "pos": "coin_g"}
+          {"id": "1", "pos": [42, 48]},
+          {"id": "2", "pos": [56, 48]},
+          {"id": "3", "pos": [38, 56]},
+          {"id": "4", "pos": [62, 56], "balle": true},
+          {"id": "5", "pos": [50, 58]}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 46]},
-          {"id": "D2", "pos": [78, 38]},
-          {"id": "D3", "pos": [30, 35]},
-          {"id": "D4", "pos": [70, 20]},
-          {"id": "D5", "pos": [24, 18]}
+          {"id": "D1", "pos": [42, 34]},
+          {"id": "D2", "pos": [56, 34]},
+          {"id": "D3", "pos": [36, 28]},
+          {"id": "D4", "pos": [62, 28]},
+          {"id": "D5", "pos": [50, 26]}
         ],
-        "fleches": [
-          {"type": "tir", "de": "4", "vers": "cercle"}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [63, 27], "texte": "D4 loin : tir ouvert"},
-          {"pos": [86, 22], "texte": "feu vert (+2 bonus)"},
-          {"pos": "touche_g", "texte": "marqueur : feu vert !"}
+          {"pos": "touche_g", "texte": "score total final"},
+          {"pos": "touche_d", "texte": "coach : débriefing"},
+          {"pos": [50, 42], "texte": "meilleur % feu vert"}
         ]
       }
     }

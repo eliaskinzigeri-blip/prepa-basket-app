@@ -362,7 +362,7 @@
   ],
   "d03-e5": [
     {
-      "legende": "En 5c5 avec numéros de poste 1 à 5, l'attaque se place en 4 extérieurs (sommet, deux ailes, coin gauche) et 1 intérieur au bloc bas droit face à la défense ; le coach note les points sur le bord.",
+      "legende": "Mise en place en 5c5 : chaque joueur porte un dossard de 1 à 5, placé en 4 extérieurs et 1 intérieur au bloc bas droit face à la défense. Le coach note les points depuis le bord du terrain.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -386,7 +386,32 @@
       }
     },
     {
-      "legende": "En série 1, chaque joueur applique la mission de son numéro : 1 dirige le jeu, 3 coupe de l'aile gauche vers le cercle pendant que 4 et 5 gardent les deux côtés équilibrés.",
+      "legende": "Rappel des 5 missions : avant de jouer, chaque joueur résume en une phrase le rôle de son numéro (1 organise, 2 écarte au tir, 3 coupe, 4 s'ajuste au coin ou coude, 5 ancre la raquette).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "bloc_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [18, 18]},
+          {"id": "D5", "pos": [57, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 65], "texte": "1 mène / 2 tire"},
+          {"pos": [22, 26], "texte": "3 coupe / 4 écarte"},
+          {"pos": [60, 9], "texte": "5 ancre bloc bas"}
+        ]
+      }
+    },
+    {
+      "legende": "Série 1 (deux séquences avant le coup de sifflet) : 3 coupe de l'aile gauche au cercle et 1 le sert pour la passe décisive (+1 point). Au bout de deux possessions, chacun décale d'un poste.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -403,40 +428,17 @@
           {"id": "D5", "pos": [57, 18]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "3", "vers": "cercle"}
-        ],
-        "etiquettes": [
-          {"pos": [37, 27], "texte": "coupe du 3"}
-        ]
-      }
-    },
-    {
-      "legende": "1 délivre la passe décisive à 3 arrivé au cercle pour valider le bonus de mission (+1 point).",
-      "scene": {
-        "attaque": [
-          {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "3", "pos": "cercle"},
-          {"id": "4", "pos": "coin_g"},
-          {"id": "5", "pos": "bloc_d"}
-        ],
-        "defense": [
-          {"id": "D1", "pos": [50, 47]},
-          {"id": "D2", "pos": [73, 37]},
-          {"id": "D3", "pos": [34, 24]},
-          {"id": "D4", "pos": [18, 18]},
-          {"id": "D5", "pos": [57, 18]}
-        ],
-        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "cercle"},
           {"type": "passe", "de": "1", "vers": "3"}
         ],
         "etiquettes": [
-          {"pos": "raquette", "texte": "passe du 1 (+1 pt)"}
+          {"pos": "raquette", "texte": "passe 1→3 (+1 pt)"},
+          {"pos": "touche_d", "texte": "sifflet après 2 séq."}
         ]
       }
     },
     {
-      "legende": "En série 2 après le coup de sifflet de rotation (1→2→3→4→5→1), le nouveau 5 monte poser l'écran pour 1 pendant que 2 et 4 écartent dans les coins.",
+      "legende": "Série 2 : après plusieurs rotations (1→2→3→4→5→1), chacun expérimente les postes 3, 4 et 5 en jeu réel. Le nouveau pivot 5 monte poser un écran pour 1 pendant que 2 et 4 écartent dans les coins.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -457,15 +459,40 @@
           {"type": "dribble", "de": "1", "vers": [64, 42]}
         ],
         "etiquettes": [
-          {"pos": "touche_d", "texte": "sifflet : rotation"},
-          {"pos": [50, 66], "texte": "1→2→3→4→5→1"}
+          {"pos": "touche_d", "texte": "rotations 3, 4 et 5"},
+          {"pos": [50, 66], "texte": "1→2→3→4→5→1"},
+          {"pos": [62, 34], "texte": "nouveau 5 pose écran"}
+        ]
+      }
+    },
+    {
+      "legende": "Bilan collectif : après les cinq rotations, le coach demande aux joueurs quel poste a été le plus difficile à lire en match et pourquoi.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [64, 42], "balle": true},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": [53, 47]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 43]},
+          {"id": "D2", "pos": [80, 18]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [18, 18]},
+          {"id": "D5", "pos": [58, 34]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "bilan : poste dur ?"},
+          {"pos": [50, 66], "texte": "pourquoi difficile ?"}
         ]
       }
     }
   ],
   "d03-e6": [
     {
-      "legende": "Match 5c5 tout-terrain : la défense presse dès la remontée de balle (D1 sur 1) ; le marqueur sur le banc, les remplaçants et le coach suivent depuis le bord du terrain.",
+      "legende": "Mise en place du match 5c5 tout-terrain : la défense presse la remontée de balle puis se replace en individuel demi-terrain. Le banc tient le score à gauche et le coach annonce les bonus à droite.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [48, 76], "balle": true},
@@ -485,12 +512,12 @@
         "etiquettes": [
           {"pos": "touche_g", "texte": "banc : score + remp."},
           {"pos": "touche_d", "texte": "coach : bonus"},
-          {"pos": [33, 73], "texte": "presse sur 1"}
+          {"pos": [33, 73], "texte": "presse tout-terrain"}
         ]
       }
     },
     {
-      "legende": "Sous presse sur 1, 2 reçoit le relais court (+1 bonus après attaque organisée) pendant que 1 et 3 gagnent le demi-terrain et que 5 s'écarte au coin droit.",
+      "legende": "Briefing d'avant-match : le coach rappelle les trois attentes clés : offrir un relais sur presse (2), ne laisser qu'un intérieur dans la raquette et exploiter l'espace quand le grand s'écarte.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [48, 76], "balle": true},
@@ -508,18 +535,18 @@
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"},
-          {"type": "coupe", "de": "1", "vers": "sommet"},
           {"type": "coupe", "de": "3", "vers": "aile_g"},
           {"type": "coupe", "de": "5", "vers": "coin_d"}
         ],
         "etiquettes": [
-          {"pos": [70, 72], "texte": "relais court (+1 pt)"},
-          {"pos": [82, 21], "texte": "5 s'écarte"}
+          {"pos": [70, 72], "texte": "1. relais sur presse"},
+          {"pos": [80, 26], "texte": "2. 1 seul intérieur"},
+          {"pos": "raquette", "texte": "3. couper si 5 sort"}
         ]
       }
     },
     {
-      "legende": "En individuel demi-terrain, 2 passe à 1 au sommet et rejoint l'aile droite pendant que 3 coupe dans la raquette libérée par 5 écarté (+1 bonus).",
+      "legende": "Première mi-temps en jeu continu : 2 renverse vers 1 au sommet puis libère l'aile droite tandis que 3 coupe dans la raquette vidée par 5. Le coach annonce immédiatement le bonus de complémentarité.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -542,12 +569,12 @@
         ],
         "etiquettes": [
           {"pos": "raquette", "texte": "coupe raquette (+1)"},
-          {"pos": [80, 28], "texte": "1 seul près cercle"}
+          {"pos": "touche_d", "texte": "bonus immédiat"}
         ]
       }
     },
     {
-      "legende": "La coupe de 3 attire D5 : 1 sert 5 ouvert dans le coin droit pour le tir extérieur tandis que 2 recule couper la relance en sécurité arrière.",
+      "legende": "Temps mort coach après les remplacements : les entrants annoncent leur fonction à voix haute et ajustent leurs zones (3 ressort à l'aile, 2 assure l'équilibre). Le jeu repart ensuite sous presse.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -561,16 +588,67 @@
           {"id": "D2", "pos": [73, 37]},
           {"id": "D3", "pos": [34, 24]},
           {"id": "D4", "pos": [20, 18]},
-          {"id": "D5", "pos": [60, 17]}
+          {"id": "D5", "pos": [78, 18]}
         ],
         "fleches": [
-          {"type": "passe", "de": "1", "vers": "5"},
+          {"type": "coupe", "de": "3", "vers": "aile_g"},
           {"type": "coupe", "de": "2", "vers": "bas"}
         ],
         "etiquettes": [
-          {"pos": [50, 85], "texte": "sécurité arrière"},
-          {"pos": [63, 8], "texte": "D5 aide sur 3"},
-          {"pos": [84, 22], "texte": "tir ouvert de 5"}
+          {"pos": "touche_d", "texte": "temps mort : remp."},
+          {"pos": "touche_g", "texte": "annoncer sa fonction"},
+          {"pos": [50, 74], "texte": "sécurité arrière"}
+        ]
+      }
+    },
+    {
+      "legende": "Deuxième mi-temps avec pression tout-terrain renforcée : 2 vient offrir un relais court à 1 bloqué en remontée de balle (+1 point bonus). 1 enchaîne vers le sommet pour lancer l'attaque.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [48, 76], "balle": true},
+          {"id": "2", "pos": [70, 68]},
+          {"id": "3", "pos": [28, 56]},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [49, 69]},
+          {"id": "D2", "pos": [64, 58]},
+          {"id": "D3", "pos": [32, 46]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [78, 18]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"},
+          {"type": "coupe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": [32, 74], "texte": "presse renforcée"},
+          {"pos": [74, 76], "texte": "relais du 2 (+1 pt)"}
+        ]
+      }
+    },
+    {
+      "legende": "Débriefing final : le coach annonce le score total avec les bonus inscrits au banc. Il cite deux exemples concrets de bonne adaptation de rôle observés pendant le match.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [70, 68], "balle": true},
+          {"id": "3", "pos": [28, 56]},
+          {"id": "4", "pos": "coin_g"},
+          {"id": "5", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [68, 56]},
+          {"id": "D3", "pos": [30, 44]},
+          {"id": "D4", "pos": [20, 18]},
+          {"id": "D5", "pos": [78, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "score final annoncé"},
+          {"pos": "touche_d", "texte": "2 exemples adaptation"}
         ]
       }
     }

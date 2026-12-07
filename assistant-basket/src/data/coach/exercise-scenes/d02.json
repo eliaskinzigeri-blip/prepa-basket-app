@@ -381,7 +381,7 @@
   ],
   "d02-e5": [
     {
-      "legende": "Mise en place en 5c5 en 5 extérieurs : les cinq attaquants occupent les postes derrière l'arc en laissant la raquette vide ; les remplaçants sont derrière la ligne de fond et le coach sur la touche face aux lancers francs.",
+      "legende": "Organisation en 5c5 : les cinq attaquants démarrent derrière l'arc en 5 extérieurs, raquette vide, face aux cinq défenseurs. Les remplaçants attendent derrière la ligne de fond et le coach se place sur la touche face aux lancers francs.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -406,7 +406,7 @@
       }
     },
     {
-      "legende": "Manche 1 (raquette interdite à l'arrêt) : le sommet passe à l'aile droite puis traverse la raquette au cercle et ressort aussitôt au coin opposé ; l'aile gauche remplace au sommet et le coin gauche remonte à l'aile.",
+      "legende": "Rappel des mouvements en 5 extérieurs : après la passe à l'aile, 1 coupe au cercle puis ressort au coin opposé. Simultanément, 3 remplace au sommet et 5 remonte à l'aile gauche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -429,41 +429,67 @@
           {"type": "coupe", "de": "5", "vers": "aile_g"}
         ],
         "etiquettes": [
-          {"pos": [50, 20], "texte": "passage sans arrêt"},
+          {"pos": [50, 20], "texte": "coupe sans arrêt"},
           {"pos": [32, 52], "texte": "remplacement sommet"}
         ]
       }
     },
     {
-      "legende": "Pause coaching : quand l'aile droite pénètre, le coach corrige l'oubli du coin côté faible et demande au sommet d'élargir les angles sans fermer le couloir.",
+      "legende": "Manche 1 de 5 minutes : la raquette reste interdite à l'arrêt, permettant à 2 d'attaquer l'espace en dribble. Le coach compte les 2 secondes depuis la touche.",
       "scene": {
         "attaque": [
           {"id": "2", "pos": "aile_d", "balle": true},
           {"id": "3", "pos": "sommet"},
           {"id": "5", "pos": "aile_g"},
           {"id": "4", "pos": "coin_d"},
-          {"id": "1", "pos": "coin_g"}
+          {"id": "1", "pos": [16, 26]}
         ],
         "defense": [
           {"id": "D2", "pos": [75, 38]},
           {"id": "D1", "pos": [50, 47]},
           {"id": "D3", "pos": [27, 37]},
           {"id": "D4", "pos": [78, 18]},
-          {"id": "D5", "pos": [22, 18]}
+          {"id": "D5", "pos": [22, 22]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "2", "vers": [65, 25]},
-          {"type": "coupe", "de": "3", "vers": [38, 56]}
+          {"type": "dribble", "de": "2", "vers": [65, 25]}
         ],
         "etiquettes": [
-          {"pos": "touche_g", "texte": "pause coaching"},
-          {"pos": [14, 24], "texte": "tenir coin faible"},
-          {"pos": [50, 64], "texte": "élargir les angles"}
+          {"pos": "raquette", "texte": "interdit de s'arrêter"},
+          {"pos": "touche_g", "texte": "manche 1 (5 min)"}
         ]
       }
     },
     {
-      "legende": "Manche 2 : après pénétration de l'aile droite et aide de D4, le porteur ressort immédiatement la balle vers le coin droit resté ouvert pour le bonus (+1 point).",
+      "legende": "Pause coaching : le coach corrige l'oubli du coin côté faible en replaçant 1 dans le coin gauche. Il demande aussi à 3 d'accélérer son remplacement et d'élargir l'angle au sommet.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": [65, 25], "balle": true},
+          {"id": "3", "pos": "sommet"},
+          {"id": "5", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "1", "pos": [16, 26]}
+        ],
+        "defense": [
+          {"id": "D2", "pos": [72, 31]},
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [60, 19]},
+          {"id": "D5", "pos": [22, 22]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "coin_g"},
+          {"type": "coupe", "de": "3", "vers": [38, 56]}
+        ],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "pause coaching"},
+          {"pos": [14, 20], "texte": "tenir coin faible"},
+          {"pos": [50, 64], "texte": "remplacer vite sommet"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 (revanche sur 5 minutes, rôles inversés) : les cinq espaces extérieurs sont tenus et 2 ressort aussitôt la balle vers 4 dans le coin droit pour le bonus de +1 point.",
       "scene": {
         "attaque": [
           {"id": "2", "pos": [65, 25], "balle": true},
@@ -484,14 +510,15 @@
         ],
         "etiquettes": [
           {"pos": [58, 12], "texte": "aide de D4"},
-          {"pos": [86, 24], "texte": "ressortie coin (+1)"}
+          {"pos": [86, 24], "texte": "ressortie (+1 pt)"},
+          {"pos": "touche_g", "texte": "manche 2 (revanche)"}
         ]
       }
     }
   ],
   "d02-e6": [
     {
-      "legende": "Briefing du thème en 5c5 : les cinq attaquants s'installent en 5 extérieurs avec les deux coins occupés face à la défense individuelle ; le banc et le tableau de score sont sur la touche droite et le coach annonce les bonus.",
+      "legende": "Mise en place du match 5c5 : cinq attaquants en 5 extérieurs font face à une défense individuelle avec aide (sans zone). Un remplaçant sur le banc tient le tableau de score à droite et le coach annonce les bonus à gauche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -510,14 +537,12 @@
         "fleches": [],
         "etiquettes": [
           {"pos": "touche_d", "texte": "banc + tableau score"},
-          {"pos": "touche_g", "texte": "coach (bonus)"},
-          {"pos": [86, 26], "texte": "coin occupé"},
-          {"pos": [14, 26], "texte": "coin occupé"}
+          {"pos": "touche_g", "texte": "coach (annonce bonus)"}
         ]
       }
     },
     {
-      "legende": "Mi-temps 1 : les deux coins restent tenus derrière l'arc, ce qui ouvre la raquette vide à la pénétration en dribble du meneur.",
+      "legende": "Briefing du thème : le coach explique le barème récompensant les coins occupés (+2 points sur tir ou double-pas en raquette vide) et les passes de ressortie ou remplacements rapides (+1 point).",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -527,23 +552,24 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 41]},
+          {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [73, 37]},
           {"id": "D3", "pos": [27, 37]},
-          {"id": "D4", "pos": [68, 19]},
-          {"id": "D5", "pos": [22, 18]}
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [20, 18]}
         ],
         "fleches": [
           {"type": "dribble", "de": "1", "vers": [55, 25]}
         ],
         "etiquettes": [
-          {"pos": [50, 19], "texte": "raquette vide"},
-          {"pos": [86, 26], "texte": "coin prêt (+2 pts)"}
+          {"pos": [86, 26], "texte": "coins tenus (+2 pts)"},
+          {"pos": [14, 26], "texte": "ressortie (+1 pt)"},
+          {"pos": "touche_g", "texte": "briefing barème"}
         ]
       }
     },
     {
-      "legende": "L'aide de D4 arrive sur le dribble : le porteur ressort immédiatement la balle vers le coin droit ouvert pour un tir bonus à +2 points annoncé à voix haute.",
+      "legende": "Mi-temps 1 (6 minutes en continu) : face à l'aide de D4, 1 ressort la balle vers 4 resté ouvert dans le coin droit. Le coach annonce aussitôt le bonus de +2 points à voix haute.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [55, 25], "balle": true},
@@ -564,12 +590,40 @@
         ],
         "etiquettes": [
           {"pos": [61, 11], "texte": "aide de D4"},
-          {"pos": [86, 25], "texte": "tir coin (+2 pts)"}
+          {"pos": [86, 25], "texte": "tir coin (+2 pts)"},
+          {"pos": "touche_g", "texte": "mi-temps 1 (6 min)"}
         ]
       }
     },
     {
-      "legende": "Mi-temps 2 après ajustement tactique et rotations des remplaçants : l'attaque enchaîne passe à l'aile, coupe active au cercle et remplacement rapide au sommet (+1 point) pendant que le coin gauche remonte à l'aile.",
+      "legende": "Ajustement tactique entre les deux mi-temps : le coach demande d'accélérer les sorties de raquette et les remplacements au sommet tout en gardant les deux coins occupés.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [55, 25]},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d", "balle": true},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [52, 34]},
+          {"id": "D2", "pos": [71, 34]},
+          {"id": "D3", "pos": [33, 33]},
+          {"id": "D4", "pos": [61, 18]},
+          {"id": "D5", "pos": [25, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "1", "vers": "sommet"}
+        ],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "ajustement coach"},
+          {"pos": [50, 62], "texte": "remplacer plus vite"},
+          {"pos": [14, 26], "texte": "coins toujours tenus"}
+        ]
+      }
+    },
+    {
+      "legende": "Mi-temps 2 avec rotations des remplaçants toutes les 2 minutes : 1 passe à l'aile et coupe activement au cercle. 3 remplace aussitôt au sommet (+1 point) et 5 remonte à l'aile gauche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -595,6 +649,30 @@
           {"pos": "touche_d", "texte": "rotations (2 min)"},
           {"pos": [32, 52], "texte": "remplacement (+1 pt)"},
           {"pos": [50, 20], "texte": "coupeur actif"}
+        ]
+      }
+    },
+    {
+      "legende": "Bilan collectif : le coach annonce le score total en additionnant paniers, bonus et malus inscrits au tableau. Il félicite l'équipe la plus disciplinée dans son spacing.",
+      "scene": {
+        "attaque": [
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "1", "pos": "cercle"},
+          {"id": "3", "pos": "sommet"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 22]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [46, 46]},
+          {"id": "D4", "pos": [80, 18]},
+          {"id": "D5", "pos": [27, 37]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "total paniers + bonus"},
+          {"pos": "touche_g", "texte": "bravo spacing !"}
         ]
       }
     }

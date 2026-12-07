@@ -253,7 +253,7 @@
   ],
   "d01-e4": [
     {
-      "legende": "En 3c3, les attaquants occupent le sommet, l'aile droite et le coin opposé face à trois défenseurs ; le coach observe derrière le panier et l'équipe en attente fournit un arbitre.",
+      "legende": "Mise en place en 3c3 : les attaquants occupent le sommet (balle), l'aile droite et le coin opposé face à trois défenseurs. L'équipe en attente fournit un arbitre sur la touche et le coach observe derrière le panier.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -267,13 +267,13 @@
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "touche_g", "texte": "équipe en attente + arbitre"},
-          {"pos": "fond", "texte": "coach"}
+          {"pos": "touche_g", "texte": "attente + arbitre"},
+          {"pos": "fond", "texte": "coach (notes)"}
         ]
       }
     },
     {
-      "legende": "Le jeu démarre par une passe depuis le sommet : le receveur s'arrête équilibré et lève la tête avant tout dribble, sous l'œil de l'arbitre.",
+      "legende": "Démonstration : le jeu démarre par une passe du sommet vers l'aile droite. Le receveur s'arrête équilibré face au cercle avant de choisir entre tir, passe ou dribble.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -289,13 +289,13 @@
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "arrêt sans dribble"},
-          {"pos": "fond", "texte": "coach"}
+          {"pos": "aile_d", "texte": "arrêt + regard cercle"},
+          {"pos": "fond", "texte": "démonstration coach"}
         ]
       }
     },
     {
-      "legende": "Face à un défenseur en retrait, le receveur exploite l'espace après son arrêt équilibré pour prendre un tir sans dribble.",
+      "legende": "Manche 1 : sur six possessions, l'arbitre vérifie l'arrêt équilibré et la tête levée avant tout dribble. Ici, 2 lit le recul de D2 et tire sans dribble.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -311,14 +311,57 @@
           {"type": "tir", "de": "2", "vers": "cercle"}
         ],
         "etiquettes": [
-          {"pos": [64, 21], "texte": "espace = tir"}
+          {"pos": "aile_d", "texte": "arrêt avant dribble"},
+          {"pos": "touche_g", "texte": "arbitre juge l'arrêt"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 (rôles inversés) : l'équipe qui défendait passe en attaque avec la même règle et le jeu repart du sommet. Le défenseur D2 presse plus près et le coach note les points.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [76, 38]},
+          {"id": "D3", "pos": [18, 17]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "1", "vers": "2"}
+        ],
+        "etiquettes": [
+          {"pos": "aile_d", "texte": "rotation : D → A"},
+          {"pos": "fond", "texte": "coach note points"}
+        ]
+      }
+    },
+    {
+      "legende": "Bilan : depuis le bord derrière le panier, le coach rappelle ce que chaque équipe a réussi sur les arrêts équilibrés et ce qu'elle doit encore corriger.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [76, 38]},
+          {"id": "D3", "pos": [18, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "fond", "texte": "coach : bilan équipe"},
+          {"pos": [50, 32], "texte": "à garder / corriger"}
         ]
       }
     }
   ],
   "d01-e5": [
     {
-      "legende": "En 4c4, les attaquants occupent le sommet, les deux ailes et un coin face à une défense individuelle ; la relève et le compteur attendent sur la ligne de fond et le coach observe au sommet.",
+      "legende": "Mise en place en 4c4 : les attaquants occupent le sommet (balle), les deux ailes et un coin face à une défense individuelle. La relève et le compteur sont sur la ligne de fond et le coach observe au sommet.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -336,12 +379,12 @@
         "etiquettes": [
           {"pos": "fond_g", "texte": "relève + compteur"},
           {"pos": [50, 63], "texte": "coach"},
-          {"pos": "aile_g", "texte": "écart 3-4 m"}
+          {"pos": "aile_g", "texte": "4c4 individuel"}
         ]
       }
     },
     {
-      "legende": "Première réception sur l'aile droite : le porteur s'arrête en triple menace, lève la tête et lit son défenseur.",
+      "legende": "Rappel du coach au sommet : chaque porteur lit espace, pression et aide après son arrêt. L'équipe doit enchaîner trois réceptions arrêtées avant de pouvoir tirer.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -359,12 +402,13 @@
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "réception 1"}
+          {"pos": [50, 63], "texte": "rappel : 3 réceptions"},
+          {"pos": "aile_d", "texte": "espace, pression, aide"}
         ]
       }
     },
     {
-      "legende": "Les non-porteurs gardent 3 à 4 mètres d'écart ; le porteur renverse la balle vers le sommet pour enchaîner la deuxième réception arrêtée.",
+      "legende": "Manche 1 jusqu'à 8 points : après une première réception à l'aile, 2 renverse vers le sommet pour la deuxième réception en triple menace. Le compteur suit les arrêts sur la ligne de fond.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -375,20 +419,44 @@
         "defense": [
           {"id": "D1", "pos": [50, 47]},
           {"id": "D2", "pos": [76, 39]},
-          {"id": "D3", "pos": [31, 35]},
+          {"id": "D3", "pos": [30, 36]},
           {"id": "D4", "pos": [80, 18]}
         ],
         "fleches": [
           {"type": "passe", "de": "2", "vers": "1"}
         ],
         "etiquettes": [
-          {"pos": "sommet", "texte": "réception 2"},
+          {"pos": "sommet", "texte": "réception 2 sur 3"},
+          {"pos": "fond_g", "texte": "manche 1 (8 pts)"}
+        ]
+      }
+    },
+    {
+      "legende": "Pause et correction : le coach intervient depuis le sommet pour corriger l'arrêt, la tête levée et l'espacement des non-porteurs. Il replace 3 à 3 ou 4 mètres du porteur sur l'aile gauche.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": [34, 42]},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [76, 39]},
+          {"id": "D3", "pos": [30, 36]},
+          {"id": "D4", "pos": [80, 18]}
+        ],
+        "fleches": [
+          {"type": "coupe", "de": "3", "vers": "aile_g"}
+        ],
+        "etiquettes": [
+          {"pos": [50, 63], "texte": "correction du coach"},
           {"pos": "aile_g", "texte": "écart 3-4 m"}
         ]
       }
     },
     {
-      "legende": "Le sommet renverse vers l'aile gauche pour la troisième réception en triple menace, ouvrant un tir valide sans défenseur à moins d'un bras.",
+      "legende": "Manche 2 avec les corrections appliquées : l'écartement maintenu permet à 1 de trouver 3 pour la troisième réception arrêtée et un tir ouvert. Le coach note le score final à 12 points.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -406,14 +474,15 @@
           {"type": "passe", "de": "1", "vers": "3"}
         ],
         "etiquettes": [
-          {"pos": "aile_g", "texte": "réception 3 = tir ouvert"}
+          {"pos": "aile_g", "texte": "3e réception = tir"},
+          {"pos": [50, 63], "texte": "coach : score final"}
         ]
       }
     }
   ],
   "d01-e6": [
     {
-      "legende": "Match à thème 5c5 sur demi-terrain : cinq attaquants espacés face à une défense individuelle avec aide, l'arbitre du thème avec la relève et le coach au tableau de score.",
+      "legende": "Mise en place en 5c5 sur demi-terrain : cinq attaquants en chasubles font face à une défense individuelle avec aide, balle au sommet. La relève et l'arbitre du thème sont sur la touche gauche, le coach au tableau sur la droite.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -431,13 +500,13 @@
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "touche_g", "texte": "relève + arbitre thème"},
+          {"pos": "touche_g", "texte": "relève + arbitre"},
           {"pos": "touche_d", "texte": "coach + tableau"}
         ]
       }
     },
     {
-      "legende": "Chaque attaque commence par une passe depuis le sommet : le receveur s'arrête équilibré sans dribble réflexe, sous le contrôle de l'arbitre du thème.",
+      "legende": "Briefing : le coach rappelle la lecture espace, pression, aide dès la passe d'entrée depuis le sommet. Il explique le barème (+1 point bonus sur bon choix, -1 point par dribble réflexe).",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -457,12 +526,13 @@
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "arrêt équilibré"}
+          {"pos": "touche_d", "texte": "barème : +1 pt / -1 pt"},
+          {"pos": "aile_d", "texte": "espace, pression, aide"}
         ]
       }
     },
     {
-      "legende": "Face à un défenseur proche, le porteur sur l'aile lit la pression et attaque l'intervalle en dribble.",
+      "legende": "Manche 1 de 5 minutes : 2 s'arrête équilibré sur la passe, lit la pression proche de D2 et attaque en dribble. L'arbitre du thème compte les arrêts et les dribbles réflexes pendant que le score est affiché.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -482,12 +552,37 @@
           {"type": "dribble", "de": "2", "vers": [68, 28]}
         ],
         "etiquettes": [
-          {"pos": "aile_d", "texte": "pression = départ"}
+          {"pos": "aile_d", "texte": "pression = départ"},
+          {"pos": "touche_g", "texte": "arbitre compte arrêts"}
         ]
       }
     },
     {
-      "legende": "L'aide de D4 arrive sur le dribble : le porteur ressort immédiatement la balle vers le coin ouvert pour un tir bonus (+1 point).",
+      "legende": "Retour collectif entre les deux manches : le coach donne à voix haute un seul point de correction par équipe. Il demande de ressortir immédiatement la balle vers le coin ouvert dès que l'aide arrive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [68, 28], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [75, 34]},
+          {"id": "D3", "pos": [32, 33]},
+          {"id": "D4", "pos": [62, 20]},
+          {"id": "D5", "pos": [25, 19]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "coach : 1 correction"},
+          {"pos": [62, 14], "texte": "voir aide → passer"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 après changement de rôles : l'attaque applique la correction en jouant aussitôt la passe de sortie vers 4 dans le coin ouvert face à l'aide de D4 (+1 point bonus).",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -507,8 +602,32 @@
           {"type": "passe", "de": "2", "vers": "4"}
         ],
         "etiquettes": [
-          {"pos": [62, 15], "texte": "aide de D4"},
-          {"pos": "coin_d", "texte": "passe de sortie (+1 pt)"}
+          {"pos": "coin_d", "texte": "passe de sortie (+1)"},
+          {"pos": "touche_g", "texte": "rôles inversés"}
+        ]
+      }
+    },
+    {
+      "legende": "Bilan final : le coach additionne les paniers, les bonus de triple menace et les malus au tableau pour désigner l'équipe gagnante. Il souligne les progrès collectifs devant les deux équipes.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [68, 28]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d", "balle": true},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [75, 34]},
+          {"id": "D3", "pos": [32, 33]},
+          {"id": "D4", "pos": [62, 20]},
+          {"id": "D5", "pos": [25, 19]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "score final + progrès"},
+          {"pos": "touche_g", "texte": "équipe gagnante"}
         ]
       }
     }

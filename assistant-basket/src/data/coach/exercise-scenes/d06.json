@@ -338,7 +338,7 @@
   ],
   "d06-e5": [
     {
-      "legende": "En 5c5 sur demi-terrain, la défense presse toutes les lignes de passe pendant 6 secondes ; le coach observe les deux ailes et les remplaçants attendent derrière la ligne de fond.",
+      "legende": "En 5c5 sur demi-terrain, 1 démarre au sommet avec la balle face à une défense individuelle qui presse toutes les lignes de passe pendant les 6 premières secondes ; le coach observe les deux ailes et les remplaçants attendent derrière la ligne de fond.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 60], "balle": true},
@@ -357,13 +357,13 @@
         "fleches": [],
         "etiquettes": [
           {"pos": "fond_g", "texte": "remplaçants"},
-          {"pos": [50, 70], "texte": "coach"},
+          {"pos": [50, 70], "texte": "coach observe ailes"},
           {"pos": [73, 52], "texte": "presse 6 s"}
         ]
       }
     },
     {
-      "legende": "Manche 1 : les deux ailes travaillent en alternance pour ne pas encombrer la raquette ; 2 sort en V-cut à droite pendant que 3 garde l'écartement à gauche.",
+      "legende": "À la mise en route, le coach rappelle aux extérieurs d'alterner leurs démarquages pour ne pas encombrer la raquette : 2 amorce son V-cut à droite pendant que 3 garde l'écartement à gauche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 60], "balle": true},
@@ -383,13 +383,13 @@
           {"type": "coupe", "de": "2", "vers": [82, 48], "via": [[66, 33]]}
         ],
         "etiquettes": [
-          {"pos": [83, 54], "texte": "V-cut (< 5 s)"},
+          {"pos": [83, 54], "texte": "V-cut en alternance"},
           {"pos": [18, 50], "texte": "3 attend son tour"}
         ]
       }
     },
     {
-      "legende": "1 déclenche l'attaque en moins de 5 secondes par une passe propre vers 2 démarqué en V-cut sur l'aile droite (+1 point bonus).",
+      "legende": "En manche 1 (5 min), les défenseurs refusent agressivement les premières passes : 1 déclenche l'attaque en moins de 5 secondes par une passe propre vers 2 démarqué en V-cut sur l'aile droite.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 60], "balle": true},
@@ -409,12 +409,13 @@
           {"type": "passe", "de": "1", "vers": "2"}
         ],
         "etiquettes": [
-          {"pos": [82, 56], "texte": "entrée < 5 s (+1)"}
+          {"pos": [82, 56], "texte": "entrée < 5 s (+1)"},
+          {"pos": [27, 52], "texte": "refus agressif"}
         ]
       }
     },
     {
-      "legende": "Manche 2 après correction collective : D3 barre l'aile gauche, 3 coupe dans le dos vers le cercle (+2 si servi) pendant que 5 remonte libérer le coin.",
+      "legende": "À la correction collective, le coach arrête l'action pour montrer la bonne libération d'espace : face à D3 qui ferme l'aile gauche, 3 coupe dans le dos puis 5 remonte libérer le coin.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 60]},
@@ -431,19 +432,47 @@
           {"id": "D5", "pos": [20, 17]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "3", "vers": "cercle"},
+          {"type": "coupe", "de": "3", "vers": [48, 22]},
           {"type": "coupe", "de": "5", "vers": "aile_g"}
         ],
         "etiquettes": [
-          {"pos": [46, 15], "texte": "backdoor (+2)"},
-          {"pos": [11, 28], "texte": "5 remplace, libère"}
+          {"pos": "touche_d", "texte": "correction coach"},
+          {"pos": [46, 15], "texte": "coupe dans le dos"},
+          {"pos": [11, 28], "texte": "5 libère le coin"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 (5 min), l'équipe applique la lecture et 2 sert 3 sur sa coupe dans le dos contre le refus de passe pour finir au cercle (+2 points bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [50, 60]},
+          {"id": "2", "pos": [82, 48], "balle": true},
+          {"id": "3", "pos": [48, 22]},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 52]},
+          {"id": "D2", "pos": [77, 45]},
+          {"id": "D3", "pos": [32, 38]},
+          {"id": "D4", "pos": [80, 17]},
+          {"id": "D5", "pos": [22, 34]}
+        ],
+        "fleches": [
+          {"type": "passe", "de": "2", "vers": "3"},
+          {"type": "tir", "de": "3", "vers": "cercle"}
+        ],
+        "etiquettes": [
+          {"pos": [46, 15], "texte": "backdoor (+2 bonus)"},
+          {"pos": "touche_d", "texte": "manche 2 : bonus"}
         ]
       }
     }
   ],
   "d06-e6": [
     {
-      "legende": "Match à thème 5c5 : sur remise en jeu en touche pressée en individuelle, remplaçants et tableau de score sont sur le banc avec le coach.",
+      "legende": "Match à thème 5c5 tout-terrain : sur une remise en jeu en touche pressée en individuelle, remplaçants et marqueur au tableau de score sont sur le banc tandis que le coach observe.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [99, 45], "balle": true},
@@ -462,13 +491,13 @@
         "fleches": [],
         "etiquettes": [
           {"pos": "touche_g", "texte": "banc + tableau score"},
-          {"pos": [90, 56], "texte": "remise en jeu"},
+          {"pos": [89, 56], "texte": "remise en jeu pressée"},
           {"pos": [50, 74], "texte": "coach"}
         ]
       }
     },
     {
-      "legende": "Première mi-temps : face à la pression sur la remise en jeu, 2 fixe D2 vers la raquette puis sort en V-cut vers le haut de l'arc pour offrir une cible.",
+      "legende": "Au briefing du thème, le coach rappelle comment utiliser le V-cut pour recevoir (remise en jeu, sommet, aile) et la coupe dans le dos face au refus de passe.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [99, 45], "balle": true},
@@ -484,16 +513,16 @@
           {"id": "D4", "pos": [80, 17]},
           {"id": "D5", "pos": [20, 17]}
         ],
-        "fleches": [
-          {"type": "coupe", "de": "2", "vers": [66, 56], "via": [[66, 35]]}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [66, 64], "texte": "V-cut remise (+1)"}
+          {"pos": [66, 62], "texte": "V-cut : remise / aile"},
+          {"pos": [30, 30], "texte": "coupe dos si refus"},
+          {"pos": [50, 74], "texte": "briefing du coach"}
         ]
       }
     },
     {
-      "legende": "1 passe proprement à 2 démarqué en V-cut sans dribble inutile (+1 bonus si panier) puis rentre sur l'aile droite.",
+      "legende": "En première mi-temps (6 min), 2 sort en V-cut vers le haut de l'arc et reçoit la remise en jeu de 1 sans dribble inutile (+1 bonus si panier), puis 1 rentre sur l'aile droite.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [99, 45], "balle": true},
@@ -514,12 +543,38 @@
           {"type": "coupe", "de": "1", "vers": "aile_d"}
         ],
         "etiquettes": [
-          {"pos": [66, 64], "texte": "entrée propre (+1)"}
+          {"pos": [66, 64], "texte": "V-cut remise (+1)"},
+          {"pos": "touche_g", "texte": "marqueur note +1"}
         ]
       }
     },
     {
-      "legende": "Deuxième mi-temps : D1 ferme l'aile côté ballon ; 1 plonge dans son dos vers le cercle (+2 si servi) tandis que 4 remonte pour laisser une sortie au coin si la balle ne vient pas.",
+      "legende": "Au temps mort tactique, le coach fait le bilan rapide des pertes de balle évitées grâce aux V-cuts et rappelle la règle de sortie rapide vers un coin libre si la coupe n'est pas servie.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_d"},
+          {"id": "2", "pos": [66, 56], "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [74, 48]},
+          {"id": "D2", "pos": [64, 48]},
+          {"id": "D3", "pos": [27, 42]},
+          {"id": "D4", "pos": [80, 17]},
+          {"id": "D5", "pos": [20, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 74], "texte": "temps mort tactique"},
+          {"pos": "touche_g", "texte": "pertes évitées : bilan"},
+          {"pos": [82, 26], "texte": "rappel : sortie rapide"}
+        ]
+      }
+    },
+    {
+      "legende": "En deuxième mi-temps (5 min), D1 ferme agressivement l'aile droite côté ballon ; 1 plonge dans son dos vers le cercle (+2 si servi) tandis que 4 remonte libérer le coin.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "aile_d"},
@@ -536,13 +591,39 @@
           {"id": "D5", "pos": [20, 17]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "1", "vers": "cercle"},
+          {"type": "coupe", "de": "1", "vers": [52, 20], "via": [[76, 30]]},
           {"type": "coupe", "de": "4", "vers": "aile_d"}
         ],
         "etiquettes": [
-          {"pos": [81, 55], "texte": "fermeture aile"},
+          {"pos": [81, 55], "texte": "aile fermée côté balle"},
           {"pos": [46, 15], "texte": "backdoor (+2)"},
           {"pos": [89, 28], "texte": "4 libère le coin"}
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan final, le coach annonce le score définitif au tableau et met en avant les deux séquences modèles de lecture entre passeur et receveur : V-cut sur remise en jeu et coupe dans le dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [52, 20], "balle": true},
+          {"id": "2", "pos": [66, 56]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "aile_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [58, 24]},
+          {"id": "D2", "pos": [64, 48]},
+          {"id": "D3", "pos": [27, 42]},
+          {"id": "D4", "pos": [76, 36]},
+          {"id": "D5", "pos": [20, 17]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "score final annoncé"},
+          {"pos": [50, 74], "texte": "coach : bilan final"},
+          {"pos": [68, 50], "texte": "1. lecture V-cut"},
+          {"pos": [52, 28], "texte": "2. lecture backdoor"}
         ]
       }
     }

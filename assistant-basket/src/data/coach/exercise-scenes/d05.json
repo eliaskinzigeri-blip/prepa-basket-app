@@ -365,7 +365,7 @@
   ],
   "d05-e5": [
     {
-      "legende": "En 5c5 (5 extérieurs) face à cinq défenseurs individuels, les remplaçants attendent sur la ligne de fond et le coach arbitre les coupes depuis la touche.",
+      "legende": "En 5c5 en organisation 5 extérieurs sur demi-terrain, les cinq attaquants font face aux cinq défenseurs individuels ; les remplaçants attendent sur la ligne de fond et le coach arbitre depuis le côté.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -383,14 +383,14 @@
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": "fond_g", "texte": "remplaçants"},
+          {"pos": "fond_g", "texte": "remplaçants (3 poss.)"},
           {"pos": "touche_d", "texte": "coach arbitre"},
           {"pos": "bas", "texte": "18 s / 2 coupes min"}
         ]
       }
     },
     {
-      "legende": "Rappel des règles : 1 passe à 2 et coupe en ligne droite vers le cercle pendant que 3 remplace au sommet ; un double-pas sur cette première coupe est toujours autorisé.",
+      "legende": "Au rappel des règles, le coach montre l'exception qui encourage le jeu vers le panier : 1 passe à 2 et coupe en ligne droite pour un double-pas toujours autorisé dès la première passe, pendant que 3 remplace au sommet.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -413,12 +413,12 @@
         ],
         "etiquettes": [
           {"pos": [62, 29], "texte": "1re coupe = tir OK"},
-          {"pos": [33, 53], "texte": "3 remplace"}
+          {"pos": [33, 53], "texte": "3 remplace sommet"}
         ]
       }
     },
     {
-      "legende": "Sinon, 1 sort vite vers le coin gauche pendant que 5 remonte vite côté faible à l'aile gauche ; 2 renverse vers 3 au sommet et enchaîne la deuxième coupe franche au cercle.",
+      "legende": "En manche 1 (5 min), 1 non servi ressort vite vers le coin gauche pendant que 5 remonte à l'aile gauche ; 2 renverse vers 3 au sommet et enchaîne la deuxième coupe franche avant tout tir extérieur.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 20]},
@@ -448,7 +448,7 @@
       }
     },
     {
-      "legende": "En manche 2, après les deux coupes et les remplacements (2 sort au coin droit, 4 monte à l'aile), 3 renverse vers 5 ouvert sur l'aile gauche pour un tir extérieur désormais valide.",
+      "legende": "À l'ajustement coach, il corrige la sortie en ligne droite de 2 vers le coin droit et demande à 4 de remonter plus vite côté faible sur l'aile droite, tout en rappelant la lecture devant ou dans le dos.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "coin_g"},
@@ -466,20 +466,46 @@
         ],
         "fleches": [
           {"type": "coupe", "de": "2", "vers": "coin_d"},
-          {"type": "coupe", "de": "4", "vers": "aile_d"},
+          {"type": "coupe", "de": "4", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "ajustement coach"},
+          {"pos": [68, 17], "texte": "sortie ligne droite"},
+          {"pos": [87, 29], "texte": "4 remonte vite"}
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 (5 min), après l'inversion et les deux coupes enchaînées avec remplacements, 3 renverse vers 5 ouvert sur l'aile gauche pour un tir extérieur désormais valide.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_g"},
+          {"id": "2", "pos": "coin_d"},
+          {"id": "3", "pos": "sommet", "balle": true},
+          {"id": "4", "pos": "aile_d"},
+          {"id": "5", "pos": "aile_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [22, 18]},
+          {"id": "D2", "pos": [78, 20]},
+          {"id": "D3", "pos": [48, 44]},
+          {"id": "D4", "pos": [72, 36]},
+          {"id": "D5", "pos": [36, 27]}
+        ],
+        "fleches": [
           {"type": "passe", "de": "3", "vers": "5"},
           {"type": "tir", "de": "5", "vers": "cercle"}
         ],
         "etiquettes": [
           {"pos": [17, 50], "texte": "tir valide (2 coupes)"},
-          {"pos": [87, 29], "texte": "4 remplace aile"}
+          {"pos": "touche_d", "texte": "manche 2 (même rythme)"}
         ]
       }
     }
   ],
   "d05-e6": [
     {
-      "legende": "Match à thème 5c5 en deux équipes en chasubles : l'attaque s'installe sur demi-terrain face à une défense individuelle avec aide ; un joueur au banc note les bonus au tableau de score et le coach arbitre le rythme.",
+      "legende": "Match à thème 5c5 tout-terrain en deux équipes en chasubles face à une défense individuelle avec aide ; un joueur au banc tient le tableau de score des bonus et le coach arbitre le rythme.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -499,12 +525,38 @@
         "etiquettes": [
           {"pos": "touche_g", "texte": "banc + tableau score"},
           {"pos": "touche_d", "texte": "coach arbitre"},
-          {"pos": "bas", "texte": "passe = action"}
+          {"pos": "bas", "texte": "tout-terrain 5c5"}
         ]
       }
     },
     {
-      "legende": "En première mi-temps, 1 passe à 2 sur l'aile droite et coupe devant D1 vers le cercle (+2 bonus si servi) tandis que 3 remplace aussitôt au sommet.",
+      "legende": "Au briefing du thème, le coach rappelle la règle d'or « passe égale action » et présente les bonus sur coupe au cercle (+2) ou sur tir ouvert après remplacement (+1).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet", "balle": true},
+          {"id": "2", "pos": "aile_d"},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [81, 18]},
+          {"id": "D5", "pos": [19, 18]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": [50, 64], "texte": "passe = action"},
+          {"pos": [50, 22], "texte": "coupe au cercle (+2)"},
+          {"pos": "touche_g", "texte": "tir après rempl. (+1)"},
+          {"pos": "touche_d", "texte": "briefing du coach"}
+        ]
+      }
+    },
+    {
+      "legende": "En première mi-temps, 1 passe à 2 sur l'aile droite et coupe devant D1 vers le cercle (+2 si servi) pendant que 3 remplace au sommet ; le coach annonce les bonus en direct.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -527,41 +579,38 @@
         ],
         "etiquettes": [
           {"pos": [65, 30], "texte": "coupe devant (+2)"},
-          {"pos": [33, 53], "texte": "3 remplace"}
+          {"pos": [33, 53], "texte": "3 remplace sommet"},
+          {"pos": "touche_d", "texte": "coach : bonus !"}
         ]
       }
     },
     {
-      "legende": "Si l'aide de D4 ferme la coupe, 1 vide la raquette vers le coin gauche, 5 remonte à l'aile et 2 renverse vers 3 au sommet pour créer un décalage (+1 bonus sur tir ouvert).",
+      "legende": "À la mi-temps coaching, le coach compare le nombre de passes suivies d'une coupe dans chaque équipe et fixe l'axe de la seconde période : attaquer la pression sur les ailes par des coupes dans le dos.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [52, 20]},
-          {"id": "2", "pos": "aile_d", "balle": true},
-          {"id": "3", "pos": "sommet"},
-          {"id": "4", "pos": "coin_d"},
-          {"id": "5", "pos": "coin_g"}
+          {"id": "1", "pos": [78, 42]},
+          {"id": "2", "pos": [82, 48]},
+          {"id": "3", "pos": [76, 52]},
+          {"id": "4", "pos": [85, 36]},
+          {"id": "5", "pos": [88, 44], "balle": true}
         ],
         "defense": [
-          {"id": "D1", "pos": [54, 24]},
-          {"id": "D2", "pos": [74, 37]},
-          {"id": "D3", "pos": [48, 46]},
-          {"id": "D4", "pos": [63, 21]},
-          {"id": "D5", "pos": [24, 22]}
+          {"id": "D1", "pos": [20, 42]},
+          {"id": "D2", "pos": [16, 48]},
+          {"id": "D3", "pos": [22, 52]},
+          {"id": "D4", "pos": [14, 36]},
+          {"id": "D5", "pos": [18, 44]}
         ],
-        "fleches": [
-          {"type": "coupe", "de": "1", "vers": "coin_g"},
-          {"type": "coupe", "de": "5", "vers": "aile_g"},
-          {"type": "passe", "de": "2", "vers": "3"}
-        ],
+        "fleches": [],
         "etiquettes": [
-          {"pos": [62, 15], "texte": "aide de D4"},
-          {"pos": [68, 53], "texte": "renversement (+1)"},
-          {"pos": [11, 29], "texte": "côté faible remonte"}
+          {"pos": "touche_g", "texte": "tableau : nb coupes"},
+          {"pos": "touche_d", "texte": "bilan coupes / équipe"},
+          {"pos": [50, 46], "texte": "axe 2e : coupes dos"}
         ]
       }
     },
     {
-      "legende": "En deuxième mi-temps, la défense presse plus haut sur les ailes : face à D5 qui barre l'aile gauche devant 3, 5 plonge dans le dos de D5 vers le cercle pour le bonus de +2 points.",
+      "legende": "En deuxième mi-temps (5 min), la défense presse plus haut sur les ailes : face à D5 qui barre l'aile gauche devant 3, 5 plonge dans le dos de D5 vers le cercle (+2) pendant que 1 remonte remplacer.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "coin_g"},
@@ -578,11 +627,38 @@
           {"id": "D5", "pos": [25, 45]}
         ],
         "fleches": [
-          {"type": "coupe", "de": "5", "vers": [48, 20], "via": [[29, 28]]}
+          {"type": "coupe", "de": "5", "vers": [48, 20], "via": [[29, 28]]},
+          {"type": "coupe", "de": "1", "vers": "aile_g"}
         ],
         "etiquettes": [
           {"pos": [34, 24], "texte": "coupe dos (+2)"},
-          {"pos": [26, 51], "texte": "D5 presse aile"}
+          {"pos": [26, 51], "texte": "D5 presse aile"},
+          {"pos": [11, 29], "texte": "1 remplace aile"}
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan final, le coach proclame l'équipe gagnante au tableau de score et souligne les meilleures lectures entre coupe devant et coupe dans le dos.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [42, 48]},
+          {"id": "2", "pos": [56, 48]},
+          {"id": "3", "pos": [38, 56]},
+          {"id": "4", "pos": [62, 56]},
+          {"id": "5", "pos": [50, 58], "balle": true}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [42, 34]},
+          {"id": "D2", "pos": [56, 34]},
+          {"id": "D3", "pos": [36, 28]},
+          {"id": "D4", "pos": [62, 28]},
+          {"id": "D5", "pos": [50, 26]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_g", "texte": "vainqueur proclamé"},
+          {"pos": "touche_d", "texte": "bilan : devant vs dos"},
+          {"pos": [50, 42], "texte": "meilleures lectures"}
         ]
       }
     }

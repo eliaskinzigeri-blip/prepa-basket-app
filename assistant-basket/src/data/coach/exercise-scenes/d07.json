@@ -379,7 +379,7 @@
   ],
   "d07-e5": [
     {
-      "legende": "Mise en place des repères en 4c4 : quatre attaquants au sommet, sur les deux ailes et au coin droit face à une défense individuelle ; la troisième équipe attend derrière la ligne médiane avec un joueur qui note les actions.",
+      "legende": "Mise en place en 4c4 : quatre attaquants (sommet, deux ailes, coin droit) face à quatre défenseurs en individuel, avec l'équipe en attente derrière la ligne médiane dont un joueur qui note les actions.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -395,13 +395,13 @@
         ],
         "fleches": [],
         "etiquettes": [
-          {"pos": [50, 88], "texte": "équipe attente + notes"},
-          {"pos": [14, 50], "texte": "4 extérieurs écartés"}
+          {"pos": [50, 88], "texte": "4 attente + 1 note"},
+          {"pos": [16, 50], "texte": "4 extérieurs écartés"}
         ]
       }
     },
     {
-      "legende": "Série 1 (une passe ressortie minimum) : le porteur au sommet pénètre obligatoirement dans la raquette, forçant D2, D3 et D4 à resserrer au moins un pied dans la peinture.",
+      "legende": "Mise en place des repères : le coach rappelle les quatre postes extérieurs et montre le resserrement obligatoire d'un pied dans la peinture dès qu'un joueur pénètre.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -422,13 +422,13 @@
           {"type": "coupe", "de": "D4", "vers": [62, 17]}
         ],
         "etiquettes": [
-          {"pos": [36, 12], "texte": "pied dans la peinture"},
-          {"pos": [84, 50], "texte": "prêts sans ballon"}
+          {"pos": "touche_d", "texte": "coach : 4 repères"},
+          {"pos": [36, 12], "texte": "pied dans la peinture"}
         ]
       }
     },
     {
-      "legende": "Sur la passe ressortie vers l'aile droite, D2 quitte la peinture en sortie défensive sur le receveur extérieur déjà fléchi et prêt à lire.",
+      "legende": "Série 1 (une passe ressortie minimum) : depuis la peinture, 1 ressort la balle vers 2 à l'aile droite ; D2 quitte la raquette en sortie défensive pour forcer la lecture entre tir direct et attaque.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 25], "balle": true},
@@ -448,12 +448,13 @@
           {"type": "coupe", "de": "D4", "vers": [75, 16]}
         ],
         "etiquettes": [
-          {"pos": [84, 50], "texte": "lire sortie de D2"}
+          {"pos": [84, 50], "texte": "lire sortie de D2"},
+          {"pos": [50, 14], "texte": "ressortie obligatoire"}
         ]
       }
     },
     {
-      "legende": "Série 2 (jeu libre à 14 s) : l'ailier punit la sortie sprintée de D2 en attaquant son pied avancé en moins de deux dribbles ; le premier pénétrant s'écarte au coin opposé et D4 hésite à aider face au coin droit.",
+      "legende": "Pause correction collective : le coach interrompt l'action pour corriger les appuis prêts avant la réception, l'attaque du pied haut et le replacement de 1 vers le coin gauche pour garder l'écartement.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [50, 25]},
@@ -468,20 +469,44 @@
           {"id": "D4", "pos": [75, 16]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "2", "vers": [66, 23]},
-          {"type": "coupe", "de": "1", "vers": "coin_g"},
-          {"type": "coupe", "de": "D4", "vers": [61, 18]}
+          {"type": "coupe", "de": "1", "vers": "coin_g"}
         ],
         "etiquettes": [
-          {"pos": [84, 50], "texte": "attaque pied haut (+1)"},
-          {"pos": [87, 23], "texte": "coin prêt pour bonus"}
+          {"pos": "touche_d", "texte": "coach corrige appuis"},
+          {"pos": [15, 22], "texte": "écarter les coins"}
+        ]
+      }
+    },
+    {
+      "legende": "Série 2 (jeu libre à 14 secondes) : toutes les options sont ouvertes ; 2 attaque en dribble le pied avancé de D2 en moins de deux dribbles et fixe D4 pour conserver le bonus sur sortie défensive.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "coin_g"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 46]},
+          {"id": "D2", "pos": [76, 37]},
+          {"id": "D3", "pos": [41, 24]},
+          {"id": "D4", "pos": [75, 16]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "2", "vers": [66, 23]},
+          {"type": "coupe", "de": "D4", "vers": [61, 18]},
+          {"type": "coupe", "de": "D3", "vers": [34, 30]}
+        ],
+        "etiquettes": [
+          {"pos": [84, 50], "texte": "jeu libre 14 s (+1)"},
+          {"pos": [86, 23], "texte": "aide D4 : coin libre"}
         ]
       }
     }
   ],
   "d07-e6": [
     {
-      "legende": "Mise en place du match à thème 5c5 : cinq attaquants espacés face aux cinq défenseurs qui touchent la raquette d'un pied au départ ; les remplaçants attendent sur le banc et un marqueur suit les bonus avec le coach.",
+      "legende": "Mise en place du match à thème 5c5 : cinq attaquants espacés face aux cinq défenseurs qui touchent la raquette d'un pied au départ, avec les remplaçants sur le banc et le marqueur près du coach.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -506,7 +531,7 @@
       }
     },
     {
-      "legende": "Manche 1 : sur la première passe du sommet vers l'aile droite, les défenseurs sortent de la raquette pour lancer une vraie sortie défensive ; si D2 freine court, le receveur tire en rythme pour +1 bonus.",
+      "legende": "Briefing du thème et du barème : le coach explique le départ sur passe du sommet à l'aile pendant que la défense sort de la raquette, ainsi que les bonus (+1) et malus notés par le marqueur.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -529,12 +554,13 @@
           {"type": "coupe", "de": "D4", "vers": [78, 17]}
         ],
         "etiquettes": [
+          {"pos": "touche_d", "texte": "coach explique barème"},
           {"pos": [84, 50], "texte": "tir < 0,5 s : +1 pt"}
         ]
       }
     },
     {
-      "legende": "Manche 2 : face à D2 lancé pied haut, l'ailier attaque aussitôt ce pied avancé vers la raquette et fixe l'aide de D4 pendant que D3 et D5 resserrent côté opposé dans la raquette.",
+      "legende": "Manche 1 : face à D2 lancé, l'ailier attaque aussitôt son pied haut vers la raquette et fixe l'aide de D4 pendant que le marqueur annonce les points bonus et malus à voix haute.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -558,12 +584,12 @@
         ],
         "etiquettes": [
           {"pos": [84, 50], "texte": "attaque pied haut"},
-          {"pos": [61, 11], "texte": "aide de D4"}
+          {"pos": "touche_d", "texte": "marqueur : +1 pt !"}
         ]
       }
     },
     {
-      "legende": "L'aide de D4 libère le coin droit : le porteur ressort immédiatement la balle vers son partenaire déjà prêt pour valider le point bonus noté par le marqueur.",
+      "legende": "Mise au point coach : le coach rappelle aux deux équipes l'importance des appuis prêts, de l'espacement et de la passe ressortie vers le coin droit libre sur l'aide de D4.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -583,8 +609,61 @@
           {"type": "passe", "de": "2", "vers": "4"}
         ],
         "etiquettes": [
-          {"pos": [87, 22], "texte": "ressortie bonus (+1)"},
-          {"pos": "touche_d", "texte": "marqueur note +1 pt"}
+          {"pos": "touche_d", "texte": "coach : appuis/écart"},
+          {"pos": [86, 22], "texte": "coin prêt (+1 bonus)"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 : conservant les repères, 4 reçoit dans le coin droit et déclenche son tir sans hésiter devant la reprise de D4 tandis que 2 ressort à l'aile droite.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": [68, 26]},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d", "balle": true},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 45]},
+          {"id": "D2", "pos": [77, 38]},
+          {"id": "D3", "pos": [49, 25]},
+          {"id": "D4", "pos": [61, 19]},
+          {"id": "D5", "pos": [50, 16]}
+        ],
+        "fleches": [
+          {"type": "tir", "de": "4", "vers": "cercle"},
+          {"type": "coupe", "de": "D4", "vers": [78, 17]},
+          {"type": "coupe", "de": "2", "vers": "aile_d"}
+        ],
+        "etiquettes": [
+          {"pos": [84, 22], "texte": "tir sans hésiter (+1)"},
+          {"pos": [16, 50], "texte": "repères conservés"}
+        ]
+      }
+    },
+    {
+      "legende": "Bilan et retours : les deux équipes se regroupent devant le coach et le marqueur pour commenter le total des points bonus et ce qui a fait la différence.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [58, 56]},
+          {"id": "2", "pos": [72, 46]},
+          {"id": "3", "pos": [44, 48]},
+          {"id": "4", "pos": [76, 36], "balle": true},
+          {"id": "5", "pos": [38, 38]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 46]},
+          {"id": "D2", "pos": [68, 38]},
+          {"id": "D3", "pos": [48, 36]},
+          {"id": "D4", "pos": [66, 28]},
+          {"id": "D5", "pos": [52, 26]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "coach + bilan bonus"},
+          {"pos": "touche_g", "texte": "banc remplaçants"},
+          {"pos": [50, 65], "texte": "retours des 2 équipes"}
         ]
       }
     }

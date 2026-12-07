@@ -346,7 +346,7 @@
   ],
   "d08-e5": [
     {
-      "legende": "Mise en place en 4c4 : quatre attaquants écartés à plus de 3 mètres (sommet, deux ailes, coin droit) face à quatre défenseurs, avec la relève qui compte les bonus sur la ligne médiane.",
+      "legende": "Mise en place en 4c4 : quatre attaquants derrière l'arc (sommet, deux ailes, coin droit) face à quatre défenseurs, avec l'équipe de relève qui compte les bonus sur la ligne médiane.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -363,12 +363,13 @@
         "fleches": [],
         "etiquettes": [
           {"pos": [50, 88], "texte": "relève + compteur"},
-          {"pos": [13, 52], "texte": "écart > 3 m"}
+          {"pos": [14, 52], "texte": "4 postes à l'arc"},
+          {"pos": "touche_d", "texte": "coach"}
         ]
       }
     },
     {
-      "legende": "Manche 1 (14 s) : 1 attaque vite l'intervalle dans les six premières secondes pour fixer l'aide de D3 pendant que 3 glisse au coin gauche.",
+      "legende": "Rappel des principes : le coach rappelle l'attaque rapide de l'intervalle pour fixer l'aide sur deux appuis au sol, le glissement au coin et la passe supplémentaire.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -377,23 +378,26 @@
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [48, 42]},
-          {"id": "D2", "pos": [64, 30]},
-          {"id": "D3", "pos": [36, 25]},
-          {"id": "D4", "pos": [74, 18]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [72, 36]},
+          {"id": "D3", "pos": [28, 36]},
+          {"id": "D4", "pos": [80, 17]}
         ],
         "fleches": [
           {"type": "dribble", "de": "1", "vers": [42, 27]},
-          {"type": "coupe", "de": "3", "vers": "coin_g"}
+          {"type": "coupe", "de": "3", "vers": "coin_g"},
+          {"type": "coupe", "de": "D3", "vers": [39, 21]},
+          {"type": "coupe", "de": "D1", "vers": [44, 34]}
         ],
         "etiquettes": [
-          {"pos": [50, 64], "texte": "attaque < 6 s"},
-          {"pos": [13, 28], "texte": "glissement coin"}
+          {"pos": "touche_d", "texte": "rappel des 3 règles"},
+          {"pos": [52, 20], "texte": "2 appuis au sol"},
+          {"pos": [13, 28], "texte": "glissement au coin"}
         ]
       }
     },
     {
-      "legende": "Régulation coach : 1 fixe D3 sur deux appuis au sol, ressort la balle vers 3 au coin gauche (+1 bonus) et sort aussitôt remplacer l'espace libre à l'aile gauche.",
+      "legende": "Manche 1 (14 secondes) : après avoir attaqué dans les six premières secondes, 1 fixe D3 sur deux appuis, ressort vers 3 au coin gauche (+1) et libère l'espace vers l'aile gauche.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [42, 27], "balle": true},
@@ -403,22 +407,24 @@
         ],
         "defense": [
           {"id": "D1", "pos": [44, 34]},
-          {"id": "D2", "pos": [58, 28]},
+          {"id": "D2", "pos": [72, 36]},
           {"id": "D3", "pos": [39, 21]},
-          {"id": "D4", "pos": [66, 20]}
+          {"id": "D4", "pos": [80, 17]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "3"},
-          {"type": "coupe", "de": "1", "vers": "aile_g"}
+          {"type": "coupe", "de": "1", "vers": "aile_g"},
+          {"type": "coupe", "de": "D3", "vers": [18, 17]},
+          {"type": "coupe", "de": "D2", "vers": [58, 28]}
         ],
         "etiquettes": [
-          {"pos": [52, 20], "texte": "2 appuis au sol"},
+          {"pos": [50, 64], "texte": "attaque < 6 s (14 s)"},
           {"pos": [19, 21], "texte": "passe ressortie (+1)"}
         ]
       }
     },
     {
-      "legende": "Manche 2 (décision rapide < 2 s) : D3 sort contester 3 au coin gauche, qui ne bloque pas la balle et enchaîne tout de suite la passe supplémentaire vers 1 à l'aile gauche (+2 bonus).",
+      "legende": "Régulation coach : le coach arrête le jeu pour montrer le double avantage par la passe supplémentaire immédiate de 3 vers 1 et corriger les placements figés côté opposé.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "aile_g"},
@@ -427,16 +433,46 @@
           {"id": "4", "pos": "coin_d"}
         ],
         "defense": [
-          {"id": "D1", "pos": [42, 34]},
+          {"id": "D1", "pos": [44, 34]},
           {"id": "D2", "pos": [58, 28]},
           {"id": "D3", "pos": [18, 17]},
-          {"id": "D4", "pos": [68, 20]}
+          {"id": "D4", "pos": [80, 17]}
         ],
         "fleches": [
-          {"type": "passe", "de": "3", "vers": "1"}
+          {"type": "passe", "de": "3", "vers": "1"},
+          {"type": "coupe", "de": "2", "vers": "sommet"},
+          {"type": "coupe", "de": "D1", "vers": [26, 38]}
         ],
         "etiquettes": [
-          {"pos": [14, 32], "texte": "décision < 2 s (+2)"}
+          {"pos": "touche_d", "texte": "coach : double av."},
+          {"pos": [14, 32], "texte": "passe supp. (+2)"},
+          {"pos": [68, 52], "texte": "replacer sans figer"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 (prise de décision rapide) : dès réception, 1 ne bloque pas la balle plus de deux secondes et enchaîne une seconde pénétration pour conserver l'avantage (+2 bonus).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "aile_g", "balle": true},
+          {"id": "2", "pos": "sommet"},
+          {"id": "3", "pos": "coin_g"},
+          {"id": "4", "pos": "coin_d"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [26, 38]},
+          {"id": "D2", "pos": [58, 28]},
+          {"id": "D3", "pos": [18, 17]},
+          {"id": "D4", "pos": [80, 17]}
+        ],
+        "fleches": [
+          {"type": "dribble", "de": "1", "vers": [38, 24]},
+          {"type": "coupe", "de": "D2", "vers": [44, 22]},
+          {"type": "coupe", "de": "D4", "vers": [65, 19]}
+        ],
+        "etiquettes": [
+          {"pos": [15, 49], "texte": "décision < 2 s (+2)"},
+          {"pos": [50, 64], "texte": "2e pénétration rapide"}
         ]
       }
     }
@@ -468,7 +504,7 @@
       }
     },
     {
-      "legende": "Manche 1 : 1 pénètre depuis le sommet pour faire bouger l'aide de D4 dans la raquette et s'arrêter sur deux appuis au sol pendant que les quatre coéquipiers écartent l'espace.",
+      "legende": "Briefing du thème : le coach explique les rôles des cinq joueurs sur pénétration (fixation sur deux appuis, écartement et soutien) ainsi que le barème des points bonus.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
@@ -478,23 +514,26 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [48, 41]},
-          {"id": "D2", "pos": [68, 30]},
-          {"id": "D3", "pos": [32, 34]},
-          {"id": "D4", "pos": [64, 20]},
-          {"id": "D5", "pos": [25, 19]}
+          {"id": "D1", "pos": [50, 47]},
+          {"id": "D2", "pos": [73, 37]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [83, 17]},
+          {"id": "D5", "pos": [17, 17]}
         ],
         "fleches": [
-          {"type": "dribble", "de": "1", "vers": [54, 25]}
+          {"type": "dribble", "de": "1", "vers": [54, 25]},
+          {"type": "coupe", "de": "D1", "vers": [50, 34]},
+          {"type": "coupe", "de": "D2", "vers": [64, 26]},
+          {"type": "coupe", "de": "D4", "vers": [66, 19]}
         ],
         "etiquettes": [
-          {"pos": [50, 17], "texte": "2 appuis au sol"},
-          {"pos": "touche_d", "texte": "coach + observateur"}
+          {"pos": "touche_d", "texte": "rôles + barème"},
+          {"pos": [50, 17], "texte": "2 appuis / +1 ou +2"}
         ]
       }
     },
     {
-      "legende": "Mise au point coach : après son arrêt sur deux appuis, 1 ressort proprement vers 2 sur l'aile droite (+1 point si tir) et libère la raquette tandis que le côté faible se tient prêt.",
+      "legende": "Manche 1 : arrêté sur deux appuis, 1 ressort proprement vers 2 à l'aile droite (+1) et libère la raquette, sous les annonces en direct de l'observateur.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": [54, 25], "balle": true},
@@ -505,23 +544,25 @@
         ],
         "defense": [
           {"id": "D1", "pos": [50, 34]},
-          {"id": "D2", "pos": [66, 26]},
-          {"id": "D3", "pos": [35, 33]},
-          {"id": "D4", "pos": [62, 20]},
-          {"id": "D5", "pos": [28, 20]}
+          {"id": "D2", "pos": [64, 26]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [66, 19]},
+          {"id": "D5", "pos": [17, 17]}
         ],
         "fleches": [
           {"type": "passe", "de": "1", "vers": "2"},
-          {"type": "coupe", "de": "1", "vers": "sommet"}
+          {"type": "coupe", "de": "1", "vers": "sommet"},
+          {"type": "coupe", "de": "D4", "vers": [76, 36]},
+          {"type": "coupe", "de": "D5", "vers": [36, 19]}
         ],
         "etiquettes": [
           {"pos": [83, 51], "texte": "passe ressortie (+1)"},
-          {"pos": [15, 51], "texte": "côté faible prêt"}
+          {"pos": "touche_d", "texte": "observateur : +1 !"}
         ]
       }
     },
     {
-      "legende": "Manche 2 : face à la rotation défensive de D4 qui sort contester l'aile droite, 2 enchaîne aussitôt la passe supplémentaire vers 4 grand ouvert au coin droit pour un tir bonifié (+2 points).",
+      "legende": "Mise au point coach : le coach interrompt brièvement le jeu pour corriger l'arrêt sur deux appuis sans sauter, l'écartement au coin et la disponibilité du côté faible.",
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet"},
@@ -531,17 +572,69 @@
           {"id": "5", "pos": "coin_g"}
         ],
         "defense": [
-          {"id": "D1", "pos": [52, 40]},
-          {"id": "D2", "pos": [66, 28]},
-          {"id": "D3", "pos": [36, 33]},
-          {"id": "D4", "pos": [75, 36]},
-          {"id": "D5", "pos": [30, 19]}
+          {"id": "D1", "pos": [50, 34]},
+          {"id": "D2", "pos": [64, 26]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [76, 36]},
+          {"id": "D5", "pos": [36, 19]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "coach corrige 2 éq."},
+          {"pos": [15, 51], "texte": "côté faible prêt"},
+          {"pos": [50, 17], "texte": "2 appuis sans sauter"}
+        ]
+      }
+    },
+    {
+      "legende": "Manche 2 : face à la rotation défensive de D4 sur l'aile droite, 2 enchaîne aussitôt la passe supplémentaire vers 4 grand ouvert au coin droit pour un tir bonifié (+2 points).",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": "sommet"},
+          {"id": "2", "pos": "aile_d", "balle": true},
+          {"id": "3", "pos": "aile_g"},
+          {"id": "4", "pos": "coin_d"},
+          {"id": "5", "pos": "coin_g"}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [50, 34]},
+          {"id": "D2", "pos": [64, 26]},
+          {"id": "D3", "pos": [27, 37]},
+          {"id": "D4", "pos": [76, 36]},
+          {"id": "D5", "pos": [36, 19]}
         ],
         "fleches": [
-          {"type": "passe", "de": "2", "vers": "4"}
+          {"type": "passe", "de": "2", "vers": "4"},
+          {"type": "coupe", "de": "D2", "vers": [78, 19]}
         ],
         "etiquettes": [
-          {"pos": [82, 21], "texte": "passe supp. (+2 pts)"}
+          {"pos": [82, 21], "texte": "passe supp. (+2 pts)"},
+          {"pos": "touche_d", "texte": "observateur : +2 !"}
+        ]
+      }
+    },
+    {
+      "legende": "Bilan et analyse collective : le coach et l'observateur comparent les points bonus des deux manches avec les deux équipes et font verbaliser ce qui a libéré les tirs ouverts.",
+      "scene": {
+        "attaque": [
+          {"id": "1", "pos": [54, 56]},
+          {"id": "2", "pos": [72, 46]},
+          {"id": "3", "pos": [44, 46]},
+          {"id": "4", "pos": [76, 34], "balle": true},
+          {"id": "5", "pos": [38, 36]}
+        ],
+        "defense": [
+          {"id": "D1", "pos": [54, 44]},
+          {"id": "D2", "pos": [66, 36]},
+          {"id": "D3", "pos": [48, 34]},
+          {"id": "D4", "pos": [66, 26]},
+          {"id": "D5", "pos": [52, 24]}
+        ],
+        "fleches": [],
+        "etiquettes": [
+          {"pos": "touche_d", "texte": "bilan bonus M1 / M2"},
+          {"pos": "touche_g", "texte": "remplaçants"},
+          {"pos": [50, 65], "texte": "échanges collectifs"}
         ]
       }
     }
