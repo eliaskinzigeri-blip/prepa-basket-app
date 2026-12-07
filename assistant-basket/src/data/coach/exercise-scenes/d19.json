@@ -10,8 +10,7 @@
           { "id": "4", "pos": "cercle", "balle": true }
         ],
         "defense": [
-          { "id": "D1", "pos": "raquette" },
-          { "id": "D2", "pos": [30, 2] }
+          { "id": "D1", "pos": "raquette" }
         ],
         "fleches": [],
         "etiquettes": [
@@ -33,8 +32,7 @@
           { "id": "4", "pos": "cercle", "balle": true }
         ],
         "defense": [
-          { "id": "D1", "pos": "raquette" },
-          { "id": "D2", "pos": [30, 2] }
+          { "id": "D1", "pos": "raquette" }
         ],
         "fleches": [
           { "type": "coupe", "de": "D1", "vers": [50, 47] }
@@ -58,8 +56,7 @@
           { "id": "4", "pos": "cercle", "balle": true }
         ],
         "defense": [
-          { "id": "D1", "pos": "raquette" },
-          { "id": "D2", "pos": [30, 2] }
+          { "id": "D1", "pos": "raquette" }
         ],
         "fleches": [
           { "type": "passe", "de": "4", "vers": "3" },
@@ -84,8 +81,7 @@
           { "id": "4", "pos": "cercle" }
         ],
         "defense": [
-          { "id": "D1", "pos": [73, 36] },
-          { "id": "D2", "pos": [30, 2] }
+          { "id": "D1", "pos": [73, 36] }
         ],
         "fleches": [
           { "type": "passe", "de": "3", "vers": "2" },
@@ -108,8 +104,7 @@
         "attaque": [
           { "id": "1", "pos": "aile_g" },
           { "id": "2", "pos": [12, 50] },
-          { "id": "3", "pos": "coin_d" },
-          { "id": "4", "pos": [93, 4] }
+          { "id": "3", "pos": "coin_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [44, 24], "balle": true },
@@ -129,8 +124,7 @@
         "attaque": [
           { "id": "1", "pos": "aile_g" },
           { "id": "2", "pos": [12, 50] },
-          { "id": "3", "pos": "coin_d" },
-          { "id": "4", "pos": [93, 4] }
+          { "id": "3", "pos": "coin_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [44, 24], "balle": true },
@@ -154,8 +148,7 @@
         "attaque": [
           { "id": "1", "pos": "aile_g", "balle": true },
           { "id": "2", "pos": [12, 50] },
-          { "id": "3", "pos": "coin_d" },
-          { "id": "4", "pos": [93, 4] }
+          { "id": "3", "pos": "coin_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [25, 38] },
@@ -176,7 +169,6 @@
       "scene": {
         "attaque": [
           { "id": "2", "pos": "aile_g", "balle": true },
-          { "id": "4", "pos": [12, 50] },
           { "id": "3", "pos": "coin_d" },
           { "id": "1", "pos": [93, 4] }
         ],

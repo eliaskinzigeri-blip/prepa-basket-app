@@ -1,14 +1,13 @@
 {
   "d28-e1": [
     {
-      "legende": "Quatre plots marquent les zones (sommet, ailes, coin faible) et un cinquième le bloc droit où attend le pivot (4) ; trois extérieurs (1, 2, 3) partent de la ligne médiane avec la balle et la vague suivante (5) attend derrière.",
+      "legende": "Quatre plots marquent les zones (sommet, ailes, coin faible) et un cinquième le bloc droit où attend le pivot (4) ; trois extérieurs (1, 2, 3) partent de la ligne médiane avec la balle et la vague suivante attend derrière.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": [50, 72], "balle": true },
           { "id": "2", "pos": [68, 72] },
           { "id": "3", "pos": [32, 72] },
-          { "id": "4", "pos": "bloc_d" },
-          { "id": "5", "pos": [50, 81] }
+          { "id": "4", "pos": "bloc_d" }
         ],
         "defense": [],
         "fleches": [],
@@ -30,8 +29,7 @@
           { "id": "1", "pos": [50, 72], "balle": true },
           { "id": "2", "pos": [68, 72] },
           { "id": "3", "pos": [32, 72] },
-          { "id": "4", "pos": "bloc_d" },
-          { "id": "5", "pos": [50, 81] }
+          { "id": "4", "pos": "bloc_d" }
         ],
         "defense": [],
         "fleches": [],
@@ -51,8 +49,7 @@
           { "id": "1", "pos": [50, 72], "balle": true },
           { "id": "2", "pos": [68, 72] },
           { "id": "3", "pos": [32, 72] },
-          { "id": "4", "pos": "bloc_d" },
-          { "id": "5", "pos": [50, 81] }
+          { "id": "4", "pos": "bloc_d" }
         ],
         "defense": [],
         "fleches": [
@@ -74,8 +71,7 @@
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_d" },
           { "id": "3", "pos": "coin_g" },
-          { "id": "4", "pos": "bloc_d" },
-          { "id": "5", "pos": [50, 81] }
+          { "id": "4", "pos": "bloc_d" }
         ],
         "defense": [],
         "fleches": [
@@ -93,14 +89,12 @@
   ],
   "d28-e2": [
     {
-      "legende": "Quatre zones sont tracées par des plots derrière l'arc (sommet, ailes, coins) pour le 3c3 ; les trois attaquants (1, 2, 3) se placent près de la ligne médiane face à trois défenseurs (D1 à D3), tandis que d'autres trios (4, 5) attendent derrière.",
+      "legende": "Quatre zones sont tracées par des plots derrière l'arc (sommet, ailes, coins) pour le 3c3 ; les trois attaquants (1, 2, 3) se placent près de la ligne médiane face à trois défenseurs (D1 à D3), tandis que d'autres trios attendent derrière.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": [66, 70] },
           { "id": "2", "pos": [50, 70], "balle": true },
-          { "id": "3", "pos": [34, 70] },
-          { "id": "4", "pos": [43, 83] },
-          { "id": "5", "pos": [57, 83] }
+          { "id": "3", "pos": [34, 70] }
         ],
         "defense": [
           { "id": "D1", "pos": [66, 40] },
@@ -125,9 +119,7 @@
         "attaque": [
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": "aile_d", "balle": true },
-          { "id": "3", "pos": "coin_g" },
-          { "id": "4", "pos": [43, 83] },
-          { "id": "5", "pos": [57, 83] }
+          { "id": "3", "pos": "coin_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [46, 45] },
@@ -151,9 +143,7 @@
         "attaque": [
           { "id": "1", "pos": [66, 70] },
           { "id": "2", "pos": [50, 72], "balle": true },
-          { "id": "3", "pos": [34, 70] },
-          { "id": "4", "pos": [43, 83] },
-          { "id": "5", "pos": [57, 83] }
+          { "id": "3", "pos": [34, 70] }
         ],
         "defense": [
           { "id": "D1", "pos": [70, 38] },
@@ -178,9 +168,7 @@
         "attaque": [
           { "id": "1", "pos": "aile_d" },
           { "id": "2", "pos": "sommet", "balle": true },
-          { "id": "3", "pos": "coin_g" },
-          { "id": "4", "pos": [43, 83] },
-          { "id": "5", "pos": [57, 83] }
+          { "id": "3", "pos": "coin_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [72, 37] },

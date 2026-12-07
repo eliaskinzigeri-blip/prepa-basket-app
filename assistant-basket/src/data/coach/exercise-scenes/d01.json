@@ -6,8 +6,6 @@
         "attaque": [
           {"id": "1", "pos": [60, 58], "balle": true},
           {"id": "2", "pos": [40, 58]},
-          
-          
           {"id": "5", "pos": "sommet"}
         ],
         "defense": [],
@@ -26,8 +24,6 @@
         "attaque": [
           {"id": "1", "pos": [60, 58], "balle": true},
           {"id": "2", "pos": [40, 58]},
-          
-          
           {"id": "5", "pos": "sommet"}
         ],
         "defense": [],
@@ -46,8 +42,6 @@
         "attaque": [
           {"id": "1", "pos": [60, 58], "balle": true},
           {"id": "2", "pos": [40, 58]},
-          
-          
           {"id": "5", "pos": "coude_g"}
         ],
         "defense": [],
@@ -66,8 +60,6 @@
         "attaque": [
           {"id": "1", "pos": [60, 58]},
           {"id": "2", "pos": [40, 58]},
-          
-          
           {"id": "5", "pos": "coude_g", "balle": true}
         ],
         "defense": [],

@@ -7,8 +7,7 @@
           {"id": "1", "pos": "aile_g", "balle": true},
           {"id": "2", "pos": "bloc_g"},
           {"id": "3", "pos": "bloc_d"},
-          {"id": "4", "pos": "coude_d"},
-          {"id": "5", "pos": [12, 52]}
+          {"id": "4", "pos": "coude_d"}
         ],
         "defense": [],
         "fleches": [],
@@ -25,8 +24,7 @@
           {"id": "1", "pos": "aile_g", "balle": true},
           {"id": "2", "pos": "bloc_g"},
           {"id": "3", "pos": "bloc_d"},
-          {"id": "4", "pos": "coude_d"},
-          {"id": "5", "pos": [12, 52]}
+          {"id": "4", "pos": "coude_d"}
         ],
         "defense": [],
         "fleches": [
@@ -46,8 +44,7 @@
           {"id": "1", "pos": "aile_g", "balle": true},
           {"id": "2", "pos": [57, 17]},
           {"id": "3", "pos": "bloc_g"},
-          {"id": "4", "pos": [64, 30]},
-          {"id": "5", "pos": [12, 52]}
+          {"id": "4", "pos": [64, 30]}
         ],
         "defense": [],
         "fleches": [
@@ -66,8 +63,7 @@
           {"id": "1", "pos": "aile_g", "balle": true},
           {"id": "2", "pos": "aile_d"},
           {"id": "3", "pos": "bloc_g"},
-          {"id": "4", "pos": [64, 30]},
-          {"id": "5", "pos": [12, 52]}
+          {"id": "4", "pos": [64, 30]}
         ],
         "defense": [],
         "fleches": [
@@ -86,8 +82,7 @@
           {"id": "1", "pos": "aile_g"},
           {"id": "2", "pos": "aile_d", "balle": true},
           {"id": "3", "pos": "bloc_g"},
-          {"id": "4", "pos": [64, 30]},
-          {"id": "5", "pos": [12, 52]}
+          {"id": "4", "pos": [64, 30]}
         ],
         "defense": [],
         "fleches": [],

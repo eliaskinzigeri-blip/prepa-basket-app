@@ -5,9 +5,7 @@
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "3", "pos": [50, 66]},
-          {"id": "2", "pos": "coin_d"},
-          {"id": "4", "pos": [94, 5]}
+          {"id": "2", "pos": "coin_d"}
         ],
         "defense": [],
         "fleches": [],
@@ -25,9 +23,7 @@
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "3", "pos": [50, 66]},
-          {"id": "2", "pos": "coin_d"},
-          {"id": "4", "pos": [94, 5]}
+          {"id": "2", "pos": "coin_d"}
         ],
         "defense": [],
         "fleches": [
@@ -44,9 +40,7 @@
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "3", "pos": [50, 66]},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "4", "pos": [94, 5]}
+          {"id": "2", "pos": "aile_d"}
         ],
         "defense": [],
         "fleches": [
@@ -62,9 +56,7 @@
       "scene": {
         "attaque": [
           {"id": "1", "pos": "sommet", "balle": true},
-          {"id": "3", "pos": [50, 66]},
-          {"id": "2", "pos": "aile_d"},
-          {"id": "4", "pos": [94, 5]}
+          {"id": "2", "pos": "aile_d"}
         ],
         "defense": [],
         "fleches": [

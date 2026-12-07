@@ -6,7 +6,6 @@
         "attaque": [
           { "id": "1", "pos": [54, 26], "balle": true },
           { "id": "2", "pos": "aile_d" },
-          { "id": "3", "pos": [89, 50] },
           { "id": "4", "pos": "aile_g" }
         ],
         "defense": [
@@ -27,7 +26,6 @@
         "attaque": [
           { "id": "1", "pos": [54, 26], "balle": true },
           { "id": "2", "pos": "aile_d" },
-          { "id": "3", "pos": [89, 50] },
           { "id": "4", "pos": "aile_g" }
         ],
         "defense": [
@@ -49,7 +47,6 @@
         "attaque": [
           { "id": "1", "pos": [54, 26] },
           { "id": "2", "pos": "aile_d", "balle": true },
-          { "id": "3", "pos": [89, 50] },
           { "id": "4", "pos": "aile_g" }
         ],
         "defense": [
@@ -70,7 +67,6 @@
         "attaque": [
           { "id": "1", "pos": [54, 26] },
           { "id": "2", "pos": "aile_d", "balle": true },
-          { "id": "3", "pos": [89, 50] },
           { "id": "4", "pos": "aile_g" },
           { "id": "5", "pos": "coin_d" }
         ],

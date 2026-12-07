@@ -4,12 +4,10 @@
       "legende": "Derrière la ligne de fond, une file d'attaquants avec ballons fait face à une file de défenseurs placés deux mètres plus haut ; un plot marque l'axe à 6,75 m, deux plots marquent les zones de déviation sur les touches et le coach siffle sur le côté.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [46, 4], "balle": true},
-          {"id": "2", "pos": [38, 4]}
+          {"id": "1", "pos": [46, 4], "balle": true}
         ],
         "defense": [
-          {"id": "D1", "pos": [54, 17]},
-          {"id": "D2", "pos": [62, 17]}
+          {"id": "D1", "pos": [54, 17]}
         ],
         "fleches": [],
         "etiquettes": [
@@ -26,12 +24,10 @@
       "legende": "Au sifflet, D1 court toucher le plot à 6,75 m, se retourne bas et recule dans l'axe bras ouverts pour garder 1 devant lui entre les deux plots.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [46, 4], "balle": true},
-          {"id": "2", "pos": [38, 4]}
+          {"id": "1", "pos": [46, 4], "balle": true}
         ],
         "defense": [
-          {"id": "D1", "pos": [54, 17]},
-          {"id": "D2", "pos": [62, 17]}
+          {"id": "D1", "pos": [54, 17]}
         ],
         "fleches": [
           {"type": "coupe", "de": "D1", "vers": [50, 58], "via": [[50, 48]]},
@@ -49,12 +45,10 @@
       "legende": "L'attaquant 1 accélère dans le couloir central ; D1 freine à 6,75 m et le canalise vers le plot de déviation sur la touche droite sans tendre les mains.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [50, 48], "balle": true},
-          {"id": "2", "pos": [38, 4]}
+          {"id": "1", "pos": [50, 48], "balle": true}
         ],
         "defense": [
-          {"id": "D1", "pos": [50, 58]},
-          {"id": "D2", "pos": [62, 17]}
+          {"id": "D1", "pos": [50, 58]}
         ],
         "fleches": [
           {"type": "dribble", "de": "1", "vers": [78, 62], "via": [[64, 54]]},
@@ -71,12 +65,10 @@
       "legende": "Si 1 prend un demi-pas d'avance sur le côté, D1 sprinte à l'intérieur pour revenir devant lui vers le cercle opposé sans jamais toucher son bras ni son dos.",
       "scene": {
         "attaque": [
-          {"id": "1", "pos": [78, 62], "balle": true},
-          {"id": "2", "pos": [38, 4]}
+          {"id": "1", "pos": [78, 62], "balle": true}
         ],
         "defense": [
-          {"id": "D1", "pos": [74, 65]},
-          {"id": "D2", "pos": [62, 17]}
+          {"id": "D1", "pos": [74, 65]}
         ],
         "fleches": [
           {"type": "dribble", "de": "1", "vers": [76, 88], "via": [[84, 72]]},

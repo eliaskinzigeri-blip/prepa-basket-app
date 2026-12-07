@@ -7,8 +7,7 @@
           { "id": "1", "pos": [32, 43] },
           { "id": "2", "pos": [50, 45] },
           { "id": "3", "pos": [68, 43] },
-          { "id": "4", "pos": "sommet", "balle": true },
-          { "id": "5", "pos": [22, -4] }
+          { "id": "4", "pos": "sommet", "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [35, 37] },
@@ -30,8 +29,7 @@
           { "id": "1", "pos": [32, 43] },
           { "id": "2", "pos": [50, 45] },
           { "id": "3", "pos": [68, 43] },
-          { "id": "4", "pos": "sommet", "balle": true },
-          { "id": "5", "pos": [22, -4] }
+          { "id": "4", "pos": "sommet", "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [34, 39] },
@@ -53,8 +51,7 @@
           { "id": "1", "pos": [32, 43] },
           { "id": "2", "pos": [50, 45] },
           { "id": "3", "pos": [68, 43] },
-          { "id": "4", "pos": "sommet", "balle": true },
-          { "id": "5", "pos": [22, -4] }
+          { "id": "4", "pos": "sommet", "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [34, 39] },
@@ -81,8 +78,7 @@
           { "id": "1", "pos": [37, 31] },
           { "id": "2", "pos": [50, 32] },
           { "id": "3", "pos": [63, 31] },
-          { "id": "4", "pos": "sommet" },
-          { "id": "5", "pos": [22, -4] }
+          { "id": "4", "pos": "sommet" }
         ],
         "defense": [
           { "id": "D1", "pos": [40, 26] },
@@ -107,9 +103,7 @@
         "attaque": [
           { "id": "1", "pos": "coude_g" },
           { "id": "2", "pos": "coude_d" },
-          { "id": "3", "pos": [50, 63], "balle": true },
-          { "id": "4", "pos": [46, 82] },
-          { "id": "5", "pos": [54, 82] }
+          { "id": "3", "pos": [50, 63], "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [40, 28] },
@@ -128,9 +122,7 @@
         "attaque": [
           { "id": "1", "pos": "coude_g" },
           { "id": "2", "pos": "coude_d" },
-          { "id": "3", "pos": [50, 63], "balle": true },
-          { "id": "4", "pos": [46, 82] },
-          { "id": "5", "pos": [54, 82] }
+          { "id": "3", "pos": [50, 63], "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [40, 28] },
@@ -150,9 +142,7 @@
         "attaque": [
           { "id": "1", "pos": "coude_g" },
           { "id": "2", "pos": "coude_d" },
-          { "id": "3", "pos": [50, 42], "balle": true },
-          { "id": "4", "pos": [46, 82] },
-          { "id": "5", "pos": [54, 82] }
+          { "id": "3", "pos": [50, 42], "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [38, 32] },
@@ -177,9 +167,7 @@
         "attaque": [
           { "id": "1", "pos": "coude_g" },
           { "id": "2", "pos": "coude_d" },
-          { "id": "3", "pos": "aile_g", "balle": true },
-          { "id": "4", "pos": [46, 82] },
-          { "id": "5", "pos": [54, 82] }
+          { "id": "3", "pos": "aile_g", "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [38, 32] },
@@ -201,14 +189,13 @@
   ],
   "d20-e3": [
     {
-      "legende": "Mise en place 3c3 : tireur (1) sur l'aile gauche, rebondeur côté faible (2) sur l'aile droite, intérieur (3) au poste bas droit face à D1, D2 et D3 en ligne d'aide ; le coach (4) a le ballon au sommet, un plot est placé à droite et la relève (5) attend à la médiane.",
+      "legende": "Mise en place 3c3 : tireur (1) sur l'aile gauche, rebondeur côté faible (2) sur l'aile droite, intérieur (3) au poste bas droit face à D1, D2 et D3 en ligne d'aide ; le coach (4) a le ballon au sommet, un plot est placé à droite et la relève attend à la médiane.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_g" },
           { "id": "2", "pos": "aile_d" },
           { "id": "3", "pos": "bloc_d" },
-          { "id": "4", "pos": "sommet", "balle": true },
-          { "id": "5", "pos": [50, 83] }
+          { "id": "4", "pos": "sommet", "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [28, 38] },
@@ -230,8 +217,7 @@
           { "id": "1", "pos": "aile_g" },
           { "id": "2", "pos": "aile_d" },
           { "id": "3", "pos": "bloc_d" },
-          { "id": "4", "pos": "sommet", "balle": true },
-          { "id": "5", "pos": [50, 83] }
+          { "id": "4", "pos": "sommet", "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [28, 38] },
@@ -256,8 +242,7 @@
           { "id": "1", "pos": "aile_g", "balle": true },
           { "id": "2", "pos": "aile_d" },
           { "id": "3", "pos": "bloc_d" },
-          { "id": "4", "pos": "sommet" },
-          { "id": "5", "pos": [50, 83] }
+          { "id": "4", "pos": "sommet" }
         ],
         "defense": [
           { "id": "D1", "pos": [26, 39] },
@@ -283,8 +268,7 @@
           { "id": "1", "pos": "aile_g" },
           { "id": "2", "pos": [68, 29] },
           { "id": "3", "pos": [55, 16] },
-          { "id": "4", "pos": "sommet" },
-          { "id": "5", "pos": [50, 83] }
+          { "id": "4", "pos": "sommet" }
         ],
         "defense": [
           { "id": "D1", "pos": [12, 54] },
@@ -305,14 +289,12 @@
   ],
   "d20-e4": [
     {
-      "legende": "Mise en place 3c3 : trois attaquants (1 au sommet, 2 sur l'aile gauche avec le ballon, 3 au poste bas droit) affrontent trois défenseurs ; la troisième équipe (4, 5) observe derrière la ligne médiane avec le coach.",
+      "legende": "Mise en place 3c3 : trois attaquants (1 au sommet, 2 sur l'aile gauche avec le ballon, 3 au poste bas droit) affrontent trois défenseurs ; la troisième équipe observe derrière la ligne médiane avec le coach.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": "aile_g", "balle": true },
-          { "id": "3", "pos": "bloc_d" },
-          { "id": "4", "pos": [38, 88] },
-          { "id": "5", "pos": [48, 88] }
+          { "id": "3", "pos": "bloc_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
@@ -332,9 +314,7 @@
         "attaque": [
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": "aile_g", "balle": true },
-          { "id": "3", "pos": "bloc_d" },
-          { "id": "4", "pos": [38, 88] },
-          { "id": "5", "pos": [48, 88] }
+          { "id": "3", "pos": "bloc_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
@@ -355,9 +335,7 @@
         "attaque": [
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": "aile_g", "balle": true },
-          { "id": "3", "pos": "bloc_d" },
-          { "id": "4", "pos": [38, 88] },
-          { "id": "5", "pos": [48, 88] }
+          { "id": "3", "pos": "bloc_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [47, 36] },
@@ -382,9 +360,7 @@
         "attaque": [
           { "id": "1", "pos": [47, 29] },
           { "id": "2", "pos": "aile_g" },
-          { "id": "3", "pos": [56, 17] },
-          { "id": "4", "pos": [38, 88] },
-          { "id": "5", "pos": [48, 88] }
+          { "id": "3", "pos": [56, 17] }
         ],
         "defense": [
           { "id": "D1", "pos": [88, 56] },
@@ -404,14 +380,13 @@
   ],
   "d20-e5": [
     {
-      "legende": "Mise en place 4c4 sur demi-terrain prolongé : quatre attaquants (sommet, ailes, coin droit) face à quatre défenseurs ; quatre plots marquent les touches à la ligne médiane où attend la troisième équipe (5).",
+      "legende": "Mise en place 4c4 sur demi-terrain prolongé : quatre attaquants (sommet, ailes, coin droit) face à quatre défenseurs ; quatre plots marquent les touches à la ligne médiane où attend la troisième équipe.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" },
-          { "id": "4", "pos": "coin_d" },
-          { "id": "5", "pos": [35, 90] }
+          { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
@@ -435,8 +410,7 @@
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" },
-          { "id": "4", "pos": "coin_d" },
-          { "id": "5", "pos": [35, 90] }
+          { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
@@ -460,8 +434,7 @@
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" },
-          { "id": "4", "pos": "coin_d" },
-          { "id": "5", "pos": [35, 90] }
+          { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 44] },
@@ -489,8 +462,7 @@
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": [38, 24] },
           { "id": "3", "pos": [62, 24] },
-          { "id": "4", "pos": [66, 16] },
-          { "id": "5", "pos": [35, 90] }
+          { "id": "4", "pos": [66, 16] }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 38] },
@@ -517,8 +489,7 @@
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": [38, 24] },
           { "id": "3", "pos": [62, 24] },
-          { "id": "4", "pos": [66, 16] },
-          { "id": "5", "pos": [35, 90] }
+          { "id": "4", "pos": [66, 16] }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 38] },
