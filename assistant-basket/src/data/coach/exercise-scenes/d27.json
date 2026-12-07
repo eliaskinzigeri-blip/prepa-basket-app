@@ -1,50 +1,96 @@
 {
   "d27-e1": [
     {
-      "legende": "Le passeur dans la raquette envoie la balle vers l'aile droite où l'attaquant attend derrière son plot, genoux fléchis et mains prêtes ; le défenseur sort depuis la ligne des lancers francs.",
+      "legende": "Deux ateliers sont installés sur les ailes droite et gauche avec des plots : le passeur attend dans la raquette, le défenseur part du plot près des lancers francs et les receveurs patientent derrière le plot à l'aile.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 26], "balle": true },
+          { "id": "1", "pos": [54, 26], "balle": true },
           { "id": "2", "pos": "aile_d" },
-          { "id": "3", "pos": "coin_d" }
+          { "id": "3", "pos": [89, 50] },
+          { "id": "4", "pos": "aile_g" }
         ],
         "defense": [
-          { "id": "D2", "pos": [60, 34] }
+          { "id": "D1", "pos": [64, 38] }
         ],
-        "fleches": [
-          { "type": "passe", "de": "1", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [76, 39] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [84, 42], "texte": "plot aile" },
-          { "pos": [68, 42], "texte": "sortie lancée" }
+          { "pos": [45, 18], "texte": "passeur raquette" },
+          { "pos": [64, 46], "texte": "plot LF (D1)" },
+          { "pos": [85, 58], "texte": "file derrière plot" },
+          { "pos": [19, 51], "texte": "2e atelier aile g." }
         ]
       }
     },
     {
-      "legende": "En une demi-seconde, le receveur lit la sortie : si le défenseur arrive lancé pied haut, il attaque en ligne droite en un ou deux dribbles, ou ressort dans le coin si la ligne de fond est fermée.",
+      "legende": "Avant de recevoir la passe depuis la raquette, les receveurs sautillent fléchis, mains en cible devant le torse et pieds orientés vers le cercle ; D1 déclenche sa sortie défensive au départ de la balle.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 26] },
-          { "id": "2", "pos": "aile_d", "balle": true },
-          { "id": "3", "pos": "coin_d" }
+          { "id": "1", "pos": [54, 26], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": [89, 50] },
+          { "id": "4", "pos": "aile_g" }
         ],
         "defense": [
-          { "id": "D2", "pos": [76, 39] }
+          { "id": "D1", "pos": [64, 38] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "2", "vers": [72, 20] },
-          { "type": "passe", "de": "2", "vers": "3" }
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D1", "vers": [70, 38] }
         ],
         "etiquettes": [
-          { "pos": [70, 28], "texte": "lecture 0,5 s" }
+          { "pos": [85, 34], "texte": "mains prêtes, fléchi" },
+          { "pos": [19, 51], "texte": "2e atelier aile g." }
+        ]
+      }
+    },
+    {
+      "legende": "À la réception, 2 lit la sortie en une demi-seconde : ici D1 freine à deux mètres, donc 2 déclenche son tir en rythme sans dribble (si D1 sortait lancé pied haut, 2 attaquerait en ligne droite).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 26] },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": [89, 50] },
+          { "id": "4", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [70, 38] }
+        ],
+        "fleches": [
+          { "type": "tir", "de": "2", "vers": "cercle" }
+        ],
+        "etiquettes": [
+          { "pos": [68, 46], "texte": "D1 freine à 2 m = tir" },
+          { "pos": [19, 51], "texte": "pied haut = attaque" }
+        ]
+      }
+    },
+    {
+      "legende": "Un coéquipier est placé dans le coin droit : lorsque D1 sort fort pour fermer à la fois le tir et la ligne de fond, l'attaquant sur l'aile enchaîne immédiatement par la passe dans le coin.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [54, 26] },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": [89, 50] },
+          { "id": "4", "pos": "aile_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [70, 38] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D1", "vers": [77, 40] },
+          { "type": "passe", "de": "2", "vers": "5" }
+        ],
+        "etiquettes": [
+          { "pos": [76, 48], "texte": "D1 ferme tir et fond" },
+          { "pos": [83, 21], "texte": "passe dans le coin" }
         ]
       }
     }
   ],
   "d27-e2": [
     {
-      "legende": "En 3 contre 2 côté droit, le meneur (1) pénètre vers le bloc droit et attire l'aide de D2 ; l'arrière (2) tient sa largeur derrière l'arc au plot pour recevoir la ressortie.",
+      "legende": "En 3 contre 2 côté droit, le meneur (1) est au sommet avec le ballon, l'arrière (2) sur l'aile droite et l'ailier (3) dans le coin droit derrière les plots d'écartement, face à D2 sur l'aile et D3 dans le coin.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -53,21 +99,62 @@
         ],
         "defense": [
           { "id": "D2", "pos": [72, 37] },
-          { "id": "D3", "pos": [78, 17] }
+          { "id": "D3", "pos": [81, 16] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [62, 22] },
-          { "type": "coupe", "de": "D2", "vers": [65, 25] },
-          { "type": "passe", "de": "1", "vers": "2", "via": [[62, 22]] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [84, 42], "texte": "plot largeur" },
-          { "pos": [88, 10], "texte": "plot coin" }
+          { "pos": [85, 50], "texte": "plot largeur (2)" },
+          { "pos": [84, 5], "texte": "plot coin (3)" }
         ]
       }
     },
     {
-      "legende": "Lorsque D3 sort fort du coin sur l'arrière, celui-ci déclenche aussitôt la passe supplémentaire (extra pass) vers l'ailier grand ouvert dans le coin droit pour le tir en réception.",
+      "legende": "1 pénètre vers le bloc droit et attire l'aide de D2 dans la raquette : 2 reste bien écarté derrière l'arc au plot au lieu de marcher vers le ballon.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [81, 16] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [62, 22] },
+          { "type": "coupe", "de": "D2", "vers": [61, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [85, 50], "texte": "2 reste au large" },
+          { "pos": [45, 36], "texte": "1 attire D2 raquette" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 1 ressort la balle vers 2 ; D3 sort fort sur 2 pendant que D2 tente de récupérer vers le coin (2 tire si D3 reste en coin, ou fait la passe supplémentaire à 3 si D3 sort fort).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [62, 22], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D2", "pos": [61, 28] },
+          { "id": "D3", "pos": [81, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D3", "vers": [78, 36] },
+          { "type": "coupe", "de": "D2", "vers": [74, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [85, 50], "texte": "si D3 bas = 2 tire" },
+          { "pos": [86, 26], "texte": "si D3 sort = passe 3" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, D3 sort serré sur 2 en coupant la passe directe vers le coin : 2 attaque alors le pied haut en dribble pour fixer D2 avant de servir 3 dans le coin droit.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": [62, 22] },
@@ -75,23 +162,24 @@
           { "id": "3", "pos": "coin_d" }
         ],
         "defense": [
-          { "id": "D2", "pos": [65, 25] },
-          { "id": "D3", "pos": [78, 17] }
+          { "id": "D2", "pos": [74, 18] },
+          { "id": "D3", "pos": [78, 36] }
         ],
         "fleches": [
-          { "type": "coupe", "de": "D3", "vers": [76, 38] },
-          { "type": "coupe", "de": "D2", "vers": [76, 18] },
-          { "type": "passe", "de": "2", "vers": "3" }
+          { "type": "dribble", "de": "2", "vers": [71, 27] },
+          { "type": "coupe", "de": "D2", "vers": [68, 24] },
+          { "type": "passe", "de": "2", "vers": "3", "via": [[71, 27]] }
         ],
         "etiquettes": [
-          { "pos": [84, 28], "texte": "extra pass coin" }
+          { "pos": [68, 45], "texte": "D3 coupe ligne passe" },
+          { "pos": [84, 24], "texte": "fixe D2 puis sert 3" }
         ]
       }
     }
   ],
   "d27-e3": [
     {
-      "legende": "En 3 contre 3, D2 sur-marque haut la ligne de passe sur l'aile droite : l'arrière plante un appui vers l'extérieur et coupe dans le dos (backdoor) vers le cercle pendant que l'opposé remonte en équilibre.",
+      "legende": "En 3 contre 3, le meneur (1) a le ballon au sommet sous pression de D1, l'arrière (2) est sur l'aile droite face à D2 qui barre la ligne de passe et l'ailier (3) est dans le coin gauche face à D3.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -100,21 +188,66 @@
         ],
         "defense": [
           { "id": "D1", "pos": [50, 49] },
-          { "id": "D2", "pos": [74, 43] },
-          { "id": "D3", "pos": [26, 18] }
+          { "id": "D2", "pos": [72, 39] },
+          { "id": "D3", "pos": [24, 18] }
         ],
-        "fleches": [
-          { "type": "coupe", "de": "2", "vers": [60, 16], "via": [[82, 46]] },
-          { "type": "passe", "de": "1", "vers": [60, 16] },
-          { "type": "coupe", "de": "3", "vers": "aile_g" }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [72, 26], "texte": "coupe backdoor" }
+          { "pos": [50, 64], "texte": "1 pressé par D1" },
+          { "pos": [83, 51], "texte": "2 lit D2 (aile d.)" },
+          { "pos": [18, 6], "texte": "3 au coin opposé" }
         ]
       }
     },
     {
-      "legende": "Dans le jeu sans ballon, après une passe de l'aile droite vers le sommet, l'arrière ne reste jamais immobile : il coupe aussitôt vers le cercle puis libère vers le coin opposé.",
+      "legende": "Mise en place de la lecture : lorsque D2 recule dans le triangle défensif, 2 déclenche un V-cut vers l'intérieur puis ressort sur l'aile droite pour se démarquer (sinon, face à un D2 haut, ce sera backdoor).",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 49] },
+          { "id": "D2", "pos": [67, 34] },
+          { "id": "D3", "pos": [24, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [81, 45], "via": [[70, 34]] }
+        ],
+        "etiquettes": [
+          { "pos": [67, 25], "texte": "D2 triangle = V-cut" },
+          { "pos": [84, 52], "texte": "D2 haut = backdoor" }
+        ]
+      }
+    },
+    {
+      "legende": "En série lecture, D2 monte en sur-marquage haut au-dessus de la ligne de passe : 2 coupe dans le dos vers le cercle ; D3 fermant la raquette, 3 remonte en relais sur l'aile gauche pour recevoir de 1.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [81, 45] },
+          { "id": "3", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 49] },
+          { "id": "D2", "pos": [75, 45] },
+          { "id": "D3", "pos": [24, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "2", "vers": [58, 17], "via": [[85, 48]] },
+          { "type": "coupe", "de": "D3", "vers": [36, 22] },
+          { "type": "coupe", "de": "3", "vers": "aile_g" },
+          { "type": "passe", "de": "1", "vers": "3" }
+        ],
+        "etiquettes": [
+          { "pos": [76, 53], "texte": "D2 haut = backdoor" },
+          { "pos": [19, 51], "texte": "3 remonte en relais" }
+        ]
+      }
+    },
+    {
+      "legende": "En série passe et bouge, dès que 2 reçoit sur l'aile droite et passe à 1 au sommet, il ne reste jamais figé : il coupe vers le cercle puis libère vers le coin opposé.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
@@ -124,21 +257,22 @@
         "defense": [
           { "id": "D1", "pos": [50, 47] },
           { "id": "D2", "pos": [74, 38] },
-          { "id": "D3", "pos": [28, 37] }
+          { "id": "D3", "pos": [27, 36] }
         ],
         "fleches": [
           { "type": "passe", "de": "2", "vers": "1" },
-          { "type": "coupe", "de": "2", "vers": "coin_g", "via": [[54, 18]] }
+          { "type": "coupe", "de": "2", "vers": "coin_g", "via": [[55, 17]] }
         ],
         "etiquettes": [
-          { "pos": [54, 24], "texte": "passe et coupe" }
+          { "pos": [66, 26], "texte": "coupe cercle + coin" },
+          { "pos": [50, 64], "texte": "passe et bouge" }
         ]
       }
     }
   ],
   "d27-e4": [
     {
-      "legende": "En 4 contre 4, dès qu'un tir part depuis l'aile droite, les deux joueurs les plus hauts (meneur et arrière) crient « Sécurité ! » et se replient au sommet pendant que les deux autres vont au rebond.",
+      "legende": "En 4 contre 4 avec ligne de plots à 11 m pour le repli et le coach sur la touche pour juger l'attitude, 1 et 2 occupent les deux postes les plus hauts, 3 est sur l'aile droite avec la balle et 4 au bloc gauche.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
@@ -147,102 +281,253 @@
           { "id": "4", "pos": "bloc_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [48, 44] },
-          { "id": "D2", "pos": [34, 32] },
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [27, 36] },
           { "id": "D3", "pos": [74, 37] },
-          { "id": "D4", "pos": [45, 20] }
+          { "id": "D4", "pos": [50, 15] }
         ],
-        "fleches": [
-          { "type": "coupe", "de": "1", "vers": [44, 62] },
-          { "type": "coupe", "de": "2", "vers": [56, 62] },
-          { "type": "coupe", "de": "3", "vers": [58, 18] },
-          { "type": "coupe", "de": "4", "vers": [48, 16] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 68], "texte": "Sécurité !" }
+          { "pos": [50, 82], "texte": "plots à 11 m (repli)" },
+          { "pos": "touche_d", "texte": "coach (juge attitude)" },
+          { "pos": [32, 60], "texte": "1 et 2 = sécurité" }
         ]
       }
     },
     {
-      "legende": "Lorsque la défense capte le rebond et cherche à relancer vers la touche, le duo de sécurité arrière est déjà placé au sommet pour couper la contre-attaque avec une attitude positive.",
+      "legende": "Dès le lâcher du tir de 3 depuis l'aile droite, les deux joueurs les plus hauts (1 et 2) crient « Sécurité ! » et reculent au sommet tandis que 4 va au rebond offensif.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [44, 62] },
-          { "id": "2", "pos": [56, 62] },
-          { "id": "3", "pos": [58, 18] },
-          { "id": "4", "pos": [48, 16] }
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d", "balle": true },
+          { "id": "4", "pos": "bloc_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [46, 36] },
-          { "id": "D2", "pos": [38, 30] },
-          { "id": "D3", "pos": [78, 38] },
-          { "id": "D4", "pos": [51, 15] }
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [27, 36] },
+          { "id": "D3", "pos": [74, 37] },
+          { "id": "D4", "pos": [50, 15] }
         ],
         "fleches": [
-          { "type": "coupe", "de": "D3", "vers": [84, 52] },
-          { "type": "passe", "de": "D4", "vers": [84, 52] }
+          { "type": "tir", "de": "3", "vers": "cercle" },
+          { "type": "coupe", "de": "1", "vers": [57, 63] },
+          { "type": "coupe", "de": "2", "vers": [43, 63] },
+          { "type": "coupe", "de": "4", "vers": [46, 15] }
         ],
         "etiquettes": [
-          { "pos": [50, 54], "texte": "repli verrouillé" }
+          { "pos": [50, 71], "texte": "1 et 2 : Sécurité !" },
+          { "pos": [35, 9], "texte": "4 au rebond off." }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, D4 capte le rebond défensif et relance vers D3 côté touche : le duo 1-2 déjà placé en sécurité arrière au sommet communique et contient le départ de la contre-attaque pendant que 3 amorce son repli.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [57, 63] },
+          { "id": "2", "pos": [43, 63] },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": [46, 15] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [27, 36] },
+          { "id": "D3", "pos": [74, 37] },
+          { "id": "D4", "pos": [50, 15], "balle": true }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D3", "vers": [84, 54] },
+          { "type": "passe", "de": "D4", "vers": "D3" },
+          { "type": "coupe", "de": "1", "vers": [66, 62] },
+          { "type": "coupe", "de": "3", "vers": [66, 48] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 72], "texte": "Sécurité ! Repli OK" },
+          { "pos": [85, 28], "texte": "relance D4 vers D3" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 (défi réaction après erreur), D3 pousse la balle au-delà des 11 m : 3, qui a manqué son tir, sprinte en repli et encourage à voix haute sans frustration pendant que 2 et 4 replient devant le ballon.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [66, 62] },
+          { "id": "2", "pos": [43, 63] },
+          { "id": "3", "pos": [66, 48] },
+          { "id": "4", "pos": [46, 15] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [27, 36] },
+          { "id": "D3", "pos": [84, 54], "balle": true },
+          { "id": "D4", "pos": [50, 15] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "D3", "vers": [76, 78] },
+          { "type": "coupe", "de": "3", "vers": [62, 74] },
+          { "type": "coupe", "de": "2", "vers": [44, 76] },
+          { "type": "coupe", "de": "4", "vers": [50, 56] }
+        ],
+        "etiquettes": [
+          { "pos": [48, 40], "texte": "3 sprinte + encourage" },
+          { "pos": "touche_d", "texte": "coach : zéro râlerie" }
+        ]
+      }
+    },
+    {
+      "legende": "Au débriefing attitude, le coach montre la transition stoppée par le duo de sécurité arrière (1 et 2) et le repli rapide de 3 et 4.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [66, 62] },
+          { "id": "2", "pos": [44, 76] },
+          { "id": "3", "pos": [62, 74] },
+          { "id": "4", "pos": [50, 56] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [27, 36] },
+          { "id": "D3", "pos": [76, 78], "balle": true },
+          { "id": "D4", "pos": [50, 15] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [50, 86], "texte": "transition stoppée !" },
+          { "pos": [26, 66], "texte": "duo 1-2 en sécurité" },
+          { "pos": "touche_d", "texte": "bilan coach attitude" }
         ]
       }
     }
   ],
   "d27-e5": [
     {
-      "legende": "En 4 contre 4 avec pression sur le meneur au sommet, l'arrière effectue un V-cut propre vers l'aile droite pour offrir un relais sûr puis le meneur coupe dans l'espace libéré.",
+      "legende": "En 4 contre 4 (1, 2, 3 et 5), 1 démarre au sommet avec la balle sous pression de D1 pendant 3 secondes ; 2 en chasuble poste 2 est sur l'aile droite, 3 au coin gauche et 5 au bloc gauche, tandis que la 3e équipe compte les actions du duo 1-2.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_d" },
           { "id": "3", "pos": "coin_g" },
-          { "id": "4", "pos": "bloc_g" }
+          { "id": "5", "pos": "bloc_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 50] },
           { "id": "D2", "pos": [72, 38] },
-          { "id": "D3", "pos": [26, 17] },
-          { "id": "D4", "pos": [44, 21] }
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D5", "pos": [42, 20] }
         ],
-        "fleches": [
-          { "type": "coupe", "de": "2", "vers": [74, 46], "via": [[78, 32]] },
-          { "type": "passe", "de": "1", "vers": [74, 46] },
-          { "type": "coupe", "de": "1", "vers": [44, 24] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [82, 48], "texte": "relais V-cut" }
+          { "pos": [50, 64], "texte": "pression 3 s sur 1" },
+          { "pos": [83, 51], "texte": "2 (chasuble poste 2)" },
+          { "pos": "fond_d", "texte": "3e équipe compte pts" }
         ]
       }
     },
     {
-      "legende": "Depuis l'aile droite, l'arrière attaque le défenseur qui sort et délivre l'extra pass décisive vers le partenaire qui remonte sur l'aile opposée derrière l'arc.",
+      "legende": "Présentation des quatre missions du 2 : face à la pression de D1 sur 1, 2 déclenche un V-cut pour venir en relais sûr, tout en préparant ses options d'écartement, de backdoor ou d'extra pass.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [44, 24] },
-          { "id": "2", "pos": [74, 46], "balle": true },
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
           { "id": "3", "pos": "coin_g" },
-          { "id": "4", "pos": "bloc_g" }
+          { "id": "5", "pos": "bloc_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [46, 28] },
-          { "id": "D2", "pos": [68, 41] },
-          { "id": "D3", "pos": [36, 22] },
-          { "id": "D4", "pos": [48, 20] }
+          { "id": "D1", "pos": [50, 50] },
+          { "id": "D2", "pos": [72, 38] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D5", "pos": [42, 20] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "2", "vers": [64, 34] },
-          { "type": "coupe", "de": "3", "vers": "aile_g" },
-          { "type": "passe", "de": "2", "vers": "aile_g", "via": [[64, 34]] }
+          { "type": "coupe", "de": "2", "vers": [74, 48], "via": [[77, 34]] },
+          { "type": "coupe", "de": "D2", "vers": [69, 41] }
         ],
         "etiquettes": [
-          { "pos": [44, 40], "texte": "extra pass ouverte" }
+          { "pos": [82, 56], "texte": "relais / écartement" },
+          { "pos": [62, 24], "texte": "backdoor / extra pass" },
+          { "pos": "fond_d", "texte": "3e équipe compte pts" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 1 délivre la passe vers 2 venu en relais puis coupe dans l'espace libéré vers l'aile gauche ; la 3e équipe comptabilise les paniers et les actions collectives du poste 2.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [74, 48] },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 50] },
+          { "id": "D2", "pos": [69, 41] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D5", "pos": [42, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "1", "vers": [20, 42], "via": [[44, 24]] },
+          { "type": "coupe", "de": "D1", "vers": [43, 28] }
+        ],
+        "etiquettes": [
+          { "pos": [66, 56], "texte": "relais 1-2 (+1 pt)" },
+          { "pos": "fond_d", "texte": "comptage actions du 2" }
+        ]
+      }
+    },
+    {
+      "legende": "À la pause, un autre extérieur prend la chasuble du poste 2 et le coach corrige un détail d'espacement entre le porteur à droite et l'ailier à l'opposé avant d'enchaîner.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [20, 42] },
+          { "id": "2", "pos": [74, 48], "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [43, 28] },
+          { "id": "D2", "pos": [69, 41] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D5", "pos": [42, 20] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "coach : corrige jeu" },
+          { "pos": [76, 57], "texte": "rotation chasuble 2" },
+          { "pos": [20, 52], "texte": "garder l'espacement" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, le nouveau joueur en poste 2 attaque l'intervalle face à D2, attire l'aide de D3 dans la peinture et délivre l'extra pass décisive vers 3 ouvert dans le coin gauche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [20, 42] },
+          { "id": "2", "pos": [74, 48], "balle": true },
+          { "id": "3", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [43, 28] },
+          { "id": "D2", "pos": [69, 41] },
+          { "id": "D3", "pos": [22, 18] },
+          { "id": "D5", "pos": [42, 20] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [61, 33] },
+          { "type": "coupe", "de": "D3", "vers": [44, 24] },
+          { "type": "passe", "de": "2", "vers": "3", "via": [[61, 33]] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 38], "texte": "fixe et extra pass" },
+          { "pos": [18, 6], "texte": "tir ouvert en coin" }
         ]
       }
     }
   ],
   "d27-e6": [
     {
-      "legende": "Match à thème 5 contre 5 : sur la pénétration du meneur, l'arrière tient son écartement sur l'aile droite, reçoit la ressortie et enchaîne aussitôt l'extra pass vers le coin grand ouvert.",
+      "legende": "Match à thème 5 contre 5 (remise au sommet sur demi-terrain) : cinq attaquants font face à cinq défenseurs ; le coach dirige sur le côté et les remplaçants tiennent le tableau des bonus sur l'autre touche.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -252,46 +537,151 @@
           { "id": "5", "pos": "bloc_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 47] },
-          { "id": "D2", "pos": [66, 33] },
-          { "id": "D3", "pos": [38, 32] },
-          { "id": "D4", "pos": [62, 18] },
-          { "id": "D5", "pos": [44, 21] }
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [28, 37] },
+          { "id": "D4", "pos": [81, 16] },
+          { "id": "D5", "pos": [43, 19] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [52, 24] },
-          { "type": "passe", "de": "1", "vers": "2", "via": [[52, 24]] },
-          { "type": "coupe", "de": "D4", "vers": [74, 38] },
-          { "type": "passe", "de": "2", "vers": "4" }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [84, 28], "texte": "extra pass coin" }
+          { "pos": "touche_g", "texte": "remplaçants + tableau" },
+          { "pos": "touche_d", "texte": "coach" },
+          { "pos": [50, 66], "texte": "5c5 (remise sommet)" }
         ]
       }
     },
     {
-      "legende": "Au moment où le coin arme son tir ouvert à trois points, le meneur et l'arrière verrouillent immédiatement la sécurité arrière au sommet tout en gardant voix haute et attitude positive.",
+      "legende": "Pendant le briefing collectif, le coach rappelle les quatre piliers du poste 2 sur le terrain : écartement et jeu sans ballon, lecture en une demi-seconde, sécurité arrière au tir et voix positive.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [52, 24] },
+          { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [28, 37] },
+          { "id": "D4", "pos": [81, 16] },
+          { "id": "D5", "pos": [43, 19] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [83, 52], "texte": "2 : écartement + voix" },
+          { "pos": [50, 66], "texte": "lecture 0,5 s + repli" },
+          { "pos": "touche_d", "texte": "coach : 4 piliers" }
+        ]
+      }
+    },
+    {
+      "legende": "En période 1, 1 pénètre dans la raquette et attire l'aide de D2 ; 2 tient sa largeur sur l'aile droite pour recevoir la ressortie pendant que D4 amorce sa sortie, sous les yeux du tableau de bonus.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [72, 37] },
+          { "id": "D3", "pos": [28, 37] },
+          { "id": "D4", "pos": [81, 16] },
+          { "id": "D5", "pos": [43, 19] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [53, 25] },
+          { "type": "coupe", "de": "D2", "vers": [62, 26] },
+          { "type": "passe", "de": "1", "vers": "2", "via": [[53, 25]] },
+          { "type": "coupe", "de": "D4", "vers": [76, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [83, 52], "texte": "2 garde sa largeur" },
+          { "pos": "touche_g", "texte": "tableau : bonus +1" }
+        ]
+      }
+    },
+    {
+      "legende": "À la mi-temps coaching, le jeu s'arrête : le coach corrige l'espacement lors des pénétrations et rappelle de garder un langage corporel positif après les tirs manqués.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [53, 25] },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [62, 26] },
+          { "id": "D3", "pos": [28, 37] },
+          { "id": "D4", "pos": [76, 38] },
+          { "id": "D5", "pos": [43, 19] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "mi-temps : espacement" },
+          { "pos": [83, 52], "texte": "2 : extra pass / voix" },
+          { "pos": [50, 64], "texte": "attitude après échec" }
+        ]
+      }
+    },
+    {
+      "legende": "En période 2 (avec rotation des joueurs extérieurs au poste 2), l'arrière refuse le tir contesté par D4, délivre l'extra pass vers 4 dans le coin et verrouille la sécurité arrière au sommet avec 1.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [53, 25] },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "bloc_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [62, 26] },
+          { "id": "D3", "pos": [28, 37] },
+          { "id": "D4", "pos": [76, 38] },
+          { "id": "D5", "pos": [43, 19] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "4" },
+          { "type": "coupe", "de": "1", "vers": [43, 56] },
+          { "type": "coupe", "de": "2", "vers": [59, 55] },
+          { "type": "coupe", "de": "D4", "vers": [86, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [83, 52], "texte": "rotation au poste 2" },
+          { "pos": [84, 26], "texte": "extra pass au coin" },
+          { "pos": [50, 64], "texte": "1 et 2 en sécurité" }
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan de la leçon, les remplaçants et le coach annoncent le score final avec les bonus collectifs et font désigner le joueur ayant eu le plus grand impact sans forcément marquer le plus.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [43, 56] },
+          { "id": "2", "pos": [59, 55] },
           { "id": "3", "pos": "aile_g" },
           { "id": "4", "pos": "coin_d", "balle": true },
           { "id": "5", "pos": "bloc_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 32] },
-          { "id": "D2", "pos": [58, 22] },
-          { "id": "D3", "pos": [36, 30] },
-          { "id": "D4", "pos": [74, 38] },
-          { "id": "D5", "pos": [46, 20] }
+          { "id": "D1", "pos": [50, 48] },
+          { "id": "D2", "pos": [62, 26] },
+          { "id": "D3", "pos": [28, 37] },
+          { "id": "D4", "pos": [86, 18] },
+          { "id": "D5", "pos": [43, 19] }
         ],
-        "fleches": [
-          { "type": "coupe", "de": "1", "vers": [42, 56] },
-          { "type": "coupe", "de": "2", "vers": [60, 54] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "sécurité arrière" }
+          { "pos": "touche_g", "texte": "score final + bonus" },
+          { "pos": "touche_d", "texte": "MVP impact collectif" },
+          { "pos": [50, 66], "texte": "impact sans marquer" }
         ]
       }
     }
