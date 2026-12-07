@@ -1,97 +1,204 @@
 {
   "d19-e1": [
     {
-      "legende": "Trois attaquants fixes derrière l'arc avec un plot devant chacun pour la zone d'atterrissage. Sur la passe du joueur sous le cercle vers l'aile droite, le défenseur part de la raquette et freine à petits pas avant le plot, main haute.",
+      "legende": "Trois attaquants fixes derrière l'arc (aile gauche, sommet, aile droite) avec un plot devant chacun ; le passeur (4) est sous le cercle avec le ballon, D1 démarre dans la raquette, la file attend derrière la ligne de fond et le coach se place au lancer franc.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_g" },
           { "id": "2", "pos": "sommet" },
           { "id": "3", "pos": "aile_d" },
-          { "id": "4", "pos": [50, 14], "balle": true }
+          { "id": "4", "pos": "cercle", "balle": true }
         ],
         "defense": [
-          { "id": "D1", "pos": "raquette" }
+          { "id": "D1", "pos": "raquette" },
+          { "id": "D2", "pos": [30, 2] }
         ],
-        "fleches": [
-          { "type": "passe", "de": "4", "vers": "3" },
-          { "type": "coupe", "de": "D1", "vers": [72, 36] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [24, 38], "texte": "plot" },
-          { "pos": [50, 50], "texte": "plot" },
-          { "pos": [76, 38], "texte": "plot" },
-          { "pos": [62, 30], "texte": "petits pas bruyants" }
+          { "pos": [22, 32], "texte": "plot" },
+          { "pos": [57, 51], "texte": "plot" },
+          { "pos": [79, 31], "texte": "plot" },
+          { "pos": [35, 39], "texte": "coach (lancer franc)" },
+          { "pos": "fond_g", "texte": "file ligne de fond" }
         ]
       }
     },
     {
-      "legende": "L'ailier droit feinte le tir puis passe au sommet : le défenseur se replace dans la raquette et enchaîne un second close-out équilibré devant le plot du sommet.",
+      "legende": "Le passeur attend sous le cercle : sans ballon, D1 court 4 mètres depuis la raquette et freine bas avant le plot avec cinq petits pas rapides et bruyants, main haute, sous l'œil du coach.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "cercle", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": "raquette" },
+          { "id": "D2", "pos": [30, 2] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D1", "vers": [50, 47] }
+        ],
+        "etiquettes": [
+          { "pos": [22, 32], "texte": "plot" },
+          { "pos": [57, 51], "texte": "plot" },
+          { "pos": [79, 31], "texte": "plot" },
+          { "pos": [35, 39], "texte": "coach : vérifie pas" },
+          { "pos": [64, 38], "texte": "5 petits pas bruyants" }
+        ]
+      }
+    },
+    {
+      "legende": "Replacé dans la raquette, D1 démarre dès le lâcher de la passe de 4 vers l'aile droite et s'arrête juste derrière le plot, main haute.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "cercle", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": "raquette" },
+          { "id": "D2", "pos": [30, 2] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "4", "vers": "3" },
+          { "type": "coupe", "de": "D1", "vers": [73, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [22, 32], "texte": "plot" },
+          { "pos": [57, 51], "texte": "plot" },
+          { "pos": [79, 31], "texte": "plot" },
+          { "pos": [35, 39], "texte": "coach : « Passe ! »" },
+          { "pos": [62, 26], "texte": "part dès le lâcher" }
+        ]
+      }
+    },
+    {
+      "legende": "3 feinte le tir puis passe au sommet (2) : D1 enchaîne un repli dans la raquette et un second close-out équilibré devant le plot du sommet.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_g" },
           { "id": "2", "pos": "sommet" },
           { "id": "3", "pos": "aile_d", "balle": true },
-          { "id": "4", "pos": [50, 14] }
+          { "id": "4", "pos": "cercle" }
         ],
         "defense": [
-          { "id": "D1", "pos": [72, 36] }
+          { "id": "D1", "pos": [73, 36] },
+          { "id": "D2", "pos": [30, 2] }
         ],
         "fleches": [
           { "type": "passe", "de": "3", "vers": "2" },
-          { "type": "coupe", "de": "D1", "vers": [50, 47], "via": [[52, 30]] }
+          { "type": "coupe", "de": "D1", "vers": [50, 48], "via": [[52, 29]] }
         ],
         "etiquettes": [
-          { "pos": [50, 42], "texte": "main haute" }
+          { "pos": [22, 32], "texte": "plot" },
+          { "pos": [57, 51], "texte": "plot" },
+          { "pos": [79, 31], "texte": "plot" },
+          { "pos": [65, 30], "texte": "repli + 2e close-out" },
+          { "pos": [35, 39], "texte": "main haute, bas" }
         ]
       }
     }
   ],
   "d19-e2": [
     {
-      "legende": "Sur deux ateliers (aile gauche et coin droit), le défenseur démarre les deux pieds dans la raquette, passe à l'attaquant et déclenche aussitôt son close-out selon le profil annoncé (shooteur ou dribbleur).",
+      "legende": "Deux files d'attente (aile gauche et coin droit) face aux défenseurs placés les deux pieds dans la raquette avec ballon pour D1 ; le coach se tient prêt à annoncer le profil.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": "aile_g", "balle": true },
-          { "id": "2", "pos": "coin_d" }
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": [12, 50] },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": [93, 4] }
         ],
         "defense": [
-          { "id": "D1", "pos": [44, 24] },
+          { "id": "D1", "pos": [44, 24], "balle": true },
           { "id": "D2", "pos": [56, 20] }
         ],
-        "fleches": [
-          { "type": "passe", "de": "D1", "vers": "1" },
-          { "type": "coupe", "de": "D1", "vers": [26, 38] },
-          { "type": "coupe", "de": "D2", "vers": [79, 16] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [29, 31], "texte": "sortie freinée" }
+          { "pos": [12, 58], "texte": "file aile gauche" },
+          { "pos": [82, 4], "texte": "file coin droit" },
+          { "pos": [50, 44], "texte": "coach (annonce)" }
         ]
       }
     },
     {
-      "legende": "L'attaquant joue son duel en deux dribbles maximum : le défenseur garde les appuis au sol sur feinte de tir puis glisse bas pour contenir le premier pas.",
+      "legende": "En démonstration, le coach montre les deux distances après la passe de D1 vers 1 : sortie serrée main haute sur le shooteur à gauche, et sortie freinée à une longueur de bras sur le dribbleur à droite.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g" },
+          { "id": "2", "pos": [12, 50] },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": [93, 4] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [44, 24], "balle": true },
+          { "id": "D2", "pos": [56, 20] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "D1", "vers": "1" },
+          { "type": "coupe", "de": "D1", "vers": [25, 38] },
+          { "type": "coupe", "de": "D2", "vers": [78, 17] }
+        ],
+        "etiquettes": [
+          { "pos": [29, 30], "texte": "serrée : shooteur" },
+          { "pos": [74, 25], "texte": "freinée : dribbleur" },
+          { "pos": [50, 44], "texte": "coach (démonstration)" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur l'annonce « Dribbleur ! » du coach avant la passe, 1 attaque après réception en deux dribbles maximum pendant que D1 glisse pour contenir le premier pas.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_g", "balle": true },
-          { "id": "2", "pos": "coin_d" }
+          { "id": "2", "pos": [12, 50] },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "4", "pos": [93, 4] }
         ],
         "defense": [
-          { "id": "D1", "pos": [26, 38] },
-          { "id": "D2", "pos": [79, 16] }
+          { "id": "D1", "pos": [25, 38] },
+          { "id": "D2", "pos": [78, 17] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "1", "vers": [24, 22] },
-          { "type": "coupe", "de": "D1", "vers": [30, 22] }
+          { "type": "dribble", "de": "1", "vers": [28, 22] },
+          { "type": "coupe", "de": "D1", "vers": [34, 22] }
         ],
         "etiquettes": [
-          { "pos": [30, 16], "texte": "pieds au sol" }
+          { "pos": [15, 22], "texte": "2 dribbles max" },
+          { "pos": [50, 44], "texte": "coach : Dribbleur !" }
+        ]
+      }
+    },
+    {
+      "legende": "En duel libre sur 5 secondes (après rotation des files), 2 peut tirer, feinter ou attaquer ; D1 garde les pieds au sol sans sauter et glisse bas pour contenir le départ.",
+      "scene": {
+        "attaque": [
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "4", "pos": [12, 50] },
+          { "id": "3", "pos": "coin_d" },
+          { "id": "1", "pos": [93, 4] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [25, 38] },
+          { "id": "D2", "pos": [56, 20] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [26, 24] },
+          { "type": "coupe", "de": "D1", "vers": [32, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [15, 22], "texte": "duel libre (5 s)" },
+          { "pos": [34, 44], "texte": "pieds au sol" },
+          { "pos": [50, 56], "texte": "box-out au rebond" }
         ]
       }
     }
   ],
   "d19-e3": [
     {
-      "legende": "Trois attaquants (aile gauche, sommet, coin droit) face à la défense placée sur la ligne d'aide. Sur la passe transversale vers le coin droit, le défenseur droit déclenche son close-out pendant que les deux autres replongent fermer la peinture.",
+      "legende": "Trois attaquants (aile gauche avec ballon, sommet, coin droit) face à trois défenseurs placés sur la ligne d'aide, avec D3 un pied dans la raquette ; la relève attend derrière la ligne de fond et le coach observe depuis l'axe central.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_g", "balle": true },
@@ -100,22 +207,67 @@
         ],
         "defense": [
           { "id": "D1", "pos": [28, 37] },
-          { "id": "D2", "pos": [46, 46] },
-          { "id": "D3", "pos": [54, 18] }
+          { "id": "D2", "pos": [48, 44] },
+          { "id": "D3", "pos": [55, 18] }
         ],
-        "fleches": [
-          { "type": "passe", "de": "1", "vers": "3" },
-          { "type": "coupe", "de": "D3", "vers": [80, 16] },
-          { "type": "coupe", "de": "D1", "vers": [44, 30] },
-          { "type": "coupe", "de": "D2", "vers": [52, 34] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [74, 22], "texte": "close-out coin" }
+          { "pos": "fond_g", "texte": "relève ligne de fond" },
+          { "pos": [50, 72], "texte": "coach (axe central)" },
+          { "pos": [64, 23], "texte": "D3 pied dans raquette" }
         ]
       }
     },
     {
-      "legende": "Si l'attaque ressort la balle vers le sommet, le défenseur central enchaîne un second close-out coordonné pendant que le défenseur du coin replonge dans la raquette.",
+      "legende": "Avant la passe transversale, le coach vérifie que D3 est bien placé dans la peinture côté faible et que D2 ferme l'axe d'aide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g", "balle": true },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [28, 37] },
+          { "id": "D2", "pos": [48, 44] },
+          { "id": "D3", "pos": [55, 18] }
+        ],
+        "fleches": [
+          { "type": "coupe", "de": "D3", "vers": [52, 18] },
+          { "type": "coupe", "de": "D2", "vers": [48, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 12], "texte": "D3 dans la peinture" },
+          { "pos": [50, 72], "texte": "coach vérifie l'aide" }
+        ]
+      }
+    },
+    {
+      "legende": "Sur la passe transversale de 1 vers 3 dans le coin droit, D3 déclenche son close-out pendant que D1 et D2 replongent fermer la peinture.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "aile_g", "balle": true },
+          { "id": "2", "pos": "sommet" },
+          { "id": "3", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [28, 37] },
+          { "id": "D2", "pos": [48, 36] },
+          { "id": "D3", "pos": [52, 18] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [82, 16] },
+          { "type": "coupe", "de": "D1", "vers": [43, 28] },
+          { "type": "coupe", "de": "D2", "vers": [52, 32] }
+        ],
+        "etiquettes": [
+          { "pos": [74, 23], "texte": "close-out coin" },
+          { "pos": [46, 20], "texte": "aide dans la raquette" }
+        ]
+      }
+    },
+    {
+      "legende": "3 ressort la balle vers 2 au sommet : D2 enchaîne le second close-out en criant « J'ai balle ! » pendant que D3 replonge dans la raquette et que D1 ajuste son aide.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_g" },
@@ -123,24 +275,26 @@
           { "id": "3", "pos": "coin_d", "balle": true }
         ],
         "defense": [
-          { "id": "D1", "pos": [44, 30] },
-          { "id": "D2", "pos": [52, 34] },
-          { "id": "D3", "pos": [80, 16] }
+          { "id": "D1", "pos": [43, 28] },
+          { "id": "D2", "pos": [52, 32] },
+          { "id": "D3", "pos": [82, 16] }
         ],
         "fleches": [
           { "type": "passe", "de": "3", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [50, 47] },
-          { "type": "coupe", "de": "D3", "vers": [55, 19] }
+          { "type": "coupe", "de": "D2", "vers": [50, 48] },
+          { "type": "coupe", "de": "D3", "vers": [56, 18] },
+          { "type": "coupe", "de": "D1", "vers": [44, 34] }
         ],
         "etiquettes": [
-          { "pos": [50, 41], "texte": "J'ai balle !" }
+          { "pos": [64, 46], "texte": "J'ai balle !" },
+          { "pos": [68, 22], "texte": "repli d'aide" }
         ]
       }
     }
   ],
   "d19-e4": [
     {
-      "legende": "En 3 contre 3 avec renversement obligatoire, la balle passe de l'aile gauche vers l'aile droite par-dessus la ligne panier-panier : le défenseur côté faible sprinte dès le lâcher de balle.",
+      "legende": "Trois attaquants (aile gauche avec ballon, sommet, aile droite) font face à trois défenseurs ; la troisième équipe attend derrière la ligne de fond et un remplaçant compte les close-outs avec le coach sur le côté.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
@@ -150,7 +304,28 @@
         "defense": [
           { "id": "D1", "pos": [47, 45] },
           { "id": "D2", "pos": [27, 38] },
-          { "id": "D3", "pos": [53, 28] }
+          { "id": "D3", "pos": [53, 26] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "fond_g", "texte": "équipe en attente" },
+          { "pos": "touche_d", "texte": "coach + compteur" },
+          { "pos": [50, 68], "texte": "3c3 (4 possessions)" }
+        ]
+      }
+    },
+    {
+      "legende": "Le coach présente la contrainte : la balle doit traverser la ligne panier-panier (de 2 vers 3) pour déclencher un close-out contrôlé de D3 valorisé au score pendant que D2 plonge en aide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [47, 45] },
+          { "id": "D2", "pos": [27, 38] },
+          { "id": "D3", "pos": [53, 26] }
         ],
         "fleches": [
           { "type": "passe", "de": "2", "vers": "3" },
@@ -158,12 +333,13 @@
           { "type": "coupe", "de": "D2", "vers": [43, 27] }
         ],
         "etiquettes": [
-          { "pos": [64, 31], "texte": "sprint puis freinage" }
+          { "pos": [50, 34], "texte": "renversement obligé" },
+          { "pos": [70, 45], "texte": "close-out (+1 bonus)" }
         ]
       }
     },
     {
-      "legende": "Le défenseur arrive en close-out main haute sans sauter sur la feinte pendant que ses deux coéquipiers ferment la raquette derrière lui et préparent l'écran de retard.",
+      "legende": "En manche 1, 3 renverse à son tour vers 2 à gauche : D2 sort en close-out sans faute depuis l'aide pendant que D3 et D1 replongent fermer la raquette.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
@@ -171,21 +347,52 @@
           { "id": "3", "pos": "aile_d", "balle": true }
         ],
         "defense": [
-          { "id": "D1", "pos": [51, 41] },
+          { "id": "D1", "pos": [47, 45] },
           { "id": "D2", "pos": [43, 27] },
           { "id": "D3", "pos": [74, 37] }
         ],
-        "fleches": [],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [26, 37] },
+          { "type": "coupe", "de": "D3", "vers": [55, 25] },
+          { "type": "coupe", "de": "D1", "vers": [48, 32] }
+        ],
         "etiquettes": [
-          { "pos": [74, 44], "texte": "zéro fly-by" },
-          { "pos": [46, 22], "texte": "raquette fermée" }
+          { "pos": [29, 29], "texte": "close-out sans faute" },
+          { "pos": [50, 21], "texte": "raquette fermée" },
+          { "pos": "touche_d", "texte": "coach + compteur" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, le coach cible les petits pas de freinage sans sauter : sur le renversement de 2 vers 3, D3 freine bas avant l'arc pendant que D2 ferme la raquette et que le compteur note le score final.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "aile_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [48, 32] },
+          { "id": "D2", "pos": [26, 37] },
+          { "id": "D3", "pos": [55, 25] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "2", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [74, 37] },
+          { "type": "coupe", "de": "D2", "vers": [43, 27] }
+        ],
+        "etiquettes": [
+          { "pos": [67, 29], "texte": "petits pas, zéro saut" },
+          { "pos": "touche_d", "texte": "décompte final" },
+          { "pos": "fond_g", "texte": "équipe en attente" }
         ]
       }
     }
   ],
   "d19-e5": [
     {
-      "legende": "En 4 contre 4 écarté (deux ailes, deux coins), le porteur pénètre depuis l'aile gauche et ressort vers l'aile droite : le défenseur droit déclenche son close-out pendant que l'aide protège le cercle.",
+      "legende": "Quatre attaquants écartés derrière l'arc (deux ailes, deux coins) face à quatre défenseurs placés en aide ; la troisième équipe attend derrière la ligne de fond et le coach observe depuis la ligne médiane.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_g", "balle": true },
@@ -194,50 +401,131 @@
           { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [33, 30] },
-          { "id": "D2", "pos": [40, 18] },
+          { "id": "D1", "pos": [27, 38] },
+          { "id": "D2", "pos": [22, 17] },
           { "id": "D3", "pos": [55, 31] },
-          { "id": "D4", "pos": [56, 18] }
+          { "id": "D4", "pos": [58, 17] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [38, 26] },
-          { "type": "passe", "de": "1", "vers": "3" },
-          { "type": "coupe", "de": "D3", "vers": [74, 37] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [65, 39], "texte": "1er close-out" }
+          { "pos": [50, 86], "texte": "coach (ligne médiane)" },
+          { "pos": "fond_g", "texte": "3e équipe (fond)" },
+          { "pos": [50, 62], "texte": "4c4 écarté (16 s)" }
         ]
       }
     },
     {
-      "legende": "L'ailier droit enchaîne aussitôt l'extra pass vers le coin droit : la défense tient la chaîne avec un second close-out freiné qui ferme la ligne de fond pendant que le reste ferme le cercle.",
+      "legende": "Au briefing, le coach montre le départ d'une chaîne : sur la pénétration de 1 vers la raquette, D2 protège le cercle pendant que D3 et D4 restent prêts pour les deuxième et troisième sorties.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [38, 26] },
+          { "id": "1", "pos": "aile_g", "balle": true },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [27, 38] },
+          { "id": "D2", "pos": [22, 17] },
+          { "id": "D3", "pos": [55, 31] },
+          { "id": "D4", "pos": [58, 17] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [38, 25] },
+          { "type": "coupe", "de": "D1", "vers": [41, 25] },
+          { "type": "coupe", "de": "D2", "vers": [42, 16] }
+        ],
+        "etiquettes": [
+          { "pos": [62, 42], "texte": "prêts pour la chaîne" },
+          { "pos": [50, 86], "texte": "briefing : 2-3 sorties" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1 (16 s), 1 ressort la balle vers 3 sur l'aile droite : D3 exécute le premier close-out sans fly-by ni débordement pendant que D4 prépare la rotation.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 25], "balle": true },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [41, 25] },
+          { "id": "D2", "pos": [42, 16] },
+          { "id": "D3", "pos": [55, 31] },
+          { "id": "D4", "pos": [58, 17] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [74, 37] },
+          { "type": "coupe", "de": "D4", "vers": [62, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 43], "texte": "1er close-out propre" },
+          { "pos": [50, 86], "texte": "suivi des fly-bys" }
+        ]
+      }
+    },
+    {
+      "legende": "Le coach arrête le jeu 2 minutes sur l'extra pass de 3 vers 4 dans le coin droit : D4 sort fermer la ligne de fond et le dernier défenseur côté faible (D2) vient protéger le cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 25] },
           { "id": "2", "pos": "coin_g" },
           { "id": "3", "pos": "aile_d", "balle": true },
           { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [42, 26] },
-          { "id": "D2", "pos": [43, 18] },
+          { "id": "D1", "pos": [41, 25] },
+          { "id": "D2", "pos": [42, 16] },
           { "id": "D3", "pos": [74, 37] },
-          { "id": "D4", "pos": [56, 18] }
+          { "id": "D4", "pos": [62, 22] }
         ],
         "fleches": [
           { "type": "passe", "de": "3", "vers": "4" },
-          { "type": "coupe", "de": "D4", "vers": [80, 16] },
-          { "type": "coupe", "de": "D1", "vers": [54, 24] }
+          { "type": "coupe", "de": "D4", "vers": [82, 16] },
+          { "type": "coupe", "de": "D2", "vers": [51, 16] },
+          { "type": "coupe", "de": "D1", "vers": [45, 25] }
         ],
         "etiquettes": [
-          { "pos": [78, 23], "texte": "2e close-out" }
+          { "pos": [74, 24], "texte": "2e close-out coin" },
+          { "pos": [28, 12], "texte": "D2 protège le cercle" },
+          { "pos": [50, 76], "texte": "régulation coach (2')" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, 4 renverse vers 2 dans le coin gauche : D2 enchaîne le troisième close-out, D1 applique l'ajustement en fermant le cercle pendant que D4 replonge et que les points sont comptés.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [38, 25] },
+          { "id": "2", "pos": "coin_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_d", "balle": true }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [45, 25] },
+          { "id": "D2", "pos": [51, 16] },
+          { "id": "D3", "pos": [74, 37] },
+          { "id": "D4", "pos": [82, 16] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "4", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [18, 16] },
+          { "type": "coupe", "de": "D1", "vers": [48, 17] },
+          { "type": "coupe", "de": "D4", "vers": [56, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [26, 23], "texte": "3e close-out !" },
+          { "pos": [36, 9], "texte": "Je ferme le cercle !" },
+          { "pos": [50, 86], "texte": "Manche 2 : décompte" }
         ]
       }
     }
   ],
   "d19-e6": [
     {
-      "legende": "Match à thème 5 contre 5 : sur une pénétration depuis le sommet, le défenseur du coin droit vient en aide dans la raquette et oblige le porteur à ressortir vers son coin.",
+      "legende": "Match à thème 5 contre 5 sur demi-terrain (possessions de 20 s) : cinq attaquants font face à cinq défenseurs en homme à homme avec aide ; les remplaçants observent le thème aux côtés du coach sur la touche.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -248,44 +536,154 @@
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
-          { "id": "D2", "pos": [40, 32] },
-          { "id": "D3", "pos": [63, 32] },
-          { "id": "D4", "pos": [41, 18] },
-          { "id": "D5", "pos": [57, 18] }
+          { "id": "D2", "pos": [36, 33] },
+          { "id": "D3", "pos": [64, 33] },
+          { "id": "D4", "pos": [38, 17] },
+          { "id": "D5", "pos": [60, 17] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [50, 26] },
-          { "type": "coupe", "de": "D5", "vers": [52, 20] },
-          { "type": "passe", "de": "1", "vers": "5" }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [56, 13], "texte": "aide et ressortie" }
+          { "pos": "touche_d", "texte": "coach + observateurs" },
+          { "pos": [50, 66], "texte": "5c5 (20 s / poss.)" }
         ]
       }
     },
     {
-      "legende": "L'ailier défenseur glisse en close-out propre sur le coin droit, respecte la zone d'atterrissage sans sauter et oriente toute tentative de dribble vers l'aide intérieure.",
+      "legende": "Au briefing, le coach rappelle les repères du close-out sur la passe de 1 vers 3 et le barème : départ en l'air de la passe, petits pas bas, main haute et respect de la zone d'atterrissage.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 26] },
+          { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [36, 33] },
+          { "id": "D3", "pos": [64, 33] },
+          { "id": "D4", "pos": [38, 17] },
+          { "id": "D5", "pos": [60, 17] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "3" },
+          { "type": "coupe", "de": "D3", "vers": [76, 38] },
+          { "type": "coupe", "de": "D5", "vers": [54, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 45], "texte": "petits pas, main haute" },
+          { "pos": [76, 29], "texte": "zone respectée" },
+          { "pos": "touche_d", "texte": "briefing : barème" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, D3 contient le dribble de 3 et l'oriente vers l'aide de D5 dans la raquette pendant que le coach et les observateurs comptent en direct les stops, bonus et malus.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d", "balle": true },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [36, 33] },
+          { "id": "D3", "pos": [76, 38] },
+          { "id": "D4", "pos": [38, 17] },
+          { "id": "D5", "pos": [54, 18] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "3", "vers": [66, 26] },
+          { "type": "coupe", "de": "D3", "vers": [72, 24] },
+          { "type": "coupe", "de": "D5", "vers": [58, 22] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 15], "texte": "orienté vers l'aide" },
+          { "pos": "touche_d", "texte": "comptage en direct" }
+        ]
+      }
+    },
+    {
+      "legende": "À la mise au point (2 min), le coach corrige le freinage sur la ressortie de 3 vers 5 dans le coin : D5 doit freiner avant la zone du tireur pour éviter faute ou fly-by pendant que D3 ferme l'aide.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [66, 26], "balle": true },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [36, 33] },
+          { "id": "D3", "pos": [72, 24] },
+          { "id": "D4", "pos": [38, 17] },
+          { "id": "D5", "pos": [58, 22] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "3", "vers": "5" },
+          { "type": "coupe", "de": "D5", "vers": [82, 16] },
+          { "type": "coupe", "de": "D3", "vers": [58, 20] }
+        ],
+        "etiquettes": [
+          { "pos": [76, 24], "texte": "éviter le fly-by (-1)" },
+          { "pos": "touche_d", "texte": "bilan coach (2 min)" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, les remplaçants tournent et appliquent les corrections : sur le renversement de 5 vers 2, D2 réalise un close-out propre main haute pendant que D4 et D5 ferment la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": [66, 26] },
           { "id": "4", "pos": "coin_g" },
           { "id": "5", "pos": "coin_d", "balle": true }
         ],
         "defense": [
-          { "id": "D1", "pos": [48, 36] },
-          { "id": "D2", "pos": [40, 32] },
-          { "id": "D3", "pos": [63, 32] },
-          { "id": "D4", "pos": [43, 18] },
-          { "id": "D5", "pos": [52, 20] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [36, 33] },
+          { "id": "D3", "pos": [58, 20] },
+          { "id": "D4", "pos": [38, 17] },
+          { "id": "D5", "pos": [82, 16] }
         ],
         "fleches": [
-          { "type": "coupe", "de": "D3", "vers": [80, 16] },
-          { "type": "coupe", "de": "D1", "vers": [68, 34] }
+          { "type": "passe", "de": "5", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [25, 38] },
+          { "type": "coupe", "de": "D4", "vers": [44, 21] },
+          { "type": "coupe", "de": "D5", "vers": [56, 18] }
         ],
         "etiquettes": [
-          { "pos": [76, 24], "texte": "zone respectée" }
+          { "pos": [28, 30], "texte": "close-out propre (+1)" },
+          { "pos": "touche_d", "texte": "rotation remplaçants" }
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan final, le coach et les observateurs totalisent les points, désignent l'équipe gagnante et font le retour sur les indicateurs de close-out du match.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": [66, 26] },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [25, 38] },
+          { "id": "D3", "pos": [58, 20] },
+          { "id": "D4", "pos": [44, 21] },
+          { "id": "D5", "pos": [56, 18] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "total points + bilan" },
+          { "pos": [50, 66], "texte": "vainqueur désigné" },
+          { "pos": [50, 74], "texte": "retour indicateurs" }
         ]
       }
     }
