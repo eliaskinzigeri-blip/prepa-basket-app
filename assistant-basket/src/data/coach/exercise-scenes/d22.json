@@ -1,111 +1,208 @@
 {
   "d22-e1": [
     {
-      "legende": "Quatre plots figurent les attaquants (sommet, ailes, coin droit) face à quatre défenseurs. Quand le porteur au sommet simule une pénétration après passe, le défenseur sur porteur crie « Ballon ! » et le côté faible plonge en criant « Aide ! ».",
+      "legende": "Quatre plots figurent les attaquants (sommet, aile gauche, aile droite, coin droit) face à quatre défenseurs en posture fléchie. Le coach tient le ballon au sommet tandis que le groupe attend derrière la ligne de fond.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": "sommet", "balle": true }
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "fond_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
           { "id": "D2", "pos": [28, 37] },
           { "id": "D3", "pos": [72, 37] },
-          { "id": "D4", "pos": [60, 20] }
+          { "id": "D4", "pos": [68, 19] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [44, 38] },
-          { "type": "coupe", "de": "D4", "vers": [50, 22] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": "aile_g", "texte": "plot" },
-          { "pos": "aile_d", "texte": "plot" },
-          { "pos": "coin_d", "texte": "plot" },
-          { "pos": [50, 15], "texte": "Aide !" }
+          { "pos": [34, 58], "texte": "coach (plot sommet)" },
+          { "pos": "aile_g", "texte": "plot aile gauche" },
+          { "pos": "aile_d", "texte": "plot aile droite" },
+          { "pos": "coin_d", "texte": "plot coin droit" },
+          { "pos": [54, -4], "texte": "groupe ligne de fond" }
         ]
       }
     },
     {
-      "legende": "Un remplaçant vient poser un écran derrière le défenseur de l'aile gauche : celui qui voit l'action crie « Écran gauche ! » avant le contact, puis les quatre défenseurs crient ensemble « Tir ! » au signal.",
+      "legende": "Pour le chœur des cinq mots, le coach montre chaque situation et les quatre défenseurs crient ensemble assez fort pour être entendus derrière la ligne de fond : « Ballon ! », « Aide ! », « Écran gauche/droite ! », « Changement ! », « Tir ! ».",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
-          { "id": "2", "pos": [38, 38] }
+          { "id": "2", "pos": "fond_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
           { "id": "D2", "pos": [28, 37] },
           { "id": "D3", "pos": [72, 37] },
-          { "id": "D4", "pos": [52, 22] }
+          { "id": "D4", "pos": [68, 19] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [50, 38], "texte": "Ballon ! Aide !" },
+          { "pos": [32, 26], "texte": "Écran g./d. !" },
+          { "pos": [70, 28], "texte": "Changement ! Tir !" },
+          { "pos": "fond", "texte": "groupe écoute (fond)" }
+        ]
+      }
+    },
+    {
+      "legende": "Le coach passe d'un poste à l'autre puis simule une pénétration vers l'aile gauche : le défenseur sur le porteur sort en criant « Ballon ! » et le défenseur côté faible plonge dans la raquette en criant « Aide ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "fond_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [28, 37] },
+          { "id": "D3", "pos": [72, 37] },
+          { "id": "D4", "pos": [68, 19] }
         ],
         "fleches": [
-          { "type": "ecran", "de": "2", "vers": [31, 39] }
+          { "type": "dribble", "de": "1", "vers": [24, 38] },
+          { "type": "coupe", "de": "D2", "vers": [30, 34] },
+          { "type": "coupe", "de": "D4", "vers": [50, 21] }
         ],
         "etiquettes": [
-          { "pos": "aile_g", "texte": "plot" },
-          { "pos": "aile_d", "texte": "plot" },
-          { "pos": "coin_d", "texte": "plot" },
-          { "pos": [44, 29], "texte": "Écran gauche !" }
+          { "pos": [12, 48], "texte": "plot aile gauche" },
+          { "pos": "aile_d", "texte": "plot aile droite" },
+          { "pos": "coin_d", "texte": "plot coin droit" },
+          { "pos": [36, 26], "texte": "Ballon ! (porteur)" },
+          { "pos": [52, 13], "texte": "Aide ! (côté faible)" }
+        ]
+      }
+    },
+    {
+      "legende": "Un remplaçant vient poser un écran derrière D2 sur l'aile gauche : celui qui voit l'action crie « Écran gauche ! » avant le contact, puis tous les défenseurs crient ensemble « Tir ! » au signal.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [24, 38], "balle": true },
+          { "id": "2", "pos": "fond_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [30, 34] },
+          { "id": "D3", "pos": [72, 37] },
+          { "id": "D4", "pos": [50, 21] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "2", "vers": [36, 30] },
+          { "type": "tir", "de": "1", "vers": "cercle" }
+        ],
+        "etiquettes": [
+          { "pos": [12, 48], "texte": "plot aile gauche" },
+          { "pos": "aile_d", "texte": "plot aile droite" },
+          { "pos": [40, 24], "texte": "Écran gauche !" },
+          { "pos": [50, 13], "texte": "Tir ! (au signal)" }
         ]
       }
     }
   ],
   "d22-e2": [
     {
-      "legende": "En repli rapide à 3 contre 3 depuis la ligne médiane, les trois défenseurs sprintent vers leur panier : le plus proche du porteur crie « Ballon ! » et les deux autres annoncent leur couloir avant l'arc.",
+      "legende": "Sur trois quarts de terrain, trois attaquants démarrent au rond central avec ballon face à trois défenseurs placés un mètre devant qui doivent d'abord toucher la ligne des lancers francs opposée ; les autres équipes attendent hors du terrain et le coach note depuis la touche.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 76], "balle": true },
-          { "id": "2", "pos": [18, 72] },
-          { "id": "3", "pos": [82, 72] }
+          { "id": "1", "pos": [50, 82], "balle": true },
+          { "id": "2", "pos": [30, 82] },
+          { "id": "3", "pos": [70, 82] }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 56] },
-          { "id": "D2", "pos": [32, 50] },
-          { "id": "D3", "pos": [68, 50] }
+          { "id": "D1", "pos": [50, 75] },
+          { "id": "D2", "pos": [30, 75] },
+          { "id": "D3", "pos": [70, 75] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": "sommet" },
-          { "type": "coupe", "de": "2", "vers": "aile_g" },
-          { "type": "coupe", "de": "3", "vers": "aile_d" },
-          { "type": "coupe", "de": "D1", "vers": [50, 46] },
-          { "type": "coupe", "de": "D2", "vers": [26, 38] },
-          { "type": "coupe", "de": "D3", "vers": [74, 38] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "Ballon !" },
-          { "pos": [26, 56], "texte": "J'ai gauche !" },
-          { "pos": [74, 56], "texte": "J'ai droite !" }
+          { "pos": [50, 91], "texte": "toucher LF opposé" },
+          { "pos": "touche_g", "texte": "équipes en attente" },
+          { "pos": "touche_d", "texte": "coach note annonces" }
         ]
       }
     },
     {
-      "legende": "Lorsque deux attaquants croisent à l'approche des trois points après une passe sur l'aile, les défenseurs concernés crient immédiatement « Changement ! » ou « Je garde ! » sans lâcher personne.",
+      "legende": "Mise en place du repli vocal : le défenseur le plus proche du porteur sprinte vers l'axe en criant « Ballon ! », pendant que les deux autres annoncent leur couloir (« J'ai gauche ! », « J'ai droite ! »).",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": "sommet" },
-          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "1", "pos": [50, 82], "balle": true },
+          { "id": "2", "pos": [30, 82] },
+          { "id": "3", "pos": [70, 82] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 75] },
+          { "id": "D2", "pos": [30, 75] },
+          { "id": "D3", "pos": [70, 75] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 64] },
+          { "type": "coupe", "de": "D1", "vers": [50, 47] },
+          { "type": "coupe", "de": "D2", "vers": [26, 38] },
+          { "type": "coupe", "de": "D3", "vers": [74, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [58, 60], "texte": "Ballon !" },
+          { "pos": [16, 48], "texte": "J'ai gauche !" },
+          { "pos": [84, 48], "texte": "J'ai droite !" },
+          { "pos": "touche_d", "texte": "règle vocale expliquée" }
+        ]
+      }
+    },
+    {
+      "legende": "Série sans croisement : les trois attaquants foncent dans leurs couloirs directs en écartant les deux ailes ; la défense annonce tôt les prises en charge et stoppe la transition avant la zone réservée.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 64], "balle": true },
+          { "id": "2", "pos": [30, 82] },
+          { "id": "3", "pos": [70, 82] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [26, 38] },
+          { "id": "D3", "pos": [74, 38] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": "sommet" },
+          { "type": "coupe", "de": "2", "vers": "aile_g" },
+          { "type": "coupe", "de": "3", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 32], "texte": "stop avant raquette" },
+          { "pos": [16, 56], "texte": "couloir gauche" },
+          { "pos": [84, 56], "texte": "couloir droit" },
+          { "pos": "touche_d", "texte": "coach note annonces" }
+        ]
+      }
+    },
+    {
+      "legende": "Série avec croisements en attaque : 1 et 3 croisent en arrivant à trois points ; les défenseurs concernés réajustent à voix haute en criant « Changement ! » ou « Je garde ! » sans lâcher un attaquant.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 46] },
+          { "id": "D1", "pos": [50, 47] },
           { "id": "D2", "pos": [26, 38] },
-          { "id": "D3", "pos": [70, 38] }
+          { "id": "D3", "pos": [74, 38] }
         ],
         "fleches": [
-          { "type": "coupe", "de": "1", "vers": [70, 48] },
+          { "type": "dribble", "de": "1", "vers": [78, 46] },
           { "type": "coupe", "de": "3", "vers": "sommet" },
-          { "type": "coupe", "de": "D1", "vers": [68, 42] },
-          { "type": "coupe", "de": "D3", "vers": [50, 46] }
+          { "type": "coupe", "de": "D1", "vers": [70, 38] },
+          { "type": "coupe", "de": "D3", "vers": [50, 47] }
         ],
         "etiquettes": [
-          { "pos": [60, 52], "texte": "Changement !" }
+          { "pos": [64, 58], "texte": "Changement !" },
+          { "pos": [64, 31], "texte": "ou Je garde !" },
+          { "pos": "touche_d", "texte": "ajustement à voix" }
         ]
       }
     }
   ],
   "d22-e3": [
     {
-      "legende": "En 4 contre 4, l'intérieur monte poser un écran aveugle dans le dos du défenseur au sommet : le défenseur côté faible dans la raquette et celui du poseur crient « Écran gauche ! » avant le contact.",
+      "legende": "En 4 contre 4 sur demi-terrain, l'attaque s'installe avec un meneur au sommet, un ailier côté ballon, un intérieur au bloc bas prêt à monter et un joueur dans le coin faible ; la troisième équipe attend sur le côté.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -114,203 +211,474 @@
           { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 48] },
-          { "id": "D2", "pos": [26, 38] },
-          { "id": "D3", "pos": [54, 24] },
-          { "id": "D4", "pos": [58, 17] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [27, 38] },
+          { "id": "D3", "pos": [58, 19] },
+          { "id": "D4", "pos": [53, 26] }
         ],
-        "fleches": [
-          { "type": "ecran", "de": "3", "vers": [44, 48] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [56, 12], "texte": "Écran gauche !" }
+          { "pos": "touche_g", "texte": "3e équipe (relève)" },
+          { "pos": "touche_d", "texte": "4 poss. / rotation" },
+          { "pos": [50, 65], "texte": "4c4 demi-terrain" }
         ]
       }
     },
     {
-      "legende": "Sur la pénétration depuis l'aile gauche et la coupe dans le dos côté faible, le défenseur dans la raquette alerte ses coéquipiers en criant « Coupe ! » puis « Aide ! » pour fermer le cercle.",
+      "legende": "Attribution des rôles vocaux : le défenseur côté faible dans la raquette (D4) est désigné capitaine vocal avec tout le terrain devant lui, épaulé par le défenseur du poseur (D3) pour alerter ceux qui tournent le dos.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "bloc_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [27, 38] },
+          { "id": "D3", "pos": [58, 19] },
+          { "id": "D4", "pos": [53, 26] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [53, 33], "texte": "D4 = capitaine vocal" },
+          { "pos": [34, 24], "texte": "voit tout le terrain" },
+          { "pos": [74, 26], "texte": "D3 alerte sur poseur" }
+        ]
+      }
+    },
+    {
+      "legende": "Travail sur écrans aveugles : 1 passe à 2 sur l'aile gauche pendant que 3 monte poser un écran aveugle dans le dos de D1 ; D3 et D4 alertent aussitôt en criant « Écran droite ! » ou « Changement ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "bloc_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [27, 38] },
+          { "id": "D3", "pos": [58, 19] },
+          { "id": "D4", "pos": [53, 26] }
+        ],
+        "fleches": [
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "ecran", "de": "3", "vers": [56, 48] },
+          { "type": "coupe", "de": "D3", "vers": [58, 36] }
+        ],
+        "etiquettes": [
+          { "pos": [68, 48], "texte": "Écran droite !" },
+          { "pos": [68, 55], "texte": "ou Changement !" },
+          { "pos": [44, 33], "texte": "D4 alerte tôt" }
+        ]
+      }
+    },
+    {
+      "legende": "Ajout des coupes et pénétrations : 2 attaque le cercle en dribble tandis que 4 coupe dans le dos côté faible ; D4 enchaîne les annonces (« Coupe ! », « Aide ! », « Tir ! ») pour guider toute la défense.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet" },
           { "id": "2", "pos": "aile_g", "balle": true },
-          { "id": "3", "pos": [44, 48] },
+          { "id": "3", "pos": [56, 48] },
           { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 42] },
-          { "id": "D2", "pos": [26, 38] },
-          { "id": "D3", "pos": [46, 34] },
-          { "id": "D4", "pos": [56, 18] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [27, 38] },
+          { "id": "D3", "pos": [58, 36] },
+          { "id": "D4", "pos": [53, 26] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "2", "vers": [38, 25] },
-          { "type": "coupe", "de": "4", "vers": [64, 15] },
-          { "type": "coupe", "de": "D4", "vers": [48, 20] }
+          { "type": "dribble", "de": "2", "vers": [36, 26] },
+          { "type": "coupe", "de": "4", "vers": [68, 16] },
+          { "type": "coupe", "de": "D4", "vers": [46, 22] }
         ],
         "etiquettes": [
-          { "pos": [46, 14], "texte": "Aide et coupe" }
+          { "pos": [78, 22], "texte": "Coupe ! (dos)" },
+          { "pos": [42, 13], "texte": "Aide ! puis Tir !" }
         ]
       }
     }
   ],
   "d22-e4": [
     {
-      "legende": "En 3 contre 3 zéro silence, dès le déplacement vers l'écran porteur au sommet, le défenseur du poseur crie « Écran gauche ! » et le défenseur côté faible annonce « Aide ! » dans la raquette.",
+      "legende": "En 3 contre 3 sur demi-terrain (possessions de 16 secondes), deux équipes s'affrontent pendant que la troisième équipe reste sur la touche avec le coach pour noter les annonces et signaler tout silence.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_d" },
-          { "id": "3", "pos": "coude_g" }
+          { "id": "3", "pos": "aile_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 48] },
-          { "id": "D2", "pos": [61, 32] },
-          { "id": "D3", "pos": [41, 38] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [73, 37] },
+          { "id": "D3", "pos": [27, 37] }
         ],
-        "fleches": [
-          { "type": "ecran", "de": "3", "vers": [44, 51] },
-          { "type": "dribble", "de": "1", "vers": [32, 42] },
-          { "type": "coupe", "de": "D2", "vers": [50, 22] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [38, 44], "texte": "Écran gauche !" },
-          { "pos": [52, 17], "texte": "Aide !" }
+          { "pos": "touche_d", "texte": "3e équipe + coach" },
+          { "pos": "touche_g", "texte": "note mots / 16 s" },
+          { "pos": [50, 65], "texte": "3c3 (4 poss. / rot.)" }
         ]
       }
     },
     {
-      "legende": "Lorsque le porteur ressort la balle sur l'aile droite pour un tir contesté par le close-out, les trois voix crient ensemble « Tir ! » pour déclencher les écrans de retard.",
+      "legende": "Présentation des règles vocales : le coach rappelle les cinq mots autorisés (« Ballon ! », « Aide ! », « Écran gauche/droite ! », « Changement ! », « Tir ! ») et le barème bonus/malus sur le silence.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [32, 42], "balle": true },
+          { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_d" },
-          { "id": "3", "pos": [44, 30] }
+          { "id": "3", "pos": "aile_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [36, 36] },
-          { "id": "D2", "pos": [50, 22] },
-          { "id": "D3", "pos": [44, 24] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [73, 37] },
+          { "id": "D3", "pos": [27, 37] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [50, 32], "texte": "Ballon, Aide, Tir" },
+          { "pos": [50, 23], "texte": "Écran g/d, Changement" },
+          { "pos": "touche_d", "texte": "+1 bonus / -1 silence" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 3 pose un écran porteur à 1 qui pénètre vers le coude droit : D3 annonce « Écran gauche ! » et D2 plonge en criant « Aide ! » sous le jugement en direct du coach et de l'équipe en attente.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [73, 37] },
+          { "id": "D3", "pos": [27, 37] }
+        ],
+        "fleches": [
+          { "type": "ecran", "de": "3", "vers": [44, 53] },
+          { "type": "dribble", "de": "1", "vers": [62, 36] },
+          { "type": "coupe", "de": "D2", "vers": [58, 24] }
+        ],
+        "etiquettes": [
+          { "pos": [32, 49], "texte": "Écran gauche !" },
+          { "pos": [52, 17], "texte": "Aide ! (+1 bonus)" },
+          { "pos": "touche_d", "texte": "coach + équipe jugent" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 sous pression, 1 ressort vers 2 sur l'aile droite pendant que 3 coupe : les trois défenseurs maintiennent le volume malgré la fatigue en criant « Ballon ! », « Coupe ! » et « Tir ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [62, 36], "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": [44, 53] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [58, 24] },
+          { "id": "D3", "pos": [27, 37] }
         ],
         "fleches": [
           { "type": "passe", "de": "1", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [73, 37] }
+          { "type": "coupe", "de": "3", "vers": [36, 22] },
+          { "type": "coupe", "de": "D2", "vers": [75, 38] },
+          { "type": "coupe", "de": "D3", "vers": [42, 20] }
         ],
         "etiquettes": [
-          { "pos": [74, 44], "texte": "Tir ! Rebond" }
+          { "pos": [78, 26], "texte": "Ballon ! Tir !" },
+          { "pos": [28, 14], "texte": "Coupe ! (voix forte)" },
+          { "pos": "touche_d", "texte": "zéro silence validé" }
         ]
       }
     }
   ],
   "d22-e5": [
     {
-      "legende": "En 4 contre 4 tout terrain, le repli vocal s'enclenche dès la transition : le premier défenseur devant la balle crie « Ballon ! » pendant que ses partenaires annoncent la prise des ailes.",
+      "legende": "En 4 contre 4 sur tout terrain, les quatre attaquants lancent la transition face aux quatre défenseurs en repli ; la troisième équipe attend sur la touche gauche et le coach suit le jeu sur le côté droit.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 74], "balle": true },
-          { "id": "2", "pos": [16, 68] },
-          { "id": "3", "pos": [84, 68] },
-          { "id": "4", "pos": [58, 78] }
+          { "id": "1", "pos": [50, 78], "balle": true },
+          { "id": "2", "pos": [18, 72] },
+          { "id": "3", "pos": [82, 72] },
+          { "id": "4", "pos": [62, 66] }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 56] },
-          { "id": "D2", "pos": [30, 50] },
-          { "id": "D3", "pos": [70, 50] },
-          { "id": "D4", "pos": [54, 42] }
+          { "id": "D1", "pos": [50, 58] },
+          { "id": "D2", "pos": [28, 44] },
+          { "id": "D3", "pos": [72, 44] },
+          { "id": "D4", "pos": [50, 32] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "3e équipe (relève)" },
+          { "pos": "touche_d", "texte": "coach compte séq." },
+          { "pos": [50, 88], "texte": "4c4 tout terrain" }
+        ]
+      }
+    },
+    {
+      "legende": "Rappel transition + demi-terrain : le coach insiste sur la continuité vocale en deux temps, d'abord les prises en charge du repli (« Ballon ! », « J'ai aile ! »), ensuite écrans, aides et « Tir ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 78], "balle": true },
+          { "id": "2", "pos": [18, 72] },
+          { "id": "3", "pos": [82, 72] },
+          { "id": "4", "pos": [62, 66] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 58] },
+          { "id": "D2", "pos": [28, 44] },
+          { "id": "D3", "pos": [72, 44] },
+          { "id": "D4", "pos": [50, 32] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [32, 54], "texte": "1) Ballon ! J'ai aile" },
+          { "pos": [50, 23], "texte": "2) Écrans, Aide, Tir" },
+          { "pos": "touche_d", "texte": "continuité vocale" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1 tout terrain à rythme soutenu, 1 remonte la balle au sommet pendant que 2 et 3 courent les ailes ; D1 freine le porteur en criant « Ballon ! » et D2/D3 annoncent les ailes.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 78], "balle": true },
+          { "id": "2", "pos": [18, 72] },
+          { "id": "3", "pos": [82, 72] },
+          { "id": "4", "pos": [62, 66] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 58] },
+          { "id": "D2", "pos": [28, 44] },
+          { "id": "D3", "pos": [72, 44] },
+          { "id": "D4", "pos": [50, 32] }
         ],
         "fleches": [
           { "type": "dribble", "de": "1", "vers": "sommet" },
           { "type": "coupe", "de": "2", "vers": "aile_g" },
           { "type": "coupe", "de": "3", "vers": "aile_d" },
-          { "type": "coupe", "de": "D1", "vers": [50, 47] },
-          { "type": "coupe", "de": "D2", "vers": [26, 38] },
-          { "type": "coupe", "de": "D3", "vers": [74, 38] }
+          { "type": "coupe", "de": "D1", "vers": [50, 47] }
         ],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "Ballon !" },
-          { "pos": [26, 56], "texte": "J'ai aile !" }
+          { "pos": [36, 52], "texte": "Ballon !" },
+          { "pos": [16, 50], "texte": "J'ai aile !" },
+          { "pos": "touche_d", "texte": "rythme soutenu" }
         ]
       }
     },
     {
-      "legende": "Une fois sur demi-terrain, la communication continue sans baisse de volume : annonce « Écran droite ! » dès la montée du poseur puis « Aide ! » côté faible et « Tir ! » au rebond.",
+      "legende": "Pause régulation : le jeu s'arrête pour un bilan court afin de vérifier si la défense continue de parler fort lorsque le souffle manque.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" },
-          { "id": "4", "pos": "coude_d" }
+          { "id": "4", "pos": [62, 66] }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
-          { "id": "D2", "pos": [36, 34] },
-          { "id": "D3", "pos": [68, 36] },
-          { "id": "D4", "pos": [58, 38] }
+          { "id": "D2", "pos": [28, 44] },
+          { "id": "D3", "pos": [72, 44] },
+          { "id": "D4", "pos": [50, 32] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [50, 64], "texte": "pause régulation" },
+          { "pos": [50, 23], "texte": "garder le volume !" },
+          { "pos": "touche_d", "texte": "bilan : voix/fatigue" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 sous contrainte vocale stricte, la défense enchaîne sur demi-terrain : annonce « Écran droite ! » sur la montée de 4, puis « Aide ! » de D2 et « Tir ! » au décompte final.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": [62, 66] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [28, 44] },
+          { "id": "D3", "pos": [72, 44] },
+          { "id": "D4", "pos": [50, 32] }
         ],
         "fleches": [
           { "type": "ecran", "de": "4", "vers": [56, 51] },
-          { "type": "dribble", "de": "1", "vers": [66, 42] },
+          { "type": "dribble", "de": "1", "vers": [66, 36] },
           { "type": "coupe", "de": "D2", "vers": [48, 22] }
         ],
         "etiquettes": [
-          { "pos": [64, 32], "texte": "Écran droite !" },
-          { "pos": [48, 16], "texte": "Aide !" }
+          { "pos": [68, 52], "texte": "Écran droite !" },
+          { "pos": [48, 14], "texte": "Aide ! puis Tir !" },
+          { "pos": "touche_d", "texte": "décompte final (+1/-1)" }
         ]
       }
     }
   ],
   "d22-e6": [
     {
-      "legende": "Match à thème 5 contre 5 : dès le repli, le défenseur face au porteur annonce « Ballon ! » pendant que ses partenaires verrouillent les couloirs et anticipent le premier écran.",
+      "legende": "Match à thème 5 contre 5 tout terrain : cinq attaquants font face aux cinq défenseurs ; les remplaçants à la table et le coach sur la touche notent la qualité des annonces défensives.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 72], "balle": true },
-          { "id": "2", "pos": "aile_g" },
-          { "id": "3", "pos": "aile_d" },
-          { "id": "4", "pos": "coin_g" },
-          { "id": "5", "pos": "coude_d" }
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "coin_g" }
         ],
         "defense": [
-          { "id": "D1", "pos": [50, 52] },
-          { "id": "D2", "pos": [32, 36] },
-          { "id": "D3", "pos": [68, 36] },
-          { "id": "D4", "pos": [38, 18] },
-          { "id": "D5", "pos": [56, 32] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [73, 37] },
+          { "id": "D3", "pos": [27, 37] },
+          { "id": "D4", "pos": [83, 17] },
+          { "id": "D5", "pos": [17, 17] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": "sommet" },
-          { "type": "ecran", "de": "5", "vers": [56, 51] },
-          { "type": "coupe", "de": "D1", "vers": [50, 47] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 60], "texte": "Ballon !" },
-          { "pos": [62, 42], "texte": "Écran droite !" }
+          { "pos": "touche_g", "texte": "table + remplaçants" },
+          { "pos": "touche_d", "texte": "coach (2 x 6 min)" },
+          { "pos": [50, 64], "texte": "5c5 tout terrain" }
         ]
       }
     },
     {
-      "legende": "Sur la pénétration après écran, le côté faible crie « Aide ! » pour fermer la raquette puis les cinq voix crient ensemble « Tir ! » au moment du tir contesté pour assurer le box-out.",
+      "legende": "Briefing vocal du match : le coach rappelle les cinq annonces exactes et explique comment les bonus vocaux (+1) et les malus de silence (-1) font gagner ou perdre des points.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
-          { "id": "2", "pos": "aile_g" },
-          { "id": "3", "pos": "aile_d" },
-          { "id": "4", "pos": "coin_g" },
-          { "id": "5", "pos": [56, 51] }
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "coin_g" }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
-          { "id": "D2", "pos": [34, 34] },
-          { "id": "D3", "pos": [70, 36] },
-          { "id": "D4", "pos": [42, 18] },
-          { "id": "D5", "pos": [58, 43] }
+          { "id": "D2", "pos": [73, 37] },
+          { "id": "D3", "pos": [27, 37] },
+          { "id": "D4", "pos": [83, 17] },
+          { "id": "D5", "pos": [17, 17] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [50, 32], "texte": "5 mots : +1 bonus" },
+          { "pos": [50, 24], "texte": "silence écran = -1" },
+          { "pos": "touche_d", "texte": "coach : briefing" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, 1 passe à 2 sur l'aile droite alors que 4 monte poser un écran : D2 ferme en close-out en criant « Ballon ! » et D4 avertit d'un « Écran gauche ! » noté par la table.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": "coin_d" },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [73, 37] },
+          { "id": "D3", "pos": [27, 37] },
+          { "id": "D4", "pos": [83, 17] },
+          { "id": "D5", "pos": [17, 17] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "1", "vers": [65, 38] },
-          { "type": "coupe", "de": "D1", "vers": [62, 36], "via": [[54, 52]] },
-          { "type": "coupe", "de": "D4", "vers": [50, 21] }
+          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "coupe", "de": "D2", "vers": [76, 39] },
+          { "type": "ecran", "de": "4", "vers": [76, 46] },
+          { "type": "coupe", "de": "D4", "vers": [72, 24] }
         ],
         "etiquettes": [
-          { "pos": [50, 15], "texte": "Aide et tir" }
+          { "pos": [82, 54], "texte": "Écran g. ! Ballon !" },
+          { "pos": "touche_g", "texte": "table note +1 / -1" }
+        ]
+      }
+    },
+    {
+      "legende": "Ajustement coach de 2 minutes entre les manches : les capitaines vocaux de chaque équipe font le point sur ce qui a manqué entre repli, annonce des écrans et cri du « Tir ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [76, 46] },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [27, 37] },
+          { "id": "D4", "pos": [72, 24] },
+          { "id": "D5", "pos": [17, 17] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_d", "texte": "pause 2 min (bilan)" },
+          { "pos": [50, 32], "texte": "revoir écrans + Tir !" },
+          { "pos": [50, 22], "texte": "capitaines vocaux" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 dans les deux dernières minutes, 2 pénètre vers la raquette suivi par le roulement de 4 : D5 vient en aide (« Aide ! ») et D3 verrouille la ligne d'aide prêt au cri « Tir ! » et au box-out.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [76, 46] },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [27, 37] },
+          { "id": "D4", "pos": [72, 24] },
+          { "id": "D5", "pos": [17, 17] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [62, 24] },
+          { "type": "coupe", "de": "4", "vers": [74, 24] },
+          { "type": "coupe", "de": "D5", "vers": [46, 20] },
+          { "type": "coupe", "de": "D3", "vers": [36, 26] }
+        ],
+        "etiquettes": [
+          { "pos": [44, 13], "texte": "Aide ! (voix 2 min)" },
+          { "pos": [28, 19], "texte": "Tir ! + box-out" },
+          { "pos": "touche_g", "texte": "table : suivi strict" }
+        ]
+      }
+    },
+    {
+      "legende": "Bilan final du module : le coach et la table annoncent le score total cumulé (paniers, bonus et malus vocaux) et soulignent les progrès collectifs de toute la défense.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": [62, 24], "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [74, 24] },
+          { "id": "5", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [76, 39] },
+          { "id": "D3", "pos": [36, 26] },
+          { "id": "D4", "pos": [72, 24] },
+          { "id": "D5", "pos": [46, 20] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "score total annoncé" },
+          { "pos": "touche_d", "texte": "bilan défensif final" },
+          { "pos": [50, 34], "texte": "progrès collectifs" }
         ]
       }
     }
