@@ -1,47 +1,98 @@
 {
   "d25-e1": [
     {
-      "legende": "L'attaquant part du coude droit en dribble contrôlé vers le cercle ; le défenseur quitte le plot opposé pour venir planter ses deux pieds sur les plots devant le demi-cercle de non-charge.",
+      "legende": "Deux ateliers identiques sont installés de chaque côté de la raquette avec deux plots devant le demi-cercle de non-charge ; un attaquant est au coude droit avec ballon face au défenseur placé au plot opposé, sous le regard du coach en ligne de fond.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": "coude_d", "balle": true }
+          { "id": "1", "pos": "coude_d", "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": [73, 47] }
         ],
         "defense": [
-          { "id": "D1", "pos": [42, 22] }
+          { "id": "D1", "pos": [41, 22] },
+          { "id": "D2", "pos": [30, 17] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [56, 20] },
-          { "type": "coupe", "de": "D1", "vers": [53, 17] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 17], "texte": "plots appuis" },
-          { "pos": [56, 12], "texte": "pieds plantés" }
+          { "pos": [64, 15], "texte": "plots devant cercle" },
+          { "pos": [73, 55], "texte": "file atelier droit" },
+          { "pos": "fond", "texte": "coach (ligne de fond)" }
         ]
       }
     },
     {
-      "legende": "L'attaquant monte au tir près du cercle : le défenseur déjà placé saute droit à la verticale dans son cylindre, bras tendus vers le plafond sans abaisser les mains.",
+      "legende": "À l'échauffement sans ballon, chaque joueur saute dix fois droit vers le haut, bras tendus parallèles, pour retomber exactement sur ses deux plots.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [56, 20], "balle": true }
+          { "id": "1", "pos": [62, 29] },
+          { "id": "2", "pos": [38, 29] }
         ],
         "defense": [
-          { "id": "D1", "pos": [53, 17] }
+          { "id": "D1", "pos": [56, 18] },
+          { "id": "D2", "pos": [44, 18] }
         ],
         "fleches": [],
         "etiquettes": [
-          { "pos": [52, 11], "texte": "mur vertical" }
+          { "pos": [50, 38], "texte": "saut droit sans balle" },
+          { "pos": [78, 22], "texte": "retomber sur plots" },
+          { "pos": "fond", "texte": "coach (ligne de fond)" }
+        ]
+      }
+    },
+    {
+      "legende": "En contestation verticale au ralenti, l'attaquant part du coude droit en dribble contrôlé à vitesse moyenne ; le défenseur quitte le plot opposé pour arriver avant le contact et planter ses pieds.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "coude_d", "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": [73, 47] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [41, 22] },
+          { "id": "D2", "pos": [30, 17] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [56, 20] },
+          { "type": "coupe", "de": "D1", "vers": [52, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [80, 29], "texte": "dribble vitesse moy." },
+          { "pos": [44, 12], "texte": "pieds fixes avant choc" },
+          { "pos": "fond", "texte": "coach (ligne de fond)" }
+        ]
+      }
+    },
+    {
+      "legende": "Lors de la contestation avec contact léger dans le buste, l'attaquant monte au tir près du cercle tandis que le défenseur saute droit dans son cylindre sans reculer ni abaisser les bras.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [56, 20], "balle": true },
+          { "id": "2", "pos": "coude_g" },
+          { "id": "3", "pos": [73, 47] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [52, 18] },
+          { "id": "D2", "pos": [30, 17] }
+        ],
+        "fleches": [
+          { "type": "tir", "de": "1", "vers": "cercle" }
+        ],
+        "etiquettes": [
+          { "pos": [40, 11], "texte": "cylindre vertical" },
+          { "pos": [72, 24], "texte": "contact léger buste" },
+          { "pos": "fond", "texte": "coach (ligne de fond)" }
         ]
       }
     }
   ],
   "d25-e2": [
     {
-      "legende": "Deux couloirs latéraux délimités par des plots aux trois points et vers la ligne de fond : le défenseur démarre mains derrière le dos pour défendre avec le placement du torse.",
+      "legende": "Le demi-terrain est divisé en deux couloirs latéraux délimités par des plots aux trois points et vers la ligne de fond ; l'attaquant démarre à 7 mètres face à son défenseur avec rotation après chaque duel.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": "aile_d", "balle": true },
-          { "id": "2", "pos": "aile_g" }
+          { "id": "1", "pos": [83, 45], "balle": true },
+          { "id": "2", "pos": [17, 45] },
+          { "id": "3", "pos": [86, 56] }
         ],
         "defense": [
           { "id": "D1", "pos": [76, 38] },
@@ -49,137 +100,304 @@
         ],
         "fleches": [],
         "etiquettes": [
-          { "pos": [68, 30], "texte": "plot couloir" },
-          { "pos": [92, 30], "texte": "plot couloir" },
-          { "pos": [32, 30], "texte": "plot couloir" },
-          { "pos": [8, 30], "texte": "plot couloir" }
+          { "pos": [90, 26], "texte": "plots couloir D" },
+          { "pos": [10, 26], "texte": "plots couloir G" },
+          { "pos": [50, 56], "texte": "2 couloirs 1c1 (6 s)" },
+          { "pos": [86, 64], "texte": "rotation duels" }
         ]
       }
     },
     {
-      "legende": "L'attaquant attaque le couloir en dribble : le défenseur pousse sur ses jambes pour garder la poitrine devant la balle sans faute de main et lève les bras verticalement près de la raquette.",
+      "legende": "Pour mettre en place le cylindre en mouvement, le défenseur coupe la trajectoire du dribbleur avec son torse sans jamais tendre le bras sur la hanche du porteur.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": "aile_d", "balle": true },
-          { "id": "2", "pos": "aile_g" }
+          { "id": "1", "pos": [83, 45], "balle": true },
+          { "id": "2", "pos": [17, 45] },
+          { "id": "3", "pos": [86, 56] }
         ],
         "defense": [
           { "id": "D1", "pos": [76, 38] },
           { "id": "D2", "pos": [24, 38] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "1", "vers": [78, 18] },
-          { "type": "coupe", "de": "D1", "vers": [72, 18] },
-          { "type": "coupe", "de": "2", "vers": [22, 18] },
-          { "type": "coupe", "de": "D2", "vers": [28, 18] }
+          { "type": "dribble", "de": "1", "vers": [78, 30] },
+          { "type": "coupe", "de": "D1", "vers": [70, 24] }
         ],
         "etiquettes": [
-          { "pos": [72, 24], "texte": "zéro faute main" }
+          { "pos": [59, 44], "texte": "torse devant balle" },
+          { "pos": [90, 26], "texte": "couloir délimité" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, le défenseur garde les mains derrière le dos sur les trois premiers mètres pour bannir tout appui sur la hanche, puis lève les bras à la verticale près de la raquette.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [78, 30], "balle": true },
+          { "id": "2", "pos": [17, 45] },
+          { "id": "3", "pos": [86, 56] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [70, 24] },
+          { "id": "D2", "pos": [24, 38] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [68, 20] },
+          { "type": "coupe", "de": "D1", "vers": [60, 17] }
+        ],
+        "etiquettes": [
+          { "pos": [85, 38], "texte": "mains dos (3 m)" },
+          { "pos": [50, 29], "texte": "bras hauts raquette" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2 (illustrée dans le couloir gauche), le défenseur retrouve une garde large avec bras actifs mais sans aucun contact de main autorisé sur le dribbleur.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [68, 20] },
+          { "id": "2", "pos": [17, 45], "balle": true },
+          { "id": "3", "pos": [86, 56] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [60, 17] },
+          { "id": "D2", "pos": [24, 38] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "2", "vers": [23, 27] },
+          { "type": "coupe", "de": "D2", "vers": [29, 23] }
+        ],
+        "etiquettes": [
+          { "pos": [12, 22], "texte": "bras larges légaux" },
+          { "pos": [40, 34], "texte": "zéro faute main" }
         ]
       }
     }
   ],
   "d25-e3": [
     {
-      "legende": "En 3 contre 3 avec plots d'atterrissage à 50 cm devant les tireurs, le meneur pénètre dans l'axe : l'aide intérieure arrive tôt pieds plantés et saute à la verticale.",
+      "legende": "En 3 contre 3, 1 démarre au sommet, 2 dans le coin droit et 3 à l'aile gauche face aux trois défenseurs ; un plot marque la limite d'atterrissage à 50 cm devant 2 et 3 pendant que le trio suivant attend.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "coin_d" },
-          { "id": "3", "pos": "aile_g" }
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [44, 74] },
+          { "id": "5", "pos": [56, 74] }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
-          { "id": "D2", "pos": [60, 18] },
-          { "id": "D3", "pos": [38, 32] }
+          { "id": "D2", "pos": [63, 17] },
+          { "id": "D3", "pos": [35, 31] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [50, 22] },
-          { "type": "coupe", "de": "D3", "vers": [48, 19] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [82, 16], "texte": "plot" },
-          { "pos": [25, 38], "texte": "plot" },
-          { "pos": [48, 13], "texte": "aide verticale" }
+          { "pos": [84, 21], "texte": "plot devant 2" },
+          { "pos": [11, 33], "texte": "plot devant 3" },
+          { "pos": [50, 81], "texte": "trios en attente" },
+          { "pos": "touche_d", "texte": "coach (signal)" }
         ]
       }
     },
     {
-      "legende": "Le porteur ressort la balle vers le coin droit : le défenseur sort en close-out freiné avant le plot d'atterrissage sans envahir l'espace du tireur.",
+      "legende": "Sur les repères d'aide et de sortie, 1 attaque l'axe en dribble : D3 vient en aide deux pieds posés pour sauter à la verticale dans la raquette tandis que D2 prépare son freinage à petits pas devant le plot.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 22], "balle": true },
+          { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "coin_d" },
-          { "id": "3", "pos": "aile_g" }
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [44, 74] },
+          { "id": "5", "pos": [56, 74] }
         ],
         "defense": [
-          { "id": "D1", "pos": [48, 32] },
-          { "id": "D2", "pos": [60, 18] },
-          { "id": "D3", "pos": [48, 19] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [63, 17] },
+          { "id": "D3", "pos": [35, 31] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 24] },
+          { "type": "coupe", "de": "D3", "vers": [48, 18] }
+        ],
+        "etiquettes": [
+          { "pos": [33, 14], "texte": "saut vertical raquette" },
+          { "pos": [81, 22], "texte": "freiner avant plot" }
+        ]
+      }
+    },
+    {
+      "legende": "En série avec choix imposé par le coach, 1 fixe l'aide verticale de D3 puis ressort dans le coin droit vers 2 ; D2 sort main haute en s'arrêtant avant le plot d'atterrissage.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 24], "balle": true },
+          { "id": "2", "pos": "coin_d" },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [44, 74] },
+          { "id": "5", "pos": [56, 74] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [49, 35] },
+          { "id": "D2", "pos": [63, 17] },
+          { "id": "D3", "pos": [48, 18] }
         ],
         "fleches": [
           { "type": "passe", "de": "1", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [80, 16] }
+          { "type": "coupe", "de": "D2", "vers": [82, 15] }
         ],
         "etiquettes": [
-          { "pos": [82, 16], "texte": "plot" },
-          { "pos": [76, 23], "texte": "zone libre" }
+          { "pos": [33, 14], "texte": "ou 1 finit au cercle" },
+          { "pos": [80, 23], "texte": "main haute hors plot" },
+          { "pos": "touche_d", "texte": "coach annonce choix" }
+        ]
+      }
+    },
+    {
+      "legende": "En lecture libre, 2 reçoit dans le coin et déclenche le tir (ou attaque le close-out) pendant que D2 laisse la zone d'atterrissage libre et que 3 reste prêt sur l'aile gauche.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 24] },
+          { "id": "2", "pos": "coin_d", "balle": true },
+          { "id": "3", "pos": "aile_g" },
+          { "id": "4", "pos": [44, 74] },
+          { "id": "5", "pos": [56, 74] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [49, 35] },
+          { "id": "D2", "pos": [82, 15] },
+          { "id": "D3", "pos": [48, 18] }
+        ],
+        "fleches": [
+          { "type": "tir", "de": "2", "vers": "cercle" }
+        ],
+        "etiquettes": [
+          { "pos": [79, 24], "texte": "zone libre devant 2" },
+          { "pos": [16, 51], "texte": "3 prêt à attaquer" }
         ]
       }
     }
   ],
   "d25-e4": [
     {
-      "legende": "En contre-attaque à 3 contre 3 avec léger retard, les défenseurs sprintent dans l'axe central devant la balle sans jamais retenir un attaquant ni commettre de faute tactique.",
+      "legende": "Sur demi-terrain prolongé, trois défenseurs partent de la ligne de fond ou d'un plot arrière pendant que les trois attaquants démarrent devant avec un mètre d'avance ; les trios tournent à chaque aller-retour.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 64], "balle": true },
-          { "id": "2", "pos": [22, 60] },
-          { "id": "3", "pos": [78, 60] }
+          { "id": "1", "pos": [50, 68], "balle": true },
+          { "id": "2", "pos": [24, 68] },
+          { "id": "3", "pos": [76, 68] }
         ],
         "defense": [
-          { "id": "D1", "pos": [44, 72] },
-          { "id": "D2", "pos": [36, 66] },
-          { "id": "D3", "pos": [60, 56] }
+          { "id": "D1", "pos": [44, 80] },
+          { "id": "D2", "pos": [30, 82] },
+          { "id": "D3", "pos": [70, 82] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [50, 28] },
-          { "type": "coupe", "de": "2", "vers": "aile_g" },
-          { "type": "coupe", "de": "3", "vers": "aile_d" },
-          { "type": "coupe", "de": "D3", "vers": [50, 20] },
-          { "type": "coupe", "de": "D1", "vers": [44, 34], "via": [[38, 52]] },
-          { "type": "coupe", "de": "D2", "vers": [26, 38] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 48], "texte": "sprint axe central" }
+          { "pos": [50, 88], "texte": "départ défenseurs" },
+          { "pos": [50, 61], "texte": "attaque +1 m avance" },
+          { "pos": "touche_d", "texte": "coach" },
+          { "pos": "fond_g", "texte": "trios en rotation" }
         ]
       }
     },
     {
-      "legende": "Un défenseur arrive à temps dans la raquette pour protéger le cercle en verticalité face au dribbleur pendant que ses coéquipiers reprennent les coureurs sans faute antisportive.",
+      "legende": "Le coach explique la règle FIBA antisportive : toute faute tactique coupant la transition ou toute faute par derrière sans défenseur devant offre deux lancers francs et la possession.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [50, 28], "balle": true },
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": [20, 52] },
+          { "id": "3", "pos": [80, 52] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [46, 64] },
+          { "id": "D2", "pos": [32, 62] },
+          { "id": "D3", "pos": [66, 60] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 38] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 72], "texte": "faute dos = 2 LF+balle" },
+          { "pos": [50, 28], "texte": "zéro faute tactique" },
+          { "pos": "touche_d", "texte": "coach : règle FIBA" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1, les trois défenseurs partent à égalité avec les attaquants pour travailler le sprint de repli dans l'axe central et annoncer à voix haute « J'ai la balle ! ».",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 68], "balle": true },
+          { "id": "2", "pos": [22, 68] },
+          { "id": "3", "pos": [78, 68] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [43, 68] },
+          { "id": "D2", "pos": [31, 68] },
+          { "id": "D3", "pos": [69, 68] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 36] },
+          { "type": "coupe", "de": "D1", "vers": [50, 28] },
+          { "type": "coupe", "de": "2", "vers": "aile_g" },
+          { "type": "coupe", "de": "D2", "vers": [32, 34] }
+        ],
+        "etiquettes": [
+          { "pos": [50, 76], "texte": "égalité au départ" },
+          { "pos": [66, 32], "texte": "J'ai la balle !" },
+          { "pos": [32, 23], "texte": "sprint axe central" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, l'attaque part avec 2 mètres d'avance et la défense sprinte dans l'axe pour fermer le cercle en verticalité sans retenir ni couper la course par une faute illégale.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 62], "balle": true },
+          { "id": "2", "pos": [22, 62] },
+          { "id": "3", "pos": [78, 62] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [43, 76] },
+          { "id": "D2", "pos": [31, 76] },
+          { "id": "D3", "pos": [69, 76] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [50, 26] },
+          { "type": "coupe", "de": "D1", "vers": [50, 19] },
+          { "type": "coupe", "de": "2", "vers": "aile_g" },
+          { "type": "coupe", "de": "3", "vers": "aile_d" }
+        ],
+        "etiquettes": [
+          { "pos": [50, 84], "texte": "retard 2 m au départ" },
+          { "pos": [69, 15], "texte": "fermer cercle vertical" }
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan, le coach montre comment D1 arrivé dans la raquette conteste verticalement le tir de 1 près du cercle plutôt que de concéder une faute inutile.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [50, 26], "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [68, 36] },
-          { "id": "D2", "pos": [26, 38] },
-          { "id": "D3", "pos": [50, 20] }
+          { "id": "D1", "pos": [50, 19] },
+          { "id": "D2", "pos": [32, 34] },
+          { "id": "D3", "pos": [68, 34] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "1", "vers": [52, 22] }
+          { "type": "tir", "de": "1", "vers": "cercle" }
         ],
         "etiquettes": [
-          { "pos": [50, 14], "texte": "verticalité cercle" }
+          { "pos": [69, 15], "texte": "verticalité sans faute" },
+          { "pos": "touche_d", "texte": "coach : bilan choix" }
         ]
       }
     }
   ],
   "d25-e5": [
     {
-      "legende": "En 4 contre 4 avec la défense à 4 fautes d'équipe (pénalité), le porteur attaque les intervalles vers la raquette pendant que le défenseur reste sans contact de main loin du cercle.",
+      "legende": "En 4 contre 4 sur demi-terrain, la défense démarre à 4 fautes d'équipe affichées au tableau ; les joueurs en attente derrière la ligne de fond arbitrent les fautes de main et annoncent le score sous la supervision du coach.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -189,47 +407,127 @@
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
-          { "id": "D2", "pos": [38, 32] },
-          { "id": "D3", "pos": [66, 36] },
-          { "id": "D4", "pos": [58, 18] }
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [80, 17] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [46, 25] },
-          { "type": "coupe", "de": "D4", "vers": [50, 20] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [50, 62], "texte": "pénalité 4 fautes" }
+          { "pos": "touche_g", "texte": "tableau : 4 fautes" },
+          { "pos": "fond_g", "texte": "relève arbitres/score" },
+          { "pos": "touche_d", "texte": "coach (supervision)" },
+          { "pos": [50, 65], "texte": "4c4 (manche 4 min)" }
         ]
       }
     },
     {
-      "legende": "Sur la ressortie vers l'aile droite, l'attaquant feinte le tir pour provoquer une faute : le défenseur freine, reste les deux pieds au sol et garde les mains propres.",
+      "legende": "Lors de la mise en situation au tableau, le coach explique que la défense est dans la pénalité (prochaine faute = 2 lancers) et que l'attaque doit exploiter cet avantage vers la raquette.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [46, 25], "balle": true },
+          { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" },
           { "id": "4", "pos": "coin_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [46, 32] },
-          { "id": "D2", "pos": [38, 28] },
-          { "id": "D3", "pos": [66, 34] },
-          { "id": "D4", "pos": [54, 19] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [80, 17] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "4 fautes = pénalité" },
+          { "pos": [50, 65], "texte": "prochaine faute = 2 LF" },
+          { "pos": [50, 26], "texte": "cible : raquette" },
+          { "pos": "touche_d", "texte": "coach explique" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 1 avec l'équipe A en pénalité, 1 attaque fort l'intervalle vers la raquette tandis que D1 et D4 évitent toute faute à huit mètres et défendent le cercle en verticalité.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [80, 17] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [47, 24] },
+          { "type": "coupe", "de": "D4", "vers": [52, 18] },
+          { "type": "coupe", "de": "D1", "vers": [53, 35] }
+        ],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "A : 4 fautes (pén.)" },
+          { "pos": [63, 49], "texte": "zéro faute à 8 m" },
+          { "pos": [34, 19], "texte": "attaquer le cercle" }
+        ]
+      }
+    },
+    {
+      "legende": "Au débriefing tactique, le coach corrige les fautes inutiles loin du cercle et demande de fixer pour ressortir vers 3 plutôt que de se contenter de tirs lointains trop rapides.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [47, 24], "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [53, 35] },
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [52, 18] }
         ],
         "fleches": [
           { "type": "passe", "de": "1", "vers": "3" },
-          { "type": "coupe", "de": "D3", "vers": [74, 37] }
+          { "type": "coupe", "de": "D3", "vers": [75, 39] }
         ],
         "etiquettes": [
-          { "pos": [74, 45], "texte": "rester au sol" }
+          { "pos": "touche_g", "texte": "A : 4 fautes (pén.)" },
+          { "pos": [62, 48], "texte": "éviter tirs hâtifs" },
+          { "pos": [32, 18], "texte": "zéro faute inutile" },
+          { "pos": "touche_d", "texte": "coach : débriefing" }
+        ]
+      }
+    },
+    {
+      "legende": "En manche 2, les rôles s'inversent : l'équipe B défend à 4 fautes d'équipe sous la même pression du compteur pendant que l'équipe A attaque les intervalles vers le cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [20, 17] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [53, 25] },
+          { "type": "coupe", "de": "D4", "vers": [47, 19] }
+        ],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "B : 4 fautes (pén.)" },
+          { "pos": [50, 65], "texte": "rôles inversés (M2)" },
+          { "pos": [32, 18], "texte": "attaquer pénalité" }
         ]
       }
     }
   ],
   "d25-e6": [
     {
-      "legende": "Match à thème 5 contre 5 avec suivi des fautes : en pénalité, les défenseurs contiennent le porteur avec les jambes et protègent la raquette dans la verticalité du cylindre.",
+      "legende": "Match à thème 5 contre 5 arbitré par le coach ; un remplaçant ou assistant tient la table des fautes d'équipe (pénalité dès la 5e) et individuelles pendant que les autres remplaçants attendent derrière la ligne de fond.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "sommet", "balle": true },
@@ -240,43 +538,150 @@
         ],
         "defense": [
           { "id": "D1", "pos": [50, 47] },
-          { "id": "D2", "pos": [36, 34] },
-          { "id": "D3", "pos": [68, 35] },
-          { "id": "D4", "pos": [40, 18] },
-          { "id": "D5", "pos": [56, 20] }
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [18, 17] },
+          { "id": "D5", "pos": [59, 19] }
         ],
-        "fleches": [
-          { "type": "dribble", "de": "1", "vers": [52, 24] },
-          { "type": "coupe", "de": "D4", "vers": [48, 20] }
-        ],
+        "fleches": [],
         "etiquettes": [
-          { "pos": [48, 14], "texte": "cylindre vertical" }
+          { "pos": "touche_g", "texte": "table : fautes (5e)" },
+          { "pos": "touche_d", "texte": "coach (arbitre)" },
+          { "pos": "fond_g", "texte": "remplaçants" },
+          { "pos": [50, 65], "texte": "5c5 (2 x 5 min)" }
         ]
       }
     },
     {
-      "legende": "Lorsque la balle ressort sur l'aile gauche, le défenseur conteste main haute sans envahir la zone d'atterrissage du tireur pour éviter trois lancers gratuits.",
+      "legende": "Lors du briefing FIBA initial, le coach rappelle les règles du cylindre, de la verticalité, l'activation de la pénalité à la 5e faute d'équipe et l'interdiction de couper les transitions.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [52, 24], "balle": true },
+          { "id": "1", "pos": "sommet", "balle": true },
           { "id": "2", "pos": "aile_g" },
           { "id": "3", "pos": "aile_d" },
           { "id": "4", "pos": "coin_g" },
           { "id": "5", "pos": "bloc_d" }
         ],
         "defense": [
-          { "id": "D1", "pos": [52, 32] },
-          { "id": "D2", "pos": [36, 34] },
-          { "id": "D3", "pos": [66, 32] },
-          { "id": "D4", "pos": [46, 20] },
-          { "id": "D5", "pos": [57, 20] }
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [18, 17] },
+          { "id": "D5", "pos": [59, 19] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": [50, 26], "texte": "cylindre + verticalité" },
+          { "pos": "touche_g", "texte": "pénalité à la 5e" },
+          { "pos": [50, 65], "texte": "zéro faute transition" },
+          { "pos": "touche_d", "texte": "coach : briefing FIBA" }
+        ]
+      }
+    },
+    {
+      "legende": "En première mi-temps à haute intensité, 1 attaque la raquette tandis que D5 vient aider verticalement au cercle ; chaque faute d'équipe est annoncée à voix haute jusqu'à la pénalité.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "bloc_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [18, 17] },
+          { "id": "D5", "pos": [59, 19] }
+        ],
+        "fleches": [
+          { "type": "dribble", "de": "1", "vers": [48, 24] },
+          { "type": "coupe", "de": "D5", "vers": [50, 18] },
+          { "type": "coupe", "de": "5", "vers": "coin_d" }
+        ],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "fautes : 1, 2, 3, 4 !" },
+          { "pos": [35, 18], "texte": "aide verticale" },
+          { "pos": "touche_d", "texte": "coach (arbitre)" }
+        ]
+      }
+    },
+    {
+      "legende": "Au temps-mort stratégique, les deux équipes se regroupent pour consulter le tableau des fautes et ajuster leur plan : qui doit défendre sans faute et où attaquer le cercle.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": [85, 42], "balle": true },
+          { "id": "2", "pos": [92, 46] },
+          { "id": "3", "pos": [83, 51] },
+          { "id": "4", "pos": [91, 55] },
+          { "id": "5", "pos": [86, 59] }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [15, 42] },
+          { "id": "D2", "pos": [8, 46] },
+          { "id": "D3", "pos": [17, 51] },
+          { "id": "D4", "pos": [9, 55] },
+          { "id": "D5", "pos": [14, 59] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "lire tableau fautes" },
+          { "pos": "touche_d", "texte": "qui attaquer ?" },
+          { "pos": [50, 34], "texte": "temps-mort (2 min)" }
+        ]
+      }
+    },
+    {
+      "legende": "En deuxième mi-temps sous la pression du compteur, 1 renverse vers 2 à l'aile gauche ; D2, déjà à 3 fautes ou plus, tient son duel et conteste main haute sans envahir la zone d'atterrissage.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet", "balle": true },
+          { "id": "2", "pos": "aile_g" },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [29, 36] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [18, 17] },
+          { "id": "D5", "pos": [81, 17] }
         ],
         "fleches": [
           { "type": "passe", "de": "1", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [26, 38] }
+          { "type": "coupe", "de": "D2", "vers": [25, 39] }
         ],
         "etiquettes": [
-          { "pos": [26, 46], "texte": "zone atterrissage libre" }
+          { "pos": [15, 51], "texte": "D2 (3f) : zone libre" },
+          { "pos": "touche_g", "texte": "compteur sous pression" },
+          { "pos": "touche_d", "texte": "coach (arbitre)" }
+        ]
+      }
+    },
+    {
+      "legende": "Au bilan final, le coach compare le nombre de lancers concédés par faute inutile sur le tableau et met en avant les meilleures défenses verticales du match.",
+      "scene": {
+        "attaque": [
+          { "id": "1", "pos": "sommet" },
+          { "id": "2", "pos": "aile_g", "balle": true },
+          { "id": "3", "pos": "aile_d" },
+          { "id": "4", "pos": "coin_g" },
+          { "id": "5", "pos": "coin_d" }
+        ],
+        "defense": [
+          { "id": "D1", "pos": [50, 47] },
+          { "id": "D2", "pos": [25, 39] },
+          { "id": "D3", "pos": [71, 36] },
+          { "id": "D4", "pos": [18, 17] },
+          { "id": "D5", "pos": [81, 17] }
+        ],
+        "fleches": [],
+        "etiquettes": [
+          { "pos": "touche_g", "texte": "bilan LF concédés" },
+          { "pos": [50, 26], "texte": "défenses verticales" },
+          { "pos": "touche_d", "texte": "coach : bilan match" }
         ]
       }
     }
