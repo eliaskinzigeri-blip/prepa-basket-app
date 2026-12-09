@@ -271,7 +271,7 @@
         "fleches": [
           { "type": "ecran", "de": "5", "vers": [36, 44] },
           { "type": "coupe", "de": "2", "vers": "sommet" },
-          { "type": "passe", "de": "3", "vers": "2" }
+          { "type": "passe", "de": "3", "vers": "sommet" }
         ],
         "etiquettes": [
           { "pos": "touche_d", "texte": "scénario -3 (10 s)" },
@@ -346,7 +346,7 @@
           { "type": "dribble", "de": "1", "vers": "sommet" },
           { "type": "coupe", "de": "2", "vers": "aile_g" },
           { "type": "coupe", "de": "3", "vers": "aile_d" },
-          { "type": "passe", "de": "1", "vers": "3" }
+          { "type": "passe", "de": "sommet", "vers": "aile_d" }
         ],
         "etiquettes": [
           { "pos": "touche_d", "texte": "A tire vers 27 s" },
@@ -361,7 +361,7 @@
           { "id": "1", "pos": [50, 84], "balle": true },
           { "id": "2", "pos": [22, 82] },
           { "id": "3", "pos": [78, 82] },
-          { "id": "4", "pos": [58, 24] }
+          { "id": "4", "pos": [62, 86] }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 48] },
@@ -373,7 +373,7 @@
           { "type": "dribble", "de": "1", "vers": "sommet" },
           { "type": "coupe", "de": "2", "vers": "aile_g" },
           { "type": "coupe", "de": "3", "vers": "aile_d" },
-          { "type": "passe", "de": "1", "vers": "2" }
+          { "type": "passe", "de": "sommet", "vers": "aile_g" }
         ],
         "etiquettes": [
           { "pos": "touche_d", "texte": "B attaque (35 s)" },
@@ -473,7 +473,7 @@
         "fleches": [
           { "type": "ecran", "de": "4", "vers": [36, 44] },
           { "type": "coupe", "de": "2", "vers": "sommet" },
-          { "type": "passe", "de": "1", "vers": "2" },
+          { "type": "passe", "de": "1", "vers": "sommet" },
           { "type": "coupe", "de": "D4", "vers": [48, 50] }
         ],
         "etiquettes": [

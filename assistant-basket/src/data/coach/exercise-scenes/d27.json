@@ -234,7 +234,7 @@
           { "type": "coupe", "de": "2", "vers": [58, 17], "via": [[85, 48]] },
           { "type": "coupe", "de": "D3", "vers": [36, 22] },
           { "type": "coupe", "de": "3", "vers": "aile_g" },
-          { "type": "passe", "de": "1", "vers": "3" }
+          { "type": "passe", "de": "1", "vers": "aile_g" }
         ],
         "etiquettes": [
           { "pos": [76, 53], "texte": "D2 haut = backdoor" },
@@ -345,7 +345,7 @@
       }
     },
     {
-      "legende": "En manche 2 (défi réaction après erreur), D3 pousse la balle au-delà des 11 m : 3, qui a manqué son tir, sprinte en repli et encourage à voix haute sans frustration pendant que 2 et 4 replient devant le ballon.",
+      "legende": "En manche 2 (défi réaction après erreur), D3 pousse la balle vers les 11 m : 3, qui a manqué son tir, sprinte en repli sans frustration et encourage à voix haute pendant que 1, 2 et 4 verrouillent l'axe devant le ballon.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": [66, 62] },
@@ -360,13 +360,13 @@
           { "id": "D4", "pos": [50, 15] }
         ],
         "fleches": [
-          { "type": "dribble", "de": "D3", "vers": [76, 78] },
-          { "type": "coupe", "de": "3", "vers": [62, 74] },
-          { "type": "coupe", "de": "2", "vers": [44, 76] },
-          { "type": "coupe", "de": "4", "vers": [50, 56] }
+          { "type": "dribble", "de": "D3", "vers": [78, 58] },
+          { "type": "coupe", "de": "1", "vers": [74, 70] },
+          { "type": "coupe", "de": "3", "vers": [60, 74] },
+          { "type": "coupe", "de": "4", "vers": [50, 68] }
         ],
         "etiquettes": [
-          { "pos": [48, 40], "texte": "3 sprinte + encourage" },
+          { "pos": [74, 42], "texte": "3 sprinte + encourage" },
           { "pos": "touche_d", "texte": "coach : zéro râlerie" }
         ]
       }
@@ -375,15 +375,15 @@
       "legende": "Au débriefing attitude, le coach montre la transition stoppée par le duo de sécurité arrière (1 et 2) et le repli rapide de 3 et 4.",
       "scene": {
         "attaque": [
-          { "id": "1", "pos": [66, 62] },
-          { "id": "2", "pos": [44, 76] },
-          { "id": "3", "pos": [62, 74] },
-          { "id": "4", "pos": [50, 56] }
+          { "id": "1", "pos": [74, 70] },
+          { "id": "2", "pos": [43, 63] },
+          { "id": "3", "pos": [60, 74] },
+          { "id": "4", "pos": [50, 68] }
         ],
         "defense": [
           { "id": "D1", "pos": [50, 48] },
           { "id": "D2", "pos": [27, 36] },
-          { "id": "D3", "pos": [76, 78], "balle": true },
+          { "id": "D3", "pos": [78, 58], "balle": true },
           { "id": "D4", "pos": [50, 15] }
         ],
         "fleches": [],

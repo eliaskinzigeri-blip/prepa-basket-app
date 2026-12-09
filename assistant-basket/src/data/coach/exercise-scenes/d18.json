@@ -226,7 +226,7 @@
       }
     },
     {
-      "legende": "Travail sur la passe supplémentaire : après la passe ressortie vers le coin droit, 3 joue l'extra pass vers 2 sur l'aile ; D2 glisse couvrir le coin et D1 sprinte en rotation récupérer sur l'aile.",
+      "legende": "Travail sur la passe supplémentaire : 3 joue l'extra pass du coin droit vers 2 sur l'aile ; D2 ne quitte pas 2 et récupère aussitôt contester sur l'aile pendant que D1 couvre l'intérieur sur 1 et que D3 revient vers le coin.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": [53, 25] },
@@ -240,12 +240,14 @@
         ],
         "fleches": [
           { "type": "passe", "de": "3", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [81, 15] },
-          { "type": "coupe", "de": "D1", "vers": [72, 37] }
+          { "type": "coupe", "de": "D2", "vers": [76, 39] },
+          { "type": "coupe", "de": "D1", "vers": [56, 26] },
+          { "type": "coupe", "de": "D3", "vers": [72, 17] }
         ],
         "etiquettes": [
           { "pos": [84, 28], "texte": "extra pass coin-aile" },
-          { "pos": [61, 44], "texte": "D1 sprinte en rot." }
+          { "pos": [68, 46], "texte": "D2 récupère sur 2" },
+          { "pos": [40, 29], "texte": "D1 couvre raquette" }
         ]
       }
     },
@@ -324,7 +326,7 @@
       }
     },
     {
-      "legende": "Manche 1 : 1 ressort la balle vers 3 dans le coin gauche ; D3 explose en close-out sans faute pour contester le tir pendant que D1 et D2 couvrent, sous le décompte en direct du coach.",
+      "legende": "Manche 1 : 1 ressort la balle vers 3 dans le coin gauche ; D3 explose en close-out sans faute pour contester le tir, D1 couvre dans la raquette et D2 plonge en aide côté faible sous le décompte du coach.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": [50, 26], "balle": true },
@@ -340,16 +342,17 @@
           { "type": "passe", "de": "1", "vers": "3" },
           { "type": "coupe", "de": "D3", "vers": [21, 16] },
           { "type": "coupe", "de": "D1", "vers": [49, 22] },
-          { "type": "coupe", "de": "D2", "vers": [70, 35] }
+          { "type": "coupe", "de": "D2", "vers": [56, 22] }
         ],
         "etiquettes": [
           { "pos": [26, 25], "texte": "close-out (+1/-1 pt)" },
+          { "pos": [67, 25], "texte": "D2 plonge en aide" },
           { "pos": "touche_g", "texte": "coach compte points" }
         ]
       }
     },
     {
-      "legende": "Manche 2 avec ajustement : le coach corrige le temps de réaction sur les récupérations ; sur la passe de 3 vers 2 à l'aile droite, D2 démarre sur le vol de balle pour contester main haute.",
+      "legende": "Manche 2 avec ajustement : le coach corrige le temps de réaction sur les récupérations ; sur la passe de 3 vers 2 à l'aile droite, D2 démarre depuis la raquette pour contester main haute pendant que D3 ferme la raquette côté faible et que D1 contrôle 1.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": [50, 26] },
@@ -358,17 +361,18 @@
         ],
         "defense": [
           { "id": "D1", "pos": [49, 22] },
-          { "id": "D2", "pos": [70, 35] },
+          { "id": "D2", "pos": [56, 22] },
           { "id": "D3", "pos": [21, 16] }
         ],
         "fleches": [
           { "type": "passe", "de": "3", "vers": "2" },
-          { "type": "coupe", "de": "D2", "vers": [77, 39] },
-          { "type": "coupe", "de": "D1", "vers": [54, 28] },
-          { "type": "coupe", "de": "D3", "vers": [17, 15] }
+          { "type": "coupe", "de": "D2", "vers": [76, 39] },
+          { "type": "coupe", "de": "D1", "vers": [55, 25] },
+          { "type": "coupe", "de": "D3", "vers": [44, 19] }
         ],
         "etiquettes": [
           { "pos": [68, 48], "texte": "réaction rapide (+1)" },
+          { "pos": [33, 26], "texte": "D3 ferme côté faible" },
           { "pos": "touche_g", "texte": "coach corrige récup." }
         ]
       }

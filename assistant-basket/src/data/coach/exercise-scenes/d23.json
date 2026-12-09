@@ -50,12 +50,11 @@
           { "id": "3", "pos": "bloc_d" }
         ],
         "defense": [
-          { "id": "D2", "pos": [83, 18] }
+          { "id": "D2", "pos": [84, 17] }
         ],
         "fleches": [
-          { "type": "ecran", "de": "3", "vers": [71, 21] },
-          { "type": "coupe", "de": "2", "vers": "aile_d", "via": [[74, 21]] },
-          { "type": "coupe", "de": "D2", "vers": [72, 34], "via": [[70, 26]] }
+          { "type": "coupe", "de": "2", "vers": "aile_d", "via": [[68, 20]] },
+          { "type": "coupe", "de": "D2", "vers": [72, 34], "via": [[66, 25]] }
         ],
         "etiquettes": [
           { "pos": [65, 30], "texte": "par-dessus l'écran" },

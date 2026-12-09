@@ -1,7 +1,7 @@
 {
   "d25-e1": [
     {
-      "legende": "Deux ateliers identiques sont installés de chaque côté de la raquette avec deux plots devant le demi-cercle de non-charge ; un attaquant est au coude droit avec ballon face au défenseur placé au plot opposé, sous le regard du coach en ligne de fond.",
+      "legende": "Deux ateliers identiques sont installés de chaque côté de la raquette avec deux plots devant le demi-cercle de non-charge ; chaque attaquant part d'un coude face à son défenseur placé au plot opposé, sous le regard du coach en ligne de fond.",
       "scene": {
         "attaque": [
           { "id": "1", "pos": "coude_d", "balle": true },
@@ -9,7 +9,7 @@
         ],
         "defense": [
           { "id": "D1", "pos": [41, 22] },
-          { "id": "D2", "pos": [30, 17] }
+          { "id": "D2", "pos": [59, 22] }
         ],
         "fleches": [],
         "etiquettes": [
@@ -27,8 +27,8 @@
           { "id": "2", "pos": [38, 29] }
         ],
         "defense": [
-          { "id": "D1", "pos": [56, 18] },
-          { "id": "D2", "pos": [44, 18] }
+          { "id": "D1", "pos": [41, 22] },
+          { "id": "D2", "pos": [59, 22] }
         ],
         "fleches": [],
         "etiquettes": [
@@ -47,7 +47,7 @@
         ],
         "defense": [
           { "id": "D1", "pos": [41, 22] },
-          { "id": "D2", "pos": [30, 17] }
+          { "id": "D2", "pos": [59, 22] }
         ],
         "fleches": [
           { "type": "dribble", "de": "1", "vers": [56, 20] },
@@ -69,7 +69,7 @@
         ],
         "defense": [
           { "id": "D1", "pos": [52, 18] },
-          { "id": "D2", "pos": [30, 17] }
+          { "id": "D2", "pos": [59, 22] }
         ],
         "fleches": [
           { "type": "tir", "de": "1", "vers": "cercle" }

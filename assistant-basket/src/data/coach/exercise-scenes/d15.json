@@ -124,7 +124,7 @@
       "scene": {
         "attaque": [
           { "id": "1", "pos": "aile_d", "balle": true },
-          { "id": "2", "pos": "aile_g" }
+          { "id": "2", "pos": "aile_g", "balle": true }
         ],
         "defense": [
           { "id": "D1", "pos": [77, 35] },
@@ -133,7 +133,7 @@
         "fleches": [
           { "type": "dribble", "de": "1", "vers": [82, 20] },
           { "type": "coupe", "de": "D1", "vers": [75, 20] },
-          { "type": "coupe", "de": "2", "vers": [18, 20] },
+          { "type": "dribble", "de": "2", "vers": [18, 20] },
           { "type": "coupe", "de": "D2", "vers": [25, 20] }
         ],
         "etiquettes": [
