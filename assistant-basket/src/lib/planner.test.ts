@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildPlan, swapExercise, targetTier, upcomingSessions } from "./planner";
+import { buildPlan, replaceCandidates, replaceExercise, swapExercise, targetTier, upcomingSessions } from "./planner";
 import type { CoachLesson, Exercise, ExerciseLog, Team } from "./types";
 
 const lesson = (id: string, theme = "Attaque"): CoachLesson => ({ id, level: "debutant", theme, title: `Leçon ${id}`, resume: "r", objectif_equipe: "o", sections: [], vue_terrain: [], roles: {}, points_observation: [], erreurs: [], retenir: [], quiz: [], indicateurs_match: [], duree_presentation_min: 8 });
@@ -79,5 +79,24 @@ describe("planificateur", () => {
   it("catégorie adulte : pas de match imposé", () => {
     const p = buildPlan({ team: { ...team, category: "Seniors" }, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d01"]), logs: [] });
     expect(p.blocks.some((b) => b.kind === "match")).toBe(false);
+  });
+  it("remplacement choisi avec l'IA : l'exercice change, la séance reste dans le créneau", () => {
+    const p = buildPlan({ team, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d01", "d02"]), logs: [] });
+    const i = p.blocks.findIndex((b) => b.kind === "exercice");
+    const cands = replaceCandidates(p, i, exercises, lessons);
+    expect(cands.length).toBeGreaterThan(0);
+    expect(cands.some((c) => c.id === p.blocks[i].exerciseId)).toBe(false);
+    expect(cands.every((c) => c.type !== "match_a_theme")).toBe(true);
+    const next = cands.find((c) => c.lesson_id !== p.blocks[i].lessonId) ?? cands[0];
+    const np = replaceExercise(p, i, next, 10)!;
+    expect(np.blocks[i].exerciseId).toBe(next.id);
+    expect(np.blocks[i].lessonId).toBe(next.lesson_id);
+    expect(np.blocks.reduce((t, b) => t + b.duration, 0)).toBeLessThanOrEqual(90);
+    expect(replaceExercise(p, 0, next, 10)).toBeNull();
+  });
+  it("remplacement d'un bloc match : seulement des matchs à thème", () => {
+    const p = buildPlan({ team, slot, date: "2026-12-08", lessons, exercises, seen: new Set(["d01"]), logs: [] });
+    const i = p.blocks.findIndex((b) => b.kind === "match");
+    expect(replaceCandidates(p, i, exercises, lessons).every((c) => c.type === "match_a_theme")).toBe(true);
   });
 });

@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { ReplaceSheet } from "../components/ReplaceSheet";
 import { fmtDate, Notice, Spinner } from "../components/ui";
 import { loadExercises, loadLessons } from "../lib/content";
-import { buildPlan, swapExercise, upcomingSessions } from "../lib/planner";
+import { buildPlan, replaceCandidates, replaceExercise, swapExercise, upcomingSessions } from "../lib/planner";
 import { useStore } from "../lib/store";
 import type { CoachLesson, Exercise, Plan } from "../lib/types";
 
@@ -13,6 +14,9 @@ export function Trainings() {
   const [lessons, setLessons] = useState<CoachLesson[]>([]);
   const [exos, setExos] = useState<Exercise[] | null>(null);
   const [open, setOpen] = useState<string | null>(null);
+  const [replacing, setReplacing] = useState<{ date: string; index: number } | null>(null);
+  const pressTimer = useRef<number | undefined>(undefined);
+  const pressFired = useRef(false);
   useEffect(() => { void loadLessons().then(setLessons); void loadExercises().then(setExos); }, []);
   const sessions = useMemo(() => (team ? upcomingSessions(team.trainings, new Date(), 6) : []), [team]);
   if (!team) return null;
@@ -24,6 +28,11 @@ export function Trainings() {
     setOpen(date);
   };
   const byId = new Map((exos ?? []).map((e) => [e.id, e]));
+  const startPress = (date: string, index: number) => { pressFired.current = false; window.clearTimeout(pressTimer.current); pressTimer.current = window.setTimeout(() => { pressFired.current = true; setReplacing({ date, index }); }, 550); };
+  const endPress = () => window.clearTimeout(pressTimer.current);
+  const repPlan = replacing ? plans.find((p) => p.plan_date === replacing.date) : undefined;
+  const repBlock = repPlan && replacing ? repPlan.blocks[replacing.index] : undefined;
+  const repCur = repBlock?.exerciseId ? byId.get(repBlock.exerciseId) : undefined;
   return (
     <main className="pb-page screen">
       <h1 className="t">Entraînements</h1>
@@ -42,7 +51,8 @@ export function Trainings() {
                   : <button type="button" className="pb-btn primary" disabled={!exos} onClick={() => generate(date, slot)}>Préparer</button>}
               </div>
               {plan && isOpen ? (<div style={{ marginTop: 12 }}>
-                <p className="body-strong" style={{ margin: "0 0 8px" }}>{plan.title}</p>
+                <p className="body-strong" style={{ margin: "0 0 2px" }}>{plan.title}</p>
+                <p className="muted-s" style={{ margin: "0 0 8px" }}>Appui long sur un exercice pour le remplacer avec l'IA.</p>
                 {plan.blocks.map((b, i) => {
                   const inner = (<div className="block-row"><div className="min">{b.duration}<small>min</small></div><div style={{ flex: 1 }}><div className="lbl">{KIND[b.kind]}</div><p className="body-strong" style={{ margin: "2px 0" }}>{b.title}</p>{b.note ? <p className="muted-s" style={{ margin: 0 }}>{b.note}</p> : null}{b.exerciseId && byId.get(b.exerciseId) ? <p className="muted-s" style={{ margin: "4px 0 0" }}>{byId.get(b.exerciseId)!.difficulte} · {byId.get(b.exerciseId)!.type.replace("_", " ")}</p> : null}</div></div>);
                   const to = b.exerciseId ? `/exercice/${b.exerciseId}` : b.lessonId ? `/lecons/${b.lessonId}` : null;
@@ -50,7 +60,8 @@ export function Trainings() {
                   const cur = b.exerciseId ? byId.get(b.exerciseId) : undefined;
                   const can = (dir: -1 | 1) => Boolean(exos && swapExercise(plan, i, dir, exos, team.players));
                   return (
-                    <div key={i} style={{ marginBottom: 8 }}>
+                    <div key={i} style={{ marginBottom: 8, WebkitTouchCallout: "none", userSelect: "none" }}
+                      {...(cur ? { onPointerDown: () => startPress(date, i), onPointerUp: endPress, onPointerLeave: endPress, onPointerCancel: endPress, onContextMenu: (ev: React.MouseEvent) => ev.preventDefault(), onClickCapture: (ev: React.MouseEvent) => { if (pressFired.current) { ev.preventDefault(); ev.stopPropagation(); pressFired.current = false; } } } : {})}>
                       {to ? <Link to={to} className="pb-glass inset" style={{ display: "block", color: "inherit", textDecoration: "none" }}>{inner}</Link> : <div className="pb-glass inset">{inner}</div>}
                       {cur ? <Link to={`/exercice/${cur.id}/jouer`} className="pb-btn primary" style={{ display: "flex", justifyContent: "center", marginTop: 6 }}>Lancer pas à pas</Link> : null}
                       {cur ? <div className="grid2" style={{ marginTop: 6 }}>
@@ -68,6 +79,10 @@ export function Trainings() {
           );
         })}
       </div>
+      {replacing && repPlan && repCur && exos ? (
+        <ReplaceSheet current={repCur} candidates={replaceCandidates(repPlan, replacing.index, exos, lessons)} onClose={() => setReplacing(null)}
+          onPick={(e) => { const np = replaceExercise(repPlan, replacing.index, e, team.players); if (np) void savePlan(np); setReplacing(null); }} />
+      ) : null}
     </main>
   );
 }

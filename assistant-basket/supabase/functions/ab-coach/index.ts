@@ -132,12 +132,46 @@ async function ai(messages: Msg[]): Promise<Record<string, any>> {
   });
 }
 
+const REPLACE_SYSTEM = `Tu aides un entraîneur de basket à remplacer UN exercice d'une séance d'entraînement. Tu reçois l'exercice actuel et la liste des exercices disponibles (id, titre, type, difficulté, durée, résumé).
+Choisis jusqu'à 3 exercices de la liste qui répondent le mieux à la demande du coach.
+RÈGLES : n'utilise QUE des id présents dans la liste ; ne réécris et n'invente jamais d'exercice ; écris en français, en tutoyant le coach ; donne une raison courte (une phrase) par exercice ; si rien ne convient vraiment, renvoie une liste vide et dis-le.
+Réponds UNIQUEMENT en JSON : {"reply":"1 à 2 phrases","choices":[{"id":"...","raison":"..."}]}`;
+
+function replaceMessages(body: Record<string, any>): { messages: Msg[]; ids: Set<string> } {
+  const clean = (v: unknown, n: number) => String(v ?? "").slice(0, n);
+  const line = (e: Record<string, any>) => `${clean(e.id, 20)} | ${clean(e.titre, 80)} | ${clean(e.type, 20)} | ${clean(e.difficulte, 10)} | ${Number(e.duree_min) || 0} min | ${clean(e.resume, 120)}`;
+  const cands = (Array.isArray(body.candidates) ? body.candidates : []).slice(0, 400);
+  const cur = body.current ?? {};
+  const messages: Msg[] = [
+    { role: "system", content: REPLACE_SYSTEM },
+    { role: "system", content: `EXERCICE ACTUEL (à remplacer) :\n${line(cur)}\n\nEXERCICES DISPONIBLES (id | titre | type | difficulté | durée | résumé) :\n${cands.map(line).join("\n")}` },
+  ];
+  for (const m of (Array.isArray(body.messages) ? body.messages : []).slice(-8)) {
+    if ((m.role === "user" || m.role === "assistant") && typeof m.content === "string") messages.push({ role: m.role, content: m.content.slice(0, 1000) });
+  }
+  messages.push({ role: "system", content: "Réponds en JSON, avec seulement des id de la liste." });
+  return { messages, ids: new Set(cands.map((c: Record<string, any>) => clean(c.id, 20))) };
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   try {
     const body = await req.json();
     const action = String(body.action ?? "");
-    if (!["strategy", "chat"].includes(action)) return json({ error: "Action inconnue" }, 400);
+    if (!["strategy", "chat", "replace_exercise"].includes(action)) return json({ error: "Action inconnue" }, 400);
+    if (action === "replace_exercise") {
+      const { messages: rm, ids } = replaceMessages(body);
+      if (!ids.size) return json({ error: "Aucun exercice à proposer." }, 400);
+      const t1 = Date.now();
+      const o = await ai(rm);
+      console.log("ab-coach ok replace_exercise", Date.now() - t1, "ms");
+      const seen = new Set<string>();
+      const choices = (Array.isArray(o.choices) ? o.choices : [])
+        .map((c: Record<string, any>) => ({ id: String(c?.id ?? ""), raison: String(c?.raison ?? "").slice(0, 220) }))
+        .filter((c: { id: string }) => ids.has(c.id) && !seen.has(c.id) && seen.add(c.id))
+        .slice(0, 3);
+      return json({ reply: String(o.reply ?? "").slice(0, 400), choices });
+    }
     const ctx = contextBlock(body.context ?? {});
     const messages: Msg[] = [{ role: "system", content: SYSTEM }, { role: "system", content: ctx }];
     if (action === "strategy") {

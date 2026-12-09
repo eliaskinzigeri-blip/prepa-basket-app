@@ -149,9 +149,28 @@ export function swapExercise(plan: Plan, blockIndex: number, direction: -1 | 1, 
   const next = cands.sort((a, c) => Math.abs(a.duree_min - b.duration) - Math.abs(c.duree_min - b.duration))[0];
   if (b.kind === "match" && !next) return null;
   if (!next) return null;
+  return replaceExercise(plan, blockIndex, next, players);
+}
+
+/** Exercices que l'IA peut proposer pour remplacer le bloc : même niveau de leçon, pas déjà dans la séance, et un match à thème pour un bloc match. */
+export function replaceCandidates(plan: Plan, blockIndex: number, exercises: Exercise[], lessons: CoachLesson[]): Exercise[] {
+  const b = plan.blocks[blockIndex];
+  if (!b || (b.kind !== "exercice" && b.kind !== "match") || !b.exerciseId) return [];
+  const level = lessons.find((l) => l.id === b.lessonId)?.level;
+  const levelOf = new Map(lessons.map((l) => [l.id, l.level]));
+  const used = new Set(plan.blocks.map((x) => x.exerciseId));
+  return exercises.filter((e) => !used.has(e.id) && (!level || levelOf.get(e.lesson_id) === level) && (b.kind === "match" ? e.type === "match_a_theme" : e.type !== "match_a_theme"));
+}
+
+/** Met l'exercice choisi à la place de celui du bloc, en gardant la séance dans la durée du créneau. */
+export function replaceExercise(plan: Plan, blockIndex: number, next: Exercise, players: number): Plan | null {
+  const b = plan.blocks[blockIndex];
+  if (!b || (b.kind !== "exercice" && b.kind !== "match")) return null;
   const adapt = players < next.effectif.min ? next.adaptation_effectif.moins_de_joueurs : players > next.effectif.max ? next.adaptation_effectif.plus_de_joueurs : undefined;
-  const blocks = plan.blocks.map((x, i) => (i === blockIndex ? { ...x, title: next.titre, duration: b.kind === "match" ? b.duration : next.duree_min, exerciseId: next.id, note: b.kind === "match" ? `${b.note?.split(" Pour marquer :")[0] ?? ""} Pour marquer : ${next.regles_et_score}` : adapt ? `Avec ${players} joueurs : ${adapt}` : next.resume } : x));
-  const over = blocks.reduce((t, x) => t + x.duration, 0) - plan.duration_min;
-  if (over > 0 && matchIdx >= 0) blocks[matchIdx] = { ...blocks[matchIdx], duration: blocks[matchIdx].duration - over };
+  const blocks = plan.blocks.map((x, i) => (i === blockIndex ? { ...x, title: next.titre, duration: b.kind === "match" ? b.duration : next.duree_min, exerciseId: next.id, lessonId: next.lesson_id, note: b.kind === "match" ? `${b.note?.split(" Pour marquer :")[0] ?? ""} Pour marquer : ${next.regles_et_score}` : adapt ? `Avec ${players} joueurs : ${adapt}` : next.resume } : x));
+  let over = blocks.reduce((t, x) => t + x.duration, 0) - plan.duration_min;
+  const matchIdx = blocks.findIndex((x, i) => x.kind === "match" && i !== blockIndex);
+  if (over > 0 && matchIdx >= 0) { const cut = Math.min(over, Math.max(0, blocks[matchIdx].duration - 10)); blocks[matchIdx] = { ...blocks[matchIdx], duration: blocks[matchIdx].duration - cut }; over -= cut; }
+  if (over > 0) blocks[blockIndex] = { ...blocks[blockIndex], duration: Math.max(5, blocks[blockIndex].duration - over) };
   return { ...plan, blocks };
 }
